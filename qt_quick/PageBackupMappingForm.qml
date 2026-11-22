@@ -123,6 +123,20 @@ ScrollablePageFitted {
                 catalogOnly: true
             }
 
+            // Path of the selected catalog, display only (BKP-F30)
+            Item { visible: sourcePathLabel.visible }
+            Controls.Label {
+                id: sourcePathLabel
+                readonly property string path: sourceCombo.selectedDeviceId > 0
+                    ? (appManager1.getDeviceDetails(sourceCombo.selectedDeviceId).path ?? "") : ""
+                text: path
+                visible: path !== ""
+                opacity: 0.7
+                elide: Text.ElideMiddle
+                Layout.preferredWidth: Kirigami.Units.gridUnit * 24
+                Layout.maximumWidth: Kirigami.Units.gridUnit * 24
+            }
+
             // Target
             RowLayout {
                 Layout.columnSpan: 2
@@ -139,6 +153,20 @@ ScrollablePageFitted {
                 Layout.preferredWidth: Kirigami.Units.gridUnit * 24
                 Layout.maximumWidth: Kirigami.Units.gridUnit * 24  // set width, shrinks only to fit (CBX-C7)
                 catalogOnly: true
+            }
+
+            // Path of the selected catalog, display only (BKP-F30)
+            Item { visible: targetPathLabel.visible }
+            Controls.Label {
+                id: targetPathLabel
+                readonly property string path: targetCombo.selectedDeviceId > 0
+                    ? (appManager1.getDeviceDetails(targetCombo.selectedDeviceId).path ?? "") : ""
+                text: path
+                visible: path !== ""
+                opacity: 0.7
+                elide: Text.ElideMiddle
+                Layout.preferredWidth: Kirigami.Units.gridUnit * 24
+                Layout.maximumWidth: Kirigami.Units.gridUnit * 24
             }
 
             // Options

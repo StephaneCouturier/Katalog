@@ -91,8 +91,8 @@ When there is no link yet, the page says so and *Add* creates the first one.
 
 | Field | Description |
 |-------|-------------|
-| *Source catalog* | The catalog whose files are backed up. |
-| *Target catalog* | The catalog where they are written. |
+| *Source catalog* | The catalog whose files are backed up. Its path is shown below the selection. |
+| *Target catalog* | The catalog where they are written. Its path is shown below the selection. |
 | *Name* | Name of the link. The button beside it (*Auto-generate name*) makes `<source> -> <target>`. |
 | *Type* | *Backup* (copy) or *Archive* (move), see [above](#type). |
 | *Directories* | *Include empty* (ticked by default): folders that hold nothing, no file and no sub-folder, are recreated on the target too. Unticked, only folders that hold something are created. It never removes a folder already on the target. |

@@ -91,8 +91,8 @@ Lorsqu'il n'y a encore aucun lien, la page l'indique et *Ajouter* crée le premi
 
 | Champ | Description |
 |-------|-------------|
-| *Catalogue source* | Le catalogue dont les fichiers sont sauvegardés. |
-| *Catalogue cible* | Le catalogue où ils sont écrits. |
+| *Catalogue source* | Le catalogue dont les fichiers sont sauvegardés. Son chemin est affiché sous la sélection. |
+| *Catalogue cible* | Le catalogue où ils sont écrits. Son chemin est affiché sous la sélection. |
 | *Nom* | Nom du lien. Le bouton à côté (*Générer le nom automatiquement*) crée `<source> -> <cible>`. |
 | *Type* | *Sauvegarde* (copie) ou *Archive* (déplacement), voir [ci-dessus](#type). |
 | *Dossiers* | *Inclure les vides* (coché par défaut) : les dossiers qui ne contiennent rien, ni fichier ni sous-dossier, sont aussi recréés sur la cible. Décoché, seuls les dossiers qui contiennent quelque chose sont créés. Cela ne supprime jamais un dossier déjà présent sur la cible. |

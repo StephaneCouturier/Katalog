@@ -91,8 +91,8 @@ Když ještě žádný odkaz neexistuje, stránka to oznámí a *Přidat* vytvo�
 
 | Pole | Popis |
 |------|-------|
-| *Zdrojový katalog* | Katalog, jehož soubory se zálohují. |
-| *Cílový katalog* | Katalog, do kterého se zapisují. |
+| *Zdrojový katalog* | Katalog, jehož soubory se zálohují. Pod výběrem se zobrazí jeho cesta. |
+| *Cílový katalog* | Katalog, do kterého se zapisují. Pod výběrem se zobrazí jeho cesta. |
 | *Název* | Název odkazu. Tlačítko vedle (*Automaticky vygenerovat název*) vytvoří `<zdroj> -> <cíl>`. |
 | *Typ* | *Záloha* (kopírování) nebo *Archiv* (přesun), viz [výše](#type). |
 | *Složky* | *Zahrnout prázdné* (ve výchozím stavu zaškrtnuto): složky, které nic neobsahují, žádný soubor ani podsložku, se v cíli také vytvoří. Nezaškrtnuto: vytvoří se pouze složky, které něco obsahují. Nikdy neodstraní složku, která již v cíli je. |
