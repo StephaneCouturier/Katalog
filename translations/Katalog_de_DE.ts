@@ -896,7 +896,7 @@ Wählen Sie einen anderen Namen.</translation>
         <location line="-34"/>
         <location line="+35"/>
         <source>Free space</source>
-        <translation>Freiraum</translation>
+        <translation>Freier Speicherplatz</translation>
     </message>
     <message>
         <location line="-34"/>
@@ -916,7 +916,7 @@ Wählen Sie einen anderen Namen.</translation>
         <location line="+35"/>
         <location line="+16"/>
         <source>Path</source>
-        <translation>Weg</translation>
+        <translation>Pfad</translation>
     </message>
     <message>
         <location line="-50"/>
@@ -1802,7 +1802,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+5"/>
         <source>Mismatches:</source>
-        <translation>Nichtübereinstimmungen:</translation>
+        <translation>Abweichungen:</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3002,12 +3002,12 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location line="+4"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+902"/>
         <source>All Words</source>
-        <translation>Alle Worte</translation>
+        <translation>Alle Wörter</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Exact Phrase</source>
-        <translation>Exakte Formulierung</translation>
+        <translation>Exakte Wortfolge</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -3017,7 +3017,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+5"/>
         <source>Any Word</source>
-        <translation>Jedes Wort</translation>
+        <translation>Beliebiges Wort</translation>
     </message>
     <message>
         <location line="+73"/>
@@ -3712,7 +3712,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+7"/>
         <location filename="../core/search.cpp" line="+7"/>
         <source>Path</source>
-        <translation>Weg</translation>
+        <translation>Pfad</translation>
     </message>
     <message>
         <location line="-4359"/>
@@ -3743,7 +3743,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="-13"/>
         <source>Order folders first</source>
-        <translation>Ordner zuerst bestellen</translation>
+        <translation>Ordner zuerst anzeigen</translation>
     </message>
     <message>
         <location line="-7049"/>
@@ -4041,7 +4041,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location line="+434"/>
         <location line="+28"/>
         <source>Free Space</source>
-        <translation>Freiraum</translation>
+        <translation>Freier Speicherplatz</translation>
     </message>
     <message>
         <location line="-242"/>
@@ -4141,12 +4141,12 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location line="+28"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+17"/>
         <source>Total Space</source>
-        <translation>Gesamtfläche</translation>
+        <translation>Gesamter Speicherplatz</translation>
     </message>
     <message>
         <location line="-718"/>
         <source>Used</source>
-        <translation>Gebraucht</translation>
+        <translation>Belegt</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -4436,7 +4436,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location line="-64"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Datei absoluten Pfad kopieren</translation>
+        <translation>Absoluten Dateipfad kopieren</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -4455,7 +4455,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+35"/>
         <location line="+735"/>
         <source>Move to Trash</source>
-        <translation>Ab in den Müll</translation>
+        <translation>In den Papierkorb verschieben</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+44"/>
@@ -4924,7 +4924,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <source>Move
 %1
 to the trash?</source>
-        <translation>Umzug
+        <translation>Verschieben
 %1
 in den Papierkorb?</translation>
     </message>
@@ -5912,7 +5912,7 @@ Aufteilung wurde nicht durchgeführt.</translation>
         <location line="+240"/>
         <location line="+255"/>
         <source>Free space</source>
-        <translation>Freiraum</translation>
+        <translation>Freier Speicherplatz</translation>
     </message>
     <message>
         <location line="-496"/>
@@ -6800,7 +6800,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+0"/>
         <source>Path</source>
-        <translation>Weg</translation>
+        <translation>Pfad</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -7529,12 +7529,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+6"/>
         <source>Total Space</source>
-        <translation>Gesamtfläche</translation>
+        <translation>Gesamter Speicherplatz</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Used</source>
-        <translation>Gebraucht</translation>
+        <translation>Belegt</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -7698,7 +7698,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+17"/>
         <source>Order folders first</source>
-        <translation>Ordner zuerst bestellen</translation>
+        <translation>Ordner zuerst anzeigen</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -7773,7 +7773,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+22"/>
         <source>Copy file absolute path</source>
-        <translation>Datei absoluten Pfad kopieren</translation>
+        <translation>Absoluten Dateipfad kopieren</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -8089,13 +8089,13 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+6"/>
         <source>All Words</source>
-        <translation>Alle Worte</translation>
+        <translation>Alle Wörter</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="-3898"/>
         <source>Exact Phrase</source>
-        <translation>Exakte Formulierung</translation>
+        <translation>Exakte Wortfolge</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8107,7 +8107,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="+1"/>
         <source>Any Word</source>
-        <translation>Jedes Wort</translation>
+        <translation>Beliebiges Wort</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8397,7 +8397,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <location line="+621"/>
         <location line="+304"/>
         <source>Move to Trash</source>
-        <translation>Ab in den Müll</translation>
+        <translation>In den Papierkorb verschieben</translation>
     </message>
     <message>
         <location line="-1073"/>
@@ -8489,7 +8489,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Datei absoluten Pfad kopieren</translation>
+        <translation>Absoluten Dateipfad kopieren</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -8943,7 +8943,7 @@ Fehler: %3</translation>
     <message>
         <location line="+0"/>
         <source>Path</source>
-        <translation>Weg</translation>
+        <translation>Pfad</translation>
     </message>
     <message>
         <location line="-526"/>
@@ -9361,7 +9361,7 @@ Fehler: %3</translation>
     <message>
         <location line="+10"/>
         <source>Total Space</source>
-        <translation>Gesamtfläche</translation>
+        <translation>Gesamter Speicherplatz</translation>
     </message>
 </context>
 <context>
