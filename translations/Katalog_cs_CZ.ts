@@ -2725,7 +2725,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>Laden Sie alle Daten der Sammlung neu</translation>
+        <translation>Znovu načíst všechna data kolekce</translation>
     </message>
     <message>
         <source>Use the Text criteria in the Search</source>
@@ -4560,7 +4560,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="+20"/>
         <source>Deleting a list of folders is not available.</source>
-        <translation>La suppression d&apos;une liste de dossiers n&apos;est pas disponible.</translation>
+        <translation>Smazání seznamu složek není k dispozici.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-29"/>
@@ -4650,7 +4650,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+7"/>
         <source>Moving a folder to Trash is not available.</source>
-        <translation>Le déplacement d&apos;un dossier vers la corbeille n&apos;est pas disponible.</translation>
+        <translation>Přesunutí složky do koše není k dispozici.</translation>
     </message>
     <message>
         <location line="-770"/>
@@ -4675,7 +4675,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+7"/>
         <source>Deleting a folder is not available.</source>
-        <translation>La suppression d&apos;un dossier n&apos;est pas disponible.</translation>
+        <translation>Smazání složky není k dispozici.</translation>
     </message>
     <message>
         <location line="+49"/>
@@ -4697,7 +4697,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="+9"/>
         <source>Moving a list of folders to Trash is not available.</source>
-        <translation>Le déplacement d&apos;une liste de dossiers vers la corbeille n&apos;est pas disponible.</translation>
+        <translation>Přesunutí seznamu složek do koše není k dispozici.</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -5015,7 +5015,7 @@ do koše?</translation>
     <message>
         <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>Wählen Sie einen Speicher für diesen neuen Katalog aus.&lt;br/&gt;(Auswahlfeld links und Dropdown-Liste)</translation>
+        <translation>Vyberte úložiště pro tento nový katalog.&lt;br/&gt;(Panel výběru vlevo a rozevírací seznam)</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -5734,7 +5734,7 @@ Rozdělení nebylo provedeno.</translation>
     <message>
         <location line="+77"/>
         <source>&lt;table&gt;&lt;br/&gt;Selected active catalogs from &lt;b&gt;%1&lt;/b&gt; are updated.&amp;nbsp;&lt;br/&gt;</source>
-        <translation>&lt;table&gt;&lt;br/&gt;Ausgewählte aktive Kataloge von &lt;b&gt;%1&lt;/b&gt; werden aktualisiert.&amp;nbsp;&lt;br/&gt;</translation>
+        <translation>&lt;table&gt;&lt;br/&gt;Vybrané aktivní katalogy z &lt;b&gt;%1&lt;/b&gt; jsou aktualizovány.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
         <source>Upgraded collection to v2.0.</source>

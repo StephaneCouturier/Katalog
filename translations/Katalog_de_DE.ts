@@ -890,7 +890,7 @@ Wählen Sie einen anderen Namen.</translation>
         <location line="-53"/>
         <location line="+35"/>
         <source>Used space</source>
-        <translation>Použité místo</translation>
+        <translation>Belegter Speicherplatz</translation>
     </message>
     <message>
         <location line="-34"/>
@@ -902,7 +902,7 @@ Wählen Sie einen anderen Namen.</translation>
         <location line="-34"/>
         <location line="+35"/>
         <source>Total space</source>
-        <translation>Celkový prostor</translation>
+        <translation>Gesamter Speicherplatz</translation>
     </message>
     <message>
         <location line="-34"/>
@@ -1404,26 +1404,26 @@ Wählen Sie einen anderen Namen.</translation>
     <message>
         <location line="+43"/>
         <source>Catalog updated: </source>
-        <translation>Catalogue mis à jour&#xa0;: </translation>
+        <translation>Katalog aktualisiert: </translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Catalog created: </source>
-        <translation>Catalogue créé&#xa0;: </translation>
+        <translation>Katalog erstellt: </translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+14"/>
         <location line="+14"/>
         <source>Path: </source>
-        <translation>Chemin: </translation>
+        <translation>Pfad: </translation>
     </message>
     <message>
         <location line="-26"/>
         <location line="+40"/>
         <location line="+21"/>
         <source>Number of files: </source>
-        <translation>Nombre de fichiers&#xa0;: </translation>
+        <translation>Anzahl der Dateien: </translation>
     </message>
     <message>
         <location line="-59"/>
@@ -1445,20 +1445,20 @@ Wählen Sie einen anderen Namen.</translation>
         <location line="+2"/>
         <location line="+2"/>
         <source>(added: </source>
-        <translation>(ajouté: </translation>
+        <translation>(hinzugefügt: </translation>
     </message>
     <message>
         <location line="-70"/>
         <location line="+38"/>
         <location line="+21"/>
         <source>Total file size: </source>
-        <translation>Taille totale du fichier&#xa0;: </translation>
+        <translation>Gesamtgröße der Dateien: </translation>
     </message>
     <message>
         <location line="-52"/>
         <location line="+14"/>
         <source>Storage updated: </source>
-        <translation>Stockage mis à jour&#xa0;: </translation>
+        <translation>Speicher aktualisiert: </translation>
     </message>
     <message>
         <location line="-11"/>
@@ -1466,7 +1466,7 @@ Wählen Sie einen anderen Namen.</translation>
         <location line="+21"/>
         <location line="+20"/>
         <source>Used Space: </source>
-        <translation>Espace utilisé: </translation>
+        <translation>Belegter Speicherplatz: </translation>
     </message>
     <message>
         <location line="-53"/>
@@ -1474,7 +1474,7 @@ Wählen Sie einen anderen Namen.</translation>
         <location line="+21"/>
         <location line="+20"/>
         <source>Free Space: </source>
-        <translation>Espace libre: </translation>
+        <translation>Freier Speicherplatz: </translation>
     </message>
     <message>
         <location line="-53"/>
@@ -1482,7 +1482,7 @@ Wählen Sie einen anderen Namen.</translation>
         <location line="+21"/>
         <location line="+20"/>
         <source>Total Space: </source>
-        <translation>Espace total: </translation>
+        <translation>Gesamter Speicherplatz: </translation>
     </message>
     <message>
         <location line="-35"/>
@@ -3105,7 +3105,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+2007"/>
         <source>Graphic Start Date</source>
-        <translation>Date de début du graphique</translation>
+        <translation>Startdatum des Diagramms</translation>
     </message>
     <message>
         <location line="+1791"/>
@@ -3761,7 +3761,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location line="+764"/>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-448"/>
         <source>File name</source>
-        <translation>Nom de fichier</translation>
+        <translation>Dateiname</translation>
     </message>
     <message>
         <location line="+198"/>
@@ -3773,12 +3773,12 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="-6272"/>
         <source>File criteria</source>
-        <translation>Critères de fichier</translation>
+        <translation>Dateikriterien</translation>
     </message>
     <message>
         <location line="+2900"/>
         <source>Folder criteria</source>
-        <translation>Critères de dossier</translation>
+        <translation>Ordnerkriterien</translation>
     </message>
     <message>
         <location line="+465"/>
@@ -4051,12 +4051,12 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+5196"/>
         <source>Icons</source>
-        <translation>Ikony</translation>
+        <translation>Symbole</translation>
     </message>
     <message>
         <location line="-20"/>
         <source>Use bigger icon size</source>
-        <translation>Použijte větší velikost ikony</translation>
+        <translation>Größere Symbole verwenden</translation>
     </message>
     <message>
         <location line="-649"/>
@@ -4081,7 +4081,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="-473"/>
         <source>Create a new database file</source>
-        <translation>Vytvořte nový soubor databáze</translation>
+        <translation>Neue Datenbankdatei erstellen</translation>
     </message>
     <message>
         <location line="+366"/>
@@ -4277,7 +4277,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+192"/>
         <source>Select date</source>
-        <translation>Sélectionner une date</translation>
+        <translation>Datum auswählen</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -4560,7 +4560,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+20"/>
         <source>Deleting a list of folders is not available.</source>
-        <translation>La suppression d&apos;une liste de dossiers n&apos;est pas disponible.</translation>
+        <translation>Das Löschen einer Liste von Ordnern ist nicht verfügbar.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-29"/>
@@ -4650,7 +4650,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+7"/>
         <source>Moving a folder to Trash is not available.</source>
-        <translation>Le déplacement d&apos;un dossier vers la corbeille n&apos;est pas disponible.</translation>
+        <translation>Das Verschieben eines Ordners in den Papierkorb ist nicht verfügbar.</translation>
     </message>
     <message>
         <location line="-770"/>
@@ -4675,7 +4675,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+7"/>
         <source>Deleting a folder is not available.</source>
-        <translation>La suppression d&apos;un dossier n&apos;est pas disponible.</translation>
+        <translation>Das Löschen eines Ordners ist nicht verfügbar.</translation>
     </message>
     <message>
         <location line="+49"/>
@@ -4697,7 +4697,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+9"/>
         <source>Moving a list of folders to Trash is not available.</source>
-        <translation>Le déplacement d&apos;une liste de dossiers vers la corbeille n&apos;est pas disponible.</translation>
+        <translation>Das Verschieben einer Liste von Ordnern in den Papierkorb ist nicht verfügbar.</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -5133,7 +5133,7 @@ in den Papierkorb?</translation>
     <message>
         <location line="+589"/>
         <source>Catalog updated: </source>
-        <translation>Catalogue mis à jour&#xa0;: </translation>
+        <translation>Katalog aktualisiert: </translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5143,13 +5143,13 @@ in den Papierkorb?</translation>
         <location line="+24"/>
         <location line="+23"/>
         <source>Path: </source>
-        <translation>Chemin: </translation>
+        <translation>Pfad: </translation>
     </message>
     <message>
         <location line="-100"/>
         <location line="+39"/>
         <source>Number of files: </source>
-        <translation>Nombre de fichiers&#xa0;: </translation>
+        <translation>Anzahl der Dateien: </translation>
     </message>
     <message>
         <location line="-39"/>
@@ -5170,13 +5170,13 @@ in den Papierkorb?</translation>
         <location line="+1"/>
         <location line="+1"/>
         <source>(added: </source>
-        <translation>(ajouté: </translation>
+        <translation>(hinzugefügt: </translation>
     </message>
     <message>
         <location line="-171"/>
         <location line="+39"/>
         <source>Total file size: </source>
-        <translation>Taille totale du fichier&#xa0;: </translation>
+        <translation>Gesamtgröße der Dateien: </translation>
     </message>
     <message>
         <location line="-27"/>
@@ -5184,7 +5184,7 @@ in den Papierkorb?</translation>
         <location line="+24"/>
         <location line="+23"/>
         <source>Storage updated: </source>
-        <translation>Stockage mis à jour&#xa0;: </translation>
+        <translation>Speicher aktualisiert: </translation>
     </message>
     <message>
         <location line="-81"/>
@@ -5193,7 +5193,7 @@ in den Papierkorb?</translation>
         <location line="+21"/>
         <location line="+66"/>
         <source>Used Space: </source>
-        <translation>Espace utilisé: </translation>
+        <translation>Belegter Speicherplatz: </translation>
     </message>
     <message>
         <location line="-151"/>
@@ -5202,7 +5202,7 @@ in den Papierkorb?</translation>
         <location line="+21"/>
         <location line="+66"/>
         <source>Free Space: </source>
-        <translation>Espace libre: </translation>
+        <translation>Freier Speicherplatz: </translation>
     </message>
     <message>
         <location line="-151"/>
@@ -5211,12 +5211,12 @@ in den Papierkorb?</translation>
         <location line="+21"/>
         <location line="+66"/>
         <source>Total Space: </source>
-        <translation>Espace total: </translation>
+        <translation>Gesamter Speicherplatz: </translation>
     </message>
     <message>
         <location line="-137"/>
         <source>Catalog created: </source>
-        <translation>Catalogue créé&#xa0;: </translation>
+        <translation>Katalog erstellt: </translation>
     </message>
     <message>
         <location line="+77"/>
@@ -5371,7 +5371,7 @@ Aufteilung wurde nicht durchgeführt.</translation>
     <message>
         <location line="-2006"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;Byl zaznamenán snímek této sbírky:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Katalogy&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td &gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Počet souborů: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt; (přidáno : &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Celková velikost souboru: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt; (přidáno: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Úložiště&lt;/b &gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Volné místo v úložišti: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt; &lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt; (přidáno: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Celkový úložný prostor: &lt;/td &gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt; (přidáno: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr &gt;&lt;/table&gt;</translation>
+        <translation>&lt;br/&gt;Eine Momentaufnahme dieser Sammlung wurde aufgezeichnet:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Kataloge&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Anzahl der Dateien: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (hinzugefügt: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gesamtgröße der Dateien: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (hinzugefügt: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Speicher&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Freier Speicherplatz: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (hinzugefügt: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gesamter Speicherplatz: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (hinzugefügt: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-1298"/>
@@ -5760,7 +5760,7 @@ Aufteilung wurde nicht durchgeführt.</translation>
     <message>
         <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>Le catalogue &lt;b&gt;%1&lt;/b&gt; ne peut pas être mis à jour.&lt;br/&gt;&lt;br/&gt; Le dossier source est introuvable.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/ &gt;&lt;br/&gt; Raisons possibles&#xa0;:&lt;br/&gt; - l&apos;appareil n&apos;est pas connecté et monté,&lt;br/&gt; - le dossier source a été déplacé ou renommé.,&lt;br/&gt; - le dossier source saisi est incorrect.</translation>
+        <translation>Der Katalog &lt;b&gt;%1&lt;/b&gt; kann nicht aktualisiert werden.&lt;br/&gt;&lt;br/&gt; Der Quellordner wurde nicht gefunden.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Mögliche Ursachen:&lt;br/&gt;    - Das Gerät ist nicht verbunden oder eingebunden.&lt;br/&gt;    - Der Quellordner wurde verschoben oder umbenannt.&lt;br/&gt;    - Der angegebene Quellordner ist ungültig.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+65"/>
@@ -5895,7 +5895,7 @@ Aufteilung wurde nicht durchgeführt.</translation>
         <location line="+240"/>
         <location line="+255"/>
         <source>Total space</source>
-        <translation>Celkový prostor</translation>
+        <translation>Gesamter Speicherplatz</translation>
     </message>
     <message>
         <location line="-944"/>
@@ -5919,7 +5919,7 @@ Aufteilung wurde nicht durchgeführt.</translation>
         <location line="+240"/>
         <location line="+255"/>
         <source>Used space</source>
-        <translation>Použité místo</translation>
+        <translation>Belegter Speicherplatz</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-199"/>
@@ -8061,7 +8061,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+17"/>
         <source>File name</source>
-        <translation>Nom de fichier</translation>
+        <translation>Dateiname</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -8234,7 +8234,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+47"/>
         <source>Folder criteria</source>
-        <translation>Critères de dossier</translation>
+        <translation>Ordnerkriterien</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -9177,7 +9177,7 @@ Fehler: %3</translation>
     <message>
         <location line="+65"/>
         <source>Use bigger icon size</source>
-        <translation>Použijte větší velikost ikony</translation>
+        <translation>Größere Symbole verwenden</translation>
     </message>
     <message>
         <location line="-40"/>
