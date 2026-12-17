@@ -1196,7 +1196,7 @@ void SearchJobStoppable::processDuplicates(const QString &connectionName)
         insertQuery.bindValue(":file_date_updated", index(i, 2).data().toString());
         insertQuery.bindValue(":file_catalog", index(i, 4).data().toString());
         insertQuery.bindValue(":file_catalog_id", index(i, 5).data().toString());
-        insertQuery.bindValue(":checksum_sha256", index(i, 17).data().toString());
+        insertQuery.bindValue(":checksum_sha256", index(i, 19).data().toString());
         insertQuery.exec();
     }
 
