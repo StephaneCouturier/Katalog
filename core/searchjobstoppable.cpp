@@ -1196,7 +1196,11 @@ void SearchJobStoppable::processDuplicates(const QString &connectionName)
         insertQuery.bindValue(":file_date_updated", index(i, 2).data().toString());
         insertQuery.bindValue(":file_catalog", index(i, 4).data().toString());
         insertQuery.bindValue(":file_catalog_id", index(i, 5).data().toString());
-        insertQuery.bindValue(":checksum_sha256", index(i, 19).data().toString());
+        // Files without a checksum never match on Checksum (= or ≠)
+        const QString checksum = index(i, 19).data().toString();
+        if (searchDuplicatesOnChecksum && checksum.trimmed().isEmpty())
+            continue;
+        insertQuery.bindValue(":checksum_sha256", checksum);
         insertQuery.exec();
     }
 
@@ -1490,6 +1494,12 @@ void SearchJobStoppable::processDuplicatesCompareDevices(const QString &connecti
                             checksumGroupingFields.replace("||", ", ")
                             );
     } else {
+        // Files without a checksum never match on Checksum (= or ≠).
+        // NULL never equals NULL, but '' (Memory mode, imports from it) does.
+        QString existsCondition = buildExistsCondition("f1", "f2", groupingFields);
+        if (searchDuplicatesOnChecksum && searchDuplicatesChecksumEqual)
+            existsCondition += " AND f1.checksum_sha256 != ''";
+
         // Standard case: find files that exist in BOTH devices (intersection)
         // Files from Device1 that have a match in Device2
         selectSQL = QString(R"(
@@ -1558,7 +1568,7 @@ void SearchJobStoppable::processDuplicatesCompareDevices(const QString &connecti
         )").arg(
                             listOfCatalogDeviceIDs1,
                             listOfCatalogDeviceIDs2,
-                            buildExistsCondition("f1", "f2", groupingFields),
+                            existsCondition,
                             groupingFields.replace("||", ", ")
                             );
     }
