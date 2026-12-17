@@ -1323,6 +1323,20 @@ void SearchJobStoppable::processDuplicates(const QString &connectionName)
     fileDateTimes.clear();
     fileCatalogs.clear();
     fileCatalogIDs.clear();
+    // Metadata arrays too, or row r would show the original search's row r
+    fileTypes.clear();
+    mimeTypes.clear();
+    imageWidths.clear();
+    imageHeights.clear();
+    videoDurations.clear();
+    videoWidths.clear();
+    videoHeights.clear();
+    audioDurations.clear();
+    audioArtists.clear();
+    audioAlbums.clear();
+    audioTitles.clear();
+    checksumSha256s.clear();
+    checksumExtractionDates.clear();
 
     int duplicateCount = 0;
     while (duplicatesQuery.next() && shouldContinue()) {
@@ -1356,7 +1370,7 @@ void SearchJobStoppable::processDuplicates(const QString &connectionName)
         audioArtists.append("");
         audioAlbums.append("");
         audioTitles.append("");
-        checksumSha256s.append("");
+        checksumSha256s.append(duplicatesQuery.value(16).toString());
         checksumExtractionDates.append("");
 
         duplicateCount++;
