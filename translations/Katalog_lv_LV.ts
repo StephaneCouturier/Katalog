@@ -118,7 +118,12 @@
         <translation>Lokālais disks</translation>
     </message>
     <message>
-        <location line="+476"/>
+        <location line="+151"/>
+        <source>No device selected</source>
+        <translation>Nav atlasīta ierīce</translation>
+    </message>
+    <message>
+        <location line="+325"/>
         <source>search_results</source>
         <translation>meklēšanas_rezultāti</translation>
     </message>
@@ -803,7 +808,7 @@ Izvēlieties citu nosaukumu.</translation>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1623"/>
+        <location filename="../core/collectionimporter.cpp" line="+1624"/>
         <source>Name</source>
         <translation>Nosaukums</translation>
     </message>
@@ -2053,7 +2058,21 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Dublējuma profils izveidots.</translation>
     </message>
     <message>
-        <location filename="../core/catalogjobstoppable.cpp" line="+270"/>
+        <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
+        <location line="+627"/>
+        <location line="+287"/>
+        <location line="+270"/>
+        <source>No device or catalog configured</source>
+        <translation>Nav konfigurēta neviena ierīce vai katalogs</translation>
+    </message>
+    <message>
+        <location line="-1144"/>
+        <location filename="../core/catalogmanager.cpp" line="+290"/>
+        <source>Catalog operation failed: %1</source>
+        <translation>Kataloga darbība neizdevās: %1</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
         <translation>Failu saraksts ir saglabāts. Metadatu un kontrolsummu skenēšana nav pabeigta un turpināsies, kad katalogs tiks atjaunināts.</translation>
     </message>
@@ -2068,7 +2087,22 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Failu saraksts ir saglabāts. Kontrolsummu skenēšana nav pabeigta un turpināsies, kad katalogs tiks atjaunināts.</translation>
     </message>
     <message>
-        <location line="+1156"/>
+        <location line="+474"/>
+        <source>Failed to query files for MIME verification</source>
+        <translation>Neizdevās vaicāt failus MIME pārbaudei</translation>
+    </message>
+    <message>
+        <location line="+284"/>
+        <source>Failed to query files for metadata extraction</source>
+        <translation>Neizdevās vaicāt failus metadatu izgūšanai</translation>
+    </message>
+    <message>
+        <location line="+271"/>
+        <source>Failed to prepare temporary table</source>
+        <translation>Neizdevās sagatavot pagaidu tabulu</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-29"/>
         <source>Saving</source>
         <translation>Saglabāšana</translation>
@@ -2459,12 +2493,32 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Darbība atcelta</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-896"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
+        <source>Invalid storage device</source>
+        <translation>Nederīga krātuves ierīce</translation>
+    </message>
+    <message>
+        <location line="+35"/>
         <source>Paths Updated</source>
         <translation>Ceļi atjaunināti</translation>
     </message>
     <message>
-        <location line="+839"/>
+        <location line="+21"/>
+        <source>Invalid root device provided</source>
+        <translation>Norādīta nederīga saknes ierīce</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Operation already running</source>
+        <translation>Darbība jau notiek</translation>
+    </message>
+    <message>
+        <location line="+670"/>
+        <source>Operation failed: %1</source>
+        <translation>Darbība neizdevās: %1</translation>
+    </message>
+    <message>
+        <location line="+143"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Apstājas pēc pašreizējā kataloga pabeigšanas...</translation>
     </message>
@@ -6165,6 +6219,8 @@ uz miskasti?</translation>
     </message>
     <message>
         <location line="+58"/>
+        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Nav atvērta neviena avota kolekcija.</translation>
     </message>
@@ -6211,6 +6267,62 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Katalog nevarēja iegūt vērtības.
 
 Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota mapē.</translation>
+    </message>
+    <message>
+        <location filename="../core/catalogmanager.cpp" line="-219"/>
+        <source>Invalid catalog configuration</source>
+        <translation>Nederīga kataloga konfigurācija</translation>
+    </message>
+    <message>
+        <location line="+273"/>
+        <location line="+1"/>
+        <source>Catalog operation failed with exception</source>
+        <translation>Kataloga darbība neizdevās ar izņēmumu</translation>
+    </message>
+    <message>
+        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <source>Path does not exist: %1</source>
+        <translation>Ceļš neeksistē: %1</translation>
+    </message>
+    <message>
+        <location line="+257"/>
+        <source>Source catalog id %1 not found</source>
+        <translation>Avota kataloga ID %1 netika atrasts</translation>
+    </message>
+    <message>
+        <location line="+64"/>
+        <source>Source device id %1 not found</source>
+        <translation>Avota ierīces ID %1 netika atrasts</translation>
+    </message>
+    <message>
+        <location line="+457"/>
+        <source>Failed to begin transaction</source>
+        <translation>Neizdevās sākt transakciju</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Failed to commit transaction</source>
+        <translation>Neizdevās apstiprināt transakciju</translation>
+    </message>
+    <message>
+        <location line="+110"/>
+        <source>No CollectionImport link found for target device</source>
+        <translation>Mērķa ierīcei netika atrasta CollectionImport saite</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Failed to begin transaction for update</source>
+        <translation>Neizdevās sākt atjaunināšanas transakciju</translation>
+    </message>
+    <message>
+        <location line="+170"/>
+        <source>Failed to commit update transaction</source>
+        <translation>Neizdevās apstiprināt atjaunināšanas transakciju</translation>
+    </message>
+    <message>
+        <location line="+456"/>
+        <source>No previously imported devices found from this source</source>
+        <translation>No šī avota netika atrastas iepriekš importētas ierīces</translation>
     </message>
 </context>
 <context>
@@ -6605,7 +6717,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Atcelt</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+100"/>
         <source>Name</source>
         <translation>Nosaukums</translation>
     </message>
@@ -6634,7 +6746,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Arhīvs</translation>
     </message>
     <message>
-        <location line="-67"/>
+        <location line="-95"/>
         <source>Source</source>
         <translation>Avots</translation>
     </message>
@@ -6644,7 +6756,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Avota katalogs</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Target</source>
         <translation>Mērķis</translation>
     </message>
@@ -6654,7 +6766,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Mērķa katalogs</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Options</source>
         <translation>Opcijas</translation>
     </message>
@@ -9441,7 +9553,7 @@ Kļūdas: %3</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-69"/>
+        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
         <translation>Nosaukums</translation>
     </message>

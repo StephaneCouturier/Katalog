@@ -118,7 +118,12 @@
         <translation>Paikallinen levy</translation>
     </message>
     <message>
-        <location line="+476"/>
+        <location line="+151"/>
+        <source>No device selected</source>
+        <translation>Ei valittua laitetta</translation>
+    </message>
+    <message>
+        <location line="+325"/>
         <source>search_results</source>
         <translation>hakutulokset</translation>
     </message>
@@ -803,7 +808,7 @@ Valitse toinen nimi.</translation>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1623"/>
+        <location filename="../core/collectionimporter.cpp" line="+1624"/>
         <source>Name</source>
         <translation>Nimi</translation>
     </message>
@@ -2053,7 +2058,21 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <translation>Varmuuskopiointi profiili luotu.</translation>
     </message>
     <message>
-        <location filename="../core/catalogjobstoppable.cpp" line="+270"/>
+        <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
+        <location line="+627"/>
+        <location line="+287"/>
+        <location line="+270"/>
+        <source>No device or catalog configured</source>
+        <translation>Laitetta tai katalogia ei ole määritetty</translation>
+    </message>
+    <message>
+        <location line="-1144"/>
+        <location filename="../core/catalogmanager.cpp" line="+290"/>
+        <source>Catalog operation failed: %1</source>
+        <translation>Katalogitoiminto epäonnistui: %1</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
         <translation>Tiedostoluettelo on tallennettu. Metatietojen ja tarkistussummien tarkistus on kesken ja jatkuu, kun katalogi päivitetään.</translation>
     </message>
@@ -2068,7 +2087,22 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <translation>Tiedostoluettelo on tallennettu. Tarkistussummien tarkistus on kesken ja jatkuu, kun katalogi päivitetään.</translation>
     </message>
     <message>
-        <location line="+1156"/>
+        <location line="+474"/>
+        <source>Failed to query files for MIME verification</source>
+        <translation>Tiedostojen kysely MIME-vahvistusta varten epäonnistui</translation>
+    </message>
+    <message>
+        <location line="+284"/>
+        <source>Failed to query files for metadata extraction</source>
+        <translation>Tiedostojen kysely metatietojen poimintaa varten epäonnistui</translation>
+    </message>
+    <message>
+        <location line="+271"/>
+        <source>Failed to prepare temporary table</source>
+        <translation>Väliaikaisen taulun valmistelu epäonnistui</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-29"/>
         <source>Saving</source>
         <translation>Tallennetaan</translation>
@@ -2459,12 +2493,32 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <translation>Toiminto peruutettu</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-896"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
+        <source>Invalid storage device</source>
+        <translation>Virheellinen tallennuslaite</translation>
+    </message>
+    <message>
+        <location line="+35"/>
         <source>Paths Updated</source>
         <translation>Polut päivitetty</translation>
     </message>
     <message>
-        <location line="+839"/>
+        <location line="+21"/>
+        <source>Invalid root device provided</source>
+        <translation>Annettu juurilaite on virheellinen</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Operation already running</source>
+        <translation>Toiminto on jo käynnissä</translation>
+    </message>
+    <message>
+        <location line="+670"/>
+        <source>Operation failed: %1</source>
+        <translation>Toiminto epäonnistui: %1</translation>
+    </message>
+    <message>
+        <location line="+143"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Pysäytetään nykyisen luettelon valmistuttua...</translation>
     </message>
@@ -6165,6 +6219,8 @@ roskakoriin?</translation>
     </message>
     <message>
         <location line="+58"/>
+        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Yhtään lähdekokoelmaa ei ole auki.</translation>
     </message>
@@ -6211,6 +6267,62 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Katalog ei saanut arvoja.
 
 Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekansioon.</translation>
+    </message>
+    <message>
+        <location filename="../core/catalogmanager.cpp" line="-219"/>
+        <source>Invalid catalog configuration</source>
+        <translation>Virheellinen katalogimääritys</translation>
+    </message>
+    <message>
+        <location line="+273"/>
+        <location line="+1"/>
+        <source>Catalog operation failed with exception</source>
+        <translation>Katalogitoiminto epäonnistui poikkeukseen</translation>
+    </message>
+    <message>
+        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <source>Path does not exist: %1</source>
+        <translation>Polkua ei ole: %1</translation>
+    </message>
+    <message>
+        <location line="+257"/>
+        <source>Source catalog id %1 not found</source>
+        <translation>Lähdekatalogin ID:tä %1 ei löytynyt</translation>
+    </message>
+    <message>
+        <location line="+64"/>
+        <source>Source device id %1 not found</source>
+        <translation>Lähdelaitteen ID:tä %1 ei löytynyt</translation>
+    </message>
+    <message>
+        <location line="+457"/>
+        <source>Failed to begin transaction</source>
+        <translation>Transaktion aloittaminen epäonnistui</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Failed to commit transaction</source>
+        <translation>Transaktion vahvistaminen epäonnistui</translation>
+    </message>
+    <message>
+        <location line="+110"/>
+        <source>No CollectionImport link found for target device</source>
+        <translation>Kohdelaitteelle ei löytynyt CollectionImport-linkkiä</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Failed to begin transaction for update</source>
+        <translation>Päivitystransaktion aloittaminen epäonnistui</translation>
+    </message>
+    <message>
+        <location line="+170"/>
+        <source>Failed to commit update transaction</source>
+        <translation>Päivitystransaktion vahvistaminen epäonnistui</translation>
+    </message>
+    <message>
+        <location line="+456"/>
+        <source>No previously imported devices found from this source</source>
+        <translation>Tästä lähteestä aiemmin tuotuja laitteita ei löytynyt</translation>
     </message>
 </context>
 <context>
@@ -6605,7 +6717,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Peruuta</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+100"/>
         <source>Name</source>
         <translation>Nimi</translation>
     </message>
@@ -6634,7 +6746,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Arkisto</translation>
     </message>
     <message>
-        <location line="-67"/>
+        <location line="-95"/>
         <source>Source</source>
         <translation>Lähde</translation>
     </message>
@@ -6644,7 +6756,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Lähdeluettelo</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Target</source>
         <translation>Kohde</translation>
     </message>
@@ -6654,7 +6766,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Kohdeluettelo</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Options</source>
         <translation>Asetukset</translation>
     </message>
@@ -9441,7 +9553,7 @@ Virheitä: %3</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-69"/>
+        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
         <translation>Nimi</translation>
     </message>

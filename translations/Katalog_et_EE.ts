@@ -118,7 +118,12 @@
         <translation>Kohalik ketas</translation>
     </message>
     <message>
-        <location line="+476"/>
+        <location line="+151"/>
+        <source>No device selected</source>
+        <translation>Ühtegi seadet pole valitud</translation>
+    </message>
+    <message>
+        <location line="+325"/>
         <source>search_results</source>
         <translation>otsingu_tulemused</translation>
     </message>
@@ -803,7 +808,7 @@ Vali teine nimi.</translation>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1623"/>
+        <location filename="../core/collectionimporter.cpp" line="+1624"/>
         <source>Name</source>
         <translation>Nimi</translation>
     </message>
@@ -2018,7 +2023,21 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <translation>Varukoopia profiil loodud.</translation>
     </message>
     <message>
-        <location filename="../core/catalogjobstoppable.cpp" line="+270"/>
+        <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
+        <location line="+627"/>
+        <location line="+287"/>
+        <location line="+270"/>
+        <source>No device or catalog configured</source>
+        <translation>Ühtegi seadet ega kataloogi pole seadistatud</translation>
+    </message>
+    <message>
+        <location line="-1144"/>
+        <location filename="../core/catalogmanager.cpp" line="+290"/>
+        <source>Catalog operation failed: %1</source>
+        <translation>Kataloogi operatsioon ebaõnnestus: %1</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
         <translation>Failide loend on salvestatud. Metaandmete ja kontrollsummade skannimine on lõpetamata ja jätkub kataloogi uuendamisel.</translation>
     </message>
@@ -2033,7 +2052,22 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <translation>Failide loend on salvestatud. Kontrollsummade skannimine on lõpetamata ja jätkub kataloogi uuendamisel.</translation>
     </message>
     <message>
-        <location line="+1156"/>
+        <location line="+474"/>
+        <source>Failed to query files for MIME verification</source>
+        <translation>Failide päring MIME kontrolli jaoks ebaõnnestus</translation>
+    </message>
+    <message>
+        <location line="+284"/>
+        <source>Failed to query files for metadata extraction</source>
+        <translation>Failide päring metaandmete eraldamiseks ebaõnnestus</translation>
+    </message>
+    <message>
+        <location line="+271"/>
+        <source>Failed to prepare temporary table</source>
+        <translation>Ajutise tabeli ettevalmistamine ebaõnnestus</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-29"/>
         <source>Saving</source>
         <translation>Salvestamine</translation>
@@ -2424,12 +2458,32 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <translation>Operatsioon tühistatud</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-896"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
+        <source>Invalid storage device</source>
+        <translation>Vigane salvestusseade</translation>
+    </message>
+    <message>
+        <location line="+35"/>
         <source>Paths Updated</source>
         <translation>Teed uuendatud</translation>
     </message>
     <message>
-        <location line="+839"/>
+        <location line="+21"/>
+        <source>Invalid root device provided</source>
+        <translation>Esitatud juurseade on vigane</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Operation already running</source>
+        <translation>Operatsioon on juba käimas</translation>
+    </message>
+    <message>
+        <location line="+670"/>
+        <source>Operation failed: %1</source>
+        <translation>Operatsioon ebaõnnestus: %1</translation>
+    </message>
+    <message>
+        <location line="+143"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Peatumine pärast praeguse kataloogi lõpetamist...</translation>
     </message>
@@ -6165,6 +6219,8 @@ Jagamist ei tehtud.</translation>
     </message>
     <message>
         <location line="+58"/>
+        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Ühtegi lähtekogumit pole avatud.</translation>
     </message>
@@ -6211,6 +6267,62 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Katalog ei saanud väärtusi kätte.
 
 Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendatud.</translation>
+    </message>
+    <message>
+        <location filename="../core/catalogmanager.cpp" line="-219"/>
+        <source>Invalid catalog configuration</source>
+        <translation>Vigane kataloogi konfiguratsioon</translation>
+    </message>
+    <message>
+        <location line="+273"/>
+        <location line="+1"/>
+        <source>Catalog operation failed with exception</source>
+        <translation>Kataloogi operatsioon ebaõnnestus erandiga</translation>
+    </message>
+    <message>
+        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <source>Path does not exist: %1</source>
+        <translation>Teed ei ole olemas: %1</translation>
+    </message>
+    <message>
+        <location line="+257"/>
+        <source>Source catalog id %1 not found</source>
+        <translation>Lähtekataloogi ID-d %1 ei leitud</translation>
+    </message>
+    <message>
+        <location line="+64"/>
+        <source>Source device id %1 not found</source>
+        <translation>Lähteseadme ID-d %1 ei leitud</translation>
+    </message>
+    <message>
+        <location line="+457"/>
+        <source>Failed to begin transaction</source>
+        <translation>Tehingu alustamine ebaõnnestus</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Failed to commit transaction</source>
+        <translation>Tehingu kinnitamine ebaõnnestus</translation>
+    </message>
+    <message>
+        <location line="+110"/>
+        <source>No CollectionImport link found for target device</source>
+        <translation>Sihtseadme jaoks ei leitud CollectionImport-linki</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Failed to begin transaction for update</source>
+        <translation>Uuendustehingu alustamine ebaõnnestus</translation>
+    </message>
+    <message>
+        <location line="+170"/>
+        <source>Failed to commit update transaction</source>
+        <translation>Uuendustehingu kinnitamine ebaõnnestus</translation>
+    </message>
+    <message>
+        <location line="+456"/>
+        <source>No previously imported devices found from this source</source>
+        <translation>Sellest allikast varem imporditud seadmeid ei leitud</translation>
     </message>
 </context>
 <context>
@@ -6605,7 +6717,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Tühista</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+100"/>
         <source>Name</source>
         <translation>Nimi</translation>
     </message>
@@ -6634,7 +6746,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Arhiiv</translation>
     </message>
     <message>
-        <location line="-67"/>
+        <location line="-95"/>
         <source>Source</source>
         <translation>Allikas</translation>
     </message>
@@ -6644,7 +6756,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Lähtekataloog</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Target</source>
         <translation>Sihtmärk</translation>
     </message>
@@ -6654,7 +6766,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Sihtkataloog</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Options</source>
         <translation>Valikud</translation>
     </message>
@@ -9441,7 +9553,7 @@ Vigu: %3</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-69"/>
+        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
         <translation>Nimi</translation>
     </message>

@@ -118,7 +118,12 @@
         <translation>Disco local</translation>
     </message>
     <message>
-        <location line="+476"/>
+        <location line="+151"/>
+        <source>No device selected</source>
+        <translation>Ningún dispositivo seleccionado</translation>
+    </message>
+    <message>
+        <location line="+325"/>
         <source>search_results</source>
         <translation>resultados_busqueda</translation>
     </message>
@@ -803,7 +808,7 @@ Elija un nombre diferente.</translation>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1623"/>
+        <location filename="../core/collectionimporter.cpp" line="+1624"/>
         <source>Name</source>
         <translation>Nombre</translation>
     </message>
@@ -2073,7 +2078,21 @@ Esto puede significar que el origen está vacío o que el dispositivo no está m
         <translation>Perfil de copia de seguridad creado.</translation>
     </message>
     <message>
-        <location filename="../core/catalogjobstoppable.cpp" line="+270"/>
+        <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
+        <location line="+627"/>
+        <location line="+287"/>
+        <location line="+270"/>
+        <source>No device or catalog configured</source>
+        <translation>No hay ningún dispositivo ni catálogo configurado</translation>
+    </message>
+    <message>
+        <location line="-1144"/>
+        <location filename="../core/catalogmanager.cpp" line="+290"/>
+        <source>Catalog operation failed: %1</source>
+        <translation>Error en la operación del catálogo: %1</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
         <translation>La lista de archivos está guardada. El análisis de metadatos y sumas de verificación está incompleto y continuará cuando se actualice el catálogo.</translation>
     </message>
@@ -2088,7 +2107,22 @@ Esto puede significar que el origen está vacío o que el dispositivo no está m
         <translation>La lista de archivos está guardada. El análisis de sumas de verificación está incompleto y continuará cuando se actualice el catálogo.</translation>
     </message>
     <message>
-        <location line="+1156"/>
+        <location line="+474"/>
+        <source>Failed to query files for MIME verification</source>
+        <translation>No se pudieron consultar los archivos para la verificación MIME</translation>
+    </message>
+    <message>
+        <location line="+284"/>
+        <source>Failed to query files for metadata extraction</source>
+        <translation>No se pudieron consultar los archivos para la extracción de metadatos</translation>
+    </message>
+    <message>
+        <location line="+271"/>
+        <source>Failed to prepare temporary table</source>
+        <translation>No se pudo preparar la tabla temporal</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-29"/>
         <source>Saving</source>
         <translation>Guardando</translation>
@@ -2479,12 +2513,32 @@ Esto puede significar que el origen está vacío o que el dispositivo no está m
         <translation>Operación cancelada</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-896"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
+        <source>Invalid storage device</source>
+        <translation>Dispositivo de almacenamiento no válido</translation>
+    </message>
+    <message>
+        <location line="+35"/>
         <source>Paths Updated</source>
         <translation>Rutas actualizadas</translation>
     </message>
     <message>
-        <location line="+839"/>
+        <location line="+21"/>
+        <source>Invalid root device provided</source>
+        <translation>Se proporcionó un dispositivo raíz no válido</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Operation already running</source>
+        <translation>Ya hay una operación en ejecución</translation>
+    </message>
+    <message>
+        <location line="+670"/>
+        <source>Operation failed: %1</source>
+        <translation>Error en la operación: %1</translation>
+    </message>
+    <message>
+        <location line="+143"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Deteniendo después de que se complete el catálogo actual...</translation>
     </message>
@@ -6165,6 +6219,8 @@ a la papelera?</translation>
     </message>
     <message>
         <location line="+58"/>
+        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>No hay ninguna colección de origen abierta.</translation>
     </message>
@@ -6211,6 +6267,62 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Katalog no pudo obtener los valores.
 
 Compruebe que la carpeta de origen (%1) es correcta, o que el dispositivo está montado en la carpeta de origen.</translation>
+    </message>
+    <message>
+        <location filename="../core/catalogmanager.cpp" line="-219"/>
+        <source>Invalid catalog configuration</source>
+        <translation>Configuración de catálogo no válida</translation>
+    </message>
+    <message>
+        <location line="+273"/>
+        <location line="+1"/>
+        <source>Catalog operation failed with exception</source>
+        <translation>La operación del catálogo falló con una excepción</translation>
+    </message>
+    <message>
+        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <source>Path does not exist: %1</source>
+        <translation>La ruta no existe: %1</translation>
+    </message>
+    <message>
+        <location line="+257"/>
+        <source>Source catalog id %1 not found</source>
+        <translation>No se encontró el ID de catálogo de origen %1</translation>
+    </message>
+    <message>
+        <location line="+64"/>
+        <source>Source device id %1 not found</source>
+        <translation>No se encontró el ID de dispositivo de origen %1</translation>
+    </message>
+    <message>
+        <location line="+457"/>
+        <source>Failed to begin transaction</source>
+        <translation>No se pudo iniciar la transacción</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Failed to commit transaction</source>
+        <translation>No se pudo confirmar la transacción</translation>
+    </message>
+    <message>
+        <location line="+110"/>
+        <source>No CollectionImport link found for target device</source>
+        <translation>No se encontró ningún enlace CollectionImport para el dispositivo de destino</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Failed to begin transaction for update</source>
+        <translation>No se pudo iniciar la transacción de actualización</translation>
+    </message>
+    <message>
+        <location line="+170"/>
+        <source>Failed to commit update transaction</source>
+        <translation>No se pudo confirmar la transacción de actualización</translation>
+    </message>
+    <message>
+        <location line="+456"/>
+        <source>No previously imported devices found from this source</source>
+        <translation>No se encontraron dispositivos importados previamente desde este origen</translation>
     </message>
 </context>
 <context>
@@ -6605,7 +6717,7 @@ Compruebe que la carpeta de origen (%1) es correcta, o que el dispositivo está 
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+100"/>
         <source>Name</source>
         <translation>Nombre</translation>
     </message>
@@ -6634,7 +6746,7 @@ Compruebe que la carpeta de origen (%1) es correcta, o que el dispositivo está 
         <translation>Archivo</translation>
     </message>
     <message>
-        <location line="-67"/>
+        <location line="-95"/>
         <source>Source</source>
         <translation>Origen</translation>
     </message>
@@ -6644,7 +6756,7 @@ Compruebe que la carpeta de origen (%1) es correcta, o que el dispositivo está 
         <translation>Catálogo de origen</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Target</source>
         <translation>Destino</translation>
     </message>
@@ -6654,7 +6766,7 @@ Compruebe que la carpeta de origen (%1) es correcta, o que el dispositivo está 
         <translation>Catálogo de destino</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Options</source>
         <translation>Opciones</translation>
     </message>
@@ -9441,7 +9553,7 @@ Errores: %3</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-69"/>
+        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
         <translation>Nombre</translation>
     </message>

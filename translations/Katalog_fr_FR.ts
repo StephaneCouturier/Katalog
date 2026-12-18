@@ -118,7 +118,12 @@
         <translation>Disque local</translation>
     </message>
     <message>
-        <location line="+476"/>
+        <location line="+151"/>
+        <source>No device selected</source>
+        <translation>Aucun périphérique sélectionné</translation>
+    </message>
+    <message>
+        <location line="+325"/>
         <source>search_results</source>
         <translation>Résultats_de_recherche</translation>
     </message>
@@ -803,7 +808,7 @@ Choisissez un autre nom.</translation>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1623"/>
+        <location filename="../core/collectionimporter.cpp" line="+1624"/>
         <source>Name</source>
         <translation>Nom</translation>
     </message>
@@ -2058,7 +2063,21 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <translation>Profil de sauvegarde créé.</translation>
     </message>
     <message>
-        <location filename="../core/catalogjobstoppable.cpp" line="+270"/>
+        <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
+        <location line="+627"/>
+        <location line="+287"/>
+        <location line="+270"/>
+        <source>No device or catalog configured</source>
+        <translation>Aucun périphérique ni catalogue configuré</translation>
+    </message>
+    <message>
+        <location line="-1144"/>
+        <location filename="../core/catalogmanager.cpp" line="+290"/>
+        <source>Catalog operation failed: %1</source>
+        <translation>Échec de l'opération sur le catalogue : %1</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
         <translation>La liste des fichiers est enregistrée. L&apos;analyse des métadonnées et des sommes de contrôle est incomplète et se poursuit lors de la mise à jour du catalogue.</translation>
     </message>
@@ -2073,7 +2092,22 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <translation>La liste des fichiers est enregistrée. L&apos;analyse des sommes de contrôle est incomplète et se poursuit lors de la mise à jour du catalogue.</translation>
     </message>
     <message>
-        <location line="+1156"/>
+        <location line="+474"/>
+        <source>Failed to query files for MIME verification</source>
+        <translation>Échec de la requête des fichiers pour la vérification MIME</translation>
+    </message>
+    <message>
+        <location line="+284"/>
+        <source>Failed to query files for metadata extraction</source>
+        <translation>Échec de la requête des fichiers pour l'extraction des métadonnées</translation>
+    </message>
+    <message>
+        <location line="+271"/>
+        <source>Failed to prepare temporary table</source>
+        <translation>Échec de la préparation de la table temporaire</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-29"/>
         <source>Saving</source>
         <translation>Enregistrement</translation>
@@ -2464,12 +2498,32 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <translation>Opération annulée</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-896"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
+        <source>Invalid storage device</source>
+        <translation>Périphérique de stockage non valide</translation>
+    </message>
+    <message>
+        <location line="+35"/>
         <source>Paths Updated</source>
         <translation>Chemins mis à jour</translation>
     </message>
     <message>
-        <location line="+839"/>
+        <location line="+21"/>
+        <source>Invalid root device provided</source>
+        <translation>Périphérique racine fourni non valide</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Operation already running</source>
+        <translation>Opération déjà en cours</translation>
+    </message>
+    <message>
+        <location line="+670"/>
+        <source>Operation failed: %1</source>
+        <translation>Échec de l'opération : %1</translation>
+    </message>
+    <message>
+        <location line="+143"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Arrêt après la fin du catalogue actuel...</translation>
     </message>
@@ -6166,6 +6220,8 @@ to the trash?</source>
     </message>
     <message>
         <location line="+58"/>
+        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Aucune collection source n&apos;est ouverte.</translation>
     </message>
@@ -6212,6 +6268,62 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Katalog n&apos;a pas pu obtenir les valeurs.
 
 Vérifiez que le dossier source (%1) est correct, ou que le périphérique est monté sur le dossier source.</translation>
+    </message>
+    <message>
+        <location filename="../core/catalogmanager.cpp" line="-219"/>
+        <source>Invalid catalog configuration</source>
+        <translation>Configuration de catalogue non valide</translation>
+    </message>
+    <message>
+        <location line="+273"/>
+        <location line="+1"/>
+        <source>Catalog operation failed with exception</source>
+        <translation>Échec de l'opération sur le catalogue (exception)</translation>
+    </message>
+    <message>
+        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <source>Path does not exist: %1</source>
+        <translation>Le chemin n'existe pas : %1</translation>
+    </message>
+    <message>
+        <location line="+257"/>
+        <source>Source catalog id %1 not found</source>
+        <translation>Numéro de catalogue source %1 introuvable</translation>
+    </message>
+    <message>
+        <location line="+64"/>
+        <source>Source device id %1 not found</source>
+        <translation>Référence du périphérique source %1 introuvable</translation>
+    </message>
+    <message>
+        <location line="+457"/>
+        <source>Failed to begin transaction</source>
+        <translation>Échec du démarrage de la transaction</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Failed to commit transaction</source>
+        <translation>Échec de la validation de la transaction</translation>
+    </message>
+    <message>
+        <location line="+110"/>
+        <source>No CollectionImport link found for target device</source>
+        <translation>Aucun lien CollectionImport trouvé pour le périphérique cible</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Failed to begin transaction for update</source>
+        <translation>Échec du démarrage de la transaction de mise à jour</translation>
+    </message>
+    <message>
+        <location line="+170"/>
+        <source>Failed to commit update transaction</source>
+        <translation>Échec de la validation de la transaction de mise à jour</translation>
+    </message>
+    <message>
+        <location line="+456"/>
+        <source>No previously imported devices found from this source</source>
+        <translation>Aucun périphérique importé précédemment depuis cette source</translation>
     </message>
 </context>
 <context>
@@ -6606,7 +6718,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Annuler</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+100"/>
         <source>Name</source>
         <translation>Nom</translation>
     </message>
@@ -6635,7 +6747,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Archive</translation>
     </message>
     <message>
-        <location line="-67"/>
+        <location line="-95"/>
         <source>Source</source>
         <translation>Source</translation>
     </message>
@@ -6645,7 +6757,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Catalogue source</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Target</source>
         <translation>Cible</translation>
     </message>
@@ -6655,7 +6767,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Catalogue cible</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Options</source>
         <translation>Options</translation>
     </message>
@@ -9442,7 +9554,7 @@ Erreurs : %3</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-69"/>
+        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
         <translation>Nom</translation>
     </message>

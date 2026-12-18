@@ -118,7 +118,12 @@
         <translation>Локален диск</translation>
     </message>
     <message>
-        <location line="+476"/>
+        <location line="+151"/>
+        <source>No device selected</source>
+        <translation>Няма избрано устройство</translation>
+    </message>
+    <message>
+        <location line="+325"/>
         <source>search_results</source>
         <translation>резултати_от_търсене</translation>
     </message>
@@ -803,7 +808,7 @@ Choose a different name.</source>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1623"/>
+        <location filename="../core/collectionimporter.cpp" line="+1624"/>
         <source>Name</source>
         <translation>Име</translation>
     </message>
@@ -2048,7 +2053,21 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Профилът за резервно копие е създаден.</translation>
     </message>
     <message>
-        <location filename="../core/catalogjobstoppable.cpp" line="+270"/>
+        <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
+        <location line="+627"/>
+        <location line="+287"/>
+        <location line="+270"/>
+        <source>No device or catalog configured</source>
+        <translation>Няма конфигурирано устройство или каталог</translation>
+    </message>
+    <message>
+        <location line="-1144"/>
+        <location filename="../core/catalogmanager.cpp" line="+290"/>
+        <source>Catalog operation failed: %1</source>
+        <translation>Операцията с каталога е неуспешна: %1</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
         <translation>Списъкът с файлове е запазен. Сканирането на метаданните и контролните суми не е завършено и ще продължи при обновяване на каталога.</translation>
     </message>
@@ -2063,7 +2082,22 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Списъкът с файлове е запазен. Сканирането на контролните суми не е завършено и ще продължи при обновяване на каталога.</translation>
     </message>
     <message>
-        <location line="+1156"/>
+        <location line="+474"/>
+        <source>Failed to query files for MIME verification</source>
+        <translation>Неуспешна заявка за файлове за MIME проверка</translation>
+    </message>
+    <message>
+        <location line="+284"/>
+        <source>Failed to query files for metadata extraction</source>
+        <translation>Неуспешна заявка за файлове за извличане на метаданни</translation>
+    </message>
+    <message>
+        <location line="+271"/>
+        <source>Failed to prepare temporary table</source>
+        <translation>Неуспешна подготовка на временна таблица</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-29"/>
         <source>Saving</source>
         <translation>Записване</translation>
@@ -2454,12 +2488,32 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Операцията е отменена</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-896"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
+        <source>Invalid storage device</source>
+        <translation>Невалидно устройство за съхранение</translation>
+    </message>
+    <message>
+        <location line="+35"/>
         <source>Paths Updated</source>
         <translation>Пътищата са актуализирани</translation>
     </message>
     <message>
-        <location line="+839"/>
+        <location line="+21"/>
+        <source>Invalid root device provided</source>
+        <translation>Подадено е невалидно основно устройство</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Operation already running</source>
+        <translation>Операцията вече се изпълнява</translation>
+    </message>
+    <message>
+        <location line="+670"/>
+        <source>Operation failed: %1</source>
+        <translation>Операцията е неуспешна: %1</translation>
+    </message>
+    <message>
+        <location line="+143"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Спиране след завършване на текущия каталог...</translation>
     </message>
@@ -6165,6 +6219,8 @@ to the trash?</source>
     </message>
     <message>
         <location line="+58"/>
+        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Няма отворена изходна колекция.</translation>
     </message>
@@ -6211,6 +6267,62 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Katalog не можа да получи стойностите.
 
 Проверете дали изходната папка (%1) е правилна или дали устройството е монтирано в изходната папка.</translation>
+    </message>
+    <message>
+        <location filename="../core/catalogmanager.cpp" line="-219"/>
+        <source>Invalid catalog configuration</source>
+        <translation>Невалидна конфигурация на каталога</translation>
+    </message>
+    <message>
+        <location line="+273"/>
+        <location line="+1"/>
+        <source>Catalog operation failed with exception</source>
+        <translation>Операцията с каталога е неуспешна поради изключение</translation>
+    </message>
+    <message>
+        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <source>Path does not exist: %1</source>
+        <translation>Пътят не съществува: %1</translation>
+    </message>
+    <message>
+        <location line="+257"/>
+        <source>Source catalog id %1 not found</source>
+        <translation>ID на изходния каталог %1 не е намерен</translation>
+    </message>
+    <message>
+        <location line="+64"/>
+        <source>Source device id %1 not found</source>
+        <translation>ID на изходното устройство %1 не е намерен</translation>
+    </message>
+    <message>
+        <location line="+457"/>
+        <source>Failed to begin transaction</source>
+        <translation>Неуспешно започване на транзакция</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Failed to commit transaction</source>
+        <translation>Неуспешно потвърждаване на транзакция</translation>
+    </message>
+    <message>
+        <location line="+110"/>
+        <source>No CollectionImport link found for target device</source>
+        <translation>Не е намерена връзка CollectionImport за целевото устройство</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Failed to begin transaction for update</source>
+        <translation>Неуспешно започване на транзакция за обновяване</translation>
+    </message>
+    <message>
+        <location line="+170"/>
+        <source>Failed to commit update transaction</source>
+        <translation>Неуспешно потвърждаване на транзакцията за обновяване</translation>
+    </message>
+    <message>
+        <location line="+456"/>
+        <source>No previously imported devices found from this source</source>
+        <translation>Не са намерени устройства, импортирани преди това от този източник</translation>
     </message>
 </context>
 <context>
@@ -6605,7 +6717,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Отказ</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+100"/>
         <source>Name</source>
         <translation>Име</translation>
     </message>
@@ -6634,7 +6746,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Архив</translation>
     </message>
     <message>
-        <location line="-67"/>
+        <location line="-95"/>
         <source>Source</source>
         <translation>Източник</translation>
     </message>
@@ -6644,7 +6756,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Изходен каталог</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Target</source>
         <translation>Цел</translation>
     </message>
@@ -6654,7 +6766,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Целеви каталог</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Options</source>
         <translation>Опции</translation>
     </message>
@@ -9441,7 +9553,7 @@ Errors: %3</source>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-69"/>
+        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
         <translation>Име</translation>
     </message>

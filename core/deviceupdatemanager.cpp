@@ -130,7 +130,7 @@ void DeviceUpdateManager::replaceStorageRoot(Device* storageDevice,
                                               const QString& collectionFolder)
 {
     if (!storageDevice) {
-        emit operationError("Invalid storage device");
+        emit operationError(QCoreApplication::translate("MainWindow", "Invalid storage device"));
         return;
     }
 
@@ -186,12 +186,12 @@ void DeviceUpdateManager::updateDeviceHierarchy(Device* rootDevice,
 {
 
     if (!rootDevice) {
-        emit operationError("Invalid root device provided");
+        emit operationError(QCoreApplication::translate("MainWindow", "Invalid root device provided"));
         return;
     }
 
     if (m_operationRunning) {
-        emit operationError("Operation already running");
+        emit operationError(QCoreApplication::translate("MainWindow", "Operation already running"));
         return;
     }
 
@@ -861,7 +861,7 @@ void DeviceUpdateManager::handleOperationError(const QString& error)
 {
 
     m_operationRunning = false;
-    setStatus(QString("Operation failed: %1").arg(error));
+    setStatus(QCoreApplication::translate("MainWindow", "Operation failed: %1").arg(error));
 
     emit operationError(error);
     emit operationRunningChanged();

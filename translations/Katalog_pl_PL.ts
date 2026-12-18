@@ -118,7 +118,12 @@
         <translation>Dysk lokalny</translation>
     </message>
     <message>
-        <location line="+476"/>
+        <location line="+151"/>
+        <source>No device selected</source>
+        <translation>Nie wybrano urządzenia</translation>
+    </message>
+    <message>
+        <location line="+325"/>
         <source>search_results</source>
         <translation>wyniki_wyszukiwania</translation>
     </message>
@@ -803,7 +808,7 @@ Wybierz inną nazwę.</translation>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1623"/>
+        <location filename="../core/collectionimporter.cpp" line="+1624"/>
         <source>Name</source>
         <translation>Nazwa</translation>
     </message>
@@ -2053,7 +2058,21 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
         <translation>Profil kopii zapasowej utworzony.</translation>
     </message>
     <message>
-        <location filename="../core/catalogjobstoppable.cpp" line="+270"/>
+        <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
+        <location line="+627"/>
+        <location line="+287"/>
+        <location line="+270"/>
+        <source>No device or catalog configured</source>
+        <translation>Nie skonfigurowano urządzenia ani katalogu</translation>
+    </message>
+    <message>
+        <location line="-1144"/>
+        <location filename="../core/catalogmanager.cpp" line="+290"/>
+        <source>Catalog operation failed: %1</source>
+        <translation>Operacja katalogu nie powiodła się: %1</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
         <translation>Lista plików została zapisana. Skanowanie metadanych i sum kontrolnych nie zostało ukończone i będzie kontynuowane podczas aktualizacji katalogu.</translation>
     </message>
@@ -2068,7 +2087,22 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
         <translation>Lista plików została zapisana. Skanowanie sum kontrolnych nie zostało ukończone i będzie kontynuowane podczas aktualizacji katalogu.</translation>
     </message>
     <message>
-        <location line="+1156"/>
+        <location line="+474"/>
+        <source>Failed to query files for MIME verification</source>
+        <translation>Nie udało się wykonać zapytania o pliki do weryfikacji MIME</translation>
+    </message>
+    <message>
+        <location line="+284"/>
+        <source>Failed to query files for metadata extraction</source>
+        <translation>Nie udało się wykonać zapytania o pliki do wyodrębnienia metadanych</translation>
+    </message>
+    <message>
+        <location line="+271"/>
+        <source>Failed to prepare temporary table</source>
+        <translation>Nie udało się przygotować tabeli tymczasowej</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-29"/>
         <source>Saving</source>
         <translation>Zapisywanie</translation>
@@ -2459,12 +2493,32 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
         <translation>Operacja anulowana</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-896"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
+        <source>Invalid storage device</source>
+        <translation>Nieprawidłowe urządzenie przechowywania</translation>
+    </message>
+    <message>
+        <location line="+35"/>
         <source>Paths Updated</source>
         <translation>Ścieżki zaktualizowane</translation>
     </message>
     <message>
-        <location line="+839"/>
+        <location line="+21"/>
+        <source>Invalid root device provided</source>
+        <translation>Podano nieprawidłowe urządzenie główne</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Operation already running</source>
+        <translation>Operacja jest już uruchomiona</translation>
+    </message>
+    <message>
+        <location line="+670"/>
+        <source>Operation failed: %1</source>
+        <translation>Operacja nie powiodła się: %1</translation>
+    </message>
+    <message>
+        <location line="+143"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Zatrzymywanie po zakończeniu bieżącego katalogu...</translation>
     </message>
@@ -6165,6 +6219,8 @@ do kosza?</translation>
     </message>
     <message>
         <location line="+58"/>
+        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Żadna kolekcja źródłowa nie jest otwarta.</translation>
     </message>
@@ -6211,6 +6267,62 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Katalog nie mógł pobrać wartości.
 
 Sprawdź, czy folder źródłowy (%1) jest poprawny lub czy urządzenie jest zamontowane w folderze źródłowym.</translation>
+    </message>
+    <message>
+        <location filename="../core/catalogmanager.cpp" line="-219"/>
+        <source>Invalid catalog configuration</source>
+        <translation>Nieprawidłowa konfiguracja katalogu</translation>
+    </message>
+    <message>
+        <location line="+273"/>
+        <location line="+1"/>
+        <source>Catalog operation failed with exception</source>
+        <translation>Operacja katalogu nie powiodła się z powodu wyjątku</translation>
+    </message>
+    <message>
+        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <source>Path does not exist: %1</source>
+        <translation>Ścieżka nie istnieje: %1</translation>
+    </message>
+    <message>
+        <location line="+257"/>
+        <source>Source catalog id %1 not found</source>
+        <translation>Nie znaleziono ID katalogu źródłowego %1</translation>
+    </message>
+    <message>
+        <location line="+64"/>
+        <source>Source device id %1 not found</source>
+        <translation>Nie znaleziono ID urządzenia źródłowego %1</translation>
+    </message>
+    <message>
+        <location line="+457"/>
+        <source>Failed to begin transaction</source>
+        <translation>Nie udało się rozpocząć transakcji</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Failed to commit transaction</source>
+        <translation>Nie udało się zatwierdzić transakcji</translation>
+    </message>
+    <message>
+        <location line="+110"/>
+        <source>No CollectionImport link found for target device</source>
+        <translation>Nie znaleziono łącza CollectionImport dla urządzenia docelowego</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Failed to begin transaction for update</source>
+        <translation>Nie udało się rozpocząć transakcji aktualizacji</translation>
+    </message>
+    <message>
+        <location line="+170"/>
+        <source>Failed to commit update transaction</source>
+        <translation>Nie udało się zatwierdzić transakcji aktualizacji</translation>
+    </message>
+    <message>
+        <location line="+456"/>
+        <source>No previously imported devices found from this source</source>
+        <translation>Nie znaleziono urządzeń zaimportowanych wcześniej z tego źródła</translation>
     </message>
 </context>
 <context>
@@ -6605,7 +6717,7 @@ Sprawdź, czy folder źródłowy (%1) jest poprawny lub czy urządzenie jest zam
         <translation>Anuluj</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+100"/>
         <source>Name</source>
         <translation>Nazwa</translation>
     </message>
@@ -6634,7 +6746,7 @@ Sprawdź, czy folder źródłowy (%1) jest poprawny lub czy urządzenie jest zam
         <translation>Archiwum</translation>
     </message>
     <message>
-        <location line="-67"/>
+        <location line="-95"/>
         <source>Source</source>
         <translation>Źródło</translation>
     </message>
@@ -6644,7 +6756,7 @@ Sprawdź, czy folder źródłowy (%1) jest poprawny lub czy urządzenie jest zam
         <translation>Katalog źródłowy</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Target</source>
         <translation>Cel</translation>
     </message>
@@ -6654,7 +6766,7 @@ Sprawdź, czy folder źródłowy (%1) jest poprawny lub czy urządzenie jest zam
         <translation>Katalog docelowy</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Options</source>
         <translation>Opcje</translation>
     </message>
@@ -9441,7 +9553,7 @@ Błędy: %3</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-69"/>
+        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
         <translation>Nazwa</translation>
     </message>

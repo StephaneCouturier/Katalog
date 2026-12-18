@@ -146,7 +146,7 @@ ColumnLayout {
 
         Controls.Label { text: qsTr("Device"); opacity: 0.7 }
         Controls.Label {
-            // Guard the selectedDeviceId so the untranslated "No device selected"
+            // Guard the selectedDeviceId so the "No device selected"
             // fallback in getSelectedDeviceName() never reaches the UI.
             text: appManager1.selectedDeviceId > 0 ? appManager1.selectedDeviceName : ""
             font.bold: true

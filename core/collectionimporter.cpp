@@ -42,6 +42,7 @@
 #include <QDebug>
 #include <QMutex>
 #include <QElapsedTimer>
+#include <QCoreApplication>
 
 static const QString SOURCE_CONN = "importSourceConnection";
 
@@ -110,7 +111,7 @@ QSqlError CollectionImporter::openSource(const QString &sourcePath)
         m_sourceCollection->loadMappingFileToTable();
         m_sourceCollection->loadImageFolderPath();
     } else {
-        m_lastError = QString("Path does not exist: %1").arg(sourcePath);
+        m_lastError = QCoreApplication::translate("MainWindow", "Path does not exist: %1").arg(sourcePath);
         return QSqlError("path", m_lastError, QSqlError::ConnectionError);
     }
 
@@ -367,7 +368,7 @@ int CollectionImporter::remapAndInsertCatalog(int srcCatalogId, const QString &c
     srcQ.bindValue(":id", srcCatalogId);
     srcQ.exec();
     if (!srcQ.next()) {
-        m_lastError = QString("Source catalog id %1 not found").arg(srcCatalogId);
+        m_lastError = QCoreApplication::translate("MainWindow", "Source catalog id %1 not found").arg(srcCatalogId);
         return -1;
     }
 
@@ -431,7 +432,7 @@ int CollectionImporter::remapAndInsertDevice(int srcDeviceId, int newParentId)
     srcQ.bindValue(":id", srcDeviceId);
     srcQ.exec();
     if (!srcQ.next()) {
-        m_lastError = QString("Source device id %1 not found").arg(srcDeviceId);
+        m_lastError = QCoreApplication::translate("MainWindow", "Source device id %1 not found").arg(srcDeviceId);
         return -1;
     }
 
@@ -858,7 +859,7 @@ bool CollectionImporter::importSubTree(int srcDeviceId, int targetParentId,
 bool CollectionImporter::importDevice(int sourceDeviceId)
 {
     if (!isSourceOpen()) {
-        m_lastError = "No source collection is open";
+        m_lastError = QCoreApplication::translate("MainWindow", "No source collection is open.");
         return false;
     }
 
@@ -888,7 +889,7 @@ bool CollectionImporter::importDevice(int sourceDeviceId)
 
     QString tgtConn = m_target->connectionName();
     if (!Database::beginTransaction(tgtConn)) {
-        m_lastError = "Failed to begin transaction";
+        m_lastError = QCoreApplication::translate("MainWindow", "Failed to begin transaction");
         return false;
     }
 
@@ -918,7 +919,7 @@ bool CollectionImporter::importDevice(int sourceDeviceId)
     importExcludeDirectories();
 
     if (!Database::commitTransaction(tgtConn)) {
-        m_lastError = "Failed to commit transaction";
+        m_lastError = QCoreApplication::translate("MainWindow", "Failed to commit transaction");
         return false;
     }
     return true;
@@ -927,7 +928,7 @@ bool CollectionImporter::importDevice(int sourceDeviceId)
 int CollectionImporter::importAllDevices()
 {
     if (!isSourceOpen()) {
-        m_lastError = "No source collection is open";
+        m_lastError = QCoreApplication::translate("MainWindow", "No source collection is open.");
         return -1;
     }
 
@@ -1028,7 +1029,7 @@ bool CollectionImporter::updateDeviceFromExternalCollection(int targetDeviceId)
     }
 
     if (mappings.isEmpty()) {
-        m_lastError = "No CollectionImport link found for target device";
+        m_lastError = QCoreApplication::translate("MainWindow", "No CollectionImport link found for target device");
         return false;
     }
 
@@ -1042,7 +1043,7 @@ bool CollectionImporter::updateDeviceFromExternalCollection(int targetDeviceId)
     }
 
     if (!Database::beginTransaction(tgtConn)) {
-        m_lastError = "Failed to begin transaction for update";
+        m_lastError = QCoreApplication::translate("MainWindow", "Failed to begin transaction for update");
         return false;
     }
 
@@ -1212,7 +1213,7 @@ bool CollectionImporter::updateDeviceFromExternalCollection(int targetDeviceId)
 
     if (!Database::commitTransaction(tgtConn)) {
         Database::rollbackTransaction(tgtConn);
-        m_lastError = "Failed to commit update transaction";
+        m_lastError = QCoreApplication::translate("MainWindow", "Failed to commit update transaction");
         return false;
     }
 
@@ -1668,7 +1669,7 @@ bool CollectionImporter::updateAllImportsFromSource(const QString &sourcePath)
         rootIds.append(q.value(0).toInt());
 
     if (rootIds.isEmpty()) {
-        m_lastError = "No previously imported devices found from this source";
+        m_lastError = QCoreApplication::translate("MainWindow", "No previously imported devices found from this source");
         return false;
     }
 

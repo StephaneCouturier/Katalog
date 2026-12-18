@@ -1293,7 +1293,7 @@ QString AppManager::getSelectedDeviceName() const
     if (selectedDevice && !selectedDevice->name.isEmpty()) {
         return selectedDevice->name;
     }
-    return "No device selected";
+    return tr("No device selected");
 }
 
 int AppManager::getSelectedDeviceId() const

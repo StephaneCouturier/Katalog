@@ -68,7 +68,7 @@ void CatalogManager::startCatalogJobStoppable(CatalogJobStoppable *catalogEngine
     }
 
     if (!catalogEngine || !targetDevice) {
-        emit catalogOperationError("Invalid catalog configuration");
+        emit catalogOperationError(QCoreApplication::translate("MainWindow", "Invalid catalog configuration"));
         return;
     }
 
@@ -287,7 +287,7 @@ void CatalogManager::onJobResult(KJob *job)
             emit catalogOperationCancelled();
 
         } else if (job->error()) {
-            QString errorMsg = QString("Catalog operation failed: %1").arg(job->errorString());
+            QString errorMsg = QCoreApplication::translate("MainWindow", "Catalog operation failed: %1").arg(job->errorString());
             emit catalogOperationError(errorMsg);
 
         } else {
@@ -341,8 +341,8 @@ void CatalogManager::onJobResult(KJob *job)
 
     } catch (const std::exception& e) {
         qWarning() << "WARNING: EXCEPTION in onJobResult():" << e.what();
-        setStatus("Catalog operation failed with exception");
-        emit catalogOperationError("Catalog operation failed with exception");
+        setStatus(QCoreApplication::translate("MainWindow", "Catalog operation failed with exception"));
+        emit catalogOperationError(QCoreApplication::translate("MainWindow", "Catalog operation failed with exception"));
         cleanupJob();
     }
 

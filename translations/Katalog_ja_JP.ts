@@ -118,7 +118,12 @@
         <translation>ローカルディスク</translation>
     </message>
     <message>
-        <location line="+476"/>
+        <location line="+151"/>
+        <source>No device selected</source>
+        <translation>デバイスが選択されていません</translation>
+    </message>
+    <message>
+        <location line="+325"/>
         <source>search_results</source>
         <translation>検索結果</translation>
     </message>
@@ -803,7 +808,7 @@ Choose a different name.</source>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1623"/>
+        <location filename="../core/collectionimporter.cpp" line="+1624"/>
         <source>Name</source>
         <translation>名前</translation>
     </message>
@@ -2053,7 +2058,21 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>バックアッププロファイルが作成されました。</translation>
     </message>
     <message>
-        <location filename="../core/catalogjobstoppable.cpp" line="+270"/>
+        <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
+        <location line="+627"/>
+        <location line="+287"/>
+        <location line="+270"/>
+        <source>No device or catalog configured</source>
+        <translation>デバイスまたはカタログが構成されていません</translation>
+    </message>
+    <message>
+        <location line="-1144"/>
+        <location filename="../core/catalogmanager.cpp" line="+290"/>
+        <source>Catalog operation failed: %1</source>
+        <translation>カタログ操作に失敗しました: %1</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
         <translation>ファイル一覧は保存されました。メタデータとチェックサムのスキャンは未完了で、カタログの更新時に続行されます。</translation>
     </message>
@@ -2068,7 +2087,22 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>ファイル一覧は保存されました。チェックサムのスキャンは未完了で、カタログの更新時に続行されます。</translation>
     </message>
     <message>
-        <location line="+1156"/>
+        <location line="+474"/>
+        <source>Failed to query files for MIME verification</source>
+        <translation>MIME検証のためのファイル照会に失敗しました</translation>
+    </message>
+    <message>
+        <location line="+284"/>
+        <source>Failed to query files for metadata extraction</source>
+        <translation>メタデータ抽出のためのファイル照会に失敗しました</translation>
+    </message>
+    <message>
+        <location line="+271"/>
+        <source>Failed to prepare temporary table</source>
+        <translation>一時テーブルを準備できませんでした</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-29"/>
         <source>Saving</source>
         <translation>保存中</translation>
@@ -2459,12 +2493,32 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>操作がキャンセルされました</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-896"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
+        <source>Invalid storage device</source>
+        <translation>無効なストレージデバイス</translation>
+    </message>
+    <message>
+        <location line="+35"/>
         <source>Paths Updated</source>
         <translation>パスが更新されました</translation>
     </message>
     <message>
-        <location line="+839"/>
+        <location line="+21"/>
+        <source>Invalid root device provided</source>
+        <translation>無効なルートデバイスが指定されました</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Operation already running</source>
+        <translation>操作は既に実行中です</translation>
+    </message>
+    <message>
+        <location line="+670"/>
+        <source>Operation failed: %1</source>
+        <translation>操作に失敗しました: %1</translation>
+    </message>
+    <message>
+        <location line="+143"/>
         <source>Stopping after current catalog completes...</source>
         <translation>現在のカタログ完了後に停止しています...</translation>
     </message>
@@ -6164,6 +6218,8 @@ to the trash?</source>
     </message>
     <message>
         <location line="+58"/>
+        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>ソースコレクションが開いていません。</translation>
     </message>
@@ -6210,6 +6266,62 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Katalog は値を取得できませんでした。
 
 ソースフォルダー (%1) が正しいか、デバイスがソースフォルダーにマウントされているかを確認してください。</translation>
+    </message>
+    <message>
+        <location filename="../core/catalogmanager.cpp" line="-219"/>
+        <source>Invalid catalog configuration</source>
+        <translation>無効なカタログ構成</translation>
+    </message>
+    <message>
+        <location line="+273"/>
+        <location line="+1"/>
+        <source>Catalog operation failed with exception</source>
+        <translation>カタログ操作が例外で失敗しました</translation>
+    </message>
+    <message>
+        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <source>Path does not exist: %1</source>
+        <translation>パスが存在しません: %1</translation>
+    </message>
+    <message>
+        <location line="+257"/>
+        <source>Source catalog id %1 not found</source>
+        <translation>ソースカタログID %1 が見つかりません</translation>
+    </message>
+    <message>
+        <location line="+64"/>
+        <source>Source device id %1 not found</source>
+        <translation>ソースデバイスID %1 が見つかりません</translation>
+    </message>
+    <message>
+        <location line="+457"/>
+        <source>Failed to begin transaction</source>
+        <translation>トランザクションを開始できませんでした</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Failed to commit transaction</source>
+        <translation>トランザクションをコミットできませんでした</translation>
+    </message>
+    <message>
+        <location line="+110"/>
+        <source>No CollectionImport link found for target device</source>
+        <translation>ターゲットデバイスの CollectionImport リンクが見つかりません</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Failed to begin transaction for update</source>
+        <translation>更新用のトランザクションを開始できませんでした</translation>
+    </message>
+    <message>
+        <location line="+170"/>
+        <source>Failed to commit update transaction</source>
+        <translation>更新トランザクションをコミットできませんでした</translation>
+    </message>
+    <message>
+        <location line="+456"/>
+        <source>No previously imported devices found from this source</source>
+        <translation>このソースから以前にインポートされたデバイスが見つかりません</translation>
     </message>
 </context>
 <context>
@@ -6604,7 +6716,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+100"/>
         <source>Name</source>
         <translation>名前</translation>
     </message>
@@ -6633,7 +6745,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>アーカイブ</translation>
     </message>
     <message>
-        <location line="-67"/>
+        <location line="-95"/>
         <source>Source</source>
         <translation>ソース</translation>
     </message>
@@ -6643,7 +6755,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>ソースカタログ</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Target</source>
         <translation>ターゲット</translation>
     </message>
@@ -6653,7 +6765,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>ターゲットカタログ</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Options</source>
         <translation>オプション</translation>
     </message>
@@ -9440,7 +9552,7 @@ Errors: %3</source>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-69"/>
+        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
         <translation>名前</translation>
     </message>

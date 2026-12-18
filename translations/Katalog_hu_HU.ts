@@ -118,7 +118,12 @@
         <translation>Helyi lemez</translation>
     </message>
     <message>
-        <location line="+476"/>
+        <location line="+151"/>
+        <source>No device selected</source>
+        <translation>Nincs kiválasztott eszköz</translation>
+    </message>
+    <message>
+        <location line="+325"/>
         <source>search_results</source>
         <translation>keresesi_eredmenyek</translation>
     </message>
@@ -803,7 +808,7 @@ Válasszon másik nevet.</translation>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1623"/>
+        <location filename="../core/collectionimporter.cpp" line="+1624"/>
         <source>Name</source>
         <translation>Név</translation>
     </message>
@@ -2053,7 +2058,21 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <translation>Biztonsági mentési profil létrehozva.</translation>
     </message>
     <message>
-        <location filename="../core/catalogjobstoppable.cpp" line="+270"/>
+        <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
+        <location line="+627"/>
+        <location line="+287"/>
+        <location line="+270"/>
+        <source>No device or catalog configured</source>
+        <translation>Nincs konfigurált eszköz vagy katalógus</translation>
+    </message>
+    <message>
+        <location line="-1144"/>
+        <location filename="../core/catalogmanager.cpp" line="+290"/>
+        <source>Catalog operation failed: %1</source>
+        <translation>Katalógusművelet sikertelen: %1</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
         <translation>A fájllista mentve. A metaadatok és ellenőrző összegek vizsgálata nem fejeződött be, és a katalógus frissítésekor folytatódik.</translation>
     </message>
@@ -2068,7 +2087,22 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <translation>A fájllista mentve. Az ellenőrző összegek vizsgálata nem fejeződött be, és a katalógus frissítésekor folytatódik.</translation>
     </message>
     <message>
-        <location line="+1156"/>
+        <location line="+474"/>
+        <source>Failed to query files for MIME verification</source>
+        <translation>Nem sikerült lekérdezni a fájlokat a MIME ellenőrzéshez</translation>
+    </message>
+    <message>
+        <location line="+284"/>
+        <source>Failed to query files for metadata extraction</source>
+        <translation>Nem sikerült lekérdezni a fájlokat a metaadatok kinyeréséhez</translation>
+    </message>
+    <message>
+        <location line="+271"/>
+        <source>Failed to prepare temporary table</source>
+        <translation>Nem sikerült előkészíteni az ideiglenes táblát</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-29"/>
         <source>Saving</source>
         <translation>Mentés</translation>
@@ -2459,12 +2493,32 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <translation>Művelet megszakítva</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-896"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
+        <source>Invalid storage device</source>
+        <translation>Érvénytelen tárolóeszköz</translation>
+    </message>
+    <message>
+        <location line="+35"/>
         <source>Paths Updated</source>
         <translation>Elérési utak frissítve</translation>
     </message>
     <message>
-        <location line="+839"/>
+        <location line="+21"/>
+        <source>Invalid root device provided</source>
+        <translation>Érvénytelen gyökéreszköz lett megadva</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Operation already running</source>
+        <translation>A művelet már fut</translation>
+    </message>
+    <message>
+        <location line="+670"/>
+        <source>Operation failed: %1</source>
+        <translation>A művelet sikertelen: %1</translation>
+    </message>
+    <message>
+        <location line="+143"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Leállítás az aktuális katalógus befejezése után...</translation>
     </message>
@@ -6164,6 +6218,8 @@ lomtárba helyezése?</translation>
     </message>
     <message>
         <location line="+58"/>
+        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Nincs nyitva forrásgyűjtemény.</translation>
     </message>
@@ -6210,6 +6266,62 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>A Katalog nem tudta lekérni az értékeket.
 
 Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásmappához van-e csatolva.</translation>
+    </message>
+    <message>
+        <location filename="../core/catalogmanager.cpp" line="-219"/>
+        <source>Invalid catalog configuration</source>
+        <translation>Érvénytelen katalógus-konfiguráció</translation>
+    </message>
+    <message>
+        <location line="+273"/>
+        <location line="+1"/>
+        <source>Catalog operation failed with exception</source>
+        <translation>Katalógusművelet kivétellel sikertelen</translation>
+    </message>
+    <message>
+        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <source>Path does not exist: %1</source>
+        <translation>Az elérési út nem létezik: %1</translation>
+    </message>
+    <message>
+        <location line="+257"/>
+        <source>Source catalog id %1 not found</source>
+        <translation>A(z) %1 forráskatalógus-azonosító nem található</translation>
+    </message>
+    <message>
+        <location line="+64"/>
+        <source>Source device id %1 not found</source>
+        <translation>A(z) %1 forráseszköz-azonosító nem található</translation>
+    </message>
+    <message>
+        <location line="+457"/>
+        <source>Failed to begin transaction</source>
+        <translation>Nem sikerült elindítani a tranzakciót</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Failed to commit transaction</source>
+        <translation>Nem sikerült véglegesíteni a tranzakciót</translation>
+    </message>
+    <message>
+        <location line="+110"/>
+        <source>No CollectionImport link found for target device</source>
+        <translation>Nem található CollectionImport hivatkozás a céleszközhöz</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Failed to begin transaction for update</source>
+        <translation>Nem sikerült elindítani a frissítési tranzakciót</translation>
+    </message>
+    <message>
+        <location line="+170"/>
+        <source>Failed to commit update transaction</source>
+        <translation>Nem sikerült véglegesíteni a frissítési tranzakciót</translation>
+    </message>
+    <message>
+        <location line="+456"/>
+        <source>No previously imported devices found from this source</source>
+        <translation>Nem található korábban ebből a forrásból importált eszköz</translation>
     </message>
 </context>
 <context>
@@ -6604,7 +6716,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Mégse</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+100"/>
         <source>Name</source>
         <translation>Név</translation>
     </message>
@@ -6633,7 +6745,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Archívum</translation>
     </message>
     <message>
-        <location line="-67"/>
+        <location line="-95"/>
         <source>Source</source>
         <translation>Forrás</translation>
     </message>
@@ -6643,7 +6755,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Forráskatalógus</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Target</source>
         <translation>Cél</translation>
     </message>
@@ -6653,7 +6765,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Célkatalógus</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Options</source>
         <translation>Beállítások</translation>
     </message>
@@ -9440,7 +9552,7 @@ Hibák: %3</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-69"/>
+        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
         <translation>Név</translation>
     </message>

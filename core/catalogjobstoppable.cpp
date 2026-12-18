@@ -100,7 +100,7 @@ void CatalogJobStoppable::processCatalog()
 
     if (!m_device || !m_device->catalog) {
         qWarning() << "WARNING: No device or catalog configured";
-        emit catalogOperationError("No device or catalog configured");
+        emit catalogOperationError(QCoreApplication::translate("MainWindow", "No device or catalog configured"));
         return;
     }
 
@@ -140,7 +140,7 @@ void CatalogJobStoppable::processCatalog()
         }
 
     } catch (const std::exception &e) {
-        emit catalogOperationError(QString("Catalog operation failed: %1").arg(e.what()));
+        emit catalogOperationError(QCoreApplication::translate("MainWindow", "Catalog operation failed: %1").arg(e.what()));
     }
 
 }
@@ -727,7 +727,7 @@ void CatalogJobStoppable::verifyMimeTypes()
 
     if (!m_device || !m_device->catalog) {
         qWarning() << "WARNING: No device or catalog configured";
-        emit catalogOperationError("No device or catalog configured");
+        emit catalogOperationError(QCoreApplication::translate("MainWindow", "No device or catalog configured"));
         return;
     }
 
@@ -747,7 +747,7 @@ void CatalogJobStoppable::verifyMimeTypes()
 
     if (!query.exec()) {
         qWarning() << "WARNING: Failed to query files for MIME verification:" << query.lastError().text();
-        emit catalogOperationError("Failed to query files for MIME verification");
+        emit catalogOperationError(QCoreApplication::translate("MainWindow", "Failed to query files for MIME verification"));
         return;
     }
 
@@ -1014,7 +1014,7 @@ void CatalogJobStoppable::extractMissingMetadata()
 
     if (!m_device || !m_device->catalog) {
         qWarning() << "WARNING: No device or catalog configured";
-        emit catalogOperationError("No device or catalog configured");
+        emit catalogOperationError(QCoreApplication::translate("MainWindow", "No device or catalog configured"));
         return;
     }
 
@@ -1031,7 +1031,7 @@ void CatalogJobStoppable::extractMissingMetadata()
 
     if (!query.exec()) {
         qWarning() << "WARNING: Failed to query files for metadata extraction:" << query.lastError().text();
-        emit catalogOperationError("Failed to query files for metadata extraction");
+        emit catalogOperationError(QCoreApplication::translate("MainWindow", "Failed to query files for metadata extraction"));
         return;
     }
 
@@ -1284,7 +1284,7 @@ void CatalogJobStoppable::updateCatalogIncremental()
 
     if (!m_device || !m_device->catalog) {
         qWarning() << "WARNING: No device or catalog configured";
-        emit catalogOperationError("No device or catalog configured");
+        emit catalogOperationError(QCoreApplication::translate("MainWindow", "No device or catalog configured"));
         return;
     }
 
@@ -1302,7 +1302,7 @@ void CatalogJobStoppable::updateCatalogIncremental()
     QSqlQuery clearQuery(QSqlDatabase::database(m_connectionName));
     if (!clearQuery.exec("DELETE FROM filetemp")) {
         qWarning() << "WARNING: Could not clear filetemp:" << clearQuery.lastError().text();
-        emit catalogOperationError("Failed to prepare temporary table");
+        emit catalogOperationError(QCoreApplication::translate("MainWindow", "Failed to prepare temporary table"));
         return;
     }
 

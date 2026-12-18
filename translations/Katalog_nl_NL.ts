@@ -118,7 +118,12 @@
         <translation>Lokale schijf</translation>
     </message>
     <message>
-        <location line="+476"/>
+        <location line="+151"/>
+        <source>No device selected</source>
+        <translation>Geen apparaat geselecteerd</translation>
+    </message>
+    <message>
+        <location line="+325"/>
         <source>search_results</source>
         <translation>zoekresultaten</translation>
     </message>
@@ -803,7 +808,7 @@ Kies een andere naam.</translation>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1623"/>
+        <location filename="../core/collectionimporter.cpp" line="+1624"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>
@@ -2053,7 +2058,21 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Back-upprofiel aangemaakt.</translation>
     </message>
     <message>
-        <location filename="../core/catalogjobstoppable.cpp" line="+270"/>
+        <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
+        <location line="+627"/>
+        <location line="+287"/>
+        <location line="+270"/>
+        <source>No device or catalog configured</source>
+        <translation>Geen apparaat of catalogus geconfigureerd</translation>
+    </message>
+    <message>
+        <location line="-1144"/>
+        <location filename="../core/catalogmanager.cpp" line="+290"/>
+        <source>Catalog operation failed: %1</source>
+        <translation>Catalogusoperatie mislukt: %1</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
         <translation>De bestandslijst is opgeslagen. Het scannen van metadata en controlesommen is onvolledig en gaat verder wanneer de catalogus wordt bijgewerkt.</translation>
     </message>
@@ -2068,7 +2087,22 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>De bestandslijst is opgeslagen. Het scannen van controlesommen is onvolledig en gaat verder wanneer de catalogus wordt bijgewerkt.</translation>
     </message>
     <message>
-        <location line="+1156"/>
+        <location line="+474"/>
+        <source>Failed to query files for MIME verification</source>
+        <translation>Opvragen van bestanden voor MIME-verificatie mislukt</translation>
+    </message>
+    <message>
+        <location line="+284"/>
+        <source>Failed to query files for metadata extraction</source>
+        <translation>Opvragen van bestanden voor metadata-extractie mislukt</translation>
+    </message>
+    <message>
+        <location line="+271"/>
+        <source>Failed to prepare temporary table</source>
+        <translation>Voorbereiden van tijdelijke tabel mislukt</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-29"/>
         <source>Saving</source>
         <translation>Opslaan</translation>
@@ -2459,12 +2493,32 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Operatie geannuleerd</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-896"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
+        <source>Invalid storage device</source>
+        <translation>Ongeldig opslagapparaat</translation>
+    </message>
+    <message>
+        <location line="+35"/>
         <source>Paths Updated</source>
         <translation>Paden bijgewerkt</translation>
     </message>
     <message>
-        <location line="+839"/>
+        <location line="+21"/>
+        <source>Invalid root device provided</source>
+        <translation>Ongeldig hoofdapparaat opgegeven</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Operation already running</source>
+        <translation>Operatie is al actief</translation>
+    </message>
+    <message>
+        <location line="+670"/>
+        <source>Operation failed: %1</source>
+        <translation>Operatie mislukt: %1</translation>
+    </message>
+    <message>
+        <location line="+143"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Stoppen na voltooiing van huidige catalogus...</translation>
     </message>
@@ -6164,6 +6218,8 @@ naar de prullenbak verplaatsen?</translation>
     </message>
     <message>
         <location line="+58"/>
+        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Er is geen bronverzameling geopend.</translation>
     </message>
@@ -6210,6 +6266,62 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Katalog kon geen waarden ophalen.
 
 Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aangekoppeld.</translation>
+    </message>
+    <message>
+        <location filename="../core/catalogmanager.cpp" line="-219"/>
+        <source>Invalid catalog configuration</source>
+        <translation>Ongeldige catalogusconfiguratie</translation>
+    </message>
+    <message>
+        <location line="+273"/>
+        <location line="+1"/>
+        <source>Catalog operation failed with exception</source>
+        <translation>Catalogusoperatie mislukt met uitzondering</translation>
+    </message>
+    <message>
+        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <source>Path does not exist: %1</source>
+        <translation>Pad bestaat niet: %1</translation>
+    </message>
+    <message>
+        <location line="+257"/>
+        <source>Source catalog id %1 not found</source>
+        <translation>Broncatalogus-ID %1 niet gevonden</translation>
+    </message>
+    <message>
+        <location line="+64"/>
+        <source>Source device id %1 not found</source>
+        <translation>Bronapparaat-ID %1 niet gevonden</translation>
+    </message>
+    <message>
+        <location line="+457"/>
+        <source>Failed to begin transaction</source>
+        <translation>Starten van transactie mislukt</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Failed to commit transaction</source>
+        <translation>Vastleggen van transactie mislukt</translation>
+    </message>
+    <message>
+        <location line="+110"/>
+        <source>No CollectionImport link found for target device</source>
+        <translation>Geen CollectionImport-koppeling gevonden voor doelapparaat</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Failed to begin transaction for update</source>
+        <translation>Starten van transactie voor bijwerken mislukt</translation>
+    </message>
+    <message>
+        <location line="+170"/>
+        <source>Failed to commit update transaction</source>
+        <translation>Vastleggen van bijwerktransactie mislukt</translation>
+    </message>
+    <message>
+        <location line="+456"/>
+        <source>No previously imported devices found from this source</source>
+        <translation>Geen eerder geïmporteerde apparaten gevonden uit deze bron</translation>
     </message>
 </context>
 <context>
@@ -6604,7 +6716,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+100"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>
@@ -6633,7 +6745,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Archief</translation>
     </message>
     <message>
-        <location line="-67"/>
+        <location line="-95"/>
         <source>Source</source>
         <translation>Bron</translation>
     </message>
@@ -6643,7 +6755,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Broncatalogus</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Target</source>
         <translation>Doel</translation>
     </message>
@@ -6653,7 +6765,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Doelcatalogus</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Options</source>
         <translation>Opties</translation>
     </message>
@@ -9440,7 +9552,7 @@ Fouten: %3</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-69"/>
+        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>

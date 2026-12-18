@@ -118,7 +118,12 @@
         <translation>Lokal disk</translation>
     </message>
     <message>
-        <location line="+476"/>
+        <location line="+151"/>
+        <source>No device selected</source>
+        <translation>Ingen enhet vald</translation>
+    </message>
+    <message>
+        <location line="+325"/>
         <source>search_results</source>
         <translation>sökresultat</translation>
     </message>
@@ -803,7 +808,7 @@ Välj ett annat namn.</translation>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1623"/>
+        <location filename="../core/collectionimporter.cpp" line="+1624"/>
         <source>Name</source>
         <translation>Namn</translation>
     </message>
@@ -2053,7 +2058,21 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Säkerhetskopieringsprofil skapad.</translation>
     </message>
     <message>
-        <location filename="../core/catalogjobstoppable.cpp" line="+270"/>
+        <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
+        <location line="+627"/>
+        <location line="+287"/>
+        <location line="+270"/>
+        <source>No device or catalog configured</source>
+        <translation>Ingen enhet eller katalog konfigurerad</translation>
+    </message>
+    <message>
+        <location line="-1144"/>
+        <location filename="../core/catalogmanager.cpp" line="+290"/>
+        <source>Catalog operation failed: %1</source>
+        <translation>Katalogoperationen misslyckades: %1</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
         <translation>Fillistan är sparad. Genomsökningen av metadata och kontrollsummor är ofullständig och fortsätter när katalogen uppdateras.</translation>
     </message>
@@ -2068,7 +2087,22 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Fillistan är sparad. Genomsökningen av kontrollsummor är ofullständig och fortsätter när katalogen uppdateras.</translation>
     </message>
     <message>
-        <location line="+1156"/>
+        <location line="+474"/>
+        <source>Failed to query files for MIME verification</source>
+        <translation>Det gick inte att fråga efter filer för MIME-verifiering</translation>
+    </message>
+    <message>
+        <location line="+284"/>
+        <source>Failed to query files for metadata extraction</source>
+        <translation>Det gick inte att fråga efter filer för extrahering av metadata</translation>
+    </message>
+    <message>
+        <location line="+271"/>
+        <source>Failed to prepare temporary table</source>
+        <translation>Det gick inte att förbereda den tillfälliga tabellen</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-29"/>
         <source>Saving</source>
         <translation>Sparar</translation>
@@ -2459,12 +2493,32 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Operation avbruten</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-896"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
+        <source>Invalid storage device</source>
+        <translation>Ogiltig lagringsenhet</translation>
+    </message>
+    <message>
+        <location line="+35"/>
         <source>Paths Updated</source>
         <translation>Sökvägar uppdaterade</translation>
     </message>
     <message>
-        <location line="+839"/>
+        <location line="+21"/>
+        <source>Invalid root device provided</source>
+        <translation>Ogiltig rotenhet angiven</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Operation already running</source>
+        <translation>Operationen körs redan</translation>
+    </message>
+    <message>
+        <location line="+670"/>
+        <source>Operation failed: %1</source>
+        <translation>Operationen misslyckades: %1</translation>
+    </message>
+    <message>
+        <location line="+143"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Stoppar efter nuvarande katalog slutförs...</translation>
     </message>
@@ -6165,6 +6219,8 @@ till papperskorgen?</translation>
     </message>
     <message>
         <location line="+58"/>
+        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Ingen källsamling är öppen.</translation>
     </message>
@@ -6211,6 +6267,62 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Katalog kunde inte hämta värden.
 
 Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i källmappen.</translation>
+    </message>
+    <message>
+        <location filename="../core/catalogmanager.cpp" line="-219"/>
+        <source>Invalid catalog configuration</source>
+        <translation>Ogiltig katalogkonfiguration</translation>
+    </message>
+    <message>
+        <location line="+273"/>
+        <location line="+1"/>
+        <source>Catalog operation failed with exception</source>
+        <translation>Katalogoperationen misslyckades med ett undantag</translation>
+    </message>
+    <message>
+        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <source>Path does not exist: %1</source>
+        <translation>Sökvägen finns inte: %1</translation>
+    </message>
+    <message>
+        <location line="+257"/>
+        <source>Source catalog id %1 not found</source>
+        <translation>Källkatalog-ID %1 hittades inte</translation>
+    </message>
+    <message>
+        <location line="+64"/>
+        <source>Source device id %1 not found</source>
+        <translation>Källenhets-ID %1 hittades inte</translation>
+    </message>
+    <message>
+        <location line="+457"/>
+        <source>Failed to begin transaction</source>
+        <translation>Det gick inte att starta transaktionen</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Failed to commit transaction</source>
+        <translation>Det gick inte att genomföra transaktionen</translation>
+    </message>
+    <message>
+        <location line="+110"/>
+        <source>No CollectionImport link found for target device</source>
+        <translation>Ingen CollectionImport-länk hittades för målenheten</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Failed to begin transaction for update</source>
+        <translation>Det gick inte att starta transaktionen för uppdatering</translation>
+    </message>
+    <message>
+        <location line="+170"/>
+        <source>Failed to commit update transaction</source>
+        <translation>Det gick inte att genomföra uppdateringstransaktionen</translation>
+    </message>
+    <message>
+        <location line="+456"/>
+        <source>No previously imported devices found from this source</source>
+        <translation>Inga tidigare importerade enheter hittades från denna källa</translation>
     </message>
 </context>
 <context>
@@ -6605,7 +6717,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Avbryt</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+100"/>
         <source>Name</source>
         <translation>Namn</translation>
     </message>
@@ -6634,7 +6746,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Arkiv</translation>
     </message>
     <message>
-        <location line="-67"/>
+        <location line="-95"/>
         <source>Source</source>
         <translation>Källa</translation>
     </message>
@@ -6644,7 +6756,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Källkatalog</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Target</source>
         <translation>Mål</translation>
     </message>
@@ -6654,7 +6766,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Målkatalog</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Options</source>
         <translation>Alternativ</translation>
     </message>
@@ -9441,7 +9553,7 @@ Fel: %3</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-69"/>
+        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
         <translation>Namn</translation>
     </message>

@@ -118,7 +118,12 @@
         <translation>Τοπικός δίσκος</translation>
     </message>
     <message>
-        <location line="+476"/>
+        <location line="+151"/>
+        <source>No device selected</source>
+        <translation>Δεν επιλέχθηκε συσκευή</translation>
+    </message>
+    <message>
+        <location line="+325"/>
         <source>search_results</source>
         <translation>αποτελέσματα_αναζήτησης</translation>
     </message>
@@ -803,7 +808,7 @@ Choose a different name.</source>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1623"/>
+        <location filename="../core/collectionimporter.cpp" line="+1624"/>
         <source>Name</source>
         <translation>Όνομα</translation>
     </message>
@@ -2053,7 +2058,21 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Το προφίλ αντιγράφου ασφαλείας δημιουργήθηκε.</translation>
     </message>
     <message>
-        <location filename="../core/catalogjobstoppable.cpp" line="+270"/>
+        <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
+        <location line="+627"/>
+        <location line="+287"/>
+        <location line="+270"/>
+        <source>No device or catalog configured</source>
+        <translation>Δεν έχει ρυθμιστεί συσκευή ή κατάλογος</translation>
+    </message>
+    <message>
+        <location line="-1144"/>
+        <location filename="../core/catalogmanager.cpp" line="+290"/>
+        <source>Catalog operation failed: %1</source>
+        <translation>Η λειτουργία καταλόγου απέτυχε: %1</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
         <translation>Η λίστα αρχείων αποθηκεύτηκε. Η σάρωση μεταδεδομένων και αθροισμάτων ελέγχου δεν ολοκληρώθηκε και θα συνεχιστεί κατά την ενημέρωση του καταλόγου.</translation>
     </message>
@@ -2068,7 +2087,22 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Η λίστα αρχείων αποθηκεύτηκε. Η σάρωση αθροισμάτων ελέγχου δεν ολοκληρώθηκε και θα συνεχιστεί κατά την ενημέρωση του καταλόγου.</translation>
     </message>
     <message>
-        <location line="+1156"/>
+        <location line="+474"/>
+        <source>Failed to query files for MIME verification</source>
+        <translation>Αποτυχία ερωτήματος αρχείων για επαλήθευση MIME</translation>
+    </message>
+    <message>
+        <location line="+284"/>
+        <source>Failed to query files for metadata extraction</source>
+        <translation>Αποτυχία ερωτήματος αρχείων για εξαγωγή μεταδεδομένων</translation>
+    </message>
+    <message>
+        <location line="+271"/>
+        <source>Failed to prepare temporary table</source>
+        <translation>Αποτυχία προετοιμασίας προσωρινού πίνακα</translation>
+    </message>
+    <message>
+        <location line="+127"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-29"/>
         <source>Saving</source>
         <translation>Αποθήκευση</translation>
@@ -2453,12 +2487,32 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Η λειτουργία ακυρώθηκε</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-896"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
+        <source>Invalid storage device</source>
+        <translation>Μη έγκυρη συσκευή αποθήκευσης</translation>
+    </message>
+    <message>
+        <location line="+35"/>
         <source>Paths Updated</source>
         <translation>Διαδρομές ενημερώθηκαν</translation>
     </message>
     <message>
-        <location line="+839"/>
+        <location line="+21"/>
+        <source>Invalid root device provided</source>
+        <translation>Δόθηκε μη έγκυρη ριζική συσκευή</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Operation already running</source>
+        <translation>Η λειτουργία εκτελείται ήδη</translation>
+    </message>
+    <message>
+        <location line="+670"/>
+        <source>Operation failed: %1</source>
+        <translation>Η λειτουργία απέτυχε: %1</translation>
+    </message>
+    <message>
+        <location line="+143"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Διακοπή μετά την ολοκλήρωση του τρέχοντα καταλόγου...</translation>
     </message>
@@ -6166,6 +6220,8 @@ Split was not performed.</source>
     </message>
     <message>
         <location line="+58"/>
+        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Δεν είναι ανοιχτή καμία πηγαία συλλογή.</translation>
     </message>
@@ -6212,6 +6268,62 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Το Katalog δεν μπόρεσε να λάβει τιμές.
 
 Ελέγξτε ότι ο φάκελος προέλευσης (%1) είναι σωστός ή ότι η συσκευή είναι προσαρτημένη στον φάκελο προέλευσης.</translation>
+    </message>
+    <message>
+        <location filename="../core/catalogmanager.cpp" line="-219"/>
+        <source>Invalid catalog configuration</source>
+        <translation>Μη έγκυρη διαμόρφωση καταλόγου</translation>
+    </message>
+    <message>
+        <location line="+273"/>
+        <location line="+1"/>
+        <source>Catalog operation failed with exception</source>
+        <translation>Η λειτουργία καταλόγου απέτυχε με εξαίρεση</translation>
+    </message>
+    <message>
+        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <source>Path does not exist: %1</source>
+        <translation>Η διαδρομή δεν υπάρχει: %1</translation>
+    </message>
+    <message>
+        <location line="+257"/>
+        <source>Source catalog id %1 not found</source>
+        <translation>Το ID του καταλόγου προέλευσης %1 δεν βρέθηκε</translation>
+    </message>
+    <message>
+        <location line="+64"/>
+        <source>Source device id %1 not found</source>
+        <translation>Το ID της συσκευής προέλευσης %1 δεν βρέθηκε</translation>
+    </message>
+    <message>
+        <location line="+457"/>
+        <source>Failed to begin transaction</source>
+        <translation>Αποτυχία έναρξης συναλλαγής</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Failed to commit transaction</source>
+        <translation>Αποτυχία επικύρωσης συναλλαγής</translation>
+    </message>
+    <message>
+        <location line="+110"/>
+        <source>No CollectionImport link found for target device</source>
+        <translation>Δεν βρέθηκε σύνδεσμος CollectionImport για τη συσκευή προορισμού</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Failed to begin transaction for update</source>
+        <translation>Αποτυχία έναρξης συναλλαγής για ενημέρωση</translation>
+    </message>
+    <message>
+        <location line="+170"/>
+        <source>Failed to commit update transaction</source>
+        <translation>Αποτυχία επικύρωσης συναλλαγής ενημέρωσης</translation>
+    </message>
+    <message>
+        <location line="+456"/>
+        <source>No previously imported devices found from this source</source>
+        <translation>Δεν βρέθηκαν συσκευές που εισήχθησαν προηγουμένως από αυτήν την πηγή</translation>
     </message>
 </context>
 <context>
@@ -6606,7 +6718,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Ακύρωση</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+100"/>
         <source>Name</source>
         <translation>Όνομα</translation>
     </message>
@@ -6635,7 +6747,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Αρχείο</translation>
     </message>
     <message>
-        <location line="-67"/>
+        <location line="-95"/>
         <source>Source</source>
         <translation>Πηγή</translation>
     </message>
@@ -6645,7 +6757,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Κατάλογος προέλευσης</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Target</source>
         <translation>Προορισμός</translation>
     </message>
@@ -6655,7 +6767,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Κατάλογος προορισμού</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+28"/>
         <source>Options</source>
         <translation>Επιλογές</translation>
     </message>
@@ -9442,7 +9554,7 @@ Errors: %3</source>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-69"/>
+        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
         <translation>Όνομα</translation>
     </message>
