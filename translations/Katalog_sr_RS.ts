@@ -364,7 +364,7 @@ Izaberite drugi naziv i pokušajte ponovo.</translation>
     <message>
         <location line="+13"/>
         <source>Could not open file.</source>
-        <translation>Nije moguće otvoriti datoteku.</translation>
+        <translation>Nije moguće otvoriti datoteku.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5375,7 +5375,7 @@ Deljenje nije izvršeno.</translation>
 to the trash?</source>
         <translation>Premestiti
 %1
-u smeće?</translation>
+u smeće?</translation>
     </message>
     <message>
         <location line="+431"/>
@@ -6154,7 +6154,7 @@ u smeće?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="-29"/>
         <source>It seems this catalog was not correctly imported or has an old format.&lt;br/&gt;Edit it and make sure it has the following first 2 lines:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copy/paste these lines at the beginning of the file and modify the values after the &gt;:&lt;br/&gt;- the catalogSourcePath is the folder to catalog the files from.&lt;br/&gt;- the catalogFileCount number does not matter as much, it can be updated.&lt;br/&gt;</source>
-        <translation>Izgleda da ovaj katalog nije pravilno uvezen ili ima stari format.&lt;br/&gt;Uredite ga i uverite se da ima sledeća prva 2 reda:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Kopirajte/nalepite ove redove na početak datoteke i izmenite vrednosti posle &gt;:&lt;br/&gt;- catalogSourcePath je fascikla iz koje se katalogizuju datoteke.&lt;br/&gt;- broj catalogFileCount nije toliko važan, može se ažurirati.&lt;br/&gt;</translation>
+        <translation>Izgleda da ovaj katalog nije pravilno uvezen ili ima stari format.&lt;br/&gt;Uredite ga i uverite se da ima sledeća prva 2 reda:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Kopirajte/nalepite ove redove na početak datoteke i izmenite vrednosti posle &gt;:&lt;br/&gt;- catalogSourcePath je fascikla iz koje se katalogizuju datoteke.&lt;br/&gt;- broj catalogFileCount nije toliko važan, može se ažurirati.&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -6165,13 +6165,13 @@ u smeće?</translation>
     <message>
         <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>Katalog &lt;b&gt;%1&lt;/b&gt; ne može biti ažuriran.&lt;br/&gt;&lt;br/&gt; Izvorna fascikla nije pronađena.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Mogući razlozi:&lt;br/&gt; - uređaj nije povezan i montiran,&lt;br/&gt; - izvorna fascikla je premeštena ili preimenovana.,&lt;br/&gt; - uneta izvorna fascikla je netačna.</translation>
+        <translation>Katalog &lt;b&gt;%1&lt;/b&gt; ne može biti ažuriran.&lt;br/&gt;&lt;br/&gt; Izvorna fascikla nije pronađena.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Mogući razlozi:&lt;br/&gt; - uređaj nije povezan i montiran,&lt;br/&gt; - izvorna fascikla je premeštena ili preimenovana.,&lt;br/&gt; - uneta izvorna fascikla je netačna.</translation>
     </message>
     <message>
         <location line="+14"/>
         <location line="+87"/>
         <source>Could not open file.</source>
-        <translation>Nije moguće otvoriti datoteku.</translation>
+        <translation>Nije moguće otvoriti datoteku.</translation>
     </message>
     <message>
         <location line="-12"/>
@@ -6181,7 +6181,7 @@ u smeće?</translation>
     <message>
         <location line="+35"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>Izaberite katalog sa važećom putanjom.</translation>
+        <translation>Izaberite katalog sa važećom putanjom.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>

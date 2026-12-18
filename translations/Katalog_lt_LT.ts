@@ -1165,7 +1165,7 @@ Pasirinkite kitą pavadinimą.</translation>
         <location line="+17"/>
         <location line="+927"/>
         <source>Selection</source>
-        <translation>Pасirinkimas</translation>
+        <translation>Pasirinkimas</translation>
     </message>
     <message>
         <location line="-917"/>
@@ -5265,7 +5265,7 @@ to the trash?</source>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
         <source>Selection</source>
-        <translation>Pасirinkimas</translation>
+        <translation>Pasirinkimas</translation>
     </message>
     <message>
         <location line="-249"/>

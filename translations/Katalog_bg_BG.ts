@@ -329,7 +329,7 @@ Choose a different name and try again.</source>
     <message>
         <location line="+7"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>Каталогът вече е присвоен на това виртуalno устройство.</translation>
+        <translation>Каталогът вече е присвоен на това виртуално устройство.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -4605,7 +4605,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-3297"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>Каталогът вече е присвоен на това виртуalno устройство.</translation>
+        <translation>Каталогът вече е присвоен на това виртуално устройство.</translation>
     </message>
     <message>
         <location line="+37"/>

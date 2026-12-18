@@ -579,7 +579,7 @@ Vali teine nimi.</translation>
         <location line="-49"/>
         <location line="+51"/>
         <source>Select a source catalog first.</source>
-        <translation>Valige esmalt lähtekataloог.</translation>
+        <translation>Valige esmalt lähtekataloog.</translation>
     </message>
     <message>
         <location line="-49"/>
@@ -5867,7 +5867,7 @@ Jagamist ei tehtud.</translation>
     <message>
         <location line="+168"/>
         <source>Select a source catalog first.</source>
-        <translation>Valige esmalt lähtekataloог.</translation>
+        <translation>Valige esmalt lähtekataloog.</translation>
     </message>
     <message>
         <location line="+4"/>

@@ -89,6 +89,47 @@ When AI-filling a translation (no exact K2 bridge available), these terms are
 Before AI-filling any string containing a glossary term, check the existing K2
 `.ts` translation for that term and reuse it verbatim so K3 stays consistent.
 
+**Every other key term** (Catalog, Storage, Collection, Source, Folder, Path,
+Checksum, Snapshot, Import…), in **every** language: take the wording from that
+language's existing finished translations in the same `.ts` (grep first). Never
+invent a synonym, and never adopt a bug reporter's proposed wording by default;
+check it against the file's existing wording first.
+
+## Which language a file is (never infer it from the code)
+
+The target language is the **display name** in `core/language.cpp`
+(`supportedLanguages`), not the two-letter code. A code can be wrong: Slovenian
+was once filed as `si_SI` (`si` = Sinhala), and an AI fill wrote Sinhala into it.
+If the code, the `.ts` `language=` attribute and the display name disagree, stop
+and report it.
+
+## Mandatory character checks (after every fill or edit, every language touched)
+
+These errors were all produced by earlier AI fills and are invisible on review:
+Cyrillic look-alike letters inside Lithuanian/Estonian words, accents stored as
+a separate combining mark in Serbian, Sinhala in the Slovenian file, and French
+or Czech text left in German/Czech/Greek files. Run a script over **every
+translation you wrote or changed** and fix anything it flags before reporting:
+
+1. **Script per language** — every letter must belong to the language's script:
+   Latin for all Latin-script languages (sr_RS is Latin only, sl_SI is Latin);
+   Cyrillic for bg_BG and uk_UA; Greek for el_GR; Devanagari for hi_IN;
+   CJK/kana for ja_JP and zh_CN. Only kept-literal tokens (MIME, SHA-256,
+   CollectionImport, ID, product names) may be in another script. A single
+   foreign letter inside a word (e.g. Cyrillic `а`, `с`, `о`, `г` in a Latin
+   word) is an error.
+2. **Unicode NFC** — `unicodedata.normalize("NFC", t) == t` for every translation;
+   no combining marks (U+0300–U+036F) left separate.
+3. **Right language** — the text is in the target language, not English, not
+   another Katalog language (watch especially for French/Czech/German left in a
+   different file). Compare against the same source in the other `.ts` files:
+   an identical translation in two different languages is suspect.
+4. **Placeholders and markup** — same `%1`/`%n` count, same HTML tags, `\n`,
+   `<br/>`, `&` accelerators as the source.
+5. **XML parses**, and lrelease reports 0 unfinished for the filled entries.
+
+Report the result of each check (per language) in the final report.
+
 ## Why matching matters (the context model)
 
 - **K2** files every `tr()` under one context: `MainWindow`.
