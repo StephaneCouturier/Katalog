@@ -57,7 +57,7 @@ const QList<Language::LanguageData> Language::supportedLanguages = {
     {"pl_PL", "Polish", ":/images/flags/pl.png"},
     {"pt_PT", "Portuguese", ":/images/flags/pt.png"},
     {"ro_RO", "Romanian", ":/images/flags/ro.png"},
-    {"si_SI", "Slovenian", ":/images/flags/si.png"},
+    {"sl_SI", "Slovenian", ":/images/flags/si.png"},
     {"sk_SK", "Slovak", ":/images/flags/sk.png"},
     {"sr_RS", "Serbian", ":/images/flags/rs.png"},
     {"sv_SE", "Swedish", ":/images/flags/se.png"},

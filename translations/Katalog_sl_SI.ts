@@ -401,7 +401,7 @@ Izberite drugo ime.</translation>
     <message>
         <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>උපමාර්ග ඇතුළත් කරන්න: %1 → %2</translation>
+        <translation>Vključi podimenike: %1 → %2</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -1740,12 +1740,12 @@ Ali ga vseeno želite shraniti (katalog bi bil prazen)?</translation>
     <message>
         <location filename="../qt_quick/main.cpp" line="+166"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
-        <translation>ඔබගේ ගොනු සෙවීමට, විශ්ලේෂණය කිරීමට සහ උපස්ථ කිරීමට ඔබගේ උපාංග නාමාවලිගත කරන්න.</translation>
+        <translation>Katalogizirajte svoje naprave za iskanje, analizo in varnostno kopiranje datotek.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Founder &amp; Main Developer</source>
-        <translation>නිර්මාතෘ සහ ප්‍රධාන සංවර්ධක</translation>
+        <translation>Ustanovitelj in glavni razvijalec</translation>
     </message>
 </context>
 <context>
@@ -6523,17 +6523,17 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     <message>
         <location line="+22"/>
         <source>link(s)</source>
-        <translation>සබැඳි</translation>
+        <translation>povezava(e)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>source</source>
-        <translation>මූලාශ්‍රය</translation>
+        <translation>vir</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>covered</source>
-        <translation>ආවරණය</translation>
+        <translation>pokrito</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -6993,17 +6993,17 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     <message>
         <location line="+116"/>
         <source>Catalog definition</source>
-        <translation>නාමාවලි අර්ථ දැක්වීම</translation>
+        <translation>Definicija kataloga</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Source path</source>
-        <translation>මූලාශ්‍ර මාර්ගය</translation>
+        <translation>Izvorna pot</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Path to index</source>
-        <translation>සුචිගත කළ යුතු මාර්ගය</translation>
+        <translation>Pot za indeksiranje</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7020,27 +7020,27 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     <message>
         <location line="+9"/>
         <source>Catalog name</source>
-        <translation>නාමාවලියේ නම</translation>
+        <translation>Ime kataloga</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>New catalog name</source>
-        <translation>නව නාමාවලියේ නම</translation>
+        <translation>Ime novega kataloga</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Generate name from path</source>
-        <translation>මාර්ගයෙන් නම සාදන්න</translation>
+        <translation>Generiraj ime iz poti</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Content options</source>
-        <translation>අන්තර්ගත විකල්ප</translation>
+        <translation>Možnosti vsebine</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>File type</source>
-        <translation>ගොනු වර්ගය</translation>
+        <translation>Vrsta datoteke</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -7068,17 +7068,17 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     <message>
         <location line="-39"/>
         <source>Include subdirectories</source>
-        <translation>උපමාර්ග ඇතුළත් කරන්න</translation>
+        <translation>Vključi podimenike</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include hidden files</source>
-        <translation>සැඟවුණු ගොනු ඇතුළත් කරන්න</translation>
+        <translation>Vključi skrite datoteke</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Include metadata</source>
-        <translation>පාර-දත්ත ඇතුළත් කරන්න</translation>
+        <translation>Vključi metapodatke</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -7098,7 +7098,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     <message>
         <location line="+5"/>
         <source>Include checksum</source>
-        <translation>පිරික්සුම් එකතුව ඇතුළත් කරන්න</translation>
+        <translation>Vključi nadzorno vsoto</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -7117,11 +7117,11 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     </message>
     <message>
         <source>Folder to exclude</source>
-        <translation type="vanished">බැහැර කළ යුතු ෆෝල්ඩරය</translation>
+        <translation type="vanished">Mapa za izključitev</translation>
     </message>
     <message>
         <source>Path to exclude</source>
-        <translation type="vanished">බැහැර කළ යුතු මාර්ගය</translation>
+        <translation type="vanished">Pot za izključitev</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -7153,12 +7153,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     <message>
         <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>ගෝලීය බැහැර කිරීමේ නාමාවලිය</translation>
+        <translation>Globalni imenik za izključitev</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Path to exclude globally</source>
-        <translation>ගෝලීයව බැහැර කළ යුතු මාර්ගය</translation>
+        <translation>Pot za globalno izključitev</translation>
     </message>
 </context>
 <context>
@@ -7217,7 +7217,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     <message>
         <location line="+4"/>
         <source>Source path</source>
-        <translation>මූලාශ්‍ර මාර්ගය</translation>
+        <translation>Izvorna pot</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -7228,12 +7228,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     <message>
         <location line="-120"/>
         <source>Content options</source>
-        <translation>අන්තර්ගත විකල්ප</translation>
+        <translation>Možnosti vsebine</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>File type</source>
-        <translation>ගොනු වර්ගය</translation>
+        <translation>Vrsta datoteke</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -7277,17 +7277,17 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     <message>
         <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>උපමාර්ග ඇතුළත් කරන්න</translation>
+        <translation>Vključi podimenike</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Include hidden files</source>
-        <translation>සැඟවුණු ගොනු ඇතුළත් කරන්න</translation>
+        <translation>Vključi skrite datoteke</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Include metadata</source>
-        <translation>පාර-දත්ත ඇතුළත් කරන්න</translation>
+        <translation>Vključi metapodatke</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -7307,7 +7307,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     <message>
         <location line="+5"/>
         <source>Include checksum</source>
-        <translation>පිරික්සුම් එකතුව ඇතුළත් කරන්න</translation>
+        <translation>Vključi nadzorno vsoto</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -7330,11 +7330,11 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     </message>
     <message>
         <source>Folder to exclude</source>
-        <translation type="vanished">බැහැර කළ යුතු ෆෝල්ඩරය</translation>
+        <translation type="vanished">Mapa za izključitev</translation>
     </message>
     <message>
         <source>Path to exclude</source>
-        <translation type="vanished">බැහැර කළ යුතු මාර්ගය</translation>
+        <translation type="vanished">Pot za izključitev</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -9041,7 +9041,7 @@ Napake: %3</translation>
     <message>
         <location line="+1"/>
         <source>Tab Separated Values</source>
-        <translation>ටැබ් මගින් වෙන් කළ අගයන්</translation>
+        <translation>Z tabulatorji ločene vrednosti</translation>
     </message>
     <message>
         <location line="+8"/>

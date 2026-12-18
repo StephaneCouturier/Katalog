@@ -131,6 +131,12 @@ int main(int argc, char *argv[])
             settings.setValue("Settings/Language", userLanguage);
         }
 
+        //Migrate the legacy Slovenian code "si_SI" ("si" is Sinhala) to the standard locale "sl_SI".
+        if (userLanguage == "si_SI") {
+            userLanguage = "sl_SI";
+            settings.setValue("Settings/Language", userLanguage);
+        }
+
         if (userLanguage.isEmpty()) {
             //First run: detect the system language, default to English US.
             userLanguage = Language::getSystemLanguage();

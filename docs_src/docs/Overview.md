@@ -101,7 +101,7 @@ Katalog is available in:
 | bg_BG  | Bulgarian  | hi_IN  | Hindi      | pl_PL  | Polish     |
 | cs_CZ  | Czech      | hr_HR  | Croatian   | pt_PT  | Portuguese |
 | da_DK  | Danish     | hu_HU  | Hungarian  | ro_RO  | Romanian   |
-| de_DE  | German     | id_ID  | Indonesian | si_SI  | Slovenian  |
+| de_DE  | German     | id_ID  | Indonesian | sl_SI  | Slovenian  |
 | en_US  | English    | it_IT  | Italian    | sk_SK  | Slovak     |
 | es_ES  | Spanish    | ja_JP  | Japanese   | sr_RS  | Serbian    |
 | et_EE  | Estonian   | lt_LT  | Lithuanian | sv_SE  | Swedish    |

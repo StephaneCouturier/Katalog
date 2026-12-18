@@ -101,7 +101,7 @@ Katalog je k dispozici v těchto jazycích:
 | bg_BG | Bulharština | hi_IN | Hindština | pl_PL | Polština |
 | cs_CZ | Čeština | hr_HR | Chorvatština | pt_PT | Portugalština |
 | da_DK | Dánština | hu_HU | Maďarština | ro_RO | Rumunština |
-| de_DE | Němčina | id_ID | Indonéština | si_SI | Slovinština |
+| de_DE | Němčina | id_ID | Indonéština | sl_SI | Slovinština |
 | en_US | Angličtina | it_IT | Italština | sk_SK | Slovenština |
 | es_ES | Španělština | ja_JP | Japonština | sr_RS | Srbština |
 | et_EE | Estonština | lt_LT | Litevština | sv_SE | Švédština |

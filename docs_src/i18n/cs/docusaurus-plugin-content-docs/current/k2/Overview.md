@@ -139,7 +139,7 @@ Katalog je k dispozici v těchto jazycích:
 | pl_PL    | Polština       |
 | pt_PT    | Portugalština  |
 | ro_RO    | Rumunština     |
-| si_SI    | Slovinština    |
+| sl_SI    | Slovinština    |
 | sk_SK    | Slovenština    |
 | sr_RS    | Srbština       |
 | sv_SE    | Švédština      |

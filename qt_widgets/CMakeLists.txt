@@ -143,7 +143,7 @@ set(TS_FILES
     ${CMAKE_SOURCE_DIR}/translations/Katalog_sv_SE.ts
     ${CMAKE_SOURCE_DIR}/translations/Katalog_zh_CN.ts
     ${CMAKE_SOURCE_DIR}/translations/Katalog_sk_SK.ts
-    ${CMAKE_SOURCE_DIR}/translations/Katalog_si_SI.ts
+    ${CMAKE_SOURCE_DIR}/translations/Katalog_sl_SI.ts
     ${CMAKE_SOURCE_DIR}/translations/Katalog_sr_RS.ts
     ${CMAKE_SOURCE_DIR}/translations/Katalog_uk_UA.ts
     ${CMAKE_SOURCE_DIR}/translations/Katalog_hr_HR.ts

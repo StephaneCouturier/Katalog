@@ -139,7 +139,7 @@ Katalog est disponible en :
 | pl_PL    | Polonais     |
 | pt_PT    | Portugais    |
 | ro_RO    | Roumain      |
-| si_SI    | Slovène      |
+| sl_SI    | Slovène      |
 | sk_SK    | Slovaque     |
 | sr_RS    | Serbe        |
 | sv_SE    | Suédois      |

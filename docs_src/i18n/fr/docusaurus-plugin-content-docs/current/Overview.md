@@ -101,7 +101,7 @@ Katalog est disponible en :
 | bg_BG  | Bulgare    | hi_IN  | Hindi      | pl_PL  | Polonais   |
 | cs_CZ  | Tchèque    | hr_HR  | Croate     | pt_PT  | Portugais  |
 | da_DK  | Danois     | hu_HU  | Hongrois   | ro_RO  | Roumain    |
-| de_DE  | Allemand   | id_ID  | Indonésien | si_SI  | Slovène    |
+| de_DE  | Allemand   | id_ID  | Indonésien | sl_SI  | Slovène    |
 | en_US  | Anglais    | it_IT  | Italien    | sk_SK  | Slovaque   |
 | es_ES  | Espagnol   | ja_JP  | Japonais   | sr_RS  | Serbe      |
 | et_EE  | Estonien   | lt_LT  | Lituanien  | sv_SE  | Suédois    |

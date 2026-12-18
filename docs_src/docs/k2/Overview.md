@@ -141,7 +141,7 @@ Katalog is available in:
 | pl_PL    | Polish      |
 | pt_PT    | Portuguese  |
 | ro_RO    | Romanian    |
-| si_SI    | Slovenian   |
+| sl_SI    | Slovenian   |
 | sk_SK    | Slovak      |
 | sr_RS    | Serbian     |
 | sv_SE    | Swedish     |

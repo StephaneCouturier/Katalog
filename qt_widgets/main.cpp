@@ -70,6 +70,13 @@ int main(int argc, char *argv[])
             settings.setValue("Settings/Language", userLanguage);
         }
 
+        //Migrate the legacy Slovenian code "si_SI" ("si" is Sinhala) to the
+        //standard locale name "sl_SI", so existing Slovenian users keep their language.
+        if ( userLanguage == "si_SI" ){
+            userLanguage = "sl_SI";
+            settings.setValue("Settings/Language", userLanguage);
+        }
+
         //Define a language for the first run (no value in the settings file)
         if ( userLanguage == "" ){
 
