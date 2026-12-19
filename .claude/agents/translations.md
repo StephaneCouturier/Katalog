@@ -172,7 +172,7 @@ when the CMake build is unavailable.
 ### C. Complete — AI-fill the remaining untranslated strings
 After B, only genuine new/reworded strings stay `unfinished`.
 1. `python3 translations/scripts/fill_k3_translations.py --extract` → writes
-   `translations/scripts/k3_unfinished.json` = `{ lang: { source: "" } }` (en_US skipped).
+   `build/translations/k3_unfinished.json` = `{ lang: { source: "" } }` (en_US skipped).
 2. **Translate each value from the English (`en_US`) source only** — never relay
    through another language. Preserve `%1`/`%2` placeholders, HTML/rich-text tags,
    and `&` accelerators exactly. Machine quality is acceptable for alpha but
