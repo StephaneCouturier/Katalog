@@ -3,7 +3,7 @@ Device,Gerät,gerä,,
 Virtual device,Virtuelles Gerät,virtuel|gerä,,
 Catalog,Katalog,katal,,
 Collection,Sammlung,sammlu,,
-Storage,Speichergeräte,speicherger,,To review: no consistent wording found. To review with the #833 reporter (Speicher/Datenträger; Tag and Label both 'Etikett'; Snapshot).
+Storage,Speicher,speicher,Datenträger,"Decided 2026-12-19: KDE word (Dolphin 'Lokaler Speicher', Kup 'Externer Speicher'); 'Speichergerät' for 'storage device'. #833 proposal 'Datenträger' (Windows word) declined."
 Tag,Stichwort,stichw,,Decided 2026-12-19: KDE word (#834); was Etikett.
 Label,Bezeichnung,bezeichn,,Decided 2026-12-19: KDE word (#834); was Etikett.
 Selection,Auswahl,auswa,,
@@ -11,7 +11,7 @@ Search,Suche,such,,
 Explore,Entdecken,entdec,,To review: 'explo…' is also used (25% of texts).
 Statistics,Statistiken,statisti,,
 Backup,Sicherung,sicher,,Decided 2026-12-19: KDE word (#834); was Datensicherung.
-Snapshot,Schnappschuss,schnappsch,,To review with the #833 reporter (Speicher/Datenträger; Tag and Label both 'Etikett'; Snapshot).
+Snapshot,Momentaufnahme,momentaufnahm,Schnappschuss,"Decided 2026-12-19: KDE word (digiKam); was Schnappschuss. #833 proposal 'Statistikstand speichern' declined (describes the action, not the thing)."
 Checksum,Prüfsumme,prüfsu,,
 Duplicates,Duplikate,duplik,,
 Settings,Einstellungen,einstellun,,

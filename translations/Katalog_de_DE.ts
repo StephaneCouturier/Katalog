@@ -201,12 +201,12 @@
     <message>
         <location line="+3"/>
         <source>Tag</source>
-        <translation>Etikett</translation>
+        <translation>Stichwort</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tag: %1</source>
-        <translation>Etikett: %1</translation>
+        <translation>Stichwort: %1</translation>
     </message>
     <message>
         <location line="+262"/>
@@ -308,7 +308,7 @@ Wählen Sie einen anderen Namen und versuchen Sie es erneut.</translation>
     <message>
         <location line="+28"/>
         <source>Storage</source>
-        <translation>Speichergeräte</translation>
+        <translation>Speicher</translation>
     </message>
     <message>
         <location line="+37"/>
@@ -711,7 +711,7 @@ Wählen Sie einen anderen Namen.</translation>
     <message>
         <location line="+13"/>
         <source>Failed to generate Backup profile</source>
-        <translation>Backup-Profil konnte nicht erzeugt werden</translation>
+        <translation>Sicherungsprofil konnte nicht erzeugt werden</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -846,17 +846,17 @@ Wählen Sie einen anderen Namen.</translation>
     <message>
         <location line="+1"/>
         <source>Media Basic</source>
-        <translation>Medien einfach</translation>
+        <translation>Medien – Basisinformationen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Media Extended</source>
-        <translation>Medien erweitert</translation>
+        <translation>Medien – erweiterte Metadaten</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Full Extended</source>
-        <translation>Vollständig erweitert</translation>
+        <translation>Alle unterstützten Metadaten</translation>
     </message>
     <message>
         <location line="+124"/>
@@ -931,7 +931,7 @@ Wählen Sie einen anderen Namen.</translation>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>Etikett</translation>
+        <translation>Bezeichnung</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1374,7 +1374,7 @@ Wählen Sie einen anderen Namen.</translation>
         <location line="+1"/>
         <location line="+188"/>
         <source>Storage</source>
-        <translation>Speichergeräte</translation>
+        <translation>Speicher</translation>
     </message>
     <message>
         <location line="-187"/>
@@ -1643,7 +1643,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+15"/>
         <source>Snapshot</source>
-        <translation>Schnappschuss</translation>
+        <translation>Momentaufnahme</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -1968,7 +1968,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Checksum Date</source>
-        <translation>Prüfsummen-Datum</translation>
+        <translation>Datum der Prüfsummenberechnung</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
@@ -2389,7 +2389,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-77"/>
         <location line="+12"/>
         <source>Media Basic</source>
-        <translation>Medien einfach</translation>
+        <translation>Medien – Basisinformationen</translation>
     </message>
     <message>
         <source>Extended Custom</source>
@@ -2403,13 +2403,13 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location line="-11"/>
         <location line="+12"/>
         <source>Media Extended</source>
-        <translation>Medien erweitert</translation>
+        <translation>Medien – erweiterte Metadaten</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>Full Extended</source>
-        <translation>Vollständig erweitert</translation>
+        <translation>Alle unterstützten Metadaten</translation>
     </message>
     <message>
         <location filename="../core/device.cpp" line="+727"/>
@@ -2512,7 +2512,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+0"/>
         <location line="+2"/>
         <source>Storage</source>
-        <translation>Speichergeräte</translation>
+        <translation>Speicher</translation>
     </message>
     <message>
         <location line="-6871"/>
@@ -2537,7 +2537,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location line="+5"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>snapshots only</source>
-        <translation>Nur Schnappschüsse</translation>
+        <translation>Nur Momentaufnahmen</translation>
     </message>
     <message>
         <location line="+1254"/>
@@ -2665,7 +2665,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="-659"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>Die Erfassungsdaten werden lokal auf dem Computer in .idx- oder .csv-Dateien gespeichert.</translation>
+        <translation>Die Daten der Sammlung werden lokal auf dem Computer in .idx- oder .csv-Dateien gespeichert.</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -2869,7 +2869,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>Die Erfassungsdaten werden in einer Datenbank gespeichert, die auf einem lokalen oder Remote-Server gehostet wird.</translation>
+        <translation>Die Daten der Sammlung werden in einer Datenbank gespeichert, die auf einem lokalen oder Remote-Server gehostet wird.</translation>
     </message>
     <message>
         <location line="+163"/>
@@ -2931,7 +2931,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+184"/>
         <source>Collection folder</source>
-        <translation>Sammelordner</translation>
+        <translation>Sammlungsordner</translation>
     </message>
     <message>
         <location line="-144"/>
@@ -3330,7 +3330,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+71"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Wählen Sie die Verwendung von Tags zum Filtern der Ergebnisse</translation>
+        <translation>Stichwörter zum Filtern der Ergebnisse verwenden</translation>
     </message>
     <message>
         <location line="+283"/>
@@ -3562,7 +3562,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+13"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>Die Erfassungsdaten werden in einer SQLite-DB-Datei gespeichert.</translation>
+        <translation>Die Daten der Sammlung werden in einer SQLite-DB-Datei gespeichert.</translation>
     </message>
     <message>
         <location line="+60"/>
@@ -3623,7 +3623,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+450"/>
         <source>Snapshot</source>
-        <translation>Schnappschuss</translation>
+        <translation>Momentaufnahme</translation>
     </message>
     <message>
         <location line="+1328"/>
@@ -3701,7 +3701,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location line="+1576"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+21"/>
         <source>Tag</source>
-        <translation>Etikett</translation>
+        <translation>Stichwort</translation>
     </message>
     <message>
         <location line="+147"/>
@@ -3725,7 +3725,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="-1192"/>
         <source>Storage fields</source>
-        <translation>Lagerfelder</translation>
+        <translation>Speicherfelder</translation>
     </message>
     <message>
         <location line="+292"/>
@@ -3751,7 +3751,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+550"/>
         <source>Explore a catalog</source>
-        <translation>Katalog durchsuchen</translation>
+        <translation>Katalog entdecken</translation>
     </message>
     <message>
         <location line="+1152"/>
@@ -4115,7 +4115,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="-649"/>
         <source>Load last catalog to Explore</source>
-        <translation>Laden Sie den letzten Katalog in Explore</translation>
+        <translation>Letzten Katalog in Entdecken laden</translation>
     </message>
     <message>
         <location line="+279"/>
@@ -4346,22 +4346,22 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Tag zu diesem Ordner hinzufügen</translation>
+        <translation>Stichwort diesem Ordner hinzufügen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Markiere den Ordner</translation>
+        <translation>Ordner mit Stichwort versehen</translation>
     </message>
     <message>
         <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Aktuelle Ordner und Tags</translation>
+        <translation>Aktuelle Ordner und Stichwörter</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Wählen Sie ein Tag aus</translation>
+        <translation>Stichwort auswählen</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -4373,13 +4373,13 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Vorhandene Tags</translation>
+        <translation>Vorhandene Stichwörter</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Laden Sie die Datei neu, in der die Tags gespeichert sind</translation>
+        <translation>Datei mit den Stichwörtern neu laden</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="-351"/>
@@ -4477,7 +4477,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Explore folder</source>
-        <translation>Ordner durchsuchen</translation>
+        <translation>Ordner entdecken</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-62"/>
@@ -4681,7 +4681,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-75"/>
         <location line="+600"/>
         <source>MOVE</source>
-        <translation>UMZUG</translation>
+        <translation>VERSCHIEBEN</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-41"/>
@@ -4886,17 +4886,17 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>Doppelter Name</translation>
+        <translation>Duplikate: Name</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>Dupliziert die Größe</translation>
+        <translation>Duplikate: Größe</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>Duplikate des Änderungsdatums</translation>
+        <translation>Duplikate: Änderungsdatum</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4921,7 +4921,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+1"/>
         <source>Differences Catalogs</source>
-        <translation>Differenzkataloge</translation>
+        <translation>Zu vergleichende Kataloge</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4936,7 +4936,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Tag ausgewählt</translation>
+        <translation>Stichwort ausgewählt</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -5837,7 +5837,7 @@ Aufteilung wurde nicht durchgeführt.</translation>
         <location filename="../qt_widgets/mainwindow.ui" line="-3065"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1989"/>
         <source>Label</source>
-        <translation>Etikett</translation>
+        <translation>Bezeichnung</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6014,7 +6014,7 @@ Aufteilung wurde nicht durchgeführt.</translation>
     <message>
         <location line="-704"/>
         <source>Tag this folder</source>
-        <translation>Markieren Sie diesen Ordner</translation>
+        <translation>Diesen Ordner mit Stichwort versehen</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-2618"/>
@@ -6172,12 +6172,12 @@ Aufteilung wurde nicht durchgeführt.</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>Speicher: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Der Quellordner enthält keine Datei:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt; br/&gt;Dies könnte bedeuten, dass das Gerät nicht in diesem Ordner gemountet ist&lt;br/&gt;oder der Ordner einfach leer ist.&lt;br/&gt;&lt;br/&gt;Erzwingen Sie trotzdem den Versuch, Werte abzurufen?</translation>
+        <translation>Speicher: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Der Quellordner enthält keine Datei:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Dies könnte bedeuten, dass das Gerät nicht in diesem Ordner gemountet ist&lt;br/&gt;oder der Ordner einfach leer ist.&lt;br/&gt;&lt;br/&gt;Erzwingen Sie trotzdem den Versuch, Werte abzurufen?</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Entfernen Sie dieses Tag</translation>
+        <translation>Dieses Stichwort entfernen</translation>
     </message>
     <message>
         <source>Catalog with results</source>
@@ -6542,12 +6542,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+14"/>
         <source>No backup links</source>
-        <translation>Keine Backup-Verknüpfungen</translation>
+        <translation>Keine Sicherungsverknüpfungen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create a link to define a source and target for backup or archive operations.</source>
-        <translation>Erstellen Sie eine Verknüpfung, um eine Quelle und ein Ziel für Backup- oder Archivierungsvorgänge festzulegen.</translation>
+        <translation>Erstellen Sie eine Verknüpfung, um eine Quelle und ein Ziel für Sicherungs- oder Archivierungsvorgänge festzulegen.</translation>
     </message>
     <message>
         <location line="+144"/>
@@ -6826,7 +6826,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location filename="../qt_quick/PageBackupPreviewForm.qml" line="+10"/>
         <source>Backup Preview</source>
-        <translation>Backup-Vorschau</translation>
+        <translation>Sicherungsvorschau</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -7014,7 +7014,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="-229"/>
         <source>Storage</source>
-        <translation>Speichergeräte</translation>
+        <translation>Speicher</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -7082,17 +7082,17 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+9"/>
         <source>Media Basic</source>
-        <translation>Medien einfach</translation>
+        <translation>Medien – Basisinformationen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Media Extended</source>
-        <translation>Medien erweitert</translation>
+        <translation>Medien – erweiterte Metadaten</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Full Extended</source>
-        <translation>Vollständig erweitert</translation>
+        <translation>Alle unterstützten Metadaten</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -7291,17 +7291,17 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+10"/>
         <source>Media Basic</source>
-        <translation>Medien einfach</translation>
+        <translation>Medien – Basisinformationen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Media Extended</source>
-        <translation>Medien erweitert</translation>
+        <translation>Medien – erweiterte Metadaten</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Full Extended</source>
-        <translation>Vollständig erweitert</translation>
+        <translation>Alle unterstützten Metadaten</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -7358,7 +7358,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>Etikett</translation>
+        <translation>Bezeichnung</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7621,7 +7621,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+13"/>
         <source>Storage</source>
-        <translation>Speichergeräte</translation>
+        <translation>Speicher</translation>
     </message>
     <message>
         <location line="+120"/>
@@ -8027,7 +8027,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location filename="../qt_quick/PageExploreFolders.qml" line="+25"/>
         <source>Tag this folder</source>
-        <translation>Markieren Sie diesen Ordner</translation>
+        <translation>Diesen Ordner mit Stichwort versehen</translation>
     </message>
     <message>
         <location line="+326"/>
@@ -8356,7 +8356,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+12"/>
         <source>Tag</source>
-        <translation>Etikett</translation>
+        <translation>Stichwort</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -8576,7 +8576,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     <message>
         <location line="+16"/>
         <source>Explore folder</source>
-        <translation>Ordner durchsuchen</translation>
+        <translation>Ordner entdecken</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -9101,7 +9101,7 @@ Fehler: %3</translation>
         <location line="+1"/>
         <location line="+1"/>
         <source>Storage</source>
-        <translation>Speichergeräte</translation>
+        <translation>Speicher</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -9402,7 +9402,7 @@ Fehler: %3</translation>
     <message>
         <location line="+1"/>
         <source>snapshots only</source>
-        <translation>Nur Schnappschüsse</translation>
+        <translation>Nur Momentaufnahmen</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -9463,7 +9463,7 @@ Fehler: %3</translation>
         <location line="+25"/>
         <location line="+10"/>
         <source>Storage</source>
-        <translation>Speichergeräte</translation>
+        <translation>Speicher</translation>
     </message>
     <message>
         <location line="-10"/>
@@ -9481,7 +9481,7 @@ Fehler: %3</translation>
     <message>
         <location filename="../qt_quick/PageTagsForm.qml" line="+64"/>
         <source>Add a tag</source>
-        <translation>Etikett hinzufügen</translation>
+        <translation>Stichwort hinzufügen</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -9503,27 +9503,27 @@ Fehler: %3</translation>
         <location line="+8"/>
         <location line="+78"/>
         <source>Tag</source>
-        <translation>Etikett</translation>
+        <translation>Stichwort</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Tag the folder</source>
-        <translation>Markiere den Ordner</translation>
+        <translation>Ordner mit Stichwort versehen</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a folder to tag.</source>
-        <translation>Wählen oder geben Sie einen Ordner zum Markieren ein.</translation>
+        <translation>Ordner für das Stichwort auswählen oder eingeben.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a tag name.</source>
-        <translation>Wählen oder geben Sie einen Tag-Namen ein.</translation>
+        <translation>Stichwort auswählen oder eingeben.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Folder already tagged with %1.</source>
-        <translation>Ordner bereits mit Etikett %1 versehen.</translation>
+        <translation>Ordner bereits mit Stichwort %1 versehen.</translation>
     </message>
     <message>
         <source>Please enter a tag name.</source>
@@ -9532,7 +9532,7 @@ Fehler: %3</translation>
     <message>
         <location line="+26"/>
         <source>Current folders and tags</source>
-        <translation>Aktuelle Ordner und Tags</translation>
+        <translation>Aktuelle Ordner und Stichwörter</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -9542,12 +9542,12 @@ Fehler: %3</translation>
     <message>
         <location line="+41"/>
         <source>Remove this tag</source>
-        <translation>Entfernen Sie dieses Tag</translation>
+        <translation>Dieses Stichwort entfernen</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No tags</source>
-        <translation>Keine Etiketten</translation>
+        <translation>Keine Stichwörter</translation>
     </message>
 </context>
 <context>
@@ -9616,7 +9616,7 @@ Fehler: %3</translation>
     <message>
         <location line="+1"/>
         <source>Tag</source>
-        <translation>Etikett</translation>
+        <translation>Stichwort</translation>
     </message>
 </context>
 </TS>
