@@ -6,7 +6,7 @@ version: "3.0"
 
 ## Shrnutí
 
-Tato stránka popisuje stránku **Výběr**: seznam všech zařízení kolekce zobrazený jako strom karet. Je to první stránka okna a ostatní obrazovky se otevírají vedle ní (viz [Rozhraní](Interface#pages)).
+Tato stránka popisuje stránku **Výběr**: seznam všech zařízení sbírky zobrazený jako strom karet. Je to první stránka okna a ostatní obrazovky se otevírají vedle ní (viz [Rozhraní](Interface#pages)).
 
 Výběr zařízení určuje **rozsah** ostatních obrazovek:
 * [Vyhledávání](Search): vyhledávání probíhá v souborech vybraného zařízení,
@@ -16,7 +16,7 @@ Výběr zařízení určuje **rozsah** ostatních obrazovek:
 * [Statistika](Statistics): grafy zobrazují vybrané zařízení.
 
 ## Vybrané zařízení {#selected-device}
-Horní část stránky vždy ukazuje **vybrané zařízení** s jeho ikonou a názvem. Když není vybráno žádné zařízení, zobrazuje *Všechno*: celou kolekci.
+Horní část stránky vždy ukazuje **vybrané zařízení** s jeho ikonou a názvem. Když není vybráno žádné zařízení, zobrazuje *Všechno*: celou sbírku.
 
 Kliknutím na něj se seznam posune na vybranou kartu, což se hodí v dlouhém seznamu. Výběr se tím nemění.
 
@@ -25,7 +25,7 @@ Kliknutím na něj se seznam posune na vybranou kartu, což se hodí v dlouhém 
 ![Stránka Výběr: vybrané zařízení nahoře, pole filtru, strom karet s vybranou fyzickou skupinou a zobrazenými informacemi o zařízeních](/img/selection_01_overview.png)
 </div>
 
-Každé zařízení kolekce je zobrazeno jako karta, odsazená pod svým nadřazeným zařízením.
+Každé zařízení sbírky je zobrazeno jako karta, odsazená pod svým nadřazeným zařízením.
 * **Kliknutím** na kartu zařízení vyberete. Vybraná karta je zvýrazněna.
 * **Kliknutím pravým tlačítkem** na kartu (nebo dlouhým stiskem na dotykové obrazovce) otevřete její [místní nabídku](#context-menu).
 * Šipka vpravo na kartě skryje nebo zobrazí její podřízená zařízení.

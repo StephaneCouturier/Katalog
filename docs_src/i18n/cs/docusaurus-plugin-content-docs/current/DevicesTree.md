@@ -50,7 +50,7 @@ Kliknutím pravým tlačítkem na libovolné zařízení ve stromu se otevře ko
 | *Ověřit kontrolní součty* | Vždy | Přepočítá a porovná kontrolní součty všech souborů v katalogu |
 | *Filelight* | Pouze aktivní katalog | Otevře [Filelight](https://apps.kde.org/filelight/) ve zdrojové cestě |
 | *Zrušit přiřazení tohoto katalogu* | Katalog je ve Virtuální skupině | Odebere katalog z virtuální skupiny (katalog samotný není smazán) |
-| *Smazat tento katalog* | Katalogy fyzické skupiny a exporty | Trvale odstraní katalog z kolekce |
+| *Smazat tento katalog* | Katalogy fyzické skupiny a exporty | Trvale odstraní katalog ze sbírky |
 
 ### Úložná zařízení
 

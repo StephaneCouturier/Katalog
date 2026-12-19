@@ -11,12 +11,12 @@ Tato stránka popisuje části okna Katalogu, které jsou společné všem obraz
 ![Hlavní okno: připnutý panel vlevo, stránky Vyhledávání a Výsledky vedle sebe](/img/interface_01_overview.png)
 
 Okno má tři oblasti:
-* **postranní panel** vlevo, pro otevření kolekce a přechod na libovolnou obrazovku,
+* **postranní panel** vlevo, pro otevření sbírky a přechod na libovolnou obrazovku,
 * **stránky**, zobrazené vedle sebe, počínaje stránkou [Výběr](Selection),
 * **panel činnosti** dole, během vytváření katalogu, aktualizace zařízení nebo vyhledávání.
 
 ## Stránky {#pages}
-Stránka [Výběr](Selection) je výchozím bodem: zobrazuje zařízení kolekce a je vždy prvním sloupcem.
+Stránka [Výběr](Selection) je výchozím bodem: zobrazuje zařízení sbírky a je vždy prvním sloupcem.
 
 Otevření obrazovky z postranního panelu (například *Vyhledávání*, *Zařízení* nebo *Prozkoumat*) zobrazí její stránku vedle Výběru. Současně je otevřena jen jedna obrazovka: otevření jiné ji nahradí.<br/>
 Spuštění vyhledávání otevře stránku *Výsledky* vpravo od stránky *Vyhledávání*. Z výsledku otevře *Prozkoumat složku* stránku [Prozkoumat](Explore) na této složce.
@@ -34,12 +34,12 @@ Velikost a poloha okna a to, zda je maximalizované, se obnoví při příštím
 
 <div className="screenshot-side">
 
-![Připnutý panel: otevřená kolekce nahoře, pod ní nabídky a obrazovky](/img/interface_02_drawer.png)
+![Připnutý panel: otevřená sbírka nahoře, pod ní nabídky a obrazovky](/img/interface_02_drawer.png)
 
 </div>
 
-Horní část postranního panelu ukazuje **otevřenou kolekci**: ikonu jejího režimu (Paměť, Soubor nebo Hostováno) a její název:
-* v režimu *Paměť* název složky kolekce,
+Horní část postranního panelu ukazuje **otevřenou sbírku**: ikonu jejího režimu (Paměť, Soubor nebo Hostováno) a její název:
+* v režimu *Paměť* název složky sbírky,
 * v režimu *Soubor* název databázového souboru,
 * v režimu *Hostováno* název serveru, znak `/` a název databáze.
 
@@ -47,9 +47,9 @@ Pod ní:
 
 | Položka | Použití |
 |---------|---------|
-| *Otevřít...* | Otevře kolekci nebo znovu otevře nedávnou kolekci: viz [Otevřít kolekci](#open). |
-| *Nový...* | Vytvoří novou kolekci: *Databáze SQLite...* vytvoří nový databázový soubor a otevře ho. |
-| *Výběr* … *Štítky* | Otevřou obrazovku: [Výběr](Selection), [Vyhledávání](Search), [Zařízení](Devices), [Prozkoumat](Explore), [Vytvořit](Create), [Záloha](BackUp), [Statistika](Statistics), [Štítky](Tags). |
+| *Otevřít...* | Otevře sbírku nebo znovu otevře nedávnou sbírku: viz [Otevřít sbírku](#open). |
+| *Nový...* | Vytvoří novou sbírku: *Databáze SQLite...* vytvoří nový databázový soubor a otevře ho. |
+| *Výběr* … *Značky* | Otevřou obrazovku: [Výběr](Selection), [Vyhledávání](Search), [Zařízení](Devices), [Prozkoumat](Explore), [Vytvořit](Create), [Záloha](BackUp), [Statistika](Statistics), [Značky](Tags). |
 | *Nastavení* | Otevře [Nastavení](Settings). |
 | *Dokumentace* | Otevře tuto dokumentaci ve webovém prohlížeči. |
 | *O aplikaci* | Otevře stránku [O aplikaci](#about). |
@@ -57,24 +57,24 @@ Pod ní:
 
 <div className="screenshot-side-end" />
 
-### Otevřít kolekci {#open}
+### Otevřít sbírku {#open}
 
 <div className="screenshot-side">
 
-![Postranní panel s rozbalenou nabídkou Otevřít...: tři způsoby otevření kolekce, poté nedávné kolekce a dvě tlačítka dole](/img/interface_02_drawer_open.png)
+![Postranní panel s rozbalenou nabídkou Otevřít...: tři způsoby otevření sbírky, poté nedávné sbírky a dvě tlačítka dole](/img/interface_02_drawer_open.png)
 
 </div>
 
 *Otevřít...* rozbalí nabídku s položkami:
 * *Databáze SQLite...*: otevře databázový soubor (`.db`) v režimu *Soubor*,
-* *Složka sbírky...*: otevře složku kolekce v režimu *Paměť*,
+* *Složka sbírky...*: otevře složku sbírky v režimu *Paměť*,
 * *Hostovaná databáze...*: otevře databázi na serveru v režimu *Hostováno*.
 
 <div className="screenshot-side-gap" style={{height: '6rem'}} />
 
-Pod nadpisem *Nedávné sbírky* nabídka dále zobrazuje **10 naposledy otevřených kolekcí**, nejnovější jako první: kliknutím na jednu ji přímo znovu otevřete.
+Pod nadpisem *Nedávné sbírky* nabídka dále zobrazuje **10 naposledy otevřených sbírek**, nejnovější jako první: kliknutím na jednu ji přímo znovu otevřete.
 
-Přepnutí na jinou kolekci Katalog nerestartuje: kolekce se otevře přímo a všechny obrazovky se obnoví.
+Přepnutí na jinou sbírku Katalog nerestartuje: sbírka se otevře přímo a všechny obrazovky se obnoví.
 
 <div className="screenshot-side-gap" style={{height: '9rem'}} />
 
@@ -147,7 +147,7 @@ Stránka *O aplikaci* zobrazuje verzi Katalogu, jeho licenci a autora.
 * režim a verzi databáze,
 * zobrazovací server a desktopové prostředí.
 
-Neobsahuje **žádné osobní údaje**: žádné jméno uživatele ani počítače, žádnou cestu k souborům nebo kolekcím, žádný název kolekce, adresu serveru ani heslo.
+Neobsahuje **žádné osobní údaje**: žádné jméno uživatele ani počítače, žádnou cestu k souborům nebo sbírkám, žádný název sbírky, adresu serveru ani heslo.
 
 ## Vývoj
 * Viz backlog [vývoje rozhraní](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=Interface).

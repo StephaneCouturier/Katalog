@@ -22,13 +22,13 @@ Tato stránka popisuje všechny funkce panelu **Výběr**, levé části uživat
 Horní tlačítka:
 * *Zobrazit/Skrýt*: tlačítko vlevo nahoře lze použít ke skrytí a opětovnému zobrazení panelu.
 * *Resetovat*: toto tlačítko s ikonou smetáku resetuje aktuální výběr, takže jsou vybrána všechna data/katalogy.
-* *Znovu načíst*: znovu načte data celé kolekce, což pomáhá aktualizovat aplikaci pro změny dat provedené mimo ni.
+* *Znovu načíst*: znovu načte data celé sbírky, což pomáhá aktualizovat aplikaci pro změny dat provedené mimo ni.
 
 ## Hledat v katalozích
 Informace o výběru:
 Tato část zobrazuje aktuální výběr virtuálního, úložného nebo katalogového zařízení.
 
-Dvě tlačítka vedle štítku stromu zařízení umožňují sbalit nebo rozbalit strom o jednu úroveň.
+Dvě tlačítka vedle popisku stromu zařízení umožňují sbalit nebo rozbalit strom o jednu úroveň.
 
 ### Kontextová nabídka (kliknutí pravým tlačítkem)
 

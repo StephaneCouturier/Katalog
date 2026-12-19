@@ -43,10 +43,10 @@ To je užitečné pro hledání v konkrétní složce nebo pro rychlý přehled 
 ## Kritéria vyhledávání
 Tento panel seskupuje všechna kritéria, která upřesňují a snižují počet výsledků. Panel lze skrýt, aby se ušetřilo místo.
 
-Vztahují se na cesty a názvy souborů, atributy souborů, metadata, štítky a mohou identifikovat duplikáty nebo rozdíly mezi 2 katalogy.
+Vztahují se na cesty a názvy souborů, atributy souborů, metadata, značky a mohou identifikovat duplicity nebo rozdíly mezi 2 katalogy.
 Výsledky mohou být seznam souborů nebo seznam složek obsahujících odpovídající soubory.
 
-![Panel kritérií vyhledávání zobrazující sekce textu, souboru, metadat, duplikátů a rozdílů](/img/k2/screen_search_02.png)
+![Panel kritérií vyhledávání zobrazující sekce textu, souboru, metadat, duplicit a rozdílů](/img/k2/screen_search_02.png)
 
 ### Kritéria textu {#search-text-criteria}
 
@@ -153,11 +153,11 @@ Zobrazí cesty složek jako výsledky místo jednotlivých souborů.
 *Zobrazit pouze složky* nelze kombinovat s *Najít rozdíly*.
 :::
 
-#### Štítky {#tags-criteria}
-Filtruje výsledky na soubory nebo složky, kterým je přiřazen konkrétní štítek.
-Štítky jsou definovány na obrazovce [Štítky](Tags).
+#### Značky {#tags-criteria}
+Filtruje výsledky na soubory nebo složky, kterým je přiřazena konkrétní značka.
+Značky jsou definovány na obrazovce [Značky](Tags).
 
-### Duplikáty {#duplicates-on}
+### Duplicity {#duplicates-on}
 
 Najde potenciálně duplicitní soubory na základě jednoho nebo kombinace:
 
@@ -168,14 +168,14 @@ Najde potenciálně duplicitní soubory na základě jednoho nebo kombinace:
 | *Datum změny* | Stejné datum změny |
 | *Kontrolní součet (SHA-256)* | Stejná nebo odlišná hodnota kontrolního součtu |
 
-**Operátor kontrolního součtu** (= nebo ≠) umožňuje najít soubory se *stejným* kontrolním součtem (skutečné duplikáty) nebo soubory s *odlišnými* kontrolními součty přes jinak shodné atributy.
+**Operátor kontrolního součtu** (= nebo ≠) umožňuje najít soubory se *stejným* kontrolním součtem (skutečné duplicity) nebo soubory s *odlišnými* kontrolními součty přes jinak shodné atributy.
 
 **Možnosti rozsahu:**
-- *V rámci vybraného zařízení/katalogu* — najde duplikáty uvnitř aktuálně vybraného zařízení nebo katalogu.
-- *Porovnat dvě zařízení* — porovná soubory mezi dvěma vybranými zařízeními nebo katalogy pro nalezení duplikátů mezi nimi.
+- *V rámci vybraného zařízení/katalogu* — najde duplicity uvnitř aktuálně vybraného zařízení nebo katalogu.
+- *Porovnat dvě zařízení* — porovná soubory mezi dvěma vybranými zařízeními nebo katalogy pro nalezení duplicit mezi nimi.
 
 :::note
-Pro spuštění vyhledávání duplikátů musí být vybráno alespoň jedno pole.
+Pro spuštění vyhledávání duplicit musí být vybráno alespoň jedno pole.
 :::
 
 ### Rozdíly {#differences-on}
@@ -193,10 +193,10 @@ Vyberte dvě zařízení (Virtuální, Úložiště nebo Katalog) k porovnání 
 | *Datum změny* | Soubory s odlišnými daty změny |
 | *Kontrolní součet (SHA-256)* | Soubory se stejným nebo odlišným kontrolním součtem |
 
-**Operátor kontrolního součtu** (= nebo ≠) funguje stejně jako u Duplikátů.
+**Operátor kontrolního součtu** (= nebo ≠) funguje stejně jako u Duplicit.
 
 :::note
-Musí být vybráno alespoň jedno pole. *Najít rozdíly* nelze kombinovat s *Zobrazit pouze složky* ani s *Najít duplikáty*.
+Musí být vybráno alespoň jedno pole. *Najít rozdíly* nelze kombinovat s *Zobrazit pouze složky* ani s *Najít duplicity*.
 :::
 
 ## Spuštění vyhledávání
@@ -230,7 +230,7 @@ Tento panel lze skrýt, aby se ušetřilo místo.
 ### Nalezené soubory
 Pravý panel zobrazuje soubory nebo složky odpovídající kritériím vyhledávání.
 
-Záhlaví ukazuje počet nalezených souborů nebo duplikátů a celkovou velikost.
+Záhlaví ukazuje počet nalezených souborů nebo duplicit a celkovou velikost.
 Kliknutím na ikonu statistiky se otevře **dialog s podrobnými statistikami**:
 
 | Statistika | Popis |
@@ -286,7 +286,7 @@ Tlačítko *Zpracovat výsledky* otevře nabídku dávkových operací aplikovan
 
 | Akce | Popis |
 |------|-------|
-| *Exportovat výsledky* | Exportovat do nového katalogu (pro další přesnější vyhledávání) **nebo** do souboru CSV pojmenovaného s datem a uloženého ve [složce Kolekce](Settings#database-memory-mode) |
+| *Exportovat výsledky* | Exportovat do nového katalogu (pro další přesnější vyhledávání) **nebo** do souboru CSV pojmenovaného s datem a uloženého ve [složce sbírky](Settings#database-memory-mode) |
 | *Přejmenovat (KRename)* | Otevře všechny soubory výsledků v [KRename](https://apps.kde.org/krename/) pro dávkové přejmenování |
 | *Ověřit kontrolní součty* | Pro každý soubor výsledků: pokud není kontrolní součet dosud uložen, vypočítá a uloží hash SHA-256; pokud je kontrolní součet již uložen, porovná skutečnou hodnotu s uloženou (shoda / neshoda). Průběh je zobrazen ve stavovém řádku. |
 | *Zahrnout metadata* | Extrahuje rozšířená metadata (rozměry obrázků, délka audia/videa atd.) pro každý soubor výsledků a uloží je do katalogu. Užitečné pro soubory původně indexované bez metadat. Průběh je zobrazen ve stavovém řádku. |
@@ -294,7 +294,7 @@ Tlačítko *Zpracovat výsledky* otevře nabídku dávkových operací aplikovan
 | ⚠ *Smazat* | Trvale smaže všechny soubory výsledků (s potvrzením — bez možnosti obnovy) |
 
 ## Historie vyhledávání
-Pokaždé, když je spuštěno vyhledávání, jsou kritéria a výběr zařízení uloženy do souboru historie ve složce Kolekce.
+Pokaždé, když je spuštěno vyhledávání, jsou kritéria a výběr zařízení uloženy do souboru historie ve složce sbírky.
 
 Tato historie je zobrazena v tabulce ve spodní části obrazovky. Kliknutím na řádek se obnoví všechna kritéria — vyhledávání je pak nutné spustit ručně.
 

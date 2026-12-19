@@ -3,11 +3,11 @@ Device,Zařízení,zaříze,,
 Virtual device,Virtuální zařízení,virtuá|zaříze,,
 Catalog,Katalog,katal,,
 Collection,Sbírka,sbír,,Decided 2026-12-19: KDE word (#834); was Kolekce.
-Storage,Úložiště,úložiš,,
+Storage,Úložiště,úložiš|úlož,,Decided 2026-12-19: Also accepted: 'úložné zařízení' (storage device).
 Tag,Značka,znač,,Decided 2026-12-19: KDE word (#834); was Štítek.
 Label,Popisek,popis,,Decided 2026-12-19: KDE word (#834); was Označení.
 Selection,Výběr,výbě,,
-Search,Vyhledávání,vyhledáv,,
+Search,Vyhledávání,vyhledáv|hled,,Decided 2026-12-19: Also accepted: hledat / hledání (KDE: Hledat).
 Explore,Prozkoumat,prozkou,,
 Statistics,Statistika,statist,,
 Backup,Záloha,zálo,,
@@ -17,5 +17,5 @@ Duplicates,Duplicity,duplic,,Decided 2026-12-19: KDE word (#834); was Duplikáty
 Settings,Nastavení,nastav,,
 Folder,Složka,slož,,
 Path,Cesta,cest,,
-Delete,Smazat,smaz,,"Decided: Delete = Smazat, distinct from Clear = Vymazat."
+Delete,Smazat,smaz|smaž|maž,,"Decided: Delete = Smazat, distinct from Clear = Vymazat. Decided 2026-12-19: Also accepted: smažou / mažou."
 Clear,Vymazat,vymaz,,"Decided: Clear = Vymazat, distinct from Delete = Smazat."

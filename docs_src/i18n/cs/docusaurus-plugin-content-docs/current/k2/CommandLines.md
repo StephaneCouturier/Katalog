@@ -61,7 +61,7 @@ Aktualizuje konkrétní katalog podle ID zařízení.
 ![Výstup příkazové řádky po aktualizaci konkrétního katalogu](/img/k2/commandlines_03_catalog.png)
 
 ### `update_all_active`
-Aktualizuje všechny aktivní katalogy v kolekci.
+Aktualizuje všechny aktivní katalogy v sbírce.
 
 **Použití:**
 ```bash
@@ -96,7 +96,7 @@ Zobrazí informace o nápovědě a ukončí program.
 Zobrazí informace o verzi a ukončí program.
 
 ### `-c, --collection <cesta>`
-Určuje cestu ke složce kolekce.
+Určuje cestu ke složce sbírky.
 
 **Příklad:**
 ```bash
@@ -299,14 +299,14 @@ Vyhledat v konkrétním zařízení:
 ./Katalog.sh search --selectedDeviceID 2 --text "dokumenty" --verbose
 ```
 
-### Použití Vlastní Cesty Kolekce
+### Použití Vlastní Cesty Sbírky
 
-Vyhledat v jiné kolekci:
+Vyhledat v jiné sbírce:
 ```bash
 ./Katalog.sh --collection "/cesta/ke/kolekci" search --text "fotky"
 ```
 
-Aktualizovat katalogy v konkrétní kolekci:
+Aktualizovat katalogy v konkrétní sbírce:
 ```bash
 ./Katalog.sh --collection "/cesta/ke/kolekci" update_all_active
 ```
@@ -326,10 +326,10 @@ Aktualizovat katalogy v konkrétní kolekci:
 Ujistěte se, že ID zařízení existuje spuštěním `./Katalog.sh list_catalogs` nejprve.
 
 **Problémy s připojením k databázi:**
-Ověřte, že cesta kolekce je správná a přístupná.
+Ověřte, že cesta sbírky je správná a přístupná.
 
 **Vyhledávání nevrací žádné výsledky:**
 Zkuste použít `--no-history` pro začátek s výchozími kritérii, nebo zkontrolujte, zda vybrané zařízení obsahuje indexované soubory.
 
 **Chyby oprávnění:**
-Ujistěte se, že Katalog má přístup pro čtení/zápis ke složce kolekce a souborům databáze.
+Ujistěte se, že Katalog má přístup pro čtení/zápis ke složce sbírky a souborům databáze.

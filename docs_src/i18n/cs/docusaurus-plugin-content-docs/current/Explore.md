@@ -9,7 +9,7 @@ Tato stránka popisuje stránku **Prozkoumat**, která zobrazuje obsah **jednoho
 * [strom adresářů](#directory-tree) katalogu, vlevo,
 * [seznam souborů](#file-list) vybrané složky, vpravo, s velikostí každé podsložky,
 * [místní nabídka](#file-context-menu) souboru nebo složky,
-* [označení adresáře](#tag-folder) stromu štítkem.
+* [označení adresáře](#tag-folder) stromu značkou.
 
 ![Stránka Prozkoumat: strom adresářů vlevo, seznam souborů vybrané složky vpravo](/img/explore_01_overview.png)
 
@@ -47,10 +47,10 @@ Tlačítko je zašedlé, když už není co sbalit nebo rozbalit.<br/>
 Otevření podsložky ze seznamu souborů rozbalí její větev, takže vybraný adresář je ve stromu vždy vidět.<br/>
 Sbalené a rozbalené větve se neukládají: strom začíná znovu od prvních dvou úrovní při každém otevření katalogu.
 
-### Označit tuto složku štítkem {#tag-folder}
-**Kliknutím pravým tlačítkem** na adresář stromu (nebo dlouhým stiskem) otevřete jeho nabídku s jedinou položkou: *Označit tuto složku štítkem*.<br/>
-Ta otevře stránku [Štítky](Tags) přes celou stránku Prozkoumat, s již vyplněnou cestou k tomuto adresáři; tam zvolte štítek a potvrďte. Adresář vybraný ve stromu a seznam souborů se nemění.<br/>
-*Zavřít* (nebo `Esc`) na stránce Štítky pak vrátí na stejnou stránku Prozkoumat a stejný adresář.
+### Označit tuto složku značkou {#tag-folder}
+**Kliknutím pravým tlačítkem** na adresář stromu (nebo dlouhým stiskem) otevřete jeho nabídku s jedinou položkou: *Označit tuto složku značkou*.<br/>
+Ta otevře stránku [Značky](Tags) přes celou stránku Prozkoumat, s již vyplněnou cestou k tomuto adresáři; tam zvolte značku a potvrďte. Adresář vybraný ve stromu a seznam souborů se nemění.<br/>
+*Zavřít* (nebo `Esc`) na stránce Značky pak vrátí na stejnou stránku Prozkoumat a stejný adresář.
 
 ## Seznam souborů {#file-list}
 Horní část seznamu souborů ukazuje cestu k vybrané složce a možnosti zobrazení:

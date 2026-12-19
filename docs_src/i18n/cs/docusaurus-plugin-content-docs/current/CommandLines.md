@@ -36,7 +36,7 @@ Chcete-li psát `Katalog` jako v příkladech, definujte alias, například v `~
 alias Katalog='flatpak run io.github.stephanecouturier.Katalog'
 ```
 
-Příkazová řádka používá stejný soubor nastavení jako okno, takže bez `--collection` pracuje s kolekcí naposledy otevřenou v Katalogu.
+Příkazová řádka používá stejný soubor nastavení jako okno, takže bez `--collection` pracuje se sbírkou naposledy otevřenou v Katalogu.
 
 ## Akce
 
@@ -75,7 +75,7 @@ Katalog update_catalog 5
 ![Výstup příkazové řádky po aktualizaci konkrétního katalogu](/img/k2/commandlines_03_catalog.png)
 
 ### `update_all_active`
-Aktualizuje všechny aktivní katalogy v kolekci.
+Aktualizuje všechny aktivní katalogy v sbírce.
 
 **Použití:**
 ```bash
@@ -110,7 +110,7 @@ Zobrazí informace o nápovědě a ukončí program.
 Zobrazí informace o verzi a ukončí program.
 
 ### `-c, --collection <cesta>`
-Určuje cestu ke složce kolekce.
+Určuje cestu ke složce sbírky.
 
 **Příklad:**
 ```bash
@@ -313,14 +313,14 @@ Vyhledat v konkrétním zařízení:
 Katalog search --selectedDeviceID 2 --text "dokumenty" --verbose
 ```
 
-### Použití Vlastní Cesty Kolekce
+### Použití Vlastní Cesty Sbírky
 
-Vyhledat v jiné kolekci:
+Vyhledat v jiné sbírce:
 ```bash
 Katalog --collection "/cesta/ke/kolekci" search --text "fotky"
 ```
 
-Aktualizovat katalogy v konkrétní kolekci:
+Aktualizovat katalogy v konkrétní sbírce:
 ```bash
 Katalog --collection "/cesta/ke/kolekci" update_all_active
 ```
@@ -340,10 +340,10 @@ Katalog --collection "/cesta/ke/kolekci" update_all_active
 Ujistěte se, že ID zařízení existuje spuštěním `Katalog list_catalogs` nejprve.
 
 **Problémy s připojením k databázi:**
-Ověřte, že cesta kolekce je správná a přístupná.
+Ověřte, že cesta sbírky je správná a přístupná.
 
 **Vyhledávání nevrací žádné výsledky:**
 Zkuste použít `--no-history` pro začátek s výchozími kritérii, nebo zkontrolujte, zda vybrané zařízení obsahuje indexované soubory.
 
 **Chyby oprávnění:**
-Ujistěte se, že Katalog má přístup pro čtení/zápis ke složce kolekce a souborům databáze.
+Ujistěte se, že Katalog má přístup pro čtení/zápis ke složce sbírky a souborům databáze.

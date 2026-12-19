@@ -16,7 +16,7 @@ Tato stránka popisuje všechny funkce zobrazení **Seznam úložiště** na obr
 Zařízení **Úložiště** představuje fyzický disk nebo jiné úložné médium, ze kterého lze vytvořit jeden nebo více katalogů.
 
 Data přidružená k úložnému zařízení kombinují tři typy informací:
-- *Fyzická*: **volné místo**, **využité místo**, **celkový prostor**, **štítek**, **systém souborů** — čteny z disku při připojení.
+- *Fyzická*: **volné místo**, **využité místo**, **celkový prostor**, **popisek**, **systém souborů** — čteny z disku při připojení.
 - *Vypočítaná*: **celkový počet souborů** a **celková velikost souborů** — automaticky odvozeny z katalogů přidružených k tomuto úložišti.
 - *Definovaná uživatelem*: **cesta**, **typ**, **značka**, **model**, **sériové číslo**, **datum výroby**, **komentáře**.
 
@@ -65,7 +65,7 @@ Panel úprav umožňuje změnit všechna pole úložného zařízení:
 | *Název zařízení* | Zobrazovaný název úložného zařízení |
 | *Zdrojová cesta* | Přípojný bod nebo kořenová cesta zařízení (např. `/media/uzivatel/MujDisk` na Linuxu, `E:\` na Windows) |
 | *Typ* | Typ zařízení (např. interní disk, externí disk, USB, NAS…) |
-| *Štítek* | Popisek souborového systému disku |
+| *Popisek* | Popisek souborového systému disku |
 | *Systém souborů* | Typ souborového systému (např. ext4, NTFS, exFAT…) |
 | *Značka* | Výrobce disku |
 | *Model* | Název modelu disku |

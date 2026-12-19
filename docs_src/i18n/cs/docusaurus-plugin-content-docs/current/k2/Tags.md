@@ -2,7 +2,7 @@
 version: "2.12"
 displayed_sidebar: tutorialSidebar
 ---
-# Štítky
+# Značky
 ![2.12](https://img.shields.io/badge/Version-2.12-blue)
 
 :::info Katalog 2
@@ -11,19 +11,19 @@ Tato stránka je kopií dokumentace **Katalog 2** (2.13), uchovanou pro informac
 
 
 ## Souhrn
-Tato stránka popisuje všechny funkce obrazovky **Štítky** a jak je používat.<br/>
+Tato stránka popisuje všechny funkce obrazovky **Značky** a jak je používat.<br/>
 Na této obrazovce může uživatel **přiřadit několik značek libovolné složce**.<br/>
 To pak lze použít na obrazovce [Vyhledávání](Search) k upřesnění výsledků;<br/>
 
 Označení složky se provádí ve 3 hlavních krocích:
 1. Vyberte zdrojovou cestu složky,
-1. Vyberte nebo vytvořte nový štítek,
+1. Vyberte nebo vytvořte novou značku,
 1. Klepnutím označte složku.
 
-![Obrazovka Štítky zobrazující rozhraní pro přiřazování štítků](/img/k2/screen_tags_01.png)
+![Obrazovka Značky zobrazující rozhraní pro přiřazování značek](/img/k2/screen_tags_01.png)
 
-## Přiřaďte štítky adresářům
-Poznámka: Štítky jsou přiřazeny k absolutní cestě ke složce, proto jsou nezávislé na hierarchii zařízení a katalozích.
+## Přiřaďte značky adresářům
+Poznámka: Značky jsou přiřazeny k absolutní cestě ke složce, proto jsou nezávislé na hierarchii zařízení a katalozích.
 
 ### Vyberte cestu ke zdroji
 Existují 3 způsoby, jak vybrat zdrojovou cestu ke složce se soubory, které mají být zahrnuty do nového katalogu:
@@ -44,7 +44,7 @@ Seznam "Aktuální složky a značky" se aktualizuje novým záznamem.
 
 ## Úprava značek
 ### Smazat existující přidružení
-V seznamu "Aktuální složky a značky" klikněte pravým tlačítkem na asociaci, kterou chcete odstranit, a vyberte *Odstranit tuto značku*.
+V seznamu "Aktuální složky a značky" klikněte pravým tlačítkem na asociaci, kterou chcete odstranit, a vyberte *Odebrat tuto značku*.
 ### Upravte soubor značek
 V režimu *Paměť* lze pomocí tlačítka *Otevřít soubor* přímo upravit zdrojový soubor (formát by se neměl měnit).
 

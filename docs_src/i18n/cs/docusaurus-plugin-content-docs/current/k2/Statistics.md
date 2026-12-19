@@ -15,12 +15,12 @@ Tato stránka popisuje všechny funkce obrazovky **Statistiky** a jak je použí
 
 Všechna data pocházejí ze záznamů různých aktualizací nebo *snapshotů*.
 
-Tato obrazovka poskytuje pohledy na obsah a vývoj kolekce:
+Tato obrazovka poskytuje pohledy na obsah a vývoj sbírky:
 1. Pro katalogová zařízení: počet souborů nebo celková velikost souboru.
 1. Pro úložná zařízení: použitý a celkový prostor a celková velikost souboru souvisejících katalogů nebo počet souborů.
 1. Pro virtuální zařízení: související zařízení počet souborů nebo celkový prostor a celková velikost souborů souvisejících katalogů.
 
-![Obrazovka Statistiky zobrazující graf vývoje kolekce](/img/k2/screen_statistics_01.png)
+![Obrazovka Statistiky zobrazující graf vývoje sbírky](/img/k2/screen_statistics_01.png)
 
 ## Funkce
 ### Možnost dat

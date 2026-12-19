@@ -6,17 +6,17 @@ version: "3.0"
 # Tutoriál
 ![3.0](https://img.shields.io/badge/Version-3.0-blue)
 
-Pojďme objevit **Katalog za méně než 5 minut**: vytvořit kolekci, katalogizovat složku a vyhledávat v ní.
+Pojďme objevit **Katalog za méně než 5 minut**: vytvořit sbírku, katalogizovat složku a vyhledávat v ní.
 
 ## Stažení a spuštění
 Stáhněte si Katalog pro Linux, Windows nebo macOS: dostupné balíčky a systémové požadavky viz [Podpora více platforem](Overview#multi-platform-support).
 
 ## První spuštění {#first-start}
 Při prvním spuštění uvítací zpráva uvede použitý jazyk a téma (lze je později změnit v [Nastavení](Settings#application)) a nabídne:
-* *Vytvořit nový...*: vytvoří novou **kolekci**, místo, kde Katalog uchovává všechna svá data. Dialog navrhne, kam ji uložit, jako databázový soubor (`.db`). Vhodným místem je složka ve vašem domovském adresáři.
-* *Otevřít existující...*: otevře dříve vytvořenou databázi kolekce (`.db`), například z Katalogu 2.
+* *Vytvořit nový...*: vytvoří novou **sbírku**, místo, kde Katalog uchovává všechna svá data. Dialog navrhne, kam ji uložit, jako databázový soubor (`.db`). Vhodným místem je složka ve vašem domovském adresáři.
+* *Otevřít existující...*: otevře dříve vytvořenou databázi sbírky (`.db`), například z Katalogu 2.
 
-Dialogy lze zavřít i bez volby: Katalog se pak spustí bez kolekce a kolekci lze otevřít nebo vytvořit později z postranního panelu (viz [Rozhraní](Interface)).
+Dialogy lze zavřít i bez volby: Katalog se pak spustí bez sbírky a sbírku lze otevřít nebo vytvořit později z postranního panelu (viz [Rozhraní](Interface)).
 
 ![První spuštění: uvítací zpráva](/img/tutorial_01_welcome.png)
 
@@ -45,7 +45,7 @@ Vpravo se otevře stránka [Výsledky](SearchResults) s nalezenými soubory. Kli
 V katalogu lze vyhledávat, i když složka nebo disk nejsou připojeny: právě k tomu Katalog slouží. Stejným způsobem katalogizujte své externí disky, každý pod vlastním úložným zařízením (viz [Zařízení](Devices)), a prohledávejte je všechny najednou výběrem *Fyzická skupina* na stránce Výběr.
 
 ## Další kroky
-* Použijte další [kritéria vyhledávání](Search): velikost, data, typy souborů, duplikáty, rozdíly.
+* Použijte další [kritéria vyhledávání](Search): velikost, data, typy souborů, duplicity, rozdíly.
 * Procházejte katalog na stránce [Prozkoumat](Explore).
 * Uspořádejte své disky na stránce [Zařízení](Devices).
 * Zálohujte složku pomocí stránky [Záloha](BackUp).

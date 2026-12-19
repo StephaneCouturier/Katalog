@@ -23,7 +23,7 @@ Stránka se otevře:
 | Akce | Popis |
 |------|-------|
 | *Uložit* | Uloží změny, po potvrzeních popsaných níže, a zavře stránku. |
-| *Smazat* | Po potvrzení smaže zařízení z kolekce. Zařízení, pod kterým jsou ještě jiná zařízení, smazat nelze. |
+| *Smazat* | Po potvrzení smaže zařízení ze sbírky. Zařízení, pod kterým jsou ještě jiná zařízení, smazat nelze. |
 | *Zrušit* | Zavře stránku bez uložení (také `Esc`). |
 
 Pokud byla stránka otevřena ze stránky Zařízení, vrátí se na stránku Zařízení.
@@ -75,9 +75,9 @@ Pro úložná zařízení:
 | Pole | Popis |
 |------|-------|
 | *ID úložiště* | Číslo úložiště, například číslo napsané na fyzickém disku. Každé úložiště by mělo mít vlastní: když stejné číslo již používá jiné úložiště, stránka zobrazí *Toto ID již používá jiné úložiště.* Číslo se přesto uloží a lze ho opravit. |
-| *Typ*, *Označení*, *Souborový systém* | Druh zařízení, název disku a jeho souborový systém (ext4, NTFS, exFAT…). |
+| *Typ*, *Popisek*, *Souborový systém* | Druh zařízení, název disku a jeho souborový systém (ext4, NTFS, exFAT…). |
 | *Celkové místo (bajty)*, *Volné místo (bajty)* | Místo na disku, vedle hodnota v čitelné jednotce. |
-| *Obnovit z disku* | Načte z disku *Typ*, *Označení*, *Souborový systém* a hodnoty místa. Vyžaduje dostupný disk a předem uloženou cestu. |
+| *Obnovit z disku* | Načte z disku *Typ*, *Popisek*, *Souborový systém* a hodnoty místa. Vyžaduje dostupný disk a předem uloženou cestu. |
 | *Značka*, *Model*, *Sériové číslo*, *Datum sestavení* | Údaje o disku pro informaci. |
 | *Komentář 1*, *Komentář 2*, *Komentář 3* | Volné poznámky. |
 
@@ -86,7 +86,7 @@ Pro úložná zařízení:
 ![Podrobnosti úložiště s obrázkem disku](/img/devicesedit_02_storage.png)
 
 Obrázek pomáhá disk poznat. Postup přidání:
-1. Umístěte obrázek do **složky obrázků** kolekce (viz [Nastavení](Settings#images-folder)).
+1. Umístěte obrázek do **složky obrázků** sbírky (viz [Nastavení](Settings#images-folder)).
 2. Zvolte ho v seznamu *Obrázek*. Tlačítko obnovení vedle seznamu (*Znovu načíst obrázky*) po přidání souboru složku znovu načte.
 3. *Uložit*.
 

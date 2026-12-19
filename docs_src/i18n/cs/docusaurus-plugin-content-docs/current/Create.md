@@ -5,7 +5,7 @@ version: "3.0"
 ![3.0](https://img.shields.io/badge/Version-3.0-blue)
 
 ## Shrnutí
-Tato stránka popisuje stránku **Vytvořit**, kde se vytváří nový **katalog**: rejstřík souborů jedné složky, uložený v kolekci, aby v něm bylo možné vyhledávat a procházet ho, i když je zařízení odpojené.
+Tato stránka popisuje stránku **Vytvořit**, kde se vytváří nový **katalog**: rejstřík souborů jedné složky, uložený v sbírce, aby v něm bylo možné vyhledávat a procházet ho, i když je zařízení odpojené.
 
 Probíhá ve třech krocích:
 1. [Definujte katalog](#definition): složku k indexování, její úložné zařízení a název.
@@ -19,7 +19,7 @@ Probíhá ve třech krocích:
 | Pole | Popis |
 |------|-------|
 | *Zdrojová cesta* | Složka k indexování. Vyplní se cestou zařízení vybraného na stránce [Výběr](Selection) a lze ji zadat nebo zvolit pomocí *Vyberte cestu*. |
-| *Úložiště* | Úložné zařízení, na kterém složka je: disk nebo počítač (viz [Zařízení](Devices#model)). Zobrazují se pouze úložná zařízení. Nová kolekce již jedno má, *Lokální disk*. Další přidáte pomocí *Přidat úložiště* na stránce [Zařízení](Devices#page-actions). |
+| *Úložiště* | Úložné zařízení, na kterém složka je: disk nebo počítač (viz [Zařízení](Devices#model)). Zobrazují se pouze úložná zařízení. Nová sbírka již jedno má, *Lokální disk*. Další přidáte pomocí *Přidat úložiště* na stránce [Zařízení](Devices#page-actions). |
 | *Název katalogu* | Název nového katalogu. Každý katalog potřebuje vlastní název. *Vytvořit název z cesty* (tlačítko vedle pole) ho vytvoří ze zdrojové cesty, se `_` místo `/` a `:`. |
 
 Když pole chybí nebo je chybné, zpráva v horní části stránky uvede, co je potřeba, například *Zadejte název pro tento nový katalog.* Zmizí, jakmile je pole opraveno. Totéž nastane, když zdrojová složka neexistuje nebo když stejný název již má jiný katalog.
@@ -70,7 +70,7 @@ Podporované multimediální soubory:
 * **Zvuk**: mp3, wav, flac, ogg, m4a, aac, wma, opus, aiff, mid, amr
 
 ### Zahrnout kontrolní součet {#include-checksum}
-*SHA-256* vypočítá kontrolní součet každého souboru: otisk jeho obsahu. Kontrolní součty zpřesňují [hledání duplikátů a rozdílů](Search) a umožňují později ověřit, že se soubory nezměnily.<br/>
+*SHA-256* vypočítá kontrolní součet každého souboru: otisk jeho obsahu. Kontrolní součty zpřesňují [hledání duplicit a rozdílů](Search) a umožňují později ověřit, že se soubory nezměnily.<br/>
 ⚠️ Trvá to mnohem déle než ostatní možnosti, protože se čtou **všechna** data každého souboru (viz [Průvodce výkonem](#performance)).
 
 ### Vyloučit složky nebo soubory {#exclude-folders-or-files}
@@ -79,7 +79,7 @@ Zadejte cestu nebo název do *Cesta nebo název k vyloučení* nebo zvolte slož
 Seznam se ukládá spolu s katalogem.
 
 ## Globální parametry {#global-parameters}
-Sekce *Globální parametry* obsahuje nastavení společná pro **všechny katalogy** kolekce. Tlačítko na řádku jejího nadpisu ji sbalí nebo rozbalí.
+Sekce *Globální parametry* obsahuje nastavení společná pro **všechny katalogy** sbírky. Tlačítko na řádku jejího nadpisu ji sbalí nebo rozbalí.
 
 ### Globální vyloučení složek {#exclude-directories}
 Cesty vyloučené z **každého katalogu**, při jeho vytvoření i při každé aktualizaci.<br/>
@@ -129,7 +129,7 @@ Další dlouhé procesy, které Vytvořit ani Aktualizace nepoužívají:
 | # | Faktor | Míra dopadu | Co ho určuje | Poznámky |
 |---|--------|:---:|---|---|
 | 5 | **Ověření typů MIME** | ⚫⚫⚫⚫ Velmi vysoká | Počet souborů (čte část obsahu každého souboru) | Operace pouze při aktualizaci. „Odhad“ podle přípony nic nestojí; ověření čte bajty souborů. Dopad roste s počtem souborů, ne s velikostí. |
-| 12 | **Export kolekce** | ⚫⚫⚫⚫ Velmi vysoká | Export tabulek do SQLite nebo csv || 20 minut až přes 1 hodinu pro 1 milion souborů
+| 12 | **Export sbírky** | ⚫⚫⚫⚫ Velmi vysoká | Export tabulek do SQLite nebo csv || 20 minut až přes 1 hodinu pro 1 milion souborů
 
 
 Testovací vzorek / sada dat: 60 GB, 40 000 souborů, z toho jeden soubor 20 GB, a směs textů, obrázků a videí.

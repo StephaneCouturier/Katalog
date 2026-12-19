@@ -201,12 +201,12 @@
     <message>
         <location line="+3"/>
         <source>Tag</source>
-        <translation>Štítek</translation>
+        <translation>Značka</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tag: %1</source>
-        <translation>Štítek: %1</translation>
+        <translation>Značka: %1</translation>
     </message>
     <message>
         <location line="+262"/>
@@ -288,12 +288,12 @@ Zvolte jiný název a zkuste to znovu.</translation>
         <location line="+34"/>
         <location line="+19"/>
         <source>The selected device cannot be deleted as long as it has sub-devices.</source>
-        <translation>Vybrané zařízení nelze odstranit, dokud má podřízená zařízení.</translation>
+        <translation>Vybrané zařízení nelze smazat, dokud má podřízená zařízení.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Deletion cancelled.</source>
-        <translation>Odstranění zrušeno.</translation>
+        <translation>Smazání zrušeno.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -474,7 +474,7 @@ Zvolte jiný název.</translation>
     <message>
         <location line="+330"/>
         <source>Error: could not open collection</source>
-        <translation>Chyba: kolekci se nepodařilo otevřít</translation>
+        <translation>Chyba: sbírku se nepodařilo otevřít</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -484,7 +484,7 @@ Zvolte jiný název.</translation>
     <message>
         <location line="+18"/>
         <source>No source collection is open.</source>
-        <translation>Žádná zdrojová kolekce není otevřena.</translation>
+        <translation>Žádná zdrojová sbírka není otevřena.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -492,7 +492,7 @@ Zvolte jiný název.</translation>
         <location line="+22"/>
         <location line="+19"/>
         <source>Collection Import</source>
-        <translation>Import kolekce</translation>
+        <translation>Import sbírky</translation>
     </message>
     <message>
         <location line="-38"/>
@@ -557,7 +557,7 @@ Zvolte jiný název.</translation>
         <location line="+14"/>
         <location line="+19"/>
         <source>Collection Update</source>
-        <translation>Aktualizace kolekce</translation>
+        <translation>Aktualizace sbírky</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -792,17 +792,17 @@ Zvolte jiný název.</translation>
     <message>
         <location filename="../core/collection.cpp" line="+2785"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
-        <translation>Tato složka obsahuje soubory kolekce v režimu Paměť, ale aktuálně jste v režimu Soubor.&lt;br/&gt;Přepněte do režimu Paměť nebo vyberte jinou složku.</translation>
+        <translation>Tato složka obsahuje soubory sbírky v režimu Paměť, ale aktuálně jste v režimu Soubor.&lt;br/&gt;Přepněte do režimu Paměť nebo vyberte jinou složku.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>This folder contains File mode collection files, but you are currently in Memory mode.&lt;br/&gt;Switch to File mode or select a different folder.</source>
-        <translation>Tato složka obsahuje soubory kolekce v režimu Soubor, ale aktuálně jste v režimu Paměť.&lt;br/&gt;Přepněte do režimu Soubor nebo vyberte jinou složku.</translation>
+        <translation>Tato složka obsahuje soubory sbírky v režimu Soubor, ale aktuálně jste v režimu Paměť.&lt;br/&gt;Přepněte do režimu Soubor nebo vyberte jinou složku.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>This folder contains user data and is not suitable for a collection.&lt;br/&gt;Collections should be stored in dedicated folders to avoid mixing with personal files.</source>
-        <translation>Tato složka obsahuje uživatelská data a není vhodná pro kolekci.&lt;br/&gt;Kolekce by měly být uloženy ve vyhrazených složkách, aby nedocházelo k míchání s osobními soubory.</translation>
+        <translation>Tato složka obsahuje uživatelská data a není vhodná pro sbírku.&lt;br/&gt;Sbírky by měly být uloženy ve vyhrazených složkách, aby nedocházelo k míchání s osobními soubory.</translation>
     </message>
 </context>
 <context>
@@ -833,7 +833,7 @@ Zvolte jiný název.</translation>
     <message>
         <location line="+147"/>
         <source>Collection</source>
-        <translation>Kolekce</translation>
+        <translation>Sbírka</translation>
     </message>
 </context>
 <context>
@@ -931,7 +931,7 @@ Zvolte jiný název.</translation>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>Označení</translation>
+        <translation>Popisek</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1085,7 +1085,7 @@ Zvolte jiný název.</translation>
     <message>
         <location filename="../qt_quick/Main.qml" line="+1459"/>
         <source>Do you want to &lt;b&gt;delete&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
-        <translation>Chcete &lt;b&gt;odstranit&lt;/b&gt; toto zařízení %1?&lt;br/&gt;&lt;br/&gt;Název: &lt;b&gt;%2&lt;/b&gt;</translation>
+        <translation>Chcete &lt;b&gt;smazat&lt;/b&gt; toto zařízení %1?&lt;br/&gt;&lt;br/&gt;Název: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -1195,7 +1195,7 @@ Zvolte jiný název.</translation>
         <location line="-1619"/>
         <location line="+1641"/>
         <source>Tags</source>
-        <translation>Štítky</translation>
+        <translation>Značky</translation>
     </message>
     <message>
         <location line="-1628"/>
@@ -1623,7 +1623,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="+147"/>
         <source>Duplicates (%1)</source>
-        <translation>Duplikáty (%1)</translation>
+        <translation>Duplicity (%1)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1944,7 +1944,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>Tato kolekce byla vytvořena v Katalog verzi %1, která již není podporována.&lt;br/&gt;&lt;br/&gt;Pro převod ji nejprve otevřete v Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Vyberte prosím jinou složku kolekce.</translation>
+        <translation>Tato sbírka byla vytvořena v Katalog verzi %1, která již není podporována.&lt;br/&gt;&lt;br/&gt;Pro převod ji nejprve otevřete v Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Vyberte prosím jinou složku sbírky.</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2352,7 +2352,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
         <source>Invalid Collection Folder</source>
-        <translation>Neplatná složka kolekce</translation>
+        <translation>Neplatná složka sbírky</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2362,12 +2362,12 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Pro první kolekci vyberte vhodnou složku.</translation>
+        <translation>&lt;br/&gt;&lt;br/&gt;Pro první sbírku vyberte vhodnou složku.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>Vytvořit novou kolekci zde</translation>
+        <translation>Vytvořit novou sbírku zde</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2779,7 +2779,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>Znovu načíst všechna data kolekce</translation>
+        <translation>Znovu načíst všechna data sbírky</translation>
     </message>
     <message>
         <source>Use the Text criteria in the Search</source>
@@ -3111,7 +3111,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="-358"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>Data kolekce se ukládají do souborů .idx nebo .csv lokálně v počítači.</translation>
+        <translation>Data sbírky se ukládají do souborů .idx nebo .csv lokálně v počítači.</translation>
     </message>
     <message>
         <location line="-1059"/>
@@ -3151,7 +3151,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="+13"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>Data kolekce jsou uložena do souboru SQLite .db.</translation>
+        <translation>Data sbírky jsou uložena do souboru SQLite .db.</translation>
     </message>
     <message>
         <location line="+60"/>
@@ -3314,7 +3314,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="+1410"/>
         <source>Duplicates on</source>
-        <translation>Duplikáty zapnuty</translation>
+        <translation>Duplicity zapnuty</translation>
     </message>
     <message>
         <location line="+95"/>
@@ -3326,7 +3326,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <location line="+1576"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+21"/>
         <source>Tag</source>
-        <translation>Štítek</translation>
+        <translation>Značka</translation>
     </message>
     <message>
         <location line="+147"/>
@@ -3390,7 +3390,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <location line="+847"/>
         <location line="+706"/>
         <source>Choose to search duplicates based on the next criteria</source>
-        <translation>Zvolte vyhledávání duplikátů na základě dalších kritérií</translation>
+        <translation>Zvolte vyhledávání duplicit na základě dalších kritérií</translation>
     </message>
     <message>
         <location line="+1674"/>
@@ -3925,7 +3925,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="+94"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>Zaznamenejte hodnoty všech zařízení pro statistiku celé kolekce.</translation>
+        <translation>Zaznamenejte hodnoty všech zařízení pro statistiku celé sbírky.</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -3964,12 +3964,12 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="+61"/>
         <source>Tags</source>
-        <translation>Štítky</translation>
+        <translation>Značky</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Označit složky štítky pro vyhledávání a statistiky</translation>
+        <translation>Označit složky značkami pro vyhledávání a statistiky</translation>
     </message>
     <message>
         <location line="+154"/>
@@ -3979,7 +3979,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Označit složku štítkem</translation>
+        <translation>Označit složku značkou</translation>
     </message>
     <message>
         <location line="-81"/>
@@ -4299,7 +4299,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>Data kolekce se ukládají do databáze hostované na místním nebo vzdáleném serveru.</translation>
+        <translation>Data sbírky se ukládají do databáze hostované na místním nebo vzdáleném serveru.</translation>
     </message>
     <message>
         <location line="+163"/>
@@ -4361,20 +4361,20 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="+184"/>
         <source>Collection folder</source>
-        <translation>Složka kolekce</translation>
+        <translation>Složka sbírky</translation>
     </message>
     <message>
         <location line="-144"/>
         <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>Vyberte jinou složku Collection</translation>
+        <translation>Vyberte jinou složku sbírky</translation>
     </message>
     <message>
         <location line="-317"/>
         <location line="+152"/>
         <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>Otevřete složku kolekce</translation>
+        <translation>Otevřete složku sbírky</translation>
     </message>
     <message>
         <location line="-336"/>
@@ -4453,7 +4453,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-965"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+398"/>
         <source>Results exported to the collection folder:</source>
-        <translation>Výsledky exportované do složky kolekce:</translation>
+        <translation>Výsledky exportované do složky sbírky:</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-1259"/>
@@ -4675,7 +4675,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="+10"/>
         <source>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total size:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Average size: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Celková velikost:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Minimální velikost: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maximální velikost: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt; Averttrage &gt;&lt;d&gt; &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt; &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Minimální datum: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maximální datum: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Celková velikost:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Minimální velikost: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maximální velikost: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Průměrná velikost: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt; &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Minimální datum: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maximální datum: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-75"/>
@@ -4712,7 +4712,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <location line="+803"/>
         <location line="+575"/>
         <source>DELETE</source>
-        <translation>VYMAZAT</translation>
+        <translation>SMAZAT</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+35"/>
@@ -4881,22 +4881,22 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     <message>
         <location line="+1"/>
         <source>Duplicates selected</source>
-        <translation>Vybrány duplikáty</translation>
+        <translation>Vybrány duplicity</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>Název duplikátů</translation>
+        <translation>Název duplicit</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>Velikost duplikátů</translation>
+        <translation>Velikost duplicit</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>Duplikáty Datum změny</translation>
+        <translation>Datum změny duplicit</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5028,7 +5028,7 @@ do koše?</translation>
     <message>
         <location line="+38"/>
         <source>Duplicates found</source>
-        <translation>Nalezeny duplikáty</translation>
+        <translation>Nalezeny duplicity</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
@@ -5036,7 +5036,7 @@ do koše?</translation>
         <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Nalezeny složky</translation>
+        <translation>Vyberte složku, která bude zahrnuta do tohoto nového katalogu</translation>
     </message>
     <message>
         <source>Remove this directory</source>
@@ -5091,7 +5091,7 @@ do koše?</translation>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="-418"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-212"/>
         <source>Select the directory for this collection</source>
-        <translation>Vyberte adresář pro tuto kolekci</translation>
+        <translation>Vyberte složku pro tuto sbírku</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+937"/>
@@ -5496,7 +5496,7 @@ do koše?</translation>
     <message>
         <location line="-143"/>
         <source>It seems this catalog was not correctly imported or has an old format.&lt;br/&gt;Edit it and make sure it has the following first 2 lines:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copy/paste these lines at the beginning of the file and modify the values after the &gt;:&lt;br/&gt;- the catalogSourcePath is the folder to catalog the files from.&lt;br/&gt;- the catalogFileCount number does not matter as much, it can be updated.&lt;br/&gt;</source>
-        <translation>Zdá se, že tento katalog nebyl správně naimportován nebo má starý formát.&lt;br/&gt;Upravte jej a ujistěte se, že obsahuje následující první 2 řádky:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Zkopírujte/vložte tyto řádky na začátek souboru a upravte hodnoty katalogu na Složka za soubory &gt;. from.&lt;br/&gt;- na čísle CatalogFileCount tolik nezáleží, lze jej aktualizovat.&lt;br/&gt;</translation>
+        <translation>Zdá se, že tento katalog nebyl správně naimportován nebo má starý formát.&lt;br/&gt;Upravte jej a ujistěte se, že obsahuje následující první 2 řádky:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Zkopírujte/vložte tyto řádky na začátek souboru a upravte hodnoty za &gt;:&lt;br/&gt;- catalogSourcePath je složka, ze které se katalogizují soubory.&lt;br/&gt;- na čísle CatalogFileCount tolik nezáleží, lze jej aktualizovat.&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -5838,7 +5838,7 @@ Rozdělení nebylo provedeno.</translation>
         <location filename="../qt_widgets/mainwindow.ui" line="+299"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1989"/>
         <source>Label</source>
-        <translation>Označení</translation>
+        <translation>Popisek</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6014,7 +6014,7 @@ Rozdělení nebylo provedeno.</translation>
     <message>
         <location line="-704"/>
         <source>Tag this folder</source>
-        <translation>Označit tuto složku štítkem</translation>
+        <translation>Označit tuto složku značkou</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-2618"/>
@@ -6177,7 +6177,7 @@ Rozdělení nebylo provedeno.</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Odebrat tento štítek</translation>
+        <translation>Odebrat tuto značku</translation>
     </message>
     <message>
         <source>Catalog with results</source>
@@ -6210,7 +6210,7 @@ Rozdělení nebylo provedeno.</translation>
         <location line="+38"/>
         <location line="+9"/>
         <source>Collection Import</source>
-        <translation>Import kolekce</translation>
+        <translation>Import sbírky</translation>
     </message>
     <message>
         <location line="-129"/>
@@ -6222,14 +6222,14 @@ Rozdělení nebylo provedeno.</translation>
         <location filename="../core/collectionimporter.cpp" line="-762"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
-        <translation>Žádná zdrojová kolekce není otevřena.</translation>
+        <translation>Žádná zdrojová sbírka není otevřena.</translation>
     </message>
     <message>
         <location line="+88"/>
         <location line="+10"/>
         <location line="+8"/>
         <source>Collection Update</source>
-        <translation>Aktualizace kolekce</translation>
+        <translation>Aktualizace sbírky</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -6686,12 +6686,12 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
     <message>
         <location line="+8"/>
         <source>Delete link</source>
-        <translation>Odstranit odkaz</translation>
+        <translation>Smazat odkaz</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Delete link &quot;%1&quot;? This cannot be undone.</source>
-        <translation>Odstranit odkaz „%1“? Tuto akci nelze vrátit zpět.</translation>
+        <translation>Smazat odkaz „%1“? Tuto akci nelze vrátit zpět.</translation>
     </message>
 </context>
 <context>
@@ -7358,7 +7358,7 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>Označení</translation>
+        <translation>Popisek</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7538,12 +7538,12 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
     <message>
         <location line="+23"/>
         <source>Delete Device</source>
-        <translation>Odstranit zařízení</translation>
+        <translation>Smazat zařízení</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Do you want to &lt;b&gt;delete&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
-        <translation>Chcete &lt;b&gt;odstranit&lt;/b&gt; toto zařízení %1?&lt;br/&gt;&lt;br/&gt;Název: &lt;b&gt;%2&lt;/b&gt;</translation>
+        <translation>Chcete &lt;b&gt;smazat&lt;/b&gt; toto zařízení %1?&lt;br/&gt;&lt;br/&gt;Název: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -8027,7 +8027,7 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
     <message>
         <location filename="../qt_quick/PageExploreFolders.qml" line="+25"/>
         <source>Tag this folder</source>
-        <translation>Označit tuto složku štítkem</translation>
+        <translation>Označit tuto složku značkou</translation>
     </message>
     <message>
         <location line="+326"/>
@@ -8356,18 +8356,18 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
     <message>
         <location line="+12"/>
         <source>Tag</source>
-        <translation>Štítek</translation>
+        <translation>Značka</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Duplicates</source>
-        <translation>Duplikáty</translation>
+        <translation>Duplicity</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+134"/>
         <source>Duplicates and Differences cannot be used at the same time</source>
-        <translation>Duplikáty a rozdíly nelze používat současně</translation>
+        <translation>Duplicity a rozdíly nelze používat současně</translation>
     </message>
     <message>
         <location line="-117"/>
@@ -8433,7 +8433,7 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
     <message>
         <location filename="../qt_quick/PageSearchResultsForm.qml" line="+252"/>
         <source>%1 duplicate(s) found</source>
-        <translation>Nalezeno %1 duplikátů</translation>
+        <translation>Nalezeno %1 duplicit</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -9481,7 +9481,7 @@ Chyby: %3</translation>
     <message>
         <location filename="../qt_quick/PageTagsForm.qml" line="+64"/>
         <source>Add a tag</source>
-        <translation>Přidat štítek</translation>
+        <translation>Přidat značku</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -9503,12 +9503,12 @@ Chyby: %3</translation>
         <location line="+8"/>
         <location line="+78"/>
         <source>Tag</source>
-        <translation>Štítek</translation>
+        <translation>Značka</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Tag the folder</source>
-        <translation>Označit složku štítkem</translation>
+        <translation>Označit složku značkou</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -9518,12 +9518,12 @@ Chyby: %3</translation>
     <message>
         <location line="+5"/>
         <source>Select or enter a tag name.</source>
-        <translation>Vyberte nebo zadejte název štítku.</translation>
+        <translation>Vyberte nebo zadejte název značky.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Folder already tagged with %1.</source>
-        <translation>Složka již má štítek %1.</translation>
+        <translation>Složka již má značku %1.</translation>
     </message>
     <message>
         <source>Please enter a tag name.</source>
@@ -9542,12 +9542,12 @@ Chyby: %3</translation>
     <message>
         <location line="+41"/>
         <source>Remove this tag</source>
-        <translation>Odebrat tento štítek</translation>
+        <translation>Odebrat tuto značku</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No tags</source>
-        <translation>Žádné štítky</translation>
+        <translation>Žádné značky</translation>
     </message>
 </context>
 <context>
@@ -9616,7 +9616,7 @@ Chyby: %3</translation>
     <message>
         <location line="+1"/>
         <source>Tag</source>
-        <translation>Štítek</translation>
+        <translation>Značka</translation>
     </message>
 </context>
 </TS>

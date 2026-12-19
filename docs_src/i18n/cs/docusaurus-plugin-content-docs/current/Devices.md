@@ -5,7 +5,7 @@ version: "3.0"
 ![3.0](https://img.shields.io/badge/Version-3.0-blue)
 
 ## Shrnutí
-Tato stránka popisuje stránku **Zařízení**, kde se zobrazují a spravují zařízení kolekce:
+Tato stránka popisuje stránku **Zařízení**, kde se zobrazují a spravují zařízení sbírky:
 * [model zařízení](#model): katalogy, úložiště, virtuální zařízení a skupiny,
 * [zobrazení](#views): všechna zařízení, úložiště nebo katalogy, jako karty nebo tabulka,
 * [akce stránky](#page-actions): aktualizace všech aktivních katalogů, snímek, nová skupina nebo úložiště,
@@ -50,7 +50,7 @@ Lišta v horní části stránky volí, co se zobrazuje a jak.
 | *Celá tabulka* | V tabulce zobrazí všechny sloupce, včetně interních ID a méně používaných údajů. |
 | *Filtrovat z výběru* | Zobrazí pouze zařízení vybrané na stránce [Výběr](Selection) a zařízení pod ním. |
 
-Volby se ukládají pro každou kolekci.
+Volby se ukládají pro každou sbírku.
 
 ![Stránka Zařízení: seznam úložišť jako tabulka s lištou součtů](/img/devices_02_table.png)
 
@@ -76,7 +76,7 @@ Hlavní sloupce:
 | Zobrazení | Sloupce |
 |-----------|---------|
 | *Všechna zařízení* | *Název*, *Počet souborů*, *Celková velikost*, *Použité místo*, *Volný prostor*, *Celkový prostor*, *Datum aktualizováno*, *Cesta*. |
-| *Úložiště* | *Název*, *ID úložiště*, *Počet souborů*, *Celková velikost*, *Použité místo*, *Volný prostor*, *Celkový prostor*, *Datum aktualizováno*, *Cesta*, *Označení*, *Souborový systém*. |
+| *Úložiště* | *Název*, *ID úložiště*, *Počet souborů*, *Celková velikost*, *Použité místo*, *Volný prostor*, *Celkový prostor*, *Datum aktualizováno*, *Cesta*, *Popisek*, *Souborový systém*. |
 | *Katalogy* | *Název*, *Počet souborů*, *Celková velikost*, *Datum aktualizováno*, *Cesta*, *Typ souboru*, *Skrytý*, *Metadata*, *Kontrolní součet*, *Rodičovské úložiště*. |
 
 *Celá tabulka* přidává podle zobrazení: *Typ zařízení*, *Aktivní*, ID, *Typ*, *Značka*, *Model*, *Sériové číslo*, *Datum výroby*, *Komentář 1* až *Komentář 3*, *Verze aplikace* a v režimu Paměť *Datum načtení* a *Cesta k souboru*.
@@ -85,9 +85,9 @@ Hlavní sloupce:
 
 | Akce | Popis |
 |------|-------|
-| *Všechny aktivní* | Aktualizuje všechny **dostupné** katalogy pod zařízením vybraným na stránce [Výběr](Selection) (celou kolekci, když je vybráno *Všechno*). Nejprve se zobrazí otázka, zda zobrazit shrnutí pro každý katalog (*Ano*), pouze celkový výsledek (*Ne*), nebo akci zrušit. |
+| *Všechny aktivní* | Aktualizuje všechny **dostupné** katalogy pod zařízením vybraným na stránce [Výběr](Selection) (celou sbírku, když je vybráno *Všechno*). Nejprve se zobrazí otázka, zda zobrazit shrnutí pro každý katalog (*Ano*), pouze celkový výsledek (*Ne*), nebo akci zrušit. |
 | *Zastavit* | Zastaví probíhající aktualizaci. |
-| *Snímek* | Zaznamená aktuální údaje celé kolekce (soubory a velikost katalogů, volné a celkové místo úložišť) pro [Statistiku](Statistics). Shrnutí ukáže nové součty a co se změnilo od předchozího snímku. |
+| *Snímek* | Zaznamená aktuální údaje celé sbírky (soubory a velikost katalogů, volné a celkové místo úložišť) pro [Statistiku](Statistics). Shrnutí ukáže nové součty a co se změnilo od předchozího snímku. |
 | *Vložit virtuální skupinu* | Vytvoří novou Virtuální skupinu a otevře ji v [Úpravě zařízení](DevicesEdit). |
 | *Přidat úložiště* | Vytvoří nové úložné zařízení ve Fyzické skupině a otevře ho v [Úpravě zařízení](DevicesEdit). |
 | *Zavřít* | Zavře stránku (také `Esc`). |
@@ -108,14 +108,14 @@ Nabídka začíná názvem zařízení. Její položky závisí na typu zaříze
 | *Otevřít složku* | Zařízení s cestou | Otevře cestu ve správci souborů. |
 | *Filelight* | Dostupné Úložiště a Katalog | Otevře [Filelight](https://apps.kde.org/filelight/) na cestě, aby bylo vidět, co zabírá místo. Vyžaduje nainstalovaný Filelight. |
 | *Ověřit kontrolní součty* | Katalog | Po potvrzení znovu vypočítá kontrolní součty všech souborů a porovná je s uloženými. Zpráva uvede celkový počet souborů a počet ověřených, neshodných a chybějících. |
-| *Ověřit typy MIME* | Dostupný Katalog | Přečte obsah každého dosud neověřeného souboru, zjistí jeho skutečný typ a opraví typ odhadnutý při indexaci podle přípony. Když se typ od přípony liší, zpráva uvede počet neshod a cestu ke zprávě uložené ve složce kolekce (v režimu *Hostováno* v domovské složce), s tlačítkem *Otevřít zprávu*. Není dostupné během jiné operace se zařízením nebo během vyhledávání. |
+| *Ověřit typy MIME* | Dostupný Katalog | Přečte obsah každého dosud neověřeného souboru, zjistí jeho skutečný typ a opraví typ odhadnutý při indexaci podle přípony. Když se typ od přípony liší, zpráva uvede počet neshod a cestu ke zprávě uložené ve složce sbírky (v režimu *Hostováno* v domovské složce), s tlačítkem *Otevřít zprávu*. Není dostupné během jiné operace se zařízením nebo během vyhledávání. |
 | *Rozdělit katalog podle podadresáře* | Katalog | Viz [Rozdělení katalogu](#split). |
 | *Rozdělit katalog podle typu souboru* | Katalog | Viz [Rozdělení katalogu](#split). |
 | *Přidat virtuální zařízení* | Virtuální | Vytvoří pod tímto zařízením virtuální zařízení a otevře ho v [Úpravě zařízení](DevicesEdit). |
 | *Přidat úložné zařízení* | Virtuální, ve Fyzické skupině | Vytvoří pod tímto zařízením úložné zařízení a otevře ho v [Úpravě zařízení](DevicesEdit). |
 | *Přiřadit vybraný katalog* | Virtuální, ve Virtuální skupině | Přiřadí tomuto virtuálnímu zařízení katalog vybraný na stránce [Výběr](Selection). Dostupné, když je vybrán katalog. |
 | *Zrušit přiřazení tohoto katalogu*, *Zrušit přiřazení tohoto úložiště* | Katalog nebo úložiště ve Virtuální skupině | Po potvrzení odebere zařízení z tohoto virtuálního zařízení. Samotné zařízení se zachová. |
-| *Smazat tento katalog*, *Smazat toto úložiště*, *Smazat* | Všechna ostatní | Po potvrzení smaže zařízení z kolekce. Zařízení, pod kterým jsou ještě jiná zařízení, smazat nelze. Soubory na disku zůstanou nedotčeny. |
+| *Smazat tento katalog*, *Smazat toto úložiště*, *Smazat* | Všechna ostatní | Po potvrzení smaže zařízení ze sbírky. Zařízení, pod kterým jsou ještě jiná zařízení, smazat nelze. Soubory na disku zůstanou nedotčeny. |
 
 ### Rozdělení katalogu {#split}
 Katalog lze nahradit několika menšími katalogy. Původní katalog se odstraní: **tuto akci nelze vrátit zpět.**

@@ -60,7 +60,7 @@ Tato možnost se bude vztahovat na katalog dopředu. Lze ji později změnit úp
 
 ### Extrakce metadat {#metadata-extraction}
 Zvolte, kolik metadat se má z vašich souborů extrahovat při vytváření katalogu.
-<br/>To ovlivňuje rychlost katalogizace nebo velikost kolekce, ale poskytuje bohatší informace o souborech pro vyhledávání a statistiky.
+<br/>To ovlivňuje rychlost katalogizace nebo velikost sbírky, ale poskytuje bohatší informace o souborech pro vyhledávání a statistiky.
 
 **Dostupné možnosti:**
 - **None**: žádná extrakce metadat (nejrychlejší katalogizace)

@@ -7,7 +7,7 @@ version: "2.13"
 
 Katalog 3 nahrazuje rozhraní aplikace Katalog 2. Zbytek této dokumentace popisuje **Katalog 3**.
 
-Dokumentace **Katalog 2** (verze 2.13) je níže uchována pro informaci. Katalog 2.13 a Katalog 3.0 používají stejné kolekce.
+Dokumentace **Katalog 2** (verze 2.13) je níže uchována pro informaci. Katalog 2.13 a Katalog 3.0 používají stejné sbírky.
 
 ## Začínáme
 
@@ -27,5 +27,5 @@ Dokumentace **Katalog 2** (verze 2.13) je níže uchována pro informaci. Katalo
 - [Výběr](k2/Selection)
 - [Nastavení](k2/Settings)
 - [Statistika](k2/Statistics)
-- [Štítky](k2/Tags)
+- [Značky](k2/Tags)
 - [Příkazová Řádka](k2/CommandLines)

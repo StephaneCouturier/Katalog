@@ -17,7 +17,7 @@ Tato stránka popisuje stránku **Výsledky**, která se otevře vpravo od strá
 ## Řádek shrnutí {#summary-line}
 Horní část stránky ukazuje:
 * prohledané zařízení (například *Fyzická skupina / Photo Drive*),
-* počet výsledků: nalezené soubory, složky, duplikáty nebo rozdíly,
+* počet výsledků: nalezené soubory, složky, duplicity nebo rozdíly,
 * celkovou velikost nalezených souborů, jejich nejmenší a největší velikost a rozmezí jejich dat.
 
 Když zařízení souboru není dostupné (odpojené nebo se změnila jeho cesta), otevření souboru nebo jeho složky se odmítne a v dolní části okna se krátce zobrazí zpráva: *Zařízení není aktivní. Může být odpojeno nebo se změnila jeho cesta.*
@@ -103,7 +103,7 @@ Seznam vedle *Exportovat* volí akci a tlačítko vedle něj (*Spusťte proces u
 
 | Akce | Popis |
 |------|-------|
-| *Exportovat do CSV* | Uloží výsledky do souboru CSV ve složce kolekce (v režimu *Hostováno* do domovské složky); po dokončení se zobrazí jeho cesta a kliknutím na ni se soubor otevře. |
+| *Exportovat do CSV* | Uloží výsledky do souboru CSV ve složce sbírky (v režimu *Hostováno* do domovské složky); po dokončení se zobrazí jeho cesta a kliknutím na ni se soubor otevře. |
 | *Exportovat do katalogu* | Uloží výsledky jako nový katalog pod virtuální zařízení *Výsledky vyhledávání* (viz [Zařízení](Devices)). |
 | *Ověřit kontrolní součty* | Po potvrzení vypočítá kontrolní součty všech výsledků a porovná je s uloženými. Zpráva uvede počet souborů shodných, neshodných, nově vypočítaných a s chybou. |
 | *Extrahovat metadata* | Po potvrzení přečte metadata všech výsledků a uloží je. Zpráva uvede počet souborů aktualizovaných, přeskočených a s chybou. |

@@ -120,7 +120,7 @@ Panel *Vytvořit propojení* lze sbalit nebo rozbalit pomocí přepínacího tla
 
 | Pole | Popis |
 |------|-------|
-| Název | Označení propojení. Lze automaticky vygenerovat ve formátu `"<název zdroje> -> <název cíle>"`. |
+| Název | Popisek propojení. Lze automaticky vygenerovat ve formátu `"<název zdroje> -> <název cíle>"`. |
 | Typ | `BackUp` (kopírování) nebo `Archive` (přesun). Určuje, zda jsou zdrojové soubory po přenosu odstraněny. |
 | Zdrojové zařízení | Zdrojový katalog. Soubory jsou čteny z jeho indexované cesty. |
 | Cílové zařízení | Cílový katalog zálohy. Soubory jsou zapisovány do jeho cesty. |

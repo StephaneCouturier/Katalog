@@ -10,8 +10,8 @@ Tato stránka popisuje všechny funkce obrazovky **Nastavení** a jak je použí
   * [Rozhraní](#interface): jazyk, téma, velikost textu, velikost ikon, velikost okna a možnosti chování,
   * [Informace o aplikaci](#app-information): verze a soubor s nastavením,
 * *Sbírka*:
-  * [Sbírka a databáze](#collection-database): otevřená kolekce, její datový režim, [export do jiného datového režimu](#export), verze databáze a kontrola kvality a složka obrázků,
-  * [Import a synchronizace sbírky](#import-update): import zařízení z jiné kolekce nebo aktualizace dříve importovaných zařízení.
+  * [Sbírka a databáze](#collection-database): otevřená sbírka, její datový režim, [export do jiného datového režimu](#export), verze databáze a kontrola kvality a složka obrázků,
+  * [Import a synchronizace sbírky](#import-update): import zařízení z jiné sbírky nebo aktualizace dříve importovaných zařízení.
 
 *Nastavení* se otevírá z postranního panelu, nad ostatními stránkami, na kartě *Aplikace*. *Otevřít... > Hostovaná databáze...* v postranním panelu je otevře na kartě *Sbírka* s formulářem pro hostované připojení. *Zavřít* (nebo `Esc`) se vrátí k ostatním stránkám (viz [Rozhraní](Interface)).
 
@@ -38,7 +38,7 @@ V některých linuxových prostředích (například Linux Mint s Cinnamonem) se
 :::
 
 #### Velikost textu {#text-size}
-Zmenší nebo zvětší veškerý text Katalogu, od 80 % do 120 %, posuvníkem nebo jeho dvěma tlačítky. Velikost vychází z velikosti písma nastavené v systému, takže se řídí i změnou systémového písma. Název kolekce v horní části postranního panelu a nadpisy stránek si ponechávají systémovou velikost.
+Zmenší nebo zvětší veškerý text Katalogu, od 80 % do 120 %, posuvníkem nebo jeho dvěma tlačítky. Velikost vychází z velikosti písma nastavené v systému, takže se řídí i změnou systémového písma. Název sbírky v horní části postranního panelu a nadpisy stránek si ponechávají systémovou velikost.
 
 #### Velikost ikon {#icon-size}
 *Použijte větší velikost ikony*: zobrazí v seznamech větší ikony.
@@ -64,36 +64,36 @@ Cesta k souboru, ve kterém Katalog uchovává svá nastavení a poslední volby
 
 ## Sbírka a databáze {#collection-database}
 
-![Stránka Nastavení, karta Sbírka: sekce Sbírka a databáze, ukázková kolekce v režimu Soubor](/img/settings_01_overview.png)
+![Stránka Nastavení, karta Sbírka: sekce Sbírka a databáze, ukázková sbírka v režimu Soubor](/img/settings_01_overview.png)
 
-### Kolekce {#collection}
-**Kolekce** je jediná skupina zařízení a všech souvisejících informací: katalogů, statistik, značek, historie vyhledávání a záložních odkazů.<br/>
-Je možné mít více kolekcí a přepínat mezi nimi.
+### Sbírka {#collection}
+**Sbírka** je jediná skupina zařízení a všech souvisejících informací: katalogů, statistik, značek, historie vyhledávání a záložních odkazů.<br/>
+Je možné mít více sbírek a přepínat mezi nimi.
 
-Kolekce se otevírají a vytvářejí z postranního panelu pomocí *Otevřít...* a *Nový...* (viz [Rozhraní](Interface#drawer)). Přepnutí na jinou kolekci Katalog nerestartuje.
+Sbírky se otevírají a vytvářejí z postranního panelu pomocí *Otevřít...* a *Nový...* (viz [Rozhraní](Interface#drawer)). Přepnutí na jinou sbírku Katalog nerestartuje.
 
 Sekce zobrazuje:
-* *Režim databáze*: datový režim otevřené kolekce (viz níže),
-* *Sbírka*: kde je kolekce uložena (složka, databázový soubor nebo server a název databáze), s tlačítkem *Upravit*:
+* *Režim databáze*: datový režim otevřené sbírky (viz níže),
+* *Sbírka*: kde je sbírka uložena (složka, databázový soubor nebo server a název databáze), s tlačítkem *Upravit*:
   * v režimu *Soubor* otevře databázový soubor v přidružené aplikaci (například [DB Browser for SQLite](https://sqlitebrowser.org)),
-  * v režimu *Paměť* otevře složku kolekce ve správci souborů,
+  * v režimu *Paměť* otevře složku sbírky ve správci souborů,
   * v režimu *Hostováno* otevře databázi v phpMyAdmin, na adrese *URL adresa phpMyAdmin* nastavené pro připojení.
 
 ### Datové režimy {#database-memory-mode}
-Katalog nabízí 3 *datové režimy*, tedy způsoby ukládání a zpracování dat kolekce.
+Katalog nabízí 3 *datové režimy*, tedy způsoby ukládání a zpracování dat sbírky.
 
 | Režim | Typ databáze | Ukládání dat | Soubory | Rychlost vyhledávání | Rychlost katalogizace |
 |-------|--------------|--------------|---------|----------------------|-----------------------|
 | **Paměť** | paměť počítače | v souborech `.csv` oddělených tabulátory (pro zařízení, statistiky atd.) a v souborech `.idx` (pro seznamy souborů katalogů) | lepší pro pravidelnou synchronizaci souborů do cloudu | nejrychlejší vyhledávání, jakmile jsou katalogy v paměti (déle při prvním použití katalogu) | mírně rychlejší |
-| **Soubor** (výchozí) | soubor SQLite, nízké využití paměti | vše v souboru SQLite | všechna data v 1 souboru, který může narůst na několik set MB | rychlejší pro první vyhledávání, pomalejší pro opakovaná vyhledávání ve velké kolekci | mírně pomalejší |
-| **Hostováno** | server MySQL/MariaDB | vše na databázovém serveru | data centralizovaná na serveru, dostupná z více počítačů v síti | výkon dotazů na straně serveru, vhodné pro velké kolekce | mírně pomalejší (síť) |
+| **Soubor** (výchozí) | soubor SQLite, nízké využití paměti | vše v souboru SQLite | všechna data v 1 souboru, který může narůst na několik set MB | rychlejší pro první vyhledávání, pomalejší pro opakovaná vyhledávání ve velké sbírce | mírně pomalejší |
+| **Hostováno** | server MySQL/MariaDB | vše na databázovém serveru | data centralizovaná na serveru, dostupná z více počítačů v síti | výkon dotazů na straně serveru, vhodné pro velké sbírky | mírně pomalejší (síť) |
 
 ### Hostovaný režim {#hosted-mode}
 
 ![Stránka Nastavení s formulářem pro hostované připojení](/img/settings_02_hosted.png)
 
-V režimu *Hostováno* je kolekce uložena v databázi MySQL/MariaDB na místním nebo síťovém serveru.<br/>
-Formulář pro připojení se zobrazí, když je otevřená kolekce v režimu *Hostováno*, nebo po volbě *Otevřít...* > *Hostovaná databáze...* v postranním panelu.
+V režimu *Hostováno* je sbírka uložena v databázi MySQL/MariaDB na místním nebo síťovém serveru.<br/>
+Formulář pro připojení se zobrazí, když je otevřená sbírka v režimu *Hostováno*, nebo po volbě *Otevřít...* > *Hostovaná databáze...* v postranním panelu.
 
 | Pole | Popis |
 |------|-------|
@@ -104,50 +104,50 @@ Formulář pro připojení se zobrazí, když je otevřená kolekce v režimu *H
 | *Heslo* | Heslo databáze. |
 | *URL adresa phpMyAdmin* | Adresa phpMyAdmin, kterou používá tlačítko *Upravit*. |
 
-*Připojit* otevře kolekci na serveru.
+*Připojit* otevře sbírku na serveru.
 
 Předpoklady:
 * Server MySQL/MariaDB musí běžet a být dosažitelný.
 * Databáze musí na serveru již existovat; potřebné tabulky Katalog vytvoří.
 
 #### Zabezpečení {#hosted-security}
-Aby data kolekce zůstala na počítačích, které má uživatel pod kontrolou, připojuje se Katalog pouze k databázovému serveru na tomto počítači nebo v místní síti. Hostitel se kontroluje při *Připojit* a při otevření kolekce v režimu *Hostováno* ze seznamu *Nedávné sbírky* v postranním panelu:
+Aby data sbírky zůstala na počítačích, které má uživatel pod kontrolou, připojuje se Katalog pouze k databázovému serveru na tomto počítači nebo v místní síti. Hostitel se kontroluje při *Připojit* a při otevření sbírky v režimu *Hostováno* ze seznamu *Nedávné sbírky* v postranním panelu:
 
 | Hostitel | Co se stane |
 |----------|-------------|
 | Tento počítač: `localhost`, `127.x.x.x` | Katalog se připojí. |
 | Místní síť: `192.168.x.x`, `10.x.x.x`, `172.16.x.x` až `172.31.x.x` | Katalog si nejprve vyžádá potvrzení (*Připojení k soukromé síti*, *Vaše data budou odeslána do této síťové databáze.*). Výchozí volba je *Ne*; při jejím zvolení se nic nezmění. |
-| Cokoli jiného: veřejná adresa nebo název serveru (například `mydb.example.com` nebo `nas`) | Odmítnuto: v horní části formuláře se zobrazí *Neplatný název hostitele.* spolu s povolenými adresami. Nic se nepřipojí ani neuloží. Odmítnutá kolekce otevřená ze seznamu *Nedávné sbírky* zobrazí vyplněný formulář se stejnou zprávou. |
+| Cokoli jiného: veřejná adresa nebo název serveru (například `mydb.example.com` nebo `nas`) | Odmítnuto: v horní části formuláře se zobrazí *Neplatný název hostitele.* spolu s povolenými adresami. Nic se nepřipojí ani neuloží. Odmítnutá sbírka otevřená ze seznamu *Nedávné sbírky* zobrazí vyplněný formulář se stejnou zprávou. |
 
 Server v místní síti se zadává IP adresou, nikoli názvem.
 
 ### Export do jiného datového režimu {#export}
-Otevřenou kolekci lze zkopírovat do jiného datového režimu, například pro přesun kolekce ze serveru do jediného souboru. Otevřená kolekce se nemění a zůstává otevřená.
+Otevřenou sbírku lze zkopírovat do jiného datového režimu, například pro přesun sbírky ze serveru do jediného souboru. Otevřená sbírka se nemění a zůstává otevřená.
 
-| Datový režim otevřené kolekce | *Export do souboru SQLite* | *Export do režimu paměti (csv)* |
+| Datový režim otevřené sbírky | *Export do souboru SQLite* | *Export do režimu paměti (csv)* |
 |---|:---:|:---:|
 | *Paměť* | ano | — |
 | *Soubor* | — | ano |
 | *Hostováno* | ano | ano |
 
-* *Export do souboru SQLite* se zeptá na soubor, který se má vytvořit, ve výchozím stavu `export.db` ve složce kolekce (v režimu *Hostováno* v domovské složce). Pokud soubor již existuje, nejprve se přesune do koše. V režimu *Paměť* se nejprve načtou soubory a složky všech katalogů, což u velké kolekce může chvíli trvat.
-* *Export do režimu paměti (csv)* se zeptá na složku, která **musí být prázdná**. Katalog do ní zapíše soubory `.csv` kolekce a soubory `.idx` jednotlivých katalogů.
+* *Export do souboru SQLite* se zeptá na soubor, který se má vytvořit, ve výchozím stavu `export.db` ve složce sbírky (v režimu *Hostováno* v domovské složce). Pokud soubor již existuje, nejprve se přesune do koše. V režimu *Paměť* se nejprve načtou soubory a složky všech katalogů, což u velké sbírky může chvíli trvat.
+* *Export do režimu paměti (csv)* se zeptá na složku, která **musí být prázdná**. Katalog do ní zapíše soubory `.csv` sbírky a soubory `.idx` jednotlivých katalogů.
 
 Průběh se zobrazuje dole na stránce, s tlačítkem *Zrušit*. Zrušení odstraní, co export již zapsal. Po dokončení zpráva ukáže cestu k exportu. Tlačítka exportu nejsou dostupná během vytváření nebo aktualizace katalogu ani během vyhledávání.
 
-Exportovanou kolekci lze poté otevřít z postranního panelu pomocí *Otevřít...*.
+Exportovanou sbírku lze poté otevřít z postranního panelu pomocí *Otevřít...*.
 
 :::note
-Pokud bylo v režimu *Paměť* před exportem spuštěno vyhledávání, mohou v souboru SQLite u prohledaných katalogů chybět složky, které neobsahují žádné soubory. Chcete-li je mít všechny, exportujte hned po otevření kolekce.
+Pokud bylo v režimu *Paměť* před exportem spuštěno vyhledávání, mohou v souboru SQLite u prohledaných katalogů chybět složky, které neobsahují žádné soubory. Chcete-li je mít všechny, exportujte hned po otevření sbírky.
 :::
 
 ### Verze databáze a kontrola kvality {#quality-check}
 
-![Zpráva kontroly kvality ukázkové kolekce](/img/settings_03_quality_check.png)
+![Zpráva kontroly kvality ukázkové sbírky](/img/settings_03_quality_check.png)
 
-*Verze databáze* ukazuje verzi struktury databáze otevřené kolekce.
+*Verze databáze* ukazuje verzi struktury databáze otevřené sbírky.
 
-*Kontrola kvality* provede řadu kontrol pouze pro čtení na otevřené kolekci a zobrazí zprávu. Hledá nesrovnalosti mezi zařízeními, úložišti a katalogy:
+*Kontrola kvality* provede řadu kontrol pouze pro čtení na otevřené sbírce a zobrazí zprávu. Hledá nesrovnalosti mezi zařízeními, úložišti a katalogy:
 * zařízení úložiště propojená s chybějícím úložištěm,
 * úložiště nepropojená s žádným zařízením,
 * ID úložiště používaná více než jedním úložištěm,
@@ -159,26 +159,26 @@ U každé kontroly zpráva uvádí, co bylo nalezeno, nebo *Nic nenalezeno*. *Ko
 Kontrola kvality **nic neopravuje**: pouze informuje.
 
 ### Složka obrázků {#images-folder}
-*Složka obrázků* je složka, ve které jsou uloženy obrázky úložných zařízení. Jde o nastavení každé kolekce zvlášť.
+*Složka obrázků* je složka, ve které jsou uloženy obrázky úložných zařízení. Jde o nastavení každé sbírky zvlášť.
 * Zadejte cestu do pole nebo klikněte na *Vybrat* a zvolte složku.
-* Pokud není nastavena, použije se složka `images` uvnitř složky kolekce.
+* Pokud není nastavena, použije se složka `images` uvnitř složky sbírky.
 
 Obrázky umístěné v této složce lze poté zvolit pro úložné zařízení při jeho úpravě na obrazovce [Zařízení](Devices).
 
 ## Import a synchronizace sbírky {#import-update}
 
-![Sekce importu se zvolenou zdrojovou kolekcí, zařízením vybraným ve zdrojovém stromu a zprávou o importu](/img/settings_04_import.png)
+![Sekce importu se zvolenou zdrojovou sbírkou, zařízením vybraným ve zdrojovém stromu a zprávou o importu](/img/settings_04_import.png)
 
-Katalog umí importovat zařízení z jiné kolekce do otevřené kolekce a později je aktualizovat, když se zdroj změní.
-* **Zdroj** je ta druhá kolekce. Pouze se čte, nikdy se nemění.
-* **Cíl** je otevřená kolekce, do které se zařízení a katalogy přidávají.
+Katalog umí importovat zařízení z jiné sbírky do otevřené sbírky a později je aktualizovat, když se zdroj změní.
+* **Zdroj** je ta druhá sbírka. Pouze se čte, nikdy se nemění.
+* **Cíl** je otevřená sbírka, do které se zařízení a katalogy přidávají.
 
 | Pole | Použití |
 |------|---------|
-| *Datový režim* | Typ zdroje: *Katalog / Soubor* (soubor `.db`), *Katalog / Paměť* (složka kolekce) nebo *VVV / Hodnoty oddělené tabulátory* (exportní soubor z VVV). |
-| *Zdroj* | Zdrojová kolekce nebo soubor, zvolené pomocí *Vybrat*. |
+| *Datový režim* | Typ zdroje: *Katalog / Soubor* (soubor `.db`), *Katalog / Paměť* (složka sbírky) nebo *VVV / Hodnoty oddělené tabulátory* (exportní soubor z VVV). |
+| *Zdroj* | Zdrojová sbírka nebo soubor, zvolené pomocí *Vybrat*. |
 | *Zařízení* | Zařízení k importu, zvolené ve stromu zařízení zdroje. *Import* ho importuje s veškerým obsahem. |
-| *Aktualizovat* | Zdrojové kolekce, ze kterých byla zařízení importována. *Aktualizovat* obnoví ze zvoleného zdroje katalogy všech zařízení z něj importovaných. |
+| *Aktualizovat* | Zdrojové sbírky, ze kterých byla zařízení importována. *Aktualizovat* obnoví ze zvoleného zdroje katalogy všech zařízení z něj importovaných. |
 
 **Co se importuje**<br/>
 Zařízení, jejich katalogy a seznamy souborů, statistiky, záložní odkazy a vyloučené složky. Hierarchie zdroje se v cíli zachová přidáním potřebných nadřazených zařízení. Pokud název zařízení nebo katalogu v cíli již existuje, importovaný se přejmenuje (například `My Drive (2)`).
@@ -187,7 +187,7 @@ Zařízení, jejich katalogy a seznamy souborů, statistiky, záložní odkazy a
 Po skončení aktualizace zpráva shrne, co se změnilo: počet aktualizovaných katalogů a počet a celkovou velikost souborů před a po.
 
 :::note
-Zdrojová kolekce musí mít stejnou verzi databáze jako otevřená kolekce. Pokud byla vytvořena starší verzí Katalogu, otevřete ji nejprve jednou touto verzí: její databáze se tím aktualizuje.
+Zdrojová sbírka musí mít stejnou verzi databáze jako otevřená sbírka. Pokud byla vytvořena starší verzí Katalogu, otevřete ji nejprve jednou touto verzí: její databáze se tím aktualizuje.
 :::
 
 **Import z VVV**<br/>

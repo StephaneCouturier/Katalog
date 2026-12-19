@@ -17,7 +17,7 @@ Tato stránka popisuje stránku **Záloha**, kde se soubory kopírují nebo pře
 ## Pojmy {#concepts}
 
 ### Odkazy
-**Odkaz** spojuje **zdrojový** katalog s **cílovým** katalogem, do kterého se jeho soubory zálohují. Oba jsou katalogy kolekce (viz [Zařízení](Devices#model)): chcete-li zálohovat složku na externí disk, musí mít složka i záložní složka na disku nejprve každá svůj katalog (viz [Vytvořit](Create)).
+**Odkaz** spojuje **zdrojový** katalog s **cílovým** katalogem, do kterého se jeho soubory zálohují. Oba jsou katalogy sbírky (viz [Zařízení](Devices#model)): chcete-li zálohovat složku na externí disk, musí mít složka i záložní složka na disku nejprve každá svůj katalog (viz [Vytvořit](Create)).
 
 Katalog porovná oba katalogy, najde soubory zdroje, které **v cíli chybí**, a pak je zkopíruje nebo přesune. Nepotřebuje žádný externí nástroj.
 
@@ -96,7 +96,7 @@ Když ještě žádný odkaz neexistuje, stránka to oznámí a *Přidat* vytvo�
 | *Název* | Název odkazu. Tlačítko vedle (*Automaticky vygenerovat název*) vytvoří `<zdroj> -> <cíl>`. |
 | *Typ* | *Záloha* (kopírování) nebo *Archiv* (přesun), viz [výše](#type). |
 | *Složky* | *Zahrnout prázdné* (ve výchozím stavu zaškrtnuto): složky, které nic neobsahují, žádný soubor ani podsložku, se v cíli také vytvoří. Nezaškrtnuto: vytvoří se pouze složky, které něco obsahují. Nikdy neodstraní složku, která již v cíli je. |
-| *Přesné kopírování* | *Přesně zrcadlit strukturu složek (výchozí)*: každý soubor se zkopíruje na své vlastní místo, i když stejný soubor už je jinde v cíli. Nezaškrtnuto: soubor se přeskočí, když soubor se stejným názvem a velikostí už je kdekoli v cíli: žádné duplikáty. U archivu vždy vypnuto. |
+| *Přesné kopírování* | *Přesně zrcadlit strukturu složek (výchozí)*: každý soubor se zkopíruje na své vlastní místo, i když stejný soubor už je jinde v cíli. Nezaškrtnuto: soubor se přeskočí, když soubor se stejným názvem a velikostí už je kdekoli v cíli: žádné duplicity. U archivu vždy vypnuto. |
 | *Při konfliktu* | Viz [konflikty](#conflicts). |
 | *Zdrojový režim* | Viz [zdrojový režim](#source-mode). |
 
@@ -107,7 +107,7 @@ Když ještě žádný odkaz neexistuje, stránka to oznámí a *Přidat* vytvo�
 * shrnutí: soubory ke kopírování nebo přesunutí, konflikty, soubory, které už v cíli jsou, a upozornění, když je zdroj nebo cíl offline,
 * [kontrola místa](#space) v cíli,
 * seznam souborů s jejich *Stav* (*Kopírovat*, *Přesunout* nebo *Konflikt*), *Název souboru*, *Cesta* a *Velikost*,
-* *Exportovat do CSV* uloží seznam do složky kolekce (v režimu *Hostováno* do domovské složky) a ukáže cestu k souboru; kliknutím na ni se soubor otevře.
+* *Exportovat do CSV* uloží seznam do složky sbírky (v režimu *Hostováno* do domovské složky) a ukáže cestu k souboru; kliknutím na ni se soubor otevře.
 
 ![Náhled zálohy: shrnutí, kontrola místa a seznam souborů](/img/backup_03_preview.png)
 
@@ -135,7 +135,7 @@ Když ještě žádný odkaz neexistuje, stránka to oznámí a *Přidat* vytvo�
 | *Duplikovat* | Vytvoří nový odkaz se stejným nastavením k úpravě. |
 | *Replikovat adresáře* | Vytvoří v cíli strukturu složek zdroje, bez souborů. Výsledek uvede vytvořené složky, již existující složky a chyby. |
 | *Invertovat (prohodit zdroj a cíl)* | Prohodí zdroj a cíl, například pro obnovu. Když název obsahuje šipku, prohodí se i jeho dvě poloviny. |
-| *Exportovat do CSV* | Vypočítá náhled tohoto odkazu, pak uloží jeho seznam souborů do souboru CSV ve složce kolekce (v režimu *Hostováno* do domovské složky) a ukáže cestu k souboru; kliknutím na ni se soubor otevře. |
+| *Exportovat do CSV* | Vypočítá náhled tohoto odkazu, pak uloží jeho seznam souborů do souboru CSV ve složce sbírky (v režimu *Hostováno* do domovské složky) a ukáže cestu k souboru; kliknutím na ni se soubor otevře. |
 | *Smazat* | Po potvrzení smaže odkaz. Žádného souboru ve zdroji ani v cíli se to nedotkne. |
 
 ### Profil LuckyBackup {#luckybackup}

@@ -11,22 +11,22 @@ Katalog vytváří <b>rejstříky, takže můžete prohledávat celou svou sbír
 
 - **Katalogizujte vše**: vytvářejte podrobné rejstříky souborů libovolného úložného zařízení.
 - **Vyhledávejte offline**: najděte soubory bez připojení původního zařízení.
-- **Organizujte kolekci**: spravujte úložná zařízení a jejich katalogy v jedné hierarchii.
+- **Organizujte sbírku**: spravujte úložná zařízení a jejich katalogy v jedné hierarchii.
 - **Zálohujte**: kopírujte nebo přesouvejte soubory, které v záloze chybí, pomocí katalogů.
 
 ![Okno Katalogu: stránky Výběr, Vyhledávání a Výsledky vedle sebe](/img/interface_01_overview.png)
 
 ## Stránky
-Okno zobrazuje vlevo stránku **[Výběr](Selection)**: strom všech zařízení kolekce. Výběr zařízení určuje rozsah ostatních stránek. Každá funkce se otevírá jako stránka vedle ní, z postranního panelu (viz [Rozhraní](Interface)):
+Okno zobrazuje vlevo stránku **[Výběr](Selection)**: strom všech zařízení sbírky. Výběr zařízení určuje rozsah ostatních stránek. Každá funkce se otevírá jako stránka vedle ní, z postranního panelu (viz [Rozhraní](Interface)):
 
 1. [Vyhledávejte](Search) soubory na všech úložných zařízeních, **aniž by musela být připojena**, a pracujte s [výsledky](SearchResults).
 1. Organizujte [Zařízení](Devices) a jejich katalogy v jedné hierarchii, s **virtuálními** zařízeními pro jejich seskupení, a [upravujte](DevicesEdit) je.
 1. [Prozkoumejte](Explore) složky a soubory katalogu.
 1. [Vytvářejte](Create) katalogy souborů.
 1. Kopírujte nebo přesouvejte soubory pomocí odkazů [Zálohy](BackUp) a kontrolujte pokrytí záloh.
-1. Sledujte růst kolekce ve [Statistice](Statistics).
-1. Přiřazujte složkám [Štítky](Tags) pro další možnosti vyhledávání.
-1. Nastavte kolekci a aplikaci v [Nastavení](Settings): datový režim, import, téma, jazyk.
+1. Sledujte růst sbírky ve [Statistice](Statistics).
+1. Přiřazujte složkám [Značky](Tags) pro další možnosti vyhledávání.
+1. Nastavte sbírku a aplikaci v [Nastavení](Settings): datový režim, import, téma, jazyk.
 
 ---
 ## Hlavní funkce
@@ -35,12 +35,12 @@ Okno zobrazuje vlevo stránku **[Výběr](Selection)**: strom všech zařízení
 - **[Rozpoznání typu souboru](Create#file-type)**: typ každého souboru se určuje podle přípony, pro stovky formátů.
 - **[Možnosti katalogu](Create#content-options)**: zahrnout pouze jeden [typ souborů](Create#file-type), podsložky nebo ne, [skryté soubory](Create#include-hidden-files) a [vyloučit složky nebo soubory](Create#global-parameters).
 - **[Extrakce metadat](Create#include-metadata)**: rozměry obrázků a videí, délka videí a zvukových souborů, umělec a album hudby nebo jakákoli metadata jiných typů souborů.
-- **[Kontrolní součet souborů](Create#include-checksum)**: kontrolní součty SHA-256 pro přesné hledání duplikátů a rozdílů a pro ověřování souborů.
-- **[Štítky složek](Tags)**: organizujte a třiďte složky vlastními štítky.
+- **[Kontrolní součet souborů](Create#include-checksum)**: kontrolní součty SHA-256 pro přesné hledání duplicit a rozdílů a pro ověřování souborů.
+- **[Značky složek](Tags)**: organizujte a třiďte složky vlastními značkami.
 
 ### Vyhledávání a objevování
 - **[Kritéria vyhledávání](Search)**: hledejte soubory podle názvu (více textů, vyloučení, regulární výrazy), složky, velikosti, data, typu souboru a metadat.
-- **[Hledání duplikátů](Search#duplicates-on)**: najděte duplicitní soubory napříč zařízeními.
+- **[Hledání duplicit](Search#duplicates-on)**: najděte duplicitní soubory napříč zařízeními.
 - **[Hledání rozdílů](Search#differences-on)**: zobrazte rozdíly mezi dvěma zařízeními, například mezi složkou a její zálohou.
 - **[Akce s výsledky](SearchResults#batch-process)**: filtrujte výsledky, exportujte je, ověřujte kontrolní součty, extrahujte metadata, přesouvejte do koše.
 
@@ -48,13 +48,13 @@ Okno zobrazuje vlevo stránku **[Výběr](Selection)**: strom všech zařízení
 - **[Hierarchie zařízení](Devices#model)**: fyzická skupina, úložná zařízení a katalogy a virtuální skupiny.
 - **[Aktualizace](Devices#context-menu)**: udržujte katalogy aktuální, po jednom nebo všechny dostupné najednou.
 - **[Změny cesty](DevicesEdit#path-change)**: když je disk připojen jinde, opravte všechny jeho katalogy během několika sekund, bez čtení disku.
-- **[Import a aktualizace kolekce](Settings#import-update)**: importujte zařízení z jiné kolekce Katalogu nebo z VVV a později je obnovte.
+- **[Import a aktualizace sbírky](Settings#import-update)**: importujte zařízení z jiné sbírky Katalogu nebo z VVV a později je obnovte.
 
 ### Analýza a správa
 - **[Průzkumník souborů](Explore)**: procházejte obsah katalogu, jako by bylo zařízení připojeno, s velikostí každé složky.
-- **[Statistika](Statistics)**: sledujte růst kolekce a úložného místa.
+- **[Statistika](Statistics)**: sledujte růst sbírky a úložného místa.
 - **[Záloha a archivace](BackUp)**: kopírujte nebo přesouvejte soubory mezi katalogy, zobrazte náhled, spusťte více odkazů najednou a kontrolujte pokrytí.
-- **[Datové režimy](Settings#database-memory-mode)**: uchovávejte kolekci ve složce souborů, v databázi SQLite nebo v hostované databázi.
+- **[Datové režimy](Settings#database-memory-mode)**: uchovávejte sbírku ve složce souborů, v databázi SQLite nebo v hostované databázi.
 
 ### Katalog 2
 Katalog 2 zůstává k dispozici, s vlastní [dokumentací](Katalog2), včetně [příkazového řádku](k2/CommandLines) (Linux).
@@ -119,4 +119,4 @@ Dokumentace je k dispozici v těchto jazycích:
 
 ---
 
-**Jste připraveni organizovat svou kolekci souborů?** Začněte s **[Tutoriálem](tutorial)** a vytvořte svůj první katalog za méně než 5 minut.
+**Jste připraveni organizovat svou sbírku souborů?** Začněte s **[Tutoriálem](tutorial)** a vytvořte svůj první katalog za méně než 5 minut.

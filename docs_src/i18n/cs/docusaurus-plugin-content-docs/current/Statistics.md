@@ -27,12 +27,12 @@ Velikosti se zobrazují v jednotce odpovídající hodnotám (KiB, MiB, GiB nebo
 
 | Možnost | Účinek |
 |---------|--------|
-| *Zdroj* | *všechny záznamy*, *pouze aktualizace* nebo *pouze snímky*. Snímky dávají pravidelné body pro celou kolekci; aktualizace přidávají bod při každé aktualizaci zařízení. |
+| *Zdroj* | *všechny záznamy*, *pouze aktualizace* nebo *pouze snímky*. Snímky dávají pravidelné body pro celou sbírku; aktualizace přidávají bod při každé aktualizaci zařízení. |
 | *Data* | *Celková velikost souboru* nebo *Počet souborů*. |
 | *Od data* | Zobrazí pouze záznamy od tohoto data. *Vyberte datum* otevře dialog s rychlými volbami (*Před 1 dnem*, *Před 1 týdnem*, *Před 1 měsícem*, *Před 1 rokem*); *Vymazat* znovu zobrazí všechny záznamy. |
 | *Zobrazte každou hodnotu* | Označí každý záznam bodem na čarách. |
 
-Možnosti se ukládají pro kolekci.
+Možnosti se ukládají pro sbírku.
 
 ## Přiblížení {#zoom}
 * **Kliknutím a tažením** přes graf přiblížíte danou oblast.

@@ -12,22 +12,22 @@ Tato stránka je kopií dokumentace **Katalog 2** (2.13), uchovanou pro informac
 
 ## Shrnutí
 Tato stránka popisuje všechny funkce obrazovky **Nastavení** a jak je používat.
-* Správa dat a kolekcí
-  * Složka kolekce a datový režim (Paměť / Soubor / Hostovaný)
-  * [Import a aktualizace kolekce](Settings#import-update): importovat zařízení z jiné kolekce nebo aktualizovat dříve importovaná zařízení
+* Správa dat a sbírek
+  * Složka sbírky a datový režim (Paměť / Soubor / Hostovaný)
+  * [Import a aktualizace sbírky](Settings#import-update): importovat zařízení z jiné sbírky nebo aktualizovat dříve importovaná zařízení
   * [Složka obrázků](Settings#images-folder): nastavit umístění obrázků zařízení
 * Jazyk a téma
 * O aplikaci
 
 ![Přehled obrazovky Nastavení](/img/k2/screen_settings_01.png)
 
-## Správa dat a kolekcí
+## Správa dat a sbírek
 
-### Kolekce {#collection}
+### Sbírka {#collection}
 
-Kolekce je jediná skupina zařízení a všech souvisejících informací, jako jsou statistiky.<br/>
-Složka *Kolekce* je složka ve vašem počítači, kde jsou uložena všechna data kolekce.<br/>
-Je možné mít více kolekcí.
+Sbírka je jediná skupina zařízení a všech souvisejících informací, jako jsou statistiky.<br/>
+Složka sbírky je složka ve vašem počítači, kde jsou uložena všechna data sbírky.<br/>
+Je možné mít více sbírek.
 
 ### Datové režimy
 Katalog poskytuje 3 "*Datové režimy*" nebo různé způsoby ukládání a práce s daty.
@@ -37,19 +37,19 @@ Poznámka: Změna režimu vyžaduje kliknutí na *Použít a restartovat*.
 | Režim | Typ databáze | Ukládání dat | Soubory | Rychlost vyhledávání | Rychlost katalogizace |
 | -------| -------------------|---|---|---|---|
 | **Paměť** | paměť počítače | v souborech .csv oddělených tabulátorem (pro zařízení, statistiky atd.) a v souborech .idx (pro seznamy souborů katalogů) | Lepší pro pravidelnou synchronizaci souborů do cloudu | Nejvyšší rychlost vyhledávání, jakmile jsou katalogy v paměti (delší čas při prvním použití katalogu) | Mírně rychlejší |
-| **Soubor** (výchozí) | Soubor SQLite, nízké využití paměti | vše v souboru SQLite | všechna data v jednom souboru, který může narůst na několik set MB | Rychlejší pro první vyhledávání, pomalejší pro opakované vyhledávání ve velké kolekci | Mírně pomalejší |
-| **Hostovaný** | Server MySQL/MariaDB | všechna data uložena na hostovaném databázovém serveru | Data centralizována na serveru, přístupná z více počítačů v síti | Výkon dotazů na straně serveru, vhodné pro velké kolekce | Mírně pomalejší (síťová režie) |
+| **Soubor** (výchozí) | Soubor SQLite, nízké využití paměti | vše v souboru SQLite | všechna data v jednom souboru, který může narůst na několik set MB | Rychlejší pro první vyhledávání, pomalejší pro opakované vyhledávání ve velké sbírce | Mírně pomalejší |
+| **Hostovaný** | Server MySQL/MariaDB | všechna data uložena na hostovaném databázovém serveru | Data centralizována na serveru, přístupná z více počítačů v síti | Výkon dotazů na straně serveru, vhodné pro velké sbírky | Mírně pomalejší (síťová režie) |
 
 ![Diagram datových režimů](/img/settings_database-model.png)
 
 ### Paměťový režim databáze {#database-memory-mode}
-![Nastavení paměťového režimu zobrazující cestu ke složce kolekce a související možnosti](/img/k2/screen_settings_02_memory.png)
+![Nastavení paměťového režimu zobrazující cestu ke složce sbírky a související možnosti](/img/k2/screen_settings_02_memory.png)
 
-Akce složky kolekce:
-* Zadat cestu ke složce Kolekce a stisknutím klávesy Enter načíst kolekci
-* Vybrat cestu ke složce Kolekce a načíst kolekci
-* Otevřít složku kolekce ve výchozím správci souborů systému
-* *Exportovat do souboru SQLite*: exportovat kolekci do jediného souboru SQLite, pro přechod na režim *Soubor*
+Akce složky sbírky:
+* Zadat cestu ke složce sbírky a stisknutím klávesy Enter načíst sbírku
+* Vybrat cestu ke složce sbírky a načíst sbírku
+* Otevřít složku sbírky ve výchozím správci souborů systému
+* *Exportovat do souboru SQLite*: exportovat sbírku do jediného souboru SQLite, pro přechod na režim *Soubor*
 
 Nastavení pro paměťový režim:
 * *Záloha*: povolit nebo zakázat (výchozí) uchování kopie katalogu před jeho aktualizací (kopie bude mít příponu `.bak`)
@@ -59,17 +59,17 @@ Nastavení pro paměťový režim:
 ### Režim databázového souboru
 ![Nastavení souborového režimu zobrazující cestu k databázovému souboru a související možnosti](/img/k2/screen_settings_03_file.png)
 
-Akce souboru kolekce:
-* Zadat cestu k souboru a stisknutím klávesy Enter načíst kolekci
-* *Vybrat a otevřít databázový soubor*: vybrat a načíst existující soubor kolekce
+Akce souboru sbírky:
+* Zadat cestu k souboru a stisknutím klávesy Enter načíst sbírku
+* *Vybrat a otevřít databázový soubor*: vybrat a načíst existující soubor sbírky
 * *Upravit*: Otevřít databázi SQLite v editoru databáze (např. [SQLite Browser](http://sqlitebrowser.org))
-* *Nový*: Vytvořit nový soubor kolekce a načíst jej
-* *Exportovat do paměťového režimu (csv)*: exportovat kolekci do souborů CSV a indexů, pro přechod na režim *Paměť*
+* *Nový*: Vytvořit nový soubor sbírky a načíst jej
+* *Exportovat do paměťového režimu (csv)*: exportovat sbírku do souborů CSV a indexů, pro přechod na režim *Paměť*
 
 ### Hostovaný režim databáze
 ![Nastavení hostovaného režimu zobrazující pole pro připojení k serveru](/img/k2/screen_settings_05_hosted.png)
 
-Data kolekce jsou uložena v databázi hostované na lokálním nebo síťovém serveru (MySQL/MariaDB).
+Data sbírky jsou uložena v databázi hostované na lokálním nebo síťovém serveru (MySQL/MariaDB).
 
 Nastavení připojení:
 * **Název hostitele** — název hostitele nebo IP adresa databázového serveru (výchozí: `localhost`)
@@ -81,9 +81,9 @@ Nastavení připojení:
 Vyplňte všechna pole a klikněte na *Použít a restartovat* pro připojení.
 
 #### Export
-Hostovanou kolekci lze exportovat do lokálního formátu pro offline použití nebo sdílení:
-* *Exportovat do souboru SQLite*: exportovat celou hostovanou kolekci do lokálního souboru SQLite (režim *Soubor*)
-* *Exportovat do paměťového režimu (csv)*: exportovat kolekci do souborů CSV a indexů (režim *Paměť*)
+Hostovanou sbírku lze exportovat do lokálního formátu pro offline použití nebo sdílení:
+* *Exportovat do souboru SQLite*: exportovat celou hostovanou sbírku do lokálního souboru SQLite (režim *Soubor*)
+* *Exportovat do paměťového režimu (csv)*: exportovat sbírku do souborů CSV a indexů (režim *Paměť*)
 
 #### Zabezpečení
 * Jsou přijímány pouze **lokální** (localhost, 127.x.x.x) a **privátní síťové** (192.168.x.x, 10.x.x.x, 172.16-31.x.x) názvy hostitelů. Veřejné IP adresy a názvy domén jsou odmítnuty.
@@ -94,9 +94,9 @@ Hostovanou kolekci lze exportovat do lokálního formátu pro offline použití 
 * Databáze musí na serveru již existovat (Katalog automaticky vytvoří potřebné tabulky).
 * Musí být nainstalován odpovídající ovladač Qt SQL (`QMYSQL` pro MySQL/MariaDB).
 
-### Přehled exportů kolekcí
+### Přehled exportů sbírek
 
-Každý režim lze exportovat do jiného formátu. Exportované kolekce lze poté přímo otevřít v cílovém režimu nebo je použít jako zdroj pro import zařízení do jiné kolekce (viz [Import a aktualizace](#import-update)).
+Každý režim lze exportovat do jiného formátu. Exportované sbírky lze poté přímo otevřít v cílovém režimu nebo je použít jako zdroj pro import zařízení do jiné sbírky (viz [Import a aktualizace](#import-update)).
 
 | Aktuální režim | Export do souboru SQLite | Export do paměťového režimu |
 |---|---|---|
@@ -104,20 +104,20 @@ Každý režim lze exportovat do jiného formátu. Exportované kolekce lze pot�
 | **Soubor** | — | ✅ |
 | **Hostovaný** | ✅ | ✅ |
 
-> Import a aktualizace z hostované kolekce vyžadují mezikrok exportu: nejprve exportujte do režimu Soubor nebo Paměť, poté použijte exportovanou kolekci jako zdroj importu.
+> Import a aktualizace z hostované sbírky vyžadují mezikrok exportu: nejprve exportujte do režimu Soubor nebo Paměť, poté použijte exportovanou sbírku jako zdroj importu.
 
 ### Import a aktualizace {#import-update}
 
 <!-- screenshot: screen_import_01.png -->
 
-Katalog umožňuje importovat zařízení z jiné kolekce nebo obnovit obsah katalogů dříve importovaných zařízení při změně zdroje.
+Katalog umožňuje importovat zařízení z jiné sbírky nebo obnovit obsah katalogů dříve importovaných zařízení při změně zdroje.
 
 **Zdroj a cíl**
 
-* **Zdrojová** kolekce je existující kolekce Katalog otevřená pouze pro čtení — nikdy není změněna.
-* **Cílová** kolekce je aktuálně aktivní kolekce, do které jsou přidána zařízení a katalogy.
+* **Zdrojová** sbírka je existující sbírka Katalog otevřená pouze pro čtení — nikdy není změněna.
+* **Cílová** sbírka je aktuálně aktivní sbírka, do které jsou přidána zařízení a katalogy.
 
-![Stránka Nastavení zobrazující příklad importované kolekce](/img/k2/screen_settings_06_import_collection.png)
+![Stránka Nastavení zobrazující příklad importované sbírky](/img/k2/screen_settings_06_import_collection.png)
 
 **Co se importuje**
 
@@ -127,11 +127,11 @@ Jsou přenesena zařízení, jejich katalogy, indexy souborů katalogů, statist
 
 | Operace | Popis |
 |---|---|
-| *Importovat vybrané zařízení* | Importuje jedno zařízení a veškerý jeho obsah ze zdroje do cíle. Vybrat zdrojovou kolekci, zvolit zařízení ve stromu zdroje a kliknout na *Importovat vybrané zařízení*. Výběr kořene kolekce importuje všechna zařízení a zároveň zahrnuje štítky. |
+| *Importovat vybrané zařízení* | Importuje jedno zařízení a veškerý jeho obsah ze zdroje do cíle. Vybrat zdrojovou sbírku, zvolit zařízení ve stromu zdroje a kliknout na *Importovat vybrané zařízení*. Výběr kořene sbírky importuje všechna zařízení a zároveň zahrnuje štítky. |
 | *Aktualizovat vybrané zařízení* | Obnoví obsah katalogů dříve importovaného zařízení nejnovějšími daty ze zdroje. Zdroj je znovu otevřen automaticky — není třeba ho znovu vyhledávat. Kontejnerová zařízení v cílové hierarchii nejsou dotčena. |
 
 :::note
-*Aktualizovat vybrané zařízení* je aktivní pouze tehdy, když vybrané zařízení (nebo některý z jeho potomků) bylo dříve importováno a stále má platný odkaz na zdrojovou kolekci.
+*Aktualizovat vybrané zařízení* je aktivní pouze tehdy, když vybrané zařízení (nebo některý z jeho potomků) bylo dříve importováno a stále má platný odkaz na zdrojovou sbírku.
 :::
 
 **Zpráva o aktualizaci**
@@ -144,17 +144,17 @@ Po dokončení aktualizace zobrazí Katalog souhrn změn:
 
 Stav operace (probíhá, dokončeno nebo chyba) se rovněž zobrazuje ve stavovém řádku, v souladu s ostatními operacemi Katalogu.
 
-**Formát zdrojové kolekce**
+**Formát zdrojové sbírky**
 
 | Formát zdroje | Jak otevřít |
 |---|---|
-| **Paměť** (složka CSV) | Vybrat složku kolekce |
+| **Paměť** (složka CSV) | Vybrat složku sbírky |
 | **Soubor** (soubor SQLite `.db`) | Vybrat soubor `.db` |
-| **Hostovaný** (MySQL/MariaDB) | Nejprve exportovat do režimu *Soubor* nebo *Paměť* (viz [export hostovaného režimu](#export)), poté použít exportovanou kolekci jako zdroj |
+| **Hostovaný** (MySQL/MariaDB) | Nejprve exportovat do režimu *Soubor* nebo *Paměť* (viz [export hostovaného režimu](#export)), poté použít exportovanou sbírku jako zdroj |
 
 ### Složka obrázků {#images-folder}
 
-*Složka obrázků* je složka, kde jsou uloženy obrázky zařízení. Jde o nastavení na úrovni kolekce.
+*Složka obrázků* je složka, kde jsou uloženy obrázky zařízení. Jde o nastavení na úrovni sbírky.
 
 * Zadejte cestu přímo do pole a stiskněte Enter, nebo klikněte na *Vybrat* pro procházení složek.
 * Výchozí hodnota: `<složka_kolekce>/images`, pokud není nastavena.
@@ -195,6 +195,6 @@ Příklady:
 
 Zkopírovaný text obsahuje: verzi a datum vydání Katalogu, verze Qt a KDE Frameworks, operační systém, jádro a architekturu procesoru, jazyk rozhraní a režim databáze s verzí jejího schématu.
 
-Záměrně neobsahuje nic, co by identifikovalo vás nebo vaše data, takže jej můžete bez obav zveřejnit: žádné cesty k souborům ani složkám, žádný název kolekce, žádný název počítače ani uživatelské jméno a nic o připojení k hostované databázi — žádnou adresu, název databáze, uživatele ani heslo.
+Záměrně neobsahuje nic, co by identifikovalo vás nebo vaše data, takže jej můžete bez obav zveřejnit: žádné cesty k souborům ani složkám, žádný název sbírky, žádný název počítače ani uživatelské jméno a nic o připojení k hostované databázi — žádnou adresu, název databáze, uživatele ani heslo.
 
 Samotný zkopírovaný text je vždy v angličtině bez ohledu na jazyk rozhraní: anglické názvy polí zajišťují, že vývojáři přečtou každé hlášení chyby. Přeložené je pouze tlačítko a jeho potvrzovací zpráva.

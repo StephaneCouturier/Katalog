@@ -65,7 +65,7 @@ Kliknutí pravým tlačítkem na adresář v levém panelu zobrazí:
 
 ![Kontextová nabídka adresáře s možností označit složku](/img/k2/explore_02_context.png)
 
-- *Označit tuto složku* — otevře obrazovku [Štítky](Tags) s předvyplněnou touto složkou pro přiřazení štítku.
+- *Označit tuto složku značkou* — otevře obrazovku [Značky](Tags) s předvyplněnou touto složkou pro přiřazení značky.
 
 ## Kontextová nabídka souborů a složek (kliknutí pravým tlačítkem) {#file-context-menu}
 

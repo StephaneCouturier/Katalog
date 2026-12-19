@@ -8,7 +8,7 @@ version: "2.13"
 Tato stránka popisuje všechny funkce zobrazení **Seznam katalogů** na obrazovce [Zařízení](Devices).
 
 *Katalog* je index souborů z daného adresáře označovaného jako **cesta** katalogu.<br/>
-**Seznam katalogů** zobrazuje všechny katalogy [Kolekce](Settings#collection), filtrované podle panelu [Výběr](Selection).
+**Seznam katalogů** zobrazuje všechny katalogy [Sbírky](Settings#collection), filtrované podle panelu [Výběr](Selection).
 
 ![Seznam katalogů zobrazující názvy, cesty, počty souborů a přidružená úložná zařízení](/img/k2/devices_catalogs_01.png)
 
@@ -46,7 +46,7 @@ Kliknutím pravým tlačítkem na katalog se otevře kontextová nabídka:
 | *Ověřit kontrolní součty* | Vždy | Přepočítá a porovná kontrolní součty všech souborů v katalogu |
 | *Filelight* | Pouze aktivní katalog | Otevře [Filelight](https://apps.kde.org/filelight/) ve zdrojové cestě katalogu |
 | *Zrušit přiřazení tohoto katalogu* | Katalog přiřazen do virtuální skupiny | Odebere katalog z jeho virtuální skupiny (katalog samotný není smazán) |
-| *Smazat tento katalog* | Katalogy fyzické skupiny a exporty | Trvale odstraní katalog z kolekce |
+| *Smazat tento katalog* | Katalogy fyzické skupiny a exporty | Trvale odstraní katalog ze sbírky |
 | *Rozdělit katalog podle podadresáře* | Zařízení katalog | Rozdělí katalog na jeden katalog na každý bezprostřední podadresář plus jeden pro soubory v kořenové složce — viz [Rozdělení katalogu](#split-catalog) |
 | *Rozdělit katalog podle typu souboru* | Zařízení katalog | Rozdělí katalog na jeden katalog na každý typ souboru — viz [Rozdělení katalogu](#split-catalog) |
 

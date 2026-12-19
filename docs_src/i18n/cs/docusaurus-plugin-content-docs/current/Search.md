@@ -12,8 +12,8 @@ Tato stránka popisuje stránku **Vyhledávání**: kritéria vyhledávání, sp
   * [název souboru](#search-text-criteria), s jedním nebo více hledanými texty,
   * [atributy souboru](#file-criteria): typ, velikost a datum,
   * [metadata souboru](#file-metadata-criteria): text, rozměry obrázku nebo videa, délka,
-  * [kritéria složky](#folder-criteria): zobrazit pouze složky nebo pouze složky se štítkem,
-  * hledání [duplikátů](#duplicates-on) nebo [rozdílů](#differences-on) mezi 2 zařízeními.
+  * [kritéria složky](#folder-criteria): zobrazit pouze složky nebo pouze složky se značkou,
+  * hledání [duplicit](#duplicates-on) nebo [rozdílů](#differences-on) mezi 2 zařízeními.
 * Znovu použijte kritéria předchozího vyhledávání z [historie](#search-history).
 
 Výsledky se otevírají na stránce **Výsledky**, vpravo od stránky Vyhledávání: viz [Výsledky vyhledávání](SearchResults).
@@ -111,10 +111,10 @@ Kritéria pro informace uložené uvnitř souborů. Vyžadují katalogy vytvoře
 #### ve výsledcích zobrazí pouze složky
 Výsledkem jsou složky, které obsahují odpovídající soubory, místo samotných souborů.
 
-#### Štítek {#tags-criteria}
-Pouze soubory ve složkách, které mají tento štítek. Štítky se přiřazují na stránce [Štítky](Tags).
+#### Značka {#tags-criteria}
+Pouze soubory ve složkách, které mají tuto značku. Značky se přiřazují na stránce [Značky](Tags).
 
-### Duplikáty {#duplicates-on}
+### Duplicity {#duplicates-on}
 Najde soubory, které jsou pravděpodobně tentýž soubor na více místech.
 
 *Na*: co musí mít dva soubory společné, jedno nebo více z:
@@ -129,16 +129,16 @@ Najde soubory, které jsou pravděpodobně tentýž soubor na více místech.
 Kontrolní součty jsou k dispozici pouze pro katalogy vytvořené nebo aktualizované s volbou *Zahrnout kontrolní součet* (viz [Vytvořit](Create)).
 
 *Rozsah*:
-* *V rámci vybraného zařízení*: duplikáty uvnitř vybraného zařízení,
-* *Porovnat dvě zařízení*: duplikáty mezi *Zařízení 1* a *Zařízení 2*, například mezi počítačem a starým notebookem.
+* *V rámci vybraného zařízení*: duplicity uvnitř vybraného zařízení,
+* *Porovnat dvě zařízení*: duplicity mezi *Zařízení 1* a *Zařízení 2*, například mezi počítačem a starým notebookem.
 
 ### Rozdíly {#differences-on}
-Porovná dvě zařízení, *Mezi* a *A*, například složku a její zálohu. Najde soubory, které jsou jen v jednom z nich, nebo jsou v obou, ale s odlišnou hodnotou v polích zvolených v *Na*: *Název*, *Velikost*, *Datum*, *Kontrolní součet* (`=` nebo `≠`, jako u Duplikátů).
+Porovná dvě zařízení, *Mezi* a *A*, například složku a její zálohu. Najde soubory, které jsou jen v jednom z nich, nebo jsou v obou, ale s odlišnou hodnotou v polích zvolených v *Na*: *Název*, *Velikost*, *Datum*, *Kontrolní součet* (`=` nebo `≠`, jako u Duplicit).
 
 Rozdíly jsou k dispozici pouze při vyhledávání v *Katalogy*.
 
 :::note
-*Duplikáty* a *Rozdíly* nelze používat současně.
+*Duplicity* a *Rozdíly* nelze používat současně.
 :::
 
 ## Spuštění vyhledávání {#running}
@@ -160,7 +160,7 @@ Vyhledávání nelze spustit, dokud se vytváří katalog nebo aktualizuje zař�
 
 ![Historie vyhledávání: minulá vyhledávání s datem, zařízením a kritérii](/img/search_03_history.png)
 
-Každé vyhledávání se ukládá do historie kolekce, s kritérii a zařízením, ve kterém bylo spuštěno.
+Každé vyhledávání se ukládá do historie sbírky, s kritérii a zařízením, ve kterém bylo spuštěno.
 
 *Historie* otevře seznam minulých vyhledávání. Každý řádek ukazuje datum, prohledané zařízení (nebo *Všechno*) a shrnutí kritérií.<br/>
 Kliknutí na řádek **obnoví všechna jeho kritéria a vybrané zařízení**. Klikněte na *Vyhledávání* pro opětovné spuštění.
