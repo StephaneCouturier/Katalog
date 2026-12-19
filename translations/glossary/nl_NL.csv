@@ -1,0 +1,19 @@
+term,approved,stems,forbidden,note
+Device,Apparaat,appara,,
+Virtual device,Virtueel apparaat,virtue|appara,,To review: no consistent wording found.
+Catalog,Catalogus,catalo,,
+Collection,Collectie,collec,,"To review: most texts use 'collectie' (68%), the single-word translation is 'Verzameling'. Approved set to the majority; its base form is to confirm. To review: 'verza…' is also used (24% of texts)."
+Storage,Opslag,opsl,,
+Tag,Tag,tag,,
+Label,Label,labe,,
+Selection,Selectie,select,,
+Search,Zoeken,zoek,,
+Explore,Verkennen,verken,,
+Statistics,Statistieken,statistie,,
+Backup,Back-up,bac,,
+Snapshot,Snapshot,snapsh,,
+Checksum,Controlesom,controle,,
+Duplicates,Duplicaten,duplica,,
+Settings,Instellingen,instellin,,
+Folder,Map,map,,
+Path,Pad,pad,,

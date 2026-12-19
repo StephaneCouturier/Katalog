@@ -1,0 +1,19 @@
+term,approved,stems,forbidden,note
+Device,Uređaj,uređ,,
+Virtual device,Virtualni uređaj,virtua|uređ,,To review: no consistent wording found.
+Catalog,Katalog,katal,,
+Collection,Kolekcije,kolekc,,"To review: most texts use 'kolekcije' (56%), the single-word translation is 'Zbirka'. Approved set to the majority; its base form is to confirm. To review: 'zbirk…' is also used (44% of texts)."
+Storage,Pohranište,pohrani,,
+Tag,Oznaka,ozna,,
+Label,Oznaka,ozna,,
+Selection,Odabir,odab,,
+Search,Pretraži,pretra,,
+Explore,Istraži,istra,,
+Statistics,Statistike,statist,,
+Backup,Sigurnosna kopija,sigurno|kopi,,
+Snapshot,Snimka,snim,,
+Checksum,Kontrolna suma,kontro|sum,,
+Duplicates,Duplikati,duplik,,
+Settings,Postavke,postav,,
+Folder,Mapa,map,,
+Path,Putanja,putan,,

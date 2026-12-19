@@ -74,10 +74,13 @@ rather than assumed:
 **In scope:** resolving the interface language on a new install, migrating and
 sanitising a stored language code, what is allowed to write the stored language,
 what the Settings language control displays, and the ban on depending on the
-order of the supported-language list. K2 and K3 equally.
+order of the supported-language list. K2 and K3 equally. Since issue #834 also:
+the key-term glossary (one approved word per key term and language), the
+product name staying untranslated, and the report-only check script that
+verifies translations against the glossary and for character errors.
 
-**Out of scope (non-goals):** the translation pipeline, `.ts` / `.qm` files, the
-K2→K3 context bridge and AI batch-fill (`.claude/agents/translations.md`); adding
+**Out of scope (non-goals):** the rest of the translation pipeline, `.ts` / `.qm`
+files, the K2→K3 context bridge and AI batch-fill (`.claude/agents/translations.md`); adding
 or removing a supported language; the documentation site's own languages; live
 retranslation versus restart, which is an existing difference between the two
 versions and is not changed here.
@@ -104,6 +107,13 @@ Observable behaviour that can be triggered and watched.
 | LNG-F3 | A stored language code that Katalog does not support is replaced by English (US) and rewritten, so that what is stored is always a language the application can actually load. | [Implemented] |
 | LNG-F4 | System-language resolution reads the operating system's **reading-language list** (its UI languages), not its format/region locale. Each tag is normalised to Katalog's code form (`en-US` → `en_US`) and matched in this order: exact match against a supported code; then match on the language part alone, resolving to that language's supported variant (`en` → `en_US`, `pt` → `pt_PT`); then the system format locale, as before; then English (US). The first match wins. **This is the fix for the reported defect's detection path** — see Context. It reaches K2 and K3 together through shared core (`LNG-C3`). | [Implemented] |
 | LNG-F5 | The Settings language control shows the language actually in effect as its selection. When that code is absent from the supported list it shows **English (US)** — which is what `LNG-F3` has already stored, so the control reports the truth rather than substituting a guess. It MUST NOT be left on whatever entry happens to be first. Were English (US) itself ever absent from the supported list, the control shows **no selection** — still never the first entry. Applies to the K2 combo box and the K3 combo box alike. | [Implemented] |
+| LNG-F7 | A stored legacy Slovenian code `si_SI` is migrated to the standard `sl_SI` and rewritten, at K2 and K3 start-up alongside the `LNG-F2` Czech migration. (`si` is Sinhala in ISO 639-1; Slovenian is `sl`.) | [Planned] |
+| LNG-F6 | Error texts raised in core and shown to the user (status bar, error dialogs, import results) are translatable. They are wrapped as `QCoreApplication::translate("MainWindow", ...)`, the existing core precedent, and their English text stays unchanged. The covered texts are listed in `LNG-C7`. (Issue #833 point 6.) | [Planned] |
+| LNG-F8 | Katalog has a list of **key terms** — words that name its own concepts, such as Device, Catalog, Collection and Storage. Each key term has **exactly one approved translation in each language**. Whenever an English source text contains a key term, its translation in every language uses that approved word; grammatical forms of it (plural, case endings and so on) are allowed, a different word is not. Which words are key terms is decided in the glossary files, not in this spec. (Issue #834.) | [Planned] |
+| LNG-F9 | The product name **"Katalog" is never translated**: it appears exactly as "Katalog" in every language, inside any translated text. (Issue #834.) | [Planned] |
+| LNG-F10 | A check script reports every translation whose English source contains a key term but whose translated text contains none of the accepted forms of that term's approved word, and every translation that contains one of the words the glossary lists as rejected for that term. The report names the language, the source text and the term involved. (Issue #834.) | [Planned] |
+| LNG-F11 | The same check script reports character errors in translations: letters from an alphabet the language does not use (for example Cyrillic letters in Latin-script Serbian), accented letters stored as a base letter plus a separate accent mark instead of the single combined character (Unicode NFC form), and translations whose placeholders (`%1`, `%2`…) or markup tags differ from those of the English source. (Issue #834.) | [Planned] |
+| LNG-F12 | The same check script reports any glossary file that is not valid UTF-8 text, naming the file. (Issue #834.) | [Planned] |
 
 ## Constructional requirements — *how it is built / limits / MUST-NOTs*
 
@@ -112,11 +122,20 @@ Boundaries and implementation constraints, not user-visible behaviour.
 | ID | Requirement | Status |
 |----|-------------|--------|
 | LNG-C1 | **No behaviour may depend on the order of the supported-language list, and no control may use list position 0 as an implicit fallback.** A language is always resolved by code lookup. The order is arbitrary: it is roughly alphabetical by code but not consistently so (Greek sits after French), and the entry that happens to be first — Bulgarian — is what the reporter saw as "Russian". Reordering the list, or inserting a language ahead of the first, MUST NOT be able to change which language a user gets. **One consequence to watch when a language is added:** `LNG-F4`'s match on the language part alone is unambiguous only because each supported language appears exactly once in the list. Adding a second variant of a language already present — a `pt_BR` beside `pt_PT` — would make that match resolve to whichever of the two comes first in the list, which is precisely the order dependence this row forbids. Adding such a variant therefore requires the tie to be decided explicitly, not left to the list. | [Implemented] |
-| LNG-C2 | The stored interface language is written **only** as the result of an explicit user choice, or by the first-run, migration and sanitise rules of `LNG-F1`–`LNG-F3`. **Constructing or populating a control MUST NOT write it.** In K2 the language combo's change signal is connected by the generated UI and writes the setting, so adding the first item moves the index from −1 to 0 and stores Bulgarian before the stored value is restored: the population must not emit. This is the mechanism by which a user who never opened the language control can still end up with one stored. | [Implemented] |
+| LNG-C2 | The stored interface language is written **only** as the result of an explicit user choice, or by the first-run, migration and sanitise rules of `LNG-F1`–`LNG-F3` and `LNG-F7`. **Constructing or populating a control MUST NOT write it.** In K2 the language combo's change signal is connected by the generated UI and writes the setting, so adding the first item moves the index from −1 to 0 and stores Bulgarian before the stored value is restored: the population must not emit. This is the mechanism by which a user who never opened the language control can still end up with one stored. | [Implemented] |
 | LNG-C3 | System-language resolution lives in **one** place in shared core (`core/language.cpp`, `Language::getSystemLanguage()`) and is called by both K2 (`qt_widgets/main.cpp`, `qt_widgets/mainwindow_setup.cpp`) and K3 (`qt_quick/main.cpp`). A change to its body changes both versions. K2 being in maintenance mode does not exempt it, and a change here MUST be stated as affecting K2 as well. The repair of `LNG-F4` changes this method's body only — no new core method, no header change. | [Implemented] |
-| LNG-C4 | Supported-language codes are standard locale names (`cs_CZ`, never `cz_CZ`). `LNG-F2` exists because an earlier non-standard code was once stored. | [Implemented] |
-| LNG-C5 | The interface language is stored in the **single application settings file**, not per collection: one file for the whole installation, chosen once at startup between the portable location next to the executable and the user's configuration directory. Opening a different collection does not change which file it is, and does not re-run `LNG-F1`–`LNG-F3`. While K3 is a pre-release it uses its own file name, so K2 and K3 currently store their language **separately** — which is why hardening one version does not harden the other, and why `LNG-F5` and `LNG-C2` are required in both. | [Implemented] |
+| LNG-C4 | Supported-language codes are standard locale names (`cs_CZ`, never `cz_CZ`; `sl_SI`, never `si_SI`). `LNG-F2` and `LNG-F7` exist because earlier non-standard codes were once stored. | [Planned] |
+| LNG-C5 | The interface language is stored in the **single application settings file**, not per collection: one file for the whole installation, chosen once at startup between the portable location next to the executable and the user's configuration directory. Opening a different collection does not change which file it is, and does not re-run `LNG-F1`–`LNG-F3` or `LNG-F7`. While K3 is a pre-release it uses its own file name, so K2 and K3 currently store their language **separately** — which is why hardening one version does not harden the other, and why `LNG-F5` and `LNG-C2` are required in both. | [Implemented] |
 | LNG-C6 | These repairs introduce **no** new user-visible string, and change and remove none. Nothing in the translation files is touched. | [Implemented] |
+| LNG-C7 | The `LNG-F6` change is bounded to **exactly 20 new translation slots plus 1 reuse**, with **no new method and no signature change**. *Import (9):* "Path does not exist: %1", "Source catalog id %1 not found", "Source device id %1 not found", "Failed to begin transaction", "Failed to commit transaction", "No CollectionImport link found for target device", "Failed to begin transaction for update", "Failed to commit update transaction", "No previously imported devices found from this source". *Reuse (1):* "No source collection is open" becomes "No source collection is open." (one-character English change, approved by the maintainer) so that it reuses the existing translated text. *Catalog (7):* "No device or catalog configured", "Catalog operation failed: %1", "Failed to query files for MIME verification", "Failed to query files for metadata extraction", "Failed to prepare temporary table", "Invalid catalog configuration", "Catalog operation failed with exception". *Device update (4):* "Invalid storage device", "Invalid root device provided", "Operation already running", "Operation failed: %1". *Deliberately left out:* "Import cancelled" (unreachable — `requestStop` is never called); "Schema version mismatch: source=%1, target=%2" (embedded in an already translated sentence); database driver texts (they come from the database library). Any string beyond this list needs a new decision. `LNG-C6` still holds for the language-resolution repairs it covers. | [Planned] |
+| LNG-C8 | Only the maintainer may change the approved translation of a key term. Whoever changes one must, in the same change, update every existing translation that uses the old word, so that no language is ever left with two words for the same key term. (Issue #834.) | [Planned] |
+| LNG-C9 | A wording proposed by a contributor or a bug reporter is **never adopted just because it was proposed**. It is first checked against the glossary: if it conflicts with an approved key-term translation it is rejected, unless the maintainer decides to change the approved word itself (which then follows the rule that every translation using it is updated in the same change). (Issue #834.) | [Planned] |
+| LNG-C10 | The glossary lives in the folder `translations/glossary/` as plain CSV files in UTF-8. `terms.csv` is the master list, in English: one row per key term, giving the term, what it means in Katalog, and where in the application it appears. Each language has its own file named by its language code (for example `de_DE.csv`), with the columns `term` (must match a term in `terms.csv`), `approved` (the one approved word), `stems` (the accepted beginnings of its grammatical forms), `forbidden` (synonyms that must not be used) and `note`. When a cell holds several values they are separated by `\|`. This format was chosen so that contributors can read and edit a language's glossary on GitHub (shown as a table, editable in the browser) or in any spreadsheet, one file per language. (Issue #834.) | [Planned] |
+| LNG-C11 | The check script is `translations/scripts/check_translations.py`. It **only reports**: it never modifies a translation file, a glossary file or any other file. (Issue #834.) | [Planned] |
+| LNG-C12 | The translations agent runs the check script after every translation run and deals with what it reports before the run is considered finished. (Issue #834.) | [Planned] |
+| LNG-C13 | The check script may also be offered as a build target that the maintainer runs by hand. If it is, it is never part of the normal build, and its findings never make the normal build fail. (Issue #834.) | [Planned] |
+| LNG-C14 | The translations agent takes key terms and their approved words **from the glossary files** and keeps no term list of its own, so the glossary files are the single place where an approved word is recorded. (Issue #834.) | [Planned] |
+| LNG-C15 | Qt Linguist phrase books may later be generated from the glossary CSV files, so that translators working in Qt Linguist see the approved words as suggestions. Not to be done now; recorded so it is not lost. (Issue #834.) | [Backlog] |
 
 ---
 
@@ -190,6 +209,11 @@ by a macOS tester. Until this list has been walked, the rows above mean *built*.
   exercises the inferred mechanism; it cannot be run on Linux.
 - **LNG-F2** (K2, K3) — Store `cz_CZ` by hand and start. The interface is Czech
   and the stored value has become `cs_CZ`.
+- **LNG-F7 / LNG-C4** (K2, K3) — Store `si_SI` by hand and start. The interface
+  is Slovenian and the stored value has become `sl_SI`. Then remove the stored
+  value: with the operating system's reading language set to Slovenian (`sl-SI`),
+  first start picks Slovenian; with it set to Sinhala (`si-LK`), first start no
+  longer picks Slovenian (Sinhala is unsupported, so English).
 - **LNG-F3 / LNG-F5 / LNG-C1** (K2, K3) — Store a junk code by hand, start, then
   open Settings. The interface is English, the language control shows **English**,
   and no Bulgarian appears anywhere. Click nothing; close the application and
@@ -207,3 +231,35 @@ by a macOS tester. Until this list has been walked, the rows above mean *built*.
   default.
 - **LNG-C6** (K2, K3) — No entry in the translation files is added, changed or
   removed by these repairs.
+- **LNG-F6 / LNG-C7** (K2, K3) — With a non-English interface language, trigger
+  core errors (e.g. import from a missing path, a device update while one is
+  running) and confirm the status bar / dialog / import result shows the
+  translated text. With English, the text is byte-for-byte unchanged. Code review:
+  after `ninja translations_lupdate`, exactly the 20 listed sources are new in the
+  `MainWindow` context, "No source collection is open." matches its existing
+  entry, and no core method or signature was added or changed.
+- **LNG-F8 / LNG-F10** (glossary check) — In a copy of one language's
+  translation file, replace the approved word of a key term with a word listed
+  as forbidden in that language's glossary file, and in another entry remove the
+  key term's word altogether. Run the check script: both entries are reported,
+  with language, source text and term. Restore the file: the report is clean for
+  them. An inflected form of the approved word (for example a plural) is not
+  reported.
+- **LNG-F9** (glossary check) — Search every translation file for "Katalog": it
+  is never translated or transliterated in any language.
+- **LNG-F11** (character check) — In a copy of the Serbian file, put one
+  Cyrillic letter in a translation; in another language, write an accented
+  letter as base letter plus separate accent mark; in a third entry, drop a `%1`.
+  Run the check script: all three are reported.
+- **LNG-F12** (character check) — Save a copy of a glossary file in a non-UTF-8
+  encoding (for example Latin-1 with an accented word). Run the check script: the
+  file is reported by name.
+- **LNG-C11** (code review / run) — Record the checksums of every translation
+  and glossary file, run the check script, and compare: nothing has changed.
+- **LNG-C13** (build) — A normal build does not run the check script, and a
+  check finding does not make the normal build fail.
+- **LNG-C8 / LNG-C9 / LNG-C12 / LNG-C14** (process review) — After a
+  translation run, confirm the translations agent ran the check script, took its
+  key terms from the glossary files only, adopted no reporter wording that
+  conflicts with the glossary, and that any change to an approved word updated
+  every translation using it in the same change.

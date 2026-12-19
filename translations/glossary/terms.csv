@@ -1,0 +1,22 @@
+term,meaning,where
+Katalog,"The product name. Never translated, in any language.",Everywhere
+Collection,"The whole set of data Katalog works on: devices, catalogs, tags, search history, opened as one database or folder.","Settings, Open collection, Import"
+Device,"Generic name for anything in the device tree: a group, a virtual device, a storage device or a catalog.","Devices page, Selection, Search, Statistics"
+Catalog,"An index of the files of one directory (its source path).","Create, Devices, Explore, Search"
+Storage,"A physical drive, disk or other medium where files are stored; it has a mount path and physical space.","Devices, Statistics"
+Virtual device,"A device that groups other devices together; it has no data of its own and adds up the figures of the devices below it.",Devices
+Tag,"A user-defined word attached to folders, to group or find them.","Tags page, Search"
+Label,"The filesystem label of a drive, read from the drive. Not a Tag.","Devices (Storage details)"
+Selection,"The page and panel where the devices to search, explore or analyse are chosen.","Selection page, Search"
+Search,"Finding files in catalogs; also the Search page and the search history.","Search page"
+Explore,"Browsing the folders and files of a catalog.","Explore page"
+Statistics,"Charts of device figures recorded over time.","Statistics page"
+Backup,"Copying the collection's data to a safe place; also the Backup page.","Backup page, Settings"
+Snapshot,"A record of the figures of all devices taken at one moment, for the statistics.","Devices, Statistics"
+Checksum,"A value computed from a file's content (e.g. SHA-256), used to verify files and find duplicates.","Create, Devices, Search"
+Duplicates,"Files found more than once, compared on name, size, date or checksum.","Search"
+Settings,"The application's options.","Settings page"
+Folder,"A directory on a drive.","Everywhere"
+Path,"The location of a file or folder on a drive.","Everywhere"
+Delete,"Removing an item permanently (e.g. a device, a tag). Kept distinct from Clear where a language needs it.",Everywhere
+Clear,"Emptying a field, list or history without deleting the item itself. Kept distinct from Delete where a language needs it.",Everywhere

@@ -1,0 +1,19 @@
+term,approved,stems,forbidden,note
+Device,Périphérique,périphéri,Appareil,Decided: never Appareil.
+Virtual device,Périphérique virtuel,périphéri|virtu,,To review: no consistent wording found.
+Catalog,Catalogue,catalo,,
+Collection,Collection,collect,,
+Storage,Stockage,stocka,,
+Tag,Étiquette,étique,,Decided: Étiquette / Étiquettes; verb 'Étiqueter' (one t).
+Label,Étiquette,étique,,
+Selection,Sélection,sélect,,
+Search,Recherche,recher|cherch,,Noun 'Recherche' and verb 'Chercher' (button) are both accepted.
+Explore,Explorer,explor,,
+Statistics,Statistiques,statistiq,,
+Backup,Sauvegarde,sauvega,,
+Snapshot,Instantané,instant,,
+Checksum,Somme de contrôle,somm|contrô,,
+Duplicates,Doublons,doublo,,
+Settings,Paramètres,paramèt,Réglages,Decided 2026-10-11: never Réglages.
+Folder,Dossier,dossi,,
+Path,Chemin,chem,,
