@@ -5,13 +5,13 @@ version: "3.0"
 ![3.0](https://img.shields.io/badge/Version-3.0-blue)
 
 ## Summary
-This page describes the **Explore** page, which shows the content of **one catalog** as a directory tree and a file list, **even when its device is not connected**:
-* the [directory tree](#directory-tree) of the catalog, on the left,
-* the [file list](#file-list) of the selected folder, on the right, with the size of each sub-folder,
+This page describes the **Explore** page, which shows the content of **one catalog** as a folder tree and a file list, **even when its device is not connected**:
+* the [folder tree](#folder-tree) of the catalog, on the left,
+* the [file list](#file-list) of the selected folder, on the right, with the size of each subfolder,
 * the [context menu](#file-context-menu) of a file or a folder,
-* [tagging a directory](#tag-folder) of the tree.
+* [tagging a folder](#tag-folder) of the tree.
 
-![Explore page: directory tree on the left, file list of the selected folder on the right](/img/explore_01_overview.png)
+![Explore page: folder tree on the left, file list of the selected folder on the right](/img/explore_01_overview.png)
 
 ## Opening a catalog {#opening}
 A catalog is opened in Explore with *Explore*, in the context menu of a catalog:
@@ -26,13 +26,13 @@ In *Memory* mode, a catalog's files are first loaded into memory. For a large ca
 *Explore* in the drawer shows the page again with the last catalog explored since Katalog was started.<br/>
 *Close* (or `Esc`) closes the page. When it was opened from a search result, it goes back to the same results.
 
-## Directory tree {#directory-tree}
-The left panel shows the number of directories of the catalog and its **total size**, then the tree of its directories.<br/>
+## Folder tree {#folder-tree}
+The left panel shows the number of folders of the catalog and its **total size**, then the tree of its folders.<br/>
 Drag the line between the tree and the file list to make the tree wider or narrower; the width is kept for the next time, and shared with Katalog 2.
 
-When a catalog is opened, the tree shows the catalog folder and the first two levels of directories below it; deeper levels start folded.<br/>
-A directory that contains sub-directories has an arrow: click it to fold or unfold that branch.<br/>
-Click a directory to list its content in the file list.
+When a catalog is opened, the tree shows the catalog folder and the first two levels of folders below it; deeper levels start folded.<br/>
+A folder that contains subfolders has an arrow: click it to fold or unfold that branch.<br/>
+Click a folder to list its content in the file list.
 
 Four buttons above the tree change how much of the tree is shown at once:
 
@@ -41,34 +41,34 @@ Four buttons above the tree change how much of the tree is shown at once:
 | *Collapse one level* | Folds the deepest level currently shown. |
 | *Expand one level* | Unfolds one more level. |
 | *Collapse all* | Folds everything back to the catalog folder. |
-| *Expand all* | Unfolds every directory of the catalog. |
+| *Expand all* | Unfolds every folder of the catalog. |
 
 A button is greyed out when there is nothing left to fold or unfold.<br/>
-Opening a sub-folder from the file list unfolds its branch, so the selected directory is always visible in the tree.<br/>
+Opening a subfolder from the file list unfolds its branch, so the selected folder is always visible in the tree.<br/>
 The folded and unfolded branches are not kept: the tree starts again from the first two levels each time a catalog is opened.
 
 ### Tag this folder {#tag-folder}
-**Right-click** a directory of the tree (or press and hold) to open its menu, with one entry: *Tag this folder*.<br/>
-It opens the [Tags](Tags) page over the whole Explore page, with the path of that directory already filled in; choose the tag and confirm there. The directory selected in the tree and the file list do not change.<br/>
-*Close* (or `Esc`) on Tags then comes back to the same Explore page and directory.
+**Right-click** a folder of the tree (or press and hold) to open its menu, with one entry: *Tag this folder*.<br/>
+It opens the [Tags](Tags) page over the whole Explore page, with the path of that folder already filled in; choose the tag and confirm there. The folder selected in the tree and the file list do not change.<br/>
+*Close* (or `Esc`) on Tags then comes back to the same Explore page and folder.
 
 ## File list {#file-list}
 The top of the file list shows the path of the selected folder, and the display options:
 
 | Option | Effect |
 |--------|--------|
-| *Display folders* | Lists the sub-folders together with the files. |
-| *and all sub-folders* | Lists the content of all the sub-folders, at any depth. Available with *Display folders*. |
+| *Display folders* | Lists the subfolders together with the files. |
+| *and all subfolders* | Lists the content of all the subfolders, at any depth. Available with *Display folders*. |
 | *Order folders first* | Sorts the list with the folders first, then the files. Available with *Display folders*. |
 
-Below, *Number of Files* and *Total Size* give the files **directly** in the selected folder, without its sub-folders.
+Below, *Number of Files* and *Total Size* give the files **directly** in the selected folder, without its subfolders.
 
 ### Folder sizes
 Each folder listed shows, in the *Size* column, the total size of **everything it contains**, at any depth. A folder with no file shows a size of 0.<br/>
 The biggest folders can then be found without connecting the device.
 
 The same folder can show two different figures: its size in the list of its parent folder (everything it contains), and its *Total Size* once it is selected (only the files directly in it).<br/>
-With *and all sub-folders*, a folder is also counted in the size of each folder above it: the sizes of the list do not add up to the total.
+With *and all subfolders*, a folder is also counted in the size of each folder above it: the sizes of the list do not add up to the total.
 
 ### Columns
 | Column | Content |

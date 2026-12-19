@@ -251,12 +251,11 @@
 (Панел за избор отляво и падащ списък)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>Изходната директория не съществува.</translation>
+        <translation type="vanished">Изходната директория не съществува.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Choose a different name.</source>
         <translation>Тип на файла: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Включване на подпапки: %1 → %2</translation>
+        <translation type="vanished">Включване на подпапки: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Включи скритите: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Choose a different name.</source>
         <translation>Отменен</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>Изходната папка не съществува.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Включване на подпапки: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Разглеждане</translation>
@@ -1285,12 +1293,11 @@ Choose a different name.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Готов за създаване на каталог с файлове:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Избери цял диск или директория, &lt;br/&gt;2- избери опции, и &lt;br/&gt;3- кликни &apos;Създай&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Избери цял диск или директория, &lt;br/&gt;2- избери опции, и &lt;br/&gt;3- кликни &apos;Създай&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>Да се актуализира ли съдържанието на каталога с новите критерии?</translation>
     </message>
@@ -1533,7 +1540,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Добре дошли в Katalog 3. Новини, въпроси и отзиви се споделят в дискусиите на проекта:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Избери цял диск или папка, &lt;br/&gt;2- избери опции, и &lt;br/&gt;3- кликни &apos;Създай&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Име</translation>
     </message>
@@ -2458,13 +2470,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Щракване: Спри незабавно (твърд стоп)&lt;/p&gt;&lt;p&gt;Ctrl+Щракване: Спри след текущия каталог (мек стоп)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>Изходната директория не съществува.</translation>
+        <translation type="vanished">Изходната директория не съществува.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Изходната папка не съдържа файлове.&lt;br/&gt;Това може да означава, че източникът е празен или устройството не е монтирано в тази папка.&lt;br/&gt;Искате ли да го запишете въпреки това (каталогът ще бъде празен)?</translation>
     </message>
@@ -2984,13 +2995,11 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Път</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Директории</translation>
+        <translation type="vanished">Директории</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>Покажи/скрий филтри</translation>
@@ -3174,7 +3183,13 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Създай и постави ново виртуално устройство под избраното устройство в йерархията и отвори панела за редактиране.</translation>
     </message>
     <message>
-        <location line="+210"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Папки</translation>
+    </message>
+    <message>
+        <location line="-2825"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3189,7 +3204,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Кликни за отваряне на файла</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>и всички подпапки</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3214,7 +3234,13 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Избери опции за съдържанието</translation>
     </message>
     <message>
-        <location line="+2140"/>
+        <location line="+1863"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>Репликирай папките</translation>
+    </message>
+    <message>
+        <location line="+277"/>
         <source>Include empty</source>
         <translation>Включи празните</translation>
     </message>
@@ -3533,7 +3559,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
         <translation>Име на устройството</translation>
     </message>
@@ -3663,14 +3689,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Актуализирай каталозите</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>Репликирай папките</translation>
+        <translation type="vanished">Репликирай папките</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4062,23 +4086,31 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Дата</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Избери директорията, която да бъде каталогизирана в този нов каталог</translation>
+        <translation type="vanished">Избери директорията, която да бъде каталогизирана в този нов каталог</translation>
     </message>
     <message>
         <source>Remove this directory</source>
         <translation type="vanished">Премахни тази директория</translation>
     </message>
     <message>
+        <source>Select the directory to exclude</source>
+        <translation type="vanished">Избери папка за изключване</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Избери папката, която да бъде каталогизирана в този нов каталог</translation>
+    </message>
+    <message>
         <location line="+18"/>
         <location line="+145"/>
         <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
-        <source>Select the directory to exclude</source>
-        <translation>Избери папка за изключване</translation>
+        <source>Select the folder to exclude</source>
+        <translation>Избери папката за изключване</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4103,7 +4135,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Избери съхранение за този нов каталог.&lt;br/&gt;(Панел за избор вляво и падащ списък)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>Изходната папка не съществува.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>Вече съществува каталог с това име:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4133,10 +4170,14 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Създаване на нов...</translation>
     </message>
     <message>
+        <source>Select the directory for this collection</source>
+        <translation type="vanished">Избери директорията за тази колекция</translation>
+    </message>
+    <message>
         <location line="+15"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
-        <source>Select the directory for this collection</source>
-        <translation>Избери директорията за тази колекция</translation>
+        <source>Select the folder for this collection</source>
+        <translation>Избери папката за тази колекция</translation>
     </message>
     <message>
         <location line="+75"/>
@@ -4164,8 +4205,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Избери цял диск или папка, &lt;br/&gt;2- избери опции, и &lt;br/&gt;3- кликни &apos;Създай&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Избери цял диск или директория, &lt;br/&gt;2- избери опции, и &lt;br/&gt;3- кликни &apos;Създай&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Избери цял диск или директория, &lt;br/&gt;2- избери опции, и &lt;br/&gt;3- кликни &apos;Създай&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+264"/>
@@ -4375,15 +4420,11 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Обнови файловете на избрания каталог, ако устройството е налично&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1133"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../core/search.cpp" line="-6"/>
         <source>Directory</source>
-        <translation>Директория</translation>
+        <translation type="vanished">Директория</translation>
     </message>
     <message>
-        <location line="-7499"/>
+        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
         <translation>Почисти текста за търсене от символи като _ - . ,</translation>
     </message>
@@ -4494,12 +4535,11 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Покажи папки</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>и всички подпапки</translation>
+        <translation type="vanished">и всички подпапки</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>Подреди папките първо</translation>
     </message>
@@ -4618,23 +4658,21 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Изтриването неуспешно</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Този каталог няма непосредствени поддиректории за разделяне.</translation>
+        <translation type="vanished">Този каталог няма непосредствени поддиректории за разделяне.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Разделяне на каталога &quot;%1&quot;?
+        <translation type="vanished">Разделяне на каталога &quot;%1&quot;?
 
 Това ще създаде %2 нови каталога (по един за всяка поддиректория плюс един за файловете в главната директория) и ще премахне оригинала.
 Тази операция не може да бъде отменена.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Разделянето е неуспешно: не са създадени каталози.</translation>
@@ -4783,7 +4821,7 @@ Split was not performed.</source>
     <message>
         <location line="-8"/>
         <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
-        <location filename="../core/search.cpp" line="+2"/>
+        <location filename="../core/search.cpp" line="-4"/>
         <source>Catalog ID</source>
         <translation>ID на каталога</translation>
     </message>
@@ -4864,7 +4902,23 @@ Split was not performed.</source>
         <translation>Пълно преиндексиране</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Този каталог няма непосредствени подпапки за разделяне.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Разделяне на каталога &quot;%1&quot;?
+
+Това ще създаде %2 нови каталога (по един за всяка подпапка плюс един за файловете в главната папка) и ще премахне оригинала.
+Тази операция не може да бъде отменена.</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>Обнови съдържанието на каталога с новите критерии?
@@ -5000,7 +5054,7 @@ Split was not performed.</source>
         <translation>Използвано пространство</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
         <translation>Премести файла в кошчето</translation>
     </message>
@@ -5101,12 +5155,11 @@ to the trash?</source>
         <translation>Локален диск</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>Директорията не съществува. Създай ли я?</translation>
+        <translation type="vanished">Директорията не съществува. Създай ли я?</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>Файлът с базата данни не съществува. Създай ли го?</translation>
     </message>
@@ -5169,7 +5222,12 @@ to the trash?</source>
         <translation>Избери базата данни за създаване и отваряне:</translation>
     </message>
     <message>
-        <location line="+173"/>
+        <location line="-344"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>Папката не съществува. Да бъде ли създадена?</translation>
+    </message>
+    <message>
+        <location line="+517"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
         <translation>Тази колекция е създадена с Katalog версия %1, която вече не се поддържа.&lt;br/&gt;&lt;br/&gt;За да я конвертирате, отворете я първо с Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Моля, изберете различна папка за колекция.</translation>
     </message>
@@ -5592,9 +5650,13 @@ to the trash?</source>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Разделяне на каталога по поддиректория</translation>
+        <translation type="vanished">Разделяне на каталога по поддиректория</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Разделяне на каталога по подпапка</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5663,13 +5725,17 @@ to the trash?</source>
         <translation>Грешка при търсене</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="+7013"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Папка</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-2"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Име на каталога</translation>
     </message>
@@ -6160,13 +6226,21 @@ to the trash?</source>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
-        <translation>Избрана директория за търсене</translation>
+        <source>Search Folder selected</source>
+        <translation>Избрана папка за търсене</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>Selected Folder</source>
+        <translation>Избрана папка</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Избрана директория за търсене</translation>
+    </message>
+    <message>
         <source>Selected Directory</source>
-        <translation>Избрана директория</translation>
+        <translation type="vanished">Избрана директория</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6618,7 +6692,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Възобнови</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Репликирай папките</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Отказ</translation>
@@ -6649,12 +6728,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Дублиране</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Репликирай папките</translation>
+        <translation type="vanished">Репликирай папките</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Репликирай</translation>
     </message>
@@ -6776,7 +6854,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>напр. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Папки</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Стриктно копиране</translation>
     </message>
@@ -6811,12 +6894,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Сканиране на изходния диск директно (изисква свързан източник)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Директории</translation>
+        <translation type="vanished">Директории</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Включи празните</translation>
     </message>
@@ -7066,8 +7148,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="-39"/>
-        <source>Include subdirectories</source>
+        <source>Include subfolders</source>
         <translation>Включване на подпапки</translation>
+    </message>
+    <message>
+        <source>Include subdirectories</source>
+        <translation type="vanished">Включване на подпапки</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7111,6 +7197,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Път или име за изключване</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Глобална папка за изключване</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Път или текст за изключване</translation>
     </message>
@@ -7123,7 +7214,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Път за изключване</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Добави</translation>
@@ -7150,12 +7241,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Разгъване</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Глобална директория за изключване</translation>
+        <translation type="vanished">Глобална директория за изключване</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Път за глобално изключване</translation>
     </message>
@@ -7278,12 +7368,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Няма</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Включване на подпапки</translation>
+        <translation type="vanished">Включване на подпапки</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Включване на скритите файлове</translation>
     </message>
@@ -7340,7 +7429,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Път за изключване</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Включване на подпапки</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Добави</translation>
     </message>
@@ -7439,12 +7533,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Разделяне на каталога</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>Да се раздели ли &lt;b&gt;%1&lt;/b&gt; на подкаталози по подпапка?&lt;br/&gt;&lt;br/&gt;Това ще създаде по един подкаталог за всяка пряка подпапка и ще премахне оригиналния каталог. Тази операция не може да бъде отменена.</translation>
+        <translation type="vanished">Да се раздели ли &lt;b&gt;%1&lt;/b&gt; на подкаталози по подпапка?&lt;br/&gt;&lt;br/&gt;Това ще създаде по един подкаталог за всяка пряка подпапка и ще премахне оригиналния каталог. Тази операция не може да бъде отменена.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Разделяне</translation>
     </message>
@@ -7608,7 +7701,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>MIME проверката завърши.&lt;br/&gt;Открити са %1 несъответствия между файловите разширения и действителното съдържание.&lt;br/&gt;&lt;br/&gt;Отчетът е запазен в:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>Да се раздели ли &lt;b&gt;%1&lt;/b&gt; на подкаталози по подпапка?&lt;br/&gt;&lt;br/&gt;Това ще създаде по един подкаталог за всяка пряка подпапка и ще премахне оригиналния каталог. Тази операция не може да бъде отменена.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>MIME проверката завърши</translation>
     </message>
@@ -7703,9 +7801,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Провери MIME типовете</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Разделяне на каталога по поддиректория</translation>
+        <translation type="vanished">Разделяне на каталога по поддиректория</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Разделяне на каталога по подпапка</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7807,8 +7909,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Покажи папки</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">и всички подпапки</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>и всички подпапки</translation>
     </message>
     <message>
@@ -8034,9 +8140,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Етикетирай тази папка</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>Директории</translation>
+        <translation type="vanished">Директории</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>Папки</translation>
     </message>
     <message>
         <location line="+32"/>

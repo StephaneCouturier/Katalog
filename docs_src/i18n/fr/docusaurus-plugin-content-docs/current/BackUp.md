@@ -10,7 +10,7 @@ Cette page décrit la page **Sauvegarde**, où des fichiers sont copiés ou dép
 * la [liste des liens](#links), avec leur couverture et leur dernière exécution,
 * la [création et la modification d'un lien](#link-form),
 * l'[aperçu](#preview) et l'[exécution](#run) d'un lien, ou de [tous les liens listés](#run-listed),
-* les [autres actions](#more-actions) sur un lien : dupliquer, répliquer les répertoires, inverser, exporter, supprimer, LuckyBackup.
+* les [autres actions](#more-actions) sur un lien : dupliquer, répliquer les dossiers, inverser, exporter, supprimer, LuckyBackup.
 
 ![Page Sauvegarde : liste des liens avec leur source, leur cible, la différence et la dernière sauvegarde](/img/backup_01_overview.png)
 
@@ -133,7 +133,7 @@ Lorsqu'il n'y a encore aucun lien, la page l'indique et *Ajouter* crée le premi
 |--------|-------------|
 | *Modifier* | Ouvre le lien dans le [formulaire](#link-form). |
 | *Dupliquer* | Crée un nouveau lien avec les mêmes paramètres, pour l'adapter. |
-| *Répliquer les répertoires* | Crée la structure de dossiers de la source sur la cible, sans les fichiers. Le résultat donne les dossiers créés, ceux qui existaient déjà, et les erreurs. |
+| *Répliquer les dossiers* | Crée la structure de dossiers de la source sur la cible, sans les fichiers. Le résultat donne les dossiers créés, ceux qui existaient déjà, et les erreurs. |
 | *Inverser (échanger source et cible)* | Échange la source et la cible, par exemple pour une restauration. Lorsque le nom contient une flèche, ses deux moitiés sont aussi échangées. |
 | *Exporter en CSV* | Calcule l'aperçu de ce lien, puis enregistre sa liste de fichiers dans un fichier CSV dans le dossier de la collection (le dossier personnel en mode *Hébergé*), et affiche l'emplacement du fichier ; un clic dessus ouvre le fichier. |
 | *Supprimer* | Supprime le lien, après confirmation. Aucun fichier n'est touché, ni sur la source ni sur la cible. |

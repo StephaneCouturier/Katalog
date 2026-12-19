@@ -157,14 +157,14 @@ void MainWindow::splitCatalogBySubDirectory()
     QStringList subDirs = activeDevice->catalog->listImmediateSubdirectories();
     if (subDirs.isEmpty()) {
         QMessageBox::information(this, "Katalog",
-            tr("This catalog has no immediate sub-directories to split by."));
+            tr("This catalog has no immediate subfolders to split by."));
         return;
     }
 
     int confirmed = QMessageBox::warning(this, "Katalog",
         tr("Split catalog \"%1\"?\n\n"
            "This will create %2 new catalogs "
-           "(one per sub-directory plus one for root files) "
+           "(one per subfolder plus one for root files) "
            "and remove the original.\n"
            "This operation cannot be undone.")
             .arg(activeDevice->catalog->name)

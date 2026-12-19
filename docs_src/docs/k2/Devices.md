@@ -23,7 +23,7 @@ This gives a way to search in these only, and provides totals of number and size
 
 ### Definitions
 
-* A **[Catalog](DevicesCatalogs)** device is an index of files from a particular directory.
+* A **[Catalog](DevicesCatalogs)** device is an index of files from a particular folder.
 
 * A **[Storage](DevicesStorage)** device is a physical drive on which files are stored. Typically it is mounted or connected to the computer, and it has physical storage space.
 

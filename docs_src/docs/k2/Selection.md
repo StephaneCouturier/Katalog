@@ -14,7 +14,7 @@ This page is a copy of the **Katalog 2** documentation (2.13), kept for referenc
 This page describes all the features of the **Selection** panel, the left part of the user interface.
 * This panel is used to refine a selection for the various screens and features.
 * With the mode *Search in file catalogs*, the selection will filter information for the [Search](Search), [Devices](Devices), [Create](Create), and [Statistics](Statistics) screens.
-* With the mode *Search in connected drives*, a directory directly from connected devices can be selected. This is only used for the [Search](Search) screen.
+* With the mode *Search in connected drives*, a folder directly from connected devices can be selected. This is only used for the [Search](Search) screen.
 
 ![Selection panel showing device tree and selection controls](/img/k2/selection_01.png)
 
@@ -45,8 +45,8 @@ The context menu varies depending on the type of device selected.
 * *Open folder*: opens the catalog's source folder in the system's file manager (shown only when a source path is defined)
 
 ## Search in Connected drives
-With this option, a search can be done directly in any directory of a connected/mounted drive, without the need of a Catalog.
+With this option, a search can be done directly in any folder of a connected/mounted drive, without the need of a Catalog.
 
-Use the *Pick path* button or the directory tree to select the folder to search in.
+Use the *Pick path* button or the folder tree to select the folder to search in.
 
-![Selection panel in connected drives mode showing the directory tree and path selection](/img/k2/selection_02.png)
+![Selection panel in connected drives mode showing the folder tree and path selection](/img/k2/selection_02.png)

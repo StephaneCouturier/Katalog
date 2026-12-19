@@ -60,7 +60,7 @@
         QString newSelectedPath = ui->Create_lineEdit_NewCatalogPath->text();
 
         //Open a dialog for the user to select the directory to be cataloged. Only show directories.
-        QString dir = QFileDialog::getExistingDirectory(this, tr("Select the directory to be cataloged in this new catalog"),
+        QString dir = QFileDialog::getExistingDirectory(this, tr("Select the folder to be cataloged in this new catalog"),
                                                         newSelectedPath,
                                                         QFileDialog::ShowDirsOnly
                                                         | QFileDialog::DontResolveSymlinks);
@@ -78,7 +78,7 @@
         if (currentPath.isEmpty())
             currentPath = ui->Create_lineEdit_NewCatalogPath->text();
 
-        QString dir = QFileDialog::getExistingDirectory(this, tr("Select the directory to exclude"),
+        QString dir = QFileDialog::getExistingDirectory(this, tr("Select the folder to exclude"),
                                                         currentPath,
                                                         QFileDialog::ShowDirsOnly
                                                         | QFileDialog::DontResolveSymlinks);
@@ -223,7 +223,7 @@
         QString currentPath = ui->Create_lineEdit_NewExcludeFolder->text();
         if (currentPath.isEmpty())
             currentPath = ui->Create_lineEdit_NewCatalogPath->text();
-        QString dir = QFileDialog::getExistingDirectory(this, tr("Select the directory to exclude"),
+        QString dir = QFileDialog::getExistingDirectory(this, tr("Select the folder to exclude"),
                                                         currentPath,
                                                         QFileDialog::ShowDirsOnly
                                                         | QFileDialog::DontResolveSymlinks);
@@ -326,7 +326,7 @@
         // Check if directory exists and is not empty
         QDir sourceDir(ui->Create_lineEdit_NewCatalogPath->text());
         if (!sourceDir.exists()) {
-            QMessageBox::warning(this, "Katalog", tr("The source directory does not exist."));
+            QMessageBox::warning(this, "Katalog", tr("The source folder does not exist."));
             return;  // No UI state change needed
         }
 

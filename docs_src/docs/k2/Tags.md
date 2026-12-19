@@ -22,7 +22,7 @@ Tagging a folder is done in 3 main steps:
 
 ![Tags screen showing tag assignment interface](/img/k2/screen_tags_01.png)
 
-## Assign Tags to directories
+## Assign Tags to folders
 Note: Tag are assigned to an absolute folder path, therefore it is independent of devices hierarchy and Catalogs.
 
 ### Select the Source path

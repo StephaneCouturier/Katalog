@@ -400,7 +400,7 @@ ColumnLayout {
             }
         }
 
-        Controls.Label { text: qsTr("Include subdirectories"); opacity: 0.7; visible: root.deviceType === "Catalog" }
+        Controls.Label { text: qsTr("Include subfolders"); opacity: 0.7; visible: root.deviceType === "Catalog" }
         Controls.CheckBox {
             id: edit_checkBox_IncludeSubDir
             checked: true

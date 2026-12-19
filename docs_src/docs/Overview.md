@@ -33,7 +33,7 @@ The window shows the **[Selection](Selection)** page on the left: the tree of al
 
 ### Rich file information
 - **[File type detection](Create#file-type)**: the type of each file is found from its extension, for hundreds of formats.
-- **[Catalog options](Create#content-options)**: include only a [type of files](Create#file-type), sub-folders or not, [hidden files](Create#include-hidden-files), and [exclude folders or files](Create#global-parameters).
+- **[Catalog options](Create#content-options)**: include only a [type of files](Create#file-type), subfolders or not, [hidden files](Create#include-hidden-files), and [exclude folders or files](Create#global-parameters).
 - **[Metadata extraction](Create#include-metadata)**: dimensions of images and videos, duration of videos and audio files, artist and album of music, or any metadata of other file types.
 - **[File checksum](Create#include-checksum)**: SHA-256 checksums for exact duplicate and difference searches, and to verify files.
 - **[Folder tags](Tags)**: organize and categorize folders with your own tags.

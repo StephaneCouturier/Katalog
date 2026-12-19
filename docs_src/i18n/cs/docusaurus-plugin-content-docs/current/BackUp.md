@@ -10,7 +10,7 @@ Tato stránka popisuje stránku **Záloha**, kde se soubory kopírují nebo pře
 * [seznam odkazů](#links) s jejich pokrytím a posledním spuštěním,
 * [vytvoření a úprava odkazu](#link-form),
 * [náhled](#preview) a [spuštění](#run) odkazu nebo [všech uvedených odkazů](#run-listed),
-* [další akce](#more-actions) s odkazem: duplikovat, replikovat adresáře, invertovat, exportovat, smazat, LuckyBackup.
+* [další akce](#more-actions) s odkazem: duplikovat, replikovat složky, invertovat, exportovat, smazat, LuckyBackup.
 
 ![Stránka Záloha: seznam odkazů se zdrojem, cílem, rozdílem a poslední zálohou](/img/backup_01_overview.png)
 
@@ -133,7 +133,7 @@ Když ještě žádný odkaz neexistuje, stránka to oznámí a *Přidat* vytvo�
 |------|-------|
 | *Upravit* | Otevře odkaz ve [formuláři](#link-form). |
 | *Duplikovat* | Vytvoří nový odkaz se stejným nastavením k úpravě. |
-| *Replikovat adresáře* | Vytvoří v cíli strukturu složek zdroje, bez souborů. Výsledek uvede vytvořené složky, již existující složky a chyby. |
+| *Replikovat složky* | Vytvoří v cíli strukturu složek zdroje, bez souborů. Výsledek uvede vytvořené složky, již existující složky a chyby. |
 | *Invertovat (prohodit zdroj a cíl)* | Prohodí zdroj a cíl, například pro obnovu. Když název obsahuje šipku, prohodí se i jeho dvě poloviny. |
 | *Exportovat do CSV* | Vypočítá náhled tohoto odkazu, pak uloží jeho seznam souborů do souboru CSV ve složce sbírky (v režimu *Hostováno* do domovské složky) a ukáže cestu k souboru; kliknutím na ni se soubor otevře. |
 | *Smazat* | Po potvrzení smaže odkaz. Žádného souboru ve zdroji ani v cíli se to nedotkne. |

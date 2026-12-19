@@ -251,12 +251,11 @@
 (Auswahlbereich links und Auswahlliste)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>Das Quellverzeichnis existiert nicht.</translation>
+        <translation type="vanished">Das Quellverzeichnis existiert nicht.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>Dateityp: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Unterverzeichnisse einbeziehen: %1 → %2</translation>
+        <translation type="vanished">Unterverzeichnisse einbeziehen: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Versteckte einschließen: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>Abgebrochen</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>Der Quellordner existiert nicht.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Unterordner einbeziehen: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Entdecken</translation>
@@ -1285,12 +1293,11 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>&lt;br/&gt;&lt;b&gt;Bereit zum Erstellen eines Dateikatalogs:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Wählen Sie ein ganzes Laufwerk oder Verzeichnis aus, &lt;br/&gt;2- wählen Sie Optionen aus und &lt;br/&gt;3- klicken Sie auf &quot;Erstellen&quot;.&lt;br/&gt;</translation>
+        <translation type="vanished">1- Wählen Sie ein ganzes Laufwerk oder Verzeichnis aus, &lt;br/&gt;2- wählen Sie Optionen aus und &lt;br/&gt;3- klicken Sie auf &quot;Erstellen&quot;.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>Kataloginhalt mit den neuen Kriterien aktualisieren?</translation>
     </message>
@@ -1533,7 +1540,12 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Willkommen bei Katalog 3. Neuigkeiten, Fragen und Feedback werden in den Diskussionen des Projekts geteilt:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Wählen Sie ein ganzes Laufwerk oder einen Ordner aus, &lt;br/&gt;2- wählen Sie Optionen aus und &lt;br/&gt;3- klicken Sie auf &quot;Erstellen&quot;.&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Name</translation>
     </message>
@@ -2350,7 +2362,12 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Wert</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>Der Ordner existiert nicht. Soll er erstellt werden?</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>Ungültiger Sammlungsordner</translation>
     </message>
@@ -2433,13 +2450,12 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klick: Sofort stoppen (harter Stopp)&lt;/p&gt;&lt;p&gt;Strg+Klick: Nach aktuellem Katalog stoppen (sanfter Stopp)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>Das Quellverzeichnis existiert nicht.</translation>
+        <translation type="vanished">Das Quellverzeichnis existiert nicht.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Der Quellordner enthält keine Dateien.&lt;br/&gt;Dies könnte bedeuten, dass die Quelle leer ist oder das Gerät nicht in diesem Ordner eingehängt ist.&lt;br/&gt;Möchten Sie trotzdem speichern (der Katalog wäre leer)?</translation>
     </message>
@@ -2540,7 +2556,13 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Nur Momentaufnahmen</translation>
     </message>
     <message>
-        <location line="+1254"/>
+        <location line="+1051"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-819"/>
+        <source>Replicate folders</source>
+        <translation>Ordner replizieren</translation>
+    </message>
+    <message>
+        <location line="+203"/>
         <source>Link name</source>
         <translation>Linkname</translation>
     </message>
@@ -2736,7 +2758,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location filename="../qt_widgets/devicemappingview.cpp" line="-8"/>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="+349"/>
         <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-562"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+257"/>
         <location line="+176"/>
         <location line="+154"/>
         <location line="+19"/>
@@ -2785,14 +2807,12 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Kataloge aktualisieren</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-715"/>
         <source>Replicate directories</source>
-        <translation>Verzeichnisse replizieren</translation>
+        <translation type="vanished">Verzeichnisse replizieren</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-721"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -3769,13 +3789,11 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Pfad</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Verzeichnisse</translation>
+        <translation type="vanished">Verzeichnisse</translation>
     </message>
     <message>
-        <location line="-2825"/>
+        <location line="-4269"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3790,12 +3808,11 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Ordner anzeigen</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>und alle Unterordner</translation>
+        <translation type="vanished">und alle Unterordner</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>Ordner zuerst anzeigen</translation>
     </message>
@@ -3936,12 +3953,23 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Erstellen und fügen Sie unter dem ausgewählten Gerät in der Hierarchie ein neues virtuelles Gerät ein und öffnen Sie das Bearbeitungsfenster.</translation>
     </message>
     <message>
-        <location line="+313"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Ordner</translation>
+    </message>
+    <message>
+        <location line="-2722"/>
         <source>Click to open the file</source>
         <translation>Klicken Sie hier, um die Datei zu öffnen</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>und alle Unterordner</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-245"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -4401,7 +4429,13 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Neue erstellen...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-84"/>
+        <source>Select the folder for this collection</source>
+        <translation>Wählen Sie den Ordner für diese Sammlung</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>Eine Datenbankdatei für diese Sammlung auswählen oder erstellen</translation>
@@ -4415,7 +4449,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     <message>
         <location line="+36"/>
         <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+128"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
         <translation>Fehler beim Öffnen der Datenbankdatei: %1</translation>
     </message>
@@ -4426,8 +4460,12 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Wählen Sie ein ganzes Laufwerk oder einen Ordner aus, &lt;br/&gt;2- wählen Sie Optionen aus und &lt;br/&gt;3- klicken Sie auf &quot;Erstellen&quot;.&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Wählen Sie ein ganzes Laufwerk oder Verzeichnis aus, &lt;br/&gt;2- wählen Sie Optionen aus und &lt;br/&gt;3- klicken Sie auf &quot;Erstellen&quot;.&lt;br/&gt;</translation>
+        <translation type="vanished">1- Wählen Sie ein ganzes Laufwerk oder Verzeichnis aus, &lt;br/&gt;2- wählen Sie Optionen aus und &lt;br/&gt;3- klicken Sie auf &quot;Erstellen&quot;.&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+264"/>
@@ -4960,13 +4998,21 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
-        <translation>Suchverzeichnis ausgewählt</translation>
+        <source>Search Folder selected</source>
+        <translation>Suchordner ausgewählt</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>Selected Folder</source>
+        <translation>Ausgewählter Ordner</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Suchverzeichnis ausgewählt</translation>
+    </message>
+    <message>
         <source>Selected Directory</source>
-        <translation>Ausgewähltes Verzeichnis</translation>
+        <translation type="vanished">Ausgewähltes Verzeichnis</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5012,12 +5058,16 @@ in den Papierkorb?</translation>
         <translation>Diese Datei löschen?</translation>
     </message>
     <message>
+        <location filename="../qt_widgets/mainwindow.ui" line="+2437"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+395"/>
         <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-740"/>
+        <location filename="../core/search.cpp" line="-1"/>
         <source>Folder</source>
         <translation>Ordner</translation>
     </message>
     <message>
-        <location line="+429"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+429"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
         <location filename="../core/searchprogressmanager.cpp" line="-101"/>
         <location line="+69"/>
@@ -5031,23 +5081,31 @@ in den Papierkorb?</translation>
         <translation>Duplikate gefunden</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Wählen Sie das Verzeichnis aus, das in diesem neuen Katalog katalogisiert werden soll</translation>
+        <translation type="vanished">Wählen Sie das Verzeichnis aus, das in diesem neuen Katalog katalogisiert werden soll</translation>
     </message>
     <message>
         <source>Remove this directory</source>
         <translation type="vanished">Remove this directory</translation>
     </message>
     <message>
+        <source>Select the directory to exclude</source>
+        <translation type="vanished">Auszuschließendes Verzeichnis auswählen</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Wählen Sie den Ordner aus, der in diesem neuen Katalog katalogisiert werden soll</translation>
+    </message>
+    <message>
         <location line="+18"/>
         <location line="+145"/>
         <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
-        <source>Select the directory to exclude</source>
-        <translation>Auszuschließendes Verzeichnis auswählen</translation>
+        <source>Select the folder to exclude</source>
+        <translation>Auszuschließenden Ordner auswählen</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -5072,7 +5130,12 @@ in den Papierkorb?</translation>
         <translation>Wählen Sie einen Speicher für diesen neuen Katalog aus.&lt;br/&gt;(Auswahlfeld links und Dropdown-Liste)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>Der Quellordner existiert nicht.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>Es gibt bereits einen Katalog mit diesem Namen:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -5101,7 +5164,7 @@ in den Papierkorb?</translation>
     <message>
         <location line="-26"/>
         <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-467"/>
-        <location filename="../core/search.cpp" line="+1"/>
+        <location filename="../core/search.cpp" line="+2"/>
         <source>Catalog ID</source>
         <translation>Katalog-ID</translation>
     </message>
@@ -5111,7 +5174,12 @@ in den Papierkorb?</translation>
         <translation>Virtuelle Gruppe</translation>
     </message>
     <message>
-        <location line="+469"/>
+        <location line="+302"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Katalog nach Unterordner aufteilen</translation>
+    </message>
+    <message>
+        <location line="+167"/>
         <source>Assign selected catalog</source>
         <translation>Ausgewählten Katalog zuweisen</translation>
     </message>
@@ -5148,7 +5216,7 @@ in den Papierkorb?</translation>
         <translation>Gruppen-ID</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+1208"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-2193"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-263"/>
         <source>Storage ID</source>
         <translation>Speicher-ID</translation>
@@ -5185,7 +5253,23 @@ in den Papierkorb?</translation>
         <translation>Vollständige Neuindizierung</translation>
     </message>
     <message>
-        <location line="+589"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Dieser Katalog hat keine direkten Unterordner zum Aufteilen.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Katalog &quot;%1&quot; aufteilen?
+
+Dies erstellt %2 neue Kataloge (einen pro Unterordner und einen für Dateien im Stammordner) und entfernt das Original.
+Diese Aktion kann nicht rückgängig gemacht werden.</translation>
+    </message>
+    <message>
+        <location line="+2833"/>
         <source>Catalog updated: </source>
         <translation>Katalog aktualisiert: </translation>
     </message>
@@ -5296,23 +5380,21 @@ in den Papierkorb?</translation>
         <translation>Löschen fehlgeschlagen</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Dieser Katalog hat keine direkten Unterverzeichnisse zum Aufteilen.</translation>
+        <translation type="vanished">Dieser Katalog hat keine direkten Unterverzeichnisse zum Aufteilen.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Katalog &quot;%1&quot; aufteilen?
+        <translation type="vanished">Katalog &quot;%1&quot; aufteilen?
 
 Dies erstellt %2 neue Kataloge (einen pro Unterverzeichnis und einen für Dateien im Stammverzeichnis) und entfernt das Original.
 Diese Aktion kann nicht rückgängig gemacht werden.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Aufteilung fehlgeschlagen: Es wurden keine Kataloge erstellt.</translation>
@@ -5864,18 +5946,12 @@ Aufteilung wurde nicht durchgeführt.</translation>
         <translation>Erstellungsdatum</translation>
     </message>
     <message>
-        <location line="+952"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+395"/>
-        <location filename="../core/search.cpp" line="-2"/>
         <source>Directory</source>
-        <translation>Verzeichnis</translation>
+        <translation type="vanished">Verzeichnis</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-418"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-212"/>
         <source>Select the directory for this collection</source>
-        <translation>Wählen Sie das Verzeichnis für diese Sammlung</translation>
+        <translation type="vanished">Wählen Sie das Verzeichnis für diese Sammlung</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-558"/>
@@ -5883,12 +5959,11 @@ Aufteilung wurde nicht durchgeführt.</translation>
         <translation>Ein virtuelles Gerät kann nur zu einem anderen virtuellen Gerät hinzugefügt werden.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+280"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Katalog nach Unterverzeichnis aufteilen</translation>
+        <translation type="vanished">Katalog nach Unterverzeichnis aufteilen</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+286"/>
         <source>Split catalog by file type</source>
         <translation>Katalog nach Dateityp aufteilen</translation>
     </message>
@@ -6007,7 +6082,7 @@ Aufteilung wurde nicht durchgeführt.</translation>
     </message>
     <message>
         <location line="+356"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>orderValue</translation>
     </message>
@@ -6017,7 +6092,7 @@ Aufteilung wurde nicht durchgeführt.</translation>
         <translation>Diesen Ordner mit Stichwort versehen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-2618"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-702"/>
         <location line="+18"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-502"/>
         <location line="+240"/>
@@ -6035,14 +6110,13 @@ Aufteilung wurde nicht durchgeführt.</translation>
         <translation>Eltern ID</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+484"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+272"/>
         <source>Local disk</source>
         <translation>Lokale Festplatte</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>Das Verzeichnis existiert nicht. Soll es erstellt werden?</translation>
+        <translation type="vanished">Das Verzeichnis existiert nicht. Soll es erstellt werden?</translation>
     </message>
     <message>
         <source>Select the directory and file name for his export.</source>
@@ -6073,7 +6147,7 @@ Aufteilung wurde nicht durchgeführt.</translation>
         <translation type="vanished">Export fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>Die Datenbankdatei existiert nicht. Soll sie erstellt werden?</translation>
     </message>
@@ -6185,7 +6259,7 @@ Aufteilung wurde nicht durchgeführt.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+338"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-80"/>
         <source>Strict</source>
         <translation>Streng</translation>
     </message>
@@ -6618,7 +6692,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Vertretung</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Ordner replizieren</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Abbrechen</translation>
@@ -6649,12 +6728,11 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Duplizieren</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Verzeichnisse replizieren</translation>
+        <translation type="vanished">Verzeichnisse replizieren</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Replizieren</translation>
     </message>
@@ -6776,7 +6854,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>z. B. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Ordner</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Strenge Kopie</translation>
     </message>
@@ -6811,12 +6894,11 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Quelllaufwerk direkt scannen (erfordert verbundene Quelle)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Verzeichnisse</translation>
+        <translation type="vanished">Verzeichnisse</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Leere einschließen</translation>
     </message>
@@ -7066,8 +7148,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>Unterordner einbeziehen</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>Unterverzeichnisse einbeziehen</translation>
+        <translation type="vanished">Unterverzeichnisse einbeziehen</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7111,6 +7197,11 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Auszuschließender Pfad oder Name</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Globaler Ausschlussordner</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Auszuschließender Pfad oder Text</translation>
     </message>
@@ -7123,7 +7214,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation type="vanished">Auszuschließender Pfad</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Hinzufügen</translation>
@@ -7150,12 +7241,11 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Ausklappen</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Globales Ausschlussverzeichnis</translation>
+        <translation type="vanished">Globales Ausschlussverzeichnis</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Global auszuschließender Pfad</translation>
     </message>
@@ -7278,12 +7368,11 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Keine</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Unterverzeichnisse einbeziehen</translation>
+        <translation type="vanished">Unterverzeichnisse einbeziehen</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Versteckte Dateien einbeziehen</translation>
     </message>
@@ -7340,7 +7429,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation type="vanished">Auszuschließender Pfad</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Unterordner einbeziehen</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Hinzufügen</translation>
     </message>
@@ -7439,12 +7533,11 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Katalog aufteilen</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>&lt;b&gt;%1&lt;/b&gt; nach Unterverzeichnis in Unterkataloge aufteilen?&lt;br/&gt;&lt;br/&gt;Dadurch wird pro direktem Unterverzeichnis ein Unterkatalog erstellt und der ursprüngliche Katalog entfernt. Dieser Vorgang kann nicht rückgängig gemacht werden.</translation>
+        <translation type="vanished">&lt;b&gt;%1&lt;/b&gt; nach Unterverzeichnis in Unterkataloge aufteilen?&lt;br/&gt;&lt;br/&gt;Dadurch wird pro direktem Unterverzeichnis ein Unterkatalog erstellt und der ursprüngliche Katalog entfernt. Dieser Vorgang kann nicht rückgängig gemacht werden.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Aufteilen</translation>
     </message>
@@ -7608,7 +7701,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>MIME-Überprüfung abgeschlossen.&lt;br/&gt;%1 Unstimmigkeit(en) zwischen Dateierweiterungen und tatsächlichem Inhalt gefunden.&lt;br/&gt;&lt;br/&gt;Bericht gespeichert in:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>&lt;b&gt;%1&lt;/b&gt; nach Unterordner in Unterkataloge aufteilen?&lt;br/&gt;&lt;br/&gt;Dadurch wird pro direktem Unterordner ein Unterkatalog erstellt und der ursprüngliche Katalog entfernt. Dieser Vorgang kann nicht rückgängig gemacht werden.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>MIME-Überprüfung abgeschlossen</translation>
     </message>
@@ -7703,9 +7801,13 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>MIME-Typen überprüfen</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Katalog nach Unterverzeichnis aufteilen</translation>
+        <translation type="vanished">Katalog nach Unterverzeichnis aufteilen</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Katalog nach Unterordner aufteilen</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7807,8 +7909,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Ordner anzeigen</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">und alle Unterordner</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>und alle Unterordner</translation>
     </message>
     <message>
@@ -8034,9 +8140,13 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Diesen Ordner mit Stichwort versehen</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>Verzeichnisse</translation>
+        <translation type="vanished">Verzeichnisse</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>Ordner</translation>
     </message>
     <message>
         <location line="+32"/>

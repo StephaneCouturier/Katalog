@@ -10,7 +10,7 @@ This page describes the **Backup** page, where files are copied or moved from on
 * the [list of links](#links), with their coverage and last run,
 * [creating and editing a link](#link-form),
 * [preview](#preview) and [run](#run) of a link, or of [all listed links](#run-listed),
-* the [other actions](#more-actions) on a link: duplicate, replicate directories, invert, export, delete, LuckyBackup.
+* the [other actions](#more-actions) on a link: duplicate, replicate folders, invert, export, delete, LuckyBackup.
 
 ![Backup page: list of links with their source, target, difference and last backup](/img/backup_01_overview.png)
 
@@ -95,7 +95,7 @@ When there is no link yet, the page says so and *Add* creates the first one.
 | *Target catalog* | The catalog where they are written. Its path is shown below the selection. |
 | *Name* | Name of the link. The button beside it (*Auto-generate name*) makes `<source> -> <target>`. |
 | *Type* | *Backup* (copy) or *Archive* (move), see [above](#type). |
-| *Directories* | *Include empty* (ticked by default): folders that hold nothing, no file and no sub-folder, are recreated on the target too. Unticked, only folders that hold something are created. It never removes a folder already on the target. |
+| *Folders* | *Include empty* (ticked by default): folders that hold nothing, no file and no subfolder, are recreated on the target too. Unticked, only folders that hold something are created. It never removes a folder already on the target. |
 | *Strict copy* | *Mirror folder structure exactly (default)*: every file is copied to its own place, even if the same file is already somewhere else in the target. Unticked, a file is skipped when a file with the same name and size is already anywhere in the target: no duplicates. Always off for an archive. |
 | *On conflict* | See [conflicts](#conflicts). |
 | *Source mode* | See [source mode](#source-mode). |
@@ -133,7 +133,7 @@ When there is no link yet, the page says so and *Add* creates the first one.
 |--------|-------------|
 | *Edit* | Opens the link in the [form](#link-form). |
 | *Duplicate* | Creates a new link with the same settings, to adapt it. |
-| *Replicate directories* | Creates the folder structure of the source on the target, without the files. The result gives the folders created, already existing, and errors. |
+| *Replicate folders* | Creates the folder structure of the source on the target, without the files. The result gives the folders created, already existing, and errors. |
 | *Invert (swap source and target)* | Swaps the source and the target, for example to restore. When the name contains an arrow, its two halves are swapped too. |
 | *Export to CSV* | Computes the preview of this link, then saves its list of files in a CSV file in the collection folder (the home folder in *Hosted* mode), and shows the file path; clicking it opens the file. |
 | *Delete* | Deletes the link, after confirmation. No file is touched, on the source or the target. |
@@ -161,7 +161,7 @@ Some ideas of developments for this screen:
 
 ### Future Options
 
-- **Archive source cleanup**: opt-in option to delete empty directories left behind in the source after an Archive (move) operation.
+- **Archive source cleanup**: opt-in option to delete empty folders left behind in the source after an Archive (move) operation.
 - **Delete mode**: opt-in option to remove target files absent from source.
 - **Checksum comparison**: detect content changes even when name/size/date match.
 - **Scheduled/automated backup**: run on timer or on catalog update.

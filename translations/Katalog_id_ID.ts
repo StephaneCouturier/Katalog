@@ -251,12 +251,11 @@
 (Panel pemilihan di kiri dan daftar dropdown)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>Direktori sumber tidak ada.</translation>
+        <translation type="vanished">Direktori sumber tidak ada.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Pilih nama lain.</translation>
         <translation>Tipe berkas: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Sertakan subdirektori: %1 → %2</translation>
+        <translation type="vanished">Sertakan subdirektori: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Sertakan tersembunyi: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Pilih nama lain.</translation>
         <translation>Dibatalkan</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>Folder sumber tidak ada.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Sertakan subfolder: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Jelajahi</translation>
@@ -1285,12 +1293,11 @@ Pilih nama lain.</translation>
         <translation>&lt;br/&gt;&lt;b&gt;Siap membuat katalog file:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Pilih seluruh drive atau direktori, &lt;br/&gt;2- pilih opsi, dan &lt;br/&gt;3- klik &apos;Buat&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Pilih seluruh drive atau direktori, &lt;br/&gt;2- pilih opsi, dan &lt;br/&gt;3- klik &apos;Buat&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>Perbarui konten katalog dengan kriteria baru?</translation>
     </message>
@@ -1533,7 +1540,12 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Selamat datang di Katalog 3. Berita, pertanyaan, dan masukan dibagikan di diskusi proyek:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Pilih seluruh drive atau folder, &lt;br/&gt;2- pilih opsi, dan &lt;br/&gt;3- klik &apos;Buat&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Nama</translation>
     </message>
@@ -2380,7 +2392,12 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Nilai</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>Folder tidak ada. Buat folder tersebut?</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>Folder koleksi tidak valid</translation>
     </message>
@@ -2463,13 +2480,12 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klik: Hentikan segera (penghentian keras)&lt;/p&gt;&lt;p&gt;Ctrl+Klik: Hentikan setelah katalog saat ini (penghentian lembut)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>Direktori sumber tidak ada.</translation>
+        <translation type="vanished">Direktori sumber tidak ada.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Folder sumber tidak mengandung file apapun.&lt;br/&gt;Ini bisa berarti sumber kosong atau perangkat tidak terpasang ke folder ini.&lt;br/&gt;Apakah Anda ingin menyimpannya tetap (katalog akan kosong)?</translation>
     </message>
@@ -2989,13 +3005,11 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Jalur</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Direktori</translation>
+        <translation type="vanished">Direktori</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>Tampilkan/Sembunyikan Filter</translation>
@@ -3159,7 +3173,13 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Buat dan masukkan perangkat Virtual baru di bawah perangkat yang dipilih dalam hierarki, dan buka panel Edit.</translation>
     </message>
     <message>
-        <location line="+210"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Folder</translation>
+    </message>
+    <message>
+        <location line="-2825"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3174,7 +3194,12 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Klik untuk membuka file</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>dan semua subfolder</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3199,7 +3224,13 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Pilih opsi Konten</translation>
     </message>
     <message>
-        <location line="+2140"/>
+        <location line="+1863"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>Replikasi folder</translation>
+    </message>
+    <message>
+        <location line="+277"/>
         <source>Include empty</source>
         <translation>Sertakan yang kosong</translation>
     </message>
@@ -3502,7 +3533,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     </message>
     <message>
         <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
         <translation>Nama Perangkat</translation>
     </message>
@@ -3632,14 +3663,12 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Perbarui katalog</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>Replikasi direktori</translation>
+        <translation type="vanished">Replikasi direktori</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4016,21 +4045,15 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Tanggal</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Pilih direktori yang akan dikatalogkan dalam katalog baru ini</translation>
+        <translation type="vanished">Pilih direktori yang akan dikatalogkan dalam katalog baru ini</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>Pilih direktori untuk koleksi ini</translation>
+        <translation type="vanished">Pilih direktori untuk koleksi ini</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
+        <location line="-6274"/>
         <location line="+2406"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
         <location line="+240"/>
@@ -4113,23 +4136,21 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Penghapusan gagal</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Katalog ini tidak memiliki subdirektori langsung untuk dibagi.</translation>
+        <translation type="vanished">Katalog ini tidak memiliki subdirektori langsung untuk dibagi.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Bagi katalog &quot;%1&quot;?
+        <translation type="vanished">Bagi katalog &quot;%1&quot;?
 
 Ini akan membuat %2 katalog baru (satu per subdirektori plus satu untuk file root) dan menghapus yang asli.
 Operasi ini tidak dapat dibatalkan.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Pembagian gagal: tidak ada katalog yang dibuat.</translation>
@@ -4359,7 +4380,23 @@ Pembagian tidak dilakukan.</translation>
         <translation>Pengindeksan ulang penuh</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Katalog ini tidak memiliki subfolder langsung untuk dibagi.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Bagi katalog &quot;%1&quot;?
+
+Ini akan membuat %2 katalog baru (satu per subfolder plus satu untuk file root) dan menghapus yang asli.
+Operasi ini tidak dapat dibatalkan.</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>Perbarui konten katalog dengan kriteria baru?
@@ -4475,7 +4512,7 @@ Pembagian tidak dilakukan.</translation>
         <translation>&lt;table&gt;&lt;br/&gt;Katalog aktif yang dipilih dari &lt;b&gt;%1&lt;/b&gt; diperbarui.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+57"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
         <translation>Apakah Anda ingin ringkasan pembaruan untuk setiap katalog?</translation>
     </message>
@@ -4889,13 +4926,21 @@ Pembagian tidak dilakukan.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
-        <translation>Direktori Pencarian dipilih</translation>
+        <source>Search Folder selected</source>
+        <translation>Folder Pencarian dipilih</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>Selected Folder</source>
+        <translation>Folder Terpilih</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Direktori Pencarian dipilih</translation>
+    </message>
+    <message>
         <source>Selected Directory</source>
-        <translation>Direktori Terpilih</translation>
+        <translation type="vanished">Direktori Terpilih</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4917,11 +4962,23 @@ Pembagian tidak dilakukan.</translation>
         <translation type="vanished">Hapus direktori ini</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-515"/>
         <source>Select the directory to exclude</source>
-        <translation>Pilih direktori yang dikecualikan</translation>
+        <translation type="vanished">Pilih direktori yang dikecualikan</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Pilih folder yang akan dikatalogkan dalam katalog baru ini</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+145"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
+        <source>Select the folder to exclude</source>
+        <translation>Pilih folder yang dikecualikan</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4946,7 +5003,12 @@ Pembagian tidak dilakukan.</translation>
         <translation>Pilih Penyimpanan untuk katalog baru ini.&lt;br/&gt;(Panel pilihan di kiri dan daftar dropdown)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>Folder sumber tidak ada.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>Sudah ada katalog dengan nama ini:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4971,7 +5033,7 @@ Pembagian tidak dilakukan.</translation>
         <translation>Simpan</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Selamat datang di Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Sepertinya ini adalah kali pertama berjalan.&lt;br/&gt;&lt;br/&gt;Pengaturan berikut telah diterapkan:&lt;br/&gt; - Bahasa: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Anda dapat mengubahnya di tab %3.</translation>
     </message>
@@ -5004,7 +5066,7 @@ Pembagian tidak dilakukan.</translation>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
         <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-157"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
         <location line="+107"/>
         <location line="+9"/>
         <location line="+127"/>
@@ -5032,15 +5094,11 @@ Pembagian tidak dilakukan.</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Perbarui file katalog yang dipilih, jika perangkat tersedia&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1133"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../core/search.cpp" line="-2"/>
         <source>Directory</source>
-        <translation>Direktori</translation>
+        <translation type="vanished">Direktori</translation>
     </message>
     <message>
-        <location line="-7499"/>
+        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
         <translation>Bersihkan teks pencarian dari karakter seperti _ - . ,</translation>
     </message>
@@ -5103,7 +5161,13 @@ Pembagian tidak dilakukan.</translation>
         <translation>Buat baru...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
+        <source>Select the folder for this collection</source>
+        <translation>Pilih folder untuk koleksi ini</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>Pilih atau buat file basis data untuk koleksi ini</translation>
@@ -5117,7 +5181,7 @@ Pembagian tidak dilakukan.</translation>
     <message>
         <location line="+36"/>
         <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+126"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
         <translation>Gagal membuka file basis data: %1</translation>
     </message>
@@ -5128,8 +5192,12 @@ Pembagian tidak dilakukan.</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Pilih seluruh drive atau folder, &lt;br/&gt;2- pilih opsi, dan &lt;br/&gt;3- klik &apos;Buat&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Pilih seluruh drive atau direktori, &lt;br/&gt;2- pilih opsi, dan &lt;br/&gt;3- klik &apos;Buat&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Pilih seluruh drive atau direktori, &lt;br/&gt;2- pilih opsi, dan &lt;br/&gt;3- klik &apos;Buat&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
@@ -5189,7 +5257,7 @@ Pembagian tidak dilakukan.</translation>
         <translation>Pramuat katalog terakhir yang dipilih saat startup untuk mempercepat pencarian berikutnya</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
         <translation>Pindah file ke Sampah</translation>
     </message>
@@ -5358,12 +5426,11 @@ ke sampah?</translation>
         <translation>Tampilkan folder</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>dan semua sub-folder</translation>
+        <translation type="vanished">dan semua sub-folder</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>Urutkan folder terlebih dahulu</translation>
     </message>
@@ -5379,7 +5446,7 @@ ke sampah?</translation>
     </message>
     <message>
         <location line="+547"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>nilaiUrutan</translation>
     </message>
@@ -5463,12 +5530,11 @@ ke sampah?</translation>
         <translation>Disk lokal</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>Direktori tidak ada. Buat direktori tersebut?</translation>
+        <translation type="vanished">Direktori tidak ada. Buat direktori tersebut?</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>File database tidak ada. Buat file tersebut?</translation>
     </message>
@@ -5921,9 +5987,13 @@ ke sampah?</translation>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Bagi katalog berdasarkan subdirektori</translation>
+        <translation type="vanished">Bagi katalog berdasarkan subdirektori</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Bagi katalog berdasarkan subfolder</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5992,13 +6062,17 @@ ke sampah?</translation>
         <translation>Kesalahan Pencarian</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Folder</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-2"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Nama Katalog</translation>
     </message>
@@ -6618,7 +6692,12 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Lanjutkan</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Replikasi folder</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Batal</translation>
@@ -6649,12 +6728,11 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Gandakan</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Replikasi direktori</translation>
+        <translation type="vanished">Replikasi direktori</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Replikasi</translation>
     </message>
@@ -6776,7 +6854,12 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>mis. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Folder</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Salin ketat</translation>
     </message>
@@ -6811,12 +6894,11 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Pindai drive sumber secara langsung (memerlukan sumber terhubung)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Direktori</translation>
+        <translation type="vanished">Direktori</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Sertakan yang kosong</translation>
     </message>
@@ -7066,8 +7148,12 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>Sertakan subfolder</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>Sertakan subdirektori</translation>
+        <translation type="vanished">Sertakan subdirektori</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7111,6 +7197,11 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Jalur atau nama yang dikecualikan</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Folder pengecualian global</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Jalur atau teks yang dikecualikan</translation>
     </message>
@@ -7123,7 +7214,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation type="vanished">Jalur yang dikecualikan</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Tambah</translation>
@@ -7150,12 +7241,11 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Perluas</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Direktori pengecualian global</translation>
+        <translation type="vanished">Direktori pengecualian global</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Jalur yang dikecualikan secara global</translation>
     </message>
@@ -7278,12 +7368,11 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Tidak ada</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Sertakan subdirektori</translation>
+        <translation type="vanished">Sertakan subdirektori</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Sertakan berkas tersembunyi</translation>
     </message>
@@ -7340,7 +7429,12 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation type="vanished">Jalur yang dikecualikan</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Sertakan subfolder</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Tambah</translation>
     </message>
@@ -7439,12 +7533,11 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Pisah katalog</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>Pisah &lt;b&gt;%1&lt;/b&gt; menjadi subkatalog berdasarkan subdirektori?&lt;br/&gt;&lt;br/&gt;Ini akan membuat satu subkatalog per subdirektori langsung dan menghapus katalog asli. Operasi ini tidak dapat dibatalkan.</translation>
+        <translation type="vanished">Pisah &lt;b&gt;%1&lt;/b&gt; menjadi subkatalog berdasarkan subdirektori?&lt;br/&gt;&lt;br/&gt;Ini akan membuat satu subkatalog per subdirektori langsung dan menghapus katalog asli. Operasi ini tidak dapat dibatalkan.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Pisah</translation>
     </message>
@@ -7608,7 +7701,12 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Verifikasi MIME selesai.&lt;br/&gt;Ditemukan %1 ketidaksesuaian antara ekstensi file dan konten sebenarnya.&lt;br/&gt;&lt;br/&gt;Laporan disimpan di:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>Pisah &lt;b&gt;%1&lt;/b&gt; menjadi subkatalog berdasarkan subfolder?&lt;br/&gt;&lt;br/&gt;Ini akan membuat satu subkatalog per subfolder langsung dan menghapus katalog asli. Operasi ini tidak dapat dibatalkan.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>Verifikasi MIME selesai</translation>
     </message>
@@ -7703,9 +7801,13 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Verifikasi tipe MIME</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Bagi katalog berdasarkan subdirektori</translation>
+        <translation type="vanished">Bagi katalog berdasarkan subdirektori</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Bagi katalog berdasarkan subfolder</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7807,9 +7909,13 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Tampilkan folder</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
-        <translation>dan semua sub-folder</translation>
+        <translation type="vanished">dan semua sub-folder</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
+        <translation>dan semua subfolder</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -8034,9 +8140,13 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Beri tag folder ini</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>Direktori</translation>
+        <translation type="vanished">Direktori</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>Folder</translation>
     </message>
     <message>
         <location line="+32"/>

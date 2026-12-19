@@ -139,7 +139,7 @@ void MainWindow::on_Devices_pushButton_PickExcludeFolder_clicked()
     QString currentPath = ui->Devices_lineEdit_NewExcludeFolder->text();
     if (currentPath.isEmpty())
         currentPath = activeDevice->catalog->sourcePath;
-    QString dir = QFileDialog::getExistingDirectory(this, tr("Select the directory to exclude"),
+    QString dir = QFileDialog::getExistingDirectory(this, tr("Select the folder to exclude"),
                                                     currentPath,
                                                     QFileDialog::ShowDirsOnly
                                                     | QFileDialog::DontResolveSymlinks);
@@ -376,7 +376,7 @@ void MainWindow::on_Devices_treeView_DeviceList_customContextMenuRequested(const
 
         deviceContextMenu.addSeparator();
 
-        QAction *menuSplitBySubDir = new QAction(QIcon::fromTheme("edit-cut"), tr("Split catalog by sub-directory"), this);
+        QAction *menuSplitBySubDir = new QAction(QIcon::fromTheme("edit-cut"), tr("Split catalog by subfolder"), this);
         deviceContextMenu.addAction(menuSplitBySubDir);
         connect(menuSplitBySubDir, &QAction::triggered, this, [this]() {
             splitCatalogBySubDirectory();
@@ -597,7 +597,7 @@ void MainWindow::on_Devices_pushButton_SelectPath_clicked()
     QString newDevicePath = ui->Devices_lineEdit_Path->text();
 
     //Open a dialog for the user to select the directory to be cataloged. Only show directories.
-    QString dir = QFileDialog::getExistingDirectory(this, tr("Select the directory to be cataloged in this new catalog"),
+    QString dir = QFileDialog::getExistingDirectory(this, tr("Select the folder to be cataloged in this new catalog"),
                                                     newDevicePath,
                                                     QFileDialog::ShowDirsOnly
                                                         | QFileDialog::DontResolveSymlinks);

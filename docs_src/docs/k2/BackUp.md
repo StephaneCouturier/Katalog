@@ -26,7 +26,7 @@ The screen helps to <b>associate a Catalog</b>, considered as the <b><i>source</
 
 The screen provides the list of links and <b>coverage of catalog backups</b> for the entire selection and per link, comparing source and backup target size, number of files and date updated.
 
-### Replicate directory
+### Replicate folder
 
 Necessary during the backup process, it is possible to trigger the copy of the folder hierarchy separately, without the files.
 
@@ -35,7 +35,7 @@ Necessary during the backup process, it is possible to trigger the copy of the f
 | operation | file process  |  Purpose                                                         |
 |-----------|---------------|------------------------------------------------------------------|
 | **Backup**    | A **copy** operation from a source catalog to a target catalog. | The source is never modified. The goal is redundancy and recovery. <br/> Multiple strategies will exist over time (full, incremental, sync). |
-| **Archive**   | A **move** operation from a source catalog to a target catalog. | Files are transferred and then removed from the source once the copy is verified. The goal is long-term offload and storage organisation. Empty directories left behind in the source are **not** deleted. |
+| **Archive**   | A **move** operation from a source catalog to a target catalog. | Files are transferred and then removed from the source once the copy is verified. The goal is long-term offload and storage organisation. Empty folders left behind in the source are **not** deleted. |
 
 
 
@@ -53,8 +53,8 @@ Katalog's backup will copy files from a **source catalog** to a **target catalog
 Options "Strict copy"
 - <i>Strict copy</i> (default): Katalog will copy files even if they are present once already in the target. If unticked, there will likely be no duplicates on Name, Size, Date in the target.
 
-Options "Directories"
-- <i>Include empty</i> (default: ticked): the directory structure of the source is recreated on the target before any file is copied. When ticked, a directory that holds nothing at all — no file and no sub-directory — is recreated as well. When unticked, such a directory is not created, while every directory that holds something still is. Unticking it never removes a directory already present on the target.
+Options "Folders"
+- <i>Include empty</i> (default: ticked): the folder structure of the source is recreated on the target before any file is copied. When ticked, a folder that holds nothing at all — no file and no subfolder — is recreated as well. When unticked, such a folder is not created, while every folder that holds something still is. Unticking it never removes a folder already present on the target.
 
 Options of Conflict Resolution Modes
 - <i>On Conflict</i> (default is <i>Rename oldest</i>)
@@ -115,7 +115,7 @@ See dedicate page: [LuckyBackup profile](../development/SpecBackupLuckyBackupPro
 
 ## BackUp Links management
 
-To help listing and comparing source directories and their backup, Katalog can help linking catalogs.
+To help listing and comparing source folders and their backup, Katalog can help linking catalogs.
 
 This assume that the user creates manually 
 
@@ -136,7 +136,7 @@ The *Create Link* panel can be collapsed or expanded using the toggle button at 
 | Strict copy | If enabled (default), copies files by path — even if the file already exists elsewhere on the target. If disabled, skips files already present anywhere on the target (de-duplication mode). Not applicable for *Archive* links (automatically disabled). |
 | On conflict | What to do when a file exists at the same path on both source and target but differs. Default: `RenameOldest`. See [Conflict Resolution Modes](#available-modes). |
 | Source mode | `Catalog` (default) or `Drive`. Controls whether the source is read from the catalog index or by walking the filesystem directly. See [Source Mode](#source-mode). |
-| Directories - Include empty | If enabled (default), directories that hold no file and no sub-directory are recreated on the target. If disabled, only directories that hold something are created. |
+| Folders - Include empty | If enabled (default), folders that hold no file and no subfolder are recreated on the target. If disabled, only folders that hold something are created. |
 
 #### Example & Catalogs
 Goal: create a link between the source on local disk and the target on external drive.
@@ -153,7 +153,7 @@ Goal: create a link between the source on local disk and the target on external 
 #### Set the Name, options, and create
 - Generate a name: source catalog name + " -> " + target katalog name
 - Define the "Strict copy" option
-- Define the "Directories" option
+- Define the "Folders" option
 - Define behavior on Conflict detection
 - Create link
 
@@ -188,13 +188,13 @@ Right-clicking a link in the list opens a context menu with the following action
 |--------|-------------|
 | *Run Backup* / *Run Archive* | Start the backup or archive operation for this link. |
 | *Preview Backup* / *Preview Archive* | Run a preview (simulation) without copying any files. |
-| *Replicate directories* | Copy the folder structure only, without the files. |
+| *Replicate folders* | Copy the folder structure only, without the files. |
 | *Invert (swap source and target)* | Swap the source and target of the link in one click — useful to reverse a backup direction. |
 | *Delete* | Remove the link (does not affect the files on disk). |
 
 **LuckyBackUp profile creation**
 Katalog can generate a ready-to-use LuckyBackUp profile based on the BackUp links:
-- Saves to `~/.luckyBackup/profiles/` directory
+- Saves to `~/.luckyBackup/profiles/` folder
 - Each backup link becomes one task in the profile
 - By default, **all** links are included
 - Check *Only selected links* to include only the links currently visible in the filtered list (filtered by Source/Target device and/or Type)
@@ -234,7 +234,7 @@ Comparison criteria
 |----------|--------|-----------|
 | Delete files in target? | No (v1). Future backlog item. | Start safe — incremental only. |
 | Overwrite conflicts? | No (v1). Report them. | Avoid data loss. Future: user choice per-file. |
-| Create missing directories? | Yes, always. | Required for any file copy to work. |
+| Create missing folders? | Yes, always. | Required for any file copy to work. |
 
 ### Disk Space Management
 
@@ -314,7 +314,7 @@ Some ideas of developments for this screen:
 
 ### Future Options
 
-- **Archive source cleanup**: opt-in option to delete empty directories left behind in the source after an Archive (move) operation.
+- **Archive source cleanup**: opt-in option to delete empty folders left behind in the source after an Archive (move) operation.
 - **Delete mode**: opt-in option to remove target files absent from source.
 - **Checksum comparison**: detect content changes even when name/size/date match.
 - **Scheduled/automated backup**: run on timer or on catalog update.

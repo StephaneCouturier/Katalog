@@ -18,7 +18,7 @@ La modification d'un périphérique (nom, emplacement, options du catalogue, dé
 ## Modèle des périphériques {#model}
 
 ### Définitions
-* Un **Catalogue** est un index des fichiers d'un répertoire : son **emplacement source**. Les catalogues se créent sur la page [Créer](Create).
+* Un **Catalogue** est un index des fichiers d'un dossier : son **emplacement source**. Les catalogues se créent sur la page [Créer](Create).
 * Un périphérique de **Stockage** est un disque ou un autre support physique où des fichiers sont stockés. Il a un emplacement où il est monté, et un espace physique.
 * Un périphérique **Virtuel** regroupe d'autres périphériques. Il n'a pas de données propres, et additionne les chiffres des périphériques situés en dessous de lui.
 * Un **Groupe** est un périphérique virtuel situé en haut de l'arborescence :
@@ -109,7 +109,7 @@ Le menu commence par le nom du périphérique. Ses éléments dépendent du type
 | *Filelight* | Stockage et Catalogue disponibles | Ouvre [Filelight](https://apps.kde.org/filelight/) sur l'emplacement, pour voir ce qui occupe l'espace. Nécessite que Filelight soit installé. |
 | *Vérifier les sommes de contrôle* | Catalogue | Calcule à nouveau les sommes de contrôle de tous les fichiers et les compare à celles enregistrées, après confirmation. Un rapport donne le nombre total de fichiers, et ceux vérifiés, non concordants et manquants. |
 | *Vérifier les types MIME* | Catalogue disponible | Lit le contenu de chaque fichier pas encore vérifié, pour trouver son type réel, et corrige le type déduit de l'extension lors de l'indexation. Lorsqu'un type diffère de l'extension, un message donne le nombre de différences et l'emplacement d'un rapport enregistré dans le dossier de la collection (le dossier personnel en mode *Hébergé*), avec *Ouvrir le rapport*. Non disponible pendant une autre opération sur un périphérique ou pendant une recherche. |
-| *Diviser le catalogue par sous-répertoire* | Catalogue | Voir [Diviser un catalogue](#split). |
+| *Diviser le catalogue par sous-dossier* | Catalogue | Voir [Diviser un catalogue](#split). |
 | *Diviser le catalogue par type de fichier* | Catalogue | Voir [Diviser un catalogue](#split). |
 | *Ajouter un périphérique virtuel* | Virtuel | Crée un périphérique virtuel sous celui-ci et l'ouvre dans [Modifier un périphérique](DevicesEdit). |
 | *Ajouter un périphérique de stockage* | Virtuel, dans le Groupe physique | Crée un périphérique de stockage sous celui-ci et l'ouvre dans [Modifier un périphérique](DevicesEdit). |
@@ -120,7 +120,7 @@ Le menu commence par le nom du périphérique. Ses éléments dépendent du type
 ### Diviser un catalogue {#split}
 Un catalogue peut être remplacé par plusieurs catalogues plus petits. Le catalogue d'origine est supprimé : **cette opération ne peut pas être annulée.**
 
-* *Diviser le catalogue par sous-répertoire* : crée un catalogue pour chaque sous-répertoire situé directement sous l'emplacement source, nommé `<nom du catalogue>_<sous-répertoire>`, et un catalogue nommé `<nom du catalogue>_(root)` pour les fichiers situés directement dans l'emplacement source. Une confirmation est d'abord demandée.
+* *Diviser le catalogue par sous-dossier* : crée un catalogue pour chaque sous-dossier situé directement sous l'emplacement source, nommé `<nom du catalogue>_<sous-répertoire>`, et un catalogue nommé `<nom du catalogue>_(root)` pour les fichiers situés directement dans l'emplacement source. Une confirmation est d'abord demandée.
 * *Diviser le catalogue par type de fichier* : crée un catalogue par type de fichier trouvé (Audio, Image, Texte, Vidéo, Autre), sur le même emplacement source. La boîte de dialogue propose :
     * *Vérifier puis diviser* : lance d'abord *Vérifier les types MIME*, pour un résultat exact, puis divise. Disponible lorsque le périphérique est disponible.
     * *Diviser sans vérifier* : utilise les types de fichiers déjà enregistrés dans le catalogue.

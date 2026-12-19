@@ -17,24 +17,24 @@ L'objectif de cet écran est d'**explorer le contenu d'un catalogue de fichiers*
 
 Cette vue charge les données après un clic droit sur un catalogue depuis le panneau **[Sélection](Selection)** ou la vue de liste **[Catalogues](DevicesCatalogs)**, en choisissant l'entrée de menu *Explorer*.
 
-![Écran Explorer affichant l'arborescence des répertoires à gauche et la liste des fichiers à droite](/img/k2/explore_01.png)
+![Écran Explorer affichant l'arborescence des dossiers à gauche et la liste des fichiers à droite](/img/k2/explore_01.png)
 
 ## Fonctionnalités
 
 L'écran est divisé en deux panneaux :
 
-- **Panneau gauche** — arborescence des répertoires du catalogue. Cliquer sur un répertoire affiche ses fichiers dans le panneau de droite.
-- **Panneau droit** — liste des fichiers du répertoire sélectionné.
+- **Panneau gauche** — arborescence des dossiers du catalogue. Cliquer sur un dossier affiche ses fichiers dans le panneau de droite.
+- **Panneau droit** — liste des fichiers du dossier sélectionné.
 
 Cliquer sur un fichier dans le panneau de droite tentera de l'ouvrir avec l'application par défaut du système, si le périphérique est connecté. Cliquer sur un dossier navigue à l'intérieur de ce dossier.
 
 Lorsque les dossiers sont affichés, chacun indique sa taille totale — les fichiers qu'il contient plus tout ce que contiennent les dossiers en dessous — afin de repérer les dossiers les plus volumineux sans connecter le périphérique. La taille totale du catalogue est affichée en haut, à côté de l'emplacement du dossier.
 
-### Arborescence des répertoires
+### Arborescence des dossiers
 
-Le panneau gauche s'ouvre sur la racine du catalogue et ses deux premiers niveaux de répertoires ; les niveaux plus profonds sont repliés au départ.
+Le panneau gauche s'ouvre sur la racine du catalogue et ses deux premiers niveaux de dossiers ; les niveaux plus profonds sont repliés au départ.
 
-Un répertoire qui contient des sous-répertoires porte une petite flèche : cliquer dessus replie ou déplie cette branche. Les répertoires sans sous-répertoire n'ont pas de flèche, et toutes les lignes restent alignées.
+Un dossier qui contient des sous-dossiers porte une petite flèche : cliquer dessus replie ou déplie cette branche. Les dossiers sans sous-dossier n'ont pas de flèche, et toutes les lignes restent alignées.
 
 Quatre boutons au-dessus de l'arborescence changent la quantité de hiérarchie affichée d'un seul coup :
 
@@ -43,11 +43,11 @@ Quatre boutons au-dessus de l'arborescence changent la quantité de hiérarchie 
 | *Réduire d'un niveau* | Replie le niveau le plus profond actuellement affiché |
 | *Développer d'un niveau* | Déplie un niveau supplémentaire de l'arborescence |
 | *Tout réduire* | Replie tout jusqu'à la racine du catalogue |
-| *Tout développer* | Déplie tous les répertoires du catalogue |
+| *Tout développer* | Déplie tous les dossiers du catalogue |
 
 Un bouton est grisé lorsqu'il n'a plus rien à replier ou à déplier.
 
-Naviguer dans un dossier depuis le panneau de droite déplie la branche à laquelle il appartient, afin que le répertoire sélectionné soit toujours visible dans l'arborescence.
+Naviguer dans un dossier depuis le panneau de droite déplie la branche à laquelle il appartient, afin que le dossier sélectionné soit toujours visible dans l'arborescence.
 
 L'arborescence se rouvre toujours sur la racine du catalogue et ses deux premiers niveaux : l'état replié ou déplié n'est pas conservé d'une visite à l'autre.
 
@@ -59,11 +59,11 @@ Trois options contrôlent ce qui apparaît dans la liste des fichiers :
 - **Afficher les sous-dossiers** — lorsqu'activé, les fichiers de tous les sous-dossiers sont listés ensemble dans la liste de fichiers.
 - **Trier les dossiers en premier** — bouton qui retrie la liste pour afficher d'abord les dossiers (alphabétiquement), puis les fichiers (alphabétiquement).
 
-## Menu contextuel des répertoires (clic droit) {#directory-context-menu}
+## Menu contextuel des dossiers (clic droit) {#folder-context-menu}
 
-Un clic droit sur un répertoire dans le panneau gauche affiche :
+Un clic droit sur un dossier dans le panneau gauche affiche :
 
-![Menu contextuel du répertoire avec l'option d'étiqueter le dossier](/img/k2/explore_02_context.png)
+![Menu contextuel du dossier avec l'option d'étiqueter le dossier](/img/k2/explore_02_context.png)
 
 - *Étiqueter ce dossier* — ouvre l'écran [Étiquettes](Tags) avec ce dossier pré-rempli, pour lui attribuer une étiquette.
 

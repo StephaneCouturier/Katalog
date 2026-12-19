@@ -350,7 +350,7 @@
         selectedConnectedDrivePath = ui->Filters_lineEdit_SeletedDirectory->text();
 
         //Open a dialog for the user to select the directory to be cataloged. Only show directories.
-        QString dir = QFileDialog::getExistingDirectory(this, tr("Select the directory to be cataloged in this new catalog"),
+        QString dir = QFileDialog::getExistingDirectory(this, tr("Select the folder to be cataloged in this new catalog"),
                                                         selectedConnectedDrivePath,
                                                         QFileDialog::ShowDirsOnly
                                                             | QFileDialog::DontResolveSymlinks);

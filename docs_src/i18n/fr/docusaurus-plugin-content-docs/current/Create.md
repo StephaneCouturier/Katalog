@@ -44,7 +44,7 @@ Le catalogue peut être limité à un type de fichiers.
 
 Le type d'un fichier est déterminé à partir de son **extension**, à l'aide de la base de données MIME du système : des centaines de formats sont reconnus, et de nouveaux au fil des mises à jour du système. Cela permet une indexation rapide. Un fichier dont l'extension est erronée ou absente peut donc recevoir un mauvais type.
 
-### Inclure les sous-dossiers {#include-subdirectories}
+### Inclure les sous-dossiers {#include-subfolders}
 Coché (par défaut), les fichiers de tous les sous-dossiers sont indexés. Décoché, uniquement les fichiers situés directement dans l'emplacement source.
 
 ### Inclure les fichiers cachés {#include-hidden-files}
@@ -81,7 +81,7 @@ La liste est enregistrée avec le catalogue.
 ## Paramètres globaux {#global-parameters}
 La section *Paramètres globaux* contient les paramètres partagés par **tous les catalogues** de la collection. Le bouton sur sa ligne de titre la replie ou la déplie.
 
-### Exclusions globales de dossiers {#exclude-directories}
+### Exclusions globales de dossiers {#exclude-folders}
 Emplacements exclus de **chaque catalogue**, lors de sa création et à chacune de ses mises à jour.<br/>
 Saisissez un emplacement dans *Emplacement à exclure globalement* (ou utilisez *Sélectionner l'emplacement*), puis cliquez sur *Ajouter*. *Supprimer* à côté d'une entrée la retire.
 

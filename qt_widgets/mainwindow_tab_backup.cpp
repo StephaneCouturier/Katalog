@@ -149,7 +149,7 @@ void MainWindow::on_BackUp_tableView_CurrentMappings_customContextMenuRequested(
         on_BackUp_pushButton_BackUpPreview_clicked();
     });
 
-    QAction *replicateAction = new QAction(QIcon::fromTheme("edit-copy"), tr("Replicate directories"), this);
+    QAction *replicateAction = new QAction(QIcon::fromTheme("edit-copy"), tr("Replicate folders"), this);
     mappingContextMenu.addAction(replicateAction);
     connect(replicateAction, &QAction::triggered, this, [this]() {
         on_BackUp_pushButton_ReplicateDirectories_clicked();

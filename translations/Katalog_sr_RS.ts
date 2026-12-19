@@ -251,12 +251,11 @@
 (Tabla za izbor levo i padajuća lista)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>Izvorni direktorijum ne postoji.</translation>
+        <translation type="vanished">Izvorni direktorijum ne postoji.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Izaberite drugi naziv.</translation>
         <translation>Vrsta datoteke: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Uključi podfoldere: %1 → %2</translation>
+        <translation type="vanished">Uključi podfoldere: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Uključi skrivene: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Izaberite drugi naziv.</translation>
         <translation>Otkazano</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>Izvorna fascikla ne postoji.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Uključi podfascikle: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Istražuj</translation>
@@ -1285,12 +1293,11 @@ Izaberite drugi naziv.</translation>
         <translation>&lt;br/&gt;&lt;b&gt;Spreman za kreiranje kataloga datoteka:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Izaberi ceo disk ili direktorijum, &lt;br/&gt;2- izaberi opcije, i &lt;br/&gt;3- klikni &apos;Kreiraj&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Izaberi ceo disk ili direktorijum, &lt;br/&gt;2- izaberi opcije, i &lt;br/&gt;3- klikni &apos;Kreiraj&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>Ažurirati sadržaj kataloga novim kriterijumima?</translation>
     </message>
@@ -1533,7 +1540,12 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
         <translation>Dobro došli u Katalog 3. Novosti, pitanja i povratne informacije dele se u diskusijama projekta:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Izaberi ceo disk ili fasciklu, &lt;br/&gt;2- izaberi opcije, i &lt;br/&gt;3- klikni &apos;Kreiraj&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Ime</translation>
     </message>
@@ -2380,7 +2392,12 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
         <translation>Vrednost</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>Fascikla ne postoji. Kreirati je?</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>Nevažeća Fascikla Kolekcije</translation>
     </message>
@@ -2463,13 +2480,12 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klik: Zaustavi odmah (tvrdo zaustavljanje)&lt;/p&gt;&lt;p&gt;Ctrl+Klik: Zaustavi nakon trenutnog kataloga (meko zaustavljanje)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>Izvorni direktorijum ne postoji.</translation>
+        <translation type="vanished">Izvorni direktorijum ne postoji.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Izvorna fascikla ne sadrži nijedan fajl.&lt;br/&gt;To može značiti da je izvor prazan ili uređaj nije montiran u ovu fasciklu.&lt;br/&gt;Da li želite da ga ipak sačuvate (katalog bi bio prazan)?</translation>
     </message>
@@ -2989,13 +3005,11 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
         <translation>Putanja</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Direktorijumi</translation>
+        <translation type="vanished">Direktorijumi</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>Prikaži/Sakrij filtere</translation>
@@ -3159,7 +3173,13 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
         <translation>Kreiraj i ubaci novi virtuelni uređaj pod izabranim uređajem u hijerarhiji i otvori panel za uređivanje.</translation>
     </message>
     <message>
-        <location line="+210"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Fascikle</translation>
+    </message>
+    <message>
+        <location line="-2825"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3174,7 +3194,12 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
         <translation>Klikni da otvoriš datoteku</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>i sve podfascikle</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3199,7 +3224,13 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
         <translation>Izaberi opcije sadržaja</translation>
     </message>
     <message>
-        <location line="+2140"/>
+        <location line="+1863"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>Repliciraj fascikle</translation>
+    </message>
+    <message>
+        <location line="+277"/>
         <source>Include empty</source>
         <translation>Uključi prazne</translation>
     </message>
@@ -3502,7 +3533,7 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
     </message>
     <message>
         <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
         <translation>Ime uređaja</translation>
     </message>
@@ -3632,14 +3663,12 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
         <translation>Ažuriraj kataloge</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>Repliciraj mape</translation>
+        <translation type="vanished">Repliciraj mape</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4016,21 +4045,15 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
         <translation>Datum</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Izaberi direktorijum koji će biti katalogizovan u ovom novom katalogu</translation>
+        <translation type="vanished">Izaberi direktorijum koji će biti katalogizovan u ovom novom katalogu</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>Izaberi direktorijum za ovu kolekciju</translation>
+        <translation type="vanished">Izaberi direktorijum za ovu kolekciju</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
+        <location line="-6274"/>
         <location line="+2406"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
         <location line="+240"/>
@@ -4113,23 +4136,21 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
         <translation>Brisanje neuspešno</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Ovaj katalog nema neposrednih poddirektorijuma za deljenje.</translation>
+        <translation type="vanished">Ovaj katalog nema neposrednih poddirektorijuma za deljenje.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Podeliti katalog &quot;%1&quot;?
+        <translation type="vanished">Podeliti katalog &quot;%1&quot;?
 
 Ovo će kreirati %2 novih kataloga (jedan po poddirektorijumu plus jedan za root datoteke) i ukloniti original.
 Ova operacija se ne može poništiti.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Deljenje neuspešno: nije kreiran nijedan katalog.</translation>
@@ -4359,7 +4380,23 @@ Deljenje nije izvršeno.</translation>
         <translation>Potpuna reindeksacija</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Ovaj katalog nema neposrednih podfascikli za deljenje.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Podeliti katalog &quot;%1&quot;?
+
+Ovo će kreirati %2 novih kataloga (jedan po podfascikli plus jedan za root datoteke) i ukloniti original.
+Ova operacija se ne može poništiti.</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>Ažurirati sadržaj kataloga novim kriterijumima?
@@ -4475,7 +4512,7 @@ Deljenje nije izvršeno.</translation>
         <translation>&lt;table&gt;&lt;br/&gt;Izabrani aktivni katalozi iz &lt;b&gt;%1&lt;/b&gt; su ažurirani.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+57"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
         <translation>Da li želiš rezime ažuriranja za svaki katalog?</translation>
     </message>
@@ -4889,13 +4926,21 @@ Deljenje nije izvršeno.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
-        <translation>Direktorijum pretrage izabran</translation>
+        <source>Search Folder selected</source>
+        <translation>Fascikla pretrage izabrana</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>Selected Folder</source>
+        <translation>Izabrana fascikla</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Direktorijum pretrage izabran</translation>
+    </message>
+    <message>
         <source>Selected Directory</source>
-        <translation>Izabrani direktorijum</translation>
+        <translation type="vanished">Izabrani direktorijum</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4917,11 +4962,23 @@ Deljenje nije izvršeno.</translation>
         <translation type="vanished">Ukloni ovaj direktorijum</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-515"/>
         <source>Select the directory to exclude</source>
-        <translation>Odaberi mapu za isključivanje</translation>
+        <translation type="vanished">Odaberi mapu za isključivanje</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Izaberi fasciklu koja će biti katalogizovana u ovom novom katalogu</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+145"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
+        <source>Select the folder to exclude</source>
+        <translation>Odaberi fasciklu za isključivanje</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4946,7 +5003,12 @@ Deljenje nije izvršeno.</translation>
         <translation>Izaberi skladište za ovaj novi katalog.&lt;br/&gt;(Panel za izbor levo i padajuća lista)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>Izvorna fascikla ne postoji.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>Već postoji katalog sa ovim imenom:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4971,7 +5033,7 @@ Deljenje nije izvršeno.</translation>
         <translation>Sačuvaj</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Dobrodošli u Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Izgleda da je ovo prvo pokretanje.&lt;br/&gt;&lt;br/&gt;Sledeća podešavanja su primenjena:&lt;br/&gt; - Jezik: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Možete ih promeniti u tabu %3.</translation>
     </message>
@@ -5004,7 +5066,7 @@ Deljenje nije izvršeno.</translation>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
         <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-157"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
         <location line="+107"/>
         <location line="+9"/>
         <location line="+127"/>
@@ -5032,15 +5094,11 @@ Deljenje nije izvršeno.</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ažuriraj datoteke izabranog kataloga, ako je uređaj dostupan&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1133"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../core/search.cpp" line="-2"/>
         <source>Directory</source>
-        <translation>Direktorijum</translation>
+        <translation type="vanished">Direktorijum</translation>
     </message>
     <message>
-        <location line="-7499"/>
+        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
         <translation>Očisti tekst pretrage od karaktera kao što su _ - . ,</translation>
     </message>
@@ -5103,7 +5161,13 @@ Deljenje nije izvršeno.</translation>
         <translation>Kreiraj novo...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
+        <source>Select the folder for this collection</source>
+        <translation>Izaberi fasciklu za ovu kolekciju</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>Izaberite ili kreirajte datoteku baze podataka za ovu kolekciju</translation>
@@ -5117,7 +5181,7 @@ Deljenje nije izvršeno.</translation>
     <message>
         <location line="+36"/>
         <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+126"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
         <translation>Nije moguće otvoriti datoteku baze podataka: %1</translation>
     </message>
@@ -5128,8 +5192,12 @@ Deljenje nije izvršeno.</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Izaberi ceo disk ili fasciklu, &lt;br/&gt;2- izaberi opcije, i &lt;br/&gt;3- klikni &apos;Kreiraj&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Izaberi ceo disk ili direktorijum, &lt;br/&gt;2- izaberi opcije, i &lt;br/&gt;3- klikni &apos;Kreiraj&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Izaberi ceo disk ili direktorijum, &lt;br/&gt;2- izaberi opcije, i &lt;br/&gt;3- klikni &apos;Kreiraj&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
@@ -5189,7 +5257,7 @@ Deljenje nije izvršeno.</translation>
         <translation>Unapred učitaj poslednje izabrane kataloge pri pokretanju da ubrzaš sledeću pretragu</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
         <translation>Premesti datoteku u korpu</translation>
     </message>
@@ -5349,12 +5417,11 @@ Deljenje nije izvršeno.</translation>
         <translation>Prikaži fascikle</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>i sve podfascikle</translation>
+        <translation type="vanished">i sve podfascikle</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>Sortiraj fascikle prvo</translation>
     </message>
@@ -5379,7 +5446,7 @@ u smeće?</translation>
     </message>
     <message>
         <location line="+431"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>vrednostRedosleda</translation>
     </message>
@@ -5463,12 +5530,11 @@ u smeće?</translation>
         <translation>Lokalni disk</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>Direktorijum ne postoji. Kreiraj ga?</translation>
+        <translation type="vanished">Direktorijum ne postoji. Kreiraj ga?</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>Datoteka baze podataka ne postoji. Kreiraj je?</translation>
     </message>
@@ -5921,9 +5987,13 @@ u smeće?</translation>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Podeli katalog po poddirektorijumu</translation>
+        <translation type="vanished">Podeli katalog po poddirektorijumu</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Podeli katalog po podfascikli</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5992,13 +6062,17 @@ u smeće?</translation>
         <translation>Greška pretrage</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Fascikla</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-2"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Ime kataloga</translation>
     </message>
@@ -6618,7 +6692,12 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Nastavi</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Repliciraj fascikle</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Otkaži</translation>
@@ -6649,12 +6728,11 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Dupliraj</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Repliciraj mape</translation>
+        <translation type="vanished">Repliciraj mape</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Repliciraj</translation>
     </message>
@@ -6776,7 +6854,12 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>npr. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Fascikle</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Strogo kopiranje</translation>
     </message>
@@ -6811,12 +6894,11 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Direktno skeniraj izvorni disk (zahteva povezan izvor)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Direktorijumi</translation>
+        <translation type="vanished">Direktorijumi</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Uključi prazne</translation>
     </message>
@@ -7066,8 +7148,12 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>Uključi podfascikle</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>Uključi podfoldere</translation>
+        <translation type="vanished">Uključi podfoldere</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7111,6 +7197,11 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Putanja ili ime za isključivanje</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Globalna fascikla isključivanja</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Putanja ili tekst za isključivanje</translation>
     </message>
@@ -7123,7 +7214,7 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation type="vanished">Putanja za isključivanje</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Dodaj</translation>
@@ -7150,12 +7241,11 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Raširi</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Globalni direktorijum isključivanja</translation>
+        <translation type="vanished">Globalni direktorijum isključivanja</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Putanja za globalno isključivanje</translation>
     </message>
@@ -7278,12 +7368,11 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Nijedan</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Uključi podfoldere</translation>
+        <translation type="vanished">Uključi podfoldere</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Uključi skrivene datoteke</translation>
     </message>
@@ -7340,7 +7429,12 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation type="vanished">Putanja za isključivanje</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Uključi podfascikle</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Dodaj</translation>
     </message>
@@ -7439,12 +7533,11 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Podeli katalog</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>Podeliti &lt;b&gt;%1&lt;/b&gt; na podkataloge prema poddirektorijumu?&lt;br/&gt;&lt;br/&gt;Ovo će kreirati jedan podkatalog po svakom neposrednom poddirektorijumu i ukloniti originalni katalog. Ova operacija se ne može opozvati.</translation>
+        <translation type="vanished">Podeliti &lt;b&gt;%1&lt;/b&gt; na podkataloge prema poddirektorijumu?&lt;br/&gt;&lt;br/&gt;Ovo će kreirati jedan podkatalog po svakom neposrednom poddirektorijumu i ukloniti originalni katalog. Ova operacija se ne može opozvati.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Podeli</translation>
     </message>
@@ -7608,7 +7701,12 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>MIME provera završena.&lt;br/&gt;Pronađeno %1 neslaganje(a) između ekstenzija datoteka i stvarnog sadržaja.&lt;br/&gt;&lt;br/&gt;Izveštaj sačuvan u:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>Podeliti &lt;b&gt;%1&lt;/b&gt; na podkataloge prema podfascikli?&lt;br/&gt;&lt;br/&gt;Ovo će kreirati jedan podkatalog po svakoj neposrednoj podfascikli i ukloniti originalni katalog. Ova operacija se ne može opozvati.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>MIME Provera Završena</translation>
     </message>
@@ -7703,9 +7801,13 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Proveri MIME tipove</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Podeli katalog po poddirektorijumu</translation>
+        <translation type="vanished">Podeli katalog po poddirektorijumu</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Podeli katalog po podfascikli</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7807,8 +7909,12 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Prikaži fascikle</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">i sve podfascikle</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>i sve podfascikle</translation>
     </message>
     <message>
@@ -8034,9 +8140,13 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Označi ovu fasciklu</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>Direktorijumi</translation>
+        <translation type="vanished">Direktorijumi</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>Fascikle</translation>
     </message>
     <message>
         <location line="+32"/>

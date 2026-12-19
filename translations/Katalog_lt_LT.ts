@@ -251,12 +251,11 @@
 (Pasirinkimo skydelis kairėje ir išskleidžiamasis sąrašas)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>Šaltinio katalogas neegzistuoja.</translation>
+        <translation type="vanished">Šaltinio katalogas neegzistuoja.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Pasirinkite kitą pavadinimą.</translation>
         <translation>Failo tipas: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Įtraukti pakatalogius: %1 → %2</translation>
+        <translation type="vanished">Įtraukti pakatalogius: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Įtraukti paslėptus: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Pasirinkite kitą pavadinimą.</translation>
         <translation>Atšaukta</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>Šaltinio aplankas neegzistuoja.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Įtraukti poaplankius: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Naršyti</translation>
@@ -1285,12 +1293,11 @@ Pasirinkite kitą pavadinimą.</translation>
         <translation>&lt;br/&gt;&lt;b&gt;Pasiruošę sukurti failų katalogą:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Pasirinkite visą diską arba aplanką, &lt;br/&gt;2- pasirinkite parinktis ir &lt;br/&gt;3- spustelėkite &apos;Sukurti&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Pasirinkite visą diską arba aplanką, &lt;br/&gt;2- pasirinkite parinktis ir &lt;br/&gt;3- spustelėkite &apos;Sukurti&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>Atnaujinti katalogo turinį pagal naujus kriterijus?</translation>
     </message>
@@ -1533,7 +1540,12 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Sveiki atvykę į Katalog 3. Naujienomis, klausimais ir atsiliepimais dalijamasi projekto diskusijose:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Pasirinkite visą diską arba aplanką, &lt;br/&gt;2- pasirinkite parinktis ir &lt;br/&gt;3- spustelėkite &apos;Sukurti&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Pavadinimas</translation>
     </message>
@@ -2380,7 +2392,12 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Reikšmė</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>Aplankas neegzistuoja. Sukurti jį?</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>Netinkamas kolekcijos aplankas</translation>
     </message>
@@ -2463,13 +2480,12 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Spustelėjimas: Stabdyti nedelsiant (griežtas stabdymas)&lt;/p&gt;&lt;p&gt;Ctrl+Spustelėjimas: Stabdyti po dabartinio katalogo (švelnus stabdymas)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>Šaltinio katalogas neegzistuoja.</translation>
+        <translation type="vanished">Šaltinio katalogas neegzistuoja.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Šaltinio aplankas neturi jokių failų.&lt;br/&gt;Tai gali reikšti, kad šaltinis tuščias arba įrenginys neprijungtas prie šio aplanko.&lt;br/&gt;Ar norite jį išsaugoti vis tiek (katalogas būtų tuščias)?</translation>
     </message>
@@ -2989,13 +3005,11 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Kelias</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Katalogai</translation>
+        <translation type="vanished">Katalogai</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>Rodyti/Slėpti filtrus</translation>
@@ -3159,7 +3173,13 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Sukurti ir įterpti naują virtualų įrenginį po pasirinktu įrenginiu hierarchijoje ir atidaryti redagavimo skydą.</translation>
     </message>
     <message>
-        <location line="+210"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Aplankai</translation>
+    </message>
+    <message>
+        <location line="-2825"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3174,7 +3194,12 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Spustelėkite norėdami atidaryti failą</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>ir visus poaplankius</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3199,7 +3224,13 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Pasirinkti turinio parinktis</translation>
     </message>
     <message>
-        <location line="+2140"/>
+        <location line="+1863"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>Replikuoti aplankus</translation>
+    </message>
+    <message>
+        <location line="+277"/>
         <source>Include empty</source>
         <translation>Įtraukti tuščius</translation>
     </message>
@@ -3502,7 +3533,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
     </message>
     <message>
         <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
         <translation>Įrenginio pavadinimas</translation>
     </message>
@@ -3632,14 +3663,12 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Atnaujinti katalogus</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>Replikuoti katalogus</translation>
+        <translation type="vanished">Replikuoti katalogus</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4016,21 +4045,15 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Data</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Pasirinkti aplanką, kuris bus katalogizuojamas šiame naujame kataloge</translation>
+        <translation type="vanished">Pasirinkti aplanką, kuris bus katalogizuojamas šiame naujame kataloge</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>Pasirinkti aplanką šiai kolekcijai</translation>
+        <translation type="vanished">Pasirinkti aplanką šiai kolekcijai</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
+        <location line="-6274"/>
         <location line="+2406"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
         <location line="+240"/>
@@ -4113,23 +4136,21 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Trynimas nepavyko</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Šis katalogas neturi tiesioginių pakatalogių, pagal kuriuos galima padalinti.</translation>
+        <translation type="vanished">Šis katalogas neturi tiesioginių pakatalogių, pagal kuriuos galima padalinti.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Padalinti katalogą &quot;%1&quot;?
+        <translation type="vanished">Padalinti katalogą &quot;%1&quot;?
 
 Tai sukurs %2 naujų katalogų (po vieną kiekvienam pakatalogui ir vieną šakninėms byloms) ir pašalins originalą.
 Šios operacijos negalima atšaukti.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Padalijimas nepavyko: katalogai nebuvo sukurti.</translation>
@@ -4359,7 +4380,23 @@ Padalijimas nebuvo atliktas.</translation>
         <translation>Visiškas perkeitimas</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Šis katalogas neturi tiesioginių poaplankių, pagal kuriuos galima padalinti.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Padalinti katalogą &quot;%1&quot;?
+
+Tai sukurs %2 naujų katalogų (po vieną kiekvienam poaplankiui ir vieną šakninėms byloms) ir pašalins originalą.
+Šios operacijos negalima atšaukti.</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>Atnaujinti katalogo turinį su naujais kriterijais?\n</translation>
@@ -4474,7 +4511,7 @@ Padalijimas nebuvo atliktas.</translation>
         <translation>&lt;table&gt;&lt;br/&gt;Pasirinkti aktyvūs katalogai iš &lt;b&gt;%1&lt;/b&gt; yra atnaujinti.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+57"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
         <translation>Ar norite kiekvieno katalogo atnaujinimų suvestinės?</translation>
     </message>
@@ -4888,13 +4925,21 @@ Padalijimas nebuvo atliktas.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
+        <source>Search Folder selected</source>
         <translation>Paieškos aplankas pasirinktas</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Selected Directory</source>
+        <source>Selected Folder</source>
         <translation>Pasirinktas aplankas</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Paieškos aplankas pasirinktas</translation>
+    </message>
+    <message>
+        <source>Selected Directory</source>
+        <translation type="vanished">Pasirinktas aplankas</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4916,11 +4961,23 @@ Padalijimas nebuvo atliktas.</translation>
         <translation type="vanished">Pašalinti šį aplanką</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-515"/>
         <source>Select the directory to exclude</source>
-        <translation>Pasirinkite katalogą, kurį norite pašalinti</translation>
+        <translation type="vanished">Pasirinkite katalogą, kurį norite pašalinti</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Pasirinkti aplanką, kuris bus katalogizuojamas šiame naujame kataloge</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+145"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
+        <source>Select the folder to exclude</source>
+        <translation>Pasirinkite aplanką, kurį norite pašalinti</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4945,7 +5002,12 @@ Padalijimas nebuvo atliktas.</translation>
         <translation>Pasirinkite saugyklą šiam naujam katalogui.&lt;br/&gt;(Pasirinkimo skydas kairėje ir išskleidžiamas sąrašas)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>Šaltinio aplankas neegzistuoja.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>Jau yra katalogas su šiuo pavadinimu:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4970,7 +5032,7 @@ Padalijimas nebuvo atliktas.</translation>
         <translation>Išsaugoti</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Sveiki atvykę į Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Atrodo, kad tai pirmasis paleidimas.&lt;br/&gt;&lt;br/&gt;Buvo pritaikytos šios nuostatos:&lt;br/&gt; - Kalba: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Galite juos pakeisti skirtuke %3.</translation>
     </message>
@@ -5003,7 +5065,7 @@ Padalijimas nebuvo atliktas.</translation>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
         <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-157"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
         <location line="+107"/>
         <location line="+9"/>
         <location line="+127"/>
@@ -5031,15 +5093,11 @@ Padalijimas nebuvo atliktas.</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Atnaujinti pasirinkto katalogo failus, jei įrenginys prieinamas&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1133"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../core/search.cpp" line="-2"/>
         <source>Directory</source>
-        <translation>Aplankas</translation>
+        <translation type="vanished">Aplankas</translation>
     </message>
     <message>
-        <location line="-7499"/>
+        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
         <translation>Išvalyti paieškos tekstą nuo simbolių tokių kaip _ - . ,</translation>
     </message>
@@ -5102,7 +5160,13 @@ Padalijimas nebuvo atliktas.</translation>
         <translation>Kurti naują...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
+        <source>Select the folder for this collection</source>
+        <translation>Pasirinkti aplanką šiai kolekcijai</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>Pasirinkti arba sukurti duomenų bazės failą šiai kolekcijai</translation>
@@ -5116,7 +5180,7 @@ Padalijimas nebuvo atliktas.</translation>
     <message>
         <location line="+36"/>
         <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+126"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
         <translation>Nepavyko atidaryti duomenų bazės failo: %1</translation>
     </message>
@@ -5127,8 +5191,12 @@ Padalijimas nebuvo atliktas.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation>1- Pasirinkite visą diską arba aplanką, &lt;br/&gt;2- pasirinkite parinktis ir &lt;br/&gt;3- spustelėkite &apos;Sukurti&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation type="vanished">1- Pasirinkite visą diską arba aplanką, &lt;br/&gt;2- pasirinkite parinktis ir &lt;br/&gt;3- spustelėkite &apos;Sukurti&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
@@ -5188,7 +5256,7 @@ Padalijimas nebuvo atliktas.</translation>
         <translation>Iš anksto įkelti paskutinius pasirinktus katalogus paleidžiant, kad pagreitintų kitą paiešką</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
         <translation>Perkelti failą į šiukšlinę</translation>
     </message>
@@ -5357,12 +5425,11 @@ to the trash?</source>
         <translation>Rodyti aplankus</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>ir visus poaplankius</translation>
+        <translation type="vanished">ir visus poaplankius</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>Pirmiausia rūšiuoti aplankus</translation>
     </message>
@@ -5378,7 +5445,7 @@ to the trash?</source>
     </message>
     <message>
         <location line="+547"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>rūšiavimoReikšmė</translation>
     </message>
@@ -5462,12 +5529,11 @@ to the trash?</source>
         <translation>Vietinis diskas</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>Aplankas neegzistuoja. Sukurti jį?</translation>
+        <translation type="vanished">Aplankas neegzistuoja. Sukurti jį?</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>Duomenų bazės failas neegzistuoja. Sukurti jį?</translation>
     </message>
@@ -5920,9 +5986,13 @@ to the trash?</source>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Padalinti katalogą pagal pakatalogį</translation>
+        <translation type="vanished">Padalinti katalogą pagal pakatalogį</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Padalinti katalogą pagal poaplankį</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5991,13 +6061,17 @@ to the trash?</source>
         <translation>Paieškos klaida</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Aplankas</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-2"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Katalogo pavadinimas</translation>
     </message>
@@ -6617,7 +6691,12 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Tęsti</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Replikuoti aplankus</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Atšaukti</translation>
@@ -6648,12 +6727,11 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Dubliuoti</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Replikuoti katalogus</translation>
+        <translation type="vanished">Replikuoti katalogus</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Replikuoti</translation>
     </message>
@@ -6775,7 +6853,12 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>pvz. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Aplankai</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Griežtas kopijavimas</translation>
     </message>
@@ -6810,12 +6893,11 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Tiesiogiai nuskaityti šaltinio diską (reikia prijungto šaltinio)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Katalogai</translation>
+        <translation type="vanished">Katalogai</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Įtraukti tuščius</translation>
     </message>
@@ -7065,8 +7147,12 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>Įtraukti poaplankius</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>Įtraukti pakatalogius</translation>
+        <translation type="vanished">Įtraukti pakatalogius</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7110,6 +7196,11 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Kelias arba pavadinimas, kurį išskirti</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Visuotinis išskyrimo aplankas</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Kelias arba tekstas, kurį išskirti</translation>
     </message>
@@ -7122,7 +7213,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation type="vanished">Neįtrauktinas kelias</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Pridėti</translation>
@@ -7149,12 +7240,11 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Išskleisti</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Visuotinis išskyrimo katalogas</translation>
+        <translation type="vanished">Visuotinis išskyrimo katalogas</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Visuotinai neįtrauktinas kelias</translation>
     </message>
@@ -7277,12 +7367,11 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Nėra</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Įtraukti pakatalogius</translation>
+        <translation type="vanished">Įtraukti pakatalogius</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Įtraukti paslėptus failus</translation>
     </message>
@@ -7339,7 +7428,12 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation type="vanished">Neįtrauktinas kelias</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Įtraukti poaplankius</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Pridėti</translation>
     </message>
@@ -7438,12 +7532,11 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Skaidyti katalogą</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>Skaidyti &lt;b&gt;%1&lt;/b&gt; į subkatalogus pagal subkatalogą?&lt;br/&gt;&lt;br/&gt;Bus sukurtas po vieną subkatalogą kiekvienam tiesioginiam pakatalogiui ir pašalintas originalus katalogas. Šios operacijos negalima anuliuoti.</translation>
+        <translation type="vanished">Skaidyti &lt;b&gt;%1&lt;/b&gt; į subkatalogus pagal subkatalogą?&lt;br/&gt;&lt;br/&gt;Bus sukurtas po vieną subkatalogą kiekvienam tiesioginiam pakatalogiui ir pašalintas originalus katalogas. Šios operacijos negalima anuliuoti.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Skaidyti</translation>
     </message>
@@ -7607,7 +7700,12 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>MIME patikrinimas užbaigtas.&lt;br/&gt;Rasta %1 nesutapimas(-ų) tarp failų plėtinių ir faktinio turinio.&lt;br/&gt;&lt;br/&gt;Ataskaita išsaugota čia:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>Skaidyti &lt;b&gt;%1&lt;/b&gt; į subkatalogus pagal poaplankį?&lt;br/&gt;&lt;br/&gt;Bus sukurtas po vieną subkatalogą kiekvienam tiesioginiam poaplankiui ir pašalintas originalus katalogas. Šios operacijos negalima anuliuoti.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>MIME patikrinimas baigtas</translation>
     </message>
@@ -7702,9 +7800,13 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Patikrinti MIME tipus</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Padalinti katalogą pagal pakatalogį</translation>
+        <translation type="vanished">Padalinti katalogą pagal pakatalogį</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Padalinti katalogą pagal poaplankį</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7806,8 +7908,12 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Rodyti aplankus</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">ir visus poaplankius</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>ir visus poaplankius</translation>
     </message>
     <message>
@@ -8033,9 +8139,13 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Žymėti šį aplanką</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>Katalogai</translation>
+        <translation type="vanished">Katalogai</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>Aplankai</translation>
     </message>
     <message>
         <location line="+32"/>

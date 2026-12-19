@@ -13,7 +13,7 @@ Cette page est une copie de la documentation de **Katalog 2** (2.13), conservée
 ## Résumé
 Cette page décrit toutes les fonctionnalités de la vue **Liste des catalogues** de l'écran [Périphériques](Devices).
 
-Un *Catalogue* est un index de fichiers issus d'un répertoire donné, appelé **emplacement** du catalogue.<br/>
+Un *Catalogue* est un index de fichiers issus d'un dossier donné, appelé **emplacement** du catalogue.<br/>
 La **Liste des catalogues** affiche tous les catalogues de la [Collection](Settings#collection), filtrés selon le panneau [Sélection](Selection).
 
 ![Liste des catalogues affichant les noms, emplacements, nombre de fichiers et périphériques de stockage associés](/img/k2/devices_catalogs_01.png)
@@ -53,23 +53,23 @@ Un clic droit sur un catalogue ouvre un menu contextuel :
 | *Filelight* | Catalogue actif uniquement | Ouvre [Filelight](https://apps.kde.org/filelight/) dans l'emplacement source du catalogue |
 | *Désaffecter ce catalogue* | Catalogue attribué à un groupe virtuel | Retire le catalogue de son groupe virtuel (le catalogue lui-même n'est pas supprimé) |
 | *Supprimer ce catalogue* | Catalogues du groupe physique et exports | Supprime définitivement le catalogue de la collection |
-| *Diviser le catalogue par sous-répertoire* | Périphérique catalogue | Découpe le catalogue en un catalogue par sous-répertoire immédiat, plus un pour les fichiers à la racine — voir [Diviser le catalogue](#split-catalog) |
+| *Diviser le catalogue par sous-dossier* | Périphérique catalogue | Découpe le catalogue en un catalogue par sous-dossier immédiat, plus un pour les fichiers à la racine — voir [Diviser le catalogue](#split-catalog) |
 | *Diviser le catalogue par type de fichier* | Périphérique catalogue | Découpe le catalogue en un catalogue par type de fichier — voir [Diviser le catalogue](#split-catalog) |
 
 ## Diviser le catalogue {#split-catalog}
 
 Deux opérations de division sont disponibles depuis le menu contextuel (clic droit) sur tout périphérique de type Catalogue. Les deux opérations suppriment le catalogue d'origine et le remplacent par un ensemble de catalogues plus petits. **Cette opération est irréversible.**
 
-### Diviser par sous-répertoire
+### Diviser par sous-dossier
 
-Crée un nouveau catalogue par sous-répertoire immédiat de l'emplacement source du catalogue. Les fichiers situés directement à la racine (et non dans un sous-répertoire) sont regroupés dans un catalogue dédié nommé `[NomCatalogue]_(root)`.
+Crée un nouveau catalogue par sous-dossier immédiat de l'emplacement source du catalogue. Les fichiers situés directement à la racine (et non dans un sous-dossier) sont regroupés dans un catalogue dédié nommé `[NomCatalogue]_(root)`.
 
 Les nouveaux catalogues suivent le modèle `[NomCatalogue]_NomSousRépertoire`.
 
 Une boîte de dialogue de confirmation indique le nombre de catalogues qui seront créés avant de procéder.
 
 :::note
-Si le catalogue n'a pas de sous-répertoires immédiats, l'opération est annulée et le catalogue d'origine reste inchangé.
+Si le catalogue n'a pas de sous-dossiers immédiats, l'opération est annulée et le catalogue d'origine reste inchangé.
 :::
 
 ### Diviser par type de fichier

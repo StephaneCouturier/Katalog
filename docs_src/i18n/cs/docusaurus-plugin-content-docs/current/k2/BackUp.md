@@ -26,7 +26,7 @@ Obrazovka umožňuje <b>přiřadit katalog</b>, považovaný za <b><i>zdroj</i><
 
 Obrazovka zobrazuje seznam propojení a <b>pokrytí záloh</b> pro celý výběr i jednotlivá propojení, přičemž porovnává velikost, počet souborů a datum aktualizace zdroje a cíle.
 
-### Replikace adresářů
+### Replikace složek
 
 V průběhu zálohovacího procesu je možné samostatně spustit kopírování hierarchie složek bez souborů.
 
@@ -35,7 +35,7 @@ V průběhu zálohovacího procesu je možné samostatně spustit kopírování 
 | Operace | Zpracování souborů | Účel |
 |---------|-------------------|------|
 | **BackUp** | Operace **kopírování** ze zdrojového katalogu do cílového katalogu. | Zdroj není nikdy změněn. Cílem je redundance a obnova. <br/> Postupem času budou k dispozici různé strategie (úplná, přírůstková, synchronizace). |
-| **Archive** | Operace **přesunu** ze zdrojového katalogu do cílového katalogu. | Soubory jsou přesunuty a po ověření kopie odstraněny ze zdroje. Cílem je dlouhodobé přesouvání a organizace úložiště. Prázdné adresáře zanechané ve zdroji **nejsou** odstraněny. |
+| **Archive** | Operace **přesunu** ze zdrojového katalogu do cílového katalogu. | Soubory jsou přesunuty a po ověření kopie odstraněny ze zdroje. Cílem je dlouhodobé přesouvání a organizace úložiště. Prázdné složky zanechané ve zdroji **nejsou** odstraněny. |
 
 
 
@@ -53,8 +53,8 @@ Záloha Katalog kopíruje soubory ze **zdrojového katalogu** do **cílového ka
 Možnosti „Přísné kopírování"
 - <i>Přísné kopírování</i> (výchozí): Katalog zkopíruje soubory, i když jsou již v cíli přítomny. Pokud není zaškrtnuto, soubory již přítomné v cíli (podle názvu, velikosti a data) nebudou znovu kopírovány.
 
-Možnosti „Adresáře"
-- <i>Zahrnout prázdné</i> (výchozí: zaškrtnuto): struktura adresářů zdroje je v cíli vytvořena před zkopírováním jakéhokoli souboru. Pokud je zaškrtnuto, je vytvořen i adresář, který neobsahuje vůbec nic — žádný soubor ani podadresář. Pokud není zaškrtnuto, takový adresář vytvořen není, zatímco každý adresář, který něco obsahuje, vytvořen je. Zrušení zaškrtnutí nikdy neodstraní adresář, který je již v cíli přítomen.
+Možnosti „Složky"
+- <i>Zahrnout prázdné</i> (výchozí: zaškrtnuto): struktura složek zdroje je v cíli vytvořena před zkopírováním jakéhokoli souboru. Pokud je zaškrtnuto, je vytvořena i složka, která neobsahuje vůbec nic — žádný soubor ani podsložku. Pokud není zaškrtnuto, taková složka vytvořena není, zatímco každá složka, která něco obsahuje, vytvořena je. Zrušení zaškrtnutí nikdy neodstraní složku, která je již v cíli přítomna.
 
 Možnosti řešení konfliktů
 - <i>Při konfliktu</i> (výchozí: <i>Přejmenovat nejstarší</i>)
@@ -110,7 +110,7 @@ Viz samostatná stránka: [Profil LuckyBackup](../development/SpecBackupLuckyBac
 
 ## Správa zálohovacích propojení
 
-Pro přehledné zobrazení a porovnání zdrojových adresářů a jejich záloh umožňuje Katalog propojovat katalogy.
+Pro přehledné zobrazení a porovnání zdrojových složek a jejich záloh umožňuje Katalog propojovat katalogy.
 
 ### Vytvoření zálohovacího propojení
 
@@ -129,7 +129,7 @@ Panel *Vytvořit propojení* lze sbalit nebo rozbalit pomocí přepínacího tla
 | Přísné kopírování | Pokud je povoleno (výchozí), kopíruje soubory podle cesty — i když soubor již existuje jinde v cíli. Pokud je zakázáno, přeskočí soubory již přítomné v cíli (režim deduplikace). Nelze použít pro propojení *Archive* (automaticky zakázáno). |
 | Při konfliktu | Co dělat, pokud soubor existuje na stejné cestě ve zdroji i cíli, ale liší se. Výchozí: `PřejmenovatNejstarší`. Viz [Dostupné režimy](#available-modes). |
 | Zdrojový režim | `Katalog` (výchozí) nebo `Disk`. Určuje, zda je zdroj čten z indexu katalogu nebo přímým procházením souborového systému. Viz [Zdrojový režim](#source-mode). |
-| Adresáře - Zahrnout prázdné | Pokud je povoleno (výchozí), adresáře, které neobsahují žádný soubor ani podadresář, jsou vytvořeny v cíli. Pokud je zakázáno, jsou vytvořeny pouze adresáře, které něco obsahují. |
+| Složky - Zahrnout prázdné | Pokud je povoleno (výchozí), složky, které neobsahují žádný soubor ani podsložku, jsou vytvořeny v cíli. Pokud je zakázáno, jsou vytvořeny pouze složky, které něco obsahují. |
 
 #### Příklad a katalogy
 Cíl: vytvořit propojení mezi zdrojem na místním disku a cílem na externím disku.
@@ -146,7 +146,7 @@ Cíl: vytvořit propojení mezi zdrojem na místním disku a cílem na externím
 #### Nastavení názvu, možností a vytvoření
 - Vygenerovat název: název zdrojového katalogu + „ -> " + název cílového katalogu
 - Nastavit možnost „Přísné kopírování"
-- Nastavit možnost „Adresáře"
+- Nastavit možnost „Složky"
 - Nastavit chování při detekci konfliktu
 - Vytvořit propojení
 
@@ -181,13 +181,13 @@ Kliknutím pravým tlačítkem na propojení v seznamu se otevře kontextové me
 |------|-------|
 | *Spustit zálohu* / *Spustit archivaci* | Spustí zálohovací nebo archivační operaci pro toto propojení. |
 | *Náhled zálohy* / *Náhled archivace* | Spustí náhled (simulaci) bez kopírování souborů. |
-| *Replikovat adresáře* | Zkopíruje pouze strukturu složek bez souborů. |
+| *Replikovat složky* | Zkopíruje pouze strukturu složek bez souborů. |
 | *Invertovat (prohodit zdroj a cíl)* | Prohodí zdroj a cíl propojení jedním kliknutím — užitečné pro obrácení směru zálohy. |
 | *Smazat* | Odstraní propojení (soubory na disku nejsou ovlivněny). |
 
 **Vytvoření profilu LuckyBackUp**
 Katalog může vygenerovat profil LuckyBackUp připravený k použití na základě zálohovacích propojení:
-- Uloženo do adresáře `~/.luckyBackup/profiles/`
+- Uloženo do složky `~/.luckyBackup/profiles/`
 - Každé zálohovací propojení se stane jedním úkolem v profilu
 - Ve výchozím nastavení jsou zahrnuta **všechna** propojení
 - Zaškrtnutím *Pouze vybrané odkazy* zahrnete pouze propojení aktuálně viditelná ve filtrovaném seznamu (filtrovaném podle zařízení Zdroj/Cíl a/nebo Typu)
@@ -227,7 +227,7 @@ Kritéria porovnání:
 |------------|-------|------------|
 | Smazat soubory v cíli? | Ne (v1). | Začít bezpečně — pouze přírůstkově. |
 | Přepsat konflikty? | Ne (v1). Zaznamenat je. | Zabránit ztrátě dat. |
-| Vytvořit chybějící adresáře? | Ano, vždy. | Nutné pro jakékoli kopírování souborů. |
+| Vytvořit chybějící složky? | Ano, vždy. | Nutné pro jakékoli kopírování souborů. |
 
 ### Správa místa na disku
 
@@ -296,7 +296,7 @@ Několik nápadů na rozvoj této obrazovky:
 
 ### Budoucí možnosti
 
-- **Vyčištění zdroje po archivaci**: volitelné odstranění prázdných adresářů zanechaných ve zdroji po operaci Archive.
+- **Vyčištění zdroje po archivaci**: volitelné odstranění prázdných složek zanechaných ve zdroji po operaci Archive.
 - **Režim mazání**: volitelné odstranění cílových souborů nepřítomných ve zdroji.
 - **Porovnání pomocí kontrolního součtu**: detekce změn obsahu i při shodě názvu, velikosti a data.
 - **Plánovaná/automatická záloha**: spuštění podle časovače nebo při aktualizaci katalogu.

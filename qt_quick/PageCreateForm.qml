@@ -254,7 +254,7 @@ ColumnLayout {
             }
         }
 
-        Controls.Label { text: qsTr("Include subdirectories"); opacity: 0.7 }
+        Controls.Label { text: qsTr("Include subfolders"); opacity: 0.7 }
         Controls.CheckBox {
             id: create_checkBox_IncludeSubDir
             checked: true
@@ -382,7 +382,7 @@ ColumnLayout {
         }
 
         Controls.Label {
-            text: qsTr("Global exclude directory")
+            text: qsTr("Global exclude folder")
             opacity: 0.7
             visible: globalParamsExpanded
         }

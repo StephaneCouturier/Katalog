@@ -14,16 +14,16 @@ This page is a copy of the **Katalog 2** documentation (2.13), kept for referenc
 This page describes all the features of the **Create** screen and how to use them.<br/>
 From this screen, the user can **create a catalog of files**.<br/>
 It is done in 3 main steps:
-1. Select the Source path: the device or directory with the files to be included in the new catalog.
+1. Select the Source path: the device or folder with the files to be included in the new catalog.
 1. Select options to include or exclude some particular files.
 1. Select the [Storage](DevicesStorage) and define the catalog name, and create the catalog.
 
 ![Create screen overview](/img/k2/screen_create_01.png)
 
 ## Select the Source path
-There are 3 ways to  select the source path of the directory with the files to be included in the new [Catalog](DevicesCatalogs):
+There are 3 ways to  select the source path of the folder with the files to be included in the new [Catalog](DevicesCatalogs):
 1. by typing the path in the text edit zone
-1. by using the treeview of the file system, just expand and click on the right device or directory
+1. by using the treeview of the file system, just expand and click on the right device or folder
 1. or by clicking the button *Select* which will open a dialog window to help selecting the folder.
 
 The selected path will always appear in the text edit zone, and the application will use this path to browse and catalog its contents.
@@ -80,7 +80,7 @@ This mechanism is built on the KFileMetaData library, which determines the file 
 The extracted metadata is stored as a JSON in the database.
 
 **Performance impact:**
-- **None**: Fastest option, suitable for large directories or when metadata isn't needed
+- **None**: Fastest option, suitable for large folders or when metadata isn't needed
 - **Media Basic/Extended**: Moderate impact, processes only media files (images, videos, audio)
 - **Full Extended**: Slower but most comprehensive, extracts from all supported file formats
 
@@ -108,13 +108,13 @@ It can be changed later by editing the [Catalog](DevicesCatalogs).
 
 The *Global Parameters* panel groups settings that apply across all catalogs. It can be collapsed or expanded using the toggle button at the top of the panel.
 
-### Exclude directories (global) {#exclude-directories}
+### Exclude folders (global) {#exclude-folders}
 
 :::note
 These exclusions are **global**: they apply to **all** catalogs, both when creating new catalogs and when updating existing ones.
 :::
 
-It is possible to exclude directories from being cataloged, both during catalog creation and updates.<br/>
+It is possible to exclude folders from being cataloged, both during catalog creation and updates.<br/>
 Enter a path or text pattern, then click *Add*.<br/>
 The entry is then visible in the list below.<br/>
 Any entry can be removed by right-clicking on it and selecting *Remove*.<br/>
@@ -123,13 +123,13 @@ Any entry can be removed by right-clicking on it and selecting *Remove*.<br/>
 
 The exclusion uses **text matching**: any file or folder whose full path **contains** the exclusion text will be skipped. This means:
 
-- **Full path**: entering `/home/user/Downloads/temp` will exclude that specific directory and all its contents.
-- **Folder name**: entering `node_modules` will exclude **every** `node_modules` directory across all catalogs (e.g. `/project1/node_modules/...`, `/project2/node_modules/...`).
-- **Partial path**: entering `.cache` will exclude directories like `/home/user/.cache/` but also `/home/user/.cachedata/` since the match is based on text containment.
+- **Full path**: entering `/home/user/Downloads/temp` will exclude that specific folder and all its contents.
+- **Folder name**: entering `node_modules` will exclude **every** `node_modules` folder across all catalogs (e.g. `/project1/node_modules/...`, `/project2/node_modules/...`).
+- **Partial path**: entering `.cache` will exclude folders like `/home/user/.cache/` but also `/home/user/.cachedata/` since the match is based on text containment.
 
 The matching is **case-sensitive**.
 
-![Global exclude directories list showing example entries](/img/k2/screen_create_04_exclude.png)
+![Global exclude folders list showing example entries](/img/k2/screen_create_04_exclude.png)
 
 ### Exclude folders (per catalog)
 
@@ -160,7 +160,7 @@ Duplicate names are currently not allowed.
 The button *Generate* can create a name based on the folder path, replacing slashes <code>/</code> by underscore <code>_</code>.
 
 #### Create the catalog
-When ready, click the button *Create Catalog* to save the catalog itself and start the process of cataloging the contents of the path recursively (all sub-directories will be included).
+When ready, click the button *Create Catalog* to save the catalog itself and start the process of cataloging the contents of the path recursively (all subfolders will be included).
 
 Once the process is completed,
 - A message confirms the creation and provides the number of files and total file size of the selected folder for this catalog.
@@ -183,11 +183,11 @@ The new catalog is automatically selected in the [Selection](Selection) panel, r
 | 2 | **Storage hardware** | ⚫⚫⚫⚫ Very High | Sequential vs random I/O, throughput, latency | SSD ~100K files/min, HDD ~20–30K (fragmentation makes it worse). Network: highly variable. Affects ALL other factors. |
 | 3 | **Metadata: Full Extended** | ⚫⚫⚫ High | **File count** (especially video: 5–15 ms/file parsing containers), file type distribution | Uses KFileMetaData. Video/audio require seeking into file structure. ~10× slowdown vs None reported. |
 | 4 | **Metadata: Media Basic/Extended** | ⚫⚫⚫ High | File count of media files only | Reads headers only (images: ~2–3 ms). Non-media files skipped entirely — so file type mix matters a lot. |
-| 6 | **Include Hidden files**  | ⚫⚫  Medium | Additional file count (can be massive on system/home drives: `.cache`, `.local`, `node_modules`…) | Multiplier effect: more files = more of everything above. Excluded directories are the mitigation. |
+| 6 | **Include Hidden files**  | ⚫⚫  Medium | Additional file count (can be massive on system/home drives: `.cache`, `.local`, `node_modules`…) | Multiplier effect: more files = more of everything above. Excluded folders are the mitigation. |
 | 7 | **Database mode** | ⚫ Low-Medium | Write throughput during indexing | Memory > File > Hosted. Memory avoids SQLite write I/O during scan; File mode is I/O-bound on writes. Batch transactions (1000 files/batch) already mitigate this. |
 | 8 | **File type filter** | ⚫ Low-Medium | Reduces file count processed for metadata | Filtering to Audio/Video/Image skips all Text/Other for metadata — significant if indexing a mixed drive. |
 | 9 | **File count (total)** | ⚫ Low | Drives filesystem walk time, DB insert count | Even without any options, enumerating 500K files takes time. Independent of sizes. |
-| 10 | **Excluded directories** | ⚫ Low | Reduces effective file count | `node_modules`, `.cache`, temp dirs can represent 20–30% of home drive file count. |
+| 10 | **Excluded folders** | ⚫ Low | Reduces effective file count | `node_modules`, `.cache`, temp folders can represent 20–30% of home drive file count. |
 | 11 | **System load / CPU** | ⚫ Low | Parallel metadata extraction uses 4–8 cores | Checksum is I/O-bound so CPU matters less there. Metadata is CPU-bound. |
 
 Other long processes, NOT USED in CREATE/UPDATE 

@@ -25,13 +25,13 @@ Pour Linux, la meilleure option est [Flatpak depuis Flathub](https://flathub.org
 
 ### Premier démarrage, choisir un dossier de collection
 - Au premier démarrage, l'application vous demandera de sélectionner le **[dossier de collection](/Katalog/fr/docs/k2/Settings#collection)**, où sont stockées toutes les données d'une collection.
-- Par conséquent, un dossier dans votre répertoire utilisateur est généralement le meilleur emplacement.
+- Par conséquent, un dossier dans votre dossier personnel est généralement le meilleur emplacement.
 - Remarque : après le premier démarrage, il est possible de passer à un autre mode de gestion des données.
 - La boîte de dialogue peut aussi être fermée : l'application démarre sans collection, et il est possible d'en choisir une plus tard depuis l'écran **[Paramètres](/Katalog/fr/docs/k2/Settings)**.
 
 ### Créer un catalogue
 - L'application démarre sur l'écran **[Créer](/Katalog/fr/docs/k2/Create)**.
-- Il suffit de sélectionner un dossier à parcourir pour cataloguer les fichiers (ici, le répertoire */home* est sélectionné),
+- Il suffit de sélectionner un dossier à parcourir pour cataloguer les fichiers (ici, le dossier */home* est sélectionné),
 - et de cliquer sur le bouton **Créer le catalogue**.
 ![Écran Créer avec un dossier sélectionné](/img/k2/screen_create_01.png)
 - Un message confirme la création et fournit le nombre de fichiers et la taille totale des fichiers du dossier sélectionné pour ce catalogue.

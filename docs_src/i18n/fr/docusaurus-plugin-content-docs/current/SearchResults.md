@@ -32,7 +32,7 @@ Lorsque le périphérique est disponible mais que le fichier ou le dossier n'exi
 | *Nom* | Nom du fichier, avec une icône pour son type. |
 | *Taille* | Taille du fichier. |
 | *Date* | Date de dernière modification. |
-| *Répertoire* | Dossier du fichier. |
+| *Dossier* | Dossier contenant le fichier. |
 | *Nom du catalogue* | Catalogue auquel appartient le fichier. |
 | *Type de Fichier*, *Type MIME* | Type du fichier. |
 | *Largeur*, *Hauteur* | Dimensions, pour les images et les vidéos. |
@@ -47,7 +47,7 @@ Lorsque la recherche liste **uniquement des dossiers** (voir [Critères de dossi
 * **Cliquez** sur une ligne pour ouvrir le fichier avec son application par défaut.
 * **Faites un clic droit** sur une ligne (ou un appui long) pour ouvrir son [menu contextuel](#file-context-menu).
 * **Cliquez sur le titre d'une colonne** pour trier selon cette colonne ; cliquez à nouveau pour inverser l'ordre. Le tri est conservé pour les recherches suivantes.
-* **Faites glisser** la ligne entre deux titres de colonnes pour changer la largeur d'une colonne ; **double-cliquez** dessus pour ajuster la colonne à son contenu. Les largeurs de *Nom*, *Répertoire* et *Nom du catalogue* sont conservées.
+* **Faites glisser** la ligne entre deux titres de colonnes pour changer la largeur d'une colonne ; **double-cliquez** dessus pour ajuster la colonne à son contenu. Les largeurs de *Nom*, *Dossier* et *Nom du catalogue* sont conservées.
 
 ### Clavier {#keyboard}
 Après une recherche, ou après avoir cliqué sur une ligne, la liste peut être utilisée au clavier. Après une recherche, aucune ligne n'est encore sélectionnée : `↓` sélectionne la première.

@@ -116,7 +116,7 @@
                     bool folderSelected = false;
                     while (!folderSelected) {
                         //Open a dialog for the user to select the directory of the collection where catalog files are stored.
-                        QString selectedFolder = QFileDialog::getExistingDirectory(this, tr("Select the directory for this collection"),
+                        QString selectedFolder = QFileDialog::getExistingDirectory(this, tr("Select the folder for this collection"),
                                                                                    collection->folder,
                                                                                    QFileDialog::ShowDirsOnly
                                                                                        | QFileDialog::DontResolveSymlinks);
@@ -270,7 +270,7 @@
                     QMessageBox msgBox2;
                     msgBox2.setWindowTitle("Katalog");
                     msgBox2.setText(tr("<br/><b>Ready to create a file catalog:</b><br/><br/>")
-                                       + tr("1- Select an entire drive or directory, <br/>2- select options, and <br/>3- click 'Create'<br/>"));
+                                       + tr("1- Select an entire drive or folder, <br/>2- select options, and <br/>3- click 'Create'<br/>"));
                     msgBox2.setIcon(QMessageBox::Information);
                     msgBox2.exec();
                 }

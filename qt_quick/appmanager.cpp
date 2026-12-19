@@ -2483,7 +2483,7 @@ QString AppManager::createCatalog(const QString &name, const QString &path,
         return tr("Select a Storage for this new catalog.\n(Selection panel on the left and dropdown list)");
     QDir sourceDir(path);
     if (!sourceDir.exists())
-        return tr("The source directory does not exist.");
+        return tr("The source folder does not exist.");
 
     // Duplicate name check
     Device *newDevice = new Device();
@@ -4011,7 +4011,7 @@ QVariantMap AppManager::checkCatalogOptionChanges(int deviceId, const QString &f
         rescanNeeded = true;
     }
     if (includeSubDir != prev.catalog->includeSubDir) {
-        changedFields << tr("Include subdirectories: %1 → %2")
+        changedFields << tr("Include subfolders: %1 → %2")
                              .arg(prev.catalog->includeSubDir ? tr("yes") : tr("no"),
                                   includeSubDir               ? tr("yes") : tr("no"));
         rescanNeeded = true;

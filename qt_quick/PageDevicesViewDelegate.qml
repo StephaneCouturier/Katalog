@@ -163,7 +163,7 @@ Kirigami.AbstractCard {
         }
         Controls.MenuSeparator { visible: card.devType === "Catalog" }
         Controls.MenuItem {
-            text: qsTr("Split catalog by sub-directory")
+            text: qsTr("Split catalog by subfolder")
             icon.name: "edit-cut"
             visible: card.devType === "Catalog"
             onTriggered: card.splitSubDirRequested(card.devId, card.devName)

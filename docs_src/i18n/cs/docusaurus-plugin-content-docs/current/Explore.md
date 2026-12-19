@@ -5,13 +5,13 @@ version: "3.0"
 ![3.0](https://img.shields.io/badge/Version-3.0-blue)
 
 ## Shrnutí
-Tato stránka popisuje stránku **Prozkoumat**, která zobrazuje obsah **jednoho katalogu** jako strom adresářů a seznam souborů, **i když jeho zařízení není připojeno**:
-* [strom adresářů](#directory-tree) katalogu, vlevo,
+Tato stránka popisuje stránku **Prozkoumat**, která zobrazuje obsah **jednoho katalogu** jako strom složek a seznam souborů, **i když jeho zařízení není připojeno**:
+* [strom složek](#folder-tree) katalogu, vlevo,
 * [seznam souborů](#file-list) vybrané složky, vpravo, s velikostí každé podsložky,
 * [místní nabídka](#file-context-menu) souboru nebo složky,
-* [označení adresáře](#tag-folder) stromu značkou.
+* [označení složky](#tag-folder) stromu značkou.
 
-![Stránka Prozkoumat: strom adresářů vlevo, seznam souborů vybrané složky vpravo](/img/explore_01_overview.png)
+![Stránka Prozkoumat: strom složek vlevo, seznam souborů vybrané složky vpravo](/img/explore_01_overview.png)
 
 ## Otevření katalogu {#opening}
 Katalog se na stránce Prozkoumat otevře volbou *Prozkoumat* v místní nabídce katalogu:
@@ -26,13 +26,13 @@ V režimu *Paměť* se soubory katalogu nejprve načtou do paměti. U velkého k
 *Prozkoumat* v postranním panelu znovu zobrazí stránku s posledním katalogem prozkoumaným od spuštění Katalogu.<br/>
 *Zavřít* (nebo `Esc`) stránku zavře. Pokud byla otevřena z výsledku vyhledávání, vrátí se ke stejným výsledkům.
 
-## Strom adresářů {#directory-tree}
-Levý panel ukazuje počet adresářů katalogu a jeho **celkovou velikost**, pod tím strom jeho adresářů.<br/>
+## Strom složek {#folder-tree}
+Levý panel ukazuje počet složek katalogu a jeho **celkovou velikost**, pod tím strom jeho složek.<br/>
 Tažením čáry mezi stromem a seznamem souborů strom rozšíříte nebo zúžíte; šířka se zachová pro příště a sdílí se s Katalogem 2.
 
-Při otevření katalogu strom ukazuje složku katalogu a první dvě úrovně adresářů pod ní; hlubší úrovně jsou zpočátku sbalené.<br/>
-Adresář, který obsahuje podadresáře, má šipku: kliknutím na ni tuto větev sbalíte nebo rozbalíte.<br/>
-Kliknutím na adresář zobrazíte jeho obsah v seznamu souborů.
+Při otevření katalogu strom ukazuje složku katalogu a první dvě úrovně složek pod ní; hlubší úrovně jsou zpočátku sbalené.<br/>
+Složka, která obsahuje podsložky, má šipku: kliknutím na ni tuto větev sbalíte nebo rozbalíte.<br/>
+Kliknutím na složku zobrazíte jeho obsah v seznamu souborů.
 
 Čtyři tlačítka nad stromem mění, jak velká část stromu je zobrazena najednou:
 
@@ -41,16 +41,16 @@ Kliknutím na adresář zobrazíte jeho obsah v seznamu souborů.
 | *Sbalit o jednu úroveň* | Sbalí nejhlubší aktuálně zobrazenou úroveň. |
 | *Rozbalit o jednu úroveň* | Rozbalí o jednu úroveň více. |
 | *Sbalit vše* | Sbalí vše zpět na složku katalogu. |
-| *Rozbalit vše* | Rozbalí všechny adresáře katalogu. |
+| *Rozbalit vše* | Rozbalí všechny složky katalogu. |
 
 Tlačítko je zašedlé, když už není co sbalit nebo rozbalit.<br/>
-Otevření podsložky ze seznamu souborů rozbalí její větev, takže vybraný adresář je ve stromu vždy vidět.<br/>
+Otevření podsložky ze seznamu souborů rozbalí její větev, takže vybraná složka je ve stromu vždy vidět.<br/>
 Sbalené a rozbalené větve se neukládají: strom začíná znovu od prvních dvou úrovní při každém otevření katalogu.
 
 ### Označit tuto složku značkou {#tag-folder}
-**Kliknutím pravým tlačítkem** na adresář stromu (nebo dlouhým stiskem) otevřete jeho nabídku s jedinou položkou: *Označit tuto složku značkou*.<br/>
-Ta otevře stránku [Značky](Tags) přes celou stránku Prozkoumat, s již vyplněnou cestou k tomuto adresáři; tam zvolte značku a potvrďte. Adresář vybraný ve stromu a seznam souborů se nemění.<br/>
-*Zavřít* (nebo `Esc`) na stránce Značky pak vrátí na stejnou stránku Prozkoumat a stejný adresář.
+**Kliknutím pravým tlačítkem** na složku stromu (nebo dlouhým stiskem) otevřete jeho nabídku s jedinou položkou: *Označit tuto složku značkou*.<br/>
+Ta otevře stránku [Značky](Tags) přes celou stránku Prozkoumat, s již vyplněnou cestou k této složce; tam zvolte značku a potvrďte. Složka vybraná ve stromu a seznam souborů se nemění.<br/>
+*Zavřít* (nebo `Esc`) na stránce Značky pak vrátí na stejnou stránku Prozkoumat a stejnou složku.
 
 ## Seznam souborů {#file-list}
 Horní část seznamu souborů ukazuje cestu k vybrané složce a možnosti zobrazení:

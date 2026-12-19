@@ -13,7 +13,7 @@ This page is a copy of the **Katalog 2** documentation (2.13), kept for referenc
 ## Summary
 This page describes all the features of the **Catalogs list** view of the [Devices](Devices) screen and how to use them.
 
-A *Catalog* is an index of files from a given directory referred to as the catalog **path**.<br/>
+A *Catalog* is an index of files from a given folder referred to as the catalog **path**.<br/>
 The **Catalogs list** displays all catalogs of the [Collection](Settings#collection), filtered according to the [Selection](Selection).
 
 ![Catalog list showing catalog names, paths, file counts and storage devices](/img/k2/devices_catalogs_01.png)
@@ -53,23 +53,23 @@ Right-clicking on a catalog in the list opens a context menu:
 | *Filelight* | Active catalog only | Opens [Filelight](https://apps.kde.org/filelight/) in the catalog's source path |
 | *Unassign this catalog* | Catalog is assigned to a virtual group | Removes the catalog from its virtual group (the catalog itself is not deleted) |
 | *Delete this catalog* | Physical group catalogs and exports | Permanently removes the catalog from the collection |
-| *Split catalog by sub-directory* | Catalog device | Breaks the catalog into one catalog per immediate sub-directory plus one for root-level files — see [Split catalog](#split-catalog) |
+| *Split catalog by subfolder* | Catalog device | Breaks the catalog into one catalog per immediate subfolder plus one for root-level files — see [Split catalog](#split-catalog) |
 | *Split catalog by file type* | Catalog device | Breaks the catalog into one catalog per file type — see [Split catalog](#split-catalog) |
 
 ## Split catalog {#split-catalog}
 
 Two split operations are available from the right-click context menu on any Catalog device. Both operations remove the original catalog and replace it with a set of smaller catalogs. **This operation cannot be undone.**
 
-### Split by sub-directory
+### Split by subfolder
 
-Creates one new catalog per immediate sub-directory of the catalog's source path. Files located directly at the root level (not inside any sub-directory) are collected into a dedicated catalog named `[CatalogName]_(root)`.
+Creates one new catalog per immediate subfolder of the catalog's source path. Files located directly at the root level (not inside any subfolder) are collected into a dedicated catalog named `[CatalogName]_(root)`.
 
 New catalog names follow the pattern `[CatalogName]_SubDirectoryName`.
 
 A confirmation dialog shows the number of catalogs that will be created before proceeding.
 
 :::note
-If the catalog has no immediate sub-directories, the operation is cancelled and the original catalog is left unchanged.
+If the catalog has no immediate subfolders, the operation is cancelled and the original catalog is left unchanged.
 :::
 
 ### Split by file type
@@ -95,7 +95,7 @@ The edit panel gives access to modify the following fields:
 | *Include Hidden Files* | Whether hidden files and folders are included when scanning |
 | *Metadata* | Level of metadata indexing: *None*, *Standard*, or *Extended* |
 | *Checksum* | Whether file checksums are calculated: *None* or *SHA-256* |
-| *Exclude Folders* | List of sub-folders to exclude from the catalog scan |
+| *Exclude Folders* | List of subfolders to exclude from the catalog scan |
 
 It is generally recommended to set the correct options when **creating** a catalog rather than editing them later.
 

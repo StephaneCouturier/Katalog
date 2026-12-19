@@ -38,7 +38,7 @@ For all devices:
 | *Parent device* | Device it belongs to, in the tree. A catalog belongs to a storage; a storage to a virtual device of the Physical Group. The Physical Group itself has no parent. |
 | *Comment* | Free note, shown next to the name on the device cards. |
 
-## Location {#location}
+## Path {#location}
 For catalogs and storage devices:
 * *Source path*: the folder indexed by a catalog, or the folder where a storage device is mounted (for example `/run/media/username/Photos` on Linux, `E:\` on Windows). *Select the path* opens a folder dialog.
 
@@ -61,7 +61,7 @@ For catalogs, the same options as when the catalog was created (see [Create](Cre
 | Field | Description |
 |-------|-------------|
 | *File type* | All, Audio, Image, Text, Video, Other or None. |
-| *Include subdirectories* | Indexes the files of the sub-folders too, or only those directly in the source path. |
+| *Include subfolders* | Indexes the files of the subfolders too, or only those directly in the source path. |
 | *Include hidden files* | None or All. |
 | *Include metadata* | None, Media Basic, Media Extended or Full Extended. |
 | *Include checksum* | None or SHA-256. |

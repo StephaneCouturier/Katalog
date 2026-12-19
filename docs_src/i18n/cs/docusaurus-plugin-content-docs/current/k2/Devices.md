@@ -23,7 +23,7 @@ To umožňuje vyhledávat pouze v nich a poskytuje celkový počet a velikost fo
 
 ### Definice
 
-* Zařízení **[Katalogu](DevicesCatalogs)** je index souborů z určitého adresáře.
+* Zařízení **[Katalogu](DevicesCatalogs)** je index souborů z určité složky.
 
 * Zařízení **[Úložiště](DevicesStorage)** je fyzický disk, na kterém jsou uloženy soubory. Obvykle je připojen k počítači a má fyzický úložný prostor.
 

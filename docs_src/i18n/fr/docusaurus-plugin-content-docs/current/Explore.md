@@ -5,13 +5,13 @@ version: "3.0"
 ![3.0](https://img.shields.io/badge/Version-3.0-blue)
 
 ## Résumé
-Cette page décrit la page **Explorer**, qui montre le contenu d'**un catalogue** sous forme d'arborescence de répertoires et de liste de fichiers, **même lorsque son périphérique n'est pas connecté** :
-* l'[arborescence des répertoires](#directory-tree) du catalogue, à gauche,
+Cette page décrit la page **Explorer**, qui montre le contenu d'**un catalogue** sous forme d'arborescence de dossiers et de liste de fichiers, **même lorsque son périphérique n'est pas connecté** :
+* l'[arborescence des dossiers](#folder-tree) du catalogue, à gauche,
 * la [liste des fichiers](#file-list) du dossier sélectionné, à droite, avec la taille de chaque sous-dossier,
 * le [menu contextuel](#file-context-menu) d'un fichier ou d'un dossier,
-* l'[étiquetage d'un répertoire](#tag-folder) de l'arborescence.
+* l'[étiquetage d'un dossier](#tag-folder) de l'arborescence.
 
-![Page Explorer : arborescence des répertoires à gauche, liste des fichiers du dossier sélectionné à droite](/img/explore_01_overview.png)
+![Page Explorer : arborescence des dossiers à gauche, liste des fichiers du dossier sélectionné à droite](/img/explore_01_overview.png)
 
 ## Ouvrir un catalogue {#opening}
 Un catalogue s'ouvre dans Explorer avec *Explorer*, dans le menu contextuel d'un catalogue :
@@ -26,13 +26,13 @@ En mode *Mémoire*, les fichiers d'un catalogue sont d'abord chargés en mémoir
 *Explorer* dans le panneau latéral affiche à nouveau la page avec le dernier catalogue exploré depuis le démarrage de Katalog.<br/>
 *Fermer* (ou `Échap`) ferme la page. Lorsqu'elle a été ouverte depuis un résultat de recherche, elle revient aux mêmes résultats.
 
-## Arborescence des répertoires {#directory-tree}
-Le panneau de gauche indique le nombre de répertoires du catalogue et sa **taille totale**, puis l'arborescence de ses répertoires.<br/>
+## Arborescence des dossiers {#folder-tree}
+Le panneau de gauche indique le nombre de dossiers du catalogue et sa **taille totale**, puis l'arborescence de ses dossiers.<br/>
 Faites glisser la ligne entre l'arborescence et la liste des fichiers pour élargir ou réduire l'arborescence ; la largeur est conservée pour la fois suivante, et partagée avec Katalog 2.
 
-À l'ouverture d'un catalogue, l'arborescence montre le dossier du catalogue et les deux premiers niveaux de répertoires en dessous ; les niveaux plus profonds sont d'abord repliés.<br/>
-Un répertoire qui contient des sous-répertoires a une flèche : cliquez dessus pour replier ou déplier cette branche.<br/>
-Cliquez sur un répertoire pour afficher son contenu dans la liste des fichiers.
+À l'ouverture d'un catalogue, l'arborescence montre le dossier du catalogue et les deux premiers niveaux de dossiers en dessous ; les niveaux plus profonds sont d'abord repliés.<br/>
+Un dossier qui contient des sous-dossiers a une flèche : cliquez dessus pour replier ou déplier cette branche.<br/>
+Cliquez sur un dossier pour afficher son contenu dans la liste des fichiers.
 
 Quatre boutons au-dessus de l'arborescence changent la part de l'arborescence affichée à la fois :
 
@@ -41,16 +41,16 @@ Quatre boutons au-dessus de l'arborescence changent la part de l'arborescence af
 | *Réduire d'un niveau* | Replie le niveau le plus profond actuellement affiché. |
 | *Développer d'un niveau* | Déplie un niveau supplémentaire. |
 | *Tout réduire* | Replie tout jusqu'au dossier du catalogue. |
-| *Tout développer* | Déplie tous les répertoires du catalogue. |
+| *Tout développer* | Déplie tous les dossiers du catalogue. |
 
 Un bouton est grisé lorsqu'il n'y a plus rien à replier ou à déplier.<br/>
-Ouvrir un sous-dossier depuis la liste des fichiers déplie sa branche : le répertoire sélectionné est ainsi toujours visible dans l'arborescence.<br/>
+Ouvrir un sous-dossier depuis la liste des fichiers déplie sa branche : le dossier sélectionné est ainsi toujours visible dans l'arborescence.<br/>
 Les branches repliées et dépliées ne sont pas conservées : l'arborescence repart des deux premiers niveaux à chaque ouverture d'un catalogue.
 
 ### Étiqueter ce dossier {#tag-folder}
-**Faites un clic droit** sur un répertoire de l'arborescence (ou un appui long) pour ouvrir son menu, qui contient une entrée : *Étiqueter ce dossier*.<br/>
-Elle ouvre la page [Étiquettes](Tags) par-dessus toute la page Explorer, avec l'emplacement de ce répertoire déjà rempli ; choisissez l'étiquette et confirmez-la là. Le répertoire sélectionné dans l'arborescence et la liste des fichiers ne changent pas.<br/>
-*Fermer* (ou `Échap`) sur Étiquettes revient ensuite à la même page Explorer et au même répertoire.
+**Faites un clic droit** sur un dossier de l'arborescence (ou un appui long) pour ouvrir son menu, qui contient une entrée : *Étiqueter ce dossier*.<br/>
+Elle ouvre la page [Étiquettes](Tags) par-dessus toute la page Explorer, avec l'emplacement de ce dossier déjà rempli ; choisissez l'étiquette et confirmez-la là. Le dossier sélectionné dans l'arborescence et la liste des fichiers ne changent pas.<br/>
+*Fermer* (ou `Échap`) sur Étiquettes revient ensuite à la même page Explorer et au même dossier.
 
 ## Liste des fichiers {#file-list}
 Le haut de la liste des fichiers indique l'emplacement du dossier sélectionné, ainsi que les options d'affichage :

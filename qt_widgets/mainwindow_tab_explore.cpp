@@ -853,7 +853,7 @@
         proxyModel2->setHeaderData(0, Qt::Horizontal, tr("Name"));
         proxyModel2->setHeaderData(1, Qt::Horizontal, tr("Size"));
         proxyModel2->setHeaderData(2, Qt::Horizontal, tr("Date"));
-        proxyModel2->setHeaderData(3, Qt::Horizontal, tr("Directory"));
+        proxyModel2->setHeaderData(3, Qt::Horizontal, tr("Folder"));
         proxyModel2->setHeaderData(4, Qt::Horizontal, tr("Catalog"));
         proxyModel2->setHeaderData(5, Qt::Horizontal, tr("Type"));
         proxyModel2->setHeaderData(6, Qt::Horizontal, tr("orderValue"));

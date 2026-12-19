@@ -13,7 +13,7 @@ Stáhněte si Katalog pro Linux, Windows nebo macOS: dostupné balíčky a syst�
 
 ## První spuštění {#first-start}
 Při prvním spuštění uvítací zpráva uvede použitý jazyk a téma (lze je později změnit v [Nastavení](Settings#application)) a nabídne:
-* *Vytvořit nový...*: vytvoří novou **sbírku**, místo, kde Katalog uchovává všechna svá data. Dialog navrhne, kam ji uložit, jako databázový soubor (`.db`). Vhodným místem je složka ve vašem domovském adresáři.
+* *Vytvořit nový...*: vytvoří novou **sbírku**, místo, kde Katalog uchovává všechna svá data. Dialog navrhne, kam ji uložit, jako databázový soubor (`.db`). Vhodným místem je složka ve vaší domovské složce.
 * *Otevřít existující...*: otevře dříve vytvořenou databázi sbírky (`.db`), například z Katalogu 2.
 
 Dialogy lze zavřít i bez volby: Katalog se pak spustí bez sbírky a sbírku lze otevřít nebo vytvořit později z postranního panelu (viz [Rozhraní](Interface)).

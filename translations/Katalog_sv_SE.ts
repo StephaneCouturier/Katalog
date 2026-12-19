@@ -251,12 +251,11 @@
 (Urvalspanel till vänster och rullgardinslista)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>Källkatalogen finns inte.</translation>
+        <translation type="vanished">Källkatalogen finns inte.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Välj ett annat namn.</translation>
         <translation>Filtyp: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Inkludera underkataloger: %1 → %2</translation>
+        <translation type="vanished">Inkludera underkataloger: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Inkludera dolda: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Välj ett annat namn.</translation>
         <translation>Avbruten</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>Källmappen finns inte.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Inkludera undermappar: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Utforska</translation>
@@ -1285,12 +1293,11 @@ Välj ett annat namn.</translation>
         <translation>&lt;br/&gt;&lt;b&gt;Redo att skapa en filkatalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Välj en hel enhet eller katalog, &lt;br/&gt;2- välj alternativ, och &lt;br/&gt;3- klicka &apos;Skapa&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Välj en hel enhet eller katalog, &lt;br/&gt;2- välj alternativ, och &lt;br/&gt;3- klicka &apos;Skapa&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>Uppdatera kataloginnehållet med de nya kriterierna?</translation>
     </message>
@@ -1533,7 +1540,12 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Välkommen till Katalog 3. Nyheter, frågor och återkoppling delas i projektets diskussioner:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Välj en hel enhet eller mapp, &lt;br/&gt;2- välj alternativ, och &lt;br/&gt;3- klicka &apos;Skapa&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Namn</translation>
     </message>
@@ -2380,7 +2392,12 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Värde</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>Mappen existerar inte. Skapa den?</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>Ogiltig samlingsmapp</translation>
     </message>
@@ -2463,13 +2480,12 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klick: Stoppa omedelbart (hårt stopp)&lt;/p&gt;&lt;p&gt;Ctrl+Klick: Stoppa efter nuvarande katalog (mjukt stopp)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>Källkatalogen finns inte.</translation>
+        <translation type="vanished">Källkatalogen finns inte.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Källmappen innehåller inga filer.&lt;br/&gt;Detta kan betyda att källan är tom eller att enheten inte är monterad till denna mapp.&lt;br/&gt;Vill du spara den ändå (katalogen skulle vara tom)?</translation>
     </message>
@@ -2989,13 +3005,11 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Sökväg</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Kataloger</translation>
+        <translation type="vanished">Kataloger</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>Visa/dölj filter</translation>
@@ -3159,7 +3173,13 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Skapa och infoga en ny virtuell enhet under den valda enheten i hierarkin och öppna redigeringspanelen.</translation>
     </message>
     <message>
-        <location line="+210"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Mappar</translation>
+    </message>
+    <message>
+        <location line="-2825"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3174,7 +3194,12 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Klicka för att öppna filen</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>och alla undermappar</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3199,7 +3224,13 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Välj innehållsalternativ</translation>
     </message>
     <message>
-        <location line="+2140"/>
+        <location line="+1863"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>Replikera mappar</translation>
+    </message>
+    <message>
+        <location line="+277"/>
         <source>Include empty</source>
         <translation>Inkludera tomma</translation>
     </message>
@@ -3502,7 +3533,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
     </message>
     <message>
         <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
         <translation>Enhetsnamn</translation>
     </message>
@@ -3632,14 +3663,12 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Uppdatera kataloger</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>Replikera kataloger</translation>
+        <translation type="vanished">Replikera kataloger</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4016,21 +4045,15 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Datum</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Välj katalogen som ska katalogiseras i denna nya katalog</translation>
+        <translation type="vanished">Välj katalogen som ska katalogiseras i denna nya katalog</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>Välj katalogen för denna samling</translation>
+        <translation type="vanished">Välj katalogen för denna samling</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
+        <location line="-6274"/>
         <location line="+2406"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
         <location line="+240"/>
@@ -4113,23 +4136,21 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Borttagning misslyckades</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Denna katalog har inga omedelbara underkataloger att dela efter.</translation>
+        <translation type="vanished">Denna katalog har inga omedelbara underkataloger att dela efter.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Dela katalog &quot;%1&quot;?
+        <translation type="vanished">Dela katalog &quot;%1&quot;?
 
 Detta skapar %2 nya kataloger (en per underkatalog plus en för rotfiler) och tar bort originalet.
 Denna åtgärd kan inte ångras.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Delning misslyckades: inga kataloger skapades.</translation>
@@ -4359,7 +4380,23 @@ Delning utfördes inte.</translation>
         <translation>Fullständig omindexering</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Denna katalog har inga omedelbara undermappar att dela efter.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Dela katalog &quot;%1&quot;?
+
+Detta skapar %2 nya kataloger (en per undermapp plus en för rotfiler) och tar bort originalet.
+Denna åtgärd kan inte ångras.</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>Uppdatera kataloginnehållet med de nya kriterierna?
@@ -4475,7 +4512,7 @@ Delning utfördes inte.</translation>
         <translation>&lt;table&gt;&lt;br/&gt;Valda aktiva kataloger från &lt;b&gt;%1&lt;/b&gt; uppdateras.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+57"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
         <translation>Vill du ha sammanfattningen av uppdateringar för varje katalog?</translation>
     </message>
@@ -4889,13 +4926,21 @@ Delning utfördes inte.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
-        <translation>Sökkatalog vald</translation>
+        <source>Search Folder selected</source>
+        <translation>Sökmapp vald</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>Selected Folder</source>
+        <translation>Vald mapp</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Sökkatalog vald</translation>
+    </message>
+    <message>
         <source>Selected Directory</source>
-        <translation>Vald katalog</translation>
+        <translation type="vanished">Vald katalog</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4917,11 +4962,23 @@ Delning utfördes inte.</translation>
         <translation type="vanished">Ta bort denna katalog</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-515"/>
         <source>Select the directory to exclude</source>
-        <translation>Välj katalog att undanta</translation>
+        <translation type="vanished">Välj katalog att undanta</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Välj mappen som ska katalogiseras i denna nya katalog</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+145"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
+        <source>Select the folder to exclude</source>
+        <translation>Välj mapp att undanta</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4946,7 +5003,12 @@ Delning utfördes inte.</translation>
         <translation>Välj en lagring för denna nya katalog.&lt;br/&gt;(Urvalspanel till vänster och rullgardinslista)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>Källmappen finns inte.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>Det finns redan en katalog med detta namn:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4971,7 +5033,7 @@ Delning utfördes inte.</translation>
         <translation>Spara</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Välkommen till Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Det verkar som detta är första körningen.&lt;br/&gt;&lt;br/&gt;Följande inställningar har tillämpats:&lt;br/&gt; - Språk: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Du kan ändra dessa i fliken %3.</translation>
     </message>
@@ -5004,7 +5066,7 @@ Delning utfördes inte.</translation>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
         <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-157"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
         <location line="+107"/>
         <location line="+9"/>
         <location line="+127"/>
@@ -5032,15 +5094,11 @@ Delning utfördes inte.</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Uppdatera den valda katalogens filer, om enheten är tillgänglig&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1133"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../core/search.cpp" line="-2"/>
         <source>Directory</source>
-        <translation>Katalog</translation>
+        <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location line="-7499"/>
+        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
         <translation>Rensa söktexten från tecken som _ - . ,</translation>
     </message>
@@ -5103,7 +5161,13 @@ Delning utfördes inte.</translation>
         <translation>Skapa ny...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
+        <source>Select the folder for this collection</source>
+        <translation>Välj mappen för denna samling</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>Välj eller skapa en databasfil för denna samling</translation>
@@ -5117,7 +5181,7 @@ Delning utfördes inte.</translation>
     <message>
         <location line="+36"/>
         <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+126"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
         <translation>Det gick inte att öppna databasfilen: %1</translation>
     </message>
@@ -5128,8 +5192,12 @@ Delning utfördes inte.</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Välj en hel enhet eller mapp, &lt;br/&gt;2- välj alternativ, och &lt;br/&gt;3- klicka &apos;Skapa&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Välj en hel enhet eller katalog, &lt;br/&gt;2- välj alternativ, och &lt;br/&gt;3- klicka &apos;Skapa&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Välj en hel enhet eller katalog, &lt;br/&gt;2- välj alternativ, och &lt;br/&gt;3- klicka &apos;Skapa&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
@@ -5189,7 +5257,7 @@ Delning utfördes inte.</translation>
         <translation>Förladda senast valda kataloger vid uppstart för att påskynda nästa sökning</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
         <translation>Flytta fil till papperskorg</translation>
     </message>
@@ -5358,12 +5426,11 @@ till papperskorgen?</translation>
         <translation>Visa mappar</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>och alla undermappar</translation>
+        <translation type="vanished">och alla undermappar</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>Ordna mappar först</translation>
     </message>
@@ -5379,7 +5446,7 @@ till papperskorgen?</translation>
     </message>
     <message>
         <location line="+547"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>ordningsvärde</translation>
     </message>
@@ -5463,12 +5530,11 @@ till papperskorgen?</translation>
         <translation>Lokal disk</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>Katalogen existerar inte. Skapa den?</translation>
+        <translation type="vanished">Katalogen existerar inte. Skapa den?</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>Databasfilen existerar inte. Skapa den?</translation>
     </message>
@@ -5921,9 +5987,13 @@ till papperskorgen?</translation>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Dela katalog efter underkatalog</translation>
+        <translation type="vanished">Dela katalog efter underkatalog</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Dela katalog efter undermapp</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5992,13 +6062,17 @@ till papperskorgen?</translation>
         <translation>Sökfel</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Mapp</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-2"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Katalognamn</translation>
     </message>
@@ -6618,7 +6692,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Återuppta</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Replikera mappar</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Avbryt</translation>
@@ -6649,12 +6728,11 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Duplicera</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Replikera kataloger</translation>
+        <translation type="vanished">Replikera kataloger</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Replikera</translation>
     </message>
@@ -6776,7 +6854,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>t.ex. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Mappar</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Strikt kopiering</translation>
     </message>
@@ -6811,12 +6894,11 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Skanna källenheten direkt (kräver ansluten källa)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Kataloger</translation>
+        <translation type="vanished">Kataloger</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Inkludera tomma</translation>
     </message>
@@ -7066,8 +7148,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>Inkludera undermappar</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>Inkludera underkataloger</translation>
+        <translation type="vanished">Inkludera underkataloger</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7111,6 +7197,11 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Sökväg eller namn att utesluta</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Global undantagsmapp</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Sökväg eller text att utesluta</translation>
     </message>
@@ -7123,7 +7214,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation type="vanished">Sökväg att utesluta</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Lägg till</translation>
@@ -7150,12 +7241,11 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Expandera</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Global undantagskatalog</translation>
+        <translation type="vanished">Global undantagskatalog</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Sökväg att utesluta globalt</translation>
     </message>
@@ -7278,12 +7368,11 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Ingen</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Inkludera underkataloger</translation>
+        <translation type="vanished">Inkludera underkataloger</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Inkludera dolda filer</translation>
     </message>
@@ -7340,7 +7429,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation type="vanished">Sökväg att utesluta</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Inkludera undermappar</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Lägg till</translation>
     </message>
@@ -7439,12 +7533,11 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Dela katalog</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>Dela &lt;b&gt;%1&lt;/b&gt; i underkataloger efter undermapp?&lt;br/&gt;&lt;br/&gt;Detta skapar en underkatalog per direkt undermapp och tar bort den ursprungliga katalogen. Denna åtgärd kan inte ångras.</translation>
+        <translation type="vanished">Dela &lt;b&gt;%1&lt;/b&gt; i underkataloger efter undermapp?&lt;br/&gt;&lt;br/&gt;Detta skapar en underkatalog per direkt undermapp och tar bort den ursprungliga katalogen. Denna åtgärd kan inte ångras.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Dela</translation>
     </message>
@@ -7608,7 +7701,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>MIME-verifiering slutförd.&lt;br/&gt;%1 avvikelse(r) hittades mellan filtillägg och faktiskt innehåll.&lt;br/&gt;&lt;br/&gt;Rapport sparad i:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>Dela &lt;b&gt;%1&lt;/b&gt; i underkataloger efter undermapp?&lt;br/&gt;&lt;br/&gt;Detta skapar en underkatalog per direkt undermapp och tar bort den ursprungliga katalogen. Denna åtgärd kan inte ångras.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>MIME-Verifiering Slutförd</translation>
     </message>
@@ -7703,9 +7801,13 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Verifiera MIME-typer</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Dela katalog efter underkatalog</translation>
+        <translation type="vanished">Dela katalog efter underkatalog</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Dela katalog efter undermapp</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7807,8 +7909,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Visa mappar</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">och alla undermappar</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>och alla undermappar</translation>
     </message>
     <message>
@@ -8034,9 +8140,13 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Sätt etikett på denna mapp</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>Kataloger</translation>
+        <translation type="vanished">Kataloger</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>Mappar</translation>
     </message>
     <message>
         <location line="+32"/>

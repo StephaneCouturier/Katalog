@@ -17,24 +17,24 @@ Cílem této obrazovky je **prozkoumat obsah katalogu souborů**, i když fyzick
 
 Toto zobrazení načte data po kliknutí pravým tlačítkem na katalog z panelu **[Výběr](Selection)** nebo zobrazení seznamu **[Katalogy](DevicesCatalogs)** a výběru položky *Prozkoumat* z kontextové nabídky.
 
-![Obrazovka Prozkoumat zobrazující stromové zobrazení adresářů vlevo a seznam souborů vpravo](/img/k2/explore_01.png)
+![Obrazovka Prozkoumat zobrazující stromové zobrazení složek vlevo a seznam souborů vpravo](/img/k2/explore_01.png)
 
 ## Funkce
 
 Obrazovka je rozdělena do dvou panelů:
 
-- **Levý panel** — stromové zobrazení adresářů katalogu. Kliknutím na adresář se zobrazí jeho soubory v pravém panelu.
-- **Pravý panel** — seznam souborů pro vybraný adresář.
+- **Levý panel** — stromové zobrazení složek katalogu. Kliknutím na složku se zobrazí jeho soubory v pravém panelu.
+- **Pravý panel** — seznam souborů pro vybranou složku.
 
 Kliknutím na soubor v pravém panelu se aplikace pokusí otevřít jej výchozí aplikací systému, pokud je zařízení připojeno. Kliknutím na položku složky se přejde do této složky.
 
 Jsou-li složky zobrazeny, u každé se uvádí její celková velikost — soubory v ní obsažené plus vše ve složkách pod ní — takže lze největší složky odhalit bez připojení zařízení. Celková velikost celého katalogu se zobrazuje nahoře vedle cesty ke složce.
 
-### Stromové zobrazení adresářů
+### Stromové zobrazení složek
 
-Levý panel se otevře na kořenu katalogu a jeho prvních dvou úrovních adresářů; hlubší úrovně jsou zpočátku sbalené.
+Levý panel se otevře na kořenu katalogu a jeho prvních dvou úrovních složek; hlubší úrovně jsou zpočátku sbalené.
 
-Adresář, který obsahuje podadresáře, nese malou šipku: kliknutím na ni se daná větev sbalí nebo rozbalí. Adresáře bez podadresářů šipku nemají a všechny řádky zůstávají zarovnané.
+Složka, která obsahuje podsložky, nese malou šipku: kliknutím na ni se daná větev sbalí nebo rozbalí. Složky bez podsložek šipku nemají a všechny řádky zůstávají zarovnané.
 
 Čtyři tlačítka nad stromem mění, kolik hierarchie je zobrazeno najednou:
 
@@ -43,11 +43,11 @@ Adresář, který obsahuje podadresáře, nese malou šipku: kliknutím na ni se
 | *Sbalit o jednu úroveň* | Sbalí nejhlubší aktuálně zobrazenou úroveň |
 | *Rozbalit o jednu úroveň* | Rozbalí o jednu úroveň stromu více |
 | *Sbalit vše* | Sbalí vše zpět na kořen katalogu |
-| *Rozbalit vše* | Rozbalí každý adresář katalogu |
+| *Rozbalit vše* | Rozbalí každou složku katalogu |
 
 Tlačítko je zašedlé, pokud už nemá co sbalit nebo rozbalit.
 
-Přechod do složky z pravého panelu rozbalí větev, do které složka patří, takže vybraný adresář je ve stromu vždy viditelný.
+Přechod do složky z pravého panelu rozbalí větev, do které složka patří, takže vybraná složka je ve stromu vždy viditelný.
 
 Strom se vždy znovu otevře na kořenu katalogu a jeho prvních dvou úrovních: sbalený nebo rozbalený stav se mezi návštěvami neuchovává.
 
@@ -59,11 +59,11 @@ Tři možnosti ovládají, co se zobrazuje v seznamu souborů:
 - **Zobrazit podsložky** — pokud je povoleno, soubory ze všech podsložek jsou uvedeny společně v seznamu souborů.
 - **Složky napřed** — tlačítko, které přeřadí seznam tak, aby se nejprve zobrazily složky (abecedně), pak soubory (abecedně).
 
-## Kontextová nabídka adresářů (kliknutí pravým tlačítkem) {#directory-context-menu}
+## Kontextová nabídka složek (kliknutí pravým tlačítkem) {#folder-context-menu}
 
-Kliknutí pravým tlačítkem na adresář v levém panelu zobrazí:
+Kliknutí pravým tlačítkem na složku v levém panelu zobrazí:
 
-![Kontextová nabídka adresáře s možností označit složku](/img/k2/explore_02_context.png)
+![Kontextová nabídka složky s možností označit složku](/img/k2/explore_02_context.png)
 
 - *Označit tuto složku značkou* — otevře obrazovku [Značky](Tags) s předvyplněnou touto složkou pro přiřazení značky.
 

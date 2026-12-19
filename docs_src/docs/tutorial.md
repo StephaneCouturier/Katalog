@@ -13,7 +13,7 @@ Download Katalog for Linux, Windows or macOS: see [Multi-Platform Support](Overv
 
 ## First start {#first-start}
 On the first start, a welcome message gives the language and theme that were applied (they can be changed later in the [Settings](Settings#application)), and offers:
-* *Create new...*: creates a new **collection**, the place where Katalog keeps all its data. A dialog proposes where to save it, as a database file (`.db`). A folder in your user directory is a good place.
+* *Create new...*: creates a new **collection**, the place where Katalog keeps all its data. A dialog proposes where to save it, as a database file (`.db`). A folder in your home folder is a good place.
 * *Open existing...*: opens a collection database (`.db`) created before, for example with Katalog 2.
 
 Closing the dialogs without choosing is possible: Katalog starts without a collection, and one is opened or created later from the drawer (see [Interface](Interface)).

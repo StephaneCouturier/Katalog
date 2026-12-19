@@ -28,7 +28,7 @@ Katalog vytváří komplexní <b>indexy, abyste mohli prohledávat celou svou sb
 1. [Procházet](Explore) hierarchii katalogů a soubory
 1. [Vytvořit](Create) katalogy **souborů**
 1. Získat [Statistiky](Statistics) o vašich sbírkách souborů a využití úložiště
-1. Přizpůsobit [Značky](Tags) a přiřadit je adresářům pro další možnosti vyhledávání
+1. Přizpůsobit [Značky](Tags) a přiřadit je složekm pro další možnosti vyhledávání
 1. Porovnat katalogy [Záloha](BackUp) pro potvrzení pokrytí zálohovaných souborů a složek mezi zdrojovými a cílovými zařízeními
 1. Přizpůsobit si zážitek pomocí [Nastavení](Settings), jako je jazyk a téma
 <br/>
@@ -50,7 +50,7 @@ Katalog vytváří komplexní <b>indexy, abyste mohli prohledávat celou svou sb
 
 ### Bohaté informace o souborech
 - **[Inteligence typu souboru](Create#enhanced-file-type-filtering)**: Standardní detekce z přípon a ověření typu MIME
-- **[Možnosti katalogu](Create#select-options-to-includeexclude-files)**: Zahrňte pouze [typ souborů](Create#enhanced-file-type-filtering) a [zahrňte/vyloučte adresáře nebo skryté soubory](Create#other-options)
+- **[Možnosti katalogu](Create#select-options-to-includeexclude-files)**: Zahrňte pouze [typ souborů](Create#enhanced-file-type-filtering) a [zahrňte/vyloučte složky nebo skryté soubory](Create#other-options)
 - **[Extrakce metadat](Create#metadata-extraction)**: Automaticky extrahujte metadata z obrázků (rozměry, informace o fotoaparátu), videí (trvání, rozlišení) a zvukových souborů (interpret, album, trvání) nebo jakéhokoli jiného typu souboru.
 - **[Kontrolní součet](Create#file-checksum)**: Výpočet SHA256 pro detekci duplicit a rozdílů
 - **[Systém značek složek](Tags)**: Organizujte a kategorizujte složky pomocí vlastních značek

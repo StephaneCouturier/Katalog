@@ -61,7 +61,7 @@ Pro katalogy stejné možnosti jako při vytvoření katalogu (viz [Vytvořit](C
 | Pole | Popis |
 |------|-------|
 | *Typ souboru* | Všechno, Zvuk, Obraz, Text, Video, Jiné nebo Žádné. |
-| *Zahrnout podadresáře* | Indexuje i soubory podsložek, nebo pouze soubory přímo ve zdrojové cestě. |
+| *Zahrnout podsložky* | Indexuje i soubory podsložek, nebo pouze soubory přímo ve zdrojové cestě. |
 | *Zahrnout skryté soubory* | Žádné nebo Všechno. |
 | *Zahrnout metadata* | Žádné, Média základní, Média rozšířené nebo Úplné rozšířené. |
 | *Zahrnout kontrolní součet* | Žádné nebo SHA-256. |

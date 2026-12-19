@@ -18,7 +18,7 @@ Tato stránka popisuje stránku **Zařízení**, kde se zobrazují a spravují z
 ## Model zařízení {#model}
 
 ### Definice
-* **Katalog** je rejstřík souborů jednoho adresáře: jeho **zdrojové cesty**. Katalogy se vytvářejí na stránce [Vytvořit](Create).
+* **Katalog** je rejstřík souborů jedné složky: jeho **zdrojové cesty**. Katalogy se vytvářejí na stránce [Vytvořit](Create).
 * **Úložné** zařízení je fyzický disk nebo jiné médium, na kterém jsou uloženy soubory. Má cestu, kde je připojeno, a fyzický prostor.
 * **Virtuální** zařízení seskupuje jiná zařízení. Nemá vlastní data a sčítá údaje zařízení pod sebou.
 * **Skupina** je virtuální zařízení na vrcholu stromu:
@@ -109,7 +109,7 @@ Nabídka začíná názvem zařízení. Její položky závisí na typu zaříze
 | *Filelight* | Dostupné Úložiště a Katalog | Otevře [Filelight](https://apps.kde.org/filelight/) na cestě, aby bylo vidět, co zabírá místo. Vyžaduje nainstalovaný Filelight. |
 | *Ověřit kontrolní součty* | Katalog | Po potvrzení znovu vypočítá kontrolní součty všech souborů a porovná je s uloženými. Zpráva uvede celkový počet souborů a počet ověřených, neshodných a chybějících. |
 | *Ověřit typy MIME* | Dostupný Katalog | Přečte obsah každého dosud neověřeného souboru, zjistí jeho skutečný typ a opraví typ odhadnutý při indexaci podle přípony. Když se typ od přípony liší, zpráva uvede počet neshod a cestu ke zprávě uložené ve složce sbírky (v režimu *Hostováno* v domovské složce), s tlačítkem *Otevřít zprávu*. Není dostupné během jiné operace se zařízením nebo během vyhledávání. |
-| *Rozdělit katalog podle podadresáře* | Katalog | Viz [Rozdělení katalogu](#split). |
+| *Rozdělit katalog podle podsložky* | Katalog | Viz [Rozdělení katalogu](#split). |
 | *Rozdělit katalog podle typu souboru* | Katalog | Viz [Rozdělení katalogu](#split). |
 | *Přidat virtuální zařízení* | Virtuální | Vytvoří pod tímto zařízením virtuální zařízení a otevře ho v [Úpravě zařízení](DevicesEdit). |
 | *Přidat úložné zařízení* | Virtuální, ve Fyzické skupině | Vytvoří pod tímto zařízením úložné zařízení a otevře ho v [Úpravě zařízení](DevicesEdit). |
@@ -120,7 +120,7 @@ Nabídka začíná názvem zařízení. Její položky závisí na typu zaříze
 ### Rozdělení katalogu {#split}
 Katalog lze nahradit několika menšími katalogy. Původní katalog se odstraní: **tuto akci nelze vrátit zpět.**
 
-* *Rozdělit katalog podle podadresáře*: vytvoří jeden katalog pro každý podadresář přímo pod zdrojovou cestou, pojmenovaný `<název katalogu>_<podadresář>`, a jeden pojmenovaný `<název katalogu>_(root)` pro soubory přímo ve zdrojové cestě. Nejprve se vyžádá potvrzení.
+* *Rozdělit katalog podle podsložky*: vytvoří jeden katalog pro každou podsložku přímo pod zdrojovou cestou, pojmenovaný `<název katalogu>_<podsložka>`, a jeden pojmenovaný `<název katalogu>_(root)` pro soubory přímo ve zdrojové cestě. Nejprve se vyžádá potvrzení.
 * *Rozdělit katalog podle typu souboru*: vytvoří jeden katalog pro každý nalezený typ souboru (Zvuk, Obraz, Text, Video, Jiné) na stejné zdrojové cestě. Dialog nabízí:
     * *Ověřit a rozdělit*: nejprve spustí *Ověřit typy MIME* pro přesný výsledek, pak rozdělí. Dostupné, když je zařízení dostupné.
     * *Rozdělit bez ověření*: použije typy souborů již uložené v katalogu.

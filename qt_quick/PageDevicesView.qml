@@ -220,7 +220,7 @@ Item {
         contentItem: ColumnLayout {
             Controls.Label {
                 Layout.fillWidth: true
-                text: qsTr("Split <b>%1</b> into sub-catalogs by sub-directory?<br/><br/>This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.").arg(root.operationDeviceName)
+                text: qsTr("Split <b>%1</b> into sub-catalogs by subfolder?<br/><br/>This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.").arg(root.operationDeviceName)
                 textFormat: Text.RichText
                 wrapMode: Text.WordWrap
             }

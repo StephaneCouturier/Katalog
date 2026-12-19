@@ -26,7 +26,7 @@ L'écran permet d'<b>associer un catalogue</b>, considéré comme la <b><i>sourc
 
 L'écran affiche la liste des liens et la <b>couverture des sauvegardes</b> pour l'ensemble de la sélection et par lien, en comparant la taille, le nombre de fichiers et la date de mise à jour de la source et de la cible.
 
-### Réplication de répertoires
+### Réplication de dossiers
 
 Nécessaire lors du processus de sauvegarde, il est possible de déclencher la copie de l'arborescence de dossiers séparément, sans les fichiers.
 
@@ -35,7 +35,7 @@ Nécessaire lors du processus de sauvegarde, il est possible de déclencher la c
 | Opération | Traitement des fichiers | Objectif |
 |-----------|------------------------|----------|
 | **BackUp** | Opération de **copie** d'un catalogue source vers un catalogue cible. | La source n'est jamais modifiée. L'objectif est la redondance et la récupération. <br/> Plusieurs stratégies existeront avec le temps (complète, incrémentale, synchronisation). |
-| **Archive** | Opération de **déplacement** d'un catalogue source vers un catalogue cible. | Les fichiers sont transférés puis supprimés de la source une fois la copie vérifiée. L'objectif est le déchargement à long terme et l'organisation du stockage. Les répertoires vides laissés dans la source ne sont **pas** supprimés. |
+| **Archive** | Opération de **déplacement** d'un catalogue source vers un catalogue cible. | Les fichiers sont transférés puis supprimés de la source une fois la copie vérifiée. L'objectif est le déchargement à long terme et l'organisation du stockage. Les dossiers vides laissés dans la source ne sont **pas** supprimés. |
 
 
 
@@ -53,8 +53,8 @@ La sauvegarde Katalog copie les fichiers d'un **catalogue source** vers un **cat
 Options "Copie stricte"
 - <i>Copie stricte</i> (par défaut) : Katalog copiera les fichiers même s'ils sont déjà présents dans la cible. Si décoché, les fichiers déjà présents dans la cible (selon le nom, la taille et la date) ne seront pas copiés à nouveau.
 
-Options "Répertoires"
-- <i>Inclure les vides</i> (par défaut : coché) : l'arborescence des répertoires de la source est recréée dans la cible avant toute copie de fichier. Si coché, un répertoire qui ne contient rien du tout — ni fichier ni sous-répertoire — est également recréé. Si décoché, un tel répertoire n'est pas créé, tandis que tout répertoire qui contient quelque chose l'est toujours. Décocher cette option ne supprime jamais un répertoire déjà présent dans la cible.
+Options "Dossiers"
+- <i>Inclure les vides</i> (par défaut : coché) : l'arborescence des dossiers de la source est recréée dans la cible avant toute copie de fichier. Si coché, un dossier qui ne contient rien du tout — ni fichier ni sous-dossier — est également recréé. Si décoché, un tel dossier n'est pas créé, tandis que tout dossier qui contient quelque chose l'est toujours. Décocher cette option ne supprime jamais un dossier déjà présent dans la cible.
 
 Options de gestion des conflits
 - <i>En cas de conflit</i> (par défaut : <i>Renommer le plus ancien</i>)
@@ -110,7 +110,7 @@ Voir la page dédiée : [Profil LuckyBackup](../development/SpecBackupLuckyBacku
 
 ## Gestion des liens BackUp
 
-Pour aider à lister et comparer les répertoires sources et leurs sauvegardes, Katalog permet de lier des catalogues.
+Pour aider à lister et comparer les dossiers sources et leurs sauvegardes, Katalog permet de lier des catalogues.
 
 ### Créer un lien BackUp
 
@@ -129,7 +129,7 @@ Le panneau *Créer un lien* peut être replié ou déplié à l'aide du bouton b
 | Copie stricte | Si activé (par défaut), copie les fichiers par emplacement — même si le fichier existe déjà ailleurs dans la cible. Si désactivé, ignore les fichiers déjà présents dans la cible (mode dédoublonnage). Non applicable pour les liens *Archive* (désactivé automatiquement). |
 | En cas de conflit | Comportement lorsqu'un fichier existe au même emplacement dans la source et la cible mais diffère. Par défaut : `RenommerLePlusAncien`. Voir [Modes disponibles](#available-modes). |
 | Mode source | `Catalogue` (par défaut) ou `Disque`. Contrôle si la source est lue depuis l'index du catalogue ou en parcourant directement le système de fichiers. Voir [Mode source](#source-mode). |
-| Répertoires - Inclure les vides | Si activé (par défaut), les répertoires qui ne contiennent ni fichier ni sous-répertoire sont recréés dans la cible. Si désactivé, seuls les répertoires qui contiennent quelque chose sont créés. |
+| Dossiers - Inclure les vides | Si activé (par défaut), les dossiers qui ne contiennent ni fichier ni sous-dossier sont recréés dans la cible. Si désactivé, seuls les dossiers qui contiennent quelque chose sont créés. |
 
 #### Exemple et catalogues
 Objectif : créer un lien entre la source sur le disque local et la cible sur un disque externe.
@@ -146,7 +146,7 @@ Objectif : créer un lien entre la source sur le disque local et la cible sur un
 #### Définir le nom, les options et créer
 - Générer un nom : nom du catalogue source + " -> " + nom du catalogue cible
 - Définir l'option "Copie stricte"
-- Définir l'option "Répertoires"
+- Définir l'option "Dossiers"
 - Définir le comportement en cas de détection de conflit
 - Créer le lien
 
@@ -181,13 +181,13 @@ Un clic droit sur un lien dans la liste ouvre un menu contextuel avec les action
 |--------|-------------|
 | *Lancer la sauvegarde* / *Lancer l'archivage* | Démarre l'opération de sauvegarde ou d'archivage pour ce lien. |
 | *Aperçu de la sauvegarde* / *Aperçu de l'archivage* | Lance un aperçu (simulation) sans copier aucun fichier. |
-| *Répliquer les répertoires* | Copie uniquement l'arborescence de dossiers, sans les fichiers. |
+| *Répliquer les dossiers* | Copie uniquement l'arborescence de dossiers, sans les fichiers. |
 | *Inverser (échanger source et cible)* | Échange la source et la cible du lien en un clic — utile pour inverser le sens d'une sauvegarde. |
 | *Supprimer* | Supprime le lien (sans affecter les fichiers sur le disque). |
 
 **Création de profil LuckyBackUp**
 Katalog peut générer un profil LuckyBackUp prêt à l'emploi à partir des liens BackUp :
-- Enregistré dans le répertoire `~/.luckyBackup/profiles/`
+- Enregistré dans le dossier `~/.luckyBackup/profiles/`
 - Chaque lien de sauvegarde devient une tâche dans le profil
 - Par défaut, **tous** les liens sont inclus
 - Cocher *Liens sélectionnés uniquement* pour n'inclure que les liens visibles dans la liste filtrée (filtrée par périphérique Source/Cible et/ou Type)
@@ -227,7 +227,7 @@ Critères de comparaison :
 |----------|-------|---------------|
 | Supprimer des fichiers dans la cible ? | Non (v1). | Commencer prudemment — incrémental uniquement. |
 | Écraser les conflits ? | Non (v1). Les signaler. | Éviter la perte de données. |
-| Créer les répertoires manquants ? | Oui, toujours. | Nécessaire pour toute copie de fichier. |
+| Créer les dossiers manquants ? | Oui, toujours. | Nécessaire pour toute copie de fichier. |
 
 ### Gestion de l'espace disque
 
@@ -296,7 +296,7 @@ Quelques idées de développements pour cet écran :
 
 ### Options futures
 
-- **Nettoyage de la source après archivage** : option pour supprimer les répertoires vides laissés dans la source après une opération Archive.
+- **Nettoyage de la source après archivage** : option pour supprimer les dossiers vides laissés dans la source après une opération Archive.
 - **Mode suppression** : option pour supprimer les fichiers cibles absents de la source.
 - **Comparaison par somme de contrôle** : détecter les modifications de contenu même lorsque le nom, la taille et la date correspondent.
 - **Sauvegarde planifiée/automatique** : exécution sur minuterie ou lors de la mise à jour d'un catalogue.

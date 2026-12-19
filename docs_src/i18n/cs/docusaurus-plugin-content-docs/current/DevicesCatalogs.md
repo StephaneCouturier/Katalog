@@ -7,7 +7,7 @@ version: "2.13"
 ## Souhrn
 Tato stránka popisuje všechny funkce zobrazení **Seznam katalogů** na obrazovce [Zařízení](Devices).
 
-*Katalog* je index souborů z daného adresáře označovaného jako **cesta** katalogu.<br/>
+*Katalog* je index souborů z dané složky označované jako **cesta** katalogu.<br/>
 **Seznam katalogů** zobrazuje všechny katalogy [Sbírky](Settings#collection), filtrované podle panelu [Výběr](Selection).
 
 ![Seznam katalogů zobrazující názvy, cesty, počty souborů a přidružená úložná zařízení](/img/k2/devices_catalogs_01.png)
@@ -47,23 +47,23 @@ Kliknutím pravým tlačítkem na katalog se otevře kontextová nabídka:
 | *Filelight* | Pouze aktivní katalog | Otevře [Filelight](https://apps.kde.org/filelight/) ve zdrojové cestě katalogu |
 | *Zrušit přiřazení tohoto katalogu* | Katalog přiřazen do virtuální skupiny | Odebere katalog z jeho virtuální skupiny (katalog samotný není smazán) |
 | *Smazat tento katalog* | Katalogy fyzické skupiny a exporty | Trvale odstraní katalog ze sbírky |
-| *Rozdělit katalog podle podadresáře* | Zařízení katalog | Rozdělí katalog na jeden katalog na každý bezprostřední podadresář plus jeden pro soubory v kořenové složce — viz [Rozdělení katalogu](#split-catalog) |
+| *Rozdělit katalog podle podsložky* | Zařízení katalog | Rozdělí katalog na jeden katalog na každou bezprostřední podsložku plus jeden pro soubory v kořenové složce — viz [Rozdělení katalogu](#split-catalog) |
 | *Rozdělit katalog podle typu souboru* | Zařízení katalog | Rozdělí katalog na jeden katalog na každý typ souboru — viz [Rozdělení katalogu](#split-catalog) |
 
 ## Rozdělení katalogu {#split-catalog}
 
 Dvě operace rozdělení jsou dostupné z kontextové nabídky (kliknutí pravým tlačítkem) na libovolném zařízení typu Katalog. Obě operace odstraní původní katalog a nahradí ho sadou menších katalogů. **Tuto operaci nelze vrátit zpět.**
 
-### Rozdělit podle podadresáře
+### Rozdělit podle podsložky
 
-Vytvoří jeden nový katalog pro každý bezprostřední podadresář zdrojové cesty katalogu. Soubory umístěné přímo v kořenové složce (nikoli v žádném podadresáři) jsou shromážděny do dedikovaného katalogu pojmenovaného `[NázevKatalogu]_(root)`.
+Vytvoří jeden nový katalog pro každou bezprostřední podsložku zdrojové cesty katalogu. Soubory umístěné přímo v kořenové složce (nikoli v žádné podsložce) jsou shromážděny do dedikovaného katalogu pojmenovaného `[NázevKatalogu]_(root)`.
 
-Nové katalogy se pojmenovávají podle vzoru `[NázevKatalogu]_NázevPodadresáře`.
+Nové katalogy se pojmenovávají podle vzoru `[NázevKatalogu]_NázevPodsložky`.
 
 Před pokračováním se zobrazí potvrzovací dialog s počtem katalogů, které budou vytvořeny.
 
 :::note
-Pokud katalog nemá žádné bezprostřední podadresáře, operace je zrušena a původní katalog zůstane nezměněn.
+Pokud katalog nemá žádné bezprostřední podsložky, operace je zrušena a původní katalog zůstane nezměněn.
 :::
 
 ### Rozdělit podle typu souboru

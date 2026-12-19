@@ -14,16 +14,16 @@ Tato stránka je kopií dokumentace **Katalog 2** (2.13), uchovanou pro informac
 Tato stránka popisuje všechny funkce obrazovky **Vytvořit** a jak je používat.<br/>
 Na této obrazovce může uživatel **vytvořit katalog souborů**.<br/>
 Provádí se ve 3 hlavních krocích:
-1. Vybrat cestu ke zdroji: zařízení nebo adresář se soubory, které mají být zahrnuty do nového katalogu.
+1. Vybrat cestu ke zdroji: zařízení nebo složka se soubory, které mají být zahrnuty do nového katalogu.
 1. Vybrat možnosti pro zahrnutí nebo vyloučení některých souborů.
 1. Vybrat [Úložiště](DevicesStorage), definovat název katalogu a vytvořit katalog.
 
 ![Přehled obrazovky Vytvořit](/img/k2/screen_create_01.png)
 
 ## Vybrat cestu ke zdroji
-Existují 3 způsoby, jak vybrat zdrojovou cestu k adresáři se soubory, které mají být zahrnuty do nového [Katalogu](DevicesCatalogs):
+Existují 3 způsoby, jak vybrat zdrojovou cestu ke složce se soubory, které mají být zahrnuty do nového [Katalogu](DevicesCatalogs):
 1. zadáním cesty do textového pole
-1. pomocí stromového zobrazení systému souborů — stačí rozbalit a kliknout na správné zařízení nebo adresář
+1. pomocí stromového zobrazení systému souborů — stačí rozbalit a kliknout na správné zařízení nebo správnou složku
 1. nebo kliknutím na tlačítko *Vybrat*, které otevře dialogové okno pro výběr složky.
 
 Vybraná cesta se vždy zobrazí v textovém poli a aplikace ji použije k procházení a katalogizaci obsahu.
@@ -77,7 +77,7 @@ Zvolte, kolik metadat se má z vašich souborů extrahovat při vytváření kat
 Tento mechanismus je postaven na knihovně KFileMetaData, která určuje podporované typy souborů a metadata.
 
 **Vliv na výkon:**
-- **None**: nejrychlejší možnost, vhodná pro velké adresáře nebo když metadata nejsou potřeba
+- **None**: nejrychlejší možnost, vhodná pro velké složky nebo když metadata nejsou potřeba
 - **Media Basic/Extended**: mírný dopad, zpracovává pouze multimediální soubory
 - **Full Extended**: pomalejší, ale nejkompletnější — extrahuje ze všech podporovaných formátů
 
@@ -105,13 +105,13 @@ Lze ji později změnit úpravou [Katalogu](DevicesCatalogs).
 
 Panel *Globální parametry* sdružuje nastavení, která se vztahují na všechny katalogy. Lze jej sbalit nebo rozbalit pomocí přepínacího tlačítka v horní části panelu.
 
-### Vyloučit adresáře (globálně) {#exclude-directories}
+### Vyloučit složky (globálně) {#exclude-folders}
 
 :::note
 Tato vyloučení jsou **globální**: platí pro **všechny** katalogy, jak při vytváření nových katalogů, tak při aktualizaci stávajících.
 :::
 
-Z katalogizace je možné vyloučit adresáře, a to jak při vytváření, tak při aktualizacích.<br/>
+Z katalogizace je možné vyloučit složky, a to jak při vytváření, tak při aktualizacích.<br/>
 Zadejte cestu nebo textový vzor a klikněte na *Přidat*.<br/>
 Záznam se pak zobrazí v seznamu níže.<br/>
 Libovolný záznam lze odebrat kliknutím pravým tlačítkem a výběrem *Odebrat*.<br/>
@@ -120,13 +120,13 @@ Libovolný záznam lze odebrat kliknutím pravým tlačítkem a výběrem *Odebr
 
 Vyloučení používá **textovou shodu**: jakýkoli soubor nebo složka, jejichž celá cesta **obsahuje** text vyloučení, bude přeskočen. To znamená:
 
-- **Celá cesta**: zadání `/home/user/Downloads/temp` vyloučí tento konkrétní adresář a veškerý jeho obsah.
-- **Název složky**: zadání `node_modules` vyloučí **každý** adresář `node_modules` ve všech katalozích.
-- **Částečná cesta**: zadání `.cache` vyloučí adresáře jako `/home/user/.cache/`, ale také `/home/user/.cachedata/`, protože shoda je založena na obsahu textu.
+- **Celá cesta**: zadání `/home/user/Downloads/temp` vyloučí tuto konkrétní složku a veškerý jeho obsah.
+- **Název složky**: zadání `node_modules` vyloučí **každou** složku `node_modules` ve všech katalozích.
+- **Částečná cesta**: zadání `.cache` vyloučí složky jako `/home/user/.cache/`, ale také `/home/user/.cachedata/`, protože shoda je založena na obsahu textu.
 
 Shoda rozlišuje **velká a malá písmena**.
 
-![Seznam globálně vyloučených adresářů s ukázkovými záznamy](/img/k2/screen_create_04_exclude.png)
+![Seznam globálně vyloučených složek s ukázkovými záznamy](/img/k2/screen_create_04_exclude.png)
 
 ### Vyloučit složky (pro každý katalog)
 
@@ -157,7 +157,7 @@ Duplicitní názvy v současné době nejsou povoleny.
 Tlačítko *Generovat* může vytvořit název na základě cesty ke složce a nahradit lomítka <code>/</code> podtržítkem <code>_</code>.
 
 #### Vytvořit katalog
-Až budete připraveni, klikněte na tlačítko *Vytvořit katalog* pro uložení katalogu a zahájení procesu katalogizace obsahu cesty rekurzivně (budou zahrnuty všechny podadresáře).
+Až budete připraveni, klikněte na tlačítko *Vytvořit katalog* pro uložení katalogu a zahájení procesu katalogizace obsahu cesty rekurzivně (budou zahrnuty všechny podsložky).
 
 Jakmile je proces dokončen,
 - Zpráva potvrdí vytvoření a poskytne počet souborů a celkovou velikost souboru vybrané složky pro tento katalog.

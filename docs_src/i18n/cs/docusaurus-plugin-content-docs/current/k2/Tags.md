@@ -22,7 +22,7 @@ Označení složky se provádí ve 3 hlavních krocích:
 
 ![Obrazovka Značky zobrazující rozhraní pro přiřazování značek](/img/k2/screen_tags_01.png)
 
-## Přiřaďte značky adresářům
+## Přiřaďte značky složekm
 Poznámka: Značky jsou přiřazeny k absolutní cestě ke složce, proto jsou nezávislé na hierarchii zařízení a katalozích.
 
 ### Vyberte cestu ke zdroji

@@ -251,12 +251,11 @@
 (Plošča za izbiro na levi in spustni seznam)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>Izvorna mapa ne obstaja.</translation>
+        <translation type="vanished">Izvorna mapa ne obstaja.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Izberite drugo ime.</translation>
         <translation>Vrsta datoteke: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Vključi podimenike: %1 → %2</translation>
+        <translation type="vanished">Vključi podimenike: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Vključi skrite: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Izberite drugo ime.</translation>
         <translation>Preklicano</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>Izvorna mapa ne obstaja.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Vključi podmape: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Razišči</translation>
@@ -1285,12 +1293,11 @@ Izberite drugo ime.</translation>
         <translation>&lt;br/&gt;&lt;b&gt;Pripravljeno za ustvarjanje kataloga datotek:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1 – Izberite celoten pogon ali imenik, &lt;br/&gt;2 – izberite možnosti in &lt;br/&gt;3 – kliknite »Ustvari«&lt;br/&gt;</translation>
+        <translation type="vanished">1 – Izberite celoten pogon ali imenik, &lt;br/&gt;2 – izberite možnosti in &lt;br/&gt;3 – kliknite »Ustvari«&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>Posodobim vsebino kataloga z novimi merili?</translation>
     </message>
@@ -1533,7 +1540,12 @@ Ali ga vseeno želite shraniti (katalog bi bil prazen)?</translation>
         <translation>Dobrodošli v Katalog 3. Novice, vprašanja in povratne informacije se delijo v razpravah projekta:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1 – Izberite celoten pogon ali mapo, &lt;br/&gt;2 – izberite možnosti in &lt;br/&gt;3 – kliknite »Ustvari«&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Ime</translation>
     </message>
@@ -2380,7 +2392,12 @@ Ali ga vseeno želite shraniti (katalog bi bil prazen)?</translation>
         <translation>Vrednost</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>Mapa ne obstaja. Jo ustvarim?</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>Neveljavna Mapa Zbirke</translation>
     </message>
@@ -2463,13 +2480,12 @@ Ali ga vseeno želite shraniti (katalog bi bil prazen)?</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klik: Ustavi takoj (trda ustavitev)&lt;/p&gt;&lt;p&gt;Ctrl+Klik: Ustavi po trenutnem katalogu (mehka ustavitev)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>Izvorna mapa ne obstaja.</translation>
+        <translation type="vanished">Izvorna mapa ne obstaja.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Izvorna mapa ne vsebuje nobene datoteke.&lt;br/&gt;To lahko pomeni, da je izvor prazen ali naprava ni priključena v to mapo.&lt;br/&gt;Ali jo želite vseeno shraniti (katalog bi bil prazen)?</translation>
     </message>
@@ -2743,7 +2759,18 @@ Ali ga vseeno želite shraniti (katalog bi bil prazen)?</translation>
         <translation>Izberi tip datotek</translation>
     </message>
     <message>
-        <location line="+5622"/>
+        <location line="+5192"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Mape</translation>
+    </message>
+    <message>
+        <location line="-2631"/>
+        <source>and all subfolders</source>
+        <translation>in vse podmape</translation>
+    </message>
+    <message>
+        <location line="+146"/>
         <source>Catalog Parameters</source>
         <translation>Parametri kataloga</translation>
     </message>
@@ -2989,13 +3016,11 @@ Ali ga vseeno želite shraniti (katalog bi bil prazen)?</translation>
         <translation>Pot</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Imeniki</translation>
+        <translation type="vanished">Imeniki</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>Prikaži/Skrij filtre</translation>
@@ -3391,25 +3416,20 @@ Ali ga vseeno želite shraniti (katalog bi bil prazen)?</translation>
         <translation>Prikaz map</translation>
     </message>
     <message>
-        <location line="+31"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-4"/>
-        <location filename="../core/search.cpp" line="-4"/>
         <source>Directory</source>
-        <translation>Imenik</translation>
+        <translation type="vanished">Imenik</translation>
     </message>
     <message>
-        <location line="-954"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>Najprej naročite mape</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>and all sub-folders</source>
-        <translation>in vse podmape</translation>
+        <translation type="vanished">in vse podmape</translation>
     </message>
     <message>
-        <location line="+118"/>
+        <location line="+131"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-245"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3879,14 +3899,12 @@ Ali ga vseeno želite shraniti (katalog bi bil prazen)?</translation>
         <translation>Posodobi kataloge</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>Repliciraj mape</translation>
+        <translation type="vanished">Repliciraj mape</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4233,7 +4251,13 @@ Ali ga vseeno želite shraniti (katalog bi bil prazen)?</translation>
         <translation>Vedno obdrži eno varnostno kopijo vsakega kataloga</translation>
     </message>
     <message>
-        <location line="+117"/>
+        <location line="-836"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1203"/>
+        <source>Replicate folders</source>
+        <translation>Repliciraj mape</translation>
+    </message>
+    <message>
+        <location line="+953"/>
         <location line="+753"/>
         <location filename="../qt_widgets/mainwindow.cpp" line="-2"/>
         <source>Memory</source>
@@ -4310,7 +4334,7 @@ Ali ga vseeno želite shraniti (katalog bi bil prazen)?</translation>
     </message>
     <message>
         <location line="-1259"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-673"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-677"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+480"/>
         <source>Open file</source>
         <translation>Odpri datoteko</translation>
@@ -4444,7 +4468,7 @@ v koš?</translation>
     </message>
     <message>
         <location line="+356"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="-1"/>
         <source>orderValue</source>
         <translation>vrednostVrstnega reda</translation>
     </message>
@@ -4475,22 +4499,30 @@ v koš?</translation>
         <translation>Datum</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Izberi imenik, ki bo katalogiziran v tem novem katalogu</translation>
+        <translation type="vanished">Izberi imenik, ki bo katalogiziran v tem novem katalogu</translation>
     </message>
     <message>
         <source>Remove this directory</source>
         <translation type="vanished">Odstrani ta imenik</translation>
     </message>
     <message>
+        <source>Select the directory to exclude</source>
+        <translation type="vanished">Izberite mapo za izključitev</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Izberi mapo, ki bo katalogizirana v tem novem katalogu</translation>
+    </message>
+    <message>
         <location line="+18"/>
         <location line="+145"/>
         <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
-        <source>Select the directory to exclude</source>
+        <source>Select the folder to exclude</source>
         <translation>Izberite mapo za izključitev</translation>
     </message>
     <message>
@@ -4516,7 +4548,12 @@ v koš?</translation>
         <translation>Izberite napravo za shranjevanje za ta novi katalog.&lt;br/&gt;(Izbirna plošča na levi in spustni seznam)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>Izvorna mapa ne obstaja.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>Katalog s tem imenom že obstaja:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4546,10 +4583,14 @@ v koš?</translation>
         <translation>Ustvari novo...</translation>
     </message>
     <message>
+        <source>Select the directory for this collection</source>
+        <translation type="vanished">Izberi imenik za to zbirko</translation>
+    </message>
+    <message>
         <location line="+15"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
-        <source>Select the directory for this collection</source>
-        <translation>Izberi imenik za to zbirko</translation>
+        <source>Select the folder for this collection</source>
+        <translation>Izberi mapo za to zbirko</translation>
     </message>
     <message>
         <location line="+75"/>
@@ -4577,8 +4618,12 @@ v koš?</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1 – Izberite celoten pogon ali mapo, &lt;br/&gt;2 – izberite možnosti in &lt;br/&gt;3 – kliknite »Ustvari«&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1 – Izberite celoten pogon ali imenik, &lt;br/&gt;2 – izberite možnosti in &lt;br/&gt;3 – kliknite »Ustvari«&lt;br/&gt;</translation>
+        <translation type="vanished">1 – Izberite celoten pogon ali imenik, &lt;br/&gt;2 – izberite možnosti in &lt;br/&gt;3 – kliknite »Ustvari«&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+264"/>
@@ -4613,7 +4658,7 @@ v koš?</translation>
     </message>
     <message>
         <location line="+3612"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+3"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1206"/>
         <location line="+7"/>
         <source>File Size</source>
         <translation>Velikost datoteke</translation>
@@ -4669,23 +4714,21 @@ v koš?</translation>
         <translation>Brisanje neuspešno</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Ta katalog nima neposrednih podimenikov za razdelitev.</translation>
+        <translation type="vanished">Ta katalog nima neposrednih podimenikov za razdelitev.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Razdeliti katalog &quot;%1&quot;?
+        <translation type="vanished">Razdeliti katalog &quot;%1&quot;?
 
 To bo ustvarilo %2 novih katalogov (enega za vsak podimenik plus enega za datoteke v korenskem imeniku) in odstranilo original.
 Tega dejanja ni mogoče razveljaviti.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Razdelitev ni uspela: noben katalog ni bil ustvarjen.</translation>
@@ -4915,7 +4958,23 @@ Razdelitev ni bila izvedena.</translation>
         <translation>Popolna ponovitev indeksiranja</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Ta katalog nima neposrednih podmap za razdelitev.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Razdeliti katalog &quot;%1&quot;?
+
+To bo ustvarilo %2 novih katalogov (enega za vsako podmapo plus enega za datoteke v korenski mapi) in odstranilo original.
+Tega dejanja ni mogoče razveljaviti.</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>Posodobi vsebino kataloga z novimi merili?
@@ -5445,13 +5504,21 @@ Razdelitev ni bila izvedena.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
-        <translation>Imenik iskanja izbran</translation>
+        <source>Search Folder selected</source>
+        <translation>Mapa iskanja izbrana</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>Selected Folder</source>
+        <translation>Izbrana mapa</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Imenik iskanja izbran</translation>
+    </message>
+    <message>
         <source>Selected Directory</source>
-        <translation>Izbran imenik</translation>
+        <translation type="vanished">Izbran imenik</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5871,9 +5938,13 @@ Razdelitev ni bila izvedena.</translation>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Razdeli katalog po podimeniku</translation>
+        <translation type="vanished">Razdeli katalog po podimeniku</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Razdeli katalog po podmapi</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5942,13 +6013,17 @@ Razdelitev ni bila izvedena.</translation>
         <translation>Napaka iskanja</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-3885"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-2"/>
         <source>Folder</source>
         <translation>Mapa</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-1"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Ime kataloga</translation>
     </message>
@@ -6069,12 +6144,11 @@ Razdelitev ni bila izvedena.</translation>
         <translation>Iskanje končano | Najdenih datotek: %1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-374"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>Imenik ne obstaja. Ga ustvarim?</translation>
+        <translation type="vanished">Imenik ne obstaja. Ga ustvarim?</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-131"/>
         <source>The database file does not exist. Create it?</source>
         <translation>Datoteka podatkovne baze ne obstaja. Jo ustvarim?</translation>
     </message>
@@ -6619,7 +6693,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Nadaljuj</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Repliciraj mape</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
@@ -6650,12 +6729,11 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Podvoji</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Repliciraj mape</translation>
+        <translation type="vanished">Repliciraj mape</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Repliciraj</translation>
     </message>
@@ -6777,7 +6855,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>npr. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Mape</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Strogo kopiranje</translation>
     </message>
@@ -6812,12 +6895,11 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Neposredno preglej izvorni pogon (zahteva povezan vir)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Imeniki</translation>
+        <translation type="vanished">Imeniki</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Vključi prazne</translation>
     </message>
@@ -7067,8 +7149,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>Vključi podmape</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>Vključi podimenike</translation>
+        <translation type="vanished">Vključi podimenike</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7112,6 +7198,11 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Pot ali ime za izključitev</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Globalna mapa za izključitev</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Pot ali besedilo za izključitev</translation>
     </message>
@@ -7124,7 +7215,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation type="vanished">Pot za izključitev</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Dodaj</translation>
@@ -7151,12 +7242,11 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Razširi</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Globalni imenik za izključitev</translation>
+        <translation type="vanished">Globalni imenik za izključitev</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Pot za globalno izključitev</translation>
     </message>
@@ -7279,12 +7369,11 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Brez</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Vključi podimenike</translation>
+        <translation type="vanished">Vključi podimenike</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Vključi skrite datoteke</translation>
     </message>
@@ -7341,7 +7430,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation type="vanished">Pot za izključitev</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Vključi podmape</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Dodaj</translation>
     </message>
@@ -7440,12 +7534,11 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Razdeli katalog</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>Razdelim &lt;b&gt;%1&lt;/b&gt; na podkataloge po podimeniku?&lt;br/&gt;&lt;br/&gt;S tem boste ustvarili en podkatalog za vsak neposredni podimenik in odstranili izvirni katalog. Te operacije ni mogoče razveljaviti.</translation>
+        <translation type="vanished">Razdelim &lt;b&gt;%1&lt;/b&gt; na podkataloge po podimeniku?&lt;br/&gt;&lt;br/&gt;S tem boste ustvarili en podkatalog za vsak neposredni podimenik in odstranili izvirni katalog. Te operacije ni mogoče razveljaviti.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Razdeli</translation>
     </message>
@@ -7609,7 +7702,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>MIME preverjanje zaključeno.&lt;br/&gt;Najdeno %1 neskladje(-ij) med končnicami datotek in dejansko vsebino.&lt;br/&gt;&lt;br/&gt;Poročilo shranjeno v:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>Razdelim &lt;b&gt;%1&lt;/b&gt; na podkataloge po podmapi?&lt;br/&gt;&lt;br/&gt;S tem boste ustvarili en podkatalog za vsako neposredno podmapo in odstranili izvirni katalog. Te operacije ni mogoče razveljaviti.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>Preverjanje MIME Končano</translation>
     </message>
@@ -7704,9 +7802,13 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Preveri tipe MIME</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Razdeli katalog po podimeniku</translation>
+        <translation type="vanished">Razdeli katalog po podimeniku</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Razdeli katalog po podmapi</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7808,8 +7910,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Prikaz map</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">in vse podmape</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>in vse podmape</translation>
     </message>
     <message>
@@ -8035,9 +8141,13 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Označi to mapo</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>Imeniki</translation>
+        <translation type="vanished">Imeniki</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>Mape</translation>
     </message>
     <message>
         <location line="+32"/>

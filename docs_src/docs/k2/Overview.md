@@ -28,7 +28,7 @@ Katalog creates comprehensive <b>indexes so you can search your entire file coll
 1. [Explore](Explore) the catalogs' hierarchy and files
 1. [Create](Create) catalogs of **files**
 1. Get [Statistics](Statistics) about your file collections & storage usage
-1. Personalize [Tags](Tags) and assigned them to directories for extra searching capabilities
+1. Personalize [Tags](Tags) and assigned them to folders for extra searching capabilities
 1. Compare [BackUp](BackUp) catalogs to confirm the coverage of backed up files and folders between source and target devices
 1. Personalize your experience with your [Settings](Settings) such as language and theme
 <br/>
@@ -50,7 +50,7 @@ Katalog creates comprehensive <b>indexes so you can search your entire file coll
 
 ### Rich File Information
 - **[File Type intelligence](Create#enhanced-file-type-filtering)**: Standard detection from extensions, and MIME type verification
-- **[Catalog options](Create#select-options-to-includeexclude-files)**: Only include a [type of files](Create#enhanced-file-type-filtering) , and [include/exclude directories or hidden files](Create#other-options)
+- **[Catalog options](Create#select-options-to-includeexclude-files)**: Only include a [type of files](Create#enhanced-file-type-filtering) , and [include/exclude folders or hidden files](Create#other-options)
 - **[Metadata extraction](Create#metadata-extraction)**: Automatically extract metadata from images (dimensions, camera info), videos (duration, resolution), and audio files (artist, album, duration) or any other file type.
 - **[File checksum](Create#file-checksum)**: SHA256 checksum calculation for duplicate and difference detection
 - **[Folder Tag system](Tags)**: Organize and categorize folders with custom tags

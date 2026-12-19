@@ -251,12 +251,11 @@
 (Valintapaneeli vasemmalla ja pudotusvalikko)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>Lähdehakemistoa ei ole olemassa.</translation>
+        <translation type="vanished">Lähdehakemistoa ei ole olemassa.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Valitse toinen nimi.</translation>
         <translation>Tiedostotyyppi: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Sisällytä alihakemistot: %1 → %2</translation>
+        <translation type="vanished">Sisällytä alihakemistot: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Sisällytä piilotetut: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Valitse toinen nimi.</translation>
         <translation>Peruutettu</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>Lähdekansiota ei ole olemassa.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Sisällytä alikansiot: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Selaa</translation>
@@ -1285,12 +1293,11 @@ Valitse toinen nimi.</translation>
         <translation>&lt;br/&gt;&lt;b&gt;Valmis luomaan tiedostoluettelon:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Valitse koko asema tai hakemisto, &lt;br/&gt;2- valitse vaihtoehdot, ja &lt;br/&gt;3- klikkaa &apos;Luo&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Valitse koko asema tai hakemisto, &lt;br/&gt;2- valitse vaihtoehdot, ja &lt;br/&gt;3- klikkaa &apos;Luo&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>Päivitetäänkö luettelon sisältö uusilla ehdoilla?</translation>
     </message>
@@ -1533,7 +1540,12 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <translation>Tervetuloa Katalog 3:een. Uutisia, kysymyksiä ja palautetta jaetaan projektin keskusteluissa:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Valitse koko asema tai kansio, &lt;br/&gt;2- valitse vaihtoehdot, ja &lt;br/&gt;3- klikkaa &apos;Luo&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Nimi</translation>
     </message>
@@ -2380,7 +2392,12 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <translation>Arvo</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>Kansiota ei ole olemassa. Luodaanko se?</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>Virheellinen kokoelmakansio</translation>
     </message>
@@ -2463,13 +2480,12 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klikkaus: Pysäytä välittömästi (kova pysäytys)&lt;/p&gt;&lt;p&gt;Ctrl+Klikkaus: Pysäytä nykyisen luettelon jälkeen (pehmeä pysäytys)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>Lähdehakemistoa ei ole olemassa.</translation>
+        <translation type="vanished">Lähdehakemistoa ei ole olemassa.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Lähdekansio ei sisällä yhtään tiedostoa.&lt;br/&gt;Tämä voisi tarkoittaa, että lähde on tyhjä tai laitetta ei ole liitetty tähän kansioon.&lt;br/&gt;Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     </message>
@@ -2989,13 +3005,11 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <translation>Polku</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Hakemistot</translation>
+        <translation type="vanished">Hakemistot</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>Näytä/piilota suodattimet</translation>
@@ -3159,7 +3173,13 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <translation>Luo ja lisää uusi virtuaalilaite valitun laitteen alle hierarkiassa ja avaa muokkauspaneeli.</translation>
     </message>
     <message>
-        <location line="+210"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Kansiot</translation>
+    </message>
+    <message>
+        <location line="-2825"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3174,7 +3194,12 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <translation>Klikkaa avataksesi tiedoston</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>ja kaikki alikansiot</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3199,7 +3224,13 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <translation>Valitse sisältövaihtoehdot</translation>
     </message>
     <message>
-        <location line="+2140"/>
+        <location line="+1863"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>Replikoi kansiot</translation>
+    </message>
+    <message>
+        <location line="+277"/>
         <source>Include empty</source>
         <translation>Sisällytä tyhjät</translation>
     </message>
@@ -3502,7 +3533,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     </message>
     <message>
         <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
         <translation>Laitteen nimi</translation>
     </message>
@@ -3632,14 +3663,12 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <translation>Päivitä luettelot</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>Replikoi hakemistot</translation>
+        <translation type="vanished">Replikoi hakemistot</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4016,21 +4045,15 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <translation>Päivämäärä</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Valitse hakemisto joka luetteloidaan tähän uuteen luetteloon</translation>
+        <translation type="vanished">Valitse hakemisto joka luetteloidaan tähän uuteen luetteloon</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>Valitse hakemisto tälle kokoelmalle</translation>
+        <translation type="vanished">Valitse hakemisto tälle kokoelmalle</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
+        <location line="-6274"/>
         <location line="+2406"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
         <location line="+240"/>
@@ -4113,23 +4136,21 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <translation>Poisto epäonnistui</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Tässä luettelossa ei ole välittömiä alihakemistoja jakamista varten.</translation>
+        <translation type="vanished">Tässä luettelossa ei ole välittömiä alihakemistoja jakamista varten.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Jaetaanko luettelo &quot;%1&quot;?
+        <translation type="vanished">Jaetaanko luettelo &quot;%1&quot;?
 
 Tämä luo %2 uutta luetteloa (yksi per alihakemisto ja yksi juuritiedostoille) ja poistaa alkuperäisen.
 Tätä toimintoa ei voi kumota.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Jakaminen epäonnistui: luetteloita ei luotu.</translation>
@@ -4359,7 +4380,23 @@ Jakamista ei suoritettu.</translation>
         <translation>Täydellinen uudelleenindeksointi</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Tässä luettelossa ei ole välittömiä alikansioita jakamista varten.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Jaetaanko luettelo &quot;%1&quot;?
+
+Tämä luo %2 uutta luetteloa (yksi per alikansio ja yksi juuritiedostoille) ja poistaa alkuperäisen.
+Tätä toimintoa ei voi kumota.</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>Päivitä luettelon sisältö uusilla kriteereillä?
@@ -4475,7 +4512,7 @@ Jakamista ei suoritettu.</translation>
         <translation>&lt;table&gt;&lt;br/&gt;Valitut aktiiviset luettelot kohteesta &lt;b&gt;%1&lt;/b&gt; päivitetään.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+57"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
         <translation>Haluatko yhteenvedon päivityksistä jokaiselle luettelolle?</translation>
     </message>
@@ -4889,13 +4926,21 @@ Jakamista ei suoritettu.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
-        <translation>Hakuhakemisto valittu</translation>
+        <source>Search Folder selected</source>
+        <translation>Hakukansio valittu</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>Selected Folder</source>
+        <translation>Valittu kansio</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Hakuhakemisto valittu</translation>
+    </message>
+    <message>
         <source>Selected Directory</source>
-        <translation>Valittu hakemisto</translation>
+        <translation type="vanished">Valittu hakemisto</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4917,11 +4962,23 @@ Jakamista ei suoritettu.</translation>
         <translation type="vanished">Poista tämä hakemisto</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-515"/>
         <source>Select the directory to exclude</source>
-        <translation>Valitse poissuljettava hakemisto</translation>
+        <translation type="vanished">Valitse poissuljettava hakemisto</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Valitse kansio, joka luetteloidaan tähän uuteen luetteloon</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+145"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
+        <source>Select the folder to exclude</source>
+        <translation>Valitse poissuljettava kansio</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4946,7 +5003,12 @@ Jakamista ei suoritettu.</translation>
         <translation>Valitse tallennustila tälle uudelle luettelolle.&lt;br/&gt;(Valintapaneeli vasemmalla ja pudotusvalikko)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>Lähdekansiota ei ole olemassa.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>On jo olemassa luettelo tällä nimellä:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4971,7 +5033,7 @@ Jakamista ei suoritettu.</translation>
         <translation>Tallenna</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Tervetuloa Katalogiin!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Tämä näyttää olevan ensimmäinen käynnistys.&lt;br/&gt;&lt;br/&gt;Seuraavat asetukset on otettu käyttöön:&lt;br/&gt; - Kieli: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Teema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Voit muuttaa näitä välilehdessä %3.</translation>
     </message>
@@ -5004,7 +5066,7 @@ Jakamista ei suoritettu.</translation>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
         <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-157"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
         <location line="+107"/>
         <location line="+9"/>
         <location line="+127"/>
@@ -5032,15 +5094,11 @@ Jakamista ei suoritettu.</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Päivitä valitun luettelon tiedostot, jos laite on käytettävissä&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1133"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../core/search.cpp" line="-2"/>
         <source>Directory</source>
-        <translation>Hakemisto</translation>
+        <translation type="vanished">Hakemisto</translation>
     </message>
     <message>
-        <location line="-7499"/>
+        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
         <translation>Puhdista hakuteksti merkeistä kuten _ - . ,</translation>
     </message>
@@ -5103,7 +5161,13 @@ Jakamista ei suoritettu.</translation>
         <translation>Luo uusi...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
+        <source>Select the folder for this collection</source>
+        <translation>Valitse kansio tälle kokoelmalle</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>Valitse tai luo tietokantatiedosto tälle kokoelmalle</translation>
@@ -5117,7 +5181,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+36"/>
         <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+126"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
         <translation>Tietokantatiedoston avaaminen epäonnistui: %1</translation>
     </message>
@@ -5128,8 +5192,12 @@ Jakamista ei suoritettu.</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Valitse koko asema tai kansio, &lt;br/&gt;2- valitse vaihtoehdot, ja &lt;br/&gt;3- klikkaa &apos;Luo&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Valitse koko asema tai hakemisto, &lt;br/&gt;2- valitse vaihtoehdot, ja &lt;br/&gt;3- klikkaa &apos;Luo&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Valitse koko asema tai hakemisto, &lt;br/&gt;2- valitse vaihtoehdot, ja &lt;br/&gt;3- klikkaa &apos;Luo&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
@@ -5189,7 +5257,7 @@ Jakamista ei suoritettu.</translation>
         <translation>Esilataa viimeksi valitut luettelot käynnistyksessä nopeuttaaksesi seuraavaa hakua</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
         <translation>Siirrä tiedosto roskakoriin</translation>
     </message>
@@ -5358,12 +5426,11 @@ roskakoriin?</translation>
         <translation>Näytä kansiot</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>ja kaikki alikansiot</translation>
+        <translation type="vanished">ja kaikki alikansiot</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>Järjestä kansiot ensin</translation>
     </message>
@@ -5379,7 +5446,7 @@ roskakoriin?</translation>
     </message>
     <message>
         <location line="+547"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>järjestysarvo</translation>
     </message>
@@ -5463,12 +5530,11 @@ roskakoriin?</translation>
         <translation>Paikallinen levy</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>Hakemistoa ei ole olemassa. Luodaanko se?</translation>
+        <translation type="vanished">Hakemistoa ei ole olemassa. Luodaanko se?</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>Tietokantatiedostoa ei ole olemassa. Luodaanko se?</translation>
     </message>
@@ -5958,9 +6024,13 @@ roskakoriin?</translation>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Jaa luettelo alihakemiston mukaan</translation>
+        <translation type="vanished">Jaa luettelo alihakemiston mukaan</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Jaa luettelo alikansion mukaan</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -6029,13 +6099,17 @@ roskakoriin?</translation>
         <translation>Hakuvirhe</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Kansio</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-2"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Luettelon nimi</translation>
     </message>
@@ -6618,7 +6692,12 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Jatka</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Replikoi kansiot</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Peruuta</translation>
@@ -6649,12 +6728,11 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Monista</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Replikoi hakemistot</translation>
+        <translation type="vanished">Replikoi hakemistot</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Replikoi</translation>
     </message>
@@ -6776,7 +6854,12 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>esim. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Kansiot</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Tarkka kopiointi</translation>
     </message>
@@ -6811,12 +6894,11 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Skannaa lähdeasema suoraan (edellyttää yhdistettyä lähdettä)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Hakemistot</translation>
+        <translation type="vanished">Hakemistot</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Sisällytä tyhjät</translation>
     </message>
@@ -7066,8 +7148,12 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>Sisällytä alikansiot</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>Sisällytä alihakemistot</translation>
+        <translation type="vanished">Sisällytä alihakemistot</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7111,6 +7197,11 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Pois jätettävä polku tai nimi</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Yleinen poissulkemiskansio</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Pois jätettävä polku tai teksti</translation>
     </message>
@@ -7123,7 +7214,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation type="vanished">Poissuljettava polku</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Lisää</translation>
@@ -7150,12 +7241,11 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Laajenna</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Yleinen poissulkemishakemisto</translation>
+        <translation type="vanished">Yleinen poissulkemishakemisto</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Globaalisti poissuljettava polku</translation>
     </message>
@@ -7278,12 +7368,11 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Ei mitään</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Sisällytä alihakemistot</translation>
+        <translation type="vanished">Sisällytä alihakemistot</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Sisällytä piilotiedostot</translation>
     </message>
@@ -7340,7 +7429,12 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation type="vanished">Poissuljettava polku</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Sisällytä alikansiot</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Lisää</translation>
     </message>
@@ -7439,12 +7533,11 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Jaa luettelo</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>Jaetaanko &lt;b&gt;%1&lt;/b&gt; alaluetteloihin alihakemiston mukaan?&lt;br/&gt;&lt;br/&gt;Tämä luo yhden alaluettelon kutakin välitöntä alihakemistoa kohden ja poistaa alkuperäisen luettelon. Tätä toimintoa ei voi kumota.</translation>
+        <translation type="vanished">Jaetaanko &lt;b&gt;%1&lt;/b&gt; alaluetteloihin alihakemiston mukaan?&lt;br/&gt;&lt;br/&gt;Tämä luo yhden alaluettelon kutakin välitöntä alihakemistoa kohden ja poistaa alkuperäisen luettelon. Tätä toimintoa ei voi kumota.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Jaa</translation>
     </message>
@@ -7608,7 +7701,12 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>MIME-vahvistus valmis.&lt;br/&gt;Löytyi %1 ristiriita(a) tiedostopäätteiden ja todellisen sisällön välillä.&lt;br/&gt;&lt;br/&gt;Raportti tallennettu sijaintiin:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>Jaetaanko &lt;b&gt;%1&lt;/b&gt; alaluetteloihin alikansion mukaan?&lt;br/&gt;&lt;br/&gt;Tämä luo yhden alaluettelon kutakin välitöntä alikansiota kohden ja poistaa alkuperäisen luettelon. Tätä toimintoa ei voi kumota.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>MIME-vahvistus valmis</translation>
     </message>
@@ -7703,9 +7801,13 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Vahvista MIME-tyypit</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Jaa luettelo alihakemiston mukaan</translation>
+        <translation type="vanished">Jaa luettelo alihakemiston mukaan</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Jaa luettelo alikansion mukaan</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7807,8 +7909,12 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Näytä kansiot</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">ja kaikki alikansiot</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>ja kaikki alikansiot</translation>
     </message>
     <message>
@@ -8034,9 +8140,13 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Luokittele tämä kansio</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>Hakemistot</translation>
+        <translation type="vanished">Hakemistot</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>Kansiot</translation>
     </message>
     <message>
         <location line="+32"/>

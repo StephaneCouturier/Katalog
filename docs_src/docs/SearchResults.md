@@ -32,7 +32,7 @@ When the device is available but the file or folder is no longer there (for inst
 | *Name* | File name, with an icon for its type. |
 | *Size* | File size. |
 | *Date* | Last modification date. |
-| *Directory* | Folder of the file. |
+| *Folder* | Folder containing the file. |
 | *Catalog Name* | Catalog the file belongs to. |
 | *File Type*, *MIME Type* | Type of the file. |
 | *Width*, *Height* | Dimensions, for images and videos. |
@@ -47,7 +47,7 @@ When the search lists **folders only** (see [Folder criteria](Search#folder-crit
 * **Click** a row to open the file with its default application.
 * **Right-click** a row (or press and hold) to open its [context menu](#file-context-menu).
 * **Click a column title** to sort by that column; click again to reverse the order. The sort is kept for the next searches.
-* **Drag** the line between two column titles to change a column width; **double-click** it to fit the column to its content. The widths of *Name*, *Directory* and *Catalog Name* are kept.
+* **Drag** the line between two column titles to change a column width; **double-click** it to fit the column to its content. The widths of *Name*, *Folder* and *Catalog Name* are kept.
 
 ### Keyboard
 After a search, or after clicking a row, the list can be used with the keyboard. After a search no row is selected yet: `↓` selects the first one.

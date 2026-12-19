@@ -13,7 +13,7 @@ Téléchargez Katalog pour Linux, Windows ou macOS : voir [Support multi-platefo
 
 ## Premier démarrage {#first-start}
 Au premier démarrage, un message de bienvenue indique la langue et le thème appliqués (ils peuvent être changés plus tard dans les [Paramètres](Settings#application)), et propose :
-* *Créer nouveau...* : crée une nouvelle **collection**, l'endroit où Katalog conserve toutes ses données. Une boîte de dialogue propose où l'enregistrer, sous forme de fichier de base de données (`.db`). Un dossier de votre répertoire personnel est un bon emplacement.
+* *Créer nouveau...* : crée une nouvelle **collection**, l'endroit où Katalog conserve toutes ses données. Une boîte de dialogue propose où l'enregistrer, sous forme de fichier de base de données (`.db`). Un dossier de votre dossier personnel est un bon emplacement.
 * *Ouvrir existant...* : ouvre une base de données de collection (`.db`) créée auparavant, par exemple avec Katalog 2.
 
 Il est possible de fermer les boîtes de dialogue sans choisir : Katalog démarre alors sans collection, et une collection est ouverte ou créée plus tard depuis le panneau latéral (voir [Interface](Interface)).

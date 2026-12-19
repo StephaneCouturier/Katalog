@@ -168,7 +168,7 @@
                 QMessageBox msgBox;
                 msgBox.setWindowTitle("Katalog");
                 msgBox.setText(QCoreApplication::translate("MainWindow",
-                                                           "The directory does not exist. Create it?"));
+                                                           "The folder does not exist. Create it?"));
                 msgBox.setIcon(QMessageBox::Warning);
                 QPushButton *createButton = msgBox.addButton(tr("Create"), QMessageBox::YesRole);
                 createButton->setIcon(msgBox.style()->standardIcon(QStyle::SP_DialogYesButton));
@@ -329,7 +329,7 @@
     void MainWindow::on_Settings_pushButton_SelectFolder_clicked()
     {
         //Open a dialog for the user to select the directory of the collection where catalog files are stored.
-        QString newDirectory = QFileDialog::getExistingDirectory(this, tr("Select the directory for this collection"),
+        QString newDirectory = QFileDialog::getExistingDirectory(this, tr("Select the folder for this collection"),
                                                         collection->folder,
                                                         QFileDialog::ShowDirsOnly
                                                             | QFileDialog::DontResolveSymlinks);

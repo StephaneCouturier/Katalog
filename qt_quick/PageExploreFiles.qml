@@ -172,7 +172,7 @@ Item {
                     },
                     Kirigami.Action {
                         id: showSubFoldersAction
-                        text: qsTr("and all sub-folders")
+                        text: qsTr("and all subfolders")
                         checkable: true
                         checked: root.showSubFolders
                         enabled: root.showFolders

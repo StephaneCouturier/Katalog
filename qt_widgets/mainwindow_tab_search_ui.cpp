@@ -2036,8 +2036,8 @@
             queryModel->setHeaderData(32, Qt::Horizontal, tr("Selected Storage"));
             queryModel->setHeaderData(33, Qt::Horizontal, tr("Selected Catalog"));
             queryModel->setHeaderData(34, Qt::Horizontal, tr("Search Catalog selected"));
-            queryModel->setHeaderData(35, Qt::Horizontal, tr("Search Directory selected"));
-            queryModel->setHeaderData(36, Qt::Horizontal, tr("Selected Directory"));
+            queryModel->setHeaderData(35, Qt::Horizontal, tr("Search Folder selected"));
+            queryModel->setHeaderData(36, Qt::Horizontal, tr("Selected Folder"));
             queryModel->setHeaderData(37, Qt::Horizontal, tr("Selected Device ID List"));
 
             QSortFilterProxyModel *searchHistoryProxyModel = new QSortFilterProxyModel(this);

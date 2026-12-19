@@ -251,12 +251,11 @@
 (Πίνακας επιλογής αριστερά και αναπτυσσόμενη λίστα)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>Ο κατάλογος προέλευσης δεν υπάρχει.</translation>
+        <translation type="vanished">Ο κατάλογος προέλευσης δεν υπάρχει.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Choose a different name.</source>
         <translation>Τύπος αρχείου: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Συμπερίληψη υποκαταλόγων: %1 → %2</translation>
+        <translation type="vanished">Συμπερίληψη υποκαταλόγων: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Συμπερίληψη κρυφών: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Choose a different name.</source>
         <translation>Ακυρώθηκε</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>Ο φάκελος προέλευσης δεν υπάρχει.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Συμπερίληψη υποφακέλων: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Εξερεύνηση</translation>
@@ -1285,12 +1293,11 @@ Choose a different name.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Έτοιμοι για δημιουργία καταλόγου αρχείων:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Επιλέξτε μια ολόκληρη μονάδα δίσκου ή κατάλογο, &lt;br/&gt;2- επιλέξτε επιλογές και &lt;br/&gt;3- κάντε κλικ στην επιλογή &apos;Δημιουργία&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Επιλέξτε μια ολόκληρη μονάδα δίσκου ή κατάλογο, &lt;br/&gt;2- επιλέξτε επιλογές και &lt;br/&gt;3- κάντε κλικ στην επιλογή &apos;Δημιουργία&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>Ενημέρωση του περιεχομένου του καταλόγου με τα νέα κριτήρια;</translation>
     </message>
@@ -1533,7 +1540,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Καλώς ήρθατε στο Katalog 3. Νέα, ερωτήσεις και σχόλια μοιράζονται στις συζητήσεις του έργου:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Επιλέξτε μια ολόκληρη μονάδα δίσκου ή φάκελο, &lt;br/&gt;2- επιλέξτε επιλογές και &lt;br/&gt;3- κάντε κλικ στην επιλογή &apos;Δημιουργία&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Όνομα</translation>
     </message>
@@ -2380,7 +2392,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Τιμή</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>Ο φάκελος δεν υπάρχει. Δημιουργία του;</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>Μη έγκυρος φάκελος συλλογής</translation>
     </message>
@@ -2463,12 +2480,11 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Κλικ: Διακοπή άμεσα (σκληρή διακοπή)&lt;/p&gt;&lt;p&gt;Ctrl+Κλικ: Διακοπή μετά τον τρέχοντα κατάλογο (ήπια διακοπή)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>Ο κατάλογος προέλευσης δεν υπάρχει.</translation>
+        <translation type="vanished">Ο κατάλογος προέλευσης δεν υπάρχει.</translation>
     </message>
     <message>
-        <location line="+87"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-147"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2917"/>
         <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-483"/>
         <location line="+117"/>
@@ -2743,7 +2759,18 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Επιλογή τύπου αρχείων</translation>
     </message>
     <message>
-        <location line="+6545"/>
+        <location line="+5192"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Φάκελοι</translation>
+    </message>
+    <message>
+        <location line="-2631"/>
+        <source>and all subfolders</source>
+        <translation>και όλοι οι υποφάκελοι</translation>
+    </message>
+    <message>
+        <location line="+1069"/>
         <source>Global Parameters</source>
         <translation>Γενικές παράμετροι</translation>
     </message>
@@ -2984,13 +3011,11 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Διαδρομή</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Κατάλογοι</translation>
+        <translation type="vanished">Κατάλογοι</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>Εμφάνιση/Απόκρυψη φίλτρων</translation>
@@ -3406,25 +3431,20 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Εμφάνιση φακέλων</translation>
     </message>
     <message>
-        <location line="+31"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-4"/>
-        <location filename="../core/search.cpp" line="-4"/>
         <source>Directory</source>
-        <translation>Κατάλογος</translation>
+        <translation type="vanished">Κατάλογος</translation>
     </message>
     <message>
-        <location line="-954"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>Ταξινόμηση φακέλων πρώτα</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>and all sub-folders</source>
-        <translation>και όλοι οι υποφάκελοι</translation>
+        <translation type="vanished">και όλοι οι υποφάκελοι</translation>
     </message>
     <message>
-        <location line="+118"/>
+        <location line="+131"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-245"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3920,14 +3940,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Ενημέρωση καταλόγων</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>Αντιγραφή καταλόγων</translation>
+        <translation type="vanished">Αντιγραφή καταλόγων</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4279,7 +4297,13 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Διατήρηση πάντα ενός αντιγράφου ασφαλείας κάθε καταλόγου</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-836"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1203"/>
+        <source>Replicate folders</source>
+        <translation>Αντιγραφή φακέλων</translation>
+    </message>
+    <message>
+        <location line="+839"/>
         <source>Auto-backup catalogs</source>
         <translation>Αυτόματο αντίγραφο ασφαλείας καταλόγων</translation>
     </message>
@@ -4361,7 +4385,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location line="-1259"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-673"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-677"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+480"/>
         <source>Open file</source>
         <translation>Άνοιγμα αρχείου</translation>
@@ -4495,7 +4519,7 @@ to the trash?</source>
     </message>
     <message>
         <location line="+356"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="-1"/>
         <source>orderValue</source>
         <translation>τιμή ταξινόμησης</translation>
     </message>
@@ -4526,23 +4550,31 @@ to the trash?</source>
         <translation>Ημερομηνία</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Επιλογή καταλόγου που θα καταλογογραφηθεί σε αυτόν τον νέο κατάλογο</translation>
+        <translation type="vanished">Επιλογή καταλόγου που θα καταλογογραφηθεί σε αυτόν τον νέο κατάλογο</translation>
     </message>
     <message>
         <source>Remove this directory</source>
         <translation type="vanished">Κατάργηση αυτού του καταλόγου</translation>
     </message>
     <message>
+        <source>Select the directory to exclude</source>
+        <translation type="vanished">Επιλογή καταλόγου προς εξαίρεση</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Επιλογή φακέλου που θα καταλογογραφηθεί σε αυτόν τον νέο κατάλογο</translation>
+    </message>
+    <message>
         <location line="+18"/>
         <location line="+145"/>
         <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
-        <source>Select the directory to exclude</source>
-        <translation>Επιλογή καταλόγου προς εξαίρεση</translation>
+        <source>Select the folder to exclude</source>
+        <translation>Επιλογή φακέλου προς εξαίρεση</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4567,7 +4599,12 @@ to the trash?</source>
         <translation>Επιλέξτε έναν χώρο αποθήκευσης για αυτόν τον νέο κατάλογο.&lt;br/&gt;(Πίνακας επιλογής στα αριστερά και αναπτυσσόμενη λίστα)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>Ο φάκελος προέλευσης δεν υπάρχει.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>Υπάρχει ήδη ένας κατάλογος με αυτό το όνομα:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4597,10 +4634,14 @@ to the trash?</source>
         <translation>Δημιουργία νέου...</translation>
     </message>
     <message>
+        <source>Select the directory for this collection</source>
+        <translation type="vanished">Επιλογή καταλόγου για αυτή τη συλλογή</translation>
+    </message>
+    <message>
         <location line="+15"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
-        <source>Select the directory for this collection</source>
-        <translation>Επιλογή καταλόγου για αυτή τη συλλογή</translation>
+        <source>Select the folder for this collection</source>
+        <translation>Επιλογή φακέλου για αυτή τη συλλογή</translation>
     </message>
     <message>
         <location line="+75"/>
@@ -4628,8 +4669,12 @@ to the trash?</source>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Επιλέξτε μια ολόκληρη μονάδα δίσκου ή φάκελο, &lt;br/&gt;2- επιλέξτε επιλογές και &lt;br/&gt;3- κάντε κλικ στην επιλογή &apos;Δημιουργία&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Επιλέξτε μια ολόκληρη μονάδα δίσκου ή κατάλογο, &lt;br/&gt;2- επιλέξτε επιλογές και &lt;br/&gt;3- κάντε κλικ στην επιλογή &apos;Δημιουργία&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Επιλέξτε μια ολόκληρη μονάδα δίσκου ή κατάλογο, &lt;br/&gt;2- επιλέξτε επιλογές και &lt;br/&gt;3- κάντε κλικ στην επιλογή &apos;Δημιουργία&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+264"/>
@@ -4664,7 +4709,7 @@ to the trash?</source>
     </message>
     <message>
         <location line="+3612"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+3"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1206"/>
         <location line="+7"/>
         <source>File Size</source>
         <translation>Μέγεθος αρχείου</translation>
@@ -4720,23 +4765,21 @@ to the trash?</source>
         <translation>Αποτυχία διαγραφής</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Αυτός ο κατάλογος δεν έχει άμεσους υποκαταλόγους για διαχωρισμό.</translation>
+        <translation type="vanished">Αυτός ο κατάλογος δεν έχει άμεσους υποκαταλόγους για διαχωρισμό.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Διαχωρισμός καταλόγου &quot;%1&quot;;
+        <translation type="vanished">Διαχωρισμός καταλόγου &quot;%1&quot;;
 
 Αυτό θα δημιουργήσει %2 νέους καταλόγους (έναν ανά υποκατάλογο συν έναν για τα αρχεία ρίζας) και θα αφαιρέσει το πρωτότυπο.
 Αυτή η λειτουργία δεν μπορεί να αναιρεθεί.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Ο διαχωρισμός απέτυχε: δεν δημιουργήθηκαν κατάλογοι.</translation>
@@ -4973,7 +5016,23 @@ Split was not performed.</source>
         <translation>Πλήρης επανευρετηρίαση</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Αυτός ο κατάλογος δεν έχει άμεσους υποφακέλους για διαχωρισμό.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Διαχωρισμός καταλόγου &quot;%1&quot;;
+
+Αυτό θα δημιουργήσει %2 νέους καταλόγους (έναν ανά υποφάκελο συν έναν για τα αρχεία ρίζας) και θα αφαιρέσει το πρωτότυπο.
+Αυτή η λειτουργία δεν μπορεί να αναιρεθεί.</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>Ενημέρωση του περιεχομένου του καταλόγου με τα νέα κριτήρια;
@@ -5514,9 +5573,13 @@ Split was not performed.</source>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Διαχωρισμός καταλόγου ανά υποκατάλογο</translation>
+        <translation type="vanished">Διαχωρισμός καταλόγου ανά υποκατάλογο</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Διαχωρισμός καταλόγου ανά υποφάκελο</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5585,13 +5648,17 @@ Split was not performed.</source>
         <translation>Σφάλμα αναζήτησης</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="+952"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-2"/>
         <source>Folder</source>
         <translation>Φάκελος</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-1"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Όνομα καταλόγου</translation>
     </message>
@@ -6045,13 +6112,21 @@ Split was not performed.</source>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
-        <translation>Επιλεγμένος κατάλογος αναζήτησης</translation>
+        <source>Search Folder selected</source>
+        <translation>Επιλεγμένος φάκελος αναζήτησης</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>Selected Folder</source>
+        <translation>Επιλεγμένος φάκελος</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Επιλεγμένος κατάλογος αναζήτησης</translation>
+    </message>
+    <message>
         <source>Selected Directory</source>
-        <translation>Επιλεγμένος κατάλογος</translation>
+        <translation type="vanished">Επιλεγμένος κατάλογος</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6059,12 +6134,11 @@ Split was not performed.</source>
         <translation>Λίστα επιλεγμένων ID συσκευής</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-374"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>Ο κατάλογος δεν υπάρχει. Δημιουργία του;</translation>
+        <translation type="vanished">Ο κατάλογος δεν υπάρχει. Δημιουργία του;</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-131"/>
         <source>The database file does not exist. Create it?</source>
         <translation>Το αρχείο βάσης δεδομένων δεν υπάρχει. Δημιουργία του;</translation>
     </message>
@@ -6619,7 +6693,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Συνέχεια</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Αντιγραφή φακέλων</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Ακύρωση</translation>
@@ -6650,12 +6729,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Δημιουργία διπλότυπου</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Αντιγραφή καταλόγων</translation>
+        <translation type="vanished">Αντιγραφή καταλόγων</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Αντιγραφή</translation>
     </message>
@@ -6777,7 +6855,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>π.χ. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Φάκελοι</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Αυστηρή αντιγραφή</translation>
     </message>
@@ -6812,12 +6895,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Άμεση σάρωση δίσκου προέλευσης (απαιτεί συνδεδεμένη προέλευση)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Κατάλογοι</translation>
+        <translation type="vanished">Κατάλογοι</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Συμπερίληψη κενών</translation>
     </message>
@@ -7067,8 +7149,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>Συμπερίληψη υποφακέλων</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>Συμπερίληψη υποκαταλόγων</translation>
+        <translation type="vanished">Συμπερίληψη υποκαταλόγων</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7112,6 +7198,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Διαδρομή ή όνομα προς εξαίρεση</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Καθολικός φάκελος εξαίρεσης</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Διαδρομή ή κείμενο προς εξαίρεση</translation>
     </message>
@@ -7124,7 +7215,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Διαδρομή προς εξαίρεση</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Προσθήκη</translation>
@@ -7151,12 +7242,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Ανάπτυξη</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Καθολικός κατάλογος εξαίρεσης</translation>
+        <translation type="vanished">Καθολικός κατάλογος εξαίρεσης</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Διαδρομή προς καθολική εξαίρεση</translation>
     </message>
@@ -7279,12 +7369,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Κανένα</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Συμπερίληψη υποκαταλόγων</translation>
+        <translation type="vanished">Συμπερίληψη υποκαταλόγων</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Συμπερίληψη κρυφών αρχείων</translation>
     </message>
@@ -7341,7 +7430,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Διαδρομή προς εξαίρεση</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Συμπερίληψη υποφακέλων</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Προσθήκη</translation>
     </message>
@@ -7440,12 +7534,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Διαχωρισμός καταλόγου</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>Διαχωρισμός του &lt;b&gt;%1&lt;/b&gt; σε υποκαταλόγους ανά υποκατάλογο;&lt;br/&gt;&lt;br/&gt;Αυτό θα δημιουργήσει έναν υποκατάλογο για κάθε άμεσο υποκατάλογο και θα αφαιρέσει τον αρχικό κατάλογο. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.</translation>
+        <translation type="vanished">Διαχωρισμός του &lt;b&gt;%1&lt;/b&gt; σε υποκαταλόγους ανά υποκατάλογο;&lt;br/&gt;&lt;br/&gt;Αυτό θα δημιουργήσει έναν υποκατάλογο για κάθε άμεσο υποκατάλογο και θα αφαιρέσει τον αρχικό κατάλογο. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Διαχωρισμός</translation>
     </message>
@@ -7609,7 +7702,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Η επαλήθευση MIME ολοκληρώθηκε.&lt;br/&gt;Βρέθηκαν %1 ασυμφωνία(ες) μεταξύ επεκτάσεων αρχείων και πραγματικού περιεχομένου.&lt;br/&gt;&lt;br/&gt;Η αναφορά αποθηκεύτηκε στο:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>Διαχωρισμός του &lt;b&gt;%1&lt;/b&gt; σε υποκαταλόγους ανά υποφάκελο;&lt;br/&gt;&lt;br/&gt;Αυτό θα δημιουργήσει έναν υποκατάλογο για κάθε άμεσο υποφάκελο και θα αφαιρέσει τον αρχικό κατάλογο. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>Επαλήθευση MIME ολοκληρώθηκε</translation>
     </message>
@@ -7704,9 +7802,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Επαλήθευση τύπων MIME</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Διαχωρισμός καταλόγου ανά υποκατάλογο</translation>
+        <translation type="vanished">Διαχωρισμός καταλόγου ανά υποκατάλογο</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Διαχωρισμός καταλόγου ανά υποφάκελο</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7808,8 +7910,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Εμφάνιση φακέλων</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">και όλοι οι υποφάκελοι</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>και όλοι οι υποφάκελοι</translation>
     </message>
     <message>
@@ -8035,9 +8141,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Προσθήκη ετικέτας σε αυτόν τον φάκελο</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>Κατάλογοι</translation>
+        <translation type="vanished">Κατάλογοι</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>Φάκελοι</translation>
     </message>
     <message>
         <location line="+32"/>

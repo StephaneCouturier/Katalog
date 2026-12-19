@@ -41,7 +41,7 @@
         newTagFolderPath = ui->Tags_lineEdit_FolderPath->text();
 
         //Open a dialog for the user to select the directory to be cataloged. Only show directories.
-        QString dir = QFileDialog::getExistingDirectory(this, tr("Select the directory to be cataloged in this new catalog"),
+        QString dir = QFileDialog::getExistingDirectory(this, tr("Select the folder to be cataloged in this new catalog"),
                                                         newTagFolderPath,
                                                         QFileDialog::ShowDirsOnly
                                                         | QFileDialog::DontResolveSymlinks);

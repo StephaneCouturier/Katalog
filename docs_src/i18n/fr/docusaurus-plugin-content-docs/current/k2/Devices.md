@@ -23,7 +23,7 @@ Cela permet de rechercher uniquement dans ces éléments et fournit le total du 
 
 ### Définitions
 
-* Un périphérique **[Catalogue](DevicesCatalogs)** est un index de fichiers issus d'un répertoire particulier.
+* Un périphérique **[Catalogue](DevicesCatalogs)** est un index de fichiers issus d'un dossier particulier.
 
 * Un périphérique **[Stockage](DevicesStorage)** est un lecteur physique sur lequel les fichiers sont stockés. En général, il est monté ou connecté à l'ordinateur et dispose d'un espace de stockage physique.
 

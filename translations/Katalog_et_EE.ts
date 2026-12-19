@@ -251,12 +251,11 @@
 (Valikupaneel vasakul ja rippmenüü)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>Lähtekaust ei eksisteeri.</translation>
+        <translation type="vanished">Lähtekaust ei eksisteeri.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Vali teine nimi.</translation>
         <translation>Failitüüp: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Kaasa alamkataloogid: %1 → %2</translation>
+        <translation type="vanished">Kaasa alamkataloogid: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Kaasa peidetud: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Vali teine nimi.</translation>
         <translation>Tühistatud</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>Lähtekaust ei eksisteeri.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Kaasa alamkaustad: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Sirvi</translation>
@@ -1285,12 +1293,11 @@ Vali teine nimi.</translation>
         <translation>&lt;br/&gt;&lt;b&gt;Valmis looma failikataloogi:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Vali terve ketas või kaust, &lt;br/&gt;2- vali suvandid, ja &lt;br/&gt;3- klõpsa &apos;Loo&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Vali terve ketas või kaust, &lt;br/&gt;2- vali suvandid, ja &lt;br/&gt;3- klõpsa &apos;Loo&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>Kas uuendada kataloogi sisu uute kriteeriumitega?</translation>
     </message>
@@ -1533,7 +1540,12 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <translation>Tere tulemast Katalog 3 kasutama. Uudiseid, küsimusi ja tagasisidet jagatakse projekti aruteludes:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Vali terve ketas või kaust, &lt;br/&gt;2- vali suvandid, ja &lt;br/&gt;3- klõpsa &apos;Loo&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Nimi</translation>
     </message>
@@ -2345,7 +2357,12 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <translation>Väärtus</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+119"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+32"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>Kaust ei eksisteeri. Kas luua see?</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>Kehtetu kogu kaust</translation>
     </message>
@@ -2428,13 +2445,12 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klõps: Peata kohe (kõva stopp)&lt;/p&gt;&lt;p&gt;Ctrl+Klõps: Peata pärast praegust kataloogi (pehme stopp)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>Lähtekaust ei eksisteeri.</translation>
+        <translation type="vanished">Lähtekaust ei eksisteeri.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Lähtekaust ei sisalda ühtegi faili.&lt;br/&gt;See võib tähendada, et allikas on tühi või seade ei ole sellesse kausta ühendatud.&lt;br/&gt;Kas soovite seda siiski salvestada (kataloog oleks tühi)?</translation>
     </message>
@@ -2822,7 +2838,18 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <translation>Välista kaustad või failid</translation>
     </message>
     <message>
-        <location line="+1037"/>
+        <location line="-968"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Kaustad</translation>
+    </message>
+    <message>
+        <location line="-2631"/>
+        <source>and all subfolders</source>
+        <translation>ja kõik alamkaustad</translation>
+    </message>
+    <message>
+        <location line="+1721"/>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="+447"/>
         <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+81"/>
         <location line="+19"/>
@@ -3520,13 +3547,11 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <translation>Sirvi kataloogi</translation>
     </message>
     <message>
-        <location line="+56"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Kataloogid</translation>
+        <translation type="vanished">Kataloogid</translation>
     </message>
     <message>
-        <location line="-2825"/>
+        <location line="+146"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3668,7 +3693,13 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <translation>Asukoht</translation>
     </message>
     <message>
-        <location line="-1133"/>
+        <location line="-1714"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>Replitseeri kaustad</translation>
+    </message>
+    <message>
+        <location line="+581"/>
         <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+15"/>
         <location line="+103"/>
         <location line="+71"/>
@@ -3818,7 +3849,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <location filename="../qt_widgets/devicemappingview.cpp" line="-8"/>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-955"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+257"/>
         <location line="+176"/>
         <location line="+154"/>
         <location line="+19"/>
@@ -3861,14 +3892,12 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <translation>Uuenda katalooge</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-715"/>
         <source>Replicate directories</source>
-        <translation>Replitseeri kataloogid</translation>
+        <translation type="vanished">Replitseeri kataloogid</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-721"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4042,12 +4071,11 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <translation>Järjesta kaustad esimesena</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>and all sub-folders</source>
-        <translation>ja kõik alamkaustad</translation>
+        <translation type="vanished">ja kõik alamkaustad</translation>
     </message>
     <message>
-        <location line="+3690"/>
+        <location line="+3703"/>
         <source>Documentation</source>
         <translation>Dokumentatsioon</translation>
     </message>
@@ -4166,16 +4194,12 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <translation>Fail</translation>
     </message>
     <message>
-        <location line="-4085"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-4"/>
-        <location filename="../core/search.cpp" line="-4"/>
         <source>Directory</source>
-        <translation>Kaust</translation>
+        <translation type="vanished">Kaust</translation>
     </message>
     <message>
-        <location line="+590"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-673"/>
+        <location line="-2531"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-677"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+480"/>
         <source>Open file</source>
         <translation>Ava fail</translation>
@@ -4459,18 +4483,12 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <translation>Seaded</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Vali kaust, mida selles uues kataloogis kataloogida</translation>
+        <translation type="vanished">Vali kaust, mida selles uues kataloogis kataloogida</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-84"/>
         <source>Select the directory for this collection</source>
-        <translation>Vali kaust selle kogu jaoks</translation>
+        <translation type="vanished">Vali kaust selle kogu jaoks</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-62"/>
@@ -4589,7 +4607,7 @@ prügikasti?</translation>
     </message>
     <message>
         <location line="+704"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="-1"/>
         <source>orderValue</source>
         <translation>järjestusVäärtus</translation>
     </message>
@@ -4598,11 +4616,23 @@ prügikasti?</translation>
         <translation type="vanished">Eemalda see kaust</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+18"/>
+        <source>Select the directory to exclude</source>
+        <translation type="vanished">Vali välja jäetav kataloog</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Vali kaust, mida selles uues kataloogis kataloogida</translation>
+    </message>
+    <message>
+        <location line="+18"/>
         <location line="+145"/>
         <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
-        <source>Select the directory to exclude</source>
-        <translation>Vali välja jäetav kataloog</translation>
+        <source>Select the folder to exclude</source>
+        <translation>Vali välja jäetav kaust</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4627,7 +4657,12 @@ prügikasti?</translation>
         <translation>Vali sellele uuele kataloogile salvestusruum.&lt;br/&gt;(Valikupaneel vasakul ja rippmenüü)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>Lähtekaust ei eksisteeri.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>Selle nimega kataloog on juba olemas:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4653,23 +4688,21 @@ prügikasti?</translation>
         <translation>Kustutamine ebaõnnestus</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Sellel kataloogil pole jagamiseks otseseid alamkatalooge.</translation>
+        <translation type="vanished">Sellel kataloogil pole jagamiseks otseseid alamkatalooge.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Jagada kataloog &quot;%1&quot;?
+        <translation type="vanished">Jagada kataloog &quot;%1&quot;?
 
 See loob %2 uut kataloogi (üks iga alamkataloogi kohta pluss üks juurefailide jaoks) ja eemaldab originaali.
 Seda toimingut ei saa tagasi võtta.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Jagamine ebaõnnestus: ühtegi kataloogi ei loodud.</translation>
@@ -4916,7 +4949,23 @@ Jagamist ei tehtud.</translation>
         <translation>Täielik ümbervärskendamine</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Sellel kataloogil pole jagamiseks otseseid alamkaustu.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Jagada kataloog &quot;%1&quot;?
+
+See loob %2 uut kataloogi (üks iga alamkausta kohta pluss üks juurefailide jaoks) ja eemaldab originaali.
+Seda toimingut ei saa tagasi võtta.</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>Uuenda kataloogi sisu uute kriteeriumitega?
@@ -5388,13 +5437,21 @@ Jagamist ei tehtud.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
+        <source>Search Folder selected</source>
         <translation>Otsingu kaust valitud</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Selected Directory</source>
+        <source>Selected Folder</source>
         <translation>Valitud kaust</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Otsingu kaust valitud</translation>
+    </message>
+    <message>
+        <source>Selected Directory</source>
+        <translation type="vanished">Valitud kaust</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5402,7 +5459,7 @@ Jagamist ei tehtud.</translation>
         <translation>Valitud seadme ID nimekiri</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Tere tulemast Katalogi!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Tundub, et see on esimene käivitus.&lt;br/&gt;&lt;br/&gt;Järgmised seaded on rakendatud:&lt;br/&gt; - Keel: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Teema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Saad neid muuta vahekaardil %3.</translation>
     </message>
@@ -5421,7 +5478,13 @@ Jagamist ei tehtud.</translation>
         <translation>Loo uus...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-84"/>
+        <source>Select the folder for this collection</source>
+        <translation>Vali kaust selle kogu jaoks</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>Vali või loo andmebaasifail selle kogu jaoks</translation>
@@ -5446,8 +5509,12 @@ Jagamist ei tehtud.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation>1- Vali terve ketas või kaust, &lt;br/&gt;2- vali suvandid, ja &lt;br/&gt;3- klõpsa &apos;Loo&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation type="vanished">1- Vali terve ketas või kaust, &lt;br/&gt;2- vali suvandid, ja &lt;br/&gt;3- klõpsa &apos;Loo&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+264"/>
@@ -5469,12 +5536,11 @@ Jagamist ei tehtud.</translation>
         <translation>Mõned muudatused salvestusseadmete nimekirjas ei ole salvestatud.&lt;br/&gt;Salvesta ja välju, hülga ja välju või tühista väljumine?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-374"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>Kaust ei eksisteeri. Kas luua see?</translation>
+        <translation type="vanished">Kaust ei eksisteeri. Kas luua see?</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-131"/>
         <source>The database file does not exist. Create it?</source>
         <translation>Andmebaasi fail ei eksisteeri. Kas luua see?</translation>
     </message>
@@ -5921,9 +5987,13 @@ Jagamist ei tehtud.</translation>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Jaga kataloog alamkataloogi järgi</translation>
+        <translation type="vanished">Jaga kataloog alamkataloogi järgi</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Jaga kataloog alamkausta järgi</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5992,13 +6062,17 @@ Jagamist ei tehtud.</translation>
         <translation>Otsingu viga</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-1306"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-3"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-2"/>
         <source>Folder</source>
         <translation>Kaust</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-1"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Kataloogi nimi</translation>
     </message>
@@ -6618,7 +6692,12 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Jätka</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Replitseeri kaustad</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Tühista</translation>
@@ -6649,12 +6728,11 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Dubleeri</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Replitseeri kataloogid</translation>
+        <translation type="vanished">Replitseeri kataloogid</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Replitseeri</translation>
     </message>
@@ -6776,7 +6854,12 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>nt Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Kaustad</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Range kopeerimine</translation>
     </message>
@@ -6811,12 +6894,11 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Skanni lähteketast otse (vajab ühendatud lähet)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Kataloogid</translation>
+        <translation type="vanished">Kataloogid</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Kaasa tühjad</translation>
     </message>
@@ -7066,8 +7148,12 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>Kaasa alamkaustad</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>Kaasa alamkataloogid</translation>
+        <translation type="vanished">Kaasa alamkataloogid</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7111,6 +7197,11 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Väljajäetav asukoht või nimi</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Globaalselt välja jäetav kaust</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Väljajäetav tee või tekst</translation>
     </message>
@@ -7123,7 +7214,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation type="vanished">Väljajäetav tee</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Lisa</translation>
@@ -7150,12 +7241,11 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Laienda</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Globaalne väljajätmise kataloog</translation>
+        <translation type="vanished">Globaalne väljajätmise kataloog</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Globaalselt väljajäetav asukoht</translation>
     </message>
@@ -7278,12 +7368,11 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Puudub</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Kaasa alamkataloogid</translation>
+        <translation type="vanished">Kaasa alamkataloogid</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Kaasa peidetud failid</translation>
     </message>
@@ -7340,7 +7429,12 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation type="vanished">Väljajäetav tee</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Kaasa alamkaustad</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Lisa</translation>
     </message>
@@ -7439,12 +7533,11 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Tükelda kataloog</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>Kas tükeldada &lt;b&gt;%1&lt;/b&gt; alamkataloogideks alamkausta järgi?&lt;br/&gt;&lt;br/&gt;See loob ühe alamkataloogi iga vahetu alamkausta kohta ja eemaldab algse kataloogi. Seda toimingut ei saa tagasi võtta.</translation>
+        <translation type="vanished">Kas tükeldada &lt;b&gt;%1&lt;/b&gt; alamkataloogideks alamkausta järgi?&lt;br/&gt;&lt;br/&gt;See loob ühe alamkataloogi iga vahetu alamkausta kohta ja eemaldab algse kataloogi. Seda toimingut ei saa tagasi võtta.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Tükelda</translation>
     </message>
@@ -7608,7 +7701,12 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>MIME kontrollimine lõpetatud.&lt;br/&gt;Leiti %1 vastuolu failide laiendite ja tegeliku sisu vahel.&lt;br/&gt;&lt;br/&gt;Aruanne salvestatud asukohta:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>Kas tükeldada &lt;b&gt;%1&lt;/b&gt; alamkataloogideks alamkausta järgi?&lt;br/&gt;&lt;br/&gt;See loob ühe alamkataloogi iga vahetu alamkausta kohta ja eemaldab algse kataloogi. Seda toimingut ei saa tagasi võtta.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>MIME kontroll lõpetatud</translation>
     </message>
@@ -7703,9 +7801,13 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Kontrolli MIME tüüpe</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Jaga kataloog alamkataloogi järgi</translation>
+        <translation type="vanished">Jaga kataloog alamkataloogi järgi</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Jaga kataloog alamkausta järgi</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7807,8 +7909,12 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Kuva kaustad</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">ja kõik alamkaustad</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>ja kõik alamkaustad</translation>
     </message>
     <message>
@@ -8034,9 +8140,13 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Lisa sellele kaustale silt</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>Kataloogid</translation>
+        <translation type="vanished">Kataloogid</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>Kaustad</translation>
     </message>
     <message>
         <location line="+32"/>

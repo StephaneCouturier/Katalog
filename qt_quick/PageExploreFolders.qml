@@ -348,7 +348,7 @@ Item {
             spacing: Kirigami.Units.smallSpacing
 
             Controls.Label {
-                text: qsTr("Directories")
+                text: qsTr("Folders")
             }
             Controls.Label {
                 text: root.folderCount.toLocaleString(Qt.locale(), "f", 0)

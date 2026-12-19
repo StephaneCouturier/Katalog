@@ -22,7 +22,7 @@ Le balisage d'un dossier se fait en 3 étapes principales :
 
 ![Écran Étiquettes montrant l'interface d'attribution des étiquettes](/img/k2/screen_tags_01.png)
 
-## Attribuer des étiquettes aux répertoires
+## Attribuer des étiquettes aux dossiers
 Remarque : Les étiquettes sont attribuées à un emplacement de dossier absolu, elles sont donc indépendantes de la hiérarchie des périphériques et des catalogues.
 
 ### Sélectionnez l'emplacement source

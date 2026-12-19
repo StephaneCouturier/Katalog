@@ -26,12 +26,12 @@ A portable version for Windows is also available in the [Katalog files](https://
 ## First use / tips
 ### First start, pick a collection folder
 - For the first start, the application will ask to select the **[Collection folder](/Katalog/docs/k2/Settings#collection)** , which is where all data of a collection are stored.
-- Therefore a folder in your user directory is usually the best place.
+- Therefore a folder in your home folder is usually the best place.
 - Note: after the first start, it is possible switch to a different data management mode.
 - The dialog can also be dismissed: the application starts without a collection, and one can be chosen later from the **[Settings](/Katalog/docs/k2/Settings)** screen.
 ### Create a catalog
 - The application then start on the **[Create](/Katalog/docs/k2/Create)** screen.
-- Just select a folder to be scanned to catalog the files (here, the directory */home* is selected),
+- Just select a folder to be scanned to catalog the files (here, the folder */home* is selected),
 - and click the button **Create Catalog**.
 ![Create screen with folder selected](/img/k2/screen_create_01.png)
 - A message confirms the creation and provides the number of files and total file size of the selected folder for this catalog.

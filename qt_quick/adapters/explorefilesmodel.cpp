@@ -129,7 +129,7 @@ QVariant ExploreFilesModel::headerData(int section, Qt::Orientation orientation,
     case 0:  return QCoreApplication::translate("MainWindow", "Name");
     case 1:  return QCoreApplication::translate("MainWindow", "Size");
     case 2:  return QCoreApplication::translate("MainWindow", "Date");
-    case 3:  return QCoreApplication::translate("MainWindow", "Directory");
+    case 3:  return QCoreApplication::translate("MainWindow", "Folder");
     case 8:  return QCoreApplication::translate("MainWindow", "File Type");
     case 9:  return QCoreApplication::translate("MainWindow", "MIME Type");
     case 10: return QCoreApplication::translate("MainWindow", "Width");

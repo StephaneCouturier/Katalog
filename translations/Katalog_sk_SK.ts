@@ -251,12 +251,11 @@
 (Panel výberu vľavo a rozbaľovací zoznam)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>Zdrojový adresár neexistuje.</translation>
+        <translation type="vanished">Zdrojový adresár neexistuje.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Zvoľte iný názov.</translation>
         <translation>Typ súboru: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Zahrnúť podadresáre: %1 → %2</translation>
+        <translation type="vanished">Zahrnúť podadresáre: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Zahrnúť skryté: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Zvoľte iný názov.</translation>
         <translation>Zrušené</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>Zdrojový priečinok neexistuje.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Zahrnúť podpriečinky: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Prehliadať</translation>
@@ -1285,12 +1293,11 @@ Zvoľte iný názov.</translation>
         <translation>&lt;br/&gt;&lt;b&gt;Pripravený na vytvorenie katalógu súborov:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Vyberte celú jednotku alebo adresár, &lt;br/&gt;2- vyberte možnosti a &lt;br/&gt;3- kliknite na „Vytvoriť&quot;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Vyberte celú jednotku alebo adresár, &lt;br/&gt;2- vyberte možnosti a &lt;br/&gt;3- kliknite na „Vytvoriť&quot;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>Aktualizovať obsah katalógu podľa nových kritérií?</translation>
     </message>
@@ -1533,7 +1540,12 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
         <translation>Vitajte v Katalog 3. Novinky, otázky a spätná väzba sa zdieľajú v diskusiách projektu:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Vyberte celú jednotku alebo priečinok, &lt;br/&gt;2- vyberte možnosti a &lt;br/&gt;3- kliknite na „Vytvoriť&quot;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Názov</translation>
     </message>
@@ -2380,7 +2392,12 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
         <translation>Hodnota</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>Priečinok neexistuje. Vytvoriť ho?</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>Neplatný Priečinok Kolekcie</translation>
     </message>
@@ -2463,13 +2480,12 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klik: Zastaviť okamžite (tvrdé zastavenie)&lt;/p&gt;&lt;p&gt;Ctrl+Klik: Zastaviť po aktuálnom katalógu (jemné zastavenie)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>Zdrojový adresár neexistuje.</translation>
+        <translation type="vanished">Zdrojový adresár neexistuje.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Zdrojový priečinok neobsahuje žiadny súbor.&lt;br/&gt;To môže znamenať, že zdroj je prázdny alebo zariadenie nie je pripojené do tohto priečinka.&lt;br/&gt;Chcete ho uložiť aj tak (katalóg by bol prázdny)?</translation>
     </message>
@@ -2989,13 +3005,11 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
         <translation>Cesta</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Adresáre</translation>
+        <translation type="vanished">Adresáre</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>Zobraziť/skryť filtre</translation>
@@ -3159,7 +3173,13 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
         <translation>Vytvoriť a vložiť nové virtuálne zariadenie pod vybrané zariadenie v hierarchii a otvoriť panel úprav.</translation>
     </message>
     <message>
-        <location line="+210"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Priečinky</translation>
+    </message>
+    <message>
+        <location line="-2825"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3174,7 +3194,12 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
         <translation>Kliknite pre otvorenie súboru</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>a všetky podpriečinky</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3199,7 +3224,13 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
         <translation>Vybrať možnosti obsahu</translation>
     </message>
     <message>
-        <location line="+2140"/>
+        <location line="+1863"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>Replikovať priečinky</translation>
+    </message>
+    <message>
+        <location line="+277"/>
         <source>Include empty</source>
         <translation>Zahrnúť prázdne</translation>
     </message>
@@ -3502,7 +3533,7 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
     </message>
     <message>
         <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
         <translation>Názov zariadenia</translation>
     </message>
@@ -3632,14 +3663,12 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
         <translation>Aktualizovať katalógy</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>Replikovať adresáre</translation>
+        <translation type="vanished">Replikovať adresáre</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4016,21 +4045,15 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
         <translation>Dátum</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Vybrať adresár na katalogizáciu v tomto novom katalógu</translation>
+        <translation type="vanished">Vybrať adresár na katalogizáciu v tomto novom katalógu</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>Vybrať adresár pre túto kolekciu</translation>
+        <translation type="vanished">Vybrať adresár pre túto kolekciu</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
+        <location line="-6274"/>
         <location line="+2406"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
         <location line="+240"/>
@@ -4113,23 +4136,21 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
         <translation>Mazanie zlyhalo</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Tento katalóg nemá žiadne priame podadresáre na rozdelenie.</translation>
+        <translation type="vanished">Tento katalóg nemá žiadne priame podadresáre na rozdelenie.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Rozdeliť katalóg &quot;%1&quot;?
+        <translation type="vanished">Rozdeliť katalóg &quot;%1&quot;?
 
 Tým sa vytvorí %2 nových katalógov (jeden pre každý podadresár a jeden pre súbory v koreňovom adresári) a odstráni sa originál.
 Túto operáciu nie je možné vrátiť späť.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Rozdelenie zlyhalo: neboli vytvorené žiadne katalógy.</translation>
@@ -4359,7 +4380,23 @@ Rozdelenie nebolo vykonané.</translation>
         <translation>Úplná reindexácia</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Tento katalóg nemá žiadne priame podpriečinky na rozdelenie.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Rozdeliť katalóg &quot;%1&quot;?
+
+Tým sa vytvorí %2 nových katalógov (jeden pre každý podpriečinok a jeden pre súbory v koreňovom priečinku) a odstráni sa originál.
+Túto operáciu nie je možné vrátiť späť.</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>Aktualizovať obsah katalógu s novými kritériami?
@@ -4475,7 +4512,7 @@ Rozdelenie nebolo vykonané.</translation>
         <translation>&lt;table&gt;&lt;br/&gt;Vybrané aktívne katalógy z &lt;b&gt;%1&lt;/b&gt; sú aktualizované.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+57"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
         <translation>Chcete súhrn aktualizácií pre každý katalóg?</translation>
     </message>
@@ -4889,13 +4926,21 @@ Rozdelenie nebolo vykonané.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
-        <translation>Vybraný adresár na vyhľadávanie</translation>
+        <source>Search Folder selected</source>
+        <translation>Vybraný priečinok na vyhľadávanie</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>Selected Folder</source>
+        <translation>Vybraný priečinok</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Vybraný adresár na vyhľadávanie</translation>
+    </message>
+    <message>
         <source>Selected Directory</source>
-        <translation>Vybraný adresár</translation>
+        <translation type="vanished">Vybraný adresár</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4917,11 +4962,23 @@ Rozdelenie nebolo vykonané.</translation>
         <translation type="vanished">Odstrániť tento adresár</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-515"/>
         <source>Select the directory to exclude</source>
-        <translation>Vyberte adresár na vylúčenie</translation>
+        <translation type="vanished">Vyberte adresár na vylúčenie</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Vybrať priečinok na katalogizáciu v tomto novom katalógu</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+145"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
+        <source>Select the folder to exclude</source>
+        <translation>Vyberte priečinok na vylúčenie</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4946,7 +5003,12 @@ Rozdelenie nebolo vykonané.</translation>
         <translation>Vyberte úložisko pre tento nový katalóg.&lt;br/&gt;(Panel výberu vľavo a rozbaľovací zoznam)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>Zdrojový priečinok neexistuje.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>Už existuje katalóg s týmto názvom:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4971,7 +5033,7 @@ Rozdelenie nebolo vykonané.</translation>
         <translation>Uložiť</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Vitajte v Katalogu!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Zdá sa, že toto je prvé spustenie.&lt;br/&gt;&lt;br/&gt;Nasledovné nastavenia boli použité:&lt;br/&gt; - Jazyk: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Motív: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Môžete ich zmeniť na karte %3.</translation>
     </message>
@@ -5004,7 +5066,7 @@ Rozdelenie nebolo vykonané.</translation>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
         <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-157"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
         <location line="+107"/>
         <location line="+9"/>
         <location line="+127"/>
@@ -5032,15 +5094,11 @@ Rozdelenie nebolo vykonané.</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Aktualizovať súbory vybraného katalógu, ak je zariadenie dostupné&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1133"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../core/search.cpp" line="-2"/>
         <source>Directory</source>
-        <translation>Adresár</translation>
+        <translation type="vanished">Adresár</translation>
     </message>
     <message>
-        <location line="-7499"/>
+        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
         <translation>Vyčistiť hľadaný text od znakov ako _ - . ,</translation>
     </message>
@@ -5103,7 +5161,13 @@ Rozdelenie nebolo vykonané.</translation>
         <translation>Vytvoriť nový...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
+        <source>Select the folder for this collection</source>
+        <translation>Vybrať priečinok pre túto kolekciu</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>Vybrať alebo vytvoriť súbor databázy pre túto kolekciu</translation>
@@ -5117,7 +5181,7 @@ Rozdelenie nebolo vykonané.</translation>
     <message>
         <location line="+36"/>
         <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+126"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
         <translation>Nepodarilo sa otvoriť súbor databázy: %1</translation>
     </message>
@@ -5128,8 +5192,12 @@ Rozdelenie nebolo vykonané.</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Vyberte celú jednotku alebo priečinok, &lt;br/&gt;2- vyberte možnosti a &lt;br/&gt;3- kliknite na „Vytvoriť&quot;&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Vyberte celú jednotku alebo adresár, &lt;br/&gt;2- vyberte možnosti a &lt;br/&gt;3- kliknite na „Vytvoriť&quot;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Vyberte celú jednotku alebo adresár, &lt;br/&gt;2- vyberte možnosti a &lt;br/&gt;3- kliknite na „Vytvoriť&quot;&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
@@ -5189,7 +5257,7 @@ Rozdelenie nebolo vykonané.</translation>
         <translation>Prednačítať naposledy vybrané katalógy pri spustení na urýchlenie ďalšieho vyhľadávania</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
         <translation>Presunúť súbor do koša</translation>
     </message>
@@ -5358,12 +5426,11 @@ do koša?</translation>
         <translation>Zobraziť priečinky</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>a všetky podpriečinky</translation>
+        <translation type="vanished">a všetky podpriečinky</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>Zoradiť priečinky na prvom mieste</translation>
     </message>
@@ -5379,7 +5446,7 @@ do koša?</translation>
     </message>
     <message>
         <location line="+547"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>hodnotaPortadia</translation>
     </message>
@@ -5463,12 +5530,11 @@ do koša?</translation>
         <translation>Lokálny disk</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>Adresár neexistuje. Vytvoriť ho?</translation>
+        <translation type="vanished">Adresár neexistuje. Vytvoriť ho?</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>Súbor databázy neexistuje. Vytvoriť ho?</translation>
     </message>
@@ -5921,9 +5987,13 @@ do koša?</translation>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Rozdeliť katalóg podľa podadresára</translation>
+        <translation type="vanished">Rozdeliť katalóg podľa podadresára</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Rozdeliť katalóg podľa podpriečinka</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5992,13 +6062,17 @@ do koša?</translation>
         <translation>Chyba vyhľadávania</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Priečinok</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-2"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Názov katalógu</translation>
     </message>
@@ -6618,7 +6692,12 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Pokračovať</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Replikovať priečinky</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Zrušiť</translation>
@@ -6649,12 +6728,11 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Duplikovať</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Replikovať adresáre</translation>
+        <translation type="vanished">Replikovať adresáre</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Replikovať</translation>
     </message>
@@ -6776,7 +6854,12 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>napr. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Priečinky</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Presné kopírovanie</translation>
     </message>
@@ -6811,12 +6894,11 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Skenovať zdrojový disk priamo (vyžaduje pripojený zdroj)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Adresáre</translation>
+        <translation type="vanished">Adresáre</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Zahrnúť prázdne</translation>
     </message>
@@ -7066,8 +7148,12 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>Zahrnúť podpriečinky</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>Zahrnúť podadresáre</translation>
+        <translation type="vanished">Zahrnúť podadresáre</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7111,6 +7197,11 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Cesta alebo názov na vylúčenie</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Globálny priečinok vylúčenia</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Cesta alebo text na vylúčenie</translation>
     </message>
@@ -7123,7 +7214,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation type="vanished">Cesta na vylúčenie</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Pridať</translation>
@@ -7150,12 +7241,11 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Rozbaliť</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Globálny adresár vylúčenia</translation>
+        <translation type="vanished">Globálny adresár vylúčenia</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Cesta na globálne vylúčenie</translation>
     </message>
@@ -7278,12 +7368,11 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Žiadne</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Zahrnúť podadresáre</translation>
+        <translation type="vanished">Zahrnúť podadresáre</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Zahrnúť skryté súbory</translation>
     </message>
@@ -7340,7 +7429,12 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation type="vanished">Cesta na vylúčenie</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Zahrnúť podpriečinky</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Pridať</translation>
     </message>
@@ -7439,12 +7533,11 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Rozdeliť katalóg</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>Rozdeliť &lt;b&gt;%1&lt;/b&gt; na podkatalógy podľa podadresára?&lt;br/&gt;&lt;br/&gt;Tým sa vytvorí jeden podkatalóg pre každý priamy podadresár a pôvodný katalóg sa odstráni. Túto operáciu nie je možné vrátiť späť.</translation>
+        <translation type="vanished">Rozdeliť &lt;b&gt;%1&lt;/b&gt; na podkatalógy podľa podadresára?&lt;br/&gt;&lt;br/&gt;Tým sa vytvorí jeden podkatalóg pre každý priamy podadresár a pôvodný katalóg sa odstráni. Túto operáciu nie je možné vrátiť späť.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Rozdeliť</translation>
     </message>
@@ -7608,7 +7701,12 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>MIME overenie dokončené.&lt;br/&gt;Našlo sa %1 nezrovnalosť(-í) medzi príponami súborov a skutočným obsahom.&lt;br/&gt;&lt;br/&gt;Správa uložená do:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>Rozdeliť &lt;b&gt;%1&lt;/b&gt; na podkatalógy podľa podpriečinka?&lt;br/&gt;&lt;br/&gt;Tým sa vytvorí jeden podkatalóg pre každý priamy podpriečinok a pôvodný katalóg sa odstráni. Túto operáciu nie je možné vrátiť späť.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>Overenie MIME Dokončené</translation>
     </message>
@@ -7703,9 +7801,13 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Overiť typy MIME</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Rozdeliť katalóg podľa podadresára</translation>
+        <translation type="vanished">Rozdeliť katalóg podľa podadresára</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Rozdeliť katalóg podľa podpriečinka</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7807,8 +7909,12 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Zobraziť priečinky</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">a všetky podpriečinky</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>a všetky podpriečinky</translation>
     </message>
     <message>
@@ -8034,9 +8140,13 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Priradiť tomuto priečinku štítok</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>Adresáre</translation>
+        <translation type="vanished">Adresáre</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>Priečinky</translation>
     </message>
     <message>
         <location line="+32"/>

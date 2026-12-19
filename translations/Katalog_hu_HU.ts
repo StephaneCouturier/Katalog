@@ -251,12 +251,11 @@
 (Kiválasztó panel a bal oldalon és legördülő lista)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>A forráskönyvtár nem létezik.</translation>
+        <translation type="vanished">A forráskönyvtár nem létezik.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Válasszon másik nevet.</translation>
         <translation>Fájltípus: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Alkönyvtárak belefoglalása: %1 → %2</translation>
+        <translation type="vanished">Alkönyvtárak belefoglalása: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Rejtettek belefoglalása: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Válasszon másik nevet.</translation>
         <translation>Megszakítva</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>A forrásmappa nem létezik.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Almappák belefoglalása: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Tallózás</translation>
@@ -1285,12 +1293,11 @@ Válasszon másik nevet.</translation>
         <translation>&lt;br/&gt;&lt;b&gt;Készen áll fájlkatalógus létrehozására:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Válasszon teljes meghajtót vagy könyvtárat, &lt;br/&gt;2- válasszon opciókat, és &lt;br/&gt;3- kattintson a &apos;Létrehozás&apos;-ra&lt;br/&gt;</translation>
+        <translation type="vanished">1- Válasszon teljes meghajtót vagy könyvtárat, &lt;br/&gt;2- válasszon opciókat, és &lt;br/&gt;3- kattintson a &apos;Létrehozás&apos;-ra&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>Frissíti a katalógus tartalmát az új feltételekkel?</translation>
     </message>
@@ -1533,7 +1540,12 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <translation>Üdvözli a Katalog 3. A híreket, kérdéseket és visszajelzéseket a projekt beszélgetéseiben osztjuk meg:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Válasszon teljes meghajtót vagy mappát, &lt;br/&gt;2- válasszon opciókat, és &lt;br/&gt;3- kattintson a &apos;Létrehozás&apos;-ra&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Név</translation>
     </message>
@@ -2380,7 +2392,12 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <translation>Érték</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>A mappa nem létezik. Létrehozza?</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>Érvénytelen gyűjteménymappa</translation>
     </message>
@@ -2463,13 +2480,12 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kattintás: Azonnali leállítás (kemény leállítás)&lt;/p&gt;&lt;p&gt;Ctrl+Kattintás: Leállítás az aktuális katalógus után (lágy leállítás)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>A forráskönyvtár nem létezik.</translation>
+        <translation type="vanished">A forráskönyvtár nem létezik.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>A forrásmappa nem tartalmaz egyetlen fájlt sem.&lt;br/&gt;Ez azt jelentheti, hogy a forrás üres, vagy az eszköz nincs csatlakoztatva ehhez a mappához.&lt;br/&gt;Szeretné mégis menteni (a katalógus üres lenne)?</translation>
     </message>
@@ -2989,13 +3005,11 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <translation>Útvonal</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Könyvtárak</translation>
+        <translation type="vanished">Könyvtárak</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>Szűrők megjelenítése/elrejtése</translation>
@@ -3159,7 +3173,13 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <translation>Új virtuális eszköz létrehozása és beszúrása a kiválasztott eszköz alá a hierarchiában, és a szerkesztőpanel megnyitása.</translation>
     </message>
     <message>
-        <location line="+210"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Mappák</translation>
+    </message>
+    <message>
+        <location line="-2825"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3174,7 +3194,12 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <translation>Kattintás a fájl megnyitásához</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>és minden almappa</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3199,7 +3224,13 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <translation>Tartalom opciók kiválasztása</translation>
     </message>
     <message>
-        <location line="+2140"/>
+        <location line="+1863"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>Mappák replikálása</translation>
+    </message>
+    <message>
+        <location line="+277"/>
         <source>Include empty</source>
         <translation>Üresek befoglalása</translation>
     </message>
@@ -3502,7 +3533,7 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
     </message>
     <message>
         <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
         <translation>Eszköz neve</translation>
     </message>
@@ -3632,14 +3663,12 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <translation>Katalógusok frissítése</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>Könyvtárak replikálása</translation>
+        <translation type="vanished">Könyvtárak replikálása</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4016,21 +4045,15 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <translation>Dátum</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Válassza ki az új katalógusban katalogizálandó könyvtárat</translation>
+        <translation type="vanished">Válassza ki az új katalógusban katalogizálandó könyvtárat</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>Válassza ki a könyvtárat ehhez a gyűjteményhez</translation>
+        <translation type="vanished">Válassza ki a könyvtárat ehhez a gyűjteményhez</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
+        <location line="-6274"/>
         <location line="+2406"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
         <location line="+240"/>
@@ -4113,23 +4136,21 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <translation>Törlés sikertelen</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Ennek a katalógusnak nincsenek közvetlen alkönyvtárai a felosztáshoz.</translation>
+        <translation type="vanished">Ennek a katalógusnak nincsenek közvetlen alkönyvtárai a felosztáshoz.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Felosztja a &quot;%1&quot; katalógust?
+        <translation type="vanished">Felosztja a &quot;%1&quot; katalógust?
 
 Ez %2 új katalógust hoz létre (egyet minden alkönyvtárhoz, plusz egyet a gyökérfájlokhoz) és eltávolítja az eredetit.
 Ez a művelet nem vonható vissza.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>A felosztás sikertelen: nem jöttek létre katalógusok.</translation>
@@ -4359,7 +4380,23 @@ A felosztás nem történt meg.</translation>
         <translation>Teljes újraindexelés</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Ennek a katalógusnak nincsenek közvetlen almappái a felosztáshoz.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Felosztja a &quot;%1&quot; katalógust?
+
+Ez %2 új katalógust hoz létre (egyet minden almappához, plusz egyet a gyökérfájlokhoz) és eltávolítja az eredetit.
+Ez a művelet nem vonható vissza.</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>Frissítse a katalógus tartalmát az új kritériumokkal?
@@ -4475,7 +4512,7 @@ A felosztás nem történt meg.</translation>
         <translation>&lt;table&gt;&lt;br/&gt;A kiválasztott aktív katalógusok innen: &lt;b&gt;%1&lt;/b&gt; frissítve.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+57"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
         <translation>Szeretné minden katalógus frissítésének összefoglalóját?</translation>
     </message>
@@ -4889,13 +4926,21 @@ A felosztás nem történt meg.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
-        <translation>Keresési könyvtár kiválasztva</translation>
+        <source>Search Folder selected</source>
+        <translation>Keresési mappa kiválasztva</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>Selected Folder</source>
+        <translation>Kiválasztott mappa</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Keresési könyvtár kiválasztva</translation>
+    </message>
+    <message>
         <source>Selected Directory</source>
-        <translation>Kiválasztott könyvtár</translation>
+        <translation type="vanished">Kiválasztott könyvtár</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4917,11 +4962,23 @@ A felosztás nem történt meg.</translation>
         <translation type="vanished">Könyvtár eltávolítása</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-515"/>
         <source>Select the directory to exclude</source>
-        <translation>Kizárandó könyvtár kiválasztása</translation>
+        <translation type="vanished">Kizárandó könyvtár kiválasztása</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Válassza ki az új katalógusban katalogizálandó mappát</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+145"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
+        <source>Select the folder to exclude</source>
+        <translation>Kizárandó mappa kiválasztása</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4946,7 +5003,12 @@ A felosztás nem történt meg.</translation>
         <translation>Válasszon tárolót ehhez az új katalógushoz.&lt;br/&gt;(Kiválasztási panel a bal oldalon és legördülő lista)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>A forrásmappa nem létezik.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>Már létezik katalógus ezzel a névvel:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4971,7 +5033,7 @@ A felosztás nem történt meg.</translation>
         <translation>Mentés</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Üdvözöljük a Katalog-ban!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Úgy tűnik, ez az első futtatás.&lt;br/&gt;&lt;br/&gt;Az alábbi beállítások lettek alkalmazva:&lt;br/&gt; - Nyelv: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Téma: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ezeket a %3 fülön módosíthatja.</translation>
     </message>
@@ -5004,7 +5066,7 @@ A felosztás nem történt meg.</translation>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
         <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-157"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
         <location line="+107"/>
         <location line="+9"/>
         <location line="+127"/>
@@ -5032,15 +5094,11 @@ A felosztás nem történt meg.</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A kiválasztott katalógus fájljainak frissítése, ha az eszköz elérhető&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1133"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../core/search.cpp" line="-2"/>
         <source>Directory</source>
-        <translation>Könyvtár</translation>
+        <translation type="vanished">Könyvtár</translation>
     </message>
     <message>
-        <location line="-7499"/>
+        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
         <translation>Keresési szöveg megtisztítása olyan karakterektől mint _ - . ,</translation>
     </message>
@@ -5103,7 +5161,13 @@ A felosztás nem történt meg.</translation>
         <translation>Új létrehozása...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
+        <source>Select the folder for this collection</source>
+        <translation>Válassza ki a mappát ehhez a gyűjteményhez</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>Adatbázisfájl kiválasztása vagy létrehozása ehhez a gyűjteményhez</translation>
@@ -5117,7 +5181,7 @@ A felosztás nem történt meg.</translation>
     <message>
         <location line="+36"/>
         <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+126"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
         <translation>Nem sikerült megnyitni az adatbázisfájlt: %1</translation>
     </message>
@@ -5128,8 +5192,12 @@ A felosztás nem történt meg.</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Válasszon teljes meghajtót vagy mappát, &lt;br/&gt;2- válasszon opciókat, és &lt;br/&gt;3- kattintson a &apos;Létrehozás&apos;-ra&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Válasszon teljes meghajtót vagy könyvtárat, &lt;br/&gt;2- válasszon opciókat, és &lt;br/&gt;3- kattintson a &apos;Létrehozás&apos;-ra&lt;br/&gt;</translation>
+        <translation type="vanished">1- Válasszon teljes meghajtót vagy könyvtárat, &lt;br/&gt;2- válasszon opciókat, és &lt;br/&gt;3- kattintson a &apos;Létrehozás&apos;-ra&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
@@ -5189,7 +5257,7 @@ A felosztás nem történt meg.</translation>
         <translation>Utoljára kiválasztott katalógusok előtöltése indításkor a következő keresés felgyorsításához</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
         <translation>Fájl lomtárba helyezése</translation>
     </message>
@@ -5357,12 +5425,11 @@ lomtárba helyezése?</translation>
         <translation>Mappák megjelenítése</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>és minden almappa</translation>
+        <translation type="vanished">és minden almappa</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>Mappák először</translation>
     </message>
@@ -5378,7 +5445,7 @@ lomtárba helyezése?</translation>
     </message>
     <message>
         <location line="+547"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>rendezési érték</translation>
     </message>
@@ -5462,12 +5529,11 @@ lomtárba helyezése?</translation>
         <translation>Helyi lemez</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>A könyvtár nem létezik. Létrehozza?</translation>
+        <translation type="vanished">A könyvtár nem létezik. Létrehozza?</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>Az adatbázis fájl nem létezik. Létrehozza?</translation>
     </message>
@@ -5920,9 +5986,13 @@ lomtárba helyezése?</translation>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Katalógus felosztása alkönyvtár szerint</translation>
+        <translation type="vanished">Katalógus felosztása alkönyvtár szerint</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Katalógus felosztása almappa szerint</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5991,13 +6061,17 @@ lomtárba helyezése?</translation>
         <translation>Keresési hiba</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Mappa</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-2"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Katalógus neve</translation>
     </message>
@@ -6617,7 +6691,12 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Folytatás</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Mappák replikálása</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Mégse</translation>
@@ -6648,12 +6727,11 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Megkettőzés</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Könyvtárak replikálása</translation>
+        <translation type="vanished">Könyvtárak replikálása</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Replikálás</translation>
     </message>
@@ -6775,7 +6853,12 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>pl. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Mappák</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Szigorú másolás</translation>
     </message>
@@ -6810,12 +6893,11 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>A forrásmeghajtó közvetlen vizsgálata (csatlakoztatott forrás szükséges)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Könyvtárak</translation>
+        <translation type="vanished">Könyvtárak</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Üresek befoglalása</translation>
     </message>
@@ -7065,8 +7147,12 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>Almappák belefoglalása</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>Alkönyvtárak belefoglalása</translation>
+        <translation type="vanished">Alkönyvtárak belefoglalása</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7110,6 +7196,11 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Kizárandó útvonal vagy név</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Globális kizárási mappa</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Kizárandó elérési út vagy szöveg</translation>
     </message>
@@ -7122,7 +7213,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation type="vanished">Kizárandó útvonal</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Hozzáad</translation>
@@ -7149,12 +7240,11 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Kibontás</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Globális kizárási könyvtár</translation>
+        <translation type="vanished">Globális kizárási könyvtár</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Globálisan kizárandó útvonal</translation>
     </message>
@@ -7277,12 +7367,11 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Nincs</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Alkönyvtárak belefoglalása</translation>
+        <translation type="vanished">Alkönyvtárak belefoglalása</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Rejtett fájlok belefoglalása</translation>
     </message>
@@ -7339,7 +7428,12 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation type="vanished">Kizárandó útvonal</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Almappák belefoglalása</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Hozzáad</translation>
     </message>
@@ -7438,12 +7532,11 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Katalógus felosztása</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>Felosztja a(z) &lt;b&gt;%1&lt;/b&gt; elemet alkatalógusokra alkönyvtár szerint?&lt;br/&gt;&lt;br/&gt;Ez minden közvetlen alkönyvtárhoz létrehoz egy alkatalógust, és eltávolítja az eredeti katalógust. Ezt a műveletet nem lehet visszavonni.</translation>
+        <translation type="vanished">Felosztja a(z) &lt;b&gt;%1&lt;/b&gt; elemet alkatalógusokra alkönyvtár szerint?&lt;br/&gt;&lt;br/&gt;Ez minden közvetlen alkönyvtárhoz létrehoz egy alkatalógust, és eltávolítja az eredeti katalógust. Ezt a műveletet nem lehet visszavonni.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Felosztás</translation>
     </message>
@@ -7607,7 +7700,12 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>MIME ellenőrzés befejezve.&lt;br/&gt;%1 eltérés található a fájlkiterjesztések és a tényleges tartalom között.&lt;br/&gt;&lt;br/&gt;Jelentés mentve ide:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>Felosztja a(z) &lt;b&gt;%1&lt;/b&gt; elemet alkatalógusokra almappa szerint?&lt;br/&gt;&lt;br/&gt;Ez minden közvetlen almappához létrehoz egy alkatalógust, és eltávolítja az eredeti katalógust. Ezt a műveletet nem lehet visszavonni.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>MIME ellenőrzés befejezve</translation>
     </message>
@@ -7702,9 +7800,13 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>MIME típusok ellenőrzése</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Katalógus felosztása alkönyvtár szerint</translation>
+        <translation type="vanished">Katalógus felosztása alkönyvtár szerint</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Katalógus felosztása almappa szerint</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7806,8 +7908,12 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Mappák megjelenítése</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">és minden almappa</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>és minden almappa</translation>
     </message>
     <message>
@@ -8033,9 +8139,13 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Mappa címkézése</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>Könyvtárak</translation>
+        <translation type="vanished">Könyvtárak</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>Mappák</translation>
     </message>
     <message>
         <location line="+32"/>

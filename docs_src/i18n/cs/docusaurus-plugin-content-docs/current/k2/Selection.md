@@ -14,7 +14,7 @@ Tato stránka je kopií dokumentace **Katalog 2** (2.13), uchovanou pro informac
 Tato stránka popisuje všechny funkce panelu **Výběr**, levé části uživatelského rozhraní.
 * Tento panel se používá k upřesnění výběru pro různé obrazovky a funkce.
 * V režimu *Hledat v katalozích souborů* bude výběr filtrovat informace pro obrazovky [Vyhledávání](Search), [Zařízení](Devices), [Vytvořit](Create) a [Statistika](Statistics).
-* V režimu *Hledat v připojených jednotkách* lze vybrat adresář přímo z připojených zařízení. Toto se používá pouze pro obrazovku [Vyhledávání](Search).
+* V režimu *Hledat v připojených jednotkách* lze vybrat složku přímo z připojených zařízení. Toto se používá pouze pro obrazovku [Vyhledávání](Search).
 
 ![Panel Výběr zobrazující stromové zobrazení zařízení a ovládací prvky výběru](/img/k2/selection_01.png)
 
@@ -45,8 +45,8 @@ Kontextová nabídka se liší podle typu vybraného zařízení.
 * *Otevřít složku*: otevře zdrojovou složku katalogu ve správci souborů systému (zobrazí se pouze pokud je definována zdrojová cesta)
 
 ## Hledat v připojených discích
-Pomocí této možnosti lze vyhledávat přímo v libovolném adresáři připojeného disku, bez potřeby katalogu.
+Pomocí této možnosti lze vyhledávat přímo v libovolné složce připojeného disku, bez potřeby katalogu.
 
-Pro výběr složky pro vyhledávání použijte tlačítko *Vybrat cestu* nebo stromové zobrazení adresářů.
+Pro výběr složky pro vyhledávání použijte tlačítko *Vybrat cestu* nebo stromové zobrazení složek.
 
-![Panel Výběr v režimu připojených disků zobrazující stromové zobrazení adresářů a výběr cesty](/img/k2/selection_02.png)
+![Panel Výběr v režimu připojených disků zobrazující stromové zobrazení složek a výběr cesty](/img/k2/selection_02.png)

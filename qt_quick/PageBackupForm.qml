@@ -766,7 +766,7 @@ ColumnLayout {
                                 }
                             }
                             Controls.MenuItem {
-                                text: qsTr("Replicate directories")
+                                text: qsTr("Replicate folders")
                                 icon.name: "folder-sync"
                                 onTriggered: {
                                     var r = appManager1.replicateDirectories(modelData.mappingId)

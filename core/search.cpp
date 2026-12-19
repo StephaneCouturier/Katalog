@@ -231,7 +231,7 @@ QVariant Search::headerData(int section, Qt::Orientation orientation, int role) 
         case 0: return QString(QCoreApplication::translate("MainWindow","Name"));
         case 1: return QString(QCoreApplication::translate("MainWindow","Size"));
         case 2: return QString(QCoreApplication::translate("MainWindow","Date"));
-        case 3: return QString(QCoreApplication::translate("MainWindow","Directory"));
+        case 3: return QString(QCoreApplication::translate("MainWindow","Folder"));
         case 4: return QString(QCoreApplication::translate("MainWindow","Catalog Name"));
         case 5: return QString(QCoreApplication::translate("MainWindow","Catalog ID"));
         case 6: return QString(QCoreApplication::translate("MainWindow","orderValue"));

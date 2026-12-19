@@ -18,7 +18,7 @@ Editing a device (name, path, catalog options, storage details) is described on 
 ## Device model {#model}
 
 ### Definitions
-* A **Catalog** is an index of the files of one directory: its **source path**. Catalogs are created on the [Create](Create) page.
+* A **Catalog** is an index of the files of one folder: its **source path**. Catalogs are created on the [Create](Create) page.
 * A **Storage** device is a physical drive, disk or other medium where files are stored. It has a path where it is mounted, and physical space.
 * A **Virtual** device groups other devices together. It has no data of its own, and adds up the figures of the devices below it.
 * A **Group** is a virtual device at the top of the tree:
@@ -109,7 +109,7 @@ The menu starts with the device name. Its items depend on the type of device:
 | *Filelight* | Available Storage and Catalog | Opens [Filelight](https://apps.kde.org/filelight/) on the path, to see what takes the space. Needs Filelight to be installed. |
 | *Verify Checksums* | Catalog | Calculates the checksums of all the files again and compares them with the saved ones, after confirmation. A report gives the total, verified, mismatched and missing files. |
 | *Verify MIME types* | Available Catalog | Reads the content of each file not verified yet, to find its real type, and corrects the type guessed from the extension at indexing. When a type differs from the extension, a message gives the number of mismatches and the path of a report saved in the collection folder (the home folder in *Hosted* mode), with *Open Report*. Not available while another device operation or a search runs. |
-| *Split catalog by sub-directory* | Catalog | See [Split a catalog](#split). |
+| *Split catalog by subfolder* | Catalog | See [Split a catalog](#split). |
 | *Split catalog by file type* | Catalog | See [Split a catalog](#split). |
 | *Add Virtual device* | Virtual | Creates a virtual device below this one and opens it in [Edit device](DevicesEdit). |
 | *Add Storage device* | Virtual, in the Physical Group | Creates a storage device below this one and opens it in [Edit device](DevicesEdit). |
@@ -120,7 +120,7 @@ The menu starts with the device name. Its items depend on the type of device:
 ### Split a catalog {#split}
 A catalog can be replaced by several smaller catalogs. The original catalog is removed: **this cannot be undone.**
 
-* *Split catalog by sub-directory*: creates one catalog for each sub-directory directly below the source path, named `<catalog name>_<sub-directory>`, and one named `<catalog name>_(root)` for the files directly in the source path. A confirmation is asked first.
+* *Split catalog by subfolder*: creates one catalog for each subfolder directly below the source path, named `<catalog name>_<subfolder>`, and one named `<catalog name>_(root)` for the files directly in the source path. A confirmation is asked first.
 * *Split catalog by file type*: creates one catalog per file type found (Audio, Image, Text, Video, Other), on the same source path. The dialog offers:
     * *Verify then Split*: runs *Verify MIME types* first, for an exact result, then splits. Available when the device is available.
     * *Split without verifying*: uses the file types already saved in the catalog.

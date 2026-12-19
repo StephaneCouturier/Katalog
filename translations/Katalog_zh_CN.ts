@@ -251,12 +251,11 @@
 （左侧选择面板和下拉列表）</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>源目录不存在。</translation>
+        <translation type="vanished">源目录不存在。</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Choose a different name.</source>
         <translation>文件类型：%1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>包含子目录：%1 → %2</translation>
+        <translation type="vanished">包含子目录：%1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>包含隐藏文件：%1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Choose a different name.</source>
         <translation>已取消</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>源文件夹不存在。</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>包含子文件夹: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>浏览</translation>
@@ -1285,12 +1293,11 @@ Choose a different name.</source>
         <translation>&lt;br/&gt;&lt;b&gt;准备创建文件目录：&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- 选择整个驱动器或目录，&lt;br/&gt;2- 选择选项，&lt;br/&gt;3- 点击&quot;创建&quot;&lt;br/&gt;</translation>
+        <translation type="vanished">1- 选择整个驱动器或目录，&lt;br/&gt;2- 选择选项，&lt;br/&gt;3- 点击&quot;创建&quot;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>使用新条件更新目录内容吗？</translation>
     </message>
@@ -1533,7 +1540,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>欢迎使用 Katalog 3。新闻、问题和反馈在项目讨论区中分享：</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- 选择整个驱动器或文件夹，&lt;br/&gt;2- 选择选项，&lt;br/&gt;3- 点击&quot;创建&quot;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>名称</translation>
     </message>
@@ -2380,7 +2392,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>值</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>文件夹不存在。是否创建？</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>无效的集合文件夹</translation>
     </message>
@@ -2463,13 +2480,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;点击：立即停止（强制停止）&lt;/p&gt;&lt;p&gt;Ctrl+点击：当前目录完成后停止（温和停止）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>源目录不存在。</translation>
+        <translation type="vanished">源目录不存在。</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>源文件夹不包含任何文件。&lt;br/&gt;这可能意味着源为空或设备未挂载到此文件夹。&lt;br/&gt;您是否仍要保存（目录将为空）？</translation>
     </message>
@@ -2989,13 +3005,11 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>路径</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>目录</translation>
+        <translation type="vanished">目录</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>显示/隐藏筛选器</translation>
@@ -3159,7 +3173,13 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>在层次结构中选定设备下创建并插入新的虚拟设备，并打开编辑面板。</translation>
     </message>
     <message>
-        <location line="+210"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>文件夹</translation>
+    </message>
+    <message>
+        <location line="-2825"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3174,7 +3194,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>点击打开文件</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>和所有子文件夹</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3199,7 +3224,13 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>选择内容选项</translation>
     </message>
     <message>
-        <location line="+2140"/>
+        <location line="+1863"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>复制文件夹</translation>
+    </message>
+    <message>
+        <location line="+277"/>
         <source>Include empty</source>
         <translation>包含空目录</translation>
     </message>
@@ -3502,7 +3533,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
         <translation>设备名称</translation>
     </message>
@@ -3632,14 +3663,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>更新目录</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>复制目录</translation>
+        <translation type="vanished">复制目录</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4016,21 +4045,15 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>日期</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>选择要在此新目录中编制目录的目录</translation>
+        <translation type="vanished">选择要在此新目录中编制目录的目录</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>选择此集合的目录</translation>
+        <translation type="vanished">选择此集合的目录</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
+        <location line="-6274"/>
         <location line="+2406"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
         <location line="+240"/>
@@ -4113,23 +4136,21 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>删除失败</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>此目录没有直接子目录可供拆分。</translation>
+        <translation type="vanished">此目录没有直接子目录可供拆分。</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>拆分目录 &quot;%1&quot;？
+        <translation type="vanished">拆分目录 &quot;%1&quot;？
 
 这将创建 %2 个新目录（每个子目录一个，加上一个用于根文件），并删除原始目录。
 此操作无法撤消。</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>拆分失败：未创建任何目录。</translation>
@@ -4359,7 +4380,23 @@ Split was not performed.</source>
         <translation>完全重新索引</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>此目录没有可供拆分的直接子文件夹。</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>拆分目录 &quot;%1&quot;？
+
+这将创建 %2 个新目录（每个子文件夹一个，加上一个用于根文件），并删除原始目录。
+此操作无法撤消。</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>使用新标准更新目录内容？
@@ -4475,7 +4512,7 @@ Split was not performed.</source>
         <translation>&lt;table&gt;&lt;br/&gt;来自&lt;b&gt;%1&lt;/b&gt;的选定活动目录已更新。&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+57"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
         <translation>您想要每个目录的更新摘要吗？</translation>
     </message>
@@ -4889,13 +4926,21 @@ Split was not performed.</source>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
-        <translation>选择的搜索目录</translation>
+        <source>Search Folder selected</source>
+        <translation>选择的搜索文件夹</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>Selected Folder</source>
+        <translation>选择的文件夹</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">选择的搜索目录</translation>
+    </message>
+    <message>
         <source>Selected Directory</source>
-        <translation>选择的目录</translation>
+        <translation type="vanished">选择的目录</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4917,11 +4962,23 @@ Split was not performed.</source>
         <translation type="vanished">删除此目录</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-515"/>
         <source>Select the directory to exclude</source>
-        <translation>选择要排除的目录</translation>
+        <translation type="vanished">选择要排除的目录</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>选择要编入此新目录的文件夹</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+145"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
+        <source>Select the folder to exclude</source>
+        <translation>选择要排除的文件夹</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4946,7 +5003,12 @@ Split was not performed.</source>
         <translation>为此新目录选择存储。&lt;br/&gt;（左侧的选择面板和下拉列表）</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>源文件夹不存在。</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>已经存在具有此名称的目录：&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4971,7 +5033,7 @@ Split was not performed.</source>
         <translation>保存</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
         <translation>&lt;br/&gt;&lt;b&gt;欢迎使用Katalog！&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;看起来这是第一次运行。&lt;br/&gt;&lt;br/&gt;已应用以下设置：&lt;br/&gt; - 语言：&lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - 主题：&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;您可以在选项卡%3中更改这些设置。</translation>
     </message>
@@ -5004,7 +5066,7 @@ Split was not performed.</source>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
         <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-157"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
         <location line="+107"/>
         <location line="+9"/>
         <location line="+127"/>
@@ -5032,15 +5094,11 @@ Split was not performed.</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;如果设备可用，更新选定目录的文件&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1133"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../core/search.cpp" line="-2"/>
         <source>Directory</source>
-        <translation>目录</translation>
+        <translation type="vanished">目录</translation>
     </message>
     <message>
-        <location line="-7499"/>
+        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
         <translation>清除搜索文本中的字符，如 _ - . ,</translation>
     </message>
@@ -5103,7 +5161,13 @@ Split was not performed.</source>
         <translation>新建...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
+        <source>Select the folder for this collection</source>
+        <translation>选择此集合的文件夹</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>为此集合选择或创建数据库文件</translation>
@@ -5117,7 +5181,7 @@ Split was not performed.</source>
     <message>
         <location line="+36"/>
         <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+126"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
         <translation>无法打开数据库文件：%1</translation>
     </message>
@@ -5128,8 +5192,12 @@ Split was not performed.</source>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- 选择整个驱动器或文件夹，&lt;br/&gt;2- 选择选项，&lt;br/&gt;3- 点击&quot;创建&quot;&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- 选择整个驱动器或目录，&lt;br/&gt;2- 选择选项，&lt;br/&gt;3- 点击&quot;创建&quot;&lt;br/&gt;</translation>
+        <translation type="vanished">1- 选择整个驱动器或目录，&lt;br/&gt;2- 选择选项，&lt;br/&gt;3- 点击&quot;创建&quot;&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
@@ -5189,7 +5257,7 @@ Split was not performed.</source>
         <translation>启动时预加载最后选择的目录以加快下一次搜索</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
         <translation>移动文件到回收站</translation>
     </message>
@@ -5358,12 +5426,11 @@ to the trash?</source>
         <translation>显示文件夹</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>和所有子文件夹</translation>
+        <translation type="vanished">和所有子文件夹</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>首先排序文件夹</translation>
     </message>
@@ -5379,7 +5446,7 @@ to the trash?</source>
     </message>
     <message>
         <location line="+547"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>排序值</translation>
     </message>
@@ -5463,12 +5530,11 @@ to the trash?</source>
         <translation>本地磁盘</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>目录不存在。创建它？</translation>
+        <translation type="vanished">目录不存在。创建它？</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>数据库文件不存在。创建它？</translation>
     </message>
@@ -5921,9 +5987,13 @@ to the trash?</source>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>按子目录拆分目录</translation>
+        <translation type="vanished">按子目录拆分目录</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>按子文件夹拆分目录</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5992,13 +6062,17 @@ to the trash?</source>
         <translation>搜索错误</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>文件夹</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-2"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>目录名称</translation>
     </message>
@@ -6618,7 +6692,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>恢复</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>复制文件夹</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>取消</translation>
@@ -6649,12 +6728,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>创建副本</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>复制目录</translation>
+        <translation type="vanished">复制目录</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>复制</translation>
     </message>
@@ -6776,7 +6854,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>例如 Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>文件夹</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>严格复制</translation>
     </message>
@@ -6811,12 +6894,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>直接扫描源驱动器（需要已连接的源）</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>目录</translation>
+        <translation type="vanished">目录</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>包含空目录</translation>
     </message>
@@ -7066,8 +7148,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>包含子文件夹</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>包含子目录</translation>
+        <translation type="vanished">包含子目录</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7111,6 +7197,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>要排除的路径或名称</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>全局排除文件夹</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">要排除的路径或文本</translation>
     </message>
@@ -7123,7 +7214,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">要排除的路径</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>添加</translation>
@@ -7150,12 +7241,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>展开</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>全局排除目录</translation>
+        <translation type="vanished">全局排除目录</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>要全局排除的路径</translation>
     </message>
@@ -7278,12 +7368,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>无</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>包含子目录</translation>
+        <translation type="vanished">包含子目录</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>包含隐藏文件</translation>
     </message>
@@ -7340,7 +7429,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">要排除的路径</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>包含子文件夹</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>添加</translation>
     </message>
@@ -7439,12 +7533,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>拆分目录</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>按子目录将 &lt;b&gt;%1&lt;/b&gt; 拆分为子目录吗？&lt;br/&gt;&lt;br/&gt;这将为每个直接子目录创建一个子目录，并移除原始目录。此操作无法撤消。</translation>
+        <translation type="vanished">按子目录将 &lt;b&gt;%1&lt;/b&gt; 拆分为子目录吗？&lt;br/&gt;&lt;br/&gt;这将为每个直接子目录创建一个子目录，并移除原始目录。此操作无法撤消。</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>拆分</translation>
     </message>
@@ -7608,7 +7701,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>MIME验证完成。&lt;br/&gt;在文件扩展名与实际内容之间发现%1个不匹配。&lt;br/&gt;&lt;br/&gt;报告已保存至：&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>按子文件夹将 &lt;b&gt;%1&lt;/b&gt; 拆分为子目录吗？&lt;br/&gt;&lt;br/&gt;这将为每个直接子文件夹创建一个子目录，并移除原始目录。此操作无法撤消。</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>MIME验证完成</translation>
     </message>
@@ -7703,9 +7801,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>验证MIME类型</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>按子目录拆分目录</translation>
+        <translation type="vanished">按子目录拆分目录</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>按子文件夹拆分目录</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7807,8 +7909,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>显示文件夹</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">和所有子文件夹</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>和所有子文件夹</translation>
     </message>
     <message>
@@ -8034,9 +8140,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>标记此文件夹</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>目录</translation>
+        <translation type="vanished">目录</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>文件夹</translation>
     </message>
     <message>
         <location line="+32"/>

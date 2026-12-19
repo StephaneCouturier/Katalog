@@ -14,16 +14,16 @@ Cette page est une copie de la documentation de **Katalog 2** (2.13), conservée
 Cette page décrit toutes les fonctionnalités de l'écran **Créer** et comment les utiliser.<br/>
 Depuis cet écran, l'utilisateur peut **créer un catalogue de fichiers**.<br/>
 Cela se fait en 3 étapes principales :
-1. Sélectionner l'emplacement source : le périphérique ou le répertoire contenant les fichiers à inclure dans le nouveau catalogue.
+1. Sélectionner l'emplacement source : le périphérique ou le dossier contenant les fichiers à inclure dans le nouveau catalogue.
 1. Sélectionner les options pour inclure ou exclure certains fichiers.
 1. Sélectionner le [Stockage](DevicesStorage), définir le nom du catalogue et créer le catalogue.
 
 ![Aperçu de l'écran Créer](/img/k2/screen_create_01.png)
 
 ## Sélectionner l'emplacement source
-Il existe 3 façons de sélectionner l'emplacement source du répertoire contenant les fichiers à inclure dans le nouveau [Catalogue](DevicesCatalogs) :
+Il existe 3 façons de sélectionner l'emplacement source du dossier contenant les fichiers à inclure dans le nouveau [Catalogue](DevicesCatalogs) :
 1. en tapant l'emplacement dans la zone de texte
-1. en utilisant l'arborescence du système de fichiers, développez et cliquez sur le bon périphérique ou répertoire
+1. en utilisant l'arborescence du système de fichiers, développez et cliquez sur le bon périphérique ou dossier
 1. ou en cliquant sur le bouton *Sélectionner* qui ouvrira une fenêtre de dialogue pour aider à choisir le dossier.
 
 L'emplacement sélectionné apparaîtra toujours dans la zone de texte et l'application utilisera cet emplacement pour parcourir et cataloguer son contenu.
@@ -77,7 +77,7 @@ Choisissez la quantité de métadonnées à extraire de vos fichiers lors de la 
 Ce mécanisme repose sur la bibliothèque KFileMetaData, qui détermine les types de fichiers pris en charge et les métadonnées.
 
 **Impact sur les performances :**
-- **None** : option la plus rapide, adaptée aux grands répertoires ou quand les métadonnées ne sont pas nécessaires
+- **None** : option la plus rapide, adaptée aux grands dossiers ou quand les métadonnées ne sont pas nécessaires
 - **Media Basic/Extended** : impact modéré, traite uniquement les fichiers multimédia
 - **Full Extended** : plus lent mais le plus complet, extrait depuis tous les formats pris en charge
 
@@ -105,13 +105,13 @@ Elle peut être modifiée ultérieurement en éditant le [Catalogue](DevicesCata
 
 Le panneau *Paramètres globaux* regroupe les paramètres qui s'appliquent à tous les catalogues. Il peut être réduit ou développé à l'aide du bouton bascule en haut du panneau.
 
-### Exclure des répertoires (global) {#exclude-directories}
+### Exclure des dossiers (global) {#exclude-folders}
 
 :::note
 Ces exclusions sont **globales** : elles s'appliquent à **tous** les catalogues, aussi bien lors de la création de nouveaux catalogues que lors de la mise à jour des catalogues existants.
 :::
 
-Il est possible d'exclure des répertoires du catalogage, lors de la création ou lors des mises à jour.<br/>
+Il est possible d'exclure des dossiers du catalogage, lors de la création ou lors des mises à jour.<br/>
 Saisissez un emplacement ou un motif textuel, puis cliquez sur *Ajouter*.<br/>
 L'entrée est alors visible dans la liste ci-dessous.<br/>
 Toute entrée peut être supprimée par un clic droit et en sélectionnant *Supprimer*.<br/>
@@ -120,13 +120,13 @@ Toute entrée peut être supprimée par un clic droit et en sélectionnant *Supp
 
 L'exclusion utilise une **correspondance textuelle** : tout fichier ou dossier dont l'emplacement complet **contient** le texte d'exclusion sera ignoré. Cela signifie :
 
-- **Emplacement complet** : saisir `/home/user/Downloads/temp` exclura ce répertoire spécifique et tout son contenu.
-- **Nom de dossier** : saisir `node_modules` exclura **chaque** répertoire `node_modules` dans tous les catalogues.
-- **Emplacement partiel** : saisir `.cache` exclura des répertoires comme `/home/user/.cache/` mais aussi `/home/user/.cachedata/` car la correspondance est basée sur le contenu du texte.
+- **Emplacement complet** : saisir `/home/user/Downloads/temp` exclura ce dossier spécifique et tout son contenu.
+- **Nom de dossier** : saisir `node_modules` exclura **chaque** dossier `node_modules` dans tous les catalogues.
+- **Emplacement partiel** : saisir `.cache` exclura des dossiers comme `/home/user/.cache/` mais aussi `/home/user/.cachedata/` car la correspondance est basée sur le contenu du texte.
 
 La correspondance est **sensible à la casse**.
 
-![Liste des répertoires exclus globalement avec des exemples d'entrées](/img/k2/screen_create_04_exclude.png)
+![Liste des dossiers exclus globalement avec des exemples d'entrées](/img/k2/screen_create_04_exclude.png)
 
 ### Exclure des dossiers (par catalogue)
 
@@ -157,7 +157,7 @@ Les noms en double ne sont actuellement pas autorisés.
 Le bouton *Générer* permet de créer un nom basé sur l'emplacement du dossier, en remplaçant les barres obliques <code>/</code> par le trait de soulignement <code>_</code>.
 
 #### Créer le catalogue
-Lorsque vous êtes prêt, cliquez sur le bouton *Créer un catalogue* pour enregistrer le catalogue et démarrer le processus de catalogage récursif du contenu de l'emplacement (tous les sous-répertoires seront inclus).
+Lorsque vous êtes prêt, cliquez sur le bouton *Créer un catalogue* pour enregistrer le catalogue et démarrer le processus de catalogage récursif du contenu de l'emplacement (tous les sous-dossiers seront inclus).
 
 Une fois le processus terminé,
 - Un message confirme la création et indique le nombre de fichiers et la taille totale des fichiers du dossier sélectionné.

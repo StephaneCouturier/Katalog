@@ -9,7 +9,7 @@ This page describes the **Create** page, where a new **catalog** is created: an 
 
 It takes three steps:
 1. [Define the catalog](#definition): the folder to index, its storage device and its name.
-1. Choose the [content options](#content-options): file types, sub-folders, hidden files, metadata, checksums and exclusions.
+1. Choose the [content options](#content-options): file types, subfolders, hidden files, metadata, checksums and exclusions.
 1. Click *Create*.
 
 ![Create page: catalog definition, content options and global parameters](/img/create_01_overview.png)
@@ -44,8 +44,8 @@ The catalog can be limited to one type of files.
 
 The type of a file is found from its **extension**, using the MIME database of the system: hundreds of formats are recognised, and new ones as the system is updated. This keeps indexing fast. A file with a wrong or missing extension can therefore get the wrong type.
 
-### Include subdirectories
-Ticked (the default), the files of all the sub-folders are indexed. Unticked, only the files directly in the source path.
+### Include subfolders {#include-subfolders}
+Ticked (the default), the files of all the subfolders are indexed. Unticked, only the files directly in the source path.
 
 ### Include hidden files
 *None* (the default) skips hidden files and folders; *All* includes them.<br/>
@@ -81,7 +81,7 @@ The list is saved with the catalog.
 ## Global Parameters {#global-parameters}
 The *Global Parameters* section holds settings shared by **all the catalogs** of the collection. The button on its title line folds or unfolds it.
 
-### Global exclude directory {#exclude-directories}
+### Global exclude folder {#exclude-folders}
 Paths excluded from **every catalog**, when it is created and each time it is updated.<br/>
 Type a path in *Path to exclude globally* (or use *Select the path*), then click *Add*. *Remove* beside an entry takes it out.
 
@@ -117,11 +117,11 @@ When the creation ends, the new catalog is selected on the [Selection](Selection
 | 2 | **Storage hardware** | ⚫⚫⚫⚫ Very High | Sequential vs random I/O, throughput, latency | SSD ~100K files/min, HDD ~20–30K (fragmentation makes it worse). Network: highly variable. Affects ALL other factors. |
 | 3 | **Metadata: Full Extended** | ⚫⚫⚫ High | **File count** (especially video: 5–15 ms/file parsing containers), file type distribution | Uses KFileMetaData. Video/audio require seeking into file structure. ~10× slowdown vs None reported. |
 | 4 | **Metadata: Media Basic/Extended** | ⚫⚫⚫ High | File count of media files only | Reads headers only (images: ~2–3 ms). Non-media files skipped entirely — so file type mix matters a lot. |
-| 6 | **Include Hidden files**  | ⚫⚫  Medium | Additional file count (can be massive on system/home drives: `.cache`, `.local`, `node_modules`…) | Multiplier effect: more files = more of everything above. Excluded directories are the mitigation. |
+| 6 | **Include Hidden files**  | ⚫⚫  Medium | Additional file count (can be massive on system/home drives: `.cache`, `.local`, `node_modules`…) | Multiplier effect: more files = more of everything above. Excluded folders are the mitigation. |
 | 7 | **Database mode** | ⚫ Low-Medium | Write throughput during indexing | Memory > File > Hosted. Memory avoids SQLite write I/O during scan; File mode is I/O-bound on writes. Batch transactions (1000 files/batch) already mitigate this. |
 | 8 | **File type filter** | ⚫ Low-Medium | Reduces file count processed for metadata | Filtering to Audio/Video/Image skips all Text/Other for metadata — significant if indexing a mixed drive. |
 | 9 | **File count (total)** | ⚫ Low | Drives filesystem walk time, DB insert count | Even without any options, enumerating 500K files takes time. Independent of sizes. |
-| 10 | **Excluded directories** | ⚫ Low | Reduces effective file count | `node_modules`, `.cache`, temp dirs can represent 20–30% of home drive file count. |
+| 10 | **Excluded folders** | ⚫ Low | Reduces effective file count | `node_modules`, `.cache`, temp folders can represent 20–30% of home drive file count. |
 | 11 | **System load / CPU** | ⚫ Low | Parallel metadata extraction uses 4–8 cores | Checksum is I/O-bound so CPU matters less there. Metadata is CPU-bound. |
 
 Other long processes, not used by Create or Update:

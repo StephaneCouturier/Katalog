@@ -1425,7 +1425,7 @@ Kirigami.ApplicationWindow {
                 wrapMode: Text.WordWrap
                 textFormat: Text.RichText
                 text: qsTr("<br/><b>Ready to create a file catalog:</b><br/><br/>")
-                      + qsTr("1- Select an entire drive or directory, <br/>2- select options, and <br/>3- click 'Create'<br/>")
+                      + qsTr("1- Select an entire drive or folder, <br/>2- select options, and <br/>3- click 'Create'<br/>")
             }
         }
         footer: Controls.DialogButtonBox {

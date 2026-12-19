@@ -28,7 +28,7 @@ Katalog crée des <b>index complets pour que vous puissiez rechercher dans toute
 1. [Explorer](Explore) la hiérarchie des catalogues et les fichiers
 1. [Créer](Create) des catalogues de **fichiers**
 1. Obtenir des [Statistiques](Statistics) sur vos collections de fichiers et l'utilisation du stockage
-1. Personnaliser les [Étiquettes](Tags) et les attribuer aux répertoires pour des capacités de recherche supplémentaires
+1. Personnaliser les [Étiquettes](Tags) et les attribuer aux dossiers pour des capacités de recherche supplémentaires
 1. Comparer les catalogues de [Sauvegarde](BackUp) pour confirmer la couverture des fichiers et dossiers sauvegardés entre les périphériques source et cible
 1. Personnaliser votre expérience avec vos [Paramètres](Settings) tels que la langue et le thème
 <br/>
@@ -50,7 +50,7 @@ Katalog crée des <b>index complets pour que vous puissiez rechercher dans toute
 
 ### Informations détaillées sur les fichiers
 - **[Intelligence du type de fichier](Create#enhanced-file-type-filtering)** : Détection standard par extension et vérification du type MIME
-- **[Options de catalogue](Create#select-options-to-includeexclude-files)** : Inclure uniquement un [type de fichiers](Create#enhanced-file-type-filtering), et [inclure/exclure les répertoires ou fichiers cachés](Create#other-options)
+- **[Options de catalogue](Create#select-options-to-includeexclude-files)** : Inclure uniquement un [type de fichiers](Create#enhanced-file-type-filtering), et [inclure/exclure les dossiers ou fichiers cachés](Create#other-options)
 - **[Extraction de métadonnées](Create#metadata-extraction)** : Extraction automatique des métadonnées des images (dimensions, informations de l'appareil photo), vidéos (durée, résolution) et fichiers audio (artiste, album, durée) ou tout autre type de fichier.
 - **[Somme de contrôle](Create#file-checksum)** : Calcul SHA256 pour la détection de doublons et de différences
 - **[Système d'étiquettes de dossier](Tags)** : Organisez et catégorisez les dossiers avec des étiquettes personnalisées

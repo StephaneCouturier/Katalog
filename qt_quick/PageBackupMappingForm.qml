@@ -215,7 +215,7 @@ ScrollablePageFitted {
                 }
             }
 
-            Controls.Label { text: qsTr("Directories"); opacity: 0.7 }
+            Controls.Label { text: qsTr("Folders"); opacity: 0.7 }
             Controls.CheckBox {
                 id: includeEmptyDirsCheck
                 text: qsTr("Include empty")

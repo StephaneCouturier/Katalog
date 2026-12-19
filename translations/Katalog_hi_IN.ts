@@ -251,12 +251,11 @@
 (बाईं ओर चयन पैनल और ड्रॉपडाउन सूची)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>स्रोत डायरेक्टरी मौजूद नहीं है।</translation>
+        <translation type="vanished">स्रोत डायरेक्टरी मौजूद नहीं है।</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Choose a different name.</source>
         <translation>फ़ाइल प्रकार: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>उपनिर्देशिकाएँ शामिल करें: %1 → %2</translation>
+        <translation type="vanished">उपनिर्देशिकाएँ शामिल करें: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>छिपी हुई शामिल करें: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Choose a different name.</source>
         <translation>रद्द किया गया</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>स्रोत फ़ोल्डर मौजूद नहीं है।</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>उप-फ़ोल्डर शामिल करें: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>अन्वेषण</translation>
@@ -1285,12 +1293,11 @@ Choose a different name.</source>
         <translation>&lt;br/&gt;&lt;b&gt;फ़ाइल कैटलॉग बनाने के लिए तैयार:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- एक पूरी ड्राइव या डायरेक्टरी चुनें, &lt;br/&gt;2- विकल्प चुनें, और &lt;br/&gt;3- &apos;बनाएं&apos; पर क्लिक करें&lt;br/&gt;</translation>
+        <translation type="vanished">1- एक पूरी ड्राइव या डायरेक्टरी चुनें, &lt;br/&gt;2- विकल्प चुनें, और &lt;br/&gt;3- &apos;बनाएं&apos; पर क्लिक करें&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>नए मानदंडों के साथ कैटलॉग सामग्री अपडेट करें?</translation>
     </message>
@@ -1533,7 +1540,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Katalog 3 में आपका स्वागत है। समाचार, प्रश्न और प्रतिक्रिया प्रोजेक्ट की चर्चाओं में साझा किए जाते हैं:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- एक पूरी ड्राइव या फ़ोल्डर चुनें, &lt;br/&gt;2- विकल्प चुनें, और &lt;br/&gt;3- &apos;बनाएं&apos; पर क्लिक करें&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>नाम</translation>
     </message>
@@ -2380,7 +2392,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>मान</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>फ़ोल्डर मौजूद नहीं है। इसे बनाएं?</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>अमान्य संग्रह फ़ोल्डर</translation>
     </message>
@@ -2463,13 +2480,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;क्लिक: तुरंत रोकें (हार्ड स्टॉप)&lt;/p&gt;&lt;p&gt;Ctrl+क्लिक: वर्तमान कैटलॉग के बाद रोकें (जेंटल स्टॉप)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>स्रोत डायरेक्टरी मौजूद नहीं है।</translation>
+        <translation type="vanished">स्रोत डायरेक्टरी मौजूद नहीं है।</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>स्रोत फ़ोल्डर में कोई फ़ाइल नहीं है।&lt;br/&gt;इसका मतलब यह हो सकता है कि स्रोत खाली है या उपकरण इस फ़ोल्डर में माउंट नहीं है।&lt;br/&gt;क्या आप इसे वैसे भी सेव करना चाहते हैं (कैटलॉग खाली होगा)？</translation>
     </message>
@@ -2989,13 +3005,11 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>पथ</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>डायरेक्टरियां</translation>
+        <translation type="vanished">डायरेक्टरियां</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>फ़िल्टर दिखाएं/छुपाएं</translation>
@@ -3159,7 +3173,13 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>पदानुक्रम में चयनित उपकरण के तहत एक नया वर्चुअल उपकरण बनाएं और डालें, और संपादन पैनल खोलें।</translation>
     </message>
     <message>
-        <location line="+210"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>फ़ोल्डर</translation>
+    </message>
+    <message>
+        <location line="-2825"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3174,7 +3194,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>फ़ाइल खोलने के लिए क्लिक करें</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>और सभी उप-फ़ोल्डर</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3199,7 +3224,13 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>कंटेंट विकल्प चुनें</translation>
     </message>
     <message>
-        <location line="+2140"/>
+        <location line="+1863"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>फ़ोल्डर प्रतिलिपि करें</translation>
+    </message>
+    <message>
+        <location line="+277"/>
         <source>Include empty</source>
         <translation>खाली शामिल करें</translation>
     </message>
@@ -3502,7 +3533,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
         <translation>उपकरण नाम</translation>
     </message>
@@ -3632,14 +3663,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>कैटलॉग अपडेट करें</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>निर्देशिकाएँ प्रतिलिपि करें</translation>
+        <translation type="vanished">निर्देशिकाएँ प्रतिलिपि करें</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4016,21 +4045,15 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>दिनांक</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>इस नए कैटलॉग में कैटलॉग की जाने वाली डायरेक्टरी चुनें</translation>
+        <translation type="vanished">इस नए कैटलॉग में कैटलॉग की जाने वाली डायरेक्टरी चुनें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>इस संग्रह के लिए डायरेक्टरी चुनें</translation>
+        <translation type="vanished">इस संग्रह के लिए डायरेक्टरी चुनें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
+        <location line="-6274"/>
         <location line="+2406"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
         <location line="+240"/>
@@ -4113,23 +4136,21 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>डिलीट असफल</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>इस कैटलॉग में विभाजन के लिए कोई तत्काल उप-निर्देशिकाएँ नहीं हैं।</translation>
+        <translation type="vanished">इस कैटलॉग में विभाजन के लिए कोई तत्काल उप-निर्देशिकाएँ नहीं हैं।</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>कैटलॉग &quot;%1&quot; विभाजित करें?
+        <translation type="vanished">कैटलॉग &quot;%1&quot; विभाजित करें?
 
 इससे %2 नए कैटलॉग बनेंगे (प्रत्येक उप-निर्देशिका के लिए एक और मूल फ़ाइलों के लिए एक) और मूल हटा दिया जाएगा।
 इस ऑपरेशन को पूर्ववत नहीं किया जा सकता।</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>विभाजन विफल: कोई कैटलॉग नहीं बनाया गया।</translation>
@@ -4359,7 +4380,23 @@ Split was not performed.</source>
         <translation>पूर्ण पुनः अनुक्रमण</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>इस कैटलॉग में विभाजन के लिए कोई तत्काल उप-फ़ोल्डर नहीं हैं।</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>कैटलॉग &quot;%1&quot; विभाजित करें?
+
+इससे %2 नए कैटलॉग बनेंगे (प्रत्येक उप-फ़ोल्डर के लिए एक और मूल फ़ाइलों के लिए एक) और मूल हटा दिया जाएगा।
+इस ऑपरेशन को पूर्ववत नहीं किया जा सकता।</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>नए मानदंडों के साथ कैटलॉग सामग्री अपडेट करें?
@@ -4475,7 +4512,7 @@ Split was not performed.</source>
         <translation>&lt;table&gt;&lt;br/&gt;&lt;b&gt;%1&lt;/b&gt; से चयनित सक्रिय कैटलॉग अपडेट किए गए हैं।&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+57"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
         <translation>क्या आप प्रत्येक कैटलॉग के लिए अपडेट का सारांश चाहते हैं?</translation>
     </message>
@@ -4889,13 +4926,21 @@ Split was not performed.</source>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
-        <translation>खोज डायरेक्टरी चयनित</translation>
+        <source>Search Folder selected</source>
+        <translation>खोज फ़ोल्डर चयनित</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>Selected Folder</source>
+        <translation>चयनित फ़ोल्डर</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">खोज डायरेक्टरी चयनित</translation>
+    </message>
+    <message>
         <source>Selected Directory</source>
-        <translation>चयनित डायरेक्टरी</translation>
+        <translation type="vanished">चयनित डायरेक्टरी</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4917,11 +4962,23 @@ Split was not performed.</source>
         <translation type="vanished">इस डायरेक्टरी को हटाएं</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-515"/>
         <source>Select the directory to exclude</source>
-        <translation>बाहर करने के लिए निर्देशिका चुनें</translation>
+        <translation type="vanished">बाहर करने के लिए निर्देशिका चुनें</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>इस नए कैटलॉग में कैटलॉग किया जाने वाला फ़ोल्डर चुनें</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+145"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
+        <source>Select the folder to exclude</source>
+        <translation>बाहर करने के लिए फ़ोल्डर चुनें</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4946,7 +5003,12 @@ Split was not performed.</source>
         <translation>इस नए कैटलॉग के लिए एक स्टोरेज चुनें।&lt;br/&gt;(बाएं पैनल और ड्रॉपडाउन सूची में चयन)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>स्रोत फ़ोल्डर मौजूद नहीं है।</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>इस नाम के साथ पहले से ही एक कैटलॉग है:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4971,7 +5033,7 @@ Split was not performed.</source>
         <translation>सेव करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Katalog में आपका स्वागत है!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;यह पहली बार चलाया जा रहा है।&lt;br/&gt;&lt;br/&gt;निम्नलिखित सेटिंग्स लागू की गई हैं:&lt;br/&gt; - भाषा: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - थीम: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;आप इन्हें टैब %3 में बदल सकते हैं।</translation>
     </message>
@@ -5004,7 +5066,7 @@ Split was not performed.</source>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
         <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-157"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
         <location line="+107"/>
         <location line="+9"/>
         <location line="+127"/>
@@ -5032,15 +5094,11 @@ Split was not performed.</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;यदि उपकरण उपलब्ध है तो चयनित कैटलॉग की फ़ाइलें अपडेट करें&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1133"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../core/search.cpp" line="-2"/>
         <source>Directory</source>
-        <translation>डायरेक्टरी</translation>
+        <translation type="vanished">डायरेक्टरी</translation>
     </message>
     <message>
-        <location line="-7499"/>
+        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
         <translation>खोज टेक्स्ट को _ - . , जैसे वर्णों से साफ़ करें</translation>
     </message>
@@ -5103,7 +5161,13 @@ Split was not performed.</source>
         <translation>नया बनाएं...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
+        <source>Select the folder for this collection</source>
+        <translation>इस संग्रह के लिए फ़ोल्डर चुनें</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>इस संग्रह के लिए डेटाबेस फ़ाइल चुनें या बनाएं</translation>
@@ -5117,7 +5181,7 @@ Split was not performed.</source>
     <message>
         <location line="+36"/>
         <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+126"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
         <translation>डेटाबेस फ़ाइल खोलने में विफल: %1</translation>
     </message>
@@ -5128,8 +5192,12 @@ Split was not performed.</source>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- एक पूरी ड्राइव या फ़ोल्डर चुनें, &lt;br/&gt;2- विकल्प चुनें, और &lt;br/&gt;3- &apos;बनाएं&apos; पर क्लिक करें&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- एक पूरी ड्राइव या डायरेक्टरी चुनें, &lt;br/&gt;2- विकल्प चुनें, और &lt;br/&gt;3- &apos;बनाएं&apos; पर क्लिक करें&lt;br/&gt;</translation>
+        <translation type="vanished">1- एक पूरी ड्राइव या डायरेक्टरी चुनें, &lt;br/&gt;2- विकल्प चुनें, और &lt;br/&gt;3- &apos;बनाएं&apos; पर क्लिक करें&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
@@ -5189,7 +5257,7 @@ Split was not performed.</source>
         <translation>अगली खोज को तेज़ करने के लिए स्टार्ट-अप पर अंतिम चयनित कैटलॉग प्रीलोड करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
         <translation>फ़ाइल को ट्रैश में भेजें</translation>
     </message>
@@ -5357,12 +5425,11 @@ to the trash?</source>
         <translation>फ़ोल्डर प्रदर्शित करें</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>और सभी उप-फ़ोल्डर</translation>
+        <translation type="vanished">और सभी उप-फ़ोल्डर</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>पहले फ़ोल्डर क्रम में</translation>
     </message>
@@ -5378,7 +5445,7 @@ to the trash?</source>
     </message>
     <message>
         <location line="+547"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>क्रम मान</translation>
     </message>
@@ -5462,12 +5529,11 @@ to the trash?</source>
         <translation>स्थानीय डिस्क</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>डायरेक्टरी मौजूद नहीं है। इसे बनाएं?</translation>
+        <translation type="vanished">डायरेक्टरी मौजूद नहीं है। इसे बनाएं?</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>डेटाबेस फ़ाइल मौजूद नहीं है। इसे बनाएं?</translation>
     </message>
@@ -5920,9 +5986,13 @@ to the trash?</source>
         <translation>फाइललाइट</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>उप-निर्देशिका द्वारा कैटलॉग विभाजित करें</translation>
+        <translation type="vanished">उप-निर्देशिका द्वारा कैटलॉग विभाजित करें</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>उप-फ़ोल्डर द्वारा कैटलॉग विभाजित करें</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5991,13 +6061,17 @@ to the trash?</source>
         <translation>खोज त्रुटि</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>फ़ोल्डर</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-2"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>कैटलॉग नाम</translation>
     </message>
@@ -6617,7 +6691,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>फिर से शुरू करें</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>फ़ोल्डर प्रतिलिपि करें</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>रद्द करें</translation>
@@ -6648,12 +6727,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>डुप्लिकेट करें</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>निर्देशिकाएँ प्रतिलिपि करें</translation>
+        <translation type="vanished">निर्देशिकाएँ प्रतिलिपि करें</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>प्रतिलिपि बनाएँ</translation>
     </message>
@@ -6775,7 +6853,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>उदा. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>फ़ोल्डर</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>सख्त प्रतिलिपि</translation>
     </message>
@@ -6810,12 +6893,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>स्रोत ड्राइव को सीधे स्कैन करें (कनेक्टेड स्रोत आवश्यक)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>डायरेक्टरियां</translation>
+        <translation type="vanished">डायरेक्टरियां</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>खाली शामिल करें</translation>
     </message>
@@ -7065,8 +7147,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>उप-फ़ोल्डर शामिल करें</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>उपनिर्देशिकाएँ शामिल करें</translation>
+        <translation type="vanished">उपनिर्देशिकाएँ शामिल करें</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7110,6 +7196,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>बाहर रखने के लिए पथ या नाम</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>वैश्विक बहिष्करण फ़ोल्डर</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">बाहर रखने के लिए पथ या टेक्स्ट</translation>
     </message>
@@ -7122,7 +7213,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">बहिष्कृत करने के लिए पथ</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>जोड़ें</translation>
@@ -7149,12 +7240,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>विस्तृत करें</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>वैश्विक बहिष्करण निर्देशिका</translation>
+        <translation type="vanished">वैश्विक बहिष्करण निर्देशिका</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>विश्व स्तर पर बहिष्कृत करने के लिए पथ</translation>
     </message>
@@ -7277,12 +7367,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>कोई नहीं</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>उपनिर्देशिकाएँ शामिल करें</translation>
+        <translation type="vanished">उपनिर्देशिकाएँ शामिल करें</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>छिपी हुई फ़ाइलें शामिल करें</translation>
     </message>
@@ -7339,7 +7428,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">बहिष्कृत करने के लिए पथ</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>उप-फ़ोल्डर शामिल करें</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>जोड़ें</translation>
     </message>
@@ -7438,12 +7532,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>कैटलॉग विभाजित करें</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>&lt;b&gt;%1&lt;/b&gt; को उप-निर्देशिका के अनुसार उप-कैटलॉग में विभाजित करें?&lt;br/&gt;&lt;br/&gt;इससे प्रत्येक तत्काल उप-निर्देशिका के लिए एक उप-कैटलॉग बनेगा और मूल कैटलॉग हट जाएगा। इस ऑपरेशन को पूर्ववत नहीं किया जा सकता।</translation>
+        <translation type="vanished">&lt;b&gt;%1&lt;/b&gt; को उप-निर्देशिका के अनुसार उप-कैटलॉग में विभाजित करें?&lt;br/&gt;&lt;br/&gt;इससे प्रत्येक तत्काल उप-निर्देशिका के लिए एक उप-कैटलॉग बनेगा और मूल कैटलॉग हट जाएगा। इस ऑपरेशन को पूर्ववत नहीं किया जा सकता।</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>विभाजित करें</translation>
     </message>
@@ -7607,7 +7700,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>MIME सत्यापन पूर्ण हुआ।&lt;br/&gt;फ़ाइल एक्सटेंशन और वास्तविक सामग्री के बीच %1 बेमेल मिले।&lt;br/&gt;&lt;br/&gt;रिपोर्ट यहाँ सहेजी गई:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>&lt;b&gt;%1&lt;/b&gt; को उप-फ़ोल्डर के अनुसार उप-कैटलॉग में विभाजित करें?&lt;br/&gt;&lt;br/&gt;इससे प्रत्येक तत्काल उप-फ़ोल्डर के लिए एक उप-कैटलॉग बनेगा और मूल कैटलॉग हट जाएगा। इस ऑपरेशन को पूर्ववत नहीं किया जा सकता।</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>MIME सत्यापन पूर्ण</translation>
     </message>
@@ -7702,9 +7800,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>MIME प्रकारों को सत्यापित करें</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>उप-निर्देशिका द्वारा कैटलॉग विभाजित करें</translation>
+        <translation type="vanished">उप-निर्देशिका द्वारा कैटलॉग विभाजित करें</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>उप-फ़ोल्डर द्वारा कैटलॉग विभाजित करें</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7806,8 +7908,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>फ़ोल्डर प्रदर्शित करें</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">और सभी उप-फ़ोल्डर</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>और सभी उप-फ़ोल्डर</translation>
     </message>
     <message>
@@ -8033,9 +8139,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>इस फ़ोल्डर को टैग करें</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>डायरेक्टरियां</translation>
+        <translation type="vanished">डायरेक्टरियां</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>फ़ोल्डर</translation>
     </message>
     <message>
         <location line="+32"/>

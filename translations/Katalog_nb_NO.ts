@@ -251,12 +251,11 @@
 (Utvalgspanel til venstre og nedtrekksliste)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>Kildekatalogen finnes ikke.</translation>
+        <translation type="vanished">Kildekatalogen finnes ikke.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Velg et annet navn.</translation>
         <translation>Filtype: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Inkluder underkataloger: %1 → %2</translation>
+        <translation type="vanished">Inkluder underkataloger: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Inkluder skjulte: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Velg et annet navn.</translation>
         <translation>Avbrutt</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>Kildemappen finnes ikke.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Inkluder undermapper: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Utforsk</translation>
@@ -1285,12 +1293,11 @@ Velg et annet navn.</translation>
         <translation>&lt;br/&gt;&lt;b&gt;Klar til å opprette en filkatalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Velg en hel disk eller katalog, &lt;br/&gt;2- velg innstillinger, og &lt;br/&gt;3- klikk &apos;Opprett&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Velg en hel disk eller katalog, &lt;br/&gt;2- velg innstillinger, og &lt;br/&gt;3- klikk &apos;Opprett&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>Oppdatere kataloginnholdet med de nye kriteriene?</translation>
     </message>
@@ -1533,7 +1540,12 @@ Vil du lagre den likevel (katalogen blir tom)?</translation>
         <translation>Velkommen til Katalog 3. Nyheter, spørsmål og tilbakemeldinger deles i prosjektets diskusjoner:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Velg en hel disk eller mappe, &lt;br/&gt;2- velg innstillinger, og &lt;br/&gt;3- klikk &apos;Opprett&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Navn</translation>
     </message>
@@ -2380,7 +2392,12 @@ Vil du lagre den likevel (katalogen blir tom)?</translation>
         <translation>Verdi</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>Mappen eksisterer ikke. Opprett den?</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>Ugyldig samlingsmappe</translation>
     </message>
@@ -2463,13 +2480,12 @@ Vil du lagre den likevel (katalogen blir tom)?</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klikk: Stopp umiddelbart (hardt stopp)&lt;/p&gt;&lt;p&gt;Ctrl+Klikk: Stopp etter gjeldende katalog (mildt stopp)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>Kildekatalogen finnes ikke.</translation>
+        <translation type="vanished">Kildekatalogen finnes ikke.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Kildemappen inneholder ingen filer.&lt;br/&gt;Dette kan bety at kilden er tom eller at enheten ikke er montert til denne mappen.&lt;br/&gt;Vil du lagre den likevel (katalogen ville være tom)?</translation>
     </message>
@@ -2989,13 +3005,11 @@ Vil du lagre den likevel (katalogen blir tom)?</translation>
         <translation>Sti</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Kataloger</translation>
+        <translation type="vanished">Kataloger</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>Vis/skjul filtre</translation>
@@ -3159,7 +3173,13 @@ Vil du lagre den likevel (katalogen blir tom)?</translation>
         <translation>Opprett og sett inn en ny virtuell enhet under den valgte enheten i hierarkiet, og åpne redigeringspanelet.</translation>
     </message>
     <message>
-        <location line="+210"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Mapper</translation>
+    </message>
+    <message>
+        <location line="-2825"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3174,7 +3194,12 @@ Vil du lagre den likevel (katalogen blir tom)?</translation>
         <translation>Klikk for å åpne filen</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>og alle undermapper</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3199,7 +3224,13 @@ Vil du lagre den likevel (katalogen blir tom)?</translation>
         <translation>Velg innholdsalternativer</translation>
     </message>
     <message>
-        <location line="+2140"/>
+        <location line="+1863"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>Repliker mapper</translation>
+    </message>
+    <message>
+        <location line="+277"/>
         <source>Include empty</source>
         <translation>Inkluder tomme</translation>
     </message>
@@ -3502,7 +3533,7 @@ Vil du lagre den likevel (katalogen blir tom)?</translation>
     </message>
     <message>
         <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
         <translation>Enhetsnavn</translation>
     </message>
@@ -3632,14 +3663,12 @@ Vil du lagre den likevel (katalogen blir tom)?</translation>
         <translation>Oppdater kataloger</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>Repliker mapper</translation>
+        <translation type="vanished">Repliker mapper</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4016,21 +4045,15 @@ Vil du lagre den likevel (katalogen blir tom)?</translation>
         <translation>Dato</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Velg mappen som skal katalogiseres i denne nye katalogen</translation>
+        <translation type="vanished">Velg mappen som skal katalogiseres i denne nye katalogen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>Velg mappen for denne samlingen</translation>
+        <translation type="vanished">Velg mappen for denne samlingen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
+        <location line="-6274"/>
         <location line="+2406"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
         <location line="+240"/>
@@ -4113,23 +4136,21 @@ Vil du lagre den likevel (katalogen blir tom)?</translation>
         <translation>Sletting mislyktes</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Denne katalogen har ingen umiddelbare undermapper å dele etter.</translation>
+        <translation type="vanished">Denne katalogen har ingen umiddelbare undermapper å dele etter.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Del katalog &quot;%1&quot;?
+        <translation type="vanished">Del katalog &quot;%1&quot;?
 
 Dette oppretter %2 nye kataloger (én per undermappe pluss én for rotfiler) og fjerner originalen.
 Denne handlingen kan ikke angres.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Deling mislyktes: ingen kataloger ble opprettet.</translation>
@@ -4359,7 +4380,23 @@ Deling ble ikke utført.</translation>
         <translation>Full reindeksering</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Denne katalogen har ingen umiddelbare undermapper å dele etter.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Del katalog &quot;%1&quot;?
+
+Dette oppretter %2 nye kataloger (én per undermappe pluss én for rotfiler) og fjerner originalen.
+Denne handlingen kan ikke angres.</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>Oppdater kataloginnholdet med de nye kriteriene?
@@ -4475,7 +4512,7 @@ Deling ble ikke utført.</translation>
         <translation>&lt;table&gt;&lt;br/&gt;Valgte aktive kataloger fra &lt;b&gt;%1&lt;/b&gt; er oppdatert.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+57"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
         <translation>Vil du ha et sammendrag av oppdateringer for hver katalog?</translation>
     </message>
@@ -4889,13 +4926,21 @@ Deling ble ikke utført.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
+        <source>Search Folder selected</source>
         <translation>Søkemappe valgt</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Selected Directory</source>
+        <source>Selected Folder</source>
         <translation>Valgt mappe</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Søkemappe valgt</translation>
+    </message>
+    <message>
+        <source>Selected Directory</source>
+        <translation type="vanished">Valgt mappe</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4917,10 +4962,22 @@ Deling ble ikke utført.</translation>
         <translation type="vanished">Fjern denne mappen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-515"/>
         <source>Select the directory to exclude</source>
+        <translation type="vanished">Velg mappen som skal ekskluderes</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Velg mappen som skal katalogiseres i denne nye katalogen</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+145"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
+        <source>Select the folder to exclude</source>
         <translation>Velg mappen som skal ekskluderes</translation>
     </message>
     <message>
@@ -4946,7 +5003,12 @@ Deling ble ikke utført.</translation>
         <translation>Velg en lagringsenhet for denne nye katalogen.&lt;br/&gt;(Utvalgspanel til venstre og nedtrekksliste)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>Kildemappen finnes ikke.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>Det finnes allerede en katalog med dette navnet:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4971,7 +5033,7 @@ Deling ble ikke utført.</translation>
         <translation>Lagre</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Velkommen til Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Det ser ut til at dette er første gangs kjøring.&lt;br/&gt;&lt;br/&gt;Følgende innstillinger er anvendt:&lt;br/&gt; - Språk: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Du kan endre disse i fanen %3.</translation>
     </message>
@@ -5004,7 +5066,7 @@ Deling ble ikke utført.</translation>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
         <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-157"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
         <location line="+107"/>
         <location line="+9"/>
         <location line="+127"/>
@@ -5032,15 +5094,11 @@ Deling ble ikke utført.</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Oppdater den valgte katalogens filer, hvis enheten er tilgjengelig&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1133"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../core/search.cpp" line="-2"/>
         <source>Directory</source>
-        <translation>Katalog</translation>
+        <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location line="-7499"/>
+        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
         <translation>Rens søketeksten fra tegn som _ - . ,</translation>
     </message>
@@ -5103,7 +5161,13 @@ Deling ble ikke utført.</translation>
         <translation>Opprett ny...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
+        <source>Select the folder for this collection</source>
+        <translation>Velg mappen for denne samlingen</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>Velg eller opprett en databasefil for denne samlingen</translation>
@@ -5117,7 +5181,7 @@ Deling ble ikke utført.</translation>
     <message>
         <location line="+36"/>
         <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+126"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
         <translation>Klarte ikke å åpne databasefilen: %1</translation>
     </message>
@@ -5128,8 +5192,12 @@ Deling ble ikke utført.</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Velg en hel disk eller mappe, &lt;br/&gt;2- velg innstillinger, og &lt;br/&gt;3- klikk &apos;Opprett&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Velg en hel disk eller katalog, &lt;br/&gt;2- velg innstillinger, og &lt;br/&gt;3- klikk &apos;Opprett&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Velg en hel disk eller katalog, &lt;br/&gt;2- velg innstillinger, og &lt;br/&gt;3- klikk &apos;Opprett&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
@@ -5189,7 +5257,7 @@ Deling ble ikke utført.</translation>
         <translation>Forhåndslast sist valgte kataloger ved oppstart for å aksellerere neste søk</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
         <translation>Flytt fil til papirkurv</translation>
     </message>
@@ -5358,12 +5426,11 @@ til papirkurven?</translation>
         <translation>Vis mapper</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>og alle undermapper</translation>
+        <translation type="vanished">og alle undermapper</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>Sorter mapper først</translation>
     </message>
@@ -5379,7 +5446,7 @@ til papirkurven?</translation>
     </message>
     <message>
         <location line="+547"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>sorteringsverdi</translation>
     </message>
@@ -5463,12 +5530,11 @@ til papirkurven?</translation>
         <translation>Lokal disk</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>Katalogen eksisterer ikke. Opprett den?</translation>
+        <translation type="vanished">Katalogen eksisterer ikke. Opprett den?</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>Databasefilen eksisterer ikke. Opprett den?</translation>
     </message>
@@ -5921,8 +5987,12 @@ til papirkurven?</translation>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
+        <translation type="vanished">Del katalog etter undermappe</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
         <translation>Del katalog etter undermappe</translation>
     </message>
     <message>
@@ -5992,13 +6062,17 @@ til papirkurven?</translation>
         <translation>Søkefeil</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Mappe</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-2"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Katalognavn</translation>
     </message>
@@ -6618,7 +6692,12 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation>Gjenoppta</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Repliker mapper</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Avbryt</translation>
@@ -6649,12 +6728,11 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation>Dupliser</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Repliker mapper</translation>
+        <translation type="vanished">Repliker mapper</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Repliker</translation>
     </message>
@@ -6776,7 +6854,12 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation>f.eks. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Mapper</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Streng kopiering</translation>
     </message>
@@ -6811,12 +6894,11 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation>Skann kildestasjonen direkte (krever tilkoblet kilde)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Kataloger</translation>
+        <translation type="vanished">Kataloger</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Inkluder tomme</translation>
     </message>
@@ -7066,8 +7148,12 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>Inkluder undermapper</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>Inkluder underkataloger</translation>
+        <translation type="vanished">Inkluder underkataloger</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7111,6 +7197,11 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation>Sti eller navn som skal utelates</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Global ekskluderingsmappe</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Sti eller tekst som skal utelates</translation>
     </message>
@@ -7123,7 +7214,7 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation type="vanished">Sti som skal utelates</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Legg til</translation>
@@ -7150,12 +7241,11 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation>Utvid</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Global ekskluderingskatalog</translation>
+        <translation type="vanished">Global ekskluderingskatalog</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Sti som skal utelates globalt</translation>
     </message>
@@ -7278,12 +7368,11 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation>Ingen</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Inkluder underkataloger</translation>
+        <translation type="vanished">Inkluder underkataloger</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Inkluder skjulte filer</translation>
     </message>
@@ -7340,7 +7429,12 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation type="vanished">Sti som skal utelates</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Inkluder undermapper</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Legg til</translation>
     </message>
@@ -7439,12 +7533,11 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation>Del opp katalog</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>Dele opp &lt;b&gt;%1&lt;/b&gt; i underkataloger etter undermappe?&lt;br/&gt;&lt;br/&gt;Dette oppretter én underkatalog per umiddelbare undermappe og fjerner den opprinnelige katalogen. Denne handlingen kan ikke angres.</translation>
+        <translation type="vanished">Dele opp &lt;b&gt;%1&lt;/b&gt; i underkataloger etter undermappe?&lt;br/&gt;&lt;br/&gt;Dette oppretter én underkatalog per umiddelbare undermappe og fjerner den opprinnelige katalogen. Denne handlingen kan ikke angres.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Del opp</translation>
     </message>
@@ -7608,7 +7701,12 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation>MIME-verifisering fullført.&lt;br/&gt;%1 avvik funnet mellom filtyper og faktisk innhold.&lt;br/&gt;&lt;br/&gt;Rapport lagret i:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>Dele opp &lt;b&gt;%1&lt;/b&gt; i underkataloger etter undermappe?&lt;br/&gt;&lt;br/&gt;Dette oppretter én underkatalog per umiddelbare undermappe og fjerner den opprinnelige katalogen. Denne handlingen kan ikke angres.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>MIME-verifisering fullført</translation>
     </message>
@@ -7703,8 +7801,12 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation>Verifiser MIME-typer</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
+        <translation type="vanished">Del katalog etter undermappe</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
         <translation>Del katalog etter undermappe</translation>
     </message>
     <message>
@@ -7807,8 +7909,12 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation>Vis mapper</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">og alle undermapper</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>og alle undermapper</translation>
     </message>
     <message>
@@ -8034,9 +8140,13 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation>Sett merkelapp på denne mappen</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>Kataloger</translation>
+        <translation type="vanished">Kataloger</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>Mapper</translation>
     </message>
     <message>
         <location line="+32"/>

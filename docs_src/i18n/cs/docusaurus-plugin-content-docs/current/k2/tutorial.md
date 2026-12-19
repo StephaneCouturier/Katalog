@@ -25,13 +25,13 @@ Pro Linux je nejlepší volbou [Flatpak z Flathub](https://flathub.org/en/apps/i
 
 ### Nejprve začněte výběrem složky sbírky
 - Při prvním spuštění se aplikace zeptá na výběr **[složka sbírky](/Katalog/cs/docs/k2/Settings#collection)**, kde jsou uložena všechna data sbírky.
-- Proto je obvykle nejlepším místem složka ve vašem uživatelském adresáři.
+- Proto je obvykle nejlepším místem složka ve vaší domovské složce.
 - Poznámka: po prvním spuštění je možné přepnout do jiného režimu správy dat.
 - Dialog lze také zavřít: aplikace se spustí bez sbírky a tu lze vybrat později na obrazovce **[Nastavení](/Katalog/cs/docs/k2/Settings)**.
 
 ### Vytvořte katalog
 - Aplikace se spustí na obrazovce **[Vytvořit](/Katalog/cs/docs/k2/Create)**.
-- Stačí vybrat složku, kterou chcete skenovat, abyste katalogizovali soubory (zde je vybrán adresář */home*),
+- Stačí vybrat složku, kterou chcete skenovat, abyste katalogizovali soubory (zde je vybrána složka */home*),
 - a klikněte na tlačítko **Vytvořit katalog**.
 ![Obrazovka Vytvořit s vybranou složkou](/img/k2/screen_create_01.png)
 - Zpráva potvrdí vytvoření a poskytne počet souborů a celkovou velikost souboru vybrané složky pro tento katalog.

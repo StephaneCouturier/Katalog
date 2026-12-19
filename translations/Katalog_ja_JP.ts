@@ -251,12 +251,11 @@
 (左側の選択パネルとドロップダウンリスト)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>ソースディレクトリが存在しません。</translation>
+        <translation type="vanished">ソースディレクトリが存在しません。</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Choose a different name.</source>
         <translation>ファイルの種類: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>サブディレクトリを含める: %1 → %2</translation>
+        <translation type="vanished">サブディレクトリを含める: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>隠しファイルを含める: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Choose a different name.</source>
         <translation>キャンセル済み</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>ソースフォルダが存在しません。</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>サブフォルダを含める: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>探索</translation>
@@ -1285,12 +1293,11 @@ Choose a different name.</source>
         <translation>&lt;br/&gt;&lt;b&gt;ファイルカタログを作成する準備ができました：&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- ドライブまたはディレクトリ全体を選択、&lt;br/&gt;2- オプションを選択、&lt;br/&gt;3- &apos;作成&apos;をクリック&lt;br/&gt;</translation>
+        <translation type="vanished">1- ドライブまたはディレクトリ全体を選択、&lt;br/&gt;2- オプションを選択、&lt;br/&gt;3- &apos;作成&apos;をクリック&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>新しい条件でカタログの内容を更新しますか？</translation>
     </message>
@@ -1533,7 +1540,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Katalog 3 へようこそ。ニュース、質問、フィードバックはプロジェクトのディスカッションで共有されています:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- ドライブまたはフォルダ全体を選択、&lt;br/&gt;2- オプションを選択、&lt;br/&gt;3- &apos;作成&apos;をクリック&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>名前</translation>
     </message>
@@ -2380,7 +2392,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>値</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>フォルダが存在しません。作成しますか？</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>無効なコレクションフォルダ</translation>
     </message>
@@ -2463,13 +2480,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;クリック：即座に停止（強制停止）&lt;/p&gt;&lt;p&gt;Ctrl+クリック：現在のカタログ後に停止（穏やかな停止）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>ソースディレクトリが存在しません。</translation>
+        <translation type="vanished">ソースディレクトリが存在しません。</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>ソースフォルダにファイルがありません。&lt;br/&gt;これは、ソースが空であるか、デバイスがこのフォルダにマウントされていないことを意味している可能性があります。&lt;br/&gt;それでも保存しますか（カタログは空になります）？</translation>
     </message>
@@ -2989,13 +3005,11 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>パス</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>ディレクトリ</translation>
+        <translation type="vanished">ディレクトリ</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>フィルタを表示/非表示</translation>
@@ -3159,7 +3173,13 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>階層内の選択したデバイスの下に新しい仮想デバイスを作成・挿入し、編集パネルを開きます。</translation>
     </message>
     <message>
-        <location line="+210"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>フォルダ</translation>
+    </message>
+    <message>
+        <location line="-2825"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3174,7 +3194,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>クリックしてファイルを開く</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>およびすべてのサブフォルダ</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3199,7 +3224,13 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>コンテンツオプションを選択</translation>
     </message>
     <message>
-        <location line="+2140"/>
+        <location line="+1863"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>フォルダを複製</translation>
+    </message>
+    <message>
+        <location line="+277"/>
         <source>Include empty</source>
         <translation>空のものを含める</translation>
     </message>
@@ -3502,7 +3533,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
         <translation>デバイス名</translation>
     </message>
@@ -3632,14 +3663,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>カタログを更新</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>ディレクトリを複製</translation>
+        <translation type="vanished">ディレクトリを複製</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4016,21 +4045,15 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>日付</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>この新しいカタログでカタログ化するディレクトリを選択</translation>
+        <translation type="vanished">この新しいカタログでカタログ化するディレクトリを選択</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>このコレクションのディレクトリを選択</translation>
+        <translation type="vanished">このコレクションのディレクトリを選択</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
+        <location line="-6274"/>
         <location line="+2406"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
         <location line="+240"/>
@@ -4113,23 +4136,21 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>削除に失敗しました</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>このカタログには分割するための直接のサブディレクトリがありません。</translation>
+        <translation type="vanished">このカタログには分割するための直接のサブディレクトリがありません。</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>カタログ &quot;%1&quot; を分割しますか？
+        <translation type="vanished">カタログ &quot;%1&quot; を分割しますか？
 
 これにより %2 個の新しいカタログ（サブディレクトリごとに1つとルートファイル用に1つ）が作成され、元のカタログが削除されます。
 この操作は元に戻せません。</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>分割に失敗しました：カタログが作成されませんでした。</translation>
@@ -4359,7 +4380,23 @@ Split was not performed.</source>
         <translation>完全再インデックス</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>このカタログには分割するための直接のサブフォルダがありません。</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>カタログ &quot;%1&quot; を分割しますか？
+
+これにより %2 個の新しいカタログ（サブフォルダごとに1つとルートファイル用に1つ）が作成され、元のカタログが削除されます。
+この操作は元に戻せません。</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>新しい条件でカタログ内容を更新しますか？
@@ -4475,7 +4512,7 @@ Split was not performed.</source>
         <translation>&lt;table&gt;&lt;br/&gt;&lt;b&gt;%1&lt;/b&gt;から選択されたアクティブなカタログが更新されました。&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+57"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
         <translation>各カタログの更新概要を表示しますか？</translation>
     </message>
@@ -4889,13 +4926,21 @@ Split was not performed.</source>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
-        <translation>検索ディレクトリが選択されました</translation>
+        <source>Search Folder selected</source>
+        <translation>検索フォルダが選択されました</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>Selected Folder</source>
+        <translation>選択されたフォルダ</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">検索ディレクトリが選択されました</translation>
+    </message>
+    <message>
         <source>Selected Directory</source>
-        <translation>選択されたディレクトリ</translation>
+        <translation type="vanished">選択されたディレクトリ</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4917,11 +4962,23 @@ Split was not performed.</source>
         <translation type="vanished">このディレクトリを削除</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-515"/>
         <source>Select the directory to exclude</source>
-        <translation>除外するディレクトリを選択</translation>
+        <translation type="vanished">除外するディレクトリを選択</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>この新しいカタログでカタログ化するフォルダを選択</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+145"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
+        <source>Select the folder to exclude</source>
+        <translation>除外するフォルダを選択</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4946,7 +5003,12 @@ Split was not performed.</source>
         <translation>この新しいカタログのストレージを選択してください。&lt;br/&gt;（左側の選択パネルとドロップダウンリスト）</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>ソースフォルダが存在しません。</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>この名前のカタログは既に存在します：&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4971,7 +5033,7 @@ Split was not performed.</source>
         <translation>保存</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Katalogへようこそ！&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;初回実行のようです。&lt;br/&gt;&lt;br/&gt;以下の設定が適用されました：&lt;br/&gt; - 言語: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - テーマ: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;これらは%3タブで変更できます。</translation>
     </message>
@@ -5004,7 +5066,7 @@ Split was not performed.</source>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
         <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-157"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
         <location line="+107"/>
         <location line="+9"/>
         <location line="+127"/>
@@ -5032,15 +5094,11 @@ Split was not performed.</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;デバイスが利用可能な場合、選択したカタログのファイルを更新します&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1133"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../core/search.cpp" line="-2"/>
         <source>Directory</source>
-        <translation>ディレクトリ</translation>
+        <translation type="vanished">ディレクトリ</translation>
     </message>
     <message>
-        <location line="-7499"/>
+        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
         <translation>検索テキストから _ - . , などの文字を削除</translation>
     </message>
@@ -5103,7 +5161,13 @@ Split was not performed.</source>
         <translation>新規作成...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
+        <source>Select the folder for this collection</source>
+        <translation>このコレクションのフォルダを選択</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>このコレクションのデータベースファイルを選択または作成</translation>
@@ -5117,7 +5181,7 @@ Split was not performed.</source>
     <message>
         <location line="+36"/>
         <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+126"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
         <translation>データベースファイルを開けませんでした：%1</translation>
     </message>
@@ -5128,8 +5192,12 @@ Split was not performed.</source>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- ドライブまたはフォルダ全体を選択、&lt;br/&gt;2- オプションを選択、&lt;br/&gt;3- &apos;作成&apos;をクリック&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- ドライブまたはディレクトリ全体を選択、&lt;br/&gt;2- オプションを選択、&lt;br/&gt;3- &apos;作成&apos;をクリック&lt;br/&gt;</translation>
+        <translation type="vanished">1- ドライブまたはディレクトリ全体を選択、&lt;br/&gt;2- オプションを選択、&lt;br/&gt;3- &apos;作成&apos;をクリック&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
@@ -5189,7 +5257,7 @@ Split was not performed.</source>
         <translation>次の検索を高速化するため、起動時に最後に選択したカタログをプリロード</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
         <translation>ファイルをゴミ箱に移動</translation>
     </message>
@@ -5357,12 +5425,11 @@ to the trash?</source>
         <translation>フォルダを表示</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>およびすべてのサブフォルダ</translation>
+        <translation type="vanished">およびすべてのサブフォルダ</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>フォルダを最初に並べる</translation>
     </message>
@@ -5378,7 +5445,7 @@ to the trash?</source>
     </message>
     <message>
         <location line="+547"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>並び順値</translation>
     </message>
@@ -5462,12 +5529,11 @@ to the trash?</source>
         <translation>ローカルディスク</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>ディレクトリが存在しません。作成しますか？</translation>
+        <translation type="vanished">ディレクトリが存在しません。作成しますか？</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>データベースファイルが存在しません。作成しますか？</translation>
     </message>
@@ -5920,9 +5986,13 @@ to the trash?</source>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>サブディレクトリでカタログを分割</translation>
+        <translation type="vanished">サブディレクトリでカタログを分割</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>サブフォルダでカタログを分割</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5991,13 +6061,17 @@ to the trash?</source>
         <translation>検索エラー</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>フォルダ</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-2"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>カタログ名</translation>
     </message>
@@ -6617,7 +6691,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>再開</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>フォルダを複製</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
@@ -6648,12 +6727,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>複製</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>ディレクトリを複製</translation>
+        <translation type="vanished">ディレクトリを複製</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>複製</translation>
     </message>
@@ -6775,7 +6853,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>例: Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>フォルダ</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>厳密なコピー</translation>
     </message>
@@ -6810,12 +6893,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>ソースドライブを直接スキャン（接続されたソースが必要）</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>ディレクトリ</translation>
+        <translation type="vanished">ディレクトリ</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>空のものを含める</translation>
     </message>
@@ -7065,8 +7147,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>サブフォルダを含める</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>サブディレクトリを含める</translation>
+        <translation type="vanished">サブディレクトリを含める</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7110,6 +7196,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>除外するパスまたは名前</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>グローバル除外フォルダ</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">除外するパスまたはテキスト</translation>
     </message>
@@ -7122,7 +7213,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">除外するパス</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>追加</translation>
@@ -7149,12 +7240,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>展開</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>グローバル除外ディレクトリ</translation>
+        <translation type="vanished">グローバル除外ディレクトリ</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>グローバルに除外するパス</translation>
     </message>
@@ -7277,12 +7367,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>なし</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>サブディレクトリを含める</translation>
+        <translation type="vanished">サブディレクトリを含める</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>隠しファイルを含める</translation>
     </message>
@@ -7339,7 +7428,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">除外するパス</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>サブフォルダを含める</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>追加</translation>
     </message>
@@ -7438,12 +7532,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>カタログを分割</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>&lt;b&gt;%1&lt;/b&gt; をサブディレクトリ別にサブカタログへ分割しますか？&lt;br/&gt;&lt;br/&gt;直下の各サブディレクトリごとに 1 つのサブカタログが作成され、元のカタログは削除されます。この操作は元に戻せません。</translation>
+        <translation type="vanished">&lt;b&gt;%1&lt;/b&gt; をサブディレクトリ別にサブカタログへ分割しますか？&lt;br/&gt;&lt;br/&gt;直下の各サブディレクトリごとに 1 つのサブカタログが作成され、元のカタログは削除されます。この操作は元に戻せません。</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>分割</translation>
     </message>
@@ -7607,7 +7700,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>MIME検証が完了しました。&lt;br/&gt;ファイル拡張子と実際のコンテンツの間に%1件の不一致が見つかりました。&lt;br/&gt;&lt;br/&gt;レポートの保存先：&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>&lt;b&gt;%1&lt;/b&gt; をサブフォルダ別にサブカタログへ分割しますか？&lt;br/&gt;&lt;br/&gt;直下の各サブフォルダごとに 1 つのサブカタログが作成され、元のカタログは削除されます。この操作は元に戻せません。</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>MIME検証完了</translation>
     </message>
@@ -7702,9 +7800,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>MIMEタイプを検証</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>サブディレクトリでカタログを分割</translation>
+        <translation type="vanished">サブディレクトリでカタログを分割</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>サブフォルダでカタログを分割</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7806,8 +7908,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>フォルダを表示</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">およびすべてのサブフォルダ</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>およびすべてのサブフォルダ</translation>
     </message>
     <message>
@@ -8033,9 +8139,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>このフォルダにタグを付ける</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>ディレクトリ</translation>
+        <translation type="vanished">ディレクトリ</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>フォルダ</translation>
     </message>
     <message>
         <location line="+32"/>

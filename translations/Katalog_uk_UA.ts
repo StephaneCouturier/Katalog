@@ -251,12 +251,11 @@
 (Панель вибору ліворуч і розкривний список)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>Вихідний каталог не існує.</translation>
+        <translation type="vanished">Вихідний каталог не існує.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Choose a different name.</source>
         <translation>Тип файлу: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Включати підкаталоги: %1 → %2</translation>
+        <translation type="vanished">Включати підкаталоги: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Включати приховані: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Choose a different name.</source>
         <translation>Скасовано</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>Вихідна тека не існує.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Включати підтеки: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Переглянути</translation>
@@ -1285,12 +1293,11 @@ Choose a different name.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Готовий до створення каталогу файлів:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Виберіть весь диск або каталог, &lt;br/&gt;2- виберіть параметри, і &lt;br/&gt;3- натисніть &apos;Створити&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Виберіть весь диск або каталог, &lt;br/&gt;2- виберіть параметри, і &lt;br/&gt;3- натисніть &apos;Створити&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>Оновити вміст каталогу за новими критеріями?</translation>
     </message>
@@ -1533,7 +1540,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Ласкаво просимо до Katalog 3. Новини, запитання та відгуки публікуються в обговореннях проєкту:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Виберіть весь диск або теку, &lt;br/&gt;2- виберіть параметри, і &lt;br/&gt;3- натисніть &apos;Створити&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Назва</translation>
     </message>
@@ -2380,7 +2392,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Значення</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>Тека не існує. Створити її?</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>Недійсна Тека Збірки</translation>
     </message>
@@ -2463,13 +2480,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Клік: Зупинити негайно (жорстка зупинка)&lt;/p&gt;&lt;p&gt;Ctrl+Клік: Зупинити після поточного каталогу (м&apos;яка зупинка)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>Вихідний каталог не існує.</translation>
+        <translation type="vanished">Вихідний каталог не існує.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Вихідна тека не містить жодного файлу.&lt;br/&gt;Це може означати, що джерело порожнє або пристрій не підключений до цієї теки.&lt;br/&gt;Чи хочете зберегти це в будь-якому випадку (каталог буде порожнім)?</translation>
     </message>
@@ -2989,13 +3005,11 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Шлях</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Каталоги</translation>
+        <translation type="vanished">Каталоги</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>Показати/Приховати фільтри</translation>
@@ -3159,7 +3173,13 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Створити та вставити новий віртуальний пристрій під вибраним пристроєм в ієрархії та відкрити панель редагування.</translation>
     </message>
     <message>
-        <location line="+210"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Теки</translation>
+    </message>
+    <message>
+        <location line="-2825"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3174,7 +3194,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Клацніть, щоб відкрити файл</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>та всі підтеки</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3199,7 +3224,13 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Вибрати параметри вмісту</translation>
     </message>
     <message>
-        <location line="+2140"/>
+        <location line="+1863"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>Реплікувати теки</translation>
+    </message>
+    <message>
+        <location line="+277"/>
         <source>Include empty</source>
         <translation>Включити порожні</translation>
     </message>
@@ -3502,7 +3533,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
         <translation>Назва пристрою</translation>
     </message>
@@ -3632,14 +3663,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Оновити каталоги</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>Реплікувати папки</translation>
+        <translation type="vanished">Реплікувати папки</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4016,21 +4045,15 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Дата</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Вибрати каталог для каталогізації в цьому новому каталозі</translation>
+        <translation type="vanished">Вибрати каталог для каталогізації в цьому новому каталозі</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>Вибрати каталог для цієї збірки</translation>
+        <translation type="vanished">Вибрати каталог для цієї збірки</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
+        <location line="-6274"/>
         <location line="+2406"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
         <location line="+240"/>
@@ -4113,23 +4136,21 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Видалення не вдалося</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Цей каталог не має безпосередніх підкаталогів для розділення.</translation>
+        <translation type="vanished">Цей каталог не має безпосередніх підкаталогів для розділення.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Розділити каталог &quot;%1&quot;?
+        <translation type="vanished">Розділити каталог &quot;%1&quot;?
 
 Це створить %2 нових каталогів (по одному для кожного підкаталогу плюс один для кореневих файлів) і видалить оригінал.
 Цю операцію не можна скасувати.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Розділення не вдалося: каталоги не були створені.</translation>
@@ -4359,7 +4380,23 @@ Split was not performed.</source>
         <translation>Повне переіндексування</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Цей каталог не має безпосередніх підтек для розділення.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Розділити каталог &quot;%1&quot;?
+
+Це створить %2 нових каталогів (по одному для кожної підтеки плюс один для кореневих файлів) і видалить оригінал.
+Цю операцію не можна скасувати.</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>Оновити вміст каталогу з новими критеріями?
@@ -4475,7 +4512,7 @@ Split was not performed.</source>
         <translation>&lt;table&gt;&lt;br/&gt;Вибрані активні каталоги з &lt;b&gt;%1&lt;/b&gt; оновлено.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+57"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
         <translation>Чи бажаєте ви отримати звіт про оновлення для кожного каталогу?</translation>
     </message>
@@ -4889,13 +4926,21 @@ Split was not performed.</source>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
-        <translation>Каталог пошуку вибраний</translation>
+        <source>Search Folder selected</source>
+        <translation>Теку пошуку вибрано</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>Selected Folder</source>
+        <translation>Вибрана тека</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Каталог пошуку вибраний</translation>
+    </message>
+    <message>
         <source>Selected Directory</source>
-        <translation>Вибраний каталог</translation>
+        <translation type="vanished">Вибраний каталог</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4917,11 +4962,23 @@ Split was not performed.</source>
         <translation type="vanished">Видалити цей каталог</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-515"/>
         <source>Select the directory to exclude</source>
-        <translation>Виберіть папку для виключення</translation>
+        <translation type="vanished">Виберіть папку для виключення</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Вибрати теку для каталогізації в цьому новому каталозі</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+145"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
+        <source>Select the folder to exclude</source>
+        <translation>Виберіть теку для виключення</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4946,7 +5003,12 @@ Split was not performed.</source>
         <translation>Виберіть сховище для цього нового каталогу.&lt;br/&gt;(Панель вибору зліва та випадаючий список)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>Вихідна тека не існує.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>Каталог з такою назвою вже існує:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4971,7 +5033,7 @@ Split was not performed.</source>
         <translation>Зберегти</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Ласкаво просимо до Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Схоже, це перший запуск.&lt;br/&gt;&lt;br/&gt;Застосовано наступні параметри:&lt;br/&gt; - Мова: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Тема: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ви можете змінити їх на вкладці %3.</translation>
     </message>
@@ -5004,7 +5066,7 @@ Split was not performed.</source>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
         <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-157"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
         <location line="+107"/>
         <location line="+9"/>
         <location line="+127"/>
@@ -5032,15 +5094,11 @@ Split was not performed.</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Оновити файли вибраного каталогу, якщо пристрій доступний&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1133"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../core/search.cpp" line="-2"/>
         <source>Directory</source>
-        <translation>Каталог</translation>
+        <translation type="vanished">Каталог</translation>
     </message>
     <message>
-        <location line="-7499"/>
+        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
         <translation>Очистити текст пошуку від символів, таких як _ - . ,</translation>
     </message>
@@ -5103,7 +5161,13 @@ Split was not performed.</source>
         <translation>Створити новий...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
+        <source>Select the folder for this collection</source>
+        <translation>Вибрати теку для цієї збірки</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>Виберіть або створіть файл бази даних для цієї збірки</translation>
@@ -5117,7 +5181,7 @@ Split was not performed.</source>
     <message>
         <location line="+36"/>
         <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+126"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
         <translation>Не вдалося відкрити файл бази даних: %1</translation>
     </message>
@@ -5128,8 +5192,12 @@ Split was not performed.</source>
     </message>
     <message>
         <location line="+1"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Виберіть весь диск або теку, &lt;br/&gt;2- виберіть параметри, і &lt;br/&gt;3- натисніть &apos;Створити&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Виберіть весь диск або каталог, &lt;br/&gt;2- виберіть параметри, і &lt;br/&gt;3- натисніть &apos;Створити&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Виберіть весь диск або каталог, &lt;br/&gt;2- виберіть параметри, і &lt;br/&gt;3- натисніть &apos;Створити&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
@@ -5189,7 +5257,7 @@ Split was not performed.</source>
         <translation>Попередньо завантажити останні вибрані каталоги при запуску для прискорення наступного пошуку</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
         <translation>Перемістити файл у кошик</translation>
     </message>
@@ -5358,12 +5426,11 @@ to the trash?</source>
         <translation>Показати теки</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>та всі підтеки</translation>
+        <translation type="vanished">та всі підтеки</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>Спочатку теки</translation>
     </message>
@@ -5379,7 +5446,7 @@ to the trash?</source>
     </message>
     <message>
         <location line="+547"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>значенняПорядку</translation>
     </message>
@@ -5463,12 +5530,11 @@ to the trash?</source>
         <translation>Локальний диск</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>Каталог не існує. Створити його?</translation>
+        <translation type="vanished">Каталог не існує. Створити його?</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>Файл бази даних не існує. Створити його?</translation>
     </message>
@@ -5921,9 +5987,13 @@ to the trash?</source>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Розділити каталог за підкаталогом</translation>
+        <translation type="vanished">Розділити каталог за підкаталогом</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Розділити каталог за підтекою</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5992,13 +6062,17 @@ to the trash?</source>
         <translation>Помилка пошуку</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Тека</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-2"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Назва каталогу</translation>
     </message>
@@ -6618,7 +6692,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Продовжити</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Реплікувати теки</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Скасувати</translation>
@@ -6649,12 +6728,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Дублювати</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Реплікувати папки</translation>
+        <translation type="vanished">Реплікувати папки</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Реплікувати</translation>
     </message>
@@ -6776,7 +6854,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>напр. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Теки</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Суворе копіювання</translation>
     </message>
@@ -6811,12 +6894,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Сканувати початковий диск напряму (потрібне підключене джерело)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Каталоги</translation>
+        <translation type="vanished">Каталоги</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Включити порожні</translation>
     </message>
@@ -7066,8 +7148,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="-39"/>
+        <source>Include subfolders</source>
+        <translation>Включати підтеки</translation>
+    </message>
+    <message>
         <source>Include subdirectories</source>
-        <translation>Включати підкаталоги</translation>
+        <translation type="vanished">Включати підкаталоги</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7111,6 +7197,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Шлях або назва для виключення</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Глобальна тека виключень</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Шлях або текст для виключення</translation>
     </message>
@@ -7123,7 +7214,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Шлях для виключення</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Додати</translation>
@@ -7150,12 +7241,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Розгорнути</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Глобальний каталог виключень</translation>
+        <translation type="vanished">Глобальний каталог виключень</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Шлях для глобального виключення</translation>
     </message>
@@ -7278,12 +7368,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Немає</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Включати підкаталоги</translation>
+        <translation type="vanished">Включати підкаталоги</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Включати приховані файли</translation>
     </message>
@@ -7340,7 +7429,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Шлях для виключення</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Включати підтеки</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Додати</translation>
     </message>
@@ -7439,12 +7533,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Розділити каталог</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>Розділити &lt;b&gt;%1&lt;/b&gt; на підкаталоги за підкаталогом?&lt;br/&gt;&lt;br/&gt;Це створить по одному підкаталогу для кожного безпосереднього підкаталогу та видалить початковий каталог. Цю дію не можна скасувати.</translation>
+        <translation type="vanished">Розділити &lt;b&gt;%1&lt;/b&gt; на підкаталоги за підкаталогом?&lt;br/&gt;&lt;br/&gt;Це створить по одному підкаталогу для кожного безпосереднього підкаталогу та видалить початковий каталог. Цю дію не можна скасувати.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Розділити</translation>
     </message>
@@ -7608,7 +7701,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>MIME перевірку завершено.&lt;br/&gt;Знайдено %1 невідповідність(-ей) між розширеннями файлів та фактичним вмістом.&lt;br/&gt;&lt;br/&gt;Звіт збережено в:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>Розділити &lt;b&gt;%1&lt;/b&gt; на підкаталоги за підтекою?&lt;br/&gt;&lt;br/&gt;Це створить по одному підкаталогу для кожної безпосередньої підтеки та видалить початковий каталог. Цю дію не можна скасувати.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>Перевірка MIME Завершена</translation>
     </message>
@@ -7703,9 +7801,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Перевірити типи MIME</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
-        <translation>Розділити каталог за підкаталогом</translation>
+        <translation type="vanished">Розділити каталог за підкаталогом</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
+        <translation>Розділити каталог за підтекою</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7807,8 +7909,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Показати теки</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">та всі підтеки</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>та всі підтеки</translation>
     </message>
     <message>
@@ -8034,9 +8140,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Позначити цю теку міткою</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
-        <translation>Каталоги</translation>
+        <translation type="vanished">Каталоги</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
+        <translation>Теки</translation>
     </message>
     <message>
         <location line="+32"/>

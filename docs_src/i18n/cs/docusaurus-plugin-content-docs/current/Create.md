@@ -44,7 +44,7 @@ Katalog lze omezit na jeden typ souborů.
 
 Typ souboru se určuje podle jeho **přípony** pomocí databáze MIME systému: rozpoznávají se stovky formátů a s aktualizacemi systému i nové. Díky tomu je indexace rychlá. Soubor s chybnou nebo chybějící příponou proto může dostat nesprávný typ.
 
-### Zahrnout podadresáře {#include-subdirectories}
+### Zahrnout podsložky {#include-subfolders}
 Zaškrtnuto (výchozí): indexují se soubory všech podsložek. Nezaškrtnuto: pouze soubory přímo ve zdrojové cestě.
 
 ### Zahrnout skryté soubory {#include-hidden-files}
@@ -81,7 +81,7 @@ Seznam se ukládá spolu s katalogem.
 ## Globální parametry {#global-parameters}
 Sekce *Globální parametry* obsahuje nastavení společná pro **všechny katalogy** sbírky. Tlačítko na řádku jejího nadpisu ji sbalí nebo rozbalí.
 
-### Globální vyloučení složek {#exclude-directories}
+### Globální vyloučení složek {#exclude-folders}
 Cesty vyloučené z **každého katalogu**, při jeho vytvoření i při každé aktualizaci.<br/>
 Zadejte cestu do *Cesta ke globálnímu vyloučení* (nebo použijte *Vyberte cestu*) a klikněte na *Přidat*. *Odebrat* vedle položky ji odebere.
 

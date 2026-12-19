@@ -251,12 +251,11 @@
 (Selectiepaneel links en keuzelijst)</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>The source directory does not exist.</source>
-        <translation>De bronmap bestaat niet.</translation>
+        <translation type="vanished">De bronmap bestaat niet.</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+12"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -399,12 +398,11 @@ Kies een andere naam.</translation>
         <translation>Bestandstype: %1 → %2</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Include subdirectories: %1 → %2</source>
-        <translation>Submappen opnemen: %1 → %2</translation>
+        <translation type="vanished">Submappen opnemen: %1 → %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+10"/>
         <source>Include hidden: %1 → %2</source>
         <translation>Verborgen opnemen: %1 → %2</translation>
     </message>
@@ -535,7 +533,17 @@ Kies een andere naam.</translation>
         <translation>Geannuleerd</translation>
     </message>
     <message>
-        <location line="-1340"/>
+        <location line="-3104"/>
+        <source>The source folder does not exist.</source>
+        <translation>De bronmap bestaat niet.</translation>
+    </message>
+    <message>
+        <location line="+1528"/>
+        <source>Include subfolders: %1 → %2</source>
+        <translation>Submappen opnemen: %1 → %2</translation>
+    </message>
+    <message>
+        <location line="+236"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Verkennen</translation>
@@ -1285,12 +1293,11 @@ Kies een andere naam.</translation>
         <translation>&lt;br/&gt;&lt;b&gt;Klaar om een bestandscatalogus te maken:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Selecteer een volledige schijf of map, &lt;br/&gt;2- selecteer opties, en &lt;br/&gt;3- klik op &apos;Maken&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Selecteer een volledige schijf of map, &lt;br/&gt;2- selecteer opties, en &lt;br/&gt;3- klik op &apos;Maken&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+139"/>
         <source>Update the catalog content with the new criteria?</source>
         <translation>De catalogusinhoud bijwerken met de nieuwe criteria?</translation>
     </message>
@@ -1533,7 +1540,12 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Welkom bij Katalog 3. Nieuws, vragen en feedback worden gedeeld in de discussies van het project:</translation>
     </message>
     <message>
-        <location line="+784"/>
+        <location line="+140"/>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation>1- Selecteer een volledige schijf of map, &lt;br/&gt;2- selecteer opties, en &lt;br/&gt;3- klik op &apos;Maken&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <location line="+644"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>
@@ -2380,7 +2392,12 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Waarde</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
+        <source>The folder does not exist. Create it?</source>
+        <translation>De map bestaat niet. Aanmaken?</translation>
+    </message>
+    <message>
+        <location line="+87"/>
         <source>Invalid Collection Folder</source>
         <translation>Ongeldige verzamelingsmap</translation>
     </message>
@@ -2463,13 +2480,12 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klik: Stop onmiddellijk (harde stop)&lt;/p&gt;&lt;p&gt;Ctrl+Klik: Stop na huidige catalogus (zachte stop)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-234"/>
         <source>The source directory does not exist.</source>
-        <translation>De bronmap bestaat niet.</translation>
+        <translation type="vanished">De bronmap bestaat niet.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>De bronmap bevat geen enkel bestand.&lt;br/&gt;Dit kan betekenen dat de bron leeg is of het apparaat niet is aangekoppeld aan deze map.&lt;br/&gt;Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     </message>
@@ -2989,13 +3005,11 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Pad</translation>
     </message>
     <message>
-        <location line="-4359"/>
-        <location line="+2915"/>
         <source>Directories</source>
-        <translation>Mappen</translation>
+        <translation type="vanished">Mappen</translation>
     </message>
     <message>
-        <location line="-9693"/>
+        <location line="-11137"/>
         <location line="+11324"/>
         <source>Show/Hide Filters</source>
         <translation>Filters tonen/verbergen</translation>
@@ -3159,7 +3173,13 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Maak en voeg een nieuw virtueel apparaat toe onder het geselecteerde apparaat in de hiërarchie en open het bewerkingspaneel.</translation>
     </message>
     <message>
-        <location line="+210"/>
+        <location line="+120"/>
+        <location line="+2915"/>
+        <source>Folders</source>
+        <translation>Mappen</translation>
+    </message>
+    <message>
+        <location line="-2825"/>
         <location line="+1559"/>
         <location line="+845"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
@@ -3174,7 +3194,12 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Klik om het bestand te openen</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+91"/>
+        <source>and all subfolders</source>
+        <translation>en alle submappen</translation>
+    </message>
+    <message>
+        <location line="+118"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
         <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
@@ -3199,7 +3224,13 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Selecteer inhoudopties</translation>
     </message>
     <message>
-        <location line="+2140"/>
+        <location line="+1863"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
+        <source>Replicate folders</source>
+        <translation>Mappen repliceren</translation>
+    </message>
+    <message>
+        <location line="+277"/>
         <source>Include empty</source>
         <translation>Lege opnemen</translation>
     </message>
@@ -3502,7 +3533,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     </message>
     <message>
         <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
         <translation>Apparaatnaam</translation>
     </message>
@@ -3632,14 +3663,12 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Catalogi bijwerken</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1291"/>
         <source>Replicate directories</source>
-        <translation>Mappen repliceren</translation>
+        <translation type="vanished">Mappen repliceren</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
+        <location line="+32"/>
+        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
@@ -4016,21 +4045,15 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Datum</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Selecteer de map die in deze nieuwe catalogus geïndexeerd moet worden</translation>
+        <translation type="vanished">Selecteer de map die in deze nieuwe catalogus geïndexeerd moet worden</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>Selecteer de map voor deze verzameling</translation>
+        <translation type="vanished">Selecteer de map voor deze verzameling</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
+        <location line="-6274"/>
         <location line="+2406"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
         <location line="+240"/>
@@ -4113,23 +4136,21 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Verwijderen mislukt</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>This catalog has no immediate sub-directories to split by.</source>
-        <translation>Deze catalogus heeft geen directe submappen om op te splitsen.</translation>
+        <translation type="vanished">Deze catalogus heeft geen directe submappen om op te splitsen.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per sub-directory plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Catalogus &quot;%1&quot; splitsen?
+        <translation type="vanished">Catalogus &quot;%1&quot; splitsen?
 
 Hiermee worden %2 nieuwe catalogi gemaakt (één per submap plus één voor rootbestanden) en het origineel verwijderd.
 Deze bewerking kan niet ongedaan worden gemaakt.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+40"/>
         <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Splitsen mislukt: er zijn geen catalogi gemaakt.</translation>
@@ -4359,7 +4380,23 @@ Splitsen is niet uitgevoerd.</translation>
         <translation>Volledig herindexeren</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-2249"/>
+        <source>This catalog has no immediate subfolders to split by.</source>
+        <translation>Deze catalogus heeft geen directe submappen om op te splitsen.</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Split catalog &quot;%1&quot;?
+
+This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
+This operation cannot be undone.</source>
+        <translation>Catalogus &quot;%1&quot; splitsen?
+
+Hiermee worden %2 nieuwe catalogi gemaakt (één per submap plus één voor rootbestanden) en het origineel verwijderd.
+Deze bewerking kan niet ongedaan worden gemaakt.</translation>
+    </message>
+    <message>
+        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
         <translation>De catalogusinhoud bijwerken met de nieuwe criteria?
@@ -4475,7 +4512,7 @@ Splitsen is niet uitgevoerd.</translation>
         <translation>&lt;table&gt;&lt;br/&gt;Geselecteerde actieve catalogi van &lt;b&gt;%1&lt;/b&gt; zijn bijgewerkt.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+57"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
         <translation>Wilt u een samenvatting van de updates voor elke catalogus?</translation>
     </message>
@@ -4889,13 +4926,21 @@ Splitsen is niet uitgevoerd.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Search Directory selected</source>
+        <source>Search Folder selected</source>
         <translation>Zoekmap geselecteerd</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Selected Directory</source>
+        <source>Selected Folder</source>
         <translation>Geselecteerde map</translation>
+    </message>
+    <message>
+        <source>Search Directory selected</source>
+        <translation type="vanished">Zoekmap geselecteerd</translation>
+    </message>
+    <message>
+        <source>Selected Directory</source>
+        <translation type="vanished">Geselecteerde map</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4917,10 +4962,22 @@ Splitsen is niet uitgevoerd.</translation>
         <translation type="vanished">Deze map verwijderen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-515"/>
         <source>Select the directory to exclude</source>
+        <translation type="vanished">Selecteer de map om uit te sluiten</translation>
+    </message>
+    <message>
+        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
+        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
+        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
+        <source>Select the folder to be cataloged in this new catalog</source>
+        <translation>Selecteer de map die in deze nieuwe catalogus geïndexeerd moet worden</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+145"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
+        <source>Select the folder to exclude</source>
         <translation>Selecteer de map om uit te sluiten</translation>
     </message>
     <message>
@@ -4946,7 +5003,12 @@ Splitsen is niet uitgevoerd.</translation>
         <translation>Selecteer een opslag voor deze nieuwe catalogus.&lt;br/&gt;(Selectiepaneel links en dropdown lijst)</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+9"/>
+        <source>The source folder does not exist.</source>
+        <translation>De bronmap bestaat niet.</translation>
+    </message>
+    <message>
+        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
         <translation>Er bestaat al een catalogus met deze naam:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
@@ -4971,7 +5033,7 @@ Splitsen is niet uitgevoerd.</translation>
         <translation>Opslaan</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
+        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Welkom bij Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Het lijkt erop dat dit de eerste keer is dat het programma wordt uitgevoerd.&lt;br/&gt;&lt;br/&gt;De volgende instellingen zijn toegepast:&lt;br/&gt; - Taal: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Thema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;U kunt deze wijzigen in het tabblad %3.</translation>
     </message>
@@ -5004,7 +5066,7 @@ Splitsen is niet uitgevoerd.</translation>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
         <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-157"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
         <location line="+107"/>
         <location line="+9"/>
         <location line="+127"/>
@@ -5032,15 +5094,11 @@ Splitsen is niet uitgevoerd.</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Werk de bestanden van de geselecteerde catalogus bij, als het apparaat beschikbaar is&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1133"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../core/search.cpp" line="-2"/>
         <source>Directory</source>
-        <translation>Map</translation>
+        <translation type="vanished">Map</translation>
     </message>
     <message>
-        <location line="-7499"/>
+        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
         <translation>Reinig de zoektekst van tekens zoals _ - . ,</translation>
     </message>
@@ -5103,7 +5161,13 @@ Splitsen is niet uitgevoerd.</translation>
         <translation>Nieuwe maken...</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+15"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
+        <source>Select the folder for this collection</source>
+        <translation>Selecteer de map voor deze verzameling</translation>
+    </message>
+    <message>
+        <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
         <translation>Selecteer of maak een databasebestand voor deze verzameling</translation>
@@ -5117,7 +5181,7 @@ Splitsen is niet uitgevoerd.</translation>
     <message>
         <location line="+36"/>
         <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+126"/>
+        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
         <translation>Kan het databasebestand niet openen: %1</translation>
     </message>
@@ -5128,8 +5192,12 @@ Splitsen is niet uitgevoerd.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation>1- Selecteer een volledige schijf of map, &lt;br/&gt;2- selecteer opties, en &lt;br/&gt;3- klik op &apos;Maken&apos;&lt;br/&gt;</translation>
+    </message>
+    <message>
+        <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
+        <translation type="vanished">1- Selecteer een volledige schijf of map, &lt;br/&gt;2- selecteer opties, en &lt;br/&gt;3- klik op &apos;Maken&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
@@ -5189,7 +5257,7 @@ Splitsen is niet uitgevoerd.</translation>
         <translation>Laatst geselecteerde catalogi voorladen bij opstarten om volgende zoekopdracht te versnellen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
         <translation>Bestand naar prullenbak verplaatsen</translation>
     </message>
@@ -5357,12 +5425,11 @@ naar de prullenbak verplaatsen?</translation>
         <translation>Mappen weergeven</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>en alle submappen</translation>
+        <translation type="vanished">en alle submappen</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+41"/>
         <source>Order folders first</source>
         <translation>Mappen eerst sorteren</translation>
     </message>
@@ -5378,7 +5445,7 @@ naar de prullenbak verplaatsen?</translation>
     </message>
     <message>
         <location line="+547"/>
-        <location filename="../core/search.cpp" line="+3"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>sorteerwaarde</translation>
     </message>
@@ -5462,12 +5529,11 @@ naar de prullenbak verplaatsen?</translation>
         <translation>Lokale schijf</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>The directory does not exist. Create it?</source>
-        <translation>De map bestaat niet. Aanmaken?</translation>
+        <translation type="vanished">De map bestaat niet. Aanmaken?</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
         <translation>Het databasebestand bestaat niet. Aanmaken?</translation>
     </message>
@@ -5920,8 +5986,12 @@ naar de prullenbak verplaatsen?</translation>
         <translation>Filelight</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by sub-directory</source>
+        <translation type="vanished">Catalogus splitsen op submap</translation>
+    </message>
+    <message>
+        <location line="-81"/>
+        <source>Split catalog by subfolder</source>
         <translation>Catalogus splitsen op submap</translation>
     </message>
     <message>
@@ -5991,13 +6061,17 @@ naar de prullenbak verplaatsen?</translation>
         <translation>Zoekfout</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
+        <location line="+964"/>
+        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Map</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location filename="../core/search.cpp" line="-2"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
+        <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Catalogusnaam</translation>
     </message>
@@ -6617,7 +6691,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Hervatten</translation>
     </message>
     <message>
-        <location line="-433"/>
+        <location line="+49"/>
+        <source>Replicate folders</source>
+        <translation>Mappen repliceren</translation>
+    </message>
+    <message>
+        <location line="-482"/>
         <location line="+439"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
@@ -6648,12 +6727,11 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Dupliceren</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Replicate directories</source>
-        <translation>Mappen repliceren</translation>
+        <translation type="vanished">Mappen repliceren</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Repliceren</translation>
     </message>
@@ -6775,7 +6853,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>bijv. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+28"/>
+        <source>Folders</source>
+        <translation>Mappen</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Strict copy</source>
         <translation>Strikte kopie</translation>
     </message>
@@ -6810,12 +6893,11 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Bronstation rechtstreeks scannen (vereist verbonden bron)</translation>
     </message>
     <message>
-        <location line="-28"/>
         <source>Directories</source>
-        <translation>Mappen</translation>
+        <translation type="vanished">Mappen</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-25"/>
         <source>Include empty</source>
         <translation>Lege opnemen</translation>
     </message>
@@ -7065,8 +7147,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     </message>
     <message>
         <location line="-39"/>
-        <source>Include subdirectories</source>
+        <source>Include subfolders</source>
         <translation>Submappen opnemen</translation>
+    </message>
+    <message>
+        <source>Include subdirectories</source>
+        <translation type="vanished">Submappen opnemen</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7110,6 +7196,11 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Uit te sluiten pad of naam</translation>
     </message>
     <message>
+        <location line="+71"/>
+        <source>Global exclude folder</source>
+        <translation>Globale uitsluitingsmap</translation>
+    </message>
+    <message>
         <source>Path or text to exclude</source>
         <translation type="vanished">Uit te sluiten pad of tekst</translation>
     </message>
@@ -7122,7 +7213,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation type="vanished">Uit te sluiten pad</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-58"/>
         <location line="+81"/>
         <source>Add</source>
         <translation>Toevoegen</translation>
@@ -7149,12 +7240,11 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Uitklappen</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Global exclude directory</source>
-        <translation>Globale uitsluitingsmap</translation>
+        <translation type="vanished">Globale uitsluitingsmap</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+18"/>
         <source>Path to exclude globally</source>
         <translation>Globaal uit te sluiten pad</translation>
     </message>
@@ -7277,12 +7367,11 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Geen</translation>
     </message>
     <message>
-        <location line="-43"/>
         <source>Include subdirectories</source>
-        <translation>Submappen opnemen</translation>
+        <translation type="vanished">Submappen opnemen</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-36"/>
         <source>Include hidden files</source>
         <translation>Verborgen bestanden opnemen</translation>
     </message>
@@ -7339,7 +7428,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation type="vanished">Uit te sluiten pad</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-64"/>
+        <source>Include subfolders</source>
+        <translation>Submappen opnemen</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Add</source>
         <translation>Toevoegen</translation>
     </message>
@@ -7438,12 +7532,11 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Catalogus splitsen</translation>
     </message>
     <message>
-        <location line="-33"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by sub-directory?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate sub-directory and remove the original catalog. This operation cannot be undone.</source>
-        <translation>&lt;b&gt;%1&lt;/b&gt; opsplitsen in subcatalogi op submap?&lt;br/&gt;&lt;br/&gt;Hiermee wordt één subcatalogus per directe submap gemaakt en wordt de oorspronkelijke catalogus verwijderd. Deze bewerking kan niet ongedaan worden gemaakt.</translation>
+        <translation type="vanished">&lt;b&gt;%1&lt;/b&gt; opsplitsen in subcatalogi op submap?&lt;br/&gt;&lt;br/&gt;Hiermee wordt één subcatalogus per directe submap gemaakt en wordt de oorspronkelijke catalogus verwijderd. Deze bewerking kan niet ongedaan worden gemaakt.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-26"/>
         <source>Split</source>
         <translation>Splitsen</translation>
     </message>
@@ -7607,7 +7700,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>MIME-verificatie voltooid.&lt;br/&gt;%1 verschil(len) gevonden tussen bestandsextensies en werkelijke inhoud.&lt;br/&gt;&lt;br/&gt;Rapport opgeslagen in:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+30"/>
+        <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
+        <translation>&lt;b&gt;%1&lt;/b&gt; opsplitsen in subcatalogi op submap?&lt;br/&gt;&lt;br/&gt;Hiermee wordt één subcatalogus per directe submap gemaakt en wordt de oorspronkelijke catalogus verwijderd. Deze bewerking kan niet ongedaan worden gemaakt.</translation>
+    </message>
+    <message>
+        <location line="+227"/>
         <source>MIME Verification Complete</source>
         <translation>MIME-verificatie voltooid</translation>
     </message>
@@ -7702,8 +7800,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>MIME-typen verifiëren</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Split catalog by sub-directory</source>
+        <translation type="vanished">Catalogus splitsen op submap</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Split catalog by subfolder</source>
         <translation>Catalogus splitsen op submap</translation>
     </message>
     <message>
@@ -7806,8 +7908,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Mappen weergeven</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>and all sub-folders</source>
+        <translation type="vanished">en alle submappen</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>and all subfolders</source>
         <translation>en alle submappen</translation>
     </message>
     <message>
@@ -8033,8 +8139,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Deze map taggen</translation>
     </message>
     <message>
-        <location line="+326"/>
         <source>Directories</source>
+        <translation type="vanished">Mappen</translation>
+    </message>
+    <message>
+        <location line="+326"/>
+        <source>Folders</source>
         <translation>Mappen</translation>
     </message>
     <message>
