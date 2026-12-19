@@ -104,21 +104,22 @@ QString Language::getSystemLanguage()
     const QStringList supported = getSupportedLanguages();
     const QStringList uiLanguages = QLocale::system().uiLanguages();
 
-    // Exact match, e.g. "en-US" -> "en_US".
+    // Walk the list in the user's order of preference: a language lower in the
+    // list never wins over a higher one Katalog supports (#831: "en-CA" then
+    // French must give English, although Qt adds an exact "fr-FR" further down).
     for (const QString &tag : uiLanguages) {
+        // Exact match, e.g. "en-US" -> "en_US".
         QString code = tag;
         code.replace(QLatin1Char('-'), QLatin1Char('_'));
         if (supported.contains(code))
             return code;
-    }
 
-    // Then the language alone, e.g. "en-GB" -> the supported "en_US". Resolved
-    // by code, never by list position (LNG-C1).
-    for (const QString &tag : uiLanguages) {
+        // Then the language alone, e.g. "en-GB" -> the supported "en_US".
+        // Resolved by code, never by list position (LNG-C1).
         const QString language = tag.section(QLatin1Char('-'), 0, 0).toLower();
-        for (const QString &code : supported) {
-            if (code.section(QLatin1Char('_'), 0, 0).compare(language, Qt::CaseInsensitive) == 0)
-                return code;
+        for (const QString &candidate : supported) {
+            if (candidate.section(QLatin1Char('_'), 0, 0).compare(language, Qt::CaseInsensitive) == 0)
+                return candidate;
         }
     }
 

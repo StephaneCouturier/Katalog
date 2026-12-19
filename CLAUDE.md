@@ -14,6 +14,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 > **CRITICAL — File safety:**
 > - **NEVER delete any file** without the user explicitly and unambiguously saying to delete it.
 
+> **CRITICAL — GitHub is read-only:**
+> - **NEVER post or write anything to GitHub** — no issue/PR comments, no new issues or PRs, no edits, labels, reactions, closing, releases or pushes. Only READ (e.g. `gh issue view`, `gh pr view`).
+> - Reply drafts stay in the chat; the maintainer posts them himself. Do not ask whether to post them.
+
 > **CRITICAL — Specifications gate:**
 > - Before implementing any feature-scope change, new request, or non-trivial bug fix, obtain a verdict from the `specifications` agent (`.claude/agents/specifications.md`).
 > - Proceed only on **IN SPEC**. **VIOLATES CONSTRAINT** and **NOT IN SPEC** require explicit user approval and a spec update *first* — the `docs_src/docs/Spec*.md` file, not the chat, is the record of what is authorised.
