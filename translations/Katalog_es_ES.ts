@@ -931,7 +931,7 @@ Elija un nombre diferente.</translation>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>Etiqueta</translation>
+        <translation>Rótulo</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1118,7 +1118,7 @@ Elija un nombre diferente.</translation>
     <message>
         <location line="-516"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;¡Bienvenido a Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Parece que esta es la primera ejecución.&lt;br/&gt;&lt;br/&gt;Se han aplicado las siguientes configuraciones:&lt;br/&gt; - Idioma: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Puede cambiar estos en la página %3.</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;¡Bienvenido a Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Parece que esta es la primera ejecución.&lt;br/&gt;&lt;br/&gt;Se han aplicado las siguientes preferencias:&lt;br/&gt; - Idioma: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Puede cambiar estos en la página %3.</translation>
     </message>
     <message>
         <source>System</source>
@@ -1128,7 +1128,7 @@ Elija un nombre diferente.</translation>
         <location line="-284"/>
         <location line="+290"/>
         <source>Settings</source>
-        <translation>Configuración</translation>
+        <translation>Preferencias</translation>
     </message>
     <message>
         <location line="-439"/>
@@ -1738,9 +1738,9 @@ Esto puede significar que el origen está vacío o que el dispositivo no está m
         <translation>Seleccione la base de datos a crear y abrir:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
-        <translation>Cataloga tus dispositivos para buscar, analizar y respaldar tus archivos.</translation>
+        <translation>Cataloga tus dispositivos para buscar, analizar y hacer copias de seguridad de tus archivos.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -3804,7 +3804,7 @@ No se realizó la división.</translation>
         <location line="+22"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-5"/>
         <source>Label</source>
-        <translation>Etiqueta</translation>
+        <translation>Rótulo</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -4214,7 +4214,7 @@ No se realizó la división.</translation>
     <message>
         <location line="-2463"/>
         <source>Connection settings</source>
-        <translation>Configuración de conexión</translation>
+        <translation>Preferencias de conexión</translation>
     </message>
     <message>
         <location line="-101"/>
@@ -4565,17 +4565,17 @@ No se realizó la división.</translation>
         <location line="+486"/>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="-362"/>
         <source>Settings</source>
-        <translation>Configuración</translation>
+        <translation>Preferencias</translation>
     </message>
     <message>
         <location line="-463"/>
         <source>Open Settings file</source>
-        <translation>Abrir archivo de configuración</translation>
+        <translation>Abrir archivo de preferencias</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Other Settings</source>
-        <translation>Otras configuraciones</translation>
+        <translation>Otras preferencias</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -4926,7 +4926,7 @@ No se realizó la división.</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;¡Bienvenido a Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Parece que esta es la primera ejecución.&lt;br/&gt;&lt;br/&gt;Se han aplicado las siguientes configuraciones:&lt;br/&gt; - Idioma: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Puede cambiar estos en la pestaña %3.</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;¡Bienvenido a Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Parece que esta es la primera ejecución.&lt;br/&gt;&lt;br/&gt;Se han aplicado las siguientes preferencias:&lt;br/&gt; - Idioma: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Puede cambiar estos en la pestaña %3.</translation>
     </message>
     <message>
         <source>&lt;br/&gt;&lt;br/&gt;On the next screen, pick an existing Collection folder or create a new one.</source>
@@ -7209,9 +7209,13 @@ Compruebe que la carpeta de origen (%1) es correcta, o que el dispositivo está 
         <translation>Comentario</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Ubicación</translation>
+        <translation type="vanished">Ubicación</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Ruta</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7358,7 +7362,7 @@ Compruebe que la carpeta de origen (%1) es correcta, o que el dispositivo está 
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>Etiqueta</translation>
+        <translation>Rótulo</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -8880,7 +8884,7 @@ Errores: %3</translation>
     <message>
         <location filename="../qt_quick/PageSettings.qml" line="+10"/>
         <source>Settings</source>
-        <translation>Configuración</translation>
+        <translation>Preferencias</translation>
     </message>
     <message>
         <location line="+299"/>
@@ -9319,7 +9323,7 @@ Errores: %3</translation>
     <message>
         <location line="+266"/>
         <source>Settings file</source>
-        <translation>Archivo de configuración</translation>
+        <translation>Archivo de preferencias</translation>
     </message>
     <message>
         <location line="+11"/>

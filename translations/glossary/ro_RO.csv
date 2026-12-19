@@ -8,7 +8,7 @@ Tag,Marcaj,marc,,Decided 2026-12-19: KDE word (#834); was Etichetă.
 Label,Etichetă,etiche,,
 Selection,Selecție,selecț,,
 Search,Căutare,căuta,,
-Explore,Explorează,explore,,
+Explore,Explorează,explore|explor,,Decided 2026-12-19 (#834): 'explorare' accepted.
 Statistics,Statistici,statist,,
 Backup,Copie de rezervă,copi|rezer,,To review: 'backu…' is also used (50% of texts).
 Snapshot,Instantaneu,instanta,,To review: 'captu…' is also used (25% of texts). To review: 'ecran…' is also used (25% of texts).
@@ -16,4 +16,4 @@ Checksum,Sumă de control,sum|contr,,
 Duplicates,Duplicate,duplic,,
 Settings,Configurări,configur,,Decided 2026-12-19: KDE word (#834); was Setări.
 Folder,Dosar,dosa,,
-Path,Cale,cal,,
+Path,Cale,cal|căi,,Decided 2026-12-19 (#834): forms 'căii/căile' accepted.

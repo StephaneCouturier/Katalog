@@ -659,7 +659,7 @@ Pilih nama lain.</translation>
     <message>
         <location line="+0"/>
         <source>Backup</source>
-        <translation>Cadangan</translation>
+        <translation>Backup</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -711,12 +711,12 @@ Pilih nama lain.</translation>
     <message>
         <location line="+13"/>
         <source>Failed to generate Backup profile</source>
-        <translation>Gagal membuat profil cadangan</translation>
+        <translation>Gagal membuat profil backup</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Backup profile created.</source>
-        <translation>Profil cadangan dibuat.</translation>
+        <translation>Profil backup dibuat.</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -1165,7 +1165,7 @@ Pilih nama lain.</translation>
         <location line="+17"/>
         <location line="+927"/>
         <source>Selection</source>
-        <translation>Seleksi</translation>
+        <translation>Pilihan</translation>
     </message>
     <message>
         <location line="-917"/>
@@ -1183,7 +1183,7 @@ Pilih nama lain.</translation>
         <location line="-1351"/>
         <location line="+1672"/>
         <source>Backup</source>
-        <translation>Cadangan</translation>
+        <translation>Backup</translation>
     </message>
     <message>
         <location line="-1667"/>
@@ -1282,7 +1282,7 @@ Pilih nama lain.</translation>
     <message>
         <location line="+24"/>
         <source>&lt;br/&gt;&lt;b&gt;Ready to create a file catalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Siap membuat catalog file:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;Siap membuat katalog file:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1738,9 +1738,9 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Pilih database untuk dibuat dan dibuka:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
-        <translation>Katalogkan perangkat Anda untuk mencari, menganalisis, dan mencadangkan berkas Anda.</translation>
+        <translation>Katalogkan perangkat Anda untuk mencari, menganalisis, dan mem-backup berkas Anda.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2017,7 +2017,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location line="+38"/>
         <location line="+30"/>
         <source>Backup</source>
-        <translation>Cadangan</translation>
+        <translation>Backup</translation>
     </message>
     <message>
         <location line="-867"/>
@@ -2050,12 +2050,12 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+295"/>
         <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>Tidak ada tautan cadangan ditemukan.</translation>
+        <translation>Tidak ada tautan backup ditemukan.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>Profil cadangan dibuat.</translation>
+        <translation>Profil backup dibuat.</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2760,7 +2760,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>Tautan cadangan &amp; arsip untuk perangkat</translation>
+        <translation>Tautan backup &amp; arsip untuk perangkat</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -3643,7 +3643,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>Pratinjau cadangan</translation>
+        <translation>Pratinjau backup</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -3652,7 +3652,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location line="+993"/>
         <location line="+14"/>
         <source>Run Backup</source>
-        <translation>Jalankan pencadangan</translation>
+        <translation>Jalankan backup</translation>
     </message>
     <message>
         <location line="+76"/>
@@ -3755,7 +3755,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="-3473"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>Terapkan opsi ke pohon perangkat Seleksi.</translation>
+        <translation>Terapkan opsi ke pohon perangkat Pilihan.</translation>
     </message>
     <message>
         <location line="+1493"/>
@@ -4548,7 +4548,7 @@ Pembagian tidak dilakukan.</translation>
     <message>
         <location line="-425"/>
         <source>Auto-backup catalogs</source>
-        <translation>Cadangkan katalog otomatis</translation>
+        <translation>Backup katalog otomatis</translation>
     </message>
     <message>
         <location line="+662"/>
@@ -4943,7 +4943,7 @@ Pembagian tidak dilakukan.</translation>
     <message>
         <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>Pilih Penyimpanan untuk katalog baru ini.&lt;br/&gt;(Panel seleksi di kiri dan daftar dropdown)</translation>
+        <translation>Pilih Penyimpanan untuk katalog baru ini.&lt;br/&gt;(Panel pilihan di kiri dan daftar dropdown)</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -5124,7 +5124,7 @@ Pembagian tidak dilakukan.</translation>
     <message>
         <location line="+12"/>
         <source>&lt;br/&gt;&lt;b&gt;Ready to create a file catalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Siap membuat catalog file:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;Siap membuat katalog file:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5266,7 +5266,7 @@ ke sampah?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
         <source>Selection</source>
-        <translation>Seleksi</translation>
+        <translation>Pilihan</translation>
     </message>
     <message>
         <location line="-249"/>
@@ -6458,7 +6458,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <location line="-18"/>
         <location line="+261"/>
         <source>Backup</source>
-        <translation>Cadangan</translation>
+        <translation>Backup</translation>
     </message>
     <message>
         <location line="-260"/>
@@ -6512,7 +6512,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+8"/>
         <source>%1 backup link(s) - roughly %2 to copy.</source>
-        <translation>%1 tautan cadangan - sekitar %2 untuk disalin.</translation>
+        <translation>%1 tautan backup - sekitar %2 untuk disalin.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -6542,12 +6542,12 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+14"/>
         <source>No backup links</source>
-        <translation>Tidak ada tautan cadangan</translation>
+        <translation>Tidak ada tautan backup</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create a link to define a source and target for backup or archive operations.</source>
-        <translation>Buat tautan untuk menentukan sumber dan tujuan untuk operasi pencadangan atau pengarsipan.</translation>
+        <translation>Buat tautan untuk menentukan sumber dan tujuan untuk operasi backup atau pengarsipan.</translation>
     </message>
     <message>
         <location line="+144"/>
@@ -6585,7 +6585,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+1"/>
         <source>Last backup</source>
-        <translation>Cadangan terakhir</translation>
+        <translation>Backup terakhir</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -6605,7 +6605,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+0"/>
         <source>Run Backup</source>
-        <translation>Jalankan pencadangan</translation>
+        <translation>Jalankan backup</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6631,7 +6631,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+0"/>
         <source>Preview Backup</source>
-        <translation>Pratinjau cadangan</translation>
+        <translation>Pratinjau backup</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -6738,7 +6738,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+6"/>
         <source>Backup</source>
-        <translation>Cadangan</translation>
+        <translation>Backup</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6826,7 +6826,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location filename="../qt_quick/PageBackupPreviewForm.qml" line="+10"/>
         <source>Backup Preview</source>
-        <translation>Pratinjau cadangan</translation>
+        <translation>Pratinjau backup</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -7209,9 +7209,13 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Komentar</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Lokasi</translation>
+        <translation type="vanished">Lokasi</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Jalur</translation>
     </message>
     <message>
         <location line="+4"/>

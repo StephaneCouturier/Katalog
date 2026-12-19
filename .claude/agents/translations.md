@@ -74,26 +74,49 @@ titles + body, status/progress messages, field labels.
 - **Framework strings** (e.g. `Quit` from KDE `KStandardAction`) have **no** K2
   `.ts` entry — they become new K3 strings needing their own translation.
 
-## Terminology glossary (enforce on AI-fill — never deviate)
+## Terminology glossary (enforce on every fill or edit — never deviate)
 
-When AI-filling a translation (no exact K2 bridge available), these terms are
-**mandatory** for consistency. Do not substitute synonyms.
+The key-term words live in **`translations/glossary/`** — this file holds no word
+list of its own. Read the glossary **before** translating any language:
 
-| Term (EN) | French (fr_FR) | Notes |
-|---|---|---|
-| Device / Devices | **Périphérique / Périphériques** | NEVER "Appareil"/"Appareils". Match the K2 translation already used for `Device`. |
-| Settings | **Paramètres** (fr_FR) | Never "Réglages" (decision 2026-10-11). |
-| Tag / Tags | **Étiquette / Étiquettes** (fr_FR), **Štítek / Štítky** (cs_CZ) | Verb: "Étiqueter" (one t); cs "Označit … štítkem". |
-| Delete vs Clear | cs_CZ: Delete = **Smazat**, Clear = **Vymazat** | Keep them distinct. |
+- `terms.csv` — the English key terms (Device, Catalog, Storage, Collection, Tag,
+  Label, Path, Folder, Selection, Settings, Snapshot, Checksum, Duplicate…).
+- `<lang>.csv` (e.g. `fr_FR.csv`) — columns `term, approved, stems, forbidden, note`;
+  several values in one cell are separated by `|`.
+  - **approved** — the word to use for that term. Mandatory; no synonyms.
+  - **stems** — accepted word starts (inflected forms, verb forms, compounds).
+  - **forbidden** — words that must never be used for that term.
+  - **note** — "Decided …" = maintainer decision (never override); "To review" =
+    not confirmed yet (use it, but mention it in the report).
 
-Before AI-filling any string containing a glossary term, check the existing K2
-`.ts` translation for that term and reuse it verbatim so K3 stays consistent.
+Rules (full rationale in `translations/for_translators.md`):
+- Words follow **KDE's translations first**, Microsoft only as fallback.
+- **One word per term** in a language: two terms never share an approved word
+  (e.g. Tag and Label always differ).
+- Avoid words meaning "volume" for Storage or Label.
+- **"Katalog"** (the product) is never translated; "catalog" (the thing) is.
+- **sr_RS is Latin script only.**
+- Never adopt a bug reporter's proposed wording by default: check it against the
+  glossary and the file's existing wording, and ask the human if they differ.
+- A term missing from the glossary: take the wording from that language's
+  existing finished translations (grep the `.ts` first), and report it so the
+  glossary can be extended. Never change the glossary yourself without approval.
 
-**Every other key term** (Catalog, Storage, Collection, Source, Folder, Path,
-Checksum, Snapshot, Import…), in **every** language: take the wording from that
-language's existing finished translations in the same `.ts` (grep first). Never
-invent a synonym, and never adopt a bug reporter's proposed wording by default;
-check it against the file's existing wording first.
+## Glossary and character check script (mandatory)
+
+After every fill or edit, run:
+
+```bash
+python3 -B translations/scripts/check_translations.py --lang <xx_XX> [--lang …]
+```
+
+It is report-only (changes no file) and checks, on finished translations:
+**term** (approved word or stem present, no forbidden word), **katalog**
+(product name kept), and **chars** (script per language, mixed-script words,
+NFC, placeholders, markup tags). Exit code 1 = findings. Use `--summary` for the
+per-language count, `--check term|katalog|chars` to narrow it. Fix every finding
+in text you wrote; report findings in text you did not touch rather than fixing
+them silently. Always use `-B` (no `__pycache__` in the repo).
 
 ## Which language a file is (never infer it from the code)
 
@@ -109,7 +132,8 @@ These errors were all produced by earlier AI fills and are invisible on review:
 Cyrillic look-alike letters inside Lithuanian/Estonian words, accents stored as
 a separate combining mark in Serbian, Sinhala in the Slovenian file, and French
 or Czech text left in German/Czech/Greek files. Run a script over **every
-translation you wrote or changed** and fix anything it flags before reporting:
+translation you wrote or changed** and fix anything it flags before reporting.
+`check_translations.py` (above) automates checks 1, 2 and 4; check 3 and 5 stay manual:
 
 1. **Script per language** — every letter must belong to the language's script:
    Latin for all Latin-script languages (sr_RS is Latin only, sl_SI is Latin);
@@ -128,7 +152,8 @@ translation you wrote or changed** and fix anything it flags before reporting:
    `<br/>`, `&` accelerators as the source.
 5. **XML parses**, and lrelease reports 0 unfinished for the filled entries.
 
-Report the result of each check (per language) in the final report.
+Report the result of each check (per language) in the final report, including
+the `check_translations.py` summary line.
 
 ## Why matching matters (the context model)
 

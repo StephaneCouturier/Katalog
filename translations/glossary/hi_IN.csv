@@ -1,15 +1,15 @@
 term,approved,stems,forbidden,note
 Device,उपकरण,उपकरण,,Decided 2026-12-19: KDE word (#834); was डिवाइस.
-Virtual device,वर्चुअल डिवाइस,वर्चुअल|डिवाइस,,To review: usage not measured for Hindi.
+Virtual device,वर्चुअल उपकरण,वर्चुअल|उपकरण,,Decided 2026-12-19 (#834): aligned with Device 'उपकरण'.
 Catalog,कैटलॉग,कैटलॉग,,To review: usage not measured for Hindi.
 Collection,संग्रह,संग्रह,,To review: usage not measured for Hindi.
-Storage,स्टोरेज,स्टोरेज,,To review: usage not measured for Hindi.
+Storage,स्टोरेज,स्टोरेज,,Decided 2026-12-19 (#834): the app uses स्टोरेज (30 of 35 texts); भंडारण aligned.
 Tag,टैग,टैग,,To review: usage not measured for Hindi.
 Label,लेबल,लेबल,,To review: usage not measured for Hindi.
 Selection,चयन,चयन,,To review: usage not measured for Hindi.
 Search,खोज,खोज,,To review: usage not measured for Hindi.
 Explore,अन्वेषण,अन्वेषण,,To review: usage not measured for Hindi.
-Statistics,आंकड़े,आंकड़े,,To review: usage not measured for Hindi.
+Statistics,आंकड़े,आंकड़,,Decided 2026-12-19 (#834): oblique form 'आंकड़ों' accepted.
 Backup,बैकअप,बैकअप,,To review: usage not measured for Hindi.
 Snapshot,स्नैपशॉट,स्नैपशॉट,,To review: usage not measured for Hindi.
 Checksum,चेकसम,चेकसम,,To review: usage not measured for Hindi.

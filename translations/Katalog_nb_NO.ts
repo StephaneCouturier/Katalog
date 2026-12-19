@@ -201,12 +201,12 @@
     <message>
         <location line="+3"/>
         <source>Tag</source>
-        <translation>Tagg</translation>
+        <translation>Merkelapp</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tag: %1</source>
-        <translation>Etikett: %1</translation>
+        <translation>Merkelapp: %1</translation>
     </message>
     <message>
         <location line="+262"/>
@@ -354,7 +354,7 @@ Velg et annet navn og prøv igjen.</translation>
     <message>
         <location line="+15"/>
         <source>Verifying checksums: %1 / %2</source>
-        <translation>Verifiserer kontrollsummer: %1 / %2</translation>
+        <translation>Verifiserer sjekksummer: %1 / %2</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -428,7 +428,7 @@ Velg et annet navn.</translation>
     <message>
         <location line="+4"/>
         <source>Include checksum: %1 → %2</source>
-        <translation>Inkluder kontrollsum: %1 → %2</translation>
+        <translation>Inkluder sjekksum: %1 → %2</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -1195,7 +1195,7 @@ Velg et annet navn.</translation>
         <location line="-1619"/>
         <location line="+1641"/>
         <source>Tags</source>
-        <translation>Tagger</translation>
+        <translation>Merkelapper</translation>
     </message>
     <message>
         <location line="-1628"/>
@@ -1345,7 +1345,7 @@ Velg et annet navn.</translation>
     <message>
         <location line="+48"/>
         <source>A snapshot of this collection was recorded:</source>
-        <translation>Et øyebliksbilde av denne samlingen ble registrert:</translation>
+        <translation>Et øyeblikksbilde av denne samlingen ble registrert:</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1738,7 +1738,7 @@ Vil du lagre den likevel (katalogen blir tom)?</translation>
         <translation>Velg databasen som skal opprettes og åpnes:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Katalogiser enhetene dine for å søke, analysere og sikkerhetskopiere filene dine.</translation>
     </message>
@@ -3536,32 +3536,32 @@ Vil du lagre den likevel (katalogen blir tom)?</translation>
     <message>
         <location line="+97"/>
         <source>Tags</source>
-        <translation>Tagger</translation>
+        <translation>Merkelapper</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Tagg mapper for søk og statistikk</translation>
+        <translation>Sett merkelapp på mapper for søk og statistikk</translation>
     </message>
     <message>
         <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Legg til taggen til denne mappen</translation>
+        <translation>Legg merkelappen til denne mappen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Tagg mappen</translation>
+        <translation>Sett merkelapp på mappen</translation>
     </message>
     <message>
         <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Nåværende mapper og tagger</translation>
+        <translation>Nåværende mapper og merkelapper</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Velg en tagg</translation>
+        <translation>Velg en merkelapp</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -3573,13 +3573,13 @@ Vil du lagre den likevel (katalogen blir tom)?</translation>
     <message>
         <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Eksisterende tagger</translation>
+        <translation>Eksisterende merkelapper</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Last inn filen som lagrer taggene på nytt</translation>
+        <translation>Last inn filen som lagrer merkelappene på nytt</translation>
     </message>
     <message>
         <location line="+1017"/>
@@ -4865,7 +4865,7 @@ Deling ble ikke utført.</translation>
     <message>
         <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Tagg valgt</translation>
+        <translation>Merkelapp valgt</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4943,7 +4943,7 @@ Deling ble ikke utført.</translation>
     <message>
         <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>Velg en lagringsenhet for denne nye katalogen.&lt;br/&gt;(Valgpanel til venstre og nedtrekksliste)</translation>
+        <translation>Velg en lagringsenhet for denne nye katalogen.&lt;br/&gt;(Utvalgspanel til venstre og nedtrekksliste)</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -5074,7 +5074,7 @@ Deling ble ikke utført.</translation>
         <location line="+4008"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>Tagg</translation>
+        <translation>Merkelapp</translation>
     </message>
     <message>
         <location line="+147"/>
@@ -5170,7 +5170,7 @@ Deling ble ikke utført.</translation>
     <message>
         <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Velg å bruke tagger for å filtrere resultater</translation>
+        <translation>Velg å bruke merkelapper for å filtrere resultater</translation>
     </message>
     <message>
         <location line="-3297"/>
@@ -5261,7 +5261,7 @@ til papirkurven?</translation>
     <message>
         <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Tagg denne mappen</translation>
+        <translation>Sett merkelapp på denne mappen</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
@@ -5557,7 +5557,7 @@ til papirkurven?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Fjern denne taggen</translation>
+        <translation>Fjern denne merkelappen</translation>
     </message>
     <message>
         <source>Catalog with results</source>
@@ -7209,9 +7209,13 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
         <translation>Kommentar</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Plassering</translation>
+        <translation type="vanished">Plassering</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Sti</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7476,7 +7480,7 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
     <message>
         <location line="+7"/>
         <source>Verify checksums for &lt;b&gt;%1&lt;/b&gt;?</source>
-        <translation>Verifisere kontrollsummer for &lt;b&gt;%1&lt;/b&gt;?</translation>
+        <translation>Verifisere sjekksummer for &lt;b&gt;%1&lt;/b&gt;?</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7486,7 +7490,7 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
     <message>
         <location line="+12"/>
         <source>No checksums are stored for this catalog.</source>
-        <translation>Ingen kontrollsummer er lagret for denne katalogen.</translation>
+        <translation>Ingen sjekksummer er lagret for denne katalogen.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7511,7 +7515,7 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
     <message>
         <location line="+12"/>
         <source>Checksum Verification</source>
-        <translation>Verifisering av kontrollsum</translation>
+        <translation>Verifisering av sjekksum</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -8027,7 +8031,7 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
     <message>
         <location filename="../qt_quick/PageExploreFolders.qml" line="+25"/>
         <source>Tag this folder</source>
-        <translation>Tagg denne mappen</translation>
+        <translation>Sett merkelapp på denne mappen</translation>
     </message>
     <message>
         <location line="+326"/>
@@ -8356,7 +8360,7 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
     <message>
         <location line="+12"/>
         <source>Tag</source>
-        <translation>Tagg</translation>
+        <translation>Merkelapp</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -8561,7 +8565,7 @@ Kontroller at kildemappen (%1) er riktig, eller at enheten er montert i kildemap
     <message>
         <location line="+369"/>
         <source>(no selection)</source>
-        <translation>(ingen valg)</translation>
+        <translation>(ingen utvalg)</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -9481,7 +9485,7 @@ Feil: %3</translation>
     <message>
         <location filename="../qt_quick/PageTagsForm.qml" line="+64"/>
         <source>Add a tag</source>
-        <translation>Legg til en tagg</translation>
+        <translation>Legg til en merkelapp</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -9503,22 +9507,22 @@ Feil: %3</translation>
         <location line="+8"/>
         <location line="+78"/>
         <source>Tag</source>
-        <translation>Tagg</translation>
+        <translation>Merkelapp</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Tag the folder</source>
-        <translation>Tagg mappen</translation>
+        <translation>Sett merkelapp på mappen</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a folder to tag.</source>
-        <translation>Velg eller skriv inn en mappe som skal merkes.</translation>
+        <translation>Velg eller skriv inn en mappe som skal få merkelapp.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a tag name.</source>
-        <translation>Velg eller skriv inn et merkenavn.</translation>
+        <translation>Velg eller skriv inn et merkelappnavn.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -9532,7 +9536,7 @@ Feil: %3</translation>
     <message>
         <location line="+26"/>
         <source>Current folders and tags</source>
-        <translation>Nåværende mapper og tagger</translation>
+        <translation>Nåværende mapper og merkelapper</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -9542,12 +9546,12 @@ Feil: %3</translation>
     <message>
         <location line="+41"/>
         <source>Remove this tag</source>
-        <translation>Fjern denne taggen</translation>
+        <translation>Fjern denne merkelappen</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No tags</source>
-        <translation>Ingen tagger</translation>
+        <translation>Ingen merkelapper</translation>
     </message>
 </context>
 <context>
@@ -9616,7 +9620,7 @@ Feil: %3</translation>
     <message>
         <location line="+1"/>
         <source>Tag</source>
-        <translation>Tagg</translation>
+        <translation>Merkelapp</translation>
     </message>
 </context>
 </TS>

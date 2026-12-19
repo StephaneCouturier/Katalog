@@ -186,7 +186,7 @@
     <message>
         <location line="+1"/>
         <source>Duplicates: %1</source>
-        <translation>Duplikaty: %1</translation>
+        <translation>Powielenia: %1</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -201,22 +201,22 @@
     <message>
         <location line="+3"/>
         <source>Tag</source>
-        <translation>Tag</translation>
+        <translation>Znacznik</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tag: %1</source>
-        <translation>Tag: %1</translation>
+        <translation>Znacznik: %1</translation>
     </message>
     <message>
         <location line="+262"/>
         <source>Memory collection opened: %1</source>
-        <translation>Otwarto kolekcję w pamięci: %1</translation>
+        <translation>Otwarto zbiór w pamięci: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Failed to open Memory collection: %1</source>
-        <translation>Nie udało się otworzyć kolekcji w pamięci: %1</translation>
+        <translation>Nie udało się otworzyć zbioru w pamięci: %1</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -474,7 +474,7 @@ Wybierz inną nazwę.</translation>
     <message>
         <location line="+330"/>
         <source>Error: could not open collection</source>
-        <translation>Błąd: nie można otworzyć kolekcji</translation>
+        <translation>Błąd: nie można otworzyć zbioru</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -484,7 +484,7 @@ Wybierz inną nazwę.</translation>
     <message>
         <location line="+18"/>
         <source>No source collection is open.</source>
-        <translation>Żadna kolekcja źródłowa nie jest otwarta.</translation>
+        <translation>Żaden zbiór źródłowy nie jest otwarty.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -492,7 +492,7 @@ Wybierz inną nazwę.</translation>
         <location line="+22"/>
         <location line="+19"/>
         <source>Collection Import</source>
-        <translation>Importuj kolekcję</translation>
+        <translation>Importuj zbiór</translation>
     </message>
     <message>
         <location line="-38"/>
@@ -557,7 +557,7 @@ Wybierz inną nazwę.</translation>
         <location line="+14"/>
         <location line="+19"/>
         <source>Collection Update</source>
-        <translation>Aktualizuj kolekcję</translation>
+        <translation>Aktualizuj zbiór</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -792,17 +792,17 @@ Wybierz inną nazwę.</translation>
     <message>
         <location filename="../core/collection.cpp" line="+2785"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
-        <translation>Ten folder zawiera pliki kolekcji w trybie pamięci, ale obecnie jesteś w trybie pliku.&lt;br/&gt;Przełącz na tryb pamięci lub wybierz inny folder.</translation>
+        <translation>Ten folder zawiera pliki zbioru w trybie pamięci, ale obecnie jesteś w trybie pliku.&lt;br/&gt;Przełącz na tryb pamięci lub wybierz inny folder.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>This folder contains File mode collection files, but you are currently in Memory mode.&lt;br/&gt;Switch to File mode or select a different folder.</source>
-        <translation>Ten folder zawiera pliki kolekcji w trybie pliku, ale obecnie jesteś w trybie pamięci.&lt;br/&gt;Przełącz na tryb pliku lub wybierz inny folder.</translation>
+        <translation>Ten folder zawiera pliki zbioru w trybie pliku, ale obecnie jesteś w trybie pamięci.&lt;br/&gt;Przełącz na tryb pliku lub wybierz inny folder.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>This folder contains user data and is not suitable for a collection.&lt;br/&gt;Collections should be stored in dedicated folders to avoid mixing with personal files.</source>
-        <translation>Ten folder zawiera dane użytkownika i nie nadaje się do kolekcji.&lt;br/&gt;Kolekcje powinny być przechowywane w dedykowanych folderach, aby uniknąć mieszania z plikami osobistymi.</translation>
+        <translation>Ten folder zawiera dane użytkownika i nie nadaje się do zbioru.&lt;br/&gt;Zbiory powinny być przechowywane w dedykowanych folderach, aby uniknąć mieszania z plikami osobistymi.</translation>
     </message>
 </context>
 <context>
@@ -833,7 +833,7 @@ Wybierz inną nazwę.</translation>
     <message>
         <location line="+147"/>
         <source>Collection</source>
-        <translation>Kolekcja</translation>
+        <translation>Zbiór</translation>
     </message>
 </context>
 <context>
@@ -1049,7 +1049,7 @@ Wybierz inną nazwę.</translation>
     <message>
         <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+158"/>
         <source>Select a Storage</source>
-        <translation>Wybierz magazyn</translation>
+        <translation>Wybierz miejsce przechowywania</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1138,7 +1138,7 @@ Wybierz inną nazwę.</translation>
     <message>
         <location line="+11"/>
         <source>Collection Folder...</source>
-        <translation>Folder kolekcji...</translation>
+        <translation>Folder zbioru...</translation>
     </message>
     <message>
         <location line="-7"/>
@@ -1154,7 +1154,7 @@ Wybierz inną nazwę.</translation>
     <message>
         <location line="+8"/>
         <source>Recent collections</source>
-        <translation>Ostatnie kolekcje</translation>
+        <translation>Ostatnie zbiory</translation>
     </message>
     <message>
         <location line="+66"/>
@@ -1195,7 +1195,7 @@ Wybierz inną nazwę.</translation>
         <location line="-1619"/>
         <location line="+1641"/>
         <source>Tags</source>
-        <translation>Tagi</translation>
+        <translation>Znaczniki</translation>
     </message>
     <message>
         <location line="-1628"/>
@@ -1310,7 +1310,7 @@ Wybierz inną nazwę.</translation>
     <message>
         <location line="+1"/>
         <source>The storage path changed.</source>
-        <translation>Ścieżka magazynu uległa zmianie.</translation>
+        <translation>Ścieżka miejsca przechowywania uległa zmianie.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1345,7 +1345,7 @@ Wybierz inną nazwę.</translation>
     <message>
         <location line="+48"/>
         <source>A snapshot of this collection was recorded:</source>
-        <translation>Zarejestrowano migawkę tej kolekcji:</translation>
+        <translation>Zarejestrowano migawkę tego zbioru:</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1623,7 +1623,7 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location line="+147"/>
         <source>Duplicates (%1)</source>
-        <translation>Duplikaty (%1)</translation>
+        <translation>Powielenia (%1)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1725,7 +1725,7 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location line="+102"/>
         <source>Select Collection Folder</source>
-        <translation>Wybierz folder kolekcji</translation>
+        <translation>Wybierz folder zbioru</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -1738,7 +1738,7 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
         <translation>Wybierz bazę danych do utworzenia i otwarcia:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Skataloguj swoje urządzenia, aby wyszukiwać, analizować i tworzyć kopie zapasowe plików.</translation>
     </message>
@@ -1944,7 +1944,7 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>Ta kolekcja została utworzona w Katalog w wersji %1, która nie jest już obsługiwana.&lt;br/&gt;&lt;br/&gt;Aby ją przekonwertować, najpierw otwórz ją w Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Wybierz inny folder kolekcji.</translation>
+        <translation>Ten zbiór został utworzony w Katalog w wersji %1, która nie jest już obsługiwana.&lt;br/&gt;&lt;br/&gt;Aby ją przekonwertować, najpierw otwórz ją w Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Wybierz inny folder zbioru.</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2382,7 +2382,7 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
         <source>Invalid Collection Folder</source>
-        <translation>Nieprawidłowy folder kolekcji</translation>
+        <translation>Nieprawidłowy folder zbioru</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2392,12 +2392,12 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Dla pierwszej kolekcji wybierz odpowiedni folder.</translation>
+        <translation>&lt;br/&gt;&lt;br/&gt;Dla pierwszego zbioru wybierz odpowiedni folder.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>Utwórz nową kolekcję tutaj</translation>
+        <translation>Utwórz nowy zbiór tutaj</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2697,7 +2697,7 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>Przeładuj wszystkie dane kolekcji</translation>
+        <translation>Przeładuj wszystkie dane zbioru</translation>
     </message>
     <message>
         <location line="+1277"/>
@@ -3340,7 +3340,7 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location line="-694"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>Zapisz wartości wszystkich urządzeń dla statystyk całej kolekcji.</translation>
+        <translation>Zapisz wartości wszystkich urządzeń dla statystyk całego zbioru.</translation>
     </message>
     <message>
         <location line="+839"/>
@@ -3467,7 +3467,7 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location line="+3"/>
         <source>View collection statistics</source>
-        <translation>Zobacz statystyki kolekcji</translation>
+        <translation>Zobacz statystyki zbioru</translation>
     </message>
     <message>
         <location line="+150"/>
@@ -3536,32 +3536,32 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location line="+97"/>
         <source>Tags</source>
-        <translation>Tagi</translation>
+        <translation>Znaczniki</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Oznacz foldery tagami dla wyszukiwania i statystyk</translation>
+        <translation>Oznacz foldery znacznikami dla wyszukiwania i statystyk</translation>
     </message>
     <message>
         <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Dodaj tag do tego folderu</translation>
+        <translation>Dodaj znacznik do tego folderu</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Oznacz folder tagiem</translation>
+        <translation>Oznacz folder znacznikiem</translation>
     </message>
     <message>
         <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Aktualne foldery i tagi</translation>
+        <translation>Aktualne foldery i znaczniki</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Wybierz tag</translation>
+        <translation>Wybierz znacznik</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -3573,13 +3573,13 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Istniejące tagi</translation>
+        <translation>Istniejące znaczniki</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Przeładuj plik przechowujący tagi</translation>
+        <translation>Przeładuj plik przechowujący znaczniki</translation>
     </message>
     <message>
         <location line="+1017"/>
@@ -3755,7 +3755,7 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location line="-3473"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>Zastosuj opcje do drzewa urządzeń selekcji.</translation>
+        <translation>Zastosuj opcje do drzewa urządzeń wyboru.</translation>
     </message>
     <message>
         <location line="+1493"/>
@@ -3846,7 +3846,7 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location line="-830"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>Dane kolekcji są zapisywane do pliku SQLite .db.</translation>
+        <translation>Dane zbioru są zapisywane do pliku SQLite .db.</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -3862,7 +3862,7 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location line="+219"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>Eksportuj, aby przekonwertować i otworzyć kolekcję w trybie &quot;Plik&quot;.</translation>
+        <translation>Eksportuj, aby przekonwertować i otworzyć zbiór w trybie &quot;Plik&quot;.</translation>
     </message>
     <message>
         <location line="-168"/>
@@ -3884,7 +3884,7 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>Dane kolekcji są zapisywane do bazy danych hostowanej na lokalnym lub zdalnym serwerze.</translation>
+        <translation>Dane zbioru są zapisywane do bazy danych hostowanej na lokalnym lub zdalnym serwerze.</translation>
     </message>
     <message>
         <location line="+163"/>
@@ -3920,13 +3920,13 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
     <message>
         <location line="-831"/>
         <source>Collection folder</source>
-        <translation>Folder kolekcji</translation>
+        <translation>Folder zbioru</translation>
     </message>
     <message>
         <location line="-144"/>
         <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>Wybierz inny folder kolekcji</translation>
+        <translation>Wybierz inny folder zbioru</translation>
     </message>
     <message>
         <location line="-349"/>
@@ -3938,7 +3938,7 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
         <location line="+152"/>
         <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>Otwórz folder kolekcji</translation>
+        <translation>Otwórz folder zbioru</translation>
     </message>
     <message>
         <location line="-336"/>
@@ -4027,7 +4027,7 @@ Czy mimo to chcesz go zapisać (katalog będzie pusty)?</translation>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>Wybierz katalog dla tej kolekcji</translation>
+        <translation>Wybierz katalog dla tego zbioru</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
@@ -4169,7 +4169,7 @@ Podział nie został wykonany.</translation>
     <message>
         <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;Migawka tej kolekcji została zapisana:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Katalogi&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liczba plików: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (dodano: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Całkowity rozmiar plików: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (dodano: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Przechowywanie&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Wolne miejsce przechowywania: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (dodano: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Całkowite miejsce przechowywania: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (dodano: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation>&lt;br/&gt;Migawka tego zbioru została zapisana:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Katalogi&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liczba plików: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (dodano: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Całkowity rozmiar plików: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (dodano: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Przechowywanie&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Wolne miejsce przechowywania: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (dodano: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Całkowite miejsce przechowywania: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (dodano: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
         <location line="+328"/>
@@ -4192,7 +4192,7 @@ Podział nie został wykonany.</translation>
     <message>
         <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>Ścieżka magazynu uległa zmianie.</translation>
+        <translation>Ścieżka miejsca przechowywania uległa zmianie.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4645,7 +4645,7 @@ Podział nie został wykonany.</translation>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-977"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+15"/>
         <source>Results exported to the collection folder:</source>
-        <translation>Wyniki wyeksportowane do folderu kolekcji:</translation>
+        <translation>Wyniki wyeksportowane do folderu zbioru:</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
@@ -4810,22 +4810,22 @@ Podział nie został wykonany.</translation>
     <message>
         <location line="+1"/>
         <source>Duplicates selected</source>
-        <translation>Wybrane duplikaty</translation>
+        <translation>Wybrane powielenia</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>Nazwa duplikatów</translation>
+        <translation>Nazwa powieleń</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>Rozmiar duplikatów</translation>
+        <translation>Rozmiar powieleń</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>Data modyfikacji duplikatów</translation>
+        <translation>Data modyfikacji powieleń</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4865,7 +4865,7 @@ Podział nie został wykonany.</translation>
     <message>
         <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Wybrany tag</translation>
+        <translation>Wybrany znacznik</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -5047,7 +5047,7 @@ Podział nie został wykonany.</translation>
     <message>
         <location line="+1410"/>
         <source>Duplicates on</source>
-        <translation>Duplikaty włączone</translation>
+        <translation>Powielenia włączone</translation>
     </message>
     <message>
         <location line="+95"/>
@@ -5074,7 +5074,7 @@ Podział nie został wykonany.</translation>
         <location line="+4008"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>Tag</translation>
+        <translation>Znacznik</translation>
     </message>
     <message>
         <location line="+147"/>
@@ -5106,7 +5106,7 @@ Podział nie został wykonany.</translation>
         <location line="+90"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>Wybierz lub utwórz plik bazy danych dla tej kolekcji</translation>
+        <translation>Wybierz lub utwórz plik bazy danych dla tego zbioru</translation>
     </message>
     <message>
         <location line="-4"/>
@@ -5165,12 +5165,12 @@ Podział nie został wykonany.</translation>
         <location line="-5438"/>
         <location line="+706"/>
         <source>Choose to search duplicates based on the next criteria</source>
-        <translation>Wybierz wyszukiwanie duplikatów na podstawie następnych kryteriów</translation>
+        <translation>Wybierz wyszukiwanie powieleń na podstawie następnych kryteriów</translation>
     </message>
     <message>
         <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Wybierz użycie tagów do filtrowania wyników</translation>
+        <translation>Wybierz użycie znaczników do filtrowania wyników</translation>
     </message>
     <message>
         <location line="-3297"/>
@@ -5261,7 +5261,7 @@ do kosza?</translation>
     <message>
         <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Oznacz ten folder tagiem</translation>
+        <translation>Oznacz ten folder znacznikiem</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
@@ -5329,7 +5329,7 @@ do kosza?</translation>
     <message>
         <location line="+522"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>Dane kolekcji są zapisywane do plików .idx lub .csv lokalnie na komputerze.</translation>
+        <translation>Dane zbioru są zapisywane do plików .idx lub .csv lokalnie na komputerze.</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -5557,7 +5557,7 @@ do kosza?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Usuń ten tag</translation>
+        <translation>Usuń ten znacznik</translation>
     </message>
     <message>
         <source>Catalog with results</source>
@@ -6055,7 +6055,7 @@ do kosza?</translation>
     <message>
         <location line="+38"/>
         <source>Duplicates found</source>
-        <translation>Znalezione duplikaty</translation>
+        <translation>Znalezione powielenia</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -6210,7 +6210,7 @@ do kosza?</translation>
         <location line="+38"/>
         <location line="+9"/>
         <source>Collection Import</source>
-        <translation>Importuj kolekcję</translation>
+        <translation>Importuj zbiór</translation>
     </message>
     <message>
         <location line="-129"/>
@@ -6222,14 +6222,14 @@ do kosza?</translation>
         <location filename="../core/collectionimporter.cpp" line="-762"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
-        <translation>Żadna kolekcja źródłowa nie jest otwarta.</translation>
+        <translation>Żaden zbiór źródłowy nie jest otwarty.</translation>
     </message>
     <message>
         <location line="+88"/>
         <location line="+10"/>
         <location line="+8"/>
         <source>Collection Update</source>
-        <translation>Aktualizuj kolekcję</translation>
+        <translation>Aktualizuj zbiór</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -7209,9 +7209,13 @@ Sprawdź, czy folder źródłowy (%1) jest poprawny lub czy urządzenie jest zam
         <translation>Komentarz</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Lokalizacja</translation>
+        <translation type="vanished">Lokalizacja</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Ścieżka</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7348,7 +7352,7 @@ Sprawdź, czy folder źródłowy (%1) jest poprawny lub czy urządzenie jest zam
     <message>
         <location line="+22"/>
         <source>Storage details</source>
-        <translation>Szczegóły magazynu</translation>
+        <translation>Szczegóły miejsca przechowywania</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7565,7 +7569,7 @@ Sprawdź, czy folder źródłowy (%1) jest poprawny lub czy urządzenie jest zam
     <message>
         <location line="+206"/>
         <source>Filter from Selection</source>
-        <translation>Filtruj z zaznaczenia</translation>
+        <translation>Filtruj z wyboru</translation>
     </message>
     <message>
         <location line="-47"/>
@@ -8027,7 +8031,7 @@ Sprawdź, czy folder źródłowy (%1) jest poprawny lub czy urządzenie jest zam
     <message>
         <location filename="../qt_quick/PageExploreFolders.qml" line="+25"/>
         <source>Tag this folder</source>
-        <translation>Oznacz ten folder tagiem</translation>
+        <translation>Oznacz ten folder znacznikiem</translation>
     </message>
     <message>
         <location line="+326"/>
@@ -8356,18 +8360,18 @@ Sprawdź, czy folder źródłowy (%1) jest poprawny lub czy urządzenie jest zam
     <message>
         <location line="+12"/>
         <source>Tag</source>
-        <translation>Tag</translation>
+        <translation>Znacznik</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Duplicates</source>
-        <translation>Duplikaty</translation>
+        <translation>Powielenia</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+134"/>
         <source>Duplicates and Differences cannot be used at the same time</source>
-        <translation>Duplikatów i różnic nie można używać jednocześnie</translation>
+        <translation>Powieleń i różnic nie można używać jednocześnie</translation>
     </message>
     <message>
         <location line="-117"/>
@@ -8433,7 +8437,7 @@ Sprawdź, czy folder źródłowy (%1) jest poprawny lub czy urządzenie jest zam
     <message>
         <location filename="../qt_quick/PageSearchResultsForm.qml" line="+252"/>
         <source>%1 duplicate(s) found</source>
-        <translation>Znaleziono %1 duplikat(ów)</translation>
+        <translation>Znaleziono powielenia: %1</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -8561,7 +8565,7 @@ Sprawdź, czy folder źródłowy (%1) jest poprawny lub czy urządzenie jest zam
     <message>
         <location line="+369"/>
         <source>(no selection)</source>
-        <translation>(brak zaznaczenia)</translation>
+        <translation>(brak wyboru)</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -8890,7 +8894,7 @@ Błędy: %3</translation>
     <message>
         <location line="+90"/>
         <source>Collection &amp; Database</source>
-        <translation>Kolekcja i baza danych</translation>
+        <translation>Zbiór i baza danych</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -8919,7 +8923,7 @@ Błędy: %3</translation>
         <location line="+245"/>
         <location line="+51"/>
         <source>Collection</source>
-        <translation>Kolekcja</translation>
+        <translation>Zbiór</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -9018,7 +9022,7 @@ Błędy: %3</translation>
     <message>
         <location line="+12"/>
         <source>Collection Import &amp; Synchronization</source>
-        <translation>Importowanie i synchronizacja kolekcji</translation>
+        <translation>Importowanie i synchronizacja zbioru</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -9481,7 +9485,7 @@ Błędy: %3</translation>
     <message>
         <location filename="../qt_quick/PageTagsForm.qml" line="+64"/>
         <source>Add a tag</source>
-        <translation>Dodaj tag</translation>
+        <translation>Dodaj znacznik</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -9503,22 +9507,22 @@ Błędy: %3</translation>
         <location line="+8"/>
         <location line="+78"/>
         <source>Tag</source>
-        <translation>Tag</translation>
+        <translation>Znacznik</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Tag the folder</source>
-        <translation>Oznacz folder tagiem</translation>
+        <translation>Oznacz folder znacznikiem</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a folder to tag.</source>
-        <translation>Wybierz lub wprowadź folder do oznaczenia.</translation>
+        <translation>Wybierz lub wprowadź folder, któremu nadać znacznik.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a tag name.</source>
-        <translation>Wybierz lub wprowadź nazwę tagu.</translation>
+        <translation>Wybierz lub wprowadź nazwę znacznika.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -9532,7 +9536,7 @@ Błędy: %3</translation>
     <message>
         <location line="+26"/>
         <source>Current folders and tags</source>
-        <translation>Aktualne foldery i tagi</translation>
+        <translation>Aktualne foldery i znaczniki</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -9542,12 +9546,12 @@ Błędy: %3</translation>
     <message>
         <location line="+41"/>
         <source>Remove this tag</source>
-        <translation>Usuń ten tag</translation>
+        <translation>Usuń ten znacznik</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No tags</source>
-        <translation>Brak tagów</translation>
+        <translation>Brak znaczników</translation>
     </message>
 </context>
 <context>
@@ -9580,7 +9584,7 @@ Błędy: %3</translation>
     <message>
         <location line="+38"/>
         <source>Collection</source>
-        <translation>Kolekcja</translation>
+        <translation>Zbiór</translation>
     </message>
 </context>
 <context>
@@ -9616,7 +9620,7 @@ Błędy: %3</translation>
     <message>
         <location line="+1"/>
         <source>Tag</source>
-        <translation>Tag</translation>
+        <translation>Znacznik</translation>
     </message>
 </context>
 </TS>

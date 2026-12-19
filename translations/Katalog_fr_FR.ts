@@ -1738,7 +1738,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <translation>Sélectionnez la base de données à créer et ouvrir&#xa0;:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Cataloguez vos périphériques pour rechercher, analyser et sauvegarder vos fichiers.</translation>
     </message>
@@ -2074,7 +2074,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <location line="-1144"/>
         <location filename="../core/catalogmanager.cpp" line="+290"/>
         <source>Catalog operation failed: %1</source>
-        <translation>Échec de l'opération sur le catalogue : %1</translation>
+        <translation>Échec de l&apos;opération sur le catalogue : %1</translation>
     </message>
     <message>
         <location line="+127"/>
@@ -2099,7 +2099,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
     <message>
         <location line="+284"/>
         <source>Failed to query files for metadata extraction</source>
-        <translation>Échec de la requête des fichiers pour l'extraction des métadonnées</translation>
+        <translation>Échec de la requête des fichiers pour l&apos;extraction des métadonnées</translation>
     </message>
     <message>
         <location line="+271"/>
@@ -2520,7 +2520,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
     <message>
         <location line="+670"/>
         <source>Operation failed: %1</source>
-        <translation>Échec de l'opération : %1</translation>
+        <translation>Échec de l&apos;opération : %1</translation>
     </message>
     <message>
         <location line="+143"/>
@@ -6278,12 +6278,12 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <location line="+273"/>
         <location line="+1"/>
         <source>Catalog operation failed with exception</source>
-        <translation>Échec de l'opération sur le catalogue (exception)</translation>
+        <translation>Échec de l&apos;opération sur le catalogue (exception)</translation>
     </message>
     <message>
         <location filename="../core/collectionimporter.cpp" line="-817"/>
         <source>Path does not exist: %1</source>
-        <translation>L'emplacement n'existe pas : %1</translation>
+        <translation>L&apos;emplacement n&apos;existe pas : %1</translation>
     </message>
     <message>
         <location line="+257"/>
@@ -7210,8 +7210,12 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Commentaire</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
+        <translation type="vanished">Emplacement</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
         <translation>Emplacement</translation>
     </message>
     <message>

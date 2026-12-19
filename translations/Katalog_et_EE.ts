@@ -80,7 +80,7 @@
     <message>
         <location line="-4529"/>
         <source>Empty database path provided</source>
-        <translation>Sisestati tühi andmebaasi tee</translation>
+        <translation>Sisestati tühi andmebaasi asukoht</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -659,7 +659,7 @@ Vali teine nimi.</translation>
     <message>
         <location line="+0"/>
         <source>Backup</source>
-        <translation>Varundus</translation>
+        <translation>Varukoopia</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -711,7 +711,7 @@ Vali teine nimi.</translation>
     <message>
         <location line="+13"/>
         <source>Failed to generate Backup profile</source>
-        <translation>Varundusprofiili ei õnnestunud luua</translation>
+        <translation>Varukoopia profiili ei õnnestunud luua</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -921,7 +921,7 @@ Vali teine nimi.</translation>
         <location line="+35"/>
         <location line="+16"/>
         <source>Path</source>
-        <translation>Tee</translation>
+        <translation>Asukoht</translation>
     </message>
     <message>
         <location line="-50"/>
@@ -931,7 +931,7 @@ Vali teine nimi.</translation>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>Silt</translation>
+        <translation>Nimi</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1041,7 +1041,7 @@ Vali teine nimi.</translation>
     <message>
         <location line="+1"/>
         <source>File Path</source>
-        <translation>Faili tee</translation>
+        <translation>Faili asukoht</translation>
     </message>
 </context>
 <context>
@@ -1077,7 +1077,7 @@ Vali teine nimi.</translation>
     <message>
         <location line="+0"/>
         <source>Full path</source>
-        <translation>Täielik tee</translation>
+        <translation>Täielik asukoht</translation>
     </message>
 </context>
 <context>
@@ -1183,7 +1183,7 @@ Vali teine nimi.</translation>
         <location line="-1351"/>
         <location line="+1672"/>
         <source>Backup</source>
-        <translation>Varundus</translation>
+        <translation>Varukoopia</translation>
     </message>
     <message>
         <location line="-1667"/>
@@ -1305,22 +1305,22 @@ Vali teine nimi.</translation>
     <message>
         <location line="-333"/>
         <source>The catalog source path changed.</source>
-        <translation>Kataloogi lähteteekond on muutunud.</translation>
+        <translation>Kataloogi lähteasukoht on muutunud.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The storage path changed.</source>
-        <translation>Salvestuse teekond on muutunud.</translation>
+        <translation>Salvestusruumi asukoht on muutunud.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Old path:</source>
-        <translation>Vana tee:</translation>
+        <translation>Vana asukoht:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New path:</source>
-        <translation>Uus tee:</translation>
+        <translation>Uus asukoht:</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1330,7 +1330,7 @@ Vali teine nimi.</translation>
     <message>
         <location line="+5"/>
         <source>Replace path root</source>
-        <translation>Asenda tee juur</translation>
+        <translation>Asenda asukoha juur</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1421,7 +1421,7 @@ Vali teine nimi.</translation>
         <location line="+14"/>
         <location line="+14"/>
         <source>Path: </source>
-        <translation>Tee: </translation>
+        <translation>Asukoht: </translation>
     </message>
     <message>
         <location line="-26"/>
@@ -1738,9 +1738,9 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <translation>Vali andmebaas, mida luua ja avada:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
-        <translation>Kataloogige oma seadmed, et otsida, analüüsida ja varundada oma faile.</translation>
+        <translation>Kataloogige oma seadmed, et otsida, analüüsida ja teha oma failidest varukoopiaid.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2347,7 +2347,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+119"/>
         <source>Invalid Collection Folder</source>
-        <translation>Kehtetu kollektsiooni kaust</translation>
+        <translation>Kehtetu kogu kaust</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2357,12 +2357,12 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
     <message>
         <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Oma esimese kollektsiooni jaoks valige sobiv kaust.</translation>
+        <translation>&lt;br/&gt;&lt;br/&gt;Oma esimese kogu jaoks valige sobiv kaust.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>Loo uus kollektsioon siia</translation>
+        <translation>Loo uus kogu siia</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2465,7 +2465,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
     <message>
         <location line="+35"/>
         <source>Paths Updated</source>
-        <translation>Teed uuendatud</translation>
+        <translation>Asukohad uuendatud</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -2555,7 +2555,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <location line="+134"/>
         <location line="+294"/>
         <source>Select the path</source>
-        <translation>Vali tee</translation>
+        <translation>Vali asukoht</translation>
     </message>
     <message>
         <location line="-8248"/>
@@ -2716,7 +2716,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <location line="+434"/>
         <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>Määra, kas otsingu teksti kasutada ainult failinimedes, kaustateedes või mõlemas.</translation>
+        <translation>Määra, kas otsingu teksti kasutada ainult failinimedes, kaustade asukohtades või mõlemas.</translation>
     </message>
     <message>
         <location line="-2159"/>
@@ -2730,13 +2730,13 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <location line="+5"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1014"/>
         <source>File names or Folder paths</source>
-        <translation>Failinimed või kaustide teed</translation>
+        <translation>Failinimed või kaustade asukohad</translation>
     </message>
     <message>
         <location line="+5"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1"/>
         <source>Folder path only</source>
-        <translation>Ainult kausta tee</translation>
+        <translation>Ainult kausta asukoht</translation>
     </message>
     <message>
         <location line="+102"/>
@@ -3187,7 +3187,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <location line="+1610"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-998"/>
         <source>Source Path</source>
-        <translation>Lähte tee</translation>
+        <translation>Lähteasukoht</translation>
     </message>
     <message>
         <location line="-1584"/>
@@ -3320,7 +3320,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <location line="+22"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-5"/>
         <source>Label</source>
-        <translation>Silt</translation>
+        <translation>Nimi</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -3409,7 +3409,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
     <message>
         <location line="+3041"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>Välja jäetava kausta tee või muster</translation>
+        <translation>Välja jäetava kausta asukoht või muster</translation>
     </message>
     <message>
         <location line="-2445"/>
@@ -3422,7 +3422,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <location line="-2496"/>
         <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>Väljajäetav tee või nimi</translation>
+        <translation>Väljajäetav asukoht või nimi</translation>
     </message>
     <message>
         <location line="-1373"/>
@@ -3650,7 +3650,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
     <message>
         <location line="+16"/>
         <source>Select Source path</source>
-        <translation>Vali lähte tee</translation>
+        <translation>Vali lähteasukoht</translation>
     </message>
     <message>
         <location line="+44"/>
@@ -3665,7 +3665,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+258"/>
         <location filename="../core/search.cpp" line="-2"/>
         <source>Path</source>
-        <translation>Tee</translation>
+        <translation>Asukoht</translation>
     </message>
     <message>
         <location line="-1133"/>
@@ -3766,7 +3766,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
     <message>
         <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Märgista kaustu otsingu ja statistika jaoks</translation>
+        <translation>Lisa kaustadele sildid otsingu ja statistika jaoks</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -3804,12 +3804,12 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
     <message>
         <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Märgista kaust</translation>
+        <translation>Lisa kaustale silt</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>Varundus &amp; arhiivi lingid seadmele</translation>
+        <translation>Varukoopia- ja arhiivilingid seadmele</translation>
     </message>
     <message>
         <location line="-8"/>
@@ -3826,7 +3826,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <location line="+38"/>
         <location line="+30"/>
         <source>Backup</source>
-        <translation>Varundus</translation>
+        <translation>Varukoopia</translation>
     </message>
     <message>
         <location line="-867"/>
@@ -3872,7 +3872,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>Varunduse eelvaade</translation>
+        <translation>Varukoopia eelvaade</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -3881,7 +3881,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <location line="+993"/>
         <location line="+14"/>
         <source>Run Backup</source>
-        <translation>Käivita varundus</translation>
+        <translation>Loo varukoopia</translation>
     </message>
     <message>
         <location line="+76"/>
@@ -4138,7 +4138,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
     <message>
         <location line="-583"/>
         <source>Database File Path</source>
-        <translation>Andmebaasi faili tee</translation>
+        <translation>Andmebaasi faili asukoht</translation>
     </message>
     <message>
         <location line="+406"/>
@@ -4323,7 +4323,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
     <message>
         <location line="-331"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>Genereeri kataloogi nimi tee põhjal.</translation>
+        <translation>Genereeri kataloogi nimi asukoha põhjal.</translation>
     </message>
     <message>
         <location line="-57"/>
@@ -4367,7 +4367,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
     <message>
         <location line="-425"/>
         <source>Auto-backup catalogs</source>
-        <translation>Automaatne kataloogide varundamine</translation>
+        <translation>Kataloogide automaatne varukoopia</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -4477,13 +4477,13 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
         <location line="+68"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+64"/>
         <source>Copy folder path</source>
-        <translation>Kopeeri kausta tee</translation>
+        <translation>Kopeeri kausta asukoht</translation>
     </message>
     <message>
         <location line="-64"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Kopeeri faili absoluutne tee</translation>
+        <translation>Kopeeri faili absoluutne asukoht</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -4585,7 +4585,7 @@ prügikasti?</translation>
     <message>
         <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Märgista see kaust</translation>
+        <translation>Lisa sellele kaustale silt</translation>
     </message>
     <message>
         <location line="+704"/>
@@ -4619,7 +4619,7 @@ prügikasti?</translation>
     <message>
         <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>Anna sellele uuele kataloogile tee.&lt;br/&gt;</translation>
+        <translation>Anna sellele uuele kataloogile asukoht.&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -4732,19 +4732,19 @@ Jagamist ei tehtud.</translation>
     <message>
         <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>Salvestuse teekond on muutunud.</translation>
+        <translation>Salvestusruumi asukoht on muutunud.</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+1658"/>
         <source>Old path:</source>
-        <translation>Vana tee:</translation>
+        <translation>Vana asukoht:</translation>
     </message>
     <message>
         <location line="-1657"/>
         <location line="+1658"/>
         <source>New path:</source>
-        <translation>Uus tee:</translation>
+        <translation>Uus asukoht:</translation>
     </message>
     <message>
         <location line="-1656"/>
@@ -4756,7 +4756,7 @@ Jagamist ei tehtud.</translation>
         <location line="-1656"/>
         <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>Asenda tee juur</translation>
+        <translation>Asenda asukoha juur</translation>
     </message>
     <message>
         <source>Full re-scan</source>
@@ -4862,7 +4862,7 @@ Jagamist ei tehtud.</translation>
     <message>
         <location line="+1"/>
         <source>File Path</source>
-        <translation>Faili tee</translation>
+        <translation>Faili asukoht</translation>
     </message>
     <message>
         <location line="+275"/>
@@ -4907,7 +4907,7 @@ Jagamist ei tehtud.</translation>
     <message>
         <location line="+34"/>
         <source>The catalog source path changed.</source>
-        <translation>Kataloogi lähteteekond on muutunud.</translation>
+        <translation>Kataloogi lähteasukoht on muutunud.</translation>
     </message>
     <message>
         <location line="-1650"/>
@@ -4951,7 +4951,7 @@ Jagamist ei tehtud.</translation>
         <location line="+24"/>
         <location line="+23"/>
         <source>Path: </source>
-        <translation>Tee: </translation>
+        <translation>Asukoht: </translation>
     </message>
     <message>
         <location line="-100"/>
@@ -6176,7 +6176,7 @@ Jagamist ei tehtud.</translation>
     <message>
         <location line="+35"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>Vali kataloog kehtiva teega.</translation>
+        <translation>Vali kehtiva asukohaga kataloog.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
@@ -6244,7 +6244,7 @@ Jagamist ei tehtud.</translation>
     <message>
         <location filename="../core/storage.cpp" line="+255"/>
         <source>No Path was provided for the Storage: %1. Edit the device to provide one and try again.</source>
-        <translation>Salvestusruumile ei antud teed: %1. Muutke seadet, et tee määrata, ja proovige uuesti.</translation>
+        <translation>Salvestusruumile ei antud asukohta: %1. Muutke seadet, et asukoht määrata, ja proovige uuesti.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -6282,7 +6282,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location filename="../core/collectionimporter.cpp" line="-817"/>
         <source>Path does not exist: %1</source>
-        <translation>Teed ei ole olemas: %1</translation>
+        <translation>Asukohta ei ole olemas: %1</translation>
     </message>
     <message>
         <location line="+257"/>
@@ -6458,7 +6458,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <location line="-18"/>
         <location line="+261"/>
         <source>Backup</source>
-        <translation>Varundus</translation>
+        <translation>Varukoopia</translation>
     </message>
     <message>
         <location line="-260"/>
@@ -6512,7 +6512,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+8"/>
         <source>%1 backup link(s) - roughly %2 to copy.</source>
-        <translation>%1 varunduslink(i) - ligikaudu %2 kopeerimiseks.</translation>
+        <translation>%1 varukoopia link(i) - ligikaudu %2 kopeerimiseks.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -6547,7 +6547,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+1"/>
         <source>Create a link to define a source and target for backup or archive operations.</source>
-        <translation>Looge link, et määrata varundus- või arhiveerimistoimingute lähe ja sihtkoht.</translation>
+        <translation>Looge link, et määrata varukoopia- või arhiveerimistoimingute lähe ja sihtkoht.</translation>
     </message>
     <message>
         <location line="+144"/>
@@ -6605,7 +6605,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+0"/>
         <source>Run Backup</source>
-        <translation>Käivita varundus</translation>
+        <translation>Loo varukoopia</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6631,7 +6631,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+0"/>
         <source>Preview Backup</source>
-        <translation>Varunduse eelvaade</translation>
+        <translation>Varukoopia eelvaade</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -6738,7 +6738,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+6"/>
         <source>Backup</source>
-        <translation>Varundus</translation>
+        <translation>Varukoopia</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6912,7 +6912,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+0"/>
         <source>Path</source>
-        <translation>Tee</translation>
+        <translation>Asukoht</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -6997,19 +6997,19 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+4"/>
         <source>Source path</source>
-        <translation>Lähtetee</translation>
+        <translation>Lähteasukoht</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Path to index</source>
-        <translation>Indekseeritav tee</translation>
+        <translation>Indekseeritav asukoht</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+156"/>
         <location line="+81"/>
         <source>Select the path</source>
-        <translation>Vali tee</translation>
+        <translation>Vali asukoht</translation>
     </message>
     <message>
         <location line="-229"/>
@@ -7029,7 +7029,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+5"/>
         <source>Generate name from path</source>
-        <translation>Loo nimi teest</translation>
+        <translation>Loo nimi asukohast</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -7108,7 +7108,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <location line="+4"/>
         <location line="+6"/>
         <source>Path or name to exclude</source>
-        <translation>Väljajäetav tee või nimi</translation>
+        <translation>Väljajäetav asukoht või nimi</translation>
     </message>
     <message>
         <source>Path or text to exclude</source>
@@ -7157,7 +7157,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+10"/>
         <source>Path to exclude globally</source>
-        <translation>Globaalselt väljajäetav tee</translation>
+        <translation>Globaalselt väljajäetav asukoht</translation>
     </message>
 </context>
 <context>
@@ -7170,7 +7170,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+23"/>
         <source>Source path: %1 → %2</source>
-        <translation>Lähtetee: %1 → %2</translation>
+        <translation>Lähteasukoht: %1 → %2</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7209,20 +7209,24 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Kommentaar</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
+        <translation type="vanished">Asukoht</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
         <translation>Asukoht</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Source path</source>
-        <translation>Lähtetee</translation>
+        <translation>Lähteasukoht</translation>
     </message>
     <message>
         <location line="+12"/>
         <location line="+135"/>
         <source>Select the path</source>
-        <translation>Vali tee</translation>
+        <translation>Vali asukoht</translation>
     </message>
     <message>
         <location line="-120"/>
@@ -7317,7 +7321,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <location line="+6"/>
         <location line="+7"/>
         <source>Path or name to exclude</source>
-        <translation>Väljajäetav tee või nimi</translation>
+        <translation>Väljajäetav asukoht või nimi</translation>
     </message>
     <message>
         <source>Path or text to exclude</source>
@@ -7358,7 +7362,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>Silt</translation>
+        <translation>Nimi</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7790,7 +7794,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <location filename="../qt_quick/PageExploreFiles.qml" line="+93"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
-        <translation>Seade ei ole aktiivne. See võib olla lahti ühendatud või on selle tee muutunud.</translation>
+        <translation>Seade ei ole aktiivne. See võib olla lahti ühendatud või on selle asukoht muutunud.</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -7841,7 +7845,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+54"/>
         <source>Copy folder path</source>
-        <translation>Kopeeri kausta tee</translation>
+        <translation>Kopeeri kausta asukoht</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -7885,7 +7889,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+22"/>
         <source>Copy file absolute path</source>
-        <translation>Kopeeri faili absoluutne tee</translation>
+        <translation>Kopeeri faili absoluutne asukoht</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -8027,7 +8031,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location filename="../qt_quick/PageExploreFolders.qml" line="+25"/>
         <source>Tag this folder</source>
-        <translation>Märgista see kaust</translation>
+        <translation>Lisa sellele kaustale silt</translation>
     </message>
     <message>
         <location line="+326"/>
@@ -8163,12 +8167,12 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+14"/>
         <source>Path to connected drive or folder</source>
-        <translation>Tee ühendatud kettale või kausta</translation>
+        <translation>Ühendatud ketta või kausta asukoht</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Select the path</source>
-        <translation>Vali tee</translation>
+        <translation>Vali asukoht</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -8238,13 +8242,13 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="+1"/>
         <source>File names or Folder paths</source>
-        <translation>Failinimed või kaustide teed</translation>
+        <translation>Failinimed või kaustade asukohad</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="+1"/>
         <source>Folder path only</source>
-        <translation>Ainult kausta tee</translation>
+        <translation>Ainult kausta asukoht</translation>
     </message>
     <message>
         <location line="-13"/>
@@ -8515,7 +8519,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <location line="-1073"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
-        <translation>Seade ei ole aktiivne. See võib olla lahti ühendatud või on selle tee muutunud.</translation>
+        <translation>Seade ei ole aktiivne. See võib olla lahti ühendatud või on selle asukoht muutunud.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -8591,22 +8595,22 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     <message>
         <location line="+34"/>
         <source>Copy folder path</source>
-        <translation>Kopeeri kausta tee</translation>
+        <translation>Kopeeri kausta asukoht</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Folder path copied to clipboard</source>
-        <translation>Kausta tee kopeeriti lõikelauale</translation>
+        <translation>Kausta asukoht kopeeriti lõikelauale</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Kopeeri faili absoluutne tee</translation>
+        <translation>Kopeeri faili absoluutne asukoht</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Full path copied to clipboard</source>
-        <translation>Täielik tee kopeeriti lõikelauale</translation>
+        <translation>Täielik asukoht kopeeriti lõikelauale</translation>
     </message>
     <message>
         <location line="-22"/>
@@ -9055,7 +9059,7 @@ Vigu: %3</translation>
     <message>
         <location line="+0"/>
         <source>Path</source>
-        <translation>Tee</translation>
+        <translation>Asukoht</translation>
     </message>
     <message>
         <location line="-526"/>
@@ -9319,7 +9323,7 @@ Vigu: %3</translation>
     <message>
         <location line="+266"/>
         <source>Settings file</source>
-        <translation>Sätete fail</translation>
+        <translation>Seadete fail</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -9508,12 +9512,12 @@ Vigu: %3</translation>
     <message>
         <location line="-65"/>
         <source>Tag the folder</source>
-        <translation>Märgista kaust</translation>
+        <translation>Lisa kaustale silt</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a folder to tag.</source>
-        <translation>Valige või sisestage märgistatav kaust.</translation>
+        <translation>Valige või sisestage kaust, millele silt lisada.</translation>
     </message>
     <message>
         <location line="+5"/>

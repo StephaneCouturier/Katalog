@@ -931,7 +931,7 @@ Choose a different name.</source>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>Ετικέτα</translation>
+        <translation>Επιγραφή</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1252,7 +1252,7 @@ Choose a different name.</source>
     <message>
         <location line="+33"/>
         <source>This is version: v%1 &lt;br/&gt;&lt;br/&gt;A new version is available: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Find the list of new features in the &lt;a href=&apos;%3&apos;&gt;Release Notes&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Do you want to download it?</source>
-        <translation>1- Επιλέξτε μια ολόκληρη μονάδα δίσκου ή κατάλογο, &lt;br/&gt;2- επιλέξτε επιλογές και &lt;br/&gt;3- κάντε κλικ στην επιλογή &apos;Δημιουργία&apos;&lt;br/&gt;</translation>
+        <translation>Αυτή είναι η έκδοση: v%1 &lt;br/&gt;&lt;br/&gt;Είναι διαθέσιμη νέα έκδοση: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Δείτε τη λίστα των νέων δυνατοτήτων στις &lt;a href=&apos;%3&apos;&gt;Σημειώσεις έκδοσης&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Θέλετε να τη λάβετε;</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -1738,7 +1738,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Επιλογή βάσης δεδομένων για δημιουργία και άνοιγμα:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Καταλογογραφήστε τις συσκευές σας για να αναζητάτε, να αναλύετε και να δημιουργείτε αντίγραφα ασφαλείας των αρχείων σας.</translation>
     </message>
@@ -4634,7 +4634,7 @@ to the trash?</source>
     <message>
         <location line="+264"/>
         <source>This is version: v%1 &lt;br/&gt;&lt;br/&gt;A new version is available: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Find the list of new features in the &lt;a href=&apos;%3&apos;&gt;Release Notes&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Do you want to download it?</source>
-        <translation>1- Επιλέξτε μια ολόκληρη μονάδα δίσκου ή κατάλογο, &lt;br/&gt;2- επιλέξτε επιλογές και &lt;br/&gt;3- κάντε κλικ στην επιλογή &apos;Δημιουργία&apos;&lt;br/&gt;</translation>
+        <translation>Αυτή είναι η έκδοση: v%1 &lt;br/&gt;&lt;br/&gt;Είναι διαθέσιμη νέα έκδοση: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Δείτε τη λίστα των νέων δυνατοτήτων στις &lt;a href=&apos;%3&apos;&gt;Σημειώσεις έκδοσης&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Θέλετε να τη λάβετε;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
@@ -4673,7 +4673,7 @@ to the trash?</source>
         <location line="-3065"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>Ετικέτα</translation>
+        <translation>Επιγραφή</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -7210,9 +7210,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Σχόλιο</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Τοποθεσία</translation>
+        <translation type="vanished">Τοποθεσία</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Διαδρομή</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7359,7 +7363,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>Ετικέτα</translation>
+        <translation>Επιγραφή</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -9514,7 +9518,7 @@ Errors: %3</source>
     <message>
         <location line="+5"/>
         <source>Select or enter a folder to tag.</source>
-        <translation>Επιλέξτε ή εισαγάγετε έναν φάκελο για επισήμανση.</translation>
+        <translation>Επιλέξτε ή εισαγάγετε έναν φάκελο για προσθήκη ετικέτας.</translation>
     </message>
     <message>
         <location line="+5"/>

@@ -538,7 +538,7 @@ Choose a different name.</source>
         <location line="-1340"/>
         <location line="+29"/>
         <source>Explore</source>
-        <translation>エクスプローラ</translation>
+        <translation>探索</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1177,7 +1177,7 @@ Choose a different name.</source>
         <location line="-1264"/>
         <location line="+1361"/>
         <source>Explore</source>
-        <translation>エクスプローラ</translation>
+        <translation>探索</translation>
     </message>
     <message>
         <location line="-1351"/>
@@ -1738,7 +1738,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>作成して開くデータベースを選択：</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>デバイスをカタログ化して、ファイルの検索、分析、バックアップを行います。</translation>
     </message>
@@ -2923,7 +2923,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location line="+14"/>
         <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-166"/>
         <source>Explore</source>
-        <translation>エクスプローラ</translation>
+        <translation>探索</translation>
     </message>
     <message>
         <location line="-1801"/>
@@ -7208,9 +7208,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>コメント</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>場所</translation>
+        <translation type="vanished">場所</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>パス</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7669,7 +7673,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+10"/>
         <source>Explore</source>
-        <translation>エクスプローラ</translation>
+        <translation>探索</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -8853,7 +8857,7 @@ Errors: %3</source>
     <message>
         <location line="+14"/>
         <source>Explore</source>
-        <translation>エクスプローラ</translation>
+        <translation>探索</translation>
     </message>
     <message>
         <location line="+14"/>

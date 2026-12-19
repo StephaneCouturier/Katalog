@@ -474,7 +474,7 @@ Odaberite drugi naziv.</translation>
     <message>
         <location line="+330"/>
         <source>Error: could not open collection</source>
-        <translation>Greška: zbirku nije moguće otvoriti</translation>
+        <translation>Greška: kolekciju nije moguće otvoriti</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -792,17 +792,17 @@ Odaberite drugi naziv.</translation>
     <message>
         <location filename="../core/collection.cpp" line="+2785"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
-        <translation>Ova mapa sadrži datoteke zbirke u načinu memorije, ali trenutno ste u načinu datoteke.&lt;br/&gt;Prebacite se na način memorije ili odaberite drugu mapu.</translation>
+        <translation>Ova mapa sadrži datoteke kolekcije u načinu memorije, ali trenutno ste u načinu datoteke.&lt;br/&gt;Prebacite se na način memorije ili odaberite drugu mapu.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>This folder contains File mode collection files, but you are currently in Memory mode.&lt;br/&gt;Switch to File mode or select a different folder.</source>
-        <translation>Ova mapa sadrži datoteke zbirke u načinu datoteke, ali trenutno ste u načinu memorije.&lt;br/&gt;Prebacite se na način datoteke ili odaberite drugu mapu.</translation>
+        <translation>Ova mapa sadrži datoteke kolekcije u načinu datoteke, ali trenutno ste u načinu memorije.&lt;br/&gt;Prebacite se na način datoteke ili odaberite drugu mapu.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>This folder contains user data and is not suitable for a collection.&lt;br/&gt;Collections should be stored in dedicated folders to avoid mixing with personal files.</source>
-        <translation>Ova mapa sadrži korisničke podatke i nije prikladna za zbirku.&lt;br/&gt;Zbirke bi trebale biti pohranjene u namjenskim mapama kako bi se izbjeglo miješanje s osobnim datotekama.</translation>
+        <translation>Ova mapa sadrži korisničke podatke i nije prikladna za kolekciju.&lt;br/&gt;Kolekcije bi trebale biti pohranjene u namjenskim mapama kako bi se izbjeglo miješanje s osobnim datotekama.</translation>
     </message>
 </context>
 <context>
@@ -833,7 +833,7 @@ Odaberite drugi naziv.</translation>
     <message>
         <location line="+147"/>
         <source>Collection</source>
-        <translation>Zbirka</translation>
+        <translation>Kolekcija</translation>
     </message>
 </context>
 <context>
@@ -931,7 +931,7 @@ Odaberite drugi naziv.</translation>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>Oznaka</translation>
+        <translation>Natpis</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1138,7 +1138,7 @@ Odaberite drugi naziv.</translation>
     <message>
         <location line="+11"/>
         <source>Collection Folder...</source>
-        <translation>Mapa zbirke...</translation>
+        <translation>Mapa kolekcije...</translation>
     </message>
     <message>
         <location line="-7"/>
@@ -1154,7 +1154,7 @@ Odaberite drugi naziv.</translation>
     <message>
         <location line="+8"/>
         <source>Recent collections</source>
-        <translation>Nedavne zbirke</translation>
+        <translation>Nedavne kolekcije</translation>
     </message>
     <message>
         <location line="+66"/>
@@ -1345,7 +1345,7 @@ Odaberite drugi naziv.</translation>
     <message>
         <location line="+48"/>
         <source>A snapshot of this collection was recorded:</source>
-        <translation>Zabilježena je snimka ove zbirke:</translation>
+        <translation>Zabilježena je snimka ove kolekcije:</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1725,7 +1725,7 @@ To može značiti da je izvor prazan ili uređaj nije montiran na ovu mapu.
     <message>
         <location line="+102"/>
         <source>Select Collection Folder</source>
-        <translation>Odaberite mapu zbirke</translation>
+        <translation>Odaberite mapu kolekcije</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -1738,7 +1738,7 @@ To može značiti da je izvor prazan ili uređaj nije montiran na ovu mapu.
         <translation>Odaberite bazu podataka za stvaranje i otvaranje:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Katalogizirajte svoje uređaje za pretraživanje, analizu i sigurnosno kopiranje datoteka.</translation>
     </message>
@@ -2382,7 +2382,7 @@ To može značiti da je izvor prazan ili uređaj nije montiran na ovu mapu.
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
         <source>Invalid Collection Folder</source>
-        <translation>Nevažeća mapa zbirke</translation>
+        <translation>Nevažeća mapa kolekcije</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2392,12 +2392,12 @@ To može značiti da je izvor prazan ili uređaj nije montiran na ovu mapu.
     <message>
         <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Za svoju prvu zbirku odaberite prikladnu mapu.</translation>
+        <translation>&lt;br/&gt;&lt;br/&gt;Za svoju prvu kolekciju odaberite prikladnu mapu.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>Stvori novu zbirku ovdje</translation>
+        <translation>Stvori novu kolekciju ovdje</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4060,7 +4060,7 @@ To može značiti da je izvor prazan ili uređaj nije montiran na ovu mapu.
         <location line="-3065"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>Oznaka</translation>
+        <translation>Natpis</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -5100,7 +5100,7 @@ Podjela nije izvršena.</translation>
         <location line="+90"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>Odaberi ili stvori datoteku baze podataka za ovu zbirku</translation>
+        <translation>Odaberi ili stvori datoteku baze podataka za ovu kolekciju</translation>
     </message>
     <message>
         <location line="-4"/>
@@ -7209,9 +7209,13 @@ Provjerite je li izvorna mapa (%1) ispravna ili je li uređaj montiran u izvornu
         <translation>Komentar</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Lokacija</translation>
+        <translation type="vanished">Lokacija</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Putanja</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7358,7 +7362,7 @@ Provjerite je li izvorna mapa (%1) ispravna ili je li uređaj montiran u izvornu
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>Oznaka</translation>
+        <translation>Natpis</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -8890,7 +8894,7 @@ Pogreške: %3</translation>
     <message>
         <location line="+90"/>
         <source>Collection &amp; Database</source>
-        <translation>Zbirka i baza podataka</translation>
+        <translation>Kolekcija i baza podataka</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -8919,7 +8923,7 @@ Pogreške: %3</translation>
         <location line="+245"/>
         <location line="+51"/>
         <source>Collection</source>
-        <translation>Zbirka</translation>
+        <translation>Kolekcija</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -9018,7 +9022,7 @@ Pogreške: %3</translation>
     <message>
         <location line="+12"/>
         <source>Collection Import &amp; Synchronization</source>
-        <translation>Uvoz i sinkronizacija zbirke</translation>
+        <translation>Uvoz i sinkronizacija kolekcije</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -9580,7 +9584,7 @@ Pogreške: %3</translation>
     <message>
         <location line="+38"/>
         <source>Collection</source>
-        <translation>Zbirka</translation>
+        <translation>Kolekcija</translation>
     </message>
 </context>
 <context>

@@ -201,12 +201,12 @@
     <message>
         <location line="+3"/>
         <source>Tag</source>
-        <translation>Tunniste</translation>
+        <translation>Luokitus</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tag: %1</source>
-        <translation>Tunniste: %1</translation>
+        <translation>Luokitus: %1</translation>
     </message>
     <message>
         <location line="+262"/>
@@ -236,18 +236,18 @@
     <message>
         <location line="+238"/>
         <source>Provide a name for this new catalog.</source>
-        <translation>Anna nimi tälle uudelle katalogille.</translation>
+        <translation>Anna nimi tälle uudelle luettelolle.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Provide a path for this new catalog.</source>
-        <translation>Anna polku tälle uudelle katalogille.</translation>
+        <translation>Anna polku tälle uudelle luettelolle.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Select a Storage for this new catalog.
 (Selection panel on the left and dropdown list)</source>
-        <translation>Valitse tallennustila tälle uudelle katalogille.
+        <translation>Valitse tallennustila tälle uudelle luettelolle.
 (Valintapaneeli vasemmalla ja pudotusvalikko)</translation>
     </message>
     <message>
@@ -261,7 +261,7 @@
 %1
 
 Choose a different name and try again.</source>
-        <translation>Tämänniminen katalogi on jo olemassa:
+        <translation>Tämänniminen luettelo on jo olemassa:
 %1
 
 Valitse toinen nimi ja yritä uudelleen.</translation>
@@ -282,7 +282,7 @@ Valitse toinen nimi ja yritä uudelleen.</translation>
     <message>
         <location line="-543"/>
         <source>Catalog creation was stopped.</source>
-        <translation>Katalogin luonti pysäytettiin.</translation>
+        <translation>Luettelon luonti pysäytettiin.</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -324,17 +324,17 @@ Valitse toinen nimi ja yritä uudelleen.</translation>
     <message>
         <location line="+243"/>
         <source>The selected device is not a catalog.</source>
-        <translation>Valittu laite ei ole katalogi.</translation>
+        <translation>Valittu laite ei ole luettelo.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>Katalogi on jo osoitettu tälle virtuaalilaitteelle.</translation>
+        <translation>Luettelo on jo osoitettu tälle virtuaalilaitteelle.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Failed to assign catalog to device.</source>
-        <translation>Katalogin liittäminen laitteeseen epäonnistui.</translation>
+        <translation>Luettelon liittäminen laitteeseen epäonnistui.</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -349,7 +349,7 @@ Valitse toinen nimi ja yritä uudelleen.</translation>
     <message>
         <location line="+112"/>
         <source>Device has no catalog.</source>
-        <translation>Laitteella ei ole katalogia.</translation>
+        <translation>Laitteella ei ole luetteloa.</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -374,7 +374,7 @@ Valitse toinen nimi ja yritä uudelleen.</translation>
     <message>
         <location line="+17"/>
         <source>No catalog data found in file.</source>
-        <translation>Tiedostosta ei löytynyt katalogitietoja.</translation>
+        <translation>Tiedostosta ei löytynyt luettelotietoja.</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -385,13 +385,13 @@ Valitse toinen nimi ja yritä uudelleen.</translation>
         <location line="+113"/>
         <source>There is already a catalog with this name: %1
 Choose a different name.</source>
-        <translation>Tämänniminen katalogi on jo olemassa: %1
+        <translation>Tämänniminen luettelo on jo olemassa: %1
 Valitse toinen nimi.</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>A Catalog in the Physical group can only be set under a Storage device.</source>
-        <translation>Fyysinen-ryhmän katalogin voi sijoittaa vain tallennuslaitteen alle.</translation>
+        <translation>Fyysinen-ryhmän luettelon voi sijoittaa vain tallennuslaitteen alle.</translation>
     </message>
     <message>
         <location line="+68"/>
@@ -469,7 +469,7 @@ Valitse toinen nimi.</translation>
     <message>
         <location line="+199"/>
         <source>Selected device is not a catalog</source>
-        <translation>Valittu laite ei ole katalogi</translation>
+        <translation>Valittu laite ei ole luettelo</translation>
     </message>
     <message>
         <location line="+330"/>
@@ -562,7 +562,7 @@ Valitse toinen nimi.</translation>
     <message>
         <location line="+18"/>
         <source>Catalogs</source>
-        <translation>Katalogit</translation>
+        <translation>Luettelot</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -754,7 +754,7 @@ Valitse toinen nimi.</translation>
     <message>
         <location line="+1"/>
         <source>Catalog</source>
-        <translation>Katalogi</translation>
+        <translation>Luettelo</translation>
     </message>
     <message>
         <location line="+1522"/>
@@ -1001,7 +1001,7 @@ Valitse toinen nimi.</translation>
     <message>
         <location line="+11"/>
         <source>Catalog ID</source>
-        <translation>Katalogi-ID</translation>
+        <translation>Luettelo-ID</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1195,7 +1195,7 @@ Valitse toinen nimi.</translation>
         <location line="-1619"/>
         <location line="+1641"/>
         <source>Tags</source>
-        <translation>Tunnisteet</translation>
+        <translation>Luokitukset</translation>
     </message>
     <message>
         <location line="-1628"/>
@@ -1282,7 +1282,7 @@ Valitse toinen nimi.</translation>
     <message>
         <location line="+24"/>
         <source>&lt;br/&gt;&lt;b&gt;Ready to create a file catalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Valmis luomaan tiedostokatalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;Valmis luomaan tiedostoluettelon:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1310,7 +1310,7 @@ Valitse toinen nimi.</translation>
     <message>
         <location line="+1"/>
         <source>The storage path changed.</source>
-        <translation>Tallennuspolku on muuttunut.</translation>
+        <translation>Tallennustilan polku on muuttunut.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1350,7 +1350,7 @@ Valitse toinen nimi.</translation>
     <message>
         <location line="+2"/>
         <source>Catalogs</source>
-        <translation>Katalogit</translation>
+        <translation>Luettelot</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1404,17 +1404,17 @@ Valitse toinen nimi.</translation>
     <message>
         <location line="+60"/>
         <source>Do you want the summary of updates for each catalog?</source>
-        <translation>Haluatko yhteenvedon päivityksistä jokaiselle katalogille?</translation>
+        <translation>Haluatko yhteenvedon päivityksistä jokaiselle luettelolle?</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Catalog updated: </source>
-        <translation>Katalogi päivitetty: </translation>
+        <translation>Luettelo päivitetty: </translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Catalog created: </source>
-        <translation>Katalogi luotu: </translation>
+        <translation>Luettelo luotu: </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1492,7 +1492,7 @@ Valitse toinen nimi.</translation>
     <message>
         <location line="-35"/>
         <source>Virtual device updated: </source>
-        <translation>Virtuaalinen laite päivitetty: </translation>
+        <translation>Virtuaalilaite päivitetty: </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -1738,7 +1738,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <translation>Valitse luotava ja avattava tietokanta:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Luetteloi laitteesi, jotta voit etsiä, analysoida ja varmuuskopioida tiedostosi.</translation>
     </message>
@@ -2063,28 +2063,28 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <location line="+287"/>
         <location line="+270"/>
         <source>No device or catalog configured</source>
-        <translation>Laitetta tai katalogia ei ole määritetty</translation>
+        <translation>Laitetta tai luetteloa ei ole määritetty</translation>
     </message>
     <message>
         <location line="-1144"/>
         <location filename="../core/catalogmanager.cpp" line="+290"/>
         <source>Catalog operation failed: %1</source>
-        <translation>Katalogitoiminto epäonnistui: %1</translation>
+        <translation>Luettelotoiminto epäonnistui: %1</translation>
     </message>
     <message>
         <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
-        <translation>Tiedostoluettelo on tallennettu. Metatietojen ja tarkistussummien tarkistus on kesken ja jatkuu, kun katalogi päivitetään.</translation>
+        <translation>Tiedostoluettelo on tallennettu. Metatietojen ja tarkistussummien tarkistus on kesken ja jatkuu, kun luettelo päivitetään.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>The file list is saved. Metadata scanning is incomplete and continues when the catalog is updated.</source>
-        <translation>Tiedostoluettelo on tallennettu. Metatietojen tarkistus on kesken ja jatkuu, kun katalogi päivitetään.</translation>
+        <translation>Tiedostoluettelo on tallennettu. Metatietojen tarkistus on kesken ja jatkuu, kun luettelo päivitetään.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>The file list is saved. Checksum scanning is incomplete and continues when the catalog is updated.</source>
-        <translation>Tiedostoluettelo on tallennettu. Tarkistussummien tarkistus on kesken ja jatkuu, kun katalogi päivitetään.</translation>
+        <translation>Tiedostoluettelo on tallennettu. Tarkistussummien tarkistus on kesken ja jatkuu, kun luettelo päivitetään.</translation>
     </message>
     <message>
         <location line="+474"/>
@@ -2455,7 +2455,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="-14"/>
         <source>Virtual device updated: </source>
-        <translation>Virtuaalinen laite päivitetty: </translation>
+        <translation>Virtuaalilaite päivitetty: </translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-1331"/>
@@ -2612,7 +2612,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <location line="+34"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>Tiedostonimet tai kansiopoisut</translation>
+        <translation>Tiedostonimet tai kansiopolut</translation>
     </message>
     <message>
         <location line="-5"/>
@@ -2833,7 +2833,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="-221"/>
         <source>Show/Hide Catalogs with results</source>
-        <translation>Näytä/piilota katalogit tulosten kanssa</translation>
+        <translation>Näytä/piilota luettelot tulosten kanssa</translation>
     </message>
     <message>
         <location line="+101"/>
@@ -2886,7 +2886,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <location line="+347"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-16"/>
         <source>Catalogs</source>
-        <translation>Katalogit</translation>
+        <translation>Luettelot</translation>
     </message>
     <message>
         <location line="-312"/>
@@ -2963,7 +2963,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="+2112"/>
         <source>Explore a catalog</source>
-        <translation>Selaa katalogi</translation>
+        <translation>Selaa luettelo</translation>
     </message>
     <message>
         <location line="-7034"/>
@@ -2971,7 +2971,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <location filename="../qt_widgets/devicemappingview.cpp" line="+6"/>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+255"/>
         <source>Catalog</source>
-        <translation>Katalogi</translation>
+        <translation>Luettelo</translation>
     </message>
     <message>
         <location line="+799"/>
@@ -3064,7 +3064,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="+146"/>
         <source>Catalogs list</source>
-        <translation>Katalogien lista</translation>
+        <translation>Luetteloiden lista</translation>
     </message>
     <message>
         <location line="+505"/>
@@ -3141,12 +3141,12 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="+19"/>
         <source>Display the *Storage* devices (if unticked, the Catalogs would be hidden too).</source>
-        <translation>Näytä *Tallennustila* laitteet (jos ei valittu, katalogit piilotetaan myös).</translation>
+        <translation>Näytä *Tallennustila* laitteet (jos ei valittu, luettelot piilotetaan myös).</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Display the *Catalog* devices.</source>
-        <translation>Näytä *Katalogi* laitteet.</translation>
+        <translation>Näytä *Luettelo* laitteet.</translation>
     </message>
     <message>
         <location line="+68"/>
@@ -3186,7 +3186,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="+3"/>
         <source>Create a catalog</source>
-        <translation>Luo katalogi</translation>
+        <translation>Luo luettelo</translation>
     </message>
     <message>
         <location line="+367"/>
@@ -3232,7 +3232,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="+10"/>
         <source>Define &amp; Create catalog</source>
-        <translation>Määritä &amp; luo katalogi</translation>
+        <translation>Määritä &amp; luo luettelo</translation>
     </message>
     <message>
         <location line="+54"/>
@@ -3253,7 +3253,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="+41"/>
         <source>Enter the Name of the new catalog</source>
-        <translation>Syötä uuden katalogin nimi</translation>
+        <translation>Syötä uuden luettelon nimi</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -3263,7 +3263,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="+3"/>
         <source>Enter a name for your new catalog</source>
-        <translation>Syötä nimi uudelle katalogillesi</translation>
+        <translation>Syötä nimi uudelle luettelollesi</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -3279,7 +3279,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="+6"/>
         <source>Create Catalog</source>
-        <translation>Luo katalogi</translation>
+        <translation>Luo luettelo</translation>
     </message>
     <message>
         <location line="+357"/>
@@ -3319,12 +3319,12 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="-19"/>
         <source>Storage list</source>
-        <translation>Tallennuslista</translation>
+        <translation>Tallennustilojen luettelo</translation>
     </message>
     <message>
         <location line="+558"/>
         <source>Catalog fields</source>
-        <translation>Katalogikentät</translation>
+        <translation>Luettelokentät</translation>
     </message>
     <message>
         <location line="+434"/>
@@ -3345,7 +3345,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="+839"/>
         <source>Storage fields</source>
-        <translation>Tallennuskentät</translation>
+        <translation>Tallennustilan kentät</translation>
     </message>
     <message>
         <location line="+5051"/>
@@ -3360,7 +3360,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="-649"/>
         <source>Load last catalog to Explore</source>
-        <translation>Lataa viimeisin katalogi selattavaksi</translation>
+        <translation>Lataa viimeisin luettelo selattavaksi</translation>
     </message>
     <message>
         <location line="+279"/>
@@ -3536,32 +3536,32 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="+97"/>
         <source>Tags</source>
-        <translation>Tunnisteet</translation>
+        <translation>Luokitukset</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Merkitse kansiot hakua ja tilastoja varten</translation>
+        <translation>Luokittele kansiot hakua ja tilastoja varten</translation>
     </message>
     <message>
         <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Lisää tunniste tähän kansioon</translation>
+        <translation>Lisää luokitus tähän kansioon</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Merkitse kansio</translation>
+        <translation>Luokittele kansio</translation>
     </message>
     <message>
         <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Nykyiset kansiot ja tunnisteet</translation>
+        <translation>Nykyiset kansiot ja luokitukset</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Valitse tunniste</translation>
+        <translation>Valitse luokitus</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -3573,13 +3573,13 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Olemassa olevat tunnisteet</translation>
+        <translation>Olemassa olevat luokitukset</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Lataa uudelleen tiedosto joka tallentaa tunnisteet</translation>
+        <translation>Lataa uudelleen tiedosto joka tallentaa luokitukset</translation>
     </message>
     <message>
         <location line="+1017"/>
@@ -3594,7 +3594,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="-595"/>
         <source>Catalog Links</source>
-        <translation>Katalogilinkit</translation>
+        <translation>Luettelolinkit</translation>
     </message>
     <message>
         <location line="-3461"/>
@@ -3735,7 +3735,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="+132"/>
         <source>Preload last catalogs</source>
-        <translation>Esilataa viimeiset katalogit</translation>
+        <translation>Esilataa viimeiset luettelot</translation>
     </message>
     <message>
         <location line="-13"/>
@@ -4021,7 +4021,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the directory to be cataloged in this new catalog</source>
-        <translation>Valitse hakemisto joka katalogitaan tähän uuteen katalogiin</translation>
+        <translation>Valitse hakemisto joka luetteloidaan tähän uuteen luetteloon</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
@@ -4100,12 +4100,12 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1315"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>Katalogi on jo osoitettu tälle virtuaalilaitteelle.</translation>
+        <translation>Luettelo on jo osoitettu tälle virtuaalilaitteelle.</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Do you want to unassign this catalog from this virtual device?</source>
-        <translation>Haluatko poistaa tämän katalogin osoituksen tältä virtuaalilaitteelta?</translation>
+        <translation>Haluatko poistaa tämän luettelon osoituksen tältä virtuaalilaitteelta?</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -4169,12 +4169,12 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;Tilannevedos tästä kokoelmasta tallennettu:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Katalogit&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Tiedostojen määrä: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (lisätty: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Tiedostojen kokonaiskoko: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (lisätty: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Tallennustila&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Tallennustilan vapaa tila: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (lisätty: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Tallennustilan kokonaistila: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (lisätty: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation>&lt;br/&gt;Tilannevedos tästä kokoelmasta tallennettu:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Luettelot&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Tiedostojen määrä: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (lisätty: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Tiedostojen kokonaiskoko: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (lisätty: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Tallennustila&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Tallennustilan vapaa tila: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (lisätty: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Tallennustilan kokonaistila: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (lisätty: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
         <location line="+328"/>
         <source>There is already a Catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>On jo olemassa katalogi tällä nimellä:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation>On jo olemassa luettelo tällä nimellä:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
         <source>There is already a Storage with this ID.&lt;b&gt;</source>
@@ -4187,12 +4187,12 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+31"/>
         <source>A Catalog in the Physical group can only be set under a Storage or this group. Select a Storage in this group.&lt;br/&gt;&lt;br/&gt;To use this catalog under a device in a virtual group, use the Assign command.&lt;b&gt;</source>
-        <translation>Fyysisen ryhmän katalogi voidaan asettaa vain tallennustilan tai tämän ryhmän alle. Valitse tallennustila tässä ryhmässä.&lt;br/&gt;&lt;br/&gt;Käyttääksesi tätä katalogia virtuaaliryhmän laitteen alla, käytä Osoita-komentoa.&lt;b&gt;</translation>
+        <translation>Fyysisen ryhmän luettelo voidaan asettaa vain tallennustilan tai tämän ryhmän alle. Valitse tallennustila tässä ryhmässä.&lt;br/&gt;&lt;br/&gt;Käyttääksesi tätä luetteloa virtuaaliryhmän laitteen alla, käytä Osoita-komentoa.&lt;b&gt;</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>Tallennuspolku on muuttunut.</translation>
+        <translation>Tallennustilan polku on muuttunut.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4280,7 +4280,7 @@ Jakamista ei suoritettu.</translation>
         <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="-4"/>
         <source>Catalog ID</source>
-        <translation>Katalogi-ID</translation>
+        <translation>Luettelo-ID</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -4315,7 +4315,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+407"/>
         <source>Save changes to the definition of the catalog?&lt;br/&gt;</source>
-        <translation>Tallenna muutokset katalogin määritelmään?&lt;br/&gt;</translation>
+        <translation>Tallenna muutokset luettelon määritelmään?&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4345,7 +4345,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+12"/>
         <source>(The catalog must be updated to reflect these changes)</source>
-        <translation>(Katalogi on päivitettävä muutosten voimaantuloa varten)</translation>
+        <translation>(Luettelo on päivitettävä muutosten voimaantuloa varten)</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -4362,7 +4362,7 @@ Jakamista ei suoritettu.</translation>
         <location line="+23"/>
         <source>Update the catalog content with the new criteria?
 </source>
-        <translation>Päivitä katalogin sisältö uusilla kriteereillä?
+        <translation>Päivitä luettelon sisältö uusilla kriteereillä?
 </translation>
     </message>
     <message>
@@ -4374,7 +4374,7 @@ Jakamista ei suoritettu.</translation>
         <location line="+17"/>
         <location line="+90"/>
         <source>No catalog found.</source>
-        <translation>Katalogia ei löytynyt.</translation>
+        <translation>Luetteloa ei löytynyt.</translation>
     </message>
     <message>
         <location line="-76"/>
@@ -4384,7 +4384,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+449"/>
         <source>Catalog updated: </source>
-        <translation>Katalogi päivitetty: </translation>
+        <translation>Luettelo päivitetty: </translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4467,17 +4467,17 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="-137"/>
         <source>Catalog created: </source>
-        <translation>Katalogi luotu: </translation>
+        <translation>Luettelo luotu: </translation>
     </message>
     <message>
         <location line="+77"/>
         <source>&lt;table&gt;&lt;br/&gt;Selected active catalogs from &lt;b&gt;%1&lt;/b&gt; are updated.&amp;nbsp;&lt;br/&gt;</source>
-        <translation>&lt;table&gt;&lt;br/&gt;Valitut aktiiviset katalogit kohteesta &lt;b&gt;%1&lt;/b&gt; päivitetään.&amp;nbsp;&lt;br/&gt;</translation>
+        <translation>&lt;table&gt;&lt;br/&gt;Valitut aktiiviset luettelot kohteesta &lt;b&gt;%1&lt;/b&gt; päivitetään.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+57"/>
         <source>Do you want the summary of updates for each catalog?</source>
-        <translation>Haluatko yhteenvedon päivityksistä jokaiselle katalogille?</translation>
+        <translation>Haluatko yhteenvedon päivityksistä jokaiselle luettelolle?</translation>
     </message>
     <message>
         <source>Upgraded collection to v2.0.</source>
@@ -4533,7 +4533,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="-331"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>Luo katalogin nimi polun perusteella.</translation>
+        <translation>Luo luettelon nimi polun perusteella.</translation>
     </message>
     <message>
         <location line="-7348"/>
@@ -4548,7 +4548,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="-425"/>
         <source>Auto-backup catalogs</source>
-        <translation>Automaattinen katalogien varmuuskopiointi</translation>
+        <translation>Automaattinen luetteloiden varmuuskopiointi</translation>
     </message>
     <message>
         <location line="+662"/>
@@ -4650,7 +4650,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Results exported a new Catalog:</source>
-        <translation>Tulokset viety uuteen katalogiin:</translation>
+        <translation>Tulokset viety uuteen luetteloon:</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -4715,7 +4715,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+16"/>
         <source>Create a catalog from these results?&lt;br/&gt;- Yes: create a &lt;b&gt;Catalog&lt;/b&gt; to store the results and use it to refine your search,&lt;br/&gt;- No:  export results to a &lt;b&gt;csv file&lt;/b&gt;.</source>
-        <translation>Luo katalogi näistä tuloksista?&lt;br/&gt;- Kyllä: luo &lt;b&gt;Katalogi&lt;/b&gt; tallentamaan tulokset ja käyttääksesi sitä haun tarkentamiseen,&lt;br/&gt;- Ei: vie tulokset &lt;b&gt;csv-tiedostoon&lt;/b&gt;.</translation>
+        <translation>Luo luettelo näistä tuloksista?&lt;br/&gt;- Kyllä: luo &lt;b&gt;Luettelo&lt;/b&gt; tallentamaan tulokset ja käyttääksesi sitä haun tarkentamiseen,&lt;br/&gt;- Ei: vie tulokset &lt;b&gt;csv-tiedostoon&lt;/b&gt;.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -4815,17 +4815,17 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>Kaksoiskappeiden nimi</translation>
+        <translation>Kaksoiskappaleiden nimi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>Kaksoiskappeiden koko</translation>
+        <translation>Kaksoiskappaleiden koko</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>Kaksoiskappeiden muokkauspäivä</translation>
+        <translation>Kaksoiskappaleiden muokkauspäivä</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4850,7 +4850,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+1"/>
         <source>Differences Catalogs</source>
-        <translation>Erojen katalogit</translation>
+        <translation>Erojen luettelot</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4865,7 +4865,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Tunniste valittu</translation>
+        <translation>Luokitus valittu</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4880,12 +4880,12 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+1"/>
         <source>Selected Catalog</source>
-        <translation>Valittu katalogi</translation>
+        <translation>Valittu luettelo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Search Catalog selected</source>
-        <translation>Hakukatalogi valittu</translation>
+        <translation>Hakuluettelo valittu</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4905,7 +4905,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-665"/>
         <source>Always keep one back of each catalog</source>
-        <translation>Säilytä aina yksi varmuuskopio jokaisesta katalogista</translation>
+        <translation>Säilytä aina yksi varmuuskopio jokaisesta luettelosta</translation>
     </message>
     <message>
         <location line="-5024"/>
@@ -4933,22 +4933,22 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+48"/>
         <source>Provide a name for this new catalog.&lt;br/&gt;</source>
-        <translation>Anna nimi tälle uudelle katalogille.&lt;br/&gt;</translation>
+        <translation>Anna nimi tälle uudelle luettelolle.&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>Anna polku tälle uudelle katalogille.&lt;br/&gt;</translation>
+        <translation>Anna polku tälle uudelle luettelolle.&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>Valitse tallennustila tälle uudelle katalogille.&lt;br/&gt;(Valintapaneeli vasemmalla ja pudotusvalikko)</translation>
+        <translation>Valitse tallennustila tälle uudelle luettelolle.&lt;br/&gt;(Valintapaneeli vasemmalla ja pudotusvalikko)</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>On jo olemassa katalogi tällä nimellä:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation>On jo olemassa luettelo tällä nimellä:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4991,7 +4991,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="-3246"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update all the catalogs that are active, if the device is available.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Päivitä kaikki aktiiviset katalogit, jos laite on käytettävissä.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Päivitä kaikki aktiiviset luettelot, jos laite on käytettävissä.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+1289"/>
@@ -5029,7 +5029,7 @@ Jakamista ei suoritettu.</translation>
         <location line="-895"/>
         <location line="+991"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update the selected catalog&apos;s files, if the device is available&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Päivitä valitun katalogin tiedostot, jos laite on käytettävissä&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Päivitä valitun luettelon tiedostot, jos laite on käytettävissä&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+1133"/>
@@ -5074,7 +5074,7 @@ Jakamista ei suoritettu.</translation>
         <location line="+4008"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>Tunniste</translation>
+        <translation>Luokitus</translation>
     </message>
     <message>
         <location line="+147"/>
@@ -5124,7 +5124,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+12"/>
         <source>&lt;br/&gt;&lt;b&gt;Ready to create a file catalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Valmis luomaan tiedostokatalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;Valmis luomaan tiedostoluettelon:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5144,7 +5144,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="-36"/>
         <source>Search in file catalogs</source>
-        <translation>Etsi tiedostokatalogeista</translation>
+        <translation>Etsi tiedostoluetteloista</translation>
     </message>
     <message>
         <location line="+1198"/>
@@ -5159,7 +5159,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+1695"/>
         <source>catalog is for the full device</source>
-        <translation>katalogi on koko laitteelle</translation>
+        <translation>luettelo on koko laitteelle</translation>
     </message>
     <message>
         <location line="-5438"/>
@@ -5170,7 +5170,7 @@ Jakamista ei suoritettu.</translation>
     <message>
         <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Valitse käyttääksesi tunnisteita tulosten suodattamiseen</translation>
+        <translation>Valitse käyttääksesi luokituksia tulosten suodattamiseen</translation>
     </message>
     <message>
         <location line="-3297"/>
@@ -5186,7 +5186,7 @@ Jakamista ei suoritettu.</translation>
         <location line="+9284"/>
         <location line="+23"/>
         <source>Preload last selected catalogs at start-up to accelerate next search</source>
-        <translation>Esilataa viimeksi valitut katalogit käynnistyksessä nopeuttaaksesi seuraavaa hakua</translation>
+        <translation>Esilataa viimeksi valitut luettelot käynnistyksessä nopeuttaaksesi seuraavaa hakua</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
@@ -5261,7 +5261,7 @@ roskakoriin?</translation>
     <message>
         <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Merkitse tämä kansio</translation>
+        <translation>Luokittele tämä kansio</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
@@ -5319,12 +5319,12 @@ roskakoriin?</translation>
     <message>
         <location line="+660"/>
         <source>Select Source catalog</source>
-        <translation>Valitse lähdekatalogi</translation>
+        <translation>Valitse lähdeluettelo</translation>
     </message>
     <message>
         <location line="+53"/>
         <source>Select Target catalog</source>
-        <translation>Valitse kohdekatalogi</translation>
+        <translation>Valitse kohdeluettelo</translation>
     </message>
     <message>
         <location line="+522"/>
@@ -5396,7 +5396,7 @@ roskakoriin?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-356"/>
         <source>The selected catalog contains more than %1 files.&lt;br/&gt;It may take several minutes to open.&lt;br/&gt;Continue?</source>
-        <translation>Valittu katalogi sisältää yli %1 tiedostoa.&lt;br/&gt;Avaaminen voi kestää useita minuutteja.&lt;br/&gt;Jatka?</translation>
+        <translation>Valittu luettelo sisältää yli %1 tiedostoa.&lt;br/&gt;Avaaminen voi kestää useita minuutteja.&lt;br/&gt;Jatka?</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="+4973"/>
@@ -5537,7 +5537,7 @@ roskakoriin?</translation>
         <location line="+7"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+329"/>
         <source>Catalogs with results</source>
-        <translation>Katalogit tulosten kanssa</translation>
+        <translation>Luettelot tulosten kanssa</translation>
     </message>
     <message>
         <location line="+71"/>
@@ -5557,7 +5557,7 @@ roskakoriin?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Poista tämä tunniste</translation>
+        <translation>Poista tämä luokitus</translation>
     </message>
     <message>
         <source>Catalog with results</source>
@@ -6037,7 +6037,7 @@ roskakoriin?</translation>
         <location line="+0"/>
         <location filename="../core/search.cpp" line="-2"/>
         <source>Catalog Name</source>
-        <translation>Katalogin nimi</translation>
+        <translation>Luettelon nimi</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1194"/>
@@ -6092,7 +6092,7 @@ roskakoriin?</translation>
     <message>
         <location line="+38"/>
         <source>Duplicates found</source>
-        <translation>Duplikaatteja löydetty</translation>
+        <translation>Kaksoiskappaleita löydetty</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -6271,13 +6271,13 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
     <message>
         <location filename="../core/catalogmanager.cpp" line="-219"/>
         <source>Invalid catalog configuration</source>
-        <translation>Virheellinen katalogimääritys</translation>
+        <translation>Virheellinen luettelomääritys</translation>
     </message>
     <message>
         <location line="+273"/>
         <location line="+1"/>
         <source>Catalog operation failed with exception</source>
-        <translation>Katalogitoiminto epäonnistui poikkeukseen</translation>
+        <translation>Luettelotoiminto epäonnistui poikkeukseen</translation>
     </message>
     <message>
         <location filename="../core/collectionimporter.cpp" line="-817"/>
@@ -6287,7 +6287,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
     <message>
         <location line="+257"/>
         <source>Source catalog id %1 not found</source>
-        <translation>Lähdekatalogin ID:tä %1 ei löytynyt</translation>
+        <translation>Lähdeluettelon ID:tä %1 ei löytynyt</translation>
     </message>
     <message>
         <location line="+64"/>
@@ -6975,18 +6975,18 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
     <message>
         <location line="-199"/>
         <source>Provide a name for this new catalog.</source>
-        <translation>Anna nimi tälle uudelle katalogille.</translation>
+        <translation>Anna nimi tälle uudelle luettelolle.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Provide a path for this new catalog.</source>
-        <translation>Anna polku tälle uudelle katalogille.</translation>
+        <translation>Anna polku tälle uudelle luettelolle.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Select a Storage for this new catalog.
 (Selection panel on the left and dropdown list)</source>
-        <translation>Valitse tallennustila tälle uudelle katalogille.
+        <translation>Valitse tallennustila tälle uudelle luettelolle.
 (Valintapaneeli vasemmalla ja pudotusvalikko)</translation>
     </message>
     <message>
@@ -7209,9 +7209,13 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Kommentti</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Sijainti</translation>
+        <translation type="vanished">Sijainti</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Polku</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7586,7 +7590,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <location line="-47"/>
         <location line="+101"/>
         <source>Catalogs</source>
-        <translation>Katalogit</translation>
+        <translation>Luettelot</translation>
     </message>
     <message>
         <location line="-486"/>
@@ -8027,7 +8031,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
     <message>
         <location filename="../qt_quick/PageExploreFolders.qml" line="+25"/>
         <source>Tag this folder</source>
-        <translation>Merkitse tämä kansio</translation>
+        <translation>Luokittele tämä kansio</translation>
     </message>
     <message>
         <location line="+326"/>
@@ -8153,7 +8157,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
     <message>
         <location line="+26"/>
         <source>Catalogs</source>
-        <translation>Katalogit</translation>
+        <translation>Luettelot</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -8238,7 +8242,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="+1"/>
         <source>File names or Folder paths</source>
-        <translation>Tiedostonimet tai kansiopoisut</translation>
+        <translation>Tiedostonimet tai kansiopolut</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8356,7 +8360,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
     <message>
         <location line="+12"/>
         <source>Tag</source>
-        <translation>Tunniste</translation>
+        <translation>Luokitus</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -8496,7 +8500,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
     <message>
         <location line="+200"/>
         <source>Catalogs with results</source>
-        <translation>Katalogit tulosten kanssa</translation>
+        <translation>Luettelot tulosten kanssa</translation>
     </message>
     <message>
         <location line="+75"/>
@@ -9084,12 +9088,12 @@ Virheitä: %3</translation>
     <message>
         <location line="+1"/>
         <source>Catalog devices linked to a missing catalog</source>
-        <translation>Katalogilaitteet, jotka on linkitetty puuttuvaan katalogiin</translation>
+        <translation>Luettelolaitteet, jotka on linkitetty puuttuvaan luetteloon</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Catalogs not linked to any device</source>
-        <translation>Katalogit, joita ei ole linkitetty mihinkään laitteeseen</translation>
+        <translation>Luettelot, joita ei ole linkitetty mihinkään laitteeseen</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -9113,7 +9117,7 @@ Virheitä: %3</translation>
         <location line="+1"/>
         <location line="+1"/>
         <source>Catalog</source>
-        <translation>Katalogi</translation>
+        <translation>Luettelo</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -9377,7 +9381,7 @@ Virheitä: %3</translation>
         <location line="-69"/>
         <location line="+203"/>
         <source>Catalogs</source>
-        <translation>Katalogit</translation>
+        <translation>Luettelot</translation>
     </message>
     <message>
         <location line="-169"/>
@@ -9481,7 +9485,7 @@ Virheitä: %3</translation>
     <message>
         <location filename="../qt_quick/PageTagsForm.qml" line="+64"/>
         <source>Add a tag</source>
-        <translation>Lisää tunniste</translation>
+        <translation>Lisää luokitus</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -9503,22 +9507,22 @@ Virheitä: %3</translation>
         <location line="+8"/>
         <location line="+78"/>
         <source>Tag</source>
-        <translation>Tunniste</translation>
+        <translation>Luokitus</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Tag the folder</source>
-        <translation>Merkitse kansio</translation>
+        <translation>Luokittele kansio</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a folder to tag.</source>
-        <translation>Valitse tai anna merkittävä kansio.</translation>
+        <translation>Valitse tai anna luokiteltava kansio.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a tag name.</source>
-        <translation>Valitse tai anna tunnisteen nimi.</translation>
+        <translation>Valitse tai anna luokituksen nimi.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -9532,7 +9536,7 @@ Virheitä: %3</translation>
     <message>
         <location line="+26"/>
         <source>Current folders and tags</source>
-        <translation>Nykyiset kansiot ja tunnisteet</translation>
+        <translation>Nykyiset kansiot ja luokitukset</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -9542,12 +9546,12 @@ Virheitä: %3</translation>
     <message>
         <location line="+41"/>
         <source>Remove this tag</source>
-        <translation>Poista tämä tunniste</translation>
+        <translation>Poista tämä luokitus</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No tags</source>
-        <translation>Ei tunnisteita</translation>
+        <translation>Ei luokituksia</translation>
     </message>
 </context>
 <context>
@@ -9616,7 +9620,7 @@ Virheitä: %3</translation>
     <message>
         <location line="+1"/>
         <source>Tag</source>
-        <translation>Tunniste</translation>
+        <translation>Luokitus</translation>
     </message>
 </context>
 </TS>

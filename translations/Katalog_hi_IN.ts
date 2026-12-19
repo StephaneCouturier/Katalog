@@ -110,7 +110,7 @@
     <message>
         <location line="+1"/>
         <source>Virtual device</source>
-        <translation>वर्चुअल डिवाइस</translation>
+        <translation>वर्चुअल उपकरण</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -120,7 +120,7 @@
     <message>
         <location line="+151"/>
         <source>No device selected</source>
-        <translation>कोई डिवाइस चयनित नहीं</translation>
+        <translation>कोई उपकरण चयनित नहीं</translation>
     </message>
     <message>
         <location line="+325"/>
@@ -271,7 +271,7 @@ Choose a different name and try again.</source>
         <location line="+1140"/>
         <location line="+607"/>
         <source>A device operation is already running.</source>
-        <translation>एक डिवाइस ऑपरेशन पहले से ही चल रहा है।</translation>
+        <translation>एक उपकरण ऑपरेशन पहले से ही चल रहा है।</translation>
     </message>
     <message>
         <location line="-1663"/>
@@ -288,7 +288,7 @@ Choose a different name and try again.</source>
         <location line="+34"/>
         <location line="+19"/>
         <source>The selected device cannot be deleted as long as it has sub-devices.</source>
-        <translation>चयनित डिवाइस को तब तक हटाया नहीं जा सकता जब तक इसमें उप-डिवाइस हैं।</translation>
+        <translation>चयनित उपकरण को तब तक हटाया नहीं जा सकता जब तक इसमें उप-उपकरण हैं।</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -324,17 +324,17 @@ Choose a different name and try again.</source>
     <message>
         <location line="+243"/>
         <source>The selected device is not a catalog.</source>
-        <translation>चयनित डिवाइस कैटलॉग नहीं है।</translation>
+        <translation>चयनित उपकरण कैटलॉग नहीं है।</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>कैटलॉग पहले से ही इस वर्चुअल डिवाइस को असाइन किया गया है।</translation>
+        <translation>कैटलॉग पहले से ही इस वर्चुअल उपकरण को असाइन किया गया है।</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Failed to assign catalog to device.</source>
-        <translation>कैटलॉग को डिवाइस को असाइन करने में विफल।</translation>
+        <translation>कैटलॉग को उपकरण को असाइन करने में विफल।</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -349,7 +349,7 @@ Choose a different name and try again.</source>
     <message>
         <location line="+112"/>
         <source>Device has no catalog.</source>
-        <translation>डिवाइस में कोई कैटलॉग नहीं है।</translation>
+        <translation>उपकरण में कोई कैटलॉग नहीं है।</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -359,7 +359,7 @@ Choose a different name and try again.</source>
     <message>
         <location line="+30"/>
         <source>Failed to unassign device.</source>
-        <translation>डिवाइस की असाइनमेंट हटाने में विफल।</translation>
+        <translation>उपकरण की असाइनमेंट हटाने में विफल।</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -391,7 +391,7 @@ Choose a different name.</source>
     <message>
         <location line="+18"/>
         <source>A Catalog in the Physical group can only be set under a Storage device.</source>
-        <translation>भौतिक समूह का कैटलॉग केवल किसी स्टोरेज डिवाइस के अंतर्गत सेट किया जा सकता है।</translation>
+        <translation>भौतिक समूह का कैटलॉग केवल किसी स्टोरेज उपकरण के अंतर्गत सेट किया जा सकता है।</translation>
     </message>
     <message>
         <location line="+68"/>
@@ -433,7 +433,7 @@ Choose a different name.</source>
     <message>
         <location line="+6"/>
         <source>Is full device: %1 → %2</source>
-        <translation>पूर्ण डिवाइस: %1 → %2</translation>
+        <translation>पूर्ण उपकरण: %1 → %2</translation>
     </message>
     <message>
         <location line="-21"/>
@@ -469,7 +469,7 @@ Choose a different name.</source>
     <message>
         <location line="+199"/>
         <source>Selected device is not a catalog</source>
-        <translation>चयनित डिवाइस कैटलॉग नहीं है</translation>
+        <translation>चयनित उपकरण कैटलॉग नहीं है</translation>
     </message>
     <message>
         <location line="+330"/>
@@ -567,7 +567,7 @@ Choose a different name.</source>
     <message>
         <location line="+32"/>
         <source>Not a Storage device.</source>
-        <translation>स्टोरेज डिवाइस नहीं है।</translation>
+        <translation>स्टोरेज उपकरण नहीं है।</translation>
     </message>
     <message>
         <location line="+169"/>
@@ -591,7 +591,7 @@ Choose a different name.</source>
         <location line="-49"/>
         <location line="+51"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
-        <translation>एक अलग स्रोत या लक्ष्य चुनें (एक डिवाइस को अपने आप पर मैप नहीं किया जा सकता)।</translation>
+        <translation>एक अलग स्रोत या लक्ष्य चुनें (एक उपकरण को अपने आप पर मैप नहीं किया जा सकता)।</translation>
     </message>
     <message>
         <location line="-47"/>
@@ -618,7 +618,7 @@ Choose a different name.</source>
         <location line="+162"/>
         <location line="+256"/>
         <source>Both source and target must be Catalog devices.</source>
-        <translation>स्रोत और लक्ष्य दोनों कैटलॉग डिवाइस होने चाहिए।</translation>
+        <translation>स्रोत और लक्ष्य दोनों कैटलॉग उपकरण होने चाहिए।</translation>
     </message>
     <message>
         <location line="-380"/>
@@ -820,7 +820,7 @@ Choose a different name.</source>
     <message>
         <location line="+0"/>
         <source>Device ID</source>
-        <translation>डिवाइस ID</translation>
+        <translation>उपकरण ID</translation>
     </message>
 </context>
 <context>
@@ -976,7 +976,7 @@ Choose a different name.</source>
     <message>
         <location line="+14"/>
         <source>Device Type</source>
-        <translation>डिवाइस प्रकार</translation>
+        <translation>उपकरण प्रकार</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1049,7 +1049,7 @@ Choose a different name.</source>
     <message>
         <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+158"/>
         <source>Select a Storage</source>
-        <translation>एक भंडारण चुनें</translation>
+        <translation>एक स्टोरेज चुनें</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1085,7 +1085,7 @@ Choose a different name.</source>
     <message>
         <location filename="../qt_quick/Main.qml" line="+1459"/>
         <source>Do you want to &lt;b&gt;delete&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
-        <translation>क्या आप इस %1 डिवाइस को &lt;b&gt;हटाना&lt;/b&gt; चाहते हैं?&lt;br/&gt;&lt;br/&gt;नाम: &lt;b&gt;%2&lt;/b&gt;</translation>
+        <translation>क्या आप इस %1 उपकरण को &lt;b&gt;हटाना&lt;/b&gt; चाहते हैं?&lt;br/&gt;&lt;br/&gt;नाम: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -1171,7 +1171,7 @@ Choose a different name.</source>
         <location line="-917"/>
         <location line="+1269"/>
         <source>Devices</source>
-        <translation>डिवाइसेस</translation>
+        <translation>उपकरण</translation>
     </message>
     <message>
         <location line="-1264"/>
@@ -1310,7 +1310,7 @@ Choose a different name.</source>
     <message>
         <location line="+1"/>
         <source>The storage path changed.</source>
-        <translation>संग्रहण पथ बदल गया है।</translation>
+        <translation>स्टोरेज पथ बदल गया है।</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1379,12 +1379,12 @@ Choose a different name.</source>
     <message>
         <location line="-187"/>
         <source>Storage free space:</source>
-        <translation>भंडारण खाली स्थान:</translation>
+        <translation>स्टोरेज खाली स्थान:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Storage total space:</source>
-        <translation>भंडारण कुल स्थान:</translation>
+        <translation>स्टोरेज कुल स्थान:</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -1492,7 +1492,7 @@ Choose a different name.</source>
     <message>
         <location line="-35"/>
         <source>Virtual device updated: </source>
-        <translation>वर्चुअल डिवाइस अपडेट किया गया: </translation>
+        <translation>वर्चुअल उपकरण अपडेट किया गया: </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -1517,7 +1517,7 @@ Choose a different name.</source>
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>स्रोत फ़ोल्डर में कोई फ़ाइल नहीं है।
-इसका अर्थ हो सकता है कि स्रोत खाली है या डिवाइस इस फ़ोल्डर पर माउंट नहीं है।
+इसका अर्थ हो सकता है कि स्रोत खाली है या उपकरण इस फ़ोल्डर पर माउंट नहीं है।
 क्या आप फिर भी इसे सहेजना चाहते हैं (कैटलॉग खाली रहेगा)?</translation>
     </message>
     <message>
@@ -1608,7 +1608,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+14"/>
         <source>Show device info</source>
-        <translation>डिवाइस जानकारी दिखाएँ</translation>
+        <translation>उपकरण जानकारी दिखाएँ</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -1678,7 +1678,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+33"/>
         <source>Edit Device</source>
-        <translation>डिवाइस संपादित करें</translation>
+        <translation>उपकरण संपादित करें</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -1738,9 +1738,9 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>बनाने और खोलने के लिए डेटाबेस चुनें:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
-        <translation>अपनी फ़ाइलों को खोजने, विश्लेषण करने और बैकअप लेने के लिए अपने उपकरणों को सूचीबद्ध करें।</translation>
+        <translation>अपनी फ़ाइलों को खोजने, विश्लेषण करने और बैकअप लेने के लिए अपने उपकरणों को कैटलॉग करें।</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -1973,12 +1973,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
         <source>Within selected device</source>
-        <translation>चयनित डिवाइस के भीतर</translation>
+        <translation>चयनित उपकरण के भीतर</translation>
     </message>
     <message>
         <location line="+89"/>
         <source>Compare two devices</source>
-        <translation>दो डिवाइस की तुलना करें</translation>
+        <translation>दो उपकरण की तुलना करें</translation>
     </message>
     <message>
         <location line="+170"/>
@@ -2063,7 +2063,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location line="+287"/>
         <location line="+270"/>
         <source>No device or catalog configured</source>
-        <translation>कोई डिवाइस या कैटलॉग कॉन्फ़िगर नहीं है</translation>
+        <translation>कोई उपकरण या कैटलॉग कॉन्फ़िगर नहीं है</translation>
     </message>
     <message>
         <location line="-1144"/>
@@ -2444,7 +2444,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location filename="../core/device.cpp" line="+727"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
-        <translation>क्या आप इस %1 डिवाइस को &lt;span style=&apos;color: red&apos;;&gt;डिलीट&lt;/span&gt; करना चाहते हैं?</translation>
+        <translation>क्या आप इस %1 उपकरण को &lt;span style=&apos;color: red&apos;;&gt;डिलीट&lt;/span&gt; करना चाहते हैं?</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+789"/>
@@ -2455,7 +2455,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="-14"/>
         <source>Virtual device updated: </source>
-        <translation>वर्चुअल डिवाइस अपडेट किया गया: </translation>
+        <translation>वर्चुअल उपकरण अपडेट किया गया: </translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-1331"/>
@@ -2471,7 +2471,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
         <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
-        <translation>स्रोत फ़ोल्डर में कोई फ़ाइल नहीं है।&lt;br/&gt;इसका मतलब यह हो सकता है कि स्रोत खाली है या डिवाइस इस फ़ोल्डर में माउंट नहीं है।&lt;br/&gt;क्या आप इसे वैसे भी सेव करना चाहते हैं (कैटलॉग खाली होगा)？</translation>
+        <translation>स्रोत फ़ोल्डर में कोई फ़ाइल नहीं है।&lt;br/&gt;इसका मतलब यह हो सकता है कि स्रोत खाली है या उपकरण इस फ़ोल्डर में माउंट नहीं है।&lt;br/&gt;क्या आप इसे वैसे भी सेव करना चाहते हैं (कैटलॉग खाली होगा)？</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+81"/>
@@ -2484,7 +2484,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+246"/>
         <location line="+40"/>
         <source>A device operation is already running.</source>
-        <translation>एक डिवाइस ऑपरेशन पहले से ही चल रहा है।</translation>
+        <translation>एक उपकरण ऑपरेशन पहले से ही चल रहा है।</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1796"/>
@@ -2495,7 +2495,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
         <source>Invalid storage device</source>
-        <translation>अमान्य स्टोरेज डिवाइस</translation>
+        <translation>अमान्य स्टोरेज उपकरण</translation>
     </message>
     <message>
         <location line="+35"/>
@@ -2505,7 +2505,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+21"/>
         <source>Invalid root device provided</source>
-        <translation>अमान्य रूट डिवाइस प्रदान किया गया</translation>
+        <translation>अमान्य रूट उपकरण प्रदान किया गया</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2692,7 +2692,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location line="-3679"/>
         <location line="+5261"/>
         <source>Device tree</source>
-        <translation>डिवाइस ट्री</translation>
+        <translation>उपकरण ट्री</translation>
     </message>
     <message>
         <location line="-4923"/>
@@ -2760,7 +2760,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>डिवाइस के लिए बैकअप &amp; आर्काइव लिंक</translation>
+        <translation>उपकरण के लिए बैकअप &amp; आर्काइव लिंक</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -3131,32 +3131,32 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+79"/>
         <source>Display the *Physical Group* and its related Devices.</source>
-        <translation>*फिजिकल ग्रुप* और इसके संबंधित डिवाइसेस दिखाएं।</translation>
+        <translation>*फिजिकल ग्रुप* और इसके संबंधित उपकरण दिखाएं।</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Display the *Virtual Groups* and their related Devices.</source>
-        <translation>*वर्चुअल ग्रुप्स* और इनके संबंधित डिवाइसेस दिखाएं।</translation>
+        <translation>*वर्चुअल ग्रुप्स* और इनके संबंधित उपकरण दिखाएं।</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Display the *Storage* devices (if unticked, the Catalogs would be hidden too).</source>
-        <translation>*स्टोरेज* डिवाइसेस दिखाएं (यदि अनचेक है, तो कैटलॉग भी छुप जाएंगे)।</translation>
+        <translation>*स्टोरेज* उपकरण दिखाएं (यदि अनचेक है, तो कैटलॉग भी छुप जाएंगे)।</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Display the *Catalog* devices.</source>
-        <translation>*कैटलॉग* डिवाइसेस दिखाएं।</translation>
+        <translation>*कैटलॉग* उपकरण दिखाएं।</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>Create and insert a new Virtual Group device at the top of the hierarchy, and open the Edit panel.</source>
-        <translation>पदानुक्रम के शीर्ष पर एक नया वर्चुअल ग्रुप डिवाइस बनाएं और डालें, और संपादन पैनल खोलें।</translation>
+        <translation>पदानुक्रम के शीर्ष पर एक नया वर्चुअल ग्रुप उपकरण बनाएं और डालें, और संपादन पैनल खोलें।</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Create and insert a new Virtual device under the selected device in the hierarchy, and open the Edit panel.</source>
-        <translation>पदानुक्रम में चयनित डिवाइस के तहत एक नया वर्चुअल डिवाइस बनाएं और डालें, और संपादन पैनल खोलें।</translation>
+        <translation>पदानुक्रम में चयनित उपकरण के तहत एक नया वर्चुअल उपकरण बनाएं और डालें, और संपादन पैनल खोलें।</translation>
     </message>
     <message>
         <location line="+210"/>
@@ -3242,7 +3242,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+25"/>
         <source>Add a new storage device</source>
-        <translation>नया स्टोरेज डिवाइस जोड़ें</translation>
+        <translation>नया स्टोरेज उपकरण जोड़ें</translation>
     </message>
     <message>
         <location line="-2004"/>
@@ -3335,12 +3335,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="-242"/>
         <source>Device Picture</source>
-        <translation>डिवाइस चित्र</translation>
+        <translation>उपकरण चित्र</translation>
     </message>
     <message>
         <location line="-694"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>पूर्ण संग्रह पर आंकड़ों के लिए सभी डिवाइसों के मानों को रिकॉर्ड करें।</translation>
+        <translation>पूर्ण संग्रह पर आंकड़ों के लिए सभी उपकरणों के मानों को रिकॉर्ड करें।</translation>
     </message>
     <message>
         <location line="+839"/>
@@ -3438,7 +3438,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location line="-5119"/>
         <location line="+261"/>
         <source>Devices</source>
-        <translation>डिवाइसेस</translation>
+        <translation>उपकरण</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -3504,7 +3504,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location line="-4007"/>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+80"/>
         <source>Device Name</source>
-        <translation>डिवाइस नाम</translation>
+        <translation>उपकरण नाम</translation>
     </message>
     <message>
         <location line="+73"/>
@@ -3516,7 +3516,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location line="+13"/>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1"/>
         <source>Device ID</source>
-        <translation>डिवाइस ID</translation>
+        <translation>उपकरण ID</translation>
     </message>
     <message>
         <location line="+2877"/>
@@ -3755,7 +3755,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="-3473"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>चयन डिवाइस ट्री पर विकल्प लागू करें।</translation>
+        <translation>चयन उपकरण ट्री पर विकल्प लागू करें।</translation>
     </message>
     <message>
         <location line="+1493"/>
@@ -3803,7 +3803,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+811"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reload links and refresh statistics for the selected device.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;चयनित डिवाइस के लिए लिंक्स को पुनः लोड करें और आंकड़े रीफ्रेश करें।&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;चयनित उपकरण के लिए लिंक्स को पुनः लोड करें और आंकड़े रीफ्रेश करें।&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+265"/>
@@ -4100,12 +4100,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1315"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>कैटलॉग पहले से ही इस वर्चुअल डिवाइस को असाइन किया गया है।</translation>
+        <translation>कैटलॉग पहले से ही इस वर्चुअल उपकरण को असाइन किया गया है।</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Do you want to unassign this catalog from this virtual device?</source>
-        <translation>क्या आप इस कैटलॉग को इस वर्चुअल डिवाइस से अनासाइन करना चाहते हैं?</translation>
+        <translation>क्या आप इस कैटलॉग को इस वर्चुअल उपकरण से अनासाइन करना चाहते हैं?</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -4142,7 +4142,7 @@ This operation cannot be undone.</source>
     <message>
         <location line="+1"/>
         <source>File types in the catalog may be based on file extensions only. Running a verification reads each file from disk and ensures the split uses accurate types. The device must be connected.</source>
-        <translation>कैटलॉग में फ़ाइल प्रकार केवल फ़ाइल एक्सटेंशन पर आधारित हो सकते हैं। सत्यापन चलाने से प्रत्येक फ़ाइल डिस्क से पढ़ी जाती है और यह सुनिश्चित होता है कि विभाजन सटीक प्रकारों का उपयोग करता है। डिवाइस कनेक्टेड होना चाहिए।</translation>
+        <translation>कैटलॉग में फ़ाइल प्रकार केवल फ़ाइल एक्सटेंशन पर आधारित हो सकते हैं। सत्यापन चलाने से प्रत्येक फ़ाइल डिस्क से पढ़ी जाती है और यह सुनिश्चित होता है कि विभाजन सटीक प्रकारों का उपयोग करता है। उपकरण कनेक्टेड होना चाहिए।</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -4157,7 +4157,7 @@ This operation cannot be undone.</source>
     <message>
         <location line="+6"/>
         <source>The device must be connected to verify file types.</source>
-        <translation>फ़ाइल प्रकार सत्यापित करने के लिए डिवाइस कनेक्टेड होना चाहिए।</translation>
+        <translation>फ़ाइल प्रकार सत्यापित करने के लिए उपकरण कनेक्टेड होना चाहिए।</translation>
     </message>
     <message>
         <location line="+49"/>
@@ -4187,12 +4187,12 @@ Split was not performed.</source>
     <message>
         <location line="+31"/>
         <source>A Catalog in the Physical group can only be set under a Storage or this group. Select a Storage in this group.&lt;br/&gt;&lt;br/&gt;To use this catalog under a device in a virtual group, use the Assign command.&lt;b&gt;</source>
-        <translation>फिजिकल ग्रुप में एक कैटलॉग केवल एक स्टोरेज या इस ग्रुप के तहत सेट किया जा सकता है। इस ग्रुप में एक स्टोरेज चुनें।&lt;br/&gt;&lt;br/&gt;इस कैटलॉग को वर्चुअल ग्रुप में किसी डिवाइस के तहत उपयोग करने के लिए, असाइन कमांड का उपयोग करें।&lt;b&gt;</translation>
+        <translation>फिजिकल ग्रुप में एक कैटलॉग केवल एक स्टोरेज या इस ग्रुप के तहत सेट किया जा सकता है। इस ग्रुप में एक स्टोरेज चुनें।&lt;br/&gt;&lt;br/&gt;इस कैटलॉग को वर्चुअल ग्रुप में किसी उपकरण के तहत उपयोग करने के लिए, असाइन कमांड का उपयोग करें।&lt;b&gt;</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>संग्रहण पथ बदल गया है।</translation>
+        <translation>स्टोरेज पथ बदल गया है।</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4290,7 +4290,7 @@ Split was not performed.</source>
     <message>
         <location line="+1"/>
         <source>Fulldevice</source>
-        <translation>पूर्ण डिवाइस</translation>
+        <translation>पूर्ण उपकरण</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4340,7 +4340,7 @@ Split was not performed.</source>
     <message>
         <location line="+19"/>
         <source>Is Full Device</source>
-        <translation>पूर्ण डिवाइस है</translation>
+        <translation>पूर्ण उपकरण है</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -4497,7 +4497,7 @@ Split was not performed.</source>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-199"/>
         <source>All device records</source>
-        <translation>सभी डिवाइस रिकॉर्ड</translation>
+        <translation>सभी उपकरण रिकॉर्ड</translation>
     </message>
     <message>
         <location line="+187"/>
@@ -4900,7 +4900,7 @@ Split was not performed.</source>
     <message>
         <location line="+1"/>
         <source>Selected Device ID List</source>
-        <translation>चयनित डिवाइस ID सूची</translation>
+        <translation>चयनित उपकरण ID सूची</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-665"/>
@@ -4991,7 +4991,7 @@ Split was not performed.</source>
     <message>
         <location line="-3246"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update all the catalogs that are active, if the device is available.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;यदि डिवाइस उपलब्ध है तो सभी सक्रिय कैटलॉग को अपडेट करें।&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;यदि उपकरण उपलब्ध है तो सभी सक्रिय कैटलॉग को अपडेट करें।&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+1289"/>
@@ -5029,7 +5029,7 @@ Split was not performed.</source>
         <location line="-895"/>
         <location line="+991"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update the selected catalog&apos;s files, if the device is available&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;यदि डिवाइस उपलब्ध है तो चयनित कैटलॉग की फ़ाइलें अपडेट करें&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;यदि उपकरण उपलब्ध है तो चयनित कैटलॉग की फ़ाइलें अपडेट करें&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+1133"/>
@@ -5154,12 +5154,12 @@ Split was not performed.</source>
     <message>
         <location line="+4590"/>
         <source>is full device</source>
-        <translation>पूर्ण डिवाइस है</translation>
+        <translation>पूर्ण उपकरण है</translation>
     </message>
     <message>
         <location line="+1695"/>
         <source>catalog is for the full device</source>
-        <translation>कैटलॉग पूर्ण डिवाइस के लिए है</translation>
+        <translation>कैटलॉग पूर्ण उपकरण के लिए है</translation>
     </message>
     <message>
         <location line="-5438"/>
@@ -5299,7 +5299,7 @@ to the trash?</source>
         <location line="+87"/>
         <location line="+5743"/>
         <source>Device</source>
-        <translation>डिवाइस</translation>
+        <translation>उपकरण</translation>
     </message>
     <message>
         <source>Delete selected</source>
@@ -5390,7 +5390,7 @@ to the trash?</source>
         <location line="+255"/>
         <location line="+1746"/>
         <source>Device Type</source>
-        <translation>डिवाइस प्रकार</translation>
+        <translation>उपकरण प्रकार</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-356"/>
@@ -5541,7 +5541,7 @@ to the trash?</source>
     <message>
         <location line="+71"/>
         <source>Some changes in the Storage device list have not been saved.&lt;br/&gt;Save and exit, discard and exit, or cancel exit?</source>
-        <translation>स्टोरेज डिवाइस सूची में कुछ परिवर्तन सेव नहीं किए गए हैं।&lt;br/&gt;सेव करके बाहर निकलें, छोड़कर बाहर निकलें, या बाहर निकलना रद्द करें?</translation>
+        <translation>स्टोरेज उपकरण सूची में कुछ परिवर्तन सेव नहीं किए गए हैं।&lt;br/&gt;सेव करके बाहर निकलें, छोड़कर बाहर निकलें, या बाहर निकलना रद्द करें?</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+276"/>
@@ -5551,7 +5551,7 @@ to the trash?</source>
     <message>
         <location line="+7"/>
         <source>Virtual device</source>
-        <translation>वर्चुअल डिवाइस</translation>
+        <translation>वर्चुअल उपकरण</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
@@ -5647,7 +5647,7 @@ to the trash?</source>
         <location line="+111"/>
         <location line="+236"/>
         <source>Both source and target must be Catalog devices.</source>
-        <translation>स्रोत और लक्ष्य दोनों कैटलॉग डिवाइस होने चाहिए।</translation>
+        <translation>स्रोत और लक्ष्य दोनों कैटलॉग उपकरण होने चाहिए।</translation>
     </message>
     <message>
         <location line="-335"/>
@@ -5861,7 +5861,7 @@ to the trash?</source>
     <message>
         <location line="+70"/>
         <source>Parent Device</source>
-        <translation>पैरेंट डिवाइस</translation>
+        <translation>पैरेंट उपकरण</translation>
     </message>
     <message>
         <location line="+168"/>
@@ -5901,7 +5901,7 @@ to the trash?</source>
     <message>
         <location line="+5"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
-        <translation>एक अलग स्रोत या लक्ष्य चुनें (एक डिवाइस को अपने आप पर मैप नहीं किया जा सकता)।</translation>
+        <translation>एक अलग स्रोत या लक्ष्य चुनें (एक उपकरण को अपने आप पर मैप नहीं किया जा सकता)।</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-100"/>
@@ -5911,7 +5911,7 @@ to the trash?</source>
     <message>
         <location line="+22"/>
         <source>A Virtual device can only be added to another virtual device.&lt;br/&gt;</source>
-        <translation>एक वर्चुअल डिवाइस केवल दूसरे वर्चुअल डिवाइस में जोड़ा जा सकता है।&lt;br/&gt;</translation>
+        <translation>एक वर्चुअल उपकरण केवल दूसरे वर्चुअल उपकरण में जोड़ा जा सकता है।&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+271"/>
@@ -5952,12 +5952,12 @@ to the trash?</source>
     <message>
         <location line="+55"/>
         <source>Add Virtual device</source>
-        <translation>वर्चुअल डिवाइस जोड़ें</translation>
+        <translation>वर्चुअल उपकरण जोड़ें</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add Storage device</source>
-        <translation>स्टोरेज डिवाइस जोड़ें</translation>
+        <translation>स्टोरेज उपकरण जोड़ें</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -6159,7 +6159,7 @@ to the trash?</source>
     <message>
         <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>कैटलॉग &lt;b&gt;%1&lt;/b&gt; को अपडेट नहीं किया जा सकता।&lt;br/&gt;&lt;br/&gt; स्रोत फ़ोल्डर नहीं मिला।&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; संभावित कारण:&lt;br/&gt;    - डिवाइस कनेक्ट और माउंट नहीं है,&lt;br/&gt;    - स्रोत फ़ोल्डर स्थानांतरित या नाम बदला गया है,&lt;br/&gt;    - दर्ज किया गया स्रोत फ़ोल्डर गलत है।</translation>
+        <translation>कैटलॉग &lt;b&gt;%1&lt;/b&gt; को अपडेट नहीं किया जा सकता।&lt;br/&gt;&lt;br/&gt; स्रोत फ़ोल्डर नहीं मिला।&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; संभावित कारण:&lt;br/&gt;    - उपकरण कनेक्ट और माउंट नहीं है,&lt;br/&gt;    - स्रोत फ़ोल्डर स्थानांतरित या नाम बदला गया है,&lt;br/&gt;    - दर्ज किया गया स्रोत फ़ोल्डर गलत है।</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6180,7 +6180,7 @@ to the trash?</source>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>स्टोरेज: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;स्रोत फ़ोल्डर में कोई फ़ाइल नहीं है:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;इसका मतलब यह हो सकता है कि डिवाइस इस फ़ोल्डर में माउंट नहीं है,&lt;br/&gt;या फ़ोल्डर बस खाली है।&lt;br/&gt;&lt;br/&gt;वैसे भी मान प्राप्त करने की कोशिश करें?</translation>
+        <translation>स्टोरेज: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;स्रोत फ़ोल्डर में कोई फ़ाइल नहीं है:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;इसका मतलब यह हो सकता है कि उपकरण इस फ़ोल्डर में माउंट नहीं है,&lt;br/&gt;या फ़ोल्डर बस खाली है।&lt;br/&gt;&lt;br/&gt;वैसे भी मान प्राप्त करने की कोशिश करें?</translation>
     </message>
     <message>
         <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>
@@ -6243,7 +6243,7 @@ to the trash?</source>
     <message>
         <location filename="../core/storage.cpp" line="+255"/>
         <source>No Path was provided for the Storage: %1. Edit the device to provide one and try again.</source>
-        <translation>स्टोरेज के लिए कोई पथ नहीं दिया गया: %1. पथ देने के लिए डिवाइस संपादित करें और फिर से प्रयास करें।</translation>
+        <translation>स्टोरेज के लिए कोई पथ नहीं दिया गया: %1. पथ देने के लिए उपकरण संपादित करें और फिर से प्रयास करें।</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -6256,7 +6256,7 @@ This could mean that the device is not mounted to this folder, or the folder is 
 
 स्रोत फ़ोल्डर में कोई फ़ाइल नहीं है: &apos;%2&apos;
 
-इसका अर्थ हो सकता है कि डिवाइस इस फ़ोल्डर पर माउंट नहीं है, या फ़ोल्डर बस खाली है।</translation>
+इसका अर्थ हो सकता है कि उपकरण इस फ़ोल्डर पर माउंट नहीं है, या फ़ोल्डर बस खाली है।</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6265,7 +6265,7 @@ This could mean that the device is not mounted to this folder, or the folder is 
 Check that the source folder (%1) is correct, or that the device is mounted to the source folder.</source>
         <translation>Katalog मान प्राप्त नहीं कर सका।
 
-जाँचें कि स्रोत फ़ोल्डर (%1) सही है, या डिवाइस स्रोत फ़ोल्डर पर माउंट है।</translation>
+जाँचें कि स्रोत फ़ोल्डर (%1) सही है, या उपकरण स्रोत फ़ोल्डर पर माउंट है।</translation>
     </message>
     <message>
         <location filename="../core/catalogmanager.cpp" line="-219"/>
@@ -6291,7 +6291,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+64"/>
         <source>Source device id %1 not found</source>
-        <translation>स्रोत डिवाइस ID %1 नहीं मिला</translation>
+        <translation>स्रोत उपकरण ID %1 नहीं मिला</translation>
     </message>
     <message>
         <location line="+457"/>
@@ -6306,7 +6306,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+110"/>
         <source>No CollectionImport link found for target device</source>
-        <translation>लक्ष्य डिवाइस के लिए कोई CollectionImport लिंक नहीं मिला</translation>
+        <translation>लक्ष्य उपकरण के लिए कोई CollectionImport लिंक नहीं मिला</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6321,7 +6321,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+456"/>
         <source>No previously imported devices found from this source</source>
-        <translation>इस स्रोत से पहले आयात किया गया कोई डिवाइस नहीं मिला</translation>
+        <translation>इस स्रोत से पहले आयात किया गया कोई उपकरण नहीं मिला</translation>
     </message>
 </context>
 <context>
@@ -7164,7 +7164,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location filename="../qt_quick/PageDeviceEditForm.qml" line="+117"/>
         <source>Provide a name for this device.</source>
-        <translation>इस डिवाइस के लिए एक नाम दें।</translation>
+        <translation>इस उपकरण के लिए एक नाम दें।</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -7184,7 +7184,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+22"/>
         <source>Device</source>
-        <translation>डिवाइस</translation>
+        <translation>उपकरण</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7200,7 +7200,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+7"/>
         <source>Parent device</source>
-        <translation>मूल डिवाइस</translation>
+        <translation>मूल उपकरण</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -7208,9 +7208,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>टिप्पणी</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>स्थान</translation>
+        <translation type="vanished">स्थान</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>पथ</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7347,7 +7351,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+22"/>
         <source>Storage details</source>
-        <translation>भंडारण विवरण</translation>
+        <translation>स्टोरेज विवरण</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7522,12 +7526,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="-121"/>
         <source>Unassign Device</source>
-        <translation>डिवाइस असाइनमेंट हटाएँ</translation>
+        <translation>उपकरण असाइनमेंट हटाएँ</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Unassign &lt;b&gt;%1&lt;/b&gt; from its parent device?</source>
-        <translation>&lt;b&gt;%1&lt;/b&gt; को उसके मूल डिवाइस से असाइन हटाएँ?</translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt; को उसके मूल उपकरण से असाइन हटाएँ?</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7537,12 +7541,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+23"/>
         <source>Delete Device</source>
-        <translation>डिवाइस हटाएँ</translation>
+        <translation>उपकरण हटाएँ</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Do you want to &lt;b&gt;delete&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
-        <translation>क्या आप इस %1 डिवाइस को &lt;b&gt;हटाना&lt;/b&gt; चाहते हैं?&lt;br/&gt;&lt;br/&gt;नाम: &lt;b&gt;%2&lt;/b&gt;</translation>
+        <translation>क्या आप इस %1 उपकरण को &lt;b&gt;हटाना&lt;/b&gt; चाहते हैं?&lt;br/&gt;&lt;br/&gt;नाम: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -7615,7 +7619,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+79"/>
         <source>All devices</source>
-        <translation>सभी डिवाइसेस</translation>
+        <translation>सभी उपकरण</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -7635,7 +7639,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+8"/>
         <source>Devices</source>
-        <translation>डिवाइसेस</translation>
+        <translation>उपकरण</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7656,7 +7660,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <location line="+29"/>
         <location line="+154"/>
         <source>No devices</source>
-        <translation>कोई डिवाइस नहीं</translation>
+        <translation>कोई उपकरण नहीं</translation>
     </message>
 </context>
 <context>
@@ -7710,12 +7714,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+9"/>
         <source>Add Virtual device</source>
-        <translation>वर्चुअल डिवाइस जोड़ें</translation>
+        <translation>वर्चुअल उपकरण जोड़ें</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Add Storage device</source>
-        <translation>स्टोरेज डिवाइस जोड़ें</translation>
+        <translation>स्टोरेज उपकरण जोड़ें</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7789,7 +7793,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <location filename="../qt_quick/PageExploreFiles.qml" line="+93"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
-        <translation>डिवाइस सक्रिय नहीं है। यह डिस्कनेक्ट हो सकता है, या इसका पथ बदल गया हो सकता है।</translation>
+        <translation>उपकरण सक्रिय नहीं है। यह डिस्कनेक्ट हो सकता है, या इसका पथ बदल गया हो सकता है।</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -8394,22 +8398,22 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+9"/>
         <source>Within selected device</source>
-        <translation>चयनित डिवाइस के भीतर</translation>
+        <translation>चयनित उपकरण के भीतर</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Compare two devices</source>
-        <translation>दो डिवाइस की तुलना करें</translation>
+        <translation>दो उपकरण की तुलना करें</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Device 1</source>
-        <translation>डिवाइस 1</translation>
+        <translation>उपकरण 1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Device 2</source>
-        <translation>डिवाइस 2</translation>
+        <translation>उपकरण 2</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -8514,7 +8518,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <location line="-1073"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
-        <translation>डिवाइस सक्रिय नहीं है। यह डिस्कनेक्ट हो सकता है, या इसका पथ बदल गया हो सकता है।</translation>
+        <translation>उपकरण सक्रिय नहीं है। यह डिस्कनेक्ट हो सकता है, या इसका पथ बदल गया हो सकता है।</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -9063,17 +9067,17 @@ Errors: %3</source>
         <location line="+0"/>
         <location line="+541"/>
         <source>Device</source>
-        <translation>डिवाइस</translation>
+        <translation>उपकरण</translation>
     </message>
     <message>
         <location line="-569"/>
         <source>Storage devices linked to a missing storage</source>
-        <translation>लापता स्टोरेज से जुड़े स्टोरेज डिवाइस</translation>
+        <translation>लापता स्टोरेज से जुड़े स्टोरेज उपकरण</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Storage not linked to any device</source>
-        <translation>किसी डिवाइस से न जुड़े स्टोरेज</translation>
+        <translation>किसी उपकरण से न जुड़े स्टोरेज</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -9083,17 +9087,17 @@ Errors: %3</source>
     <message>
         <location line="+1"/>
         <source>Catalog devices linked to a missing catalog</source>
-        <translation>लापता कैटलॉग से जुड़े कैटलॉग डिवाइस</translation>
+        <translation>लापता कैटलॉग से जुड़े कैटलॉग उपकरण</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Catalogs not linked to any device</source>
-        <translation>किसी डिवाइस से न जुड़े कैटलॉग</translation>
+        <translation>किसी उपकरण से न जुड़े कैटलॉग</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Devices with a missing parent device</source>
-        <translation>लापता मूल डिवाइस वाले डिवाइस</translation>
+        <translation>लापता मूल उपकरण वाले उपकरण</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -9258,7 +9262,7 @@ Errors: %3</source>
     <message>
         <location line="+6"/>
         <source>Refresh device status when returning to the application</source>
-        <translation>अनुप्रयोग पर लौटने पर डिवाइस स्थिति रीफ्रेश करें</translation>
+        <translation>अनुप्रयोग पर लौटने पर उपकरण स्थिति रीफ्रेश करें</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -9381,7 +9385,7 @@ Errors: %3</source>
     <message>
         <location line="-169"/>
         <source>Device</source>
-        <translation>डिवाइस</translation>
+        <translation>उपकरण</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -9569,7 +9573,7 @@ Errors: %3</source>
     <message>
         <location line="+0"/>
         <source>Device ID</source>
-        <translation>डिवाइस ID</translation>
+        <translation>उपकरण ID</translation>
     </message>
     <message>
         <location line="+1"/>

@@ -474,7 +474,7 @@ Choose a different name.</source>
     <message>
         <location line="+330"/>
         <source>Error: could not open collection</source>
-        <translation>错误：无法打开收藏</translation>
+        <translation>错误：无法打开集合</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -484,7 +484,7 @@ Choose a different name.</source>
     <message>
         <location line="+18"/>
         <source>No source collection is open.</source>
-        <translation>没有打开源收藏集。</translation>
+        <translation>没有打开源集合集。</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -492,7 +492,7 @@ Choose a different name.</source>
         <location line="+22"/>
         <location line="+19"/>
         <source>Collection Import</source>
-        <translation>导入收藏集</translation>
+        <translation>导入集合集</translation>
     </message>
     <message>
         <location line="-38"/>
@@ -557,7 +557,7 @@ Choose a different name.</source>
         <location line="+14"/>
         <location line="+19"/>
         <source>Collection Update</source>
-        <translation>更新收藏集</translation>
+        <translation>更新集合集</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -792,17 +792,17 @@ Choose a different name.</source>
     <message>
         <location filename="../core/collection.cpp" line="+2785"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
-        <translation>此文件夹包含内存模式的收藏文件，但您当前处于文件模式。&lt;br/&gt;切换到内存模式或选择其他文件夹。</translation>
+        <translation>此文件夹包含内存模式的集合文件，但您当前处于文件模式。&lt;br/&gt;切换到内存模式或选择其他文件夹。</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>This folder contains File mode collection files, but you are currently in Memory mode.&lt;br/&gt;Switch to File mode or select a different folder.</source>
-        <translation>此文件夹包含文件模式的收藏文件，但您当前处于内存模式。&lt;br/&gt;切换到文件模式或选择其他文件夹。</translation>
+        <translation>此文件夹包含文件模式的集合文件，但您当前处于内存模式。&lt;br/&gt;切换到文件模式或选择其他文件夹。</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>This folder contains user data and is not suitable for a collection.&lt;br/&gt;Collections should be stored in dedicated folders to avoid mixing with personal files.</source>
-        <translation>此文件夹包含用户数据，不适合用于收藏。&lt;br/&gt;收藏应存储在专用文件夹中，以避免与个人文件混合。</translation>
+        <translation>此文件夹包含用户数据，不适合用于集合。&lt;br/&gt;集合应存储在专用文件夹中，以避免与个人文件混合。</translation>
     </message>
 </context>
 <context>
@@ -833,7 +833,7 @@ Choose a different name.</source>
     <message>
         <location line="+147"/>
         <source>Collection</source>
-        <translation>收藏</translation>
+        <translation>集合</translation>
     </message>
 </context>
 <context>
@@ -931,7 +931,7 @@ Choose a different name.</source>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>标签</translation>
+        <translation>卷标</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1138,7 +1138,7 @@ Choose a different name.</source>
     <message>
         <location line="+11"/>
         <source>Collection Folder...</source>
-        <translation>收藏夹文件夹...</translation>
+        <translation>集合文件夹文件夹...</translation>
     </message>
     <message>
         <location line="-7"/>
@@ -1154,7 +1154,7 @@ Choose a different name.</source>
     <message>
         <location line="+8"/>
         <source>Recent collections</source>
-        <translation>最近的收藏</translation>
+        <translation>最近的集合</translation>
     </message>
     <message>
         <location line="+66"/>
@@ -1345,7 +1345,7 @@ Choose a different name.</source>
     <message>
         <location line="+48"/>
         <source>A snapshot of this collection was recorded:</source>
-        <translation>已记录此收藏的快照：</translation>
+        <translation>已记录此集合的快照：</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1725,7 +1725,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+102"/>
         <source>Select Collection Folder</source>
-        <translation>选择收藏夹文件夹</translation>
+        <translation>选择集合文件夹文件夹</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -1738,7 +1738,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>选择要创建和打开的数据库：</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>为您的设备编制目录，以搜索、分析和备份您的文件。</translation>
     </message>
@@ -1944,7 +1944,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>此收藏集使用 Katalog 版本 %1 创建，该版本已不再受支持。&lt;br/&gt;&lt;br/&gt;若要转换，请先使用 Katalog 2.10 打开它。&lt;br/&gt;&lt;br/&gt;请选择其他收藏集文件夹。</translation>
+        <translation>此集合集使用 Katalog 版本 %1 创建，该版本已不再受支持。&lt;br/&gt;&lt;br/&gt;若要转换，请先使用 Katalog 2.10 打开它。&lt;br/&gt;&lt;br/&gt;请选择其他集合集文件夹。</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2382,7 +2382,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
         <source>Invalid Collection Folder</source>
-        <translation>无效的收藏夹</translation>
+        <translation>无效的集合文件夹</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2392,12 +2392,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;对于您的第一个收藏，请选择一个合适的文件夹。</translation>
+        <translation>&lt;br/&gt;&lt;br/&gt;对于您的第一个集合，请选择一个合适的文件夹。</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>在此创建新收藏</translation>
+        <translation>在此创建新集合</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4066,7 +4066,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location line="-3065"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>标签</translation>
+        <translation>卷标</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -6210,7 +6210,7 @@ to the trash?</source>
         <location line="+38"/>
         <location line="+9"/>
         <source>Collection Import</source>
-        <translation>导入收藏集</translation>
+        <translation>导入集合集</translation>
     </message>
     <message>
         <location line="-129"/>
@@ -6222,14 +6222,14 @@ to the trash?</source>
         <location filename="../core/collectionimporter.cpp" line="-762"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
-        <translation>没有打开源收藏集。</translation>
+        <translation>没有打开源集合集。</translation>
     </message>
     <message>
         <location line="+88"/>
         <location line="+10"/>
         <location line="+8"/>
         <source>Collection Update</source>
-        <translation>更新收藏集</translation>
+        <translation>更新集合集</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -7209,9 +7209,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>注释</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>位置</translation>
+        <translation type="vanished">位置</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>路径</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7358,7 +7362,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>标签</translation>
+        <translation>卷标</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -8890,7 +8894,7 @@ Errors: %3</source>
     <message>
         <location line="+90"/>
         <source>Collection &amp; Database</source>
-        <translation>收藏与数据库</translation>
+        <translation>集合与数据库</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -8919,7 +8923,7 @@ Errors: %3</source>
         <location line="+245"/>
         <location line="+51"/>
         <source>Collection</source>
-        <translation>收藏</translation>
+        <translation>集合</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -9018,7 +9022,7 @@ Errors: %3</source>
     <message>
         <location line="+12"/>
         <source>Collection Import &amp; Synchronization</source>
-        <translation>收藏导入与同步</translation>
+        <translation>集合导入与同步</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -9580,7 +9584,7 @@ Errors: %3</source>
     <message>
         <location line="+38"/>
         <source>Collection</source>
-        <translation>收藏</translation>
+        <translation>集合</translation>
     </message>
 </context>
 <context>

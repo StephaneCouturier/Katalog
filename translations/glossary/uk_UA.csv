@@ -4,11 +4,11 @@ Virtual device,Віртуальний пристрій,віртуаль|прис
 Catalog,Каталог,катал,,
 Collection,Збірка,збір,,Decided 2026-12-19: KDE word (#834); was Колекція.
 Storage,Сховище,схови,,
-Tag,Тег,тег,,
-Label,Мітка,мітк,,
-Selection,Вибір,вибі,,
-Search,Пошук,пошу,,
-Explore,Переглянути,переглян,,To review: no consistent wording found.
+Tag,Мітка,мітк|міто,,"Decided 2026-12-19 (#834): KDE word (Dolphin, digiKam); was Тег."
+Label,Напис,напис,,Decided 2026-12-19 (#834): distinct from Tag 'Мітка'.
+Selection,Вибір,вибі|вибор,,Decided 2026-12-19 (#834): oblique 'вибору' accepted.
+Search,Пошук,пошу|шука,,Decided 2026-12-19 (#834): verb 'Шукати' accepted.
+Explore,Переглянути,переглян|перегляд,,Decided 2026-12-19 (#834): 'для перегляду' accepted.
 Statistics,Статистика,статист,,
 Backup,Резервна копія,резерв|копі,,
 Snapshot,Знімок,знім,,

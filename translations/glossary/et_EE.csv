@@ -3,7 +3,7 @@ Device,Seade,sead,,
 Virtual device,Virtuaalne seade,virtuaa|sead,,
 Catalog,Kataloog,katalo,,
 Collection,Kogu,kog,,
-Storage,Salvestusruum,salvestusr,,To review: no consistent wording found.
+Storage,Salvestusruum,salvestusr|salvestuss,,Decided 2026-12-19 (#834): 'salvestusseade' (storage device) accepted.
 Tag,Silt,sil,,To review: 'märgi…' is also used (22% of texts).
 Label,Nimi,nim,,Decided 2026-12-19: KDE word (#834); was Silt.
 Selection,Valik,vali,,

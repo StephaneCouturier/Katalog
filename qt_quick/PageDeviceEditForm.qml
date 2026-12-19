@@ -318,7 +318,7 @@ ColumnLayout {
             Layout.topMargin: Kirigami.Units.largeSpacing + Kirigami.Units.smallSpacing
             visible: root.deviceType !== "Virtual"
             spacing: Kirigami.Units.largeSpacing
-            Controls.Label { text: qsTr("Location"); color: applicationWindow().titleColor }
+            Controls.Label { text: qsTr("Path"); color: applicationWindow().titleColor }
             Kirigami.Separator { Layout.fillWidth: true; Layout.alignment: Qt.AlignVCenter }
         }
 

@@ -186,7 +186,7 @@
     <message>
         <location line="+1"/>
         <source>Duplicates: %1</source>
-        <translation>Podvojeni: %1</translation>
+        <translation>Dvojniki: %1</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -931,7 +931,7 @@ Izberite drugo ime.</translation>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>Oznaka</translation>
+        <translation>Napis</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1049,7 +1049,7 @@ Izberite drugo ime.</translation>
     <message>
         <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+158"/>
         <source>Select a Storage</source>
-        <translation>Izberite shrambo</translation>
+        <translation>Izberite napravo za shranjevanje</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1379,12 +1379,12 @@ Izberite drugo ime.</translation>
     <message>
         <location line="-187"/>
         <source>Storage free space:</source>
-        <translation>Prosti prostor shrambe:</translation>
+        <translation>Prosti prostor naprave za shranjevanje:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Storage total space:</source>
-        <translation>Skupni prostor shrambe:</translation>
+        <translation>Skupni prostor naprave za shranjevanje:</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -1738,7 +1738,7 @@ Ali ga vseeno želite shraniti (katalog bi bil prazen)?</translation>
         <translation>Izberi podatkovno bazo za ustvarjanje in odpiranje:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Katalogizirajte svoje naprave za iskanje, analizo in varnostno kopiranje datotek.</translation>
     </message>
@@ -3085,12 +3085,12 @@ Ali ga vseeno želite shraniti (katalog bi bil prazen)?</translation>
         <location line="+695"/>
         <location line="+706"/>
         <source>Choose to search duplicates based on the next criteria</source>
-        <translation>Izberi iskanje duplikatov na podlagi naslednjih meril</translation>
+        <translation>Izberi iskanje dvojnikov na podlagi naslednjih meril</translation>
     </message>
     <message>
         <location line="-703"/>
         <source>Duplicates on</source>
-        <translation>Duplikati glede na</translation>
+        <translation>Dvojniki glede na</translation>
     </message>
     <message>
         <location line="+95"/>
@@ -4513,7 +4513,7 @@ v koš?</translation>
     <message>
         <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>Izberite shrambo za ta novi katalog.&lt;br/&gt;(Izbirna plošča na levi in spustni seznam)</translation>
+        <translation>Izberite napravo za shranjevanje za ta novi katalog.&lt;br/&gt;(Izbirna plošča na levi in spustni seznam)</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -4622,7 +4622,7 @@ v koš?</translation>
         <location line="-3065"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>Oznaka</translation>
+        <translation>Napis</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -5366,22 +5366,22 @@ Razdelitev ni bila izvedena.</translation>
     <message>
         <location line="+1"/>
         <source>Duplicates selected</source>
-        <translation>Duplikati izbrani</translation>
+        <translation>Izbrani dvojniki</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>Ime duplikatov</translation>
+        <translation>Ime dvojnikov</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>Velikost duplikatov</translation>
+        <translation>Velikost dvojnikov</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>Datum spremembe duplikatov</translation>
+        <translation>Datum spremembe dvojnikov</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6005,7 +6005,7 @@ Razdelitev ni bila izvedena.</translation>
     <message>
         <location line="+38"/>
         <source>Duplicates found</source>
-        <translation>Najdeni duplikati</translation>
+        <translation>Najdeni dvojniki</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7210,9 +7210,13 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Komentar</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Lokacija</translation>
+        <translation type="vanished">Lokacija</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Pot</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7349,7 +7353,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     <message>
         <location line="+22"/>
         <source>Storage details</source>
-        <translation>Podrobnosti shrambe</translation>
+        <translation>Podrobnosti naprave za shranjevanje</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7359,7 +7363,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>Oznaka</translation>
+        <translation>Napis</translation>
     </message>
     <message>
         <location line="+3"/>

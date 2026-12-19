@@ -6,8 +6,8 @@ Collection,Kolekcija,kolekc,,To review: 'rinki…' is also used (41% of texts).
 Storage,Saugykla,saugyk,,
 Tag,Žyma,žym,,
 Label,Etiketė,etike,,
-Selection,Pasirinkimas,pasirinki,,To review: 'atran…' is also used (25% of texts).
-Search,Paieška,paieš,,
+Selection,Pasirinkimas,pasirinki|pasirink,,"Decided 2026-12-19 (#834): KDE's 'Žymėjimas' means highlighted items, not Katalog's Selection (the devices chosen for a search); not adopted. Decided 2026-12-19 (#834): 'nepasirinkta' accepted."
+Search,Paieška,paieš|iešk,,Decided 2026-12-19 (#834): verb 'ieškoti' accepted.
 Explore,Naršyti,naršy,,
 Statistics,Statistika,statist,,
 Backup,Atsarginė kopija,atsarg|kopi,,

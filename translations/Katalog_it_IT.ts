@@ -181,7 +181,7 @@
     <message>
         <location line="+1"/>
         <source>Checksum</source>
-        <translation>Checksum</translation>
+        <translation>Codice di controllo</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -247,7 +247,7 @@
         <location line="+2"/>
         <source>Select a Storage for this new catalog.
 (Selection panel on the left and dropdown list)</source>
-        <translation>Selezionare un archivio per questo nuovo catalogo.
+        <translation>Selezionare un dispositivo di archiviazione per questo nuovo catalogo.
 (Pannello di selezione a sinistra ed elenco a discesa)</translation>
     </message>
     <message>
@@ -659,7 +659,7 @@ Scegliere un nome diverso.</translation>
     <message>
         <location line="+0"/>
         <source>Backup</source>
-        <translation>Backup</translation>
+        <translation>Copia di sicurezza</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -711,12 +711,12 @@ Scegliere un nome diverso.</translation>
     <message>
         <location line="+13"/>
         <source>Failed to generate Backup profile</source>
-        <translation>Impossibile generare il profilo di backup</translation>
+        <translation>Impossibile generare il profilo della copia di sicurezza</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Backup profile created.</source>
-        <translation>Profilo di backup creato.</translation>
+        <translation>Profilo della copia di sicurezza creato.</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -1021,7 +1021,7 @@ Scegliere un nome diverso.</translation>
     <message>
         <location line="+1"/>
         <source>Checksum</source>
-        <translation>Checksum</translation>
+        <translation>Codice di controllo</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1183,7 +1183,7 @@ Scegliere un nome diverso.</translation>
         <location line="-1351"/>
         <location line="+1672"/>
         <source>Backup</source>
-        <translation>Backup</translation>
+        <translation>Copia di sicurezza</translation>
     </message>
     <message>
         <location line="-1667"/>
@@ -1738,9 +1738,9 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
         <translation>Seleziona il database da creare e aprire:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
-        <translation>Cataloga i tuoi dispositivi per cercare, analizzare ed eseguire il backup dei tuoi file.</translation>
+        <translation>Cataloga i tuoi dispositivi per cercare, analizzare e creare copie di sicurezza dei tuoi file.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -1753,7 +1753,7 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2346"/>
         <source>Include Checksum</source>
-        <translation>Includi checksum</translation>
+        <translation>Includi codice di controllo</translation>
     </message>
     <message>
         <location line="+525"/>
@@ -1764,7 +1764,7 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
         <location line="+15"/>
         <location line="+22"/>
         <source>Verify Checksums</source>
-        <translation>Verifica checksum</translation>
+        <translation>Verifica codici di controllo</translation>
     </message>
     <message>
         <location line="-45"/>
@@ -1781,12 +1781,12 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
     <message>
         <location line="+21"/>
         <source>No checksums to verify.</source>
-        <translation>Nessun checksum da verificare.</translation>
+        <translation>Nessun codice di controllo da verificare.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Verify checksums for %1 files?</source>
-        <translation>Verificare i checksum per %1 file?</translation>
+        <translation>Verificare i codici di controllo per %1 file?</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -1802,7 +1802,7 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
     <message>
         <location line="-4"/>
         <source>All checksums match.</source>
-        <translation>Tutti i checksum corrispondono.</translation>
+        <translation>Tutti i codici di controllo corrispondono.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1834,36 +1834,36 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
         <location line="+18"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-864"/>
         <source>Copy Checksum</source>
-        <translation>Copia checksum</translation>
+        <translation>Copia codice di controllo</translation>
     </message>
     <message>
         <location line="-8"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-8"/>
         <source>Calculate Checksum</source>
-        <translation>Calcola checksum</translation>
+        <translation>Calcola codice di controllo</translation>
     </message>
     <message>
         <location line="+13"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+13"/>
         <source>Verify Checksum</source>
-        <translation>Verifica checksum</translation>
+        <translation>Verifica codice di controllo</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1256"/>
         <source>Verifying checksum...</source>
-        <translation>Verifica del checksum...</translation>
+        <translation>Verifica del codice di controllo...</translation>
     </message>
     <message>
         <location line="+43"/>
         <location line="+58"/>
         <location line="+68"/>
         <source>Checksum saved to database.</source>
-        <translation>Checksum salvato nel database.</translation>
+        <translation>Codice di controllo salvato nel database.</translation>
     </message>
     <message>
         <location line="-124"/>
         <source>Checksums match.</source>
-        <translation>I checksum corrispondono.</translation>
+        <translation>I codici di controllo corrispondono.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1874,7 +1874,7 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
     <message>
         <location line="-100"/>
         <source>Checksums do not match.</source>
-        <translation>I checksum non corrispondono.</translation>
+        <translation>I codici di controllo non corrispondono.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1889,7 +1889,7 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
     <message>
         <location line="+4"/>
         <source>Update Checksum</source>
-        <translation>Aggiorna checksum</translation>
+        <translation>Aggiorna codice di controllo</translation>
     </message>
     <message>
         <location line="+35"/>
@@ -1899,12 +1899,12 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
     <message>
         <location line="+4"/>
         <source>Calculating checksum...</source>
-        <translation>Calcolo del checksum...</translation>
+        <translation>Calcolo del codice di controllo...</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Checksum calculation failed.</source>
-        <translation>Calcolo del checksum fallito.</translation>
+        <translation>Calcolo del codice di controllo fallito.</translation>
     </message>
     <message>
         <source>Invalid database hostname.</source>
@@ -1955,7 +1955,7 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
     <message>
         <location line="+19"/>
         <source>Checksums Calculated</source>
-        <translation>Checksum calcolati</translation>
+        <translation>Codici di controllo calcolati</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-5542"/>
@@ -1963,12 +1963,12 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1324"/>
         <location filename="../core/search.cpp" line="+251"/>
         <source>Checksum</source>
-        <translation>Checksum</translation>
+        <translation>Codice di controllo</translation>
     </message>
     <message>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Checksum Date</source>
-        <translation>Data checksum</translation>
+        <translation>Data del codice di controllo</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
@@ -1995,7 +1995,7 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
         <location line="+2778"/>
         <location line="+2135"/>
         <source>Include files checksum</source>
-        <translation>Includi checksum dei file</translation>
+        <translation>Includi codice di controllo dei file</translation>
     </message>
     <message>
         <location line="-476"/>
@@ -2020,7 +2020,7 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
     <message>
         <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>Link di backup &amp; archivio per dispositivo</translation>
+        <translation>Collegamenti di copia di sicurezza e archivio per dispositivo</translation>
     </message>
     <message>
         <location line="-8"/>
@@ -2037,7 +2037,7 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
         <location line="+38"/>
         <location line="+30"/>
         <source>Backup</source>
-        <translation>Backup</translation>
+        <translation>Copia di sicurezza</translation>
     </message>
     <message>
         <location line="-867"/>
@@ -2070,12 +2070,12 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+295"/>
         <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>Nessun collegamento di backup trovato.</translation>
+        <translation>Nessun collegamento di copia di sicurezza trovato.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>Profilo di backup creato.</translation>
+        <translation>Profilo della copia di sicurezza creato.</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2094,7 +2094,7 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
     <message>
         <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
-        <translation>L&apos;elenco dei file è salvato. L&apos;analisi di metadati e checksum è incompleta e proseguirà all&apos;aggiornamento del catalogo.</translation>
+        <translation>L&apos;elenco dei file è salvato. L&apos;analisi di metadati e codici di controllo è incompleta e proseguirà all&apos;aggiornamento del catalogo.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2104,7 +2104,7 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
     <message>
         <location line="+3"/>
         <source>The file list is saved. Checksum scanning is incomplete and continues when the catalog is updated.</source>
-        <translation>L&apos;elenco dei file è salvato. L&apos;analisi dei checksum è incompleta e proseguirà all&apos;aggiornamento del catalogo.</translation>
+        <translation>L&apos;elenco dei file è salvato. L&apos;analisi dei codici di controllo è incompleta e proseguirà all&apos;aggiornamento del catalogo.</translation>
     </message>
     <message>
         <location line="+474"/>
@@ -2114,7 +2114,7 @@ Vuoi salvarlo comunque (il catalogo sarebbe vuoto)?</translation>
     <message>
         <location line="+284"/>
         <source>Failed to query files for metadata extraction</source>
-        <translation>Impossibile interrogare i file per l'estrazione dei metadati</translation>
+        <translation>Impossibile interrogare i file per l&apos;estrazione dei metadati</translation>
     </message>
     <message>
         <location line="+271"/>
@@ -2629,7 +2629,7 @@ La divisione non è stata eseguita.</translation>
     <message>
         <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;Un&apos;istantanea di questa collezione è stata registrata:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Cataloghi&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Numero di file: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (aggiunto: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Dimensione totale file: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (aggiunto: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Archiviazione&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Spazio libero archiviazione: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (aggiunto: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Spazio totale archiviazione: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (aggiunto: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation>&lt;br/&gt;Un&apos;istantanea di questa raccolta è stata registrata:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Cataloghi&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Numero di file: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (aggiunto: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Dimensione totale file: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (aggiunto: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Archiviazione&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Spazio libero archiviazione: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (aggiunto: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Spazio totale archiviazione: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (aggiunto: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
         <location line="+328"/>
@@ -3071,7 +3071,7 @@ La divisione non è stata eseguita.</translation>
     <message>
         <location line="+28"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>Ricarica tutti i dati della collezione</translation>
+        <translation>Ricarica tutti i dati della raccolta</translation>
     </message>
     <message>
         <location line="+105"/>
@@ -3602,7 +3602,7 @@ La divisione non è stata eseguita.</translation>
     <message>
         <location line="+84"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>Registra i valori di tutti i dispositivi per statistiche sulla collezione completa.</translation>
+        <translation>Registra i valori di tutti i dispositivi per statistiche sulla raccolta completa.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -4244,7 +4244,7 @@ La divisione non è stata eseguita.</translation>
     <message>
         <location line="+3"/>
         <source>View collection statistics</source>
-        <translation>Visualizza statistiche collezione</translation>
+        <translation>Visualizza statistiche della raccolta</translation>
     </message>
     <message>
         <location line="+51"/>
@@ -4325,7 +4325,7 @@ La divisione non è stata eseguita.</translation>
     <message>
         <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Etichetta cartelle per ricerca e statistiche</translation>
+        <translation>Applica tag alle cartelle per ricerca e statistiche</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -4370,7 +4370,7 @@ La divisione non è stata eseguita.</translation>
     <message>
         <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Etichetta la cartella</translation>
+        <translation>Applica un tag alla cartella</translation>
     </message>
     <message>
         <source>BackUp</source>
@@ -4487,7 +4487,7 @@ La divisione non è stata eseguita.</translation>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>Anteprima backup</translation>
+        <translation>Anteprima copia di sicurezza</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -4496,7 +4496,7 @@ La divisione non è stata eseguita.</translation>
         <location line="+993"/>
         <location line="+14"/>
         <source>Run Backup</source>
-        <translation>Esegui backup</translation>
+        <translation>Esegui copia di sicurezza</translation>
     </message>
     <message>
         <location line="+63"/>
@@ -4582,7 +4582,7 @@ La divisione non è stata eseguita.</translation>
         <location line="+152"/>
         <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>Apri la cartella collezione</translation>
+        <translation>Apri la cartella della raccolta</translation>
     </message>
     <message>
         <location line="-336"/>
@@ -4643,7 +4643,7 @@ La divisione non è stata eseguita.</translation>
     <message>
         <location line="+13"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>I dati della collezione sono salvati in un file SQLite .db.</translation>
+        <translation>I dati della raccolta sono salvati in un file SQLite .db.</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -4660,7 +4660,7 @@ La divisione non è stata eseguita.</translation>
         <location line="-157"/>
         <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>Seleziona una cartella collezione diversa</translation>
+        <translation>Seleziona un&apos;altra cartella della raccolta</translation>
     </message>
     <message>
         <location line="-184"/>
@@ -4688,7 +4688,7 @@ La divisione non è stata eseguita.</translation>
     <message>
         <location line="+178"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>Esporta per convertire e aprire la collezione in modalità &quot;File&quot;.</translation>
+        <translation>Esporta per convertire e aprire la raccolta in modalità &quot;File&quot;.</translation>
     </message>
     <message>
         <location line="-168"/>
@@ -4704,7 +4704,7 @@ La divisione non è stata eseguita.</translation>
     <message>
         <location line="+13"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>I dati della collezione sono salvati in file .idx o .csv localmente sul computer.</translation>
+        <translation>I dati della raccolta sono salvati in file .idx o .csv localmente sul computer.</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -4714,7 +4714,7 @@ La divisione non è stata eseguita.</translation>
     <message>
         <location line="+17"/>
         <source>Collection folder</source>
-        <translation>Cartella collezione</translation>
+        <translation>Cartella della raccolta</translation>
     </message>
     <message>
         <location line="+46"/>
@@ -4758,7 +4758,7 @@ La divisione non è stata eseguita.</translation>
     <message>
         <location line="+3"/>
         <source>Auto-backup catalogs</source>
-        <translation>Backup automatico cataloghi</translation>
+        <translation>Copia di sicurezza automatica dei cataloghi</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -4821,7 +4821,7 @@ La divisione non è stata eseguita.</translation>
     <message>
         <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>I dati della collezione sono salvati in un database ospitato su un server locale o remoto.</translation>
+        <translation>I dati della raccolta sono salvati in un database ospitato su un server locale o remoto.</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -4946,13 +4946,13 @@ La divisione non è stata eseguita.</translation>
         <location line="+15"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-84"/>
         <source>Select the directory for this collection</source>
-        <translation>Seleziona la directory per questa collezione</translation>
+        <translation>Seleziona la directory per questa raccolta</translation>
     </message>
     <message>
         <location line="+75"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>Seleziona o crea un file di database per questa collezione</translation>
+        <translation>Seleziona o crea un file di database per questa raccolta</translation>
     </message>
     <message>
         <location line="-4"/>
@@ -5459,7 +5459,7 @@ La divisione non è stata eseguita.</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-141"/>
         <source>Tag this folder</source>
-        <translation>Etichetta questa cartella</translation>
+        <translation>Applica un tag a questa cartella</translation>
     </message>
     <message>
         <location line="+79"/>
@@ -5800,7 +5800,7 @@ nel cestino?</translation>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1042"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+15"/>
         <source>Results exported to the collection folder:</source>
-        <translation>Risultati esportati nella cartella collezione:</translation>
+        <translation>Risultati esportati nella cartella della raccolta:</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
@@ -6277,7 +6277,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
         <location line="+273"/>
         <location line="+1"/>
         <source>Catalog operation failed with exception</source>
-        <translation>Operazione sul catalogo non riuscita a causa di un'eccezione</translation>
+        <translation>Operazione sul catalogo non riuscita a causa di un&apos;eccezione</translation>
     </message>
     <message>
         <location filename="../core/collectionimporter.cpp" line="-817"/>
@@ -6458,7 +6458,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
         <location line="-18"/>
         <location line="+261"/>
         <source>Backup</source>
-        <translation>Backup</translation>
+        <translation>Copia di sicurezza</translation>
     </message>
     <message>
         <location line="-260"/>
@@ -6542,12 +6542,12 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+14"/>
         <source>No backup links</source>
-        <translation>Nessun collegamento di backup</translation>
+        <translation>Nessun collegamento di copia di sicurezza</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create a link to define a source and target for backup or archive operations.</source>
-        <translation>Crea un collegamento per definire un&apos;origine e una destinazione per le operazioni di backup o archiviazione.</translation>
+        <translation>Crea un collegamento per definire un&apos;origine e una destinazione per le operazioni di copia di sicurezza o archiviazione.</translation>
     </message>
     <message>
         <location line="+144"/>
@@ -6585,7 +6585,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+1"/>
         <source>Last backup</source>
-        <translation>Ultimo backup</translation>
+        <translation>Ultima copia di sicurezza</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -6605,7 +6605,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+0"/>
         <source>Run Backup</source>
-        <translation>Esegui backup</translation>
+        <translation>Esegui copia di sicurezza</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6631,7 +6631,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+0"/>
         <source>Preview Backup</source>
-        <translation>Anteprima backup</translation>
+        <translation>Anteprima copia di sicurezza</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -6738,7 +6738,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+6"/>
         <source>Backup</source>
-        <translation>Backup</translation>
+        <translation>Copia di sicurezza</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6826,7 +6826,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location filename="../qt_quick/PageBackupPreviewForm.qml" line="+10"/>
         <source>Backup Preview</source>
-        <translation>Anteprima del backup</translation>
+        <translation>Anteprima della copia di sicurezza</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -6986,7 +6986,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
         <location line="+4"/>
         <source>Select a Storage for this new catalog.
 (Selection panel on the left and dropdown list)</source>
-        <translation>Selezionare un archivio per questo nuovo catalogo.
+        <translation>Selezionare un dispositivo di archiviazione per questo nuovo catalogo.
 (Pannello di selezione a sinistra ed elenco a discesa)</translation>
     </message>
     <message>
@@ -7097,7 +7097,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+5"/>
         <source>Include checksum</source>
-        <translation>Includi checksum</translation>
+        <translation>Includi codice di controllo</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -7209,9 +7209,13 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
         <translation>Commento</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Posizione</translation>
+        <translation type="vanished">Posizione</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Percorso</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7306,7 +7310,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+5"/>
         <source>Include checksum</source>
-        <translation>Includi checksum</translation>
+        <translation>Includi codice di controllo</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -7471,12 +7475,12 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+23"/>
         <source>Verify Checksums</source>
-        <translation>Verifica checksum</translation>
+        <translation>Verifica codici di controllo</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Verify checksums for &lt;b&gt;%1&lt;/b&gt;?</source>
-        <translation>Verificare i checksum per &lt;b&gt;%1&lt;/b&gt;?</translation>
+        <translation>Verificare i codici di controllo per &lt;b&gt;%1&lt;/b&gt;?</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7486,7 +7490,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+12"/>
         <source>No checksums are stored for this catalog.</source>
-        <translation>Nessun checksum è memorizzato per questo catalogo.</translation>
+        <translation>Nessun codice di controllo è memorizzato per questo catalogo.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7511,7 +7515,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+12"/>
         <source>Checksum Verification</source>
-        <translation>Verifica del checksum</translation>
+        <translation>Verifica del codice di controllo</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -7691,7 +7695,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="-17"/>
         <source>Verify Checksums</source>
-        <translation>Verifica checksum</translation>
+        <translation>Verifica codici di controllo</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7847,17 +7851,17 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
         <location line="+27"/>
         <location line="+45"/>
         <source>Calculate Checksum</source>
-        <translation>Calcola checksum</translation>
+        <translation>Calcola codice di controllo</translation>
     </message>
     <message>
         <location line="-23"/>
         <source>Verify Checksum</source>
-        <translation>Verifica checksum</translation>
+        <translation>Verifica codice di controllo</translation>
     </message>
     <message>
         <location line="+130"/>
         <source>Checksum</source>
-        <translation>Checksum</translation>
+        <translation>Codice di controllo</translation>
     </message>
     <message>
         <location line="-187"/>
@@ -7890,7 +7894,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+8"/>
         <source>Copy Checksum</source>
-        <translation>Copia checksum</translation>
+        <translation>Copia codice di controllo</translation>
     </message>
     <message>
         <source>Calculate Checksum (SHA-256)</source>
@@ -7974,12 +7978,12 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+32"/>
         <source>Checksum saved to database.</source>
-        <translation>Checksum salvato nel database.</translation>
+        <translation>Codice di controllo salvato nel database.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Checksums match.</source>
-        <translation>I checksum corrispondono.</translation>
+        <translation>I codici di controllo corrispondono.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -7989,27 +7993,27 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+4"/>
         <source>Checksum copied to clipboard</source>
-        <translation>Checksum copiato negli appunti</translation>
+        <translation>Codice di controllo copiato negli appunti</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Checksum Mismatch</source>
-        <translation>Mancata corrispondenza del checksum</translation>
+        <translation>Mancata corrispondenza del codice di controllo</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Update Checksum</source>
-        <translation>Aggiorna checksum</translation>
+        <translation>Aggiorna codice di controllo</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Checksum saved to database</source>
-        <translation>Checksum salvato nel database</translation>
+        <translation>Codice di controllo salvato nel database</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Checksums do not match.</source>
-        <translation>I checksum non corrispondono.</translation>
+        <translation>I codici di controllo non corrispondono.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8027,7 +8031,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location filename="../qt_quick/PageExploreFolders.qml" line="+25"/>
         <source>Tag this folder</source>
-        <translation>Etichetta questa cartella</translation>
+        <translation>Applica un tag a questa cartella</translation>
     </message>
     <message>
         <location line="+326"/>
@@ -8385,7 +8389,7 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
         <location line="-96"/>
         <location line="+134"/>
         <source>Checksum</source>
-        <translation>Checksum</translation>
+        <translation>Codice di controllo</translation>
     </message>
     <message>
         <location line="-120"/>
@@ -8475,23 +8479,23 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
         <location line="+929"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
-        <translation>Verifica checksum</translation>
+        <translation>Verifica codici di controllo</translation>
     </message>
     <message>
         <location line="-431"/>
         <location line="+53"/>
         <source>Calculate Checksum</source>
-        <translation>Calcola checksum</translation>
+        <translation>Calcola codice di controllo</translation>
     </message>
     <message>
         <location line="-22"/>
         <source>Verify Checksum</source>
-        <translation>Verifica checksum</translation>
+        <translation>Verifica codice di controllo</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>Checksum</source>
-        <translation>Checksum</translation>
+        <translation>Codice di controllo</translation>
     </message>
     <message>
         <location line="+200"/>
@@ -8638,13 +8642,13 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="-42"/>
         <source>Copy Checksum</source>
-        <translation>Copia checksum</translation>
+        <translation>Copia codice di controllo</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+100"/>
         <source>Checksum copied to clipboard</source>
-        <translation>Checksum copiato negli appunti</translation>
+        <translation>Codice di controllo copiato negli appunti</translation>
     </message>
     <message>
         <source>Verify Checksum (SHA-256)</source>
@@ -8697,12 +8701,12 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+37"/>
         <source>Checksum saved to database.</source>
-        <translation>Checksum salvato nel database.</translation>
+        <translation>Codice di controllo salvato nel database.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Checksums match.</source>
-        <translation>I checksum corrispondono.</translation>
+        <translation>I codici di controllo corrispondono.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -8712,12 +8716,12 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="+15"/>
         <source>Checksum Mismatch</source>
-        <translation>Mancata corrispondenza del checksum</translation>
+        <translation>Mancata corrispondenza del codice di controllo</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Update Checksum</source>
-        <translation>Aggiorna checksum</translation>
+        <translation>Aggiorna codice di controllo</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -8728,12 +8732,12 @@ Verifica che la cartella di origine (%1) sia corretta, o che il dispositivo sia 
     <message>
         <location line="-45"/>
         <source>Checksum saved to database</source>
-        <translation>Checksum salvato nel database</translation>
+        <translation>Codice di controllo salvato nel database</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Checksums do not match.</source>
-        <translation>I checksum non corrispondono.</translation>
+        <translation>I codici di controllo non corrispondono.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8791,7 +8795,7 @@ New checksums calculated: %3
 Errors: %4</source>
         <translation>Corrispondenti: %1
 Non corrispondenti: %2
-Nuovi checksum calcolati: %3
+Nuovi codici di controllo calcolati: %3
 Errori: %4</translation>
     </message>
     <message>
@@ -8821,7 +8825,7 @@ Errori: %3</translation>
     <message>
         <location line="+2"/>
         <source>Calculate and verify checksums for all %1 result(s)?</source>
-        <translation>Calcolare e verificare i checksum per tutti i %1 risultati?</translation>
+        <translation>Calcolare e verificare i codici di controllo per tutti i %1 risultati?</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -9508,17 +9512,17 @@ Errori: %3</translation>
     <message>
         <location line="-65"/>
         <source>Tag the folder</source>
-        <translation>Etichetta la cartella</translation>
+        <translation>Applica un tag alla cartella</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a folder to tag.</source>
-        <translation>Seleziona o inserisci una cartella da etichettare.</translation>
+        <translation>Seleziona o inserisci una cartella a cui applicare il tag.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a tag name.</source>
-        <translation>Seleziona o inserisci un nome di etichetta.</translation>
+        <translation>Seleziona o inserisci il nome di un tag.</translation>
     </message>
     <message>
         <location line="+8"/>

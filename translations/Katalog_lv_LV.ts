@@ -201,12 +201,12 @@
     <message>
         <location line="+3"/>
         <source>Tag</source>
-        <translation>Tags</translation>
+        <translation>Birka</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tag: %1</source>
-        <translation>Tags: %1</translation>
+        <translation>Birka: %1</translation>
     </message>
     <message>
         <location line="+262"/>
@@ -659,7 +659,7 @@ Izvēlieties citu nosaukumu.</translation>
     <message>
         <location line="+0"/>
         <source>Backup</source>
-        <translation>Dublēšana</translation>
+        <translation>Dublējumkopija</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -711,12 +711,12 @@ Izvēlieties citu nosaukumu.</translation>
     <message>
         <location line="+13"/>
         <source>Failed to generate Backup profile</source>
-        <translation>Neizdevās ģenerēt dublējuma profilu</translation>
+        <translation>Neizdevās ģenerēt dublējumkopijas profilu</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Backup profile created.</source>
-        <translation>Dublējuma profils izveidots.</translation>
+        <translation>Dublējumkopijas profils izveidots.</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -1165,7 +1165,7 @@ Izvēlieties citu nosaukumu.</translation>
         <location line="+17"/>
         <location line="+927"/>
         <source>Selection</source>
-        <translation>Izvēle</translation>
+        <translation>Atlase</translation>
     </message>
     <message>
         <location line="-917"/>
@@ -1183,7 +1183,7 @@ Izvēlieties citu nosaukumu.</translation>
         <location line="-1351"/>
         <location line="+1672"/>
         <source>Backup</source>
-        <translation>Dublēšana</translation>
+        <translation>Dublējumkopija</translation>
     </message>
     <message>
         <location line="-1667"/>
@@ -1195,7 +1195,7 @@ Izvēlieties citu nosaukumu.</translation>
         <location line="-1619"/>
         <location line="+1641"/>
         <source>Tags</source>
-        <translation>Tagi</translation>
+        <translation>Birkas</translation>
     </message>
     <message>
         <location line="-1628"/>
@@ -1738,9 +1738,9 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Izvēlēties datubāzi, ko izveidot un atvērt:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
-        <translation>Kataloģizējiet savas ierīces, lai meklētu, analizētu un dublētu savus failus.</translation>
+        <translation>Kataloģizējiet savas ierīces, lai meklētu, analizētu un veidotu failu dublējumkopijas.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2017,7 +2017,7 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <location line="+38"/>
         <location line="+30"/>
         <source>Backup</source>
-        <translation>Dublēšana</translation>
+        <translation>Dublējumkopija</translation>
     </message>
     <message>
         <location line="-867"/>
@@ -2050,12 +2050,12 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+295"/>
         <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>Nav atrasta dublējuma saišu.</translation>
+        <translation>Nav atrasta dublējumkopiju saišu.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>Dublējuma profils izveidots.</translation>
+        <translation>Dublējumkopijas profils izveidots.</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2760,7 +2760,7 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
     <message>
         <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>Dublēšanas &amp; arhīva saites ierīcei</translation>
+        <translation>Dublējumkopiju un arhīva saites ierīcei</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -3536,32 +3536,32 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
     <message>
         <location line="+97"/>
         <source>Tags</source>
-        <translation>Tagi</translation>
+        <translation>Birkas</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Atzīmēt mapes meklēšanai un statistikai</translation>
+        <translation>Pievienot mapēm birkas meklēšanai un statistikai</translation>
     </message>
     <message>
         <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Pievienot tagu šai mapei</translation>
+        <translation>Pievienot birku šai mapei</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Atzīmēt mapi</translation>
+        <translation>Pievienot mapei birku</translation>
     </message>
     <message>
         <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Pašreizējās mapes un tagi</translation>
+        <translation>Pašreizējās mapes un birkas</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Izvēlēties tagu</translation>
+        <translation>Izvēlēties birku</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -3573,13 +3573,13 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
     <message>
         <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Esošie tagi</translation>
+        <translation>Esošās birkas</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Pārlādēt failu, kurā glabājas tagi</translation>
+        <translation>Pārlādēt failu, kurā glabājas birkas</translation>
     </message>
     <message>
         <location line="+1017"/>
@@ -3643,7 +3643,7 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>Dublēšanas priekšskatījums</translation>
+        <translation>Dublējumkopijas priekšskatījums</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -3652,7 +3652,7 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <location line="+993"/>
         <location line="+14"/>
         <source>Run Backup</source>
-        <translation>Palaist dublēšanu</translation>
+        <translation>Izveidot dublējumkopiju</translation>
     </message>
     <message>
         <location line="+76"/>
@@ -4548,7 +4548,7 @@ Sadalīšana netika veikta.</translation>
     <message>
         <location line="-425"/>
         <source>Auto-backup catalogs</source>
-        <translation>Automātiski dublēt katalogus</translation>
+        <translation>Automātiskas katalogu dublējumkopijas</translation>
     </message>
     <message>
         <location line="+662"/>
@@ -4865,7 +4865,7 @@ Sadalīšana netika veikta.</translation>
     <message>
         <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Tags izvēlēts</translation>
+        <translation>Birka izvēlēta</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4943,7 +4943,7 @@ Sadalīšana netika veikta.</translation>
     <message>
         <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>Izvēlēties krātuvi šim jaunajam katalogam.&lt;br/&gt;(Izvēles panelis kreisajā pusē un nolaižamais saraksts)</translation>
+        <translation>Izvēlēties krātuvi šim jaunajam katalogam.&lt;br/&gt;(Atlases panelis kreisajā pusē un nolaižamais saraksts)</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -5074,7 +5074,7 @@ Sadalīšana netika veikta.</translation>
         <location line="+4008"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>Tags</translation>
+        <translation>Birka</translation>
     </message>
     <message>
         <location line="+147"/>
@@ -5170,7 +5170,7 @@ Sadalīšana netika veikta.</translation>
     <message>
         <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Izvēlieties izmantot tagus rezultātu filtrēšanai</translation>
+        <translation>Izvēlieties izmantot birkas rezultātu filtrēšanai</translation>
     </message>
     <message>
         <location line="-3297"/>
@@ -5261,12 +5261,12 @@ uz miskasti?</translation>
     <message>
         <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Atzīmēt šo mapi</translation>
+        <translation>Pievienot šai mapei birku</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
         <source>Selection</source>
-        <translation>Izvēle</translation>
+        <translation>Atlase</translation>
     </message>
     <message>
         <location line="-249"/>
@@ -5557,7 +5557,7 @@ uz miskasti?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Noņemt šo tagu</translation>
+        <translation>Noņemt šo birku</translation>
     </message>
     <message>
         <source>Catalog with results</source>
@@ -6458,7 +6458,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <location line="-18"/>
         <location line="+261"/>
         <source>Backup</source>
-        <translation>Dublēšana</translation>
+        <translation>Dublējumkopija</translation>
     </message>
     <message>
         <location line="-260"/>
@@ -6512,7 +6512,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     <message>
         <location line="+8"/>
         <source>%1 backup link(s) - roughly %2 to copy.</source>
-        <translation>%1 dublēšanas saite(s) - aptuveni %2 kopēšanai.</translation>
+        <translation>%1 dublējumkopiju saite(s) - aptuveni %2 kopēšanai.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -6542,12 +6542,12 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     <message>
         <location line="+14"/>
         <source>No backup links</source>
-        <translation>Nav dublējuma saišu</translation>
+        <translation>Nav dublējumkopiju saišu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create a link to define a source and target for backup or archive operations.</source>
-        <translation>Izveidojiet saiti, lai definētu avotu un mērķi dublēšanas vai arhivēšanas darbībām.</translation>
+        <translation>Izveidojiet saiti, lai definētu avotu un mērķi dublējumkopiju vai arhivēšanas darbībām.</translation>
     </message>
     <message>
         <location line="+144"/>
@@ -6585,7 +6585,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     <message>
         <location line="+1"/>
         <source>Last backup</source>
-        <translation>Pēdējais dublējums</translation>
+        <translation>Pēdējā dublējumkopija</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -6605,7 +6605,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     <message>
         <location line="+0"/>
         <source>Run Backup</source>
-        <translation>Palaist dublēšanu</translation>
+        <translation>Izveidot dublējumkopiju</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6631,7 +6631,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     <message>
         <location line="+0"/>
         <source>Preview Backup</source>
-        <translation>Dublēšanas priekšskatījums</translation>
+        <translation>Dublējumkopijas priekšskatījums</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -6738,7 +6738,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     <message>
         <location line="+6"/>
         <source>Backup</source>
-        <translation>Dublēšana</translation>
+        <translation>Dublējumkopija</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6826,7 +6826,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     <message>
         <location filename="../qt_quick/PageBackupPreviewForm.qml" line="+10"/>
         <source>Backup Preview</source>
-        <translation>Dublējuma priekšskatījums</translation>
+        <translation>Dublējumkopijas priekšskatījums</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -7209,9 +7209,13 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Komentārs</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Atrašanās vieta</translation>
+        <translation type="vanished">Atrašanās vieta</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Ceļš</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -8027,7 +8031,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     <message>
         <location filename="../qt_quick/PageExploreFolders.qml" line="+25"/>
         <source>Tag this folder</source>
-        <translation>Atzīmēt šo mapi</translation>
+        <translation>Pievienot šai mapei birku</translation>
     </message>
     <message>
         <location line="+326"/>
@@ -8356,7 +8360,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     <message>
         <location line="+12"/>
         <source>Tag</source>
-        <translation>Tags</translation>
+        <translation>Birka</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -9481,7 +9485,7 @@ Kļūdas: %3</translation>
     <message>
         <location filename="../qt_quick/PageTagsForm.qml" line="+64"/>
         <source>Add a tag</source>
-        <translation>Pievienot tagu</translation>
+        <translation>Pievienot birku</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -9503,17 +9507,17 @@ Kļūdas: %3</translation>
         <location line="+8"/>
         <location line="+78"/>
         <source>Tag</source>
-        <translation>Tags</translation>
+        <translation>Birka</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Tag the folder</source>
-        <translation>Atzīmēt mapi</translation>
+        <translation>Pievienot mapei birku</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a folder to tag.</source>
-        <translation>Atlasiet vai ievadiet atzīmējamo mapi.</translation>
+        <translation>Atlasiet vai ievadiet mapi, kurai pievienot birku.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -9532,7 +9536,7 @@ Kļūdas: %3</translation>
     <message>
         <location line="+26"/>
         <source>Current folders and tags</source>
-        <translation>Pašreizējās mapes un tagi</translation>
+        <translation>Pašreizējās mapes un birkas</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -9542,12 +9546,12 @@ Kļūdas: %3</translation>
     <message>
         <location line="+41"/>
         <source>Remove this tag</source>
-        <translation>Noņemt šo tagu</translation>
+        <translation>Noņemt šo birku</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No tags</source>
-        <translation>Nav tagu</translation>
+        <translation>Nav birku</translation>
     </message>
 </context>
 <context>
@@ -9616,7 +9620,7 @@ Kļūdas: %3</translation>
     <message>
         <location line="+1"/>
         <source>Tag</source>
-        <translation>Tags</translation>
+        <translation>Birka</translation>
     </message>
 </context>
 </TS>

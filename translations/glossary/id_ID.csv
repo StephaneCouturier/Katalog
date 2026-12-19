@@ -6,7 +6,7 @@ Collection,Koleksi,kolek,,
 Storage,Penyimpanan,penyimpa,,
 Tag,Tag,tag,,
 Label,Label,labe,,
-Selection,Seleksi,selek,,To review: 'dropd…' is also used (25% of texts). To review: 'kiri…' is also used (25% of texts).
+Selection,Pilihan,pilih|pemilih,,"Decided 2026-12-19 (#834): KDE's 'Pemilihan' means highlighted items, not Katalog's Selection (the devices chosen for a search); not adopted. Decided 2026-12-19 (#834): the app uses 'pilihan' (6 of 8 texts)."
 Search,Pencarian,pencar|car,,Noun 'Pencarian' and verb 'Cari' (button) are both accepted.
 Explore,Jelajahi,jelaja,,
 Statistics,Statistik,statis,,

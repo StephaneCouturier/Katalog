@@ -80,7 +80,7 @@
     <message>
         <location line="-4529"/>
         <source>Empty database path provided</source>
-        <translation>Üres adatbázis-elérési út lett megadva</translation>
+        <translation>Üres adatbázis-útvonal lett megadva</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -186,7 +186,7 @@
     <message>
         <location line="+1"/>
         <source>Duplicates: %1</source>
-        <translation>Másodpéldányok: %1</translation>
+        <translation>Duplikátumok: %1</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -241,7 +241,7 @@
     <message>
         <location line="+2"/>
         <source>Provide a path for this new catalog.</source>
-        <translation>Adjon meg egy elérési utat ehhez az új katalógushoz.</translation>
+        <translation>Adjon meg egy útvonalat ehhez az új katalógushoz.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -921,7 +921,7 @@ Válasszon másik nevet.</translation>
         <location line="+35"/>
         <location line="+16"/>
         <source>Path</source>
-        <translation>Elérési út</translation>
+        <translation>Útvonal</translation>
     </message>
     <message>
         <location line="-50"/>
@@ -931,7 +931,7 @@ Válasszon másik nevet.</translation>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>Címke</translation>
+        <translation>Felirat</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1041,7 +1041,7 @@ Válasszon másik nevet.</translation>
     <message>
         <location line="+1"/>
         <source>File Path</source>
-        <translation>Fájl elérési út</translation>
+        <translation>Fájl útvonala</translation>
     </message>
 </context>
 <context>
@@ -1077,7 +1077,7 @@ Válasszon másik nevet.</translation>
     <message>
         <location line="+0"/>
         <source>Full path</source>
-        <translation>Teljes elérési út</translation>
+        <translation>Teljes útvonal</translation>
     </message>
 </context>
 <context>
@@ -1225,12 +1225,12 @@ Válasszon másik nevet.</translation>
     <message>
         <location line="+24"/>
         <source>Selection shown</source>
-        <translation>Kijelölés látható</translation>
+        <translation>Kiválasztás látható</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Selection hidden</source>
-        <translation>Kijelölés rejtve</translation>
+        <translation>Kiválasztás rejtve</translation>
     </message>
     <message>
         <source>Card text size</source>
@@ -1305,22 +1305,22 @@ Válasszon másik nevet.</translation>
     <message>
         <location line="-333"/>
         <source>The catalog source path changed.</source>
-        <translation>A katalógus forráselérési útja megváltozott.</translation>
+        <translation>A katalógus forrás-útvonala megváltozott.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The storage path changed.</source>
-        <translation>A tárolási elérési út megváltozott.</translation>
+        <translation>A tároló útvonala megváltozott.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Old path:</source>
-        <translation>Régi elérési út:</translation>
+        <translation>Régi útvonal:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New path:</source>
-        <translation>Új elérési út:</translation>
+        <translation>Új útvonal:</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1330,7 +1330,7 @@ Válasszon másik nevet.</translation>
     <message>
         <location line="+5"/>
         <source>Replace path root</source>
-        <translation>Elérési út gyökerének cseréje</translation>
+        <translation>Útvonal gyökerének cseréje</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1421,7 +1421,7 @@ Válasszon másik nevet.</translation>
         <location line="+14"/>
         <location line="+14"/>
         <source>Path: </source>
-        <translation>Elérési út: </translation>
+        <translation>Útvonal: </translation>
     </message>
     <message>
         <location line="-26"/>
@@ -1623,7 +1623,7 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
     <message>
         <location line="+147"/>
         <source>Duplicates (%1)</source>
-        <translation>Másolatok (%1)</translation>
+        <translation>Duplikátumok (%1)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1738,7 +1738,7 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <translation>Válassza ki a létrehozandó és megnyitandó adatbázist:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Katalogizálja eszközeit a fájljai kereséséhez, elemzéséhez és biztonsági mentéséhez.</translation>
     </message>
@@ -2500,7 +2500,7 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
     <message>
         <location line="+35"/>
         <source>Paths Updated</source>
-        <translation>Elérési utak frissítve</translation>
+        <translation>Útvonalak frissítve</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -2612,7 +2612,7 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <location line="+34"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>Fájlnevek vagy mappa elérési utak</translation>
+        <translation>Fájlnevek vagy mappa-útvonalak</translation>
     </message>
     <message>
         <location line="-5"/>
@@ -2626,7 +2626,7 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <location line="+10"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>Csak mappa elérési út</translation>
+        <translation>Csak mappa-útvonal</translation>
     </message>
     <message>
         <location line="+3328"/>
@@ -2658,7 +2658,7 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
     <message>
         <location line="-583"/>
         <source>Database File Path</source>
-        <translation>Adatbázis fájl elérési útja</translation>
+        <translation>Adatbázisfájl útvonala</translation>
     </message>
     <message>
         <location line="+429"/>
@@ -2986,7 +2986,7 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="+6"/>
         <source>Path</source>
-        <translation>Elérési út</translation>
+        <translation>Útvonal</translation>
     </message>
     <message>
         <location line="-4359"/>
@@ -3289,7 +3289,7 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
     <message>
         <location line="+16"/>
         <source>Select Source path</source>
-        <translation>Forrás elérési út kiválasztása</translation>
+        <translation>Forrás-útvonal kiválasztása</translation>
     </message>
     <message>
         <location line="-1328"/>
@@ -3400,7 +3400,7 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <location line="+134"/>
         <location line="+294"/>
         <source>Select the path</source>
-        <translation>Elérési út kiválasztása</translation>
+        <translation>Útvonal kiválasztása</translation>
     </message>
     <message>
         <location line="-8248"/>
@@ -3600,7 +3600,7 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <location line="-3461"/>
         <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>Kizárandó elérési út vagy név</translation>
+        <translation>Kizárandó útvonal vagy név</translation>
     </message>
     <message>
         <location line="+1139"/>
@@ -4043,7 +4043,7 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <location line="+1610"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+742"/>
         <source>Source Path</source>
-        <translation>Forrás elérési út</translation>
+        <translation>Forrás-útvonal</translation>
     </message>
     <message>
         <location line="-1526"/>
@@ -4066,7 +4066,7 @@ Mindenképpen menti (a katalógus üres lesz)?</translation>
         <location line="-3065"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>Címke</translation>
+        <translation>Felirat</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -4192,19 +4192,19 @@ A felosztás nem történt meg.</translation>
     <message>
         <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>A tárolási elérési út megváltozott.</translation>
+        <translation>A tároló útvonala megváltozott.</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+1658"/>
         <source>Old path:</source>
-        <translation>Régi elérési út:</translation>
+        <translation>Régi útvonal:</translation>
     </message>
     <message>
         <location line="-1657"/>
         <location line="+1658"/>
         <source>New path:</source>
-        <translation>Új elérési út:</translation>
+        <translation>Új útvonal:</translation>
     </message>
     <message>
         <location line="-1656"/>
@@ -4216,7 +4216,7 @@ A felosztás nem történt meg.</translation>
         <location line="-1656"/>
         <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>Elérési út gyökerének cseréje</translation>
+        <translation>Útvonal gyökerének cseréje</translation>
     </message>
     <message>
         <source>Full re-scan</source>
@@ -4305,7 +4305,7 @@ A felosztás nem történt meg.</translation>
     <message>
         <location line="+1"/>
         <source>File Path</source>
-        <translation>Fájl elérési út</translation>
+        <translation>Fájl útvonala</translation>
     </message>
     <message>
         <location line="+275"/>
@@ -4350,7 +4350,7 @@ A felosztás nem történt meg.</translation>
     <message>
         <location line="+34"/>
         <source>The catalog source path changed.</source>
-        <translation>A katalógus forráselérési útja megváltozott.</translation>
+        <translation>A katalógus forrás-útvonala megváltozott.</translation>
     </message>
     <message>
         <location line="-1650"/>
@@ -4394,7 +4394,7 @@ A felosztás nem történt meg.</translation>
         <location line="+24"/>
         <location line="+23"/>
         <source>Path: </source>
-        <translation>Elérési út: </translation>
+        <translation>Útvonal: </translation>
     </message>
     <message>
         <location line="-100"/>
@@ -4511,7 +4511,7 @@ A felosztás nem történt meg.</translation>
         <location line="+434"/>
         <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>Meghatározza, hogy a keresési szöveg csak fájlnevekben, mappákban vagy mindkettőben keresse.</translation>
+        <translation>Meghatározza, hogy a keresési szöveg csak fájlnevekben, mappa-útvonalakban vagy mindkettőben keresse.</translation>
     </message>
     <message>
         <location line="-2283"/>
@@ -4533,7 +4533,7 @@ A felosztás nem történt meg.</translation>
     <message>
         <location line="-331"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>Katalógusnév generálása az elérési út alapján.</translation>
+        <translation>Katalógusnév generálása az útvonal alapján.</translation>
     </message>
     <message>
         <location line="-7348"/>
@@ -4938,7 +4938,7 @@ A felosztás nem történt meg.</translation>
     <message>
         <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>Adjon elérési utat ennek az új katalógusnak.&lt;br/&gt;</translation>
+        <translation>Adjon meg egy útvonalat ehhez az új katalógushoz.&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -6175,7 +6175,7 @@ lomtárba helyezése?</translation>
     <message>
         <location line="+35"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>Válasszon katalógust érvényes elérési úttal.</translation>
+        <translation>Válasszon katalógust érvényes útvonallal.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
@@ -6281,7 +6281,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
     <message>
         <location filename="../core/collectionimporter.cpp" line="-817"/>
         <source>Path does not exist: %1</source>
-        <translation>Az elérési út nem létezik: %1</translation>
+        <translation>Az útvonal nem létezik: %1</translation>
     </message>
     <message>
         <location line="+257"/>
@@ -6911,7 +6911,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
     <message>
         <location line="+0"/>
         <source>Path</source>
-        <translation>Elérési út</translation>
+        <translation>Útvonal</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -6979,7 +6979,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
     <message>
         <location line="+4"/>
         <source>Provide a path for this new catalog.</source>
-        <translation>Adjon meg egy elérési utat ehhez az új katalógushoz.</translation>
+        <translation>Adjon meg egy útvonalat ehhez az új katalógushoz.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7008,7 +7008,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <location line="+156"/>
         <location line="+81"/>
         <source>Select the path</source>
-        <translation>Elérési út kiválasztása</translation>
+        <translation>Útvonal kiválasztása</translation>
     </message>
     <message>
         <location line="-229"/>
@@ -7107,7 +7107,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <location line="+4"/>
         <location line="+6"/>
         <source>Path or name to exclude</source>
-        <translation>Kizárandó elérési út vagy név</translation>
+        <translation>Kizárandó útvonal vagy név</translation>
     </message>
     <message>
         <source>Path or text to exclude</source>
@@ -7208,9 +7208,13 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Megjegyzés</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Hely</translation>
+        <translation type="vanished">Hely</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Útvonal</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7221,7 +7225,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <location line="+12"/>
         <location line="+135"/>
         <source>Select the path</source>
-        <translation>Elérési út kiválasztása</translation>
+        <translation>Útvonal kiválasztása</translation>
     </message>
     <message>
         <location line="-120"/>
@@ -7316,7 +7320,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <location line="+6"/>
         <location line="+7"/>
         <source>Path or name to exclude</source>
-        <translation>Kizárandó elérési út vagy név</translation>
+        <translation>Kizárandó útvonal vagy név</translation>
     </message>
     <message>
         <source>Path or text to exclude</source>
@@ -7357,7 +7361,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>Címke</translation>
+        <translation>Felirat</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7564,7 +7568,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
     <message>
         <location line="+206"/>
         <source>Filter from Selection</source>
-        <translation>Szűrés a kijelölésből</translation>
+        <translation>Szűrés a kiválasztásból</translation>
     </message>
     <message>
         <location line="-47"/>
@@ -7789,7 +7793,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <location filename="../qt_quick/PageExploreFiles.qml" line="+93"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
-        <translation>Az eszköz nem aktív. Lehet, hogy le van választva, vagy megváltozott az elérési útja.</translation>
+        <translation>Az eszköz nem aktív. Lehet, hogy le van választva, vagy megváltozott az útvonala.</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -8167,7 +8171,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
     <message>
         <location line="+4"/>
         <source>Select the path</source>
-        <translation>Elérési út kiválasztása</translation>
+        <translation>Útvonal kiválasztása</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -8237,13 +8241,13 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="+1"/>
         <source>File names or Folder paths</source>
-        <translation>Fájlnevek vagy mappa elérési utak</translation>
+        <translation>Fájlnevek vagy mappa-útvonalak</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="+1"/>
         <source>Folder path only</source>
-        <translation>Csak mappa elérési út</translation>
+        <translation>Csak mappa-útvonal</translation>
     </message>
     <message>
         <location line="-13"/>
@@ -8360,13 +8364,13 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
     <message>
         <location line="+22"/>
         <source>Duplicates</source>
-        <translation>Másodpéldányok</translation>
+        <translation>Duplikátumok</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+134"/>
         <source>Duplicates and Differences cannot be used at the same time</source>
-        <translation>A másodpéldányok és a különbségek nem használhatók egyszerre</translation>
+        <translation>A duplikátumok és a különbségek nem használhatók egyszerre</translation>
     </message>
     <message>
         <location line="-117"/>
@@ -8432,7 +8436,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
     <message>
         <location filename="../qt_quick/PageSearchResultsForm.qml" line="+252"/>
         <source>%1 duplicate(s) found</source>
-        <translation>%1 másodpéldány található</translation>
+        <translation>%1 duplikátum található</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -8514,7 +8518,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <location line="-1073"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
-        <translation>Az eszköz nem aktív. Lehet, hogy le van választva, vagy megváltozott az elérési útja.</translation>
+        <translation>Az eszköz nem aktív. Lehet, hogy le van választva, vagy megváltozott az útvonala.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -8560,7 +8564,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
     <message>
         <location line="+369"/>
         <source>(no selection)</source>
-        <translation>(nincs kijelölés)</translation>
+        <translation>(nincs kiválasztás)</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -9054,7 +9058,7 @@ Hibák: %3</translation>
     <message>
         <location line="+0"/>
         <source>Path</source>
-        <translation>Elérési út</translation>
+        <translation>Útvonal</translation>
     </message>
     <message>
         <location line="-526"/>
@@ -9491,7 +9495,7 @@ Hibák: %3</translation>
     <message>
         <location line="-86"/>
         <source>Folder path</source>
-        <translation>Mappa elérési útja</translation>
+        <translation>Mappa útvonala</translation>
     </message>
     <message>
         <location line="+5"/>

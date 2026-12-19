@@ -474,7 +474,7 @@ Izaberite drugi naziv.</translation>
     <message>
         <location line="+330"/>
         <source>Error: could not open collection</source>
-        <translation>Greška: zbirku nije moguće otvoriti</translation>
+        <translation>Greška: kolekciju nije moguće otvoriti</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -792,17 +792,17 @@ Izaberite drugi naziv.</translation>
     <message>
         <location filename="../core/collection.cpp" line="+2785"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
-        <translation>Ovaj folder sadrži fajlove kolekcije u režimu memorije, ali trenutno ste u režimu fajla.&lt;br/&gt;Prebacite se u režim memorije ili izaberite drugi folder.</translation>
+        <translation>Ova fascikla sadrži fajlove kolekcije u režimu memorije, ali trenutno ste u režimu fajla.&lt;br/&gt;Prebacite se u režim memorije ili izaberite drugu fasciklu.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>This folder contains File mode collection files, but you are currently in Memory mode.&lt;br/&gt;Switch to File mode or select a different folder.</source>
-        <translation>Ovaj folder sadrži fajlove kolekcije u režimu fajla, ali trenutno ste u režimu memorije.&lt;br/&gt;Prebacite se u režim fajla ili izaberite drugi folder.</translation>
+        <translation>Ova fascikla sadrži fajlove kolekcije u režimu fajla, ali trenutno ste u režimu memorije.&lt;br/&gt;Prebacite se u režim fajla ili izaberite drugu fasciklu.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>This folder contains user data and is not suitable for a collection.&lt;br/&gt;Collections should be stored in dedicated folders to avoid mixing with personal files.</source>
-        <translation>Ovaj folder sadrži korisničke podatke i nije pogodan za kolekciju.&lt;br/&gt;Kolekcije treba čuvati u posvećenim folderima da bi se izbeglo mešanje sa ličnim fajlovima.</translation>
+        <translation>Ova fascikla sadrži korisničke podatke i nije pogodna za kolekciju.&lt;br/&gt;Kolekcije treba čuvati u posvećenim fasciklama da bi se izbeglo mešanje sa ličnim fajlovima.</translation>
     </message>
 </context>
 <context>
@@ -833,7 +833,7 @@ Izaberite drugi naziv.</translation>
     <message>
         <location line="+147"/>
         <source>Collection</source>
-        <translation>Zbirka</translation>
+        <translation>Kolekcija</translation>
     </message>
 </context>
 <context>
@@ -1154,7 +1154,7 @@ Izaberite drugi naziv.</translation>
     <message>
         <location line="+8"/>
         <source>Recent collections</source>
-        <translation>Nedavne zbirke</translation>
+        <translation>Nedavne kolekcije</translation>
     </message>
     <message>
         <location line="+66"/>
@@ -1165,7 +1165,7 @@ Izaberite drugi naziv.</translation>
         <location line="+17"/>
         <location line="+927"/>
         <source>Selection</source>
-        <translation>Selekcija</translation>
+        <translation>Izbor</translation>
     </message>
     <message>
         <location line="-917"/>
@@ -1738,7 +1738,7 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
         <translation>Izaberi bazu podataka za kreiranje i otvaranje:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Katalogizujte svoje uređaje da biste pretraživali, analizirali i pravili rezervne kopije datoteka.</translation>
     </message>
@@ -3078,7 +3078,7 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
     <message>
         <location line="+2639"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>Putanja mape ili obrazac za isključivanje</translation>
+        <translation>Putanja fascikle ili obrazac za isključivanje</translation>
     </message>
     <message>
         <location line="-2445"/>
@@ -3755,7 +3755,7 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
     <message>
         <location line="-3473"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>Primeni opcije na stablo uređaja za selekciju.</translation>
+        <translation>Primeni opcije na stablo uređaja za izbor.</translation>
     </message>
     <message>
         <location line="+1493"/>
@@ -4943,7 +4943,7 @@ Deljenje nije izvršeno.</translation>
     <message>
         <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>Izaberi skladište za ovaj novi katalog.&lt;br/&gt;(Panel za selekciju levo i padajuća lista)</translation>
+        <translation>Izaberi skladište za ovaj novi katalog.&lt;br/&gt;(Panel za izbor levo i padajuća lista)</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -5257,7 +5257,7 @@ Deljenje nije izvršeno.</translation>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
         <source>Selection</source>
-        <translation>Selekcija</translation>
+        <translation>Izbor</translation>
     </message>
     <message>
         <location line="-249"/>
@@ -6149,7 +6149,7 @@ u smeće?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>Memorija: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Izvorna fascikla ne sadrži nijednu datoteku:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ovo bi moglo da znači da uređaj nije montiran na ovu fasciklu,&lt;br/&gt;ili je fascikla jednostavno prazna.&lt;br/&gt;&lt;br/&gt;Da li ipak želite da pokušate da preuzmete vrednosti?</translation>
+        <translation>Skladište: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Izvorna fascikla ne sadrži nijednu datoteku:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ovo bi moglo da znači da uređaj nije montiran na ovu fasciklu,&lt;br/&gt;ili je fascikla jednostavno prazna.&lt;br/&gt;&lt;br/&gt;Da li ipak želite da pokušate da preuzmete vrednosti?</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="-29"/>
@@ -7209,9 +7209,13 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Komentar</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Lokacija</translation>
+        <translation type="vanished">Lokacija</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Putanja</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -8890,7 +8894,7 @@ Greške: %3</translation>
     <message>
         <location line="+90"/>
         <source>Collection &amp; Database</source>
-        <translation>Zbirka i baza podataka</translation>
+        <translation>Kolekcija i baza podataka</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -8919,7 +8923,7 @@ Greške: %3</translation>
         <location line="+245"/>
         <location line="+51"/>
         <source>Collection</source>
-        <translation>Zbirka</translation>
+        <translation>Kolekcija</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -9018,7 +9022,7 @@ Greške: %3</translation>
     <message>
         <location line="+12"/>
         <source>Collection Import &amp; Synchronization</source>
-        <translation>Uvoz i sinhronizacija zbirke</translation>
+        <translation>Uvoz i sinhronizacija kolekcije</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -9580,7 +9584,7 @@ Greške: %3</translation>
     <message>
         <location line="+38"/>
         <source>Collection</source>
-        <translation>Zbirka</translation>
+        <translation>Kolekcija</translation>
     </message>
 </context>
 <context>

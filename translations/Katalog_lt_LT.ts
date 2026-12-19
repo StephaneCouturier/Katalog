@@ -474,7 +474,7 @@ Pasirinkite kitą pavadinimą.</translation>
     <message>
         <location line="+330"/>
         <source>Error: could not open collection</source>
-        <translation>Klaida: nepavyko atverti rinkinio</translation>
+        <translation>Klaida: nepavyko atverti kolekcijos</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -833,7 +833,7 @@ Pasirinkite kitą pavadinimą.</translation>
     <message>
         <location line="+147"/>
         <source>Collection</source>
-        <translation>Rinkinys</translation>
+        <translation>Kolekcija</translation>
     </message>
 </context>
 <context>
@@ -1118,7 +1118,7 @@ Pasirinkite kitą pavadinimą.</translation>
     <message>
         <location line="-516"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Sveiki atvykę į Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Atrodo, kad tai pirmasis paleidimas.&lt;br/&gt;&lt;br/&gt;Buvo pritaikyti šie nustatymai:&lt;br/&gt; - Kalba: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Galite juos pakeisti puslapyje %3.</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;Sveiki atvykę į Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Atrodo, kad tai pirmasis paleidimas.&lt;br/&gt;&lt;br/&gt;Buvo pritaikytos šios nuostatos:&lt;br/&gt; - Kalba: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Galite juos pakeisti puslapyje %3.</translation>
     </message>
     <message>
         <source>System</source>
@@ -1128,7 +1128,7 @@ Pasirinkite kitą pavadinimą.</translation>
         <location line="-284"/>
         <location line="+290"/>
         <source>Settings</source>
-        <translation>Nustatymai</translation>
+        <translation>Nuostatos</translation>
     </message>
     <message>
         <location line="-439"/>
@@ -1225,12 +1225,12 @@ Pasirinkite kitą pavadinimą.</translation>
     <message>
         <location line="+24"/>
         <source>Selection shown</source>
-        <translation>Atranka rodoma</translation>
+        <translation>Pasirinkimas rodomas</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Selection hidden</source>
-        <translation>Atranka paslėpta</translation>
+        <translation>Pasirinkimas paslėptas</translation>
     </message>
     <message>
         <source>Card text size</source>
@@ -1738,7 +1738,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Pasirinkite duomenų bazę sukūrimui ir atidarymui:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Kataloguokite savo įrenginius, kad galėtumėte ieškoti, analizuoti ir kurti atsargines failų kopijas.</translation>
     </message>
@@ -1944,7 +1944,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>Šis katalogas buvo sukurtas su Katalog versija %1, kuri nebėra palaikoma.&lt;br/&gt;&lt;br/&gt;Norėdami konvertuoti, pirmiausia atidarykite jį su Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Pasirinkite kitą katalogo aplanką.</translation>
+        <translation>Ši kolekcija buvo sukurta su Katalog versija %1, kuri nebėra palaikoma.&lt;br/&gt;&lt;br/&gt;Norėdami konvertuoti, pirmiausia atidarykite jį su Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Pasirinkite kitą katalogo aplanką.</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2697,7 +2697,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
     <message>
         <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>Perkrauti visus rinkinio duomenis</translation>
+        <translation>Perkrauti visus kolekcijos duomenis</translation>
     </message>
     <message>
         <location line="+1277"/>
@@ -3340,7 +3340,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
     <message>
         <location line="-694"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>Įrašyti visų įrenginių reikšmes statistikai apie pilną rinkinį.</translation>
+        <translation>Įrašyti visų įrenginių reikšmes statistikai apie visą kolekciją.</translation>
     </message>
     <message>
         <location line="+839"/>
@@ -3467,7 +3467,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
     <message>
         <location line="+3"/>
         <source>View collection statistics</source>
-        <translation>Peržiūrėti rinkinio statistiką</translation>
+        <translation>Peržiūrėti kolekcijos statistiką</translation>
     </message>
     <message>
         <location line="+150"/>
@@ -3703,7 +3703,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <location line="+486"/>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="-362"/>
         <source>Settings</source>
-        <translation>Nustatymai</translation>
+        <translation>Nuostatos</translation>
     </message>
     <message>
         <location line="+521"/>
@@ -3785,7 +3785,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
     <message>
         <location line="+49"/>
         <source>Connection settings</source>
-        <translation>Ryšio nustatymai</translation>
+        <translation>Ryšio nuostatos</translation>
     </message>
     <message>
         <location line="-101"/>
@@ -3846,7 +3846,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
     <message>
         <location line="-830"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>Rinkinio duomenys išsaugomi SQLite .db faile.</translation>
+        <translation>Kolekcijos duomenys išsaugomi SQLite .db faile.</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -3862,7 +3862,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
     <message>
         <location line="+219"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>Eksportuoti konvertuoti ir atidaryti rinkinį &quot;Failo&quot; režimu.</translation>
+        <translation>Eksportuoti konvertuoti ir atidaryti kolekciją &quot;Failo&quot; režimu.</translation>
     </message>
     <message>
         <location line="-168"/>
@@ -3884,7 +3884,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
     <message>
         <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>Rinkinio duomenys išsaugomi duomenų bazėje, talpinama vietiniame ar nuotoliname serveryje.</translation>
+        <translation>Kolekcijos duomenys išsaugomi duomenų bazėje, talpinama vietiniame ar nuotoliname serveryje.</translation>
     </message>
     <message>
         <location line="+163"/>
@@ -3920,25 +3920,25 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
     <message>
         <location line="-831"/>
         <source>Collection folder</source>
-        <translation>Rinkinio aplankas</translation>
+        <translation>Kolekcijos aplankas</translation>
     </message>
     <message>
         <location line="-144"/>
         <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>Pasirinkti kitą rinkinio aplanką</translation>
+        <translation>Pasirinkti kitą kolekcijos aplanką</translation>
     </message>
     <message>
         <location line="-349"/>
         <source>Other Settings</source>
-        <translation>Kiti nustatymai</translation>
+        <translation>Kitos nuostatos</translation>
     </message>
     <message>
         <location line="+32"/>
         <location line="+152"/>
         <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>Atidaryti rinkinio aplanką</translation>
+        <translation>Atidaryti kolekcijos aplanką</translation>
     </message>
     <message>
         <location line="-336"/>
@@ -4027,7 +4027,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>Pasirinkti aplanką šiam rinkiniui</translation>
+        <translation>Pasirinkti aplanką šiai kolekcijai</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
@@ -4169,7 +4169,7 @@ Padalijimas nebuvo atliktas.</translation>
     <message>
         <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;Šio rinkinio momentinė nuotrauka buvo įrašyta:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Katalogai&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Failų skaičius: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Bendras failų dydis: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Saugykla&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Saugyklos laisva vieta: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Saugyklos visa vieta: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation>&lt;br/&gt;Šio kolekcijos momentinė nuotrauka buvo įrašyta:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Katalogai&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Failų skaičius: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Bendras failų dydis: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Saugykla&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Saugyklos laisva vieta: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Saugyklos visa vieta: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
         <location line="+328"/>
@@ -4644,7 +4644,7 @@ Padalijimas nebuvo atliktas.</translation>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-977"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+15"/>
         <source>Results exported to the collection folder:</source>
-        <translation>Rezultatai eksportuoti į rinkinio aplanką:</translation>
+        <translation>Rezultatai eksportuoti į kolekcijos aplanką:</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
@@ -4972,7 +4972,7 @@ Padalijimas nebuvo atliktas.</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Sveiki atvykę į Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Atrodo, kad tai pirmasis paleidimas.&lt;br/&gt;&lt;br/&gt;Buvo pritaikyti šie nustatymai:&lt;br/&gt; - Kalba: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Galite juos pakeisti skirtuke %3.</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;Sveiki atvykę į Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Atrodo, kad tai pirmasis paleidimas.&lt;br/&gt;&lt;br/&gt;Buvo pritaikytos šios nuostatos:&lt;br/&gt; - Kalba: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Galite juos pakeisti skirtuke %3.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-1112"/>
@@ -5328,7 +5328,7 @@ to the trash?</source>
     <message>
         <location line="+522"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>Rinkinio duomenys išsaugomi .idx arba .csv failuose vietiniame kompiuteryje.</translation>
+        <translation>Kolekcijos duomenys išsaugomi .idx arba .csv failuose vietiniame kompiuteryje.</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -5349,7 +5349,7 @@ to the trash?</source>
     <message>
         <location line="-1221"/>
         <source>Open Settings file</source>
-        <translation>Atidaryti nustatymų failą</translation>
+        <translation>Atidaryti nuostatų failą</translation>
     </message>
     <message>
         <location line="-2781"/>
@@ -7208,9 +7208,13 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Komentaras</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Vieta</translation>
+        <translation type="vanished">Vieta</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Kelias</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -8879,7 +8883,7 @@ Klaidų: %3</translation>
     <message>
         <location filename="../qt_quick/PageSettings.qml" line="+10"/>
         <source>Settings</source>
-        <translation>Nustatymai</translation>
+        <translation>Nuostatos</translation>
     </message>
     <message>
         <location line="+299"/>

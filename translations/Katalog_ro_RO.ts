@@ -201,12 +201,12 @@
     <message>
         <location line="+3"/>
         <source>Tag</source>
-        <translation>Etichetă</translation>
+        <translation>Marcaj</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tag: %1</source>
-        <translation>Etichetă: %1</translation>
+        <translation>Marcaj: %1</translation>
     </message>
     <message>
         <location line="+262"/>
@@ -550,7 +550,7 @@ Alegeți alt nume.</translation>
     <message>
         <location line="+45"/>
         <source>The export folder must be empty.</source>
-        <translation>Folderul de export trebuie să fie gol.</translation>
+        <translation>Dosarul de export trebuie să fie gol.</translation>
     </message>
     <message>
         <location line="+47"/>
@@ -711,12 +711,12 @@ Alegeți alt nume.</translation>
     <message>
         <location line="+13"/>
         <source>Failed to generate Backup profile</source>
-        <translation>Nu s-a putut genera profilul de backup</translation>
+        <translation>Nu s-a putut genera profilul copiei de rezervă</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Backup profile created.</source>
-        <translation>Profil de backup creat.</translation>
+        <translation>Profilul copiei de rezervă a fost creat.</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -792,17 +792,17 @@ Alegeți alt nume.</translation>
     <message>
         <location filename="../core/collection.cpp" line="+2785"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
-        <translation>Acest folder conține fișiere de colecție în modul Memorie, dar sunteți în prezent în modul Fișier.&lt;br/&gt;Comutați la modul Memorie sau selectați un alt folder.</translation>
+        <translation>Acest dosar conține fișiere de colecție în modul Memorie, dar sunteți în prezent în modul Fișier.&lt;br/&gt;Comutați la modul Memorie sau selectați un alt folder.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>This folder contains File mode collection files, but you are currently in Memory mode.&lt;br/&gt;Switch to File mode or select a different folder.</source>
-        <translation>Acest folder conține fișiere de colecție în modul Fișier, dar sunteți în prezent în modul Memorie.&lt;br/&gt;Comutați la modul Fișier sau selectați un alt folder.</translation>
+        <translation>Acest dosar conține fișiere de colecție în modul Fișier, dar sunteți în prezent în modul Memorie.&lt;br/&gt;Comutați la modul Fișier sau selectați un alt folder.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>This folder contains user data and is not suitable for a collection.&lt;br/&gt;Collections should be stored in dedicated folders to avoid mixing with personal files.</source>
-        <translation>Acest folder conține date de utilizator și nu este potrivit pentru o colecție.&lt;br/&gt;Colecțiile ar trebui stocate în foldere dedicate pentru a evita amestecarea cu fișiere personale.</translation>
+        <translation>Acest dosar conține date de utilizator și nu este potrivit pentru o colecție.&lt;br/&gt;Colecțiile ar trebui stocate în foldere dedicate pentru a evita amestecarea cu fișiere personale.</translation>
     </message>
 </context>
 <context>
@@ -1118,7 +1118,7 @@ Alegeți alt nume.</translation>
     <message>
         <location line="-516"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Bun venit la Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Se pare că aceasta este prima rulare.&lt;br/&gt;&lt;br/&gt;Următoarele setări au fost aplicate:&lt;br/&gt; - Limba: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Puteți modifica acestea în pagina %3.</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;Bun venit la Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Se pare că aceasta este prima rulare.&lt;br/&gt;&lt;br/&gt;Următoarele configurări au fost aplicate:&lt;br/&gt; - Limba: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Puteți modifica acestea în pagina %3.</translation>
     </message>
     <message>
         <source>System</source>
@@ -1128,7 +1128,7 @@ Alegeți alt nume.</translation>
         <location line="-284"/>
         <location line="+290"/>
         <source>Settings</source>
-        <translation>Setări</translation>
+        <translation>Configurări</translation>
     </message>
     <message>
         <location line="-439"/>
@@ -1195,7 +1195,7 @@ Alegeți alt nume.</translation>
         <location line="-1619"/>
         <location line="+1641"/>
         <source>Tags</source>
-        <translation>Etichete</translation>
+        <translation>Marcaje</translation>
     </message>
     <message>
         <location line="-1628"/>
@@ -1738,7 +1738,7 @@ Doriți să îl salvați oricum (catalogul ar fi gol)?</translation>
         <translation>Selectați baza de date de creat și deschis:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Catalogează-ți dispozitivele pentru a căuta, analiza și face copii de rezervă ale fișierelor tale.</translation>
     </message>
@@ -1944,7 +1944,7 @@ Doriți să îl salvați oricum (catalogul ar fi gol)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>Această colecție a fost creată cu Katalog versiunea %1, care nu mai este acceptată.&lt;br/&gt;&lt;br/&gt;Pentru a o converti, deschideți-o mai întâi cu Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Selectați un alt folder de colecție.</translation>
+        <translation>Această colecție a fost creată cu Katalog versiunea %1, care nu mai este acceptată.&lt;br/&gt;&lt;br/&gt;Pentru a o converti, deschideți-o mai întâi cu Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Selectați un alt dosar de colecție.</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2050,12 +2050,12 @@ Doriți să îl salvați oricum (catalogul ar fi gol)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+295"/>
         <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>Nu au fost găsite linkuri de backup.</translation>
+        <translation>Nu au fost găsite legături de copie de rezervă.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>Profil de backup creat.</translation>
+        <translation>Profilul copiei de rezervă a fost creat.</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2471,7 +2471,7 @@ Doriți să îl salvați oricum (catalogul ar fi gol)?</translation>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
         <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
-        <translation>Folderul sursă nu conține niciun fișier.&lt;br/&gt;Aceasta ar putea însemna că sursa este goală sau dispozitivul nu este montat în acest folder.&lt;br/&gt;Vrei să-l salvezi oricum (catalogul ar fi gol)?</translation>
+        <translation>Dosarul sursă nu conține niciun fișier.&lt;br/&gt;Aceasta ar putea însemna că sursa este goală sau dispozitivul nu este montat în acest folder.&lt;br/&gt;Vrei să-l salvezi oricum (catalogul ar fi gol)?</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+81"/>
@@ -3536,32 +3536,32 @@ Doriți să îl salvați oricum (catalogul ar fi gol)?</translation>
     <message>
         <location line="+97"/>
         <source>Tags</source>
-        <translation>Etichete</translation>
+        <translation>Marcaje</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Etichetați dosarele pentru căutare și statistici</translation>
+        <translation>Marcați dosarele pentru căutare și statistici</translation>
     </message>
     <message>
         <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Adăugați eticheta la acest dosar</translation>
+        <translation>Adăugați marcajul la acest dosar</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Etichetați dosarul</translation>
+        <translation>Marcați dosarul</translation>
     </message>
     <message>
         <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Dosarele și etichetele curente</translation>
+        <translation>Dosarele și marcajele curente</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Selectați o etichetă</translation>
+        <translation>Selectați un marcaj</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -3573,13 +3573,13 @@ Doriți să îl salvați oricum (catalogul ar fi gol)?</translation>
     <message>
         <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Etichetele existente</translation>
+        <translation>Marcajele existente</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Reîncărcați fișierul care stochează etichetele</translation>
+        <translation>Reîncărcați fișierul care stochează marcajele</translation>
     </message>
     <message>
         <location line="+1017"/>
@@ -3703,7 +3703,7 @@ Doriți să îl salvați oricum (catalogul ar fi gol)?</translation>
         <location line="+486"/>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="-362"/>
         <source>Settings</source>
-        <translation>Setări</translation>
+        <translation>Configurări</translation>
     </message>
     <message>
         <location line="+521"/>
@@ -3785,7 +3785,7 @@ Doriți să îl salvați oricum (catalogul ar fi gol)?</translation>
     <message>
         <location line="+49"/>
         <source>Connection settings</source>
-        <translation>Setările de conexiune</translation>
+        <translation>Configurările conexiunii</translation>
     </message>
     <message>
         <location line="-101"/>
@@ -3931,7 +3931,7 @@ Doriți să îl salvați oricum (catalogul ar fi gol)?</translation>
     <message>
         <location line="-349"/>
         <source>Other Settings</source>
-        <translation>Alte setări</translation>
+        <translation>Alte configurări</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -4169,7 +4169,7 @@ Split was not performed.</source>
     <message>
         <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;O captură de ecran a acestei colecții a fost înregistrată:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Cataloage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Numărul de fișiere: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (adăugat: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Dimensiunea totală a fișierului: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (adăugat: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Stocare&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Spațiul liber de stocare: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (adăugat: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Spațiul total de stocare: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (adăugat: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation>&lt;br/&gt;Un instantaneu al acestei colecții a fost înregistrat:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Cataloage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Numărul de fișiere: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (adăugat: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Dimensiunea totală a fișierului: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (adăugat: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Stocare&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Spațiul liber de stocare: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (adăugat: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Spațiul total de stocare: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (adăugat: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
         <location line="+328"/>
@@ -4865,7 +4865,7 @@ Split was not performed.</source>
     <message>
         <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Eticheta selectată</translation>
+        <translation>Marcaj selectat</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4973,7 +4973,7 @@ Split was not performed.</source>
     <message>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Bun venit la Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Se pare că aceasta este prima rulare.&lt;br/&gt;&lt;br/&gt;Următoarele setări au fost aplicate:&lt;br/&gt; - Limba: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Puteți modifica acestea în fila %3.</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;Bun venit la Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Se pare că aceasta este prima rulare.&lt;br/&gt;&lt;br/&gt;Următoarele configurări au fost aplicate:&lt;br/&gt; - Limba: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Puteți modifica acestea în fila %3.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-1112"/>
@@ -5074,7 +5074,7 @@ Split was not performed.</source>
         <location line="+4008"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>Etichetă</translation>
+        <translation>Marcaj</translation>
     </message>
     <message>
         <location line="+147"/>
@@ -5170,7 +5170,7 @@ Split was not performed.</source>
     <message>
         <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Alegeți să folosiți etichetele pentru a filtra rezultatele</translation>
+        <translation>Alegeți să folosiți marcajele pentru a filtra rezultatele</translation>
     </message>
     <message>
         <location line="-3297"/>
@@ -5261,7 +5261,7 @@ la coșul de gunoi?</translation>
     <message>
         <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Etichetați acest dosar</translation>
+        <translation>Marcați acest dosar</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
@@ -5350,7 +5350,7 @@ la coșul de gunoi?</translation>
     <message>
         <location line="-1221"/>
         <source>Open Settings file</source>
-        <translation>Deschide fișierul de setări</translation>
+        <translation>Deschide fișierul de configurări</translation>
     </message>
     <message>
         <location line="-2781"/>
@@ -5557,7 +5557,7 @@ la coșul de gunoi?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Eliminați această etichetă</translation>
+        <translation>Eliminați acest marcaj</translation>
     </message>
     <message>
         <source>Catalog with results</source>
@@ -6542,12 +6542,12 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     <message>
         <location line="+14"/>
         <source>No backup links</source>
-        <translation>Fără legături de backup</translation>
+        <translation>Fără legături de copie de rezervă</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create a link to define a source and target for backup or archive operations.</source>
-        <translation>Creați o legătură pentru a defini o sursă și o țintă pentru operațiunile de backup sau arhivare.</translation>
+        <translation>Creați o legătură pentru a defini o sursă și o țintă pentru operațiunile de copiere de rezervă sau arhivare.</translation>
     </message>
     <message>
         <location line="+144"/>
@@ -6585,7 +6585,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     <message>
         <location line="+1"/>
         <source>Last backup</source>
-        <translation>Ultimul backup</translation>
+        <translation>Ultima copie de rezervă</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -6826,7 +6826,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     <message>
         <location filename="../qt_quick/PageBackupPreviewForm.qml" line="+10"/>
         <source>Backup Preview</source>
-        <translation>Previzualizare backup</translation>
+        <translation>Previzualizare copie de rezervă</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -7209,9 +7209,13 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Comentariu</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Locație</translation>
+        <translation type="vanished">Locație</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Cale</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -8027,7 +8031,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     <message>
         <location filename="../qt_quick/PageExploreFolders.qml" line="+25"/>
         <source>Tag this folder</source>
-        <translation>Etichetați acest dosar</translation>
+        <translation>Marcați acest dosar</translation>
     </message>
     <message>
         <location line="+326"/>
@@ -8163,7 +8167,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     <message>
         <location line="+14"/>
         <source>Path to connected drive or folder</source>
-        <translation>Calea către unitatea sau folderul conectat</translation>
+        <translation>Calea către unitatea sau dosarul conectat</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -8356,7 +8360,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     <message>
         <location line="+12"/>
         <source>Tag</source>
-        <translation>Etichetă</translation>
+        <translation>Marcaj</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -8443,7 +8447,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     <message>
         <location line="+2"/>
         <source>%1 folder(s) found</source>
-        <translation>%1 folder(e) găsit(e)</translation>
+        <translation>%1 dosar(e) găsit(e)</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8596,7 +8600,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     <message>
         <location line="+4"/>
         <source>Folder path copied to clipboard</source>
-        <translation>Calea folderului a fost copiată în clipboard</translation>
+        <translation>Calea dosarului a fost copiată în clipboard</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -8880,7 +8884,7 @@ Erori: %3</translation>
     <message>
         <location filename="../qt_quick/PageSettings.qml" line="+10"/>
         <source>Settings</source>
-        <translation>Setări</translation>
+        <translation>Configurări</translation>
     </message>
     <message>
         <location line="+299"/>
@@ -9481,7 +9485,7 @@ Erori: %3</translation>
     <message>
         <location filename="../qt_quick/PageTagsForm.qml" line="+64"/>
         <source>Add a tag</source>
-        <translation>Adaugă o etichetă</translation>
+        <translation>Adăugați un marcaj</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -9503,22 +9507,22 @@ Erori: %3</translation>
         <location line="+8"/>
         <location line="+78"/>
         <source>Tag</source>
-        <translation>Etichetă</translation>
+        <translation>Marcaj</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Tag the folder</source>
-        <translation>Etichetați dosarul</translation>
+        <translation>Marcați dosarul</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a folder to tag.</source>
-        <translation>Selectați sau introduceți un dosar de etichetat.</translation>
+        <translation>Selectați sau introduceți un dosar de marcat.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a tag name.</source>
-        <translation>Selectați sau introduceți un nume de etichetă.</translation>
+        <translation>Selectați sau introduceți un nume de marcaj.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -9532,7 +9536,7 @@ Erori: %3</translation>
     <message>
         <location line="+26"/>
         <source>Current folders and tags</source>
-        <translation>Dosarele și etichetele curente</translation>
+        <translation>Dosarele și marcajele curente</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -9542,12 +9546,12 @@ Erori: %3</translation>
     <message>
         <location line="+41"/>
         <source>Remove this tag</source>
-        <translation>Eliminați această etichetă</translation>
+        <translation>Eliminați acest marcaj</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No tags</source>
-        <translation>Nicio etichetă</translation>
+        <translation>Niciun marcaj</translation>
     </message>
 </context>
 <context>
@@ -9616,7 +9620,7 @@ Erori: %3</translation>
     <message>
         <location line="+1"/>
         <source>Tag</source>
-        <translation>Etichetă</translation>
+        <translation>Marcaj</translation>
     </message>
 </context>
 </TS>

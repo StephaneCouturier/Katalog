@@ -5,8 +5,8 @@ Catalog,Katalog,katal,,
 Collection,Samling,samli,,
 Storage,Lagring,lagri,,
 Tag,Etikett,etike,,Decided 2026-12-19: KDE word (#834); was Tagg.
-Label,Beskrivning,beskrivn,,Decided 2026-12-19: KDE word (#834); was Etikett.
-Selection,Urval,urva,,To review: 'marke…' is also used (38% of texts).
+Label,Beskrivning,beskrivn,,"Decided 2026-12-19 (#834): KDE alternative 'Beskrivning', distinct from Tag 'Etikett'."
+Selection,Urval,urva,,"Decided 2026-12-19 (#834): KDE's 'Markering' means highlighted items, not Katalog's Selection (the devices chosen for a search); not adopted. To review: 'marke…' is also used (38% of texts)."
 Search,Sök,sök,,
 Explore,Utforska,utfors,,
 Statistics,Statistik,statis,,

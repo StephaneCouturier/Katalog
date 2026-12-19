@@ -9,7 +9,7 @@
         <location line="+14"/>
         <location line="+4935"/>
         <source>Search</source>
-        <translation>Pesquisar</translation>
+        <translation>Procurar</translation>
     </message>
     <message>
         <location line="-5055"/>
@@ -80,7 +80,7 @@
     <message>
         <location line="-4529"/>
         <source>Empty database path provided</source>
-        <translation>Caminho da base de dados vazio fornecido</translation>
+        <translation>Localização da base de dados vazia fornecida</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -130,7 +130,7 @@
     <message>
         <location line="+4"/>
         <source>Search Results</source>
-        <translation>Resultados da pesquisa</translation>
+        <translation>Resultados da procura</translation>
     </message>
     <message>
         <location line="+283"/>
@@ -201,12 +201,12 @@
     <message>
         <location line="+3"/>
         <source>Tag</source>
-        <translation>Etiqueta</translation>
+        <translation>Marca</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tag: %1</source>
-        <translation>Etiqueta: %1</translation>
+        <translation>Marca: %1</translation>
     </message>
     <message>
         <location line="+262"/>
@@ -241,7 +241,7 @@
     <message>
         <location line="+2"/>
         <source>Provide a path for this new catalog.</source>
-        <translation>Indique um caminho para este novo catálogo.</translation>
+        <translation>Indique uma localização para este novo catálogo.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -921,7 +921,7 @@ Escolha um nome diferente.</translation>
         <location line="+35"/>
         <location line="+16"/>
         <source>Path</source>
-        <translation>Caminho</translation>
+        <translation>Localização</translation>
     </message>
     <message>
         <location line="-50"/>
@@ -931,7 +931,7 @@ Escolha um nome diferente.</translation>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>Etiqueta</translation>
+        <translation>Legenda</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1041,7 +1041,7 @@ Escolha um nome diferente.</translation>
     <message>
         <location line="+1"/>
         <source>File Path</source>
-        <translation>Caminho do ficheiro</translation>
+        <translation>Localização do ficheiro</translation>
     </message>
 </context>
 <context>
@@ -1077,7 +1077,7 @@ Escolha um nome diferente.</translation>
     <message>
         <location line="+0"/>
         <source>Full path</source>
-        <translation>Caminho completo</translation>
+        <translation>Localização completa</translation>
     </message>
 </context>
 <context>
@@ -1118,7 +1118,7 @@ Escolha um nome diferente.</translation>
     <message>
         <location line="-516"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Bem-vindo ao Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Parece que esta é a primeira execução.&lt;br/&gt;&lt;br/&gt;As seguintes definições foram aplicadas:&lt;br/&gt; - Idioma: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Pode alterar estas definições na página %3.</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;Bem-vindo ao Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Parece que esta é a primeira execução.&lt;br/&gt;&lt;br/&gt;As seguintes configurações foram aplicadas:&lt;br/&gt; - Idioma: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Pode alterar estas configurações na página %3.</translation>
     </message>
     <message>
         <source>System</source>
@@ -1128,7 +1128,7 @@ Escolha um nome diferente.</translation>
         <location line="-284"/>
         <location line="+290"/>
         <source>Settings</source>
-        <translation>Definições</translation>
+        <translation>Configuração</translation>
     </message>
     <message>
         <location line="-439"/>
@@ -1195,7 +1195,7 @@ Escolha um nome diferente.</translation>
         <location line="-1619"/>
         <location line="+1641"/>
         <source>Tags</source>
-        <translation>Etiquetas</translation>
+        <translation>Marcas</translation>
     </message>
     <message>
         <location line="-1628"/>
@@ -1305,22 +1305,22 @@ Escolha um nome diferente.</translation>
     <message>
         <location line="-333"/>
         <source>The catalog source path changed.</source>
-        <translation>O caminho de origem do catálogo foi alterado.</translation>
+        <translation>A localização de origem do catálogo foi alterada.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The storage path changed.</source>
-        <translation>O caminho de armazenamento foi alterado.</translation>
+        <translation>A localização de armazenamento foi alterada.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Old path:</source>
-        <translation>Caminho antigo:</translation>
+        <translation>Localização antiga:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New path:</source>
-        <translation>Novo caminho:</translation>
+        <translation>Nova localização:</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1330,7 +1330,7 @@ Escolha um nome diferente.</translation>
     <message>
         <location line="+5"/>
         <source>Replace path root</source>
-        <translation>Substituir raiz do caminho</translation>
+        <translation>Substituir raiz da localização</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1421,7 +1421,7 @@ Escolha um nome diferente.</translation>
         <location line="+14"/>
         <location line="+14"/>
         <source>Path: </source>
-        <translation>Caminho: </translation>
+        <translation>Localização: </translation>
     </message>
     <message>
         <location line="-26"/>
@@ -1525,7 +1525,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <location line="+1101"/>
         <location line="+51"/>
         <source>Search</source>
-        <translation>Pesquisar</translation>
+        <translation>Procurar</translation>
     </message>
     <message>
         <location line="-929"/>
@@ -1738,7 +1738,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <translation>Seleccionar a base de dados a criar e abrir:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Catalogue os seus dispositivos para procurar, analisar e efetuar cópias de segurança dos seus ficheiros.</translation>
     </message>
@@ -2500,7 +2500,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
     <message>
         <location line="+35"/>
         <source>Paths Updated</source>
-        <translation>Caminhos atualizados</translation>
+        <translation>Localizações atualizadas</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -2546,12 +2546,12 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <location line="+53"/>
         <location line="+45"/>
         <source>Search</source>
-        <translation>Pesquisar</translation>
+        <translation>Procurar</translation>
     </message>
     <message>
         <location line="-357"/>
         <source>Search for files or folders</source>
-        <translation>Pesquisar ficheiros ou pastas</translation>
+        <translation>Procurar ficheiros ou pastas</translation>
     </message>
     <message>
         <location line="+3110"/>
@@ -2575,7 +2575,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <location line="+82"/>
         <location line="+31"/>
         <source>Launch the search of files.</source>
-        <translation>Iniciar a pesquisa de ficheiros.</translation>
+        <translation>Iniciar a procura de ficheiros.</translation>
     </message>
     <message>
         <location line="+154"/>
@@ -2612,7 +2612,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <location line="+34"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>Nomes de ficheiros ou caminhos de pastas</translation>
+        <translation>Nomes de ficheiros ou localizações de pastas</translation>
     </message>
     <message>
         <location line="-5"/>
@@ -2626,7 +2626,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <location line="+10"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>Apenas caminho da pasta</translation>
+        <translation>Apenas localização da pasta</translation>
     </message>
     <message>
         <location line="+3328"/>
@@ -2658,7 +2658,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
     <message>
         <location line="-583"/>
         <source>Database File Path</source>
-        <translation>Caminho do ficheiro da base de dados</translation>
+        <translation>Localização do ficheiro da base de dados</translation>
     </message>
     <message>
         <location line="+429"/>
@@ -2986,7 +2986,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="+6"/>
         <source>Path</source>
-        <translation>Caminho</translation>
+        <translation>Localização</translation>
     </message>
     <message>
         <location line="-4359"/>
@@ -3012,12 +3012,12 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <location line="+1963"/>
         <location line="+937"/>
         <source>Use the criteria in the Search</source>
-        <translation>Usar os critérios da pesquisa</translation>
+        <translation>Usar os critérios da procura</translation>
     </message>
     <message>
         <location line="-3672"/>
         <source>Clear the search text</source>
-        <translation>Limpar o texto de pesquisa</translation>
+        <translation>Limpar o texto de procura</translation>
     </message>
     <message>
         <location line="+141"/>
@@ -3078,7 +3078,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
     <message>
         <location line="+2639"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>Caminho de pasta ou padrão a excluir</translation>
+        <translation>Localização de pasta ou padrão a excluir</translation>
     </message>
     <message>
         <location line="-2445"/>
@@ -3289,7 +3289,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
     <message>
         <location line="+16"/>
         <source>Select Source path</source>
-        <translation>Seleccionar caminho de origem</translation>
+        <translation>Seleccionar localização de origem</translation>
     </message>
     <message>
         <location line="-1328"/>
@@ -3400,7 +3400,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <location line="+134"/>
         <location line="+294"/>
         <source>Select the path</source>
-        <translation>Seleccionar o caminho</translation>
+        <translation>Seleccionar a localização</translation>
     </message>
     <message>
         <location line="-8248"/>
@@ -3536,32 +3536,32 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
     <message>
         <location line="+97"/>
         <source>Tags</source>
-        <translation>Etiquetas</translation>
+        <translation>Marcas</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Etiquetar pastas para pesquisa e estatísticas</translation>
+        <translation>Marcar pastas para procura e estatísticas</translation>
     </message>
     <message>
         <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Adicionar a etiqueta a esta pasta</translation>
+        <translation>Adicionar a marca a esta pasta</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Etiquetar a pasta</translation>
+        <translation>Marcar a pasta</translation>
     </message>
     <message>
         <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Pastas e etiquetas actuais</translation>
+        <translation>Pastas e marcas actuais</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Seleccionar uma etiqueta</translation>
+        <translation>Seleccionar uma marca</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -3573,13 +3573,13 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
     <message>
         <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Etiquetas existentes</translation>
+        <translation>Marcas existentes</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Recarregar o ficheiro que armazena as etiquetas</translation>
+        <translation>Recarregar o ficheiro que armazena as marcas</translation>
     </message>
     <message>
         <location line="+1017"/>
@@ -3600,7 +3600,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <location line="-3461"/>
         <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>Caminho ou nome a excluir</translation>
+        <translation>Localização ou nome a excluir</translation>
     </message>
     <message>
         <location line="+1139"/>
@@ -3703,7 +3703,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <location line="+486"/>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="-362"/>
         <source>Settings</source>
-        <translation>Definições</translation>
+        <translation>Configuração</translation>
     </message>
     <message>
         <location line="+521"/>
@@ -3785,7 +3785,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
     <message>
         <location line="+49"/>
         <source>Connection settings</source>
-        <translation>Definições de ligação</translation>
+        <translation>Configuração da ligação</translation>
     </message>
     <message>
         <location line="-101"/>
@@ -3931,7 +3931,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
     <message>
         <location line="-349"/>
         <source>Other Settings</source>
-        <translation>Outras definições</translation>
+        <translation>Outras configurações</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -3969,13 +3969,13 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <location line="+68"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+64"/>
         <source>Copy folder path</source>
-        <translation>Copiar caminho da pasta</translation>
+        <translation>Copiar localização da pasta</translation>
     </message>
     <message>
         <location line="-64"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Copiar caminho absoluto do ficheiro</translation>
+        <translation>Copiar localização absoluta do ficheiro</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -4043,7 +4043,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <location line="+1610"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+742"/>
         <source>Source Path</source>
-        <translation>Caminho de origem</translation>
+        <translation>Localização de origem</translation>
     </message>
     <message>
         <location line="-1526"/>
@@ -4066,7 +4066,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <location line="-3065"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>Etiqueta</translation>
+        <translation>Legenda</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -4192,19 +4192,19 @@ A divisão não foi realizada.</translation>
     <message>
         <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>O caminho de armazenamento foi alterado.</translation>
+        <translation>A localização de armazenamento foi alterada.</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+1658"/>
         <source>Old path:</source>
-        <translation>Caminho antigo:</translation>
+        <translation>Localização antiga:</translation>
     </message>
     <message>
         <location line="-1657"/>
         <location line="+1658"/>
         <source>New path:</source>
-        <translation>Novo caminho:</translation>
+        <translation>Nova localização:</translation>
     </message>
     <message>
         <location line="-1656"/>
@@ -4216,7 +4216,7 @@ A divisão não foi realizada.</translation>
         <location line="-1656"/>
         <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>Substituir raiz do caminho</translation>
+        <translation>Substituir raiz da localização</translation>
     </message>
     <message>
         <source>Full re-scan</source>
@@ -4305,7 +4305,7 @@ A divisão não foi realizada.</translation>
     <message>
         <location line="+1"/>
         <source>File Path</source>
-        <translation>Caminho do ficheiro</translation>
+        <translation>Localização do ficheiro</translation>
     </message>
     <message>
         <location line="+275"/>
@@ -4350,7 +4350,7 @@ A divisão não foi realizada.</translation>
     <message>
         <location line="+34"/>
         <source>The catalog source path changed.</source>
-        <translation>O caminho de origem do catálogo foi alterado.</translation>
+        <translation>A localização de origem do catálogo foi alterada.</translation>
     </message>
     <message>
         <location line="-1650"/>
@@ -4394,7 +4394,7 @@ A divisão não foi realizada.</translation>
         <location line="+24"/>
         <location line="+23"/>
         <source>Path: </source>
-        <translation>Caminho: </translation>
+        <translation>Localização: </translation>
     </message>
     <message>
         <location line="-100"/>
@@ -4511,13 +4511,13 @@ A divisão não foi realizada.</translation>
         <location line="+434"/>
         <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>Definir se o texto de pesquisa deve ser usado para procurar apenas em nomes de ficheiros, ou caminhos de pastas, ou ambos.</translation>
+        <translation>Definir se o texto de procura deve ser usado para procurar apenas em nomes de ficheiros, ou localizações de pastas, ou ambos.</translation>
     </message>
     <message>
         <location line="-2283"/>
         <location line="+3"/>
         <source>Define how the search text should be used.</source>
-        <translation>Definir como o texto de pesquisa deve ser usado.</translation>
+        <translation>Definir como o texto de procura deve ser usado.</translation>
     </message>
     <message>
         <location line="+4886"/>
@@ -4533,7 +4533,7 @@ A divisão não foi realizada.</translation>
     <message>
         <location line="-331"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>Gerar um nome de catálogo baseado no caminho.</translation>
+        <translation>Gerar um nome de catálogo baseado na localização.</translation>
     </message>
     <message>
         <location line="-7348"/>
@@ -4715,7 +4715,7 @@ A divisão não foi realizada.</translation>
     <message>
         <location line="+16"/>
         <source>Create a catalog from these results?&lt;br/&gt;- Yes: create a &lt;b&gt;Catalog&lt;/b&gt; to store the results and use it to refine your search,&lt;br/&gt;- No:  export results to a &lt;b&gt;csv file&lt;/b&gt;.</source>
-        <translation>Criar um catálogo a partir destes resultados?&lt;br/&gt;- Sim: criar um &lt;b&gt;Catálogo&lt;/b&gt; para armazenar os resultados e usá-lo para refinar a sua pesquisa,&lt;br/&gt;- Não: exportar resultados para um &lt;b&gt;ficheiro csv&lt;/b&gt;.</translation>
+        <translation>Criar um catálogo a partir destes resultados?&lt;br/&gt;- Sim: criar um &lt;b&gt;Catálogo&lt;/b&gt; para armazenar os resultados e usá-lo para refinar a sua procura,&lt;br/&gt;- Não: exportar resultados para um &lt;b&gt;ficheiro csv&lt;/b&gt;.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -4725,7 +4725,7 @@ A divisão não foi realizada.</translation>
     <message>
         <location line="+10"/>
         <source>Search Results</source>
-        <translation>Resultados da pesquisa</translation>
+        <translation>Resultados da procura</translation>
     </message>
     <message>
         <location line="+215"/>
@@ -4745,7 +4745,7 @@ A divisão não foi realizada.</translation>
     <message>
         <location line="+1"/>
         <source>Text Search In</source>
-        <translation>Pesquisa de texto em</translation>
+        <translation>Procura de texto em</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4865,7 +4865,7 @@ A divisão não foi realizada.</translation>
     <message>
         <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Etiqueta seleccionada</translation>
+        <translation>Marca seleccionada</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4885,12 +4885,12 @@ A divisão não foi realizada.</translation>
     <message>
         <location line="+1"/>
         <source>Search Catalog selected</source>
-        <translation>Catálogo de pesquisa seleccionado</translation>
+        <translation>Catálogo de procura seleccionado</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Search Directory selected</source>
-        <translation>Directório de pesquisa seleccionado</translation>
+        <translation>Directório de procura seleccionado</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4938,7 +4938,7 @@ A divisão não foi realizada.</translation>
     <message>
         <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>Forneça um caminho para este novo catálogo.&lt;br/&gt;</translation>
+        <translation>Forneça uma localização para este novo catálogo.&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -4973,7 +4973,7 @@ A divisão não foi realizada.</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Bem-vindo ao Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Parece que esta é a primeira execução.&lt;br/&gt;&lt;br/&gt;As seguintes definições foram aplicadas:&lt;br/&gt; - Idioma: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Pode alterar estas definições no separador %3.</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;Bem-vindo ao Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Parece que esta é a primeira execução.&lt;br/&gt;&lt;br/&gt;As seguintes configurações foram aplicadas:&lt;br/&gt; - Idioma: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Pode alterar estas configurações no separador %3.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-1112"/>
@@ -5042,7 +5042,7 @@ A divisão não foi realizada.</translation>
     <message>
         <location line="-7499"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
-        <translation>Limpar o texto de pesquisa de caracteres como _ - . ,</translation>
+        <translation>Limpar o texto de procura de caracteres como _ - . ,</translation>
     </message>
     <message>
         <location line="+1410"/>
@@ -5063,18 +5063,18 @@ A divisão não foi realizada.</translation>
     <message>
         <location line="-6043"/>
         <source>Show/Hide search history</source>
-        <translation>Mostrar/ocultar histórico de pesquisa</translation>
+        <translation>Mostrar/ocultar histórico de procura</translation>
     </message>
     <message>
         <location line="-4483"/>
         <source>Search criteria</source>
-        <translation>Critérios de pesquisa</translation>
+        <translation>Critérios de procura</translation>
     </message>
     <message>
         <location line="+4008"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>Etiqueta</translation>
+        <translation>Marca</translation>
     </message>
     <message>
         <location line="+147"/>
@@ -5086,7 +5086,7 @@ A divisão não foi realizada.</translation>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1787"/>
         <location line="+13"/>
         <source>Search history</source>
-        <translation>Histórico de pesquisa</translation>
+        <translation>Histórico de procura</translation>
     </message>
     <message>
         <source>&lt;br/&gt;&lt;br/&gt;On the next screen, pick an existing Collection folder or create a new one.</source>
@@ -5134,17 +5134,17 @@ A divisão não foi realizada.</translation>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
         <source>Show/Hide search criteria</source>
-        <translation>Mostrar/ocultar critérios de pesquisa</translation>
+        <translation>Mostrar/ocultar critérios de procura</translation>
     </message>
     <message>
         <location line="-353"/>
         <source>Search in connected drives</source>
-        <translation>Pesquisar em unidades ligadas</translation>
+        <translation>Procurar em unidades ligadas</translation>
     </message>
     <message>
         <location line="-36"/>
         <source>Search in file catalogs</source>
-        <translation>Pesquisar em catálogos de ficheiros</translation>
+        <translation>Procurar em catálogos de ficheiros</translation>
     </message>
     <message>
         <location line="+1198"/>
@@ -5165,12 +5165,12 @@ A divisão não foi realizada.</translation>
         <location line="-5438"/>
         <location line="+706"/>
         <source>Choose to search duplicates based on the next criteria</source>
-        <translation>Escolha pesquisar duplicados com base nos próximos critérios</translation>
+        <translation>Escolha procurar duplicados com base nos próximos critérios</translation>
     </message>
     <message>
         <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Escolha usar etiquetas para filtrar resultados</translation>
+        <translation>Escolha usar marcas para filtrar resultados</translation>
     </message>
     <message>
         <location line="-3297"/>
@@ -5186,7 +5186,7 @@ A divisão não foi realizada.</translation>
         <location line="+9284"/>
         <location line="+23"/>
         <source>Preload last selected catalogs at start-up to accelerate next search</source>
-        <translation>Pré-carregar os últimos catálogos seleccionados na inicialização para acelerar a próxima pesquisa</translation>
+        <translation>Pré-carregar os últimos catálogos seleccionados na inicialização para acelerar a próxima procura</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
@@ -5261,7 +5261,7 @@ para o lixo?</translation>
     <message>
         <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Etiquetar esta pasta</translation>
+        <translation>Marcar esta pasta</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
@@ -5350,7 +5350,7 @@ para o lixo?</translation>
     <message>
         <location line="-1221"/>
         <source>Open Settings file</source>
-        <translation>Abrir ficheiro de definições</translation>
+        <translation>Abrir ficheiro de configuração</translation>
     </message>
     <message>
         <location line="-2781"/>
@@ -5557,7 +5557,7 @@ para o lixo?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Remover esta etiqueta</translation>
+        <translation>Remover esta marca</translation>
     </message>
     <message>
         <source>Catalog with results</source>
@@ -5989,7 +5989,7 @@ para o lixo?</translation>
         <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-644"/>
         <location line="+322"/>
         <source>Search Error</source>
-        <translation>Erro de pesquisa</translation>
+        <translation>Erro de procura</translation>
     </message>
     <message>
         <location line="-90"/>
@@ -6026,22 +6026,22 @@ para o lixo?</translation>
     <message>
         <location line="+16"/>
         <source>Start a new search</source>
-        <translation>Iniciar nova pesquisa</translation>
+        <translation>Iniciar nova procura</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Pause the current search</source>
-        <translation>Pausar a pesquisa actual</translation>
+        <translation>Pausar a procura actual</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Resume the paused search</source>
-        <translation>Retomar a pesquisa pausada</translation>
+        <translation>Retomar a procura pausada</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Stop the current search</source>
-        <translation>Parar a pesquisa actual</translation>
+        <translation>Parar a procura actual</translation>
     </message>
     <message>
         <location line="+232"/>
@@ -6065,7 +6065,7 @@ para o lixo?</translation>
     <message>
         <location line="+205"/>
         <source>No search results available.</source>
-        <translation>Nenhum resultado de pesquisa disponível.</translation>
+        <translation>Nenhum resultado de procura disponível.</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -6085,7 +6085,7 @@ para o lixo?</translation>
     <message>
         <location line="+12"/>
         <source>Interrupted Search, incomplete results</source>
-        <translation>Pesquisa interrompida, resultados incompletos</translation>
+        <translation>Procura interrompida, resultados incompletos</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -6116,7 +6116,7 @@ para o lixo?</translation>
     <message>
         <location line="+51"/>
         <source>Search completed | Files found: %1</source>
-        <translation>Pesquisa concluída | Ficheiros encontrados: %1</translation>
+        <translation>Procura concluída | Ficheiros encontrados: %1</translation>
     </message>
     <message>
         <source>Select the directory and file name for his export.</source>
@@ -6176,7 +6176,7 @@ para o lixo?</translation>
     <message>
         <location line="+35"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>Seleccione um catálogo com um caminho válido.</translation>
+        <translation>Seleccione um catálogo com uma localização válida.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
@@ -6244,7 +6244,7 @@ para o lixo?</translation>
     <message>
         <location filename="../core/storage.cpp" line="+255"/>
         <source>No Path was provided for the Storage: %1. Edit the device to provide one and try again.</source>
-        <translation>Não foi indicado nenhum caminho para o armazenamento: %1. Edite o dispositivo para indicar um e tente novamente.</translation>
+        <translation>Não foi indicada nenhuma localização para o armazenamento: %1. Edite o dispositivo para indicar uma e tente novamente.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -6282,7 +6282,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location filename="../core/collectionimporter.cpp" line="-817"/>
         <source>Path does not exist: %1</source>
-        <translation>O caminho não existe: %1</translation>
+        <translation>A localização não existe: %1</translation>
     </message>
     <message>
         <location line="+257"/>
@@ -6912,7 +6912,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location line="+0"/>
         <source>Path</source>
-        <translation>Caminho</translation>
+        <translation>Localização</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -6980,7 +6980,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location line="+4"/>
         <source>Provide a path for this new catalog.</source>
-        <translation>Indique um caminho para este novo catálogo.</translation>
+        <translation>Indique uma localização para este novo catálogo.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -6997,19 +6997,19 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location line="+4"/>
         <source>Source path</source>
-        <translation>Caminho de origem</translation>
+        <translation>Localização de origem</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Path to index</source>
-        <translation>Caminho a indexar</translation>
+        <translation>Localização a indexar</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+156"/>
         <location line="+81"/>
         <source>Select the path</source>
-        <translation>Seleccionar o caminho</translation>
+        <translation>Seleccionar a localização</translation>
     </message>
     <message>
         <location line="-229"/>
@@ -7029,7 +7029,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location line="+5"/>
         <source>Generate name from path</source>
-        <translation>Gerar nome a partir do caminho</translation>
+        <translation>Gerar nome a partir da localização</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -7108,7 +7108,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <location line="+4"/>
         <location line="+6"/>
         <source>Path or name to exclude</source>
-        <translation>Caminho ou nome a excluir</translation>
+        <translation>Localização ou nome a excluir</translation>
     </message>
     <message>
         <source>Path or text to exclude</source>
@@ -7157,7 +7157,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location line="+10"/>
         <source>Path to exclude globally</source>
-        <translation>Caminho a excluir globalmente</translation>
+        <translation>Localização a excluir globalmente</translation>
     </message>
 </context>
 <context>
@@ -7170,7 +7170,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location line="+23"/>
         <source>Source path: %1 → %2</source>
-        <translation>Caminho de origem: %1 → %2</translation>
+        <translation>Localização de origem: %1 → %2</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7209,20 +7209,24 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Comentário</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
+        <translation type="vanished">Localização</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
         <translation>Localização</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Source path</source>
-        <translation>Caminho de origem</translation>
+        <translation>Localização de origem</translation>
     </message>
     <message>
         <location line="+12"/>
         <location line="+135"/>
         <source>Select the path</source>
-        <translation>Seleccionar o caminho</translation>
+        <translation>Seleccionar a localização</translation>
     </message>
     <message>
         <location line="-120"/>
@@ -7317,7 +7321,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <location line="+6"/>
         <location line="+7"/>
         <source>Path or name to exclude</source>
-        <translation>Caminho ou nome a excluir</translation>
+        <translation>Localização ou nome a excluir</translation>
     </message>
     <message>
         <source>Path or text to exclude</source>
@@ -7358,7 +7362,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>Etiqueta</translation>
+        <translation>Legenda</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7790,7 +7794,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <location filename="../qt_quick/PageExploreFiles.qml" line="+93"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
-        <translation>O dispositivo não está activo. Pode estar desligado ou o seu caminho pode ter sido alterado.</translation>
+        <translation>O dispositivo não está activo. Pode estar desligado ou a sua localização pode ter sido alterada.</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -7841,7 +7845,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location line="+54"/>
         <source>Copy folder path</source>
-        <translation>Copiar caminho da pasta</translation>
+        <translation>Copiar localização da pasta</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -7885,7 +7889,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location line="+22"/>
         <source>Copy file absolute path</source>
-        <translation>Copiar caminho absoluto do ficheiro</translation>
+        <translation>Copiar localização absoluta do ficheiro</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -8027,7 +8031,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location filename="../qt_quick/PageExploreFolders.qml" line="+25"/>
         <source>Tag this folder</source>
-        <translation>Etiquetar esta pasta</translation>
+        <translation>Marcar esta pasta</translation>
     </message>
     <message>
         <location line="+326"/>
@@ -8107,12 +8111,12 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location line="+15"/>
         <source>Delete search history</source>
-        <translation>Eliminar histórico de pesquisa</translation>
+        <translation>Eliminar histórico de procura</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This will delete all search history entries. Continue?</source>
-        <translation>Isto irá eliminar todas as entradas do histórico de pesquisa. Continuar?</translation>
+        <translation>Isto irá eliminar todas as entradas do histórico de procura. Continuar?</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -8122,12 +8126,12 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location line="+1"/>
         <source>This will delete all but the last 10 search history entries. Continue?</source>
-        <translation>Isto irá eliminar todas as entradas do histórico de pesquisa exceto as últimas 10. Continuar?</translation>
+        <translation>Isto irá eliminar todas as entradas do histórico de procura exceto as últimas 10. Continuar?</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Search History</source>
-        <translation>Histórico de pesquisa</translation>
+        <translation>Histórico de procura</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -8163,12 +8167,12 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location line="+14"/>
         <source>Path to connected drive or folder</source>
-        <translation>Caminho para a unidade ou pasta ligada</translation>
+        <translation>Localização da unidade ou pasta ligada</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Select the path</source>
-        <translation>Seleccionar o caminho</translation>
+        <translation>Seleccionar a localização</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -8191,7 +8195,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <location line="-344"/>
         <location line="+70"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
-        <translation>Limpar o texto de pesquisa de caracteres como _ - . ,</translation>
+        <translation>Limpar o texto de procura de caracteres como _ - . ,</translation>
     </message>
     <message>
         <location line="-62"/>
@@ -8238,13 +8242,13 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="+1"/>
         <source>File names or Folder paths</source>
-        <translation>Nomes de ficheiros ou caminhos de pastas</translation>
+        <translation>Nomes de ficheiros ou localizações de pastas</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="+1"/>
         <source>Folder path only</source>
-        <translation>Apenas caminho da pasta</translation>
+        <translation>Apenas localização da pasta</translation>
     </message>
     <message>
         <location line="-13"/>
@@ -8356,7 +8360,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location line="+12"/>
         <source>Tag</source>
-        <translation>Etiqueta</translation>
+        <translation>Marca</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -8515,7 +8519,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <location line="-1073"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
-        <translation>O dispositivo não está activo. Pode estar desligado ou o seu caminho pode ter sido alterado.</translation>
+        <translation>O dispositivo não está activo. Pode estar desligado ou a sua localização pode ter sido alterada.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -8591,22 +8595,22 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     <message>
         <location line="+34"/>
         <source>Copy folder path</source>
-        <translation>Copiar caminho da pasta</translation>
+        <translation>Copiar localização da pasta</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Folder path copied to clipboard</source>
-        <translation>Caminho da pasta copiado para a área de transferência</translation>
+        <translation>Localização da pasta copiada para a área de transferência</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Copiar caminho absoluto do ficheiro</translation>
+        <translation>Copiar localização absoluta do ficheiro</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Full path copied to clipboard</source>
-        <translation>Caminho completo copiado para a área de transferência</translation>
+        <translation>Localização completa copiada para a área de transferência</translation>
     </message>
     <message>
         <location line="-22"/>
@@ -8844,7 +8848,7 @@ Erros: %3</translation>
     <message>
         <location filename="../qt_quick/PageSelectionDelegate.qml" line="+66"/>
         <source>Search</source>
-        <translation>Pesquisar</translation>
+        <translation>Procurar</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -8880,7 +8884,7 @@ Erros: %3</translation>
     <message>
         <location filename="../qt_quick/PageSettings.qml" line="+10"/>
         <source>Settings</source>
-        <translation>Definições</translation>
+        <translation>Configuração</translation>
     </message>
     <message>
         <location line="+299"/>
@@ -9055,7 +9059,7 @@ Erros: %3</translation>
     <message>
         <location line="+0"/>
         <source>Path</source>
-        <translation>Caminho</translation>
+        <translation>Localização</translation>
     </message>
     <message>
         <location line="-526"/>
@@ -9319,7 +9323,7 @@ Erros: %3</translation>
     <message>
         <location line="+266"/>
         <source>Settings file</source>
-        <translation>Ficheiro de definições</translation>
+        <translation>Ficheiro de configuração</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -9481,7 +9485,7 @@ Erros: %3</translation>
     <message>
         <location filename="../qt_quick/PageTagsForm.qml" line="+64"/>
         <source>Add a tag</source>
-        <translation>Adicionar uma etiqueta</translation>
+        <translation>Adicionar uma marca</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -9492,7 +9496,7 @@ Erros: %3</translation>
     <message>
         <location line="-86"/>
         <source>Folder path</source>
-        <translation>Caminho da pasta</translation>
+        <translation>Localização da pasta</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -9503,22 +9507,22 @@ Erros: %3</translation>
         <location line="+8"/>
         <location line="+78"/>
         <source>Tag</source>
-        <translation>Etiqueta</translation>
+        <translation>Marca</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Tag the folder</source>
-        <translation>Etiquetar a pasta</translation>
+        <translation>Marcar a pasta</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a folder to tag.</source>
-        <translation>Selecione ou introduza uma pasta para etiquetar.</translation>
+        <translation>Selecione ou introduza uma pasta para marcar.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a tag name.</source>
-        <translation>Selecione ou introduza um nome de etiqueta.</translation>
+        <translation>Selecione ou introduza um nome de marca.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -9532,7 +9536,7 @@ Erros: %3</translation>
     <message>
         <location line="+26"/>
         <source>Current folders and tags</source>
-        <translation>Pastas e etiquetas actuais</translation>
+        <translation>Pastas e marcas actuais</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -9542,12 +9546,12 @@ Erros: %3</translation>
     <message>
         <location line="+41"/>
         <source>Remove this tag</source>
-        <translation>Remover esta etiqueta</translation>
+        <translation>Remover esta marca</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No tags</source>
-        <translation>Sem etiquetas</translation>
+        <translation>Sem marcas</translation>
     </message>
 </context>
 <context>
@@ -9616,7 +9620,7 @@ Erros: %3</translation>
     <message>
         <location line="+1"/>
         <source>Tag</source>
-        <translation>Etiqueta</translation>
+        <translation>Marca</translation>
     </message>
 </context>
 </TS>

@@ -1,19 +1,19 @@
 term,approved,stems,forbidden,note
 Device,Laite,lait,,
 Virtual device,Virtuaalilaite,virtuaalila,,
-Catalog,Luettelo,luette,,Decided 2026-12-19: KDE word (#834); was Katalogi.
+Catalog,Luettelo,luettel,,Decided 2026-12-19 (#834): KDE word (#834); was Katalogi.
 Collection,Kokoelma,kokoel,,
-Storage,Tallennustila,tallennust,,To review: no consistent wording found.
+Storage,Tallennustila,tallennust|tallennuslait,,Decided 2026-12-19 (#834): 'tallennuslaite' (storage device) accepted.
 Tag,Luokitus,luokit,,Decided 2026-12-19: KDE word (#834); was Tunniste.
 Label,Nimiö,nimi,,Decided 2026-12-19: KDE word (#834); was Nimike.
 Selection,Valinta,valin,,
-Search,Haku,hak,,
+Search,Haku,hak|etsi|hae|haun,,Decided 2026-12-19 (#834): forms 'Etsi/hae/hakua/haun' accepted (KDE: Etsi).
 Explore,Selaa,sela,,
 Statistics,Tilastot,tilast,,
 Backup,Varmuuskopio,varmuusko,,
 Snapshot,Tilannevedos,tilanneve,,
 Checksum,Tarkistussumma,tarkistussu,,To review: no consistent wording found.
 Duplicates,Kaksoiskappaleet,kaksoiskappal,,
-Settings,Asetukset,asetuk,,
+Settings,Asetukset,asetuk|asetus,,Decided 2026-12-19 (#834): 'asetustiedosto' accepted.
 Folder,Kansio,kans,,
-Path,Polku,polk,,
+Path,Polku,polk|polu,,Decided 2026-12-19 (#834): forms 'polun/poluissa/polusta' accepted.

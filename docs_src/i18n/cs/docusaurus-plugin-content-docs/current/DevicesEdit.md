@@ -38,7 +38,7 @@ Pro všechna zařízení:
 | *Nadřazené zařízení* | Zařízení, ke kterému ve stromu patří. Katalog patří k úložišti; úložiště k virtuálnímu zařízení Fyzické skupiny. Samotná Fyzická skupina nemá nadřazené zařízení. |
 | *Komentář* | Volná poznámka zobrazená vedle názvu na kartách zařízení. |
 
-## Umístění {#location}
+## Cesta {#location}
 Pro katalogy a úložná zařízení:
 * *Zdrojová cesta*: složka indexovaná katalogem nebo složka, kde je úložné zařízení připojeno (například `/run/media/username/Photos` v Linuxu, `E:\` ve Windows). *Vyberte cestu* otevře dialog pro výběr složky.
 

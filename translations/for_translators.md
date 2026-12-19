@@ -19,18 +19,16 @@ A note starting with "Decided" is a maintainer decision; "To review" means the w
 
 ## Open points
 
-### Tag and Label still share a word
+### Tag and Label (resolved 2026-12-19)
 
-KDE has no separate Label word in these languages. A different Label word is needed:
+No language shares a word between Tag and Label any more. Where KDE uses one word for both, Label received another word:
+Bulgarian Надпис, Greek Επιγραφή, Spanish Rótulo, Hungarian Felirat, Slovenian Napis, Ukrainian Напис (Ukrainian Tag moved to KDE's Мітка).
+These Label words are Katalog's choice, not KDE's: native speakers are welcome to propose better ones.
 
-| Language | Tag and Label today |
-|---|---|
-| Bulgarian (bg_BG) | Етикет |
-| Greek (el_GR) | Ετικέτα |
-| Spanish (es_ES) | Etiqueta |
-| Hungarian (hu_HU) | Címke |
-| Slovenian (sl_SI) | Oznaka |
-| Ukrainian (uk_UA) | Tag Тег, Label Мітка — but KDE's Tag word is Мітки, so check whether Tag should move to Мітка and Label to another word |
+### Side effects to keep in mind
+
+- Finnish: with KDE's "Luettelo" for Catalog, "luettelo" also appears in "tiedostoluettelo" (file list).
+- Some glossary words were corrected after the first alignment because they did not match the app (Chinese 收藏 → 集合, Portuguese Selecção → Seleção, Slovak/Serbian plural → singular, Latvian Izvēle → Atlase, Croatian Pohranište → Pohrana).
 
 ### KDE words not adopted (2026-12-19), and why
 

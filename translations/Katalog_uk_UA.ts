@@ -30,7 +30,7 @@
         <location line="+8"/>
         <location line="+95"/>
         <source>Folders found</source>
-        <translation>Знайдено папок</translation>
+        <translation>Знайдено тек</translation>
     </message>
     <message>
         <location line="-119"/>
@@ -201,22 +201,22 @@
     <message>
         <location line="+3"/>
         <source>Tag</source>
-        <translation>Тег</translation>
+        <translation>Мітка</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tag: %1</source>
-        <translation>Тег: %1</translation>
+        <translation>Мітка: %1</translation>
     </message>
     <message>
         <location line="+262"/>
         <source>Memory collection opened: %1</source>
-        <translation>Колекцію в пам&apos;яті відкрито: %1</translation>
+        <translation>Збірку в пам&apos;яті відкрито: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Failed to open Memory collection: %1</source>
-        <translation>Не вдалося відкрити колекцію в пам&apos;яті: %1</translation>
+        <translation>Не вдалося відкрити збірку в пам&apos;яті: %1</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -474,7 +474,7 @@ Choose a different name.</source>
     <message>
         <location line="+330"/>
         <source>Error: could not open collection</source>
-        <translation>Помилка: не вдалося відкрити колекцію</translation>
+        <translation>Помилка: не вдалося відкрити збірку</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -484,7 +484,7 @@ Choose a different name.</source>
     <message>
         <location line="+18"/>
         <source>No source collection is open.</source>
-        <translation>Жодна вихідна колекція не відкрита.</translation>
+        <translation>Жодна вихідна збірка не відкрита.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -492,7 +492,7 @@ Choose a different name.</source>
         <location line="+22"/>
         <location line="+19"/>
         <source>Collection Import</source>
-        <translation>Імпортувати колекцію</translation>
+        <translation>Імпортувати збірку</translation>
     </message>
     <message>
         <location line="-38"/>
@@ -550,14 +550,14 @@ Choose a different name.</source>
     <message>
         <location line="+45"/>
         <source>The export folder must be empty.</source>
-        <translation>Папка для експорту має бути порожньою.</translation>
+        <translation>Тека для експорту має бути порожньою.</translation>
     </message>
     <message>
         <location line="+47"/>
         <location line="+14"/>
         <location line="+19"/>
         <source>Collection Update</source>
-        <translation>Оновити колекцію</translation>
+        <translation>Оновити збірку</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -744,7 +744,7 @@ Choose a different name.</source>
     <message>
         <location line="+1"/>
         <source>Folder</source>
-        <translation>Папка</translation>
+        <translation>Тека</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -792,17 +792,17 @@ Choose a different name.</source>
     <message>
         <location filename="../core/collection.cpp" line="+2785"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
-        <translation>Ця тека містить файли колекції в режимі пам&apos;яті, але ви зараз у режимі файлів.&lt;br/&gt;Перейдіть до режиму пам&apos;яті або виберіть іншу теку.</translation>
+        <translation>Ця тека містить файли збірки в режимі пам&apos;яті, але ви зараз у режимі файлів.&lt;br/&gt;Перейдіть до режиму пам&apos;яті або виберіть іншу теку.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>This folder contains File mode collection files, but you are currently in Memory mode.&lt;br/&gt;Switch to File mode or select a different folder.</source>
-        <translation>Ця тека містить файли колекції в режимі файлів, але ви зараз у режимі пам&apos;яті.&lt;br/&gt;Перейдіть до режиму файлів або виберіть іншу теку.</translation>
+        <translation>Ця тека містить файли збірки в режимі файлів, але ви зараз у режимі пам&apos;яті.&lt;br/&gt;Перейдіть до режиму файлів або виберіть іншу теку.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>This folder contains user data and is not suitable for a collection.&lt;br/&gt;Collections should be stored in dedicated folders to avoid mixing with personal files.</source>
-        <translation>Ця тека містить дані користувача і не підходить для колекції.&lt;br/&gt;Колекції слід зберігати в окремих теках, щоб уникнути змішування з особистими файлами.</translation>
+        <translation>Ця тека містить дані користувача і не підходить для збірки.&lt;br/&gt;Збірки слід зберігати в окремих теках, щоб уникнути змішування з особистими файлами.</translation>
     </message>
 </context>
 <context>
@@ -833,7 +833,7 @@ Choose a different name.</source>
     <message>
         <location line="+147"/>
         <source>Collection</source>
-        <translation>Колекція</translation>
+        <translation>Збірка</translation>
     </message>
 </context>
 <context>
@@ -931,7 +931,7 @@ Choose a different name.</source>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>Мітка</translation>
+        <translation>Напис</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1067,7 +1067,7 @@ Choose a different name.</source>
     <message>
         <location filename="../qt_widgets/exploretreemodel.cpp" line="+39"/>
         <source>Folder</source>
-        <translation>Папка</translation>
+        <translation>Тека</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1118,7 +1118,7 @@ Choose a different name.</source>
     <message>
         <location line="-516"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Ласкаво просимо до Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Схоже, це перший запуск.&lt;br/&gt;&lt;br/&gt;Застосовано наступні налаштування:&lt;br/&gt; - Мова: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Тема: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ви можете змінити їх на сторінці %3.</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;Ласкаво просимо до Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Схоже, це перший запуск.&lt;br/&gt;&lt;br/&gt;Застосовано наступні параметри:&lt;br/&gt; - Мова: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Тема: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ви можете змінити їх на сторінці %3.</translation>
     </message>
     <message>
         <source>System</source>
@@ -1128,7 +1128,7 @@ Choose a different name.</source>
         <location line="-284"/>
         <location line="+290"/>
         <source>Settings</source>
-        <translation>Налаштування</translation>
+        <translation>Параметри</translation>
     </message>
     <message>
         <location line="-439"/>
@@ -1138,7 +1138,7 @@ Choose a different name.</source>
     <message>
         <location line="+11"/>
         <source>Collection Folder...</source>
-        <translation>Тека колекції...</translation>
+        <translation>Тека збірки...</translation>
     </message>
     <message>
         <location line="-7"/>
@@ -1154,7 +1154,7 @@ Choose a different name.</source>
     <message>
         <location line="+8"/>
         <source>Recent collections</source>
-        <translation>Нещодавні колекції</translation>
+        <translation>Нещодавні збірки</translation>
     </message>
     <message>
         <location line="+66"/>
@@ -1195,7 +1195,7 @@ Choose a different name.</source>
         <location line="-1619"/>
         <location line="+1641"/>
         <source>Tags</source>
-        <translation>Теги</translation>
+        <translation>Мітки</translation>
     </message>
     <message>
         <location line="-1628"/>
@@ -1310,7 +1310,7 @@ Choose a different name.</source>
     <message>
         <location line="+1"/>
         <source>The storage path changed.</source>
-        <translation>Шлях зберігання змінився.</translation>
+        <translation>Шлях сховища змінився.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1345,7 +1345,7 @@ Choose a different name.</source>
     <message>
         <location line="+48"/>
         <source>A snapshot of this collection was recorded:</source>
-        <translation>Знімок цієї колекції записано:</translation>
+        <translation>Знімок цієї збірки записано:</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1725,7 +1725,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+102"/>
         <source>Select Collection Folder</source>
-        <translation>Виберіть теку колекції</translation>
+        <translation>Виберіть теку збірки</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -1738,7 +1738,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Виберіть базу даних для створення та відкриття:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Каталогізуйте свої пристрої, щоб шукати, аналізувати та створювати резервні копії файлів.</translation>
     </message>
@@ -1944,7 +1944,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>Цю колекцію було створено в Katalog версії %1, яка більше не підтримується.&lt;br/&gt;&lt;br/&gt;Щоб конвертувати її, спочатку відкрийте її в Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Будь ласка, виберіть іншу папку колекції.</translation>
+        <translation>Цю збірку було створено в Katalog версії %1, яка більше не підтримується.&lt;br/&gt;&lt;br/&gt;Щоб конвертувати її, спочатку відкрийте її в Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Будь ласка, виберіть іншу теку збірки.</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2382,34 +2382,34 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
         <source>Invalid Collection Folder</source>
-        <translation>Недійсна Папка Колекції</translation>
+        <translation>Недійсна Тека Збірки</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;Selected folder: &lt;i&gt;%1&lt;/i&gt;</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Вибрана папка: &lt;i&gt;%1&lt;/i&gt;</translation>
+        <translation>&lt;br/&gt;&lt;br/&gt;Вибрана тека: &lt;i&gt;%1&lt;/i&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Для вашої першої колекції виберіть відповідну папку.</translation>
+        <translation>&lt;br/&gt;&lt;br/&gt;Для вашої першої збірки виберіть відповідну теку.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>Створити Нову Колекцію Тут</translation>
+        <translation>Створити Нову Збірку Тут</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+9"/>
         <source>Select Different Folder</source>
-        <translation>Вибрати Іншу Папку</translation>
+        <translation>Вибрати Іншу Теку</translation>
     </message>
     <message>
         <location line="-6"/>
         <location line="+9"/>
         <source>Use Application Folder</source>
-        <translation>Використати Папку Програми</translation>
+        <translation>Використати Теку Програми</translation>
     </message>
     <message>
         <source>MIME Type Only</source>
@@ -2471,7 +2471,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
         <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+6"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
-        <translation>Вихідна папка не містить жодного файлу.&lt;br/&gt;Це може означати, що джерело порожнє або пристрій не підключений до цієї папки.&lt;br/&gt;Чи хочете зберегти це в будь-якому випадку (каталог буде порожнім)?</translation>
+        <translation>Вихідна тека не містить жодного файлу.&lt;br/&gt;Це може означати, що джерело порожнє або пристрій не підключений до цієї теки.&lt;br/&gt;Чи хочете зберегти це в будь-якому випадку (каталог буде порожнім)?</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+81"/>
@@ -2551,7 +2551,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="-357"/>
         <source>Search for files or folders</source>
-        <translation>Пошук файлів або папок</translation>
+        <translation>Пошук файлів або тек</translation>
     </message>
     <message>
         <location line="+3110"/>
@@ -2612,7 +2612,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location line="+34"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>Імена файлів або шляхи папок</translation>
+        <translation>Імена файлів або шляхи тек</translation>
     </message>
     <message>
         <location line="-5"/>
@@ -2626,12 +2626,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location line="+10"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>Тільки шлях папки</translation>
+        <translation>Тільки шлях теки</translation>
     </message>
     <message>
         <location line="+3328"/>
         <source>Choose to only show folders as results</source>
-        <translation>Показувати тільки папки в результатах</translation>
+        <translation>Показувати тільки теки в результатах</translation>
     </message>
     <message>
         <location line="-3902"/>
@@ -2697,7 +2697,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>Перезавантажити всі дані колекції</translation>
+        <translation>Перезавантажити всі дані збірки</translation>
     </message>
     <message>
         <location line="+1277"/>
@@ -2816,7 +2816,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-4563"/>
         <source>only list folders in results</source>
-        <translation>показувати тільки папки в результатах</translation>
+        <translation>показувати тільки теки в результатах</translation>
     </message>
     <message>
         <location line="+354"/>
@@ -3078,7 +3078,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+2639"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>Шлях до папки або шаблон для виключення</translation>
+        <translation>Шлях до теки або шаблон для виключення</translation>
     </message>
     <message>
         <location line="-2445"/>
@@ -3091,7 +3091,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location line="-2511"/>
         <location line="+2083"/>
         <source>Exclude folders or files</source>
-        <translation>Виключити папки або файли</translation>
+        <translation>Виключити теки або файли</translation>
     </message>
     <message>
         <location line="-1898"/>
@@ -3206,7 +3206,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+1345"/>
         <source>Images folder</source>
-        <translation>Папка зображень</translation>
+        <translation>Тека зображень</translation>
     </message>
     <message>
         <source>include File Type</source>
@@ -3340,7 +3340,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="-694"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>Записувати значення всіх пристроїв для статистики повної колекції.</translation>
+        <translation>Записувати значення всіх пристроїв для статистики повної збірки.</translation>
     </message>
     <message>
         <location line="+839"/>
@@ -3467,7 +3467,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+3"/>
         <source>View collection statistics</source>
-        <translation>Переглянути статистику колекції</translation>
+        <translation>Переглянути статистику збірки</translation>
     </message>
     <message>
         <location line="+150"/>
@@ -3536,50 +3536,50 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+97"/>
         <source>Tags</source>
-        <translation>Теги</translation>
+        <translation>Мітки</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Теги папок для пошуку та статистики</translation>
+        <translation>Позначати теки мітками для пошуку та статистики</translation>
     </message>
     <message>
         <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Додати тег до цієї папки</translation>
+        <translation>Додати мітку до цієї теки</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Позначити папку тегом</translation>
+        <translation>Позначити теку міткою</translation>
     </message>
     <message>
         <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Поточні папки та теги</translation>
+        <translation>Поточні теки та мітки</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Вибрати тег</translation>
+        <translation>Вибрати мітку</translation>
     </message>
     <message>
         <location line="+20"/>
         <location line="+24"/>
         <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-144"/>
         <source>Select a folder</source>
-        <translation>Вибрати папку</translation>
+        <translation>Вибрати теку</translation>
     </message>
     <message>
         <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Існуючі теги</translation>
+        <translation>Наявні мітки</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Перезавантажити файл, що зберігає теги</translation>
+        <translation>Перезавантажити файл, що зберігає мітки</translation>
     </message>
     <message>
         <location line="+1017"/>
@@ -3703,7 +3703,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location line="+486"/>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="-362"/>
         <source>Settings</source>
-        <translation>Налаштування</translation>
+        <translation>Параметри</translation>
     </message>
     <message>
         <location line="+521"/>
@@ -3730,7 +3730,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+89"/>
         <source>Select and read folder</source>
-        <translation>Вибрати та читати папку</translation>
+        <translation>Вибрати та читати теку</translation>
     </message>
     <message>
         <location line="+132"/>
@@ -3785,7 +3785,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+49"/>
         <source>Connection settings</source>
-        <translation>Налаштування з&apos;єднання</translation>
+        <translation>Параметри з&apos;єднання</translation>
     </message>
     <message>
         <location line="-101"/>
@@ -3846,7 +3846,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="-830"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>Дані колекції зберігаються у файл SQLite .db.</translation>
+        <translation>Дані збірки зберігаються у файл SQLite .db.</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -3862,7 +3862,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+219"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>Експортувати для конвертації та відкриття колекції в режимі &quot;Файл&quot;.</translation>
+        <translation>Експортувати для конвертації та відкриття збірки в режимі &quot;Файл&quot;.</translation>
     </message>
     <message>
         <location line="-168"/>
@@ -3884,7 +3884,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>Дані колекції зберігаються в базі даних, розміщеній на локальному або віддаленому сервері.</translation>
+        <translation>Дані збірки зберігаються в базі даних, розміщеній на локальному або віддаленому сервері.</translation>
     </message>
     <message>
         <location line="+163"/>
@@ -3920,25 +3920,25 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="-831"/>
         <source>Collection folder</source>
-        <translation>Папка колекції</translation>
+        <translation>Тека збірки</translation>
     </message>
     <message>
         <location line="-144"/>
         <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>Вибрати іншу папку колекції</translation>
+        <translation>Вибрати іншу теку збірки</translation>
     </message>
     <message>
         <location line="-349"/>
         <source>Other Settings</source>
-        <translation>Інші налаштування</translation>
+        <translation>Інші параметри</translation>
     </message>
     <message>
         <location line="+32"/>
         <location line="+152"/>
         <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>Відкрити папку колекції</translation>
+        <translation>Відкрити теку збірки</translation>
     </message>
     <message>
         <location line="-336"/>
@@ -3962,14 +3962,14 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+42"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Open folder</source>
-        <translation>Відкрити папку</translation>
+        <translation>Відкрити теку</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-62"/>
         <location line="+68"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+64"/>
         <source>Copy folder path</source>
-        <translation>Копіювати шлях папки</translation>
+        <translation>Копіювати шлях теки</translation>
     </message>
     <message>
         <location line="-64"/>
@@ -4027,7 +4027,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>Вибрати каталог для цієї колекції</translation>
+        <translation>Вибрати каталог для цієї збірки</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
@@ -4066,7 +4066,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location line="-3065"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>Мітка</translation>
+        <translation>Напис</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -4169,7 +4169,7 @@ Split was not performed.</source>
     <message>
         <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;Знімок цієї колекції було записано:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Каталоги&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Кількість файлів: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Загальний розмір файлів: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Сховище&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Вільне місце сховища: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Загальне місце сховища: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation>&lt;br/&gt;Знімок цієї збірки було записано:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Каталоги&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Кількість файлів: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Загальний розмір файлів: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Сховище&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Вільне місце сховища: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Загальне місце сховища: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
         <location line="+328"/>
@@ -4192,7 +4192,7 @@ Split was not performed.</source>
     <message>
         <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>Шлях зберігання змінився.</translation>
+        <translation>Шлях сховища змінився.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4511,7 +4511,7 @@ Split was not performed.</source>
         <location line="+434"/>
         <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>Визначити, чи слід використовувати текст пошуку тільки в іменах файлів, або шляхах папок, або в обох.</translation>
+        <translation>Визначити, чи слід використовувати текст пошуку тільки в іменах файлів, або шляхах тек, або в обох.</translation>
     </message>
     <message>
         <location line="-2283"/>
@@ -4580,7 +4580,7 @@ Split was not performed.</source>
     <message>
         <location line="-391"/>
         <source>Explore folder</source>
-        <translation>Переглянути папку</translation>
+        <translation>Переглянути теку</translation>
     </message>
     <message>
         <location line="+250"/>
@@ -4602,7 +4602,7 @@ Split was not performed.</source>
     <message>
         <location line="-54"/>
         <source>Moving a folder to Trash is not available.</source>
-        <translation>Переміщення папки в кошик недоступне.</translation>
+        <translation>Переміщення теки в кошик недоступне.</translation>
     </message>
     <message>
         <location line="-770"/>
@@ -4620,7 +4620,7 @@ Split was not performed.</source>
     <message>
         <location line="+17"/>
         <source>Deleting a folder is not available.</source>
-        <translation>Видалення папки недоступне.</translation>
+        <translation>Видалення теки недоступне.</translation>
     </message>
     <message>
         <location line="+46"/>
@@ -4645,7 +4645,7 @@ Split was not performed.</source>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-977"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+15"/>
         <source>Results exported to the collection folder:</source>
-        <translation>Результати експортовано в папку колекції:</translation>
+        <translation>Результати експортовано в теку збірки:</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
@@ -4670,7 +4670,7 @@ Split was not performed.</source>
     <message>
         <location line="+9"/>
         <source>Moving a list of folders to Trash is not available.</source>
-        <translation>Переміщення списку папок у кошик недоступне.</translation>
+        <translation>Переміщення списку тек у кошик недоступне.</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -4685,7 +4685,7 @@ Split was not performed.</source>
     <message>
         <location line="+9"/>
         <source>Deleting a list of folders is not available.</source>
-        <translation>Видалення списку папок недоступне.</translation>
+        <translation>Видалення списку тек недоступне.</translation>
     </message>
     <message>
         <location line="+47"/>
@@ -4855,17 +4855,17 @@ Split was not performed.</source>
     <message>
         <location line="+1"/>
         <source>Folders selected</source>
-        <translation>Папки вибрані</translation>
+        <translation>Теки вибрані</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Show Folders</source>
-        <translation>Показати папки</translation>
+        <translation>Показати теки</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Тег вибраний</translation>
+        <translation>Мітку вибрано</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4973,7 +4973,7 @@ Split was not performed.</source>
     <message>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="-23"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Ласкаво просимо до Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Схоже, це перший запуск.&lt;br/&gt;&lt;br/&gt;Застосовано наступні налаштування:&lt;br/&gt; - Мова: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Тема: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ви можете змінити їх на вкладці %3.</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;Ласкаво просимо до Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Схоже, це перший запуск.&lt;br/&gt;&lt;br/&gt;Застосовано наступні параметри:&lt;br/&gt; - Мова: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Тема: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ви можете змінити їх на вкладці %3.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-1112"/>
@@ -5074,7 +5074,7 @@ Split was not performed.</source>
         <location line="+4008"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>Тег</translation>
+        <translation>Мітка</translation>
     </message>
     <message>
         <location line="+147"/>
@@ -5106,7 +5106,7 @@ Split was not performed.</source>
         <location line="+90"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>Виберіть або створіть файл бази даних для цієї колекції</translation>
+        <translation>Виберіть або створіть файл бази даних для цієї збірки</translation>
     </message>
     <message>
         <location line="-4"/>
@@ -5170,7 +5170,7 @@ Split was not performed.</source>
     <message>
         <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Вибрати використання тегів для фільтрації результатів</translation>
+        <translation>Вибрати використання міток для фільтрації результатів</translation>
     </message>
     <message>
         <location line="-3297"/>
@@ -5261,7 +5261,7 @@ to the trash?</source>
     <message>
         <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Позначити цю папку тегом</translation>
+        <translation>Позначити цю теку міткою</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
@@ -5329,7 +5329,7 @@ to the trash?</source>
     <message>
         <location line="+522"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>Дані колекції зберігаються у файли .idx або .csv локально на комп&apos;ютері.</translation>
+        <translation>Дані збірки зберігаються у файли .idx або .csv локально на комп&apos;ютері.</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -5350,32 +5350,32 @@ to the trash?</source>
     <message>
         <location line="-1221"/>
         <source>Open Settings file</source>
-        <translation>Відкрити файл налаштувань</translation>
+        <translation>Відкрити файл параметрів</translation>
     </message>
     <message>
         <location line="-2781"/>
         <source>Display folders</source>
-        <translation>Показати папки</translation>
+        <translation>Показати теки</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>and all sub-folders</source>
-        <translation>та всі підпапки</translation>
+        <translation>та всі підтеки</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>Order folders first</source>
-        <translation>Спочатку папки</translation>
+        <translation>Спочатку теки</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+151"/>
         <source>Copy folder name</source>
-        <translation>Копіювати назву папки</translation>
+        <translation>Копіювати назву теки</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Move folder to Trash</source>
-        <translation>Перемістити папку в кошик</translation>
+        <translation>Перемістити теку в кошик</translation>
     </message>
     <message>
         <location line="+547"/>
@@ -5436,7 +5436,7 @@ to the trash?</source>
     <message>
         <location line="+2900"/>
         <source>Folder criteria</source>
-        <translation>Критерії папки</translation>
+        <translation>Критерії теки</translation>
     </message>
     <message>
         <location line="+4368"/>
@@ -5557,7 +5557,7 @@ to the trash?</source>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Видалити цей тег</translation>
+        <translation>Видалити цю мітку</translation>
     </message>
     <message>
         <source>Catalog with results</source>
@@ -5994,7 +5994,7 @@ to the trash?</source>
     <message>
         <location line="-90"/>
         <source>Folder</source>
-        <translation>Папка</translation>
+        <translation>Тека</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -6050,7 +6050,7 @@ to the trash?</source>
         <location line="+69"/>
         <location line="+31"/>
         <source>Folders found</source>
-        <translation>Знайдено папок</translation>
+        <translation>Знайдено тек</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -6070,7 +6070,7 @@ to the trash?</source>
     <message>
         <location line="+9"/>
         <source>Folders Found Statistics</source>
-        <translation>Статистика знайдених папок</translation>
+        <translation>Статистика знайдених тек</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -6101,7 +6101,7 @@ to the trash?</source>
     <message>
         <location line="+12"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Folders found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Знайдено папок:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Знайдено тек:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -6149,7 +6149,7 @@ to the trash?</source>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="-29"/>
         <source>It seems this catalog was not correctly imported or has an old format.&lt;br/&gt;Edit it and make sure it has the following first 2 lines:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copy/paste these lines at the beginning of the file and modify the values after the &gt;:&lt;br/&gt;- the catalogSourcePath is the folder to catalog the files from.&lt;br/&gt;- the catalogFileCount number does not matter as much, it can be updated.&lt;br/&gt;</source>
-        <translation>Схоже, цей каталог був неправильно імпортований або має старий формат.&lt;br/&gt;Відредагуйте його та переконайтеся, що він має наступні перші 2 рядки:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/шлях_папки&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Скопіюйте/вставте ці рядки на початок файлу та змініть значення після &gt;:&lt;br/&gt;- catalogSourcePath - це папка для каталогізації файлів.&lt;br/&gt;- число catalogFileCount не так важливе, його можна оновити.&lt;br/&gt;</translation>
+        <translation>Схоже, цей каталог був неправильно імпортований або має старий формат.&lt;br/&gt;Відредагуйте його та переконайтеся, що він має наступні перші 2 рядки:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/шлях_папки&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Скопіюйте/вставте ці рядки на початок файлу та змініть значення після &gt;:&lt;br/&gt;- catalogSourcePath - це тека для каталогізації файлів.&lt;br/&gt;- число catalogFileCount не так важливе, його можна оновити.&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -6160,7 +6160,7 @@ to the trash?</source>
     <message>
         <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>Каталог &lt;b&gt;%1&lt;/b&gt; не може бути оновлений.&lt;br/&gt;&lt;br/&gt; Папку джерела не знайдено.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Можливі причини:&lt;br/&gt;    - пристрій не підключений і не змонтований,&lt;br/&gt;    - папку джерела було переміщено або перейменовано,&lt;br/&gt;    - введена неправильна папка джерела.</translation>
+        <translation>Каталог &lt;b&gt;%1&lt;/b&gt; не може бути оновлений.&lt;br/&gt;&lt;br/&gt; Теку джерела не знайдено.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Можливі причини:&lt;br/&gt;    - пристрій не підключений і не змонтований,&lt;br/&gt;    - теку джерела було переміщено або перейменовано,&lt;br/&gt;    - введена неправильна тека джерела.</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6181,7 +6181,7 @@ to the trash?</source>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>Сховище: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Папка джерела не містить жодного файлу:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Це може означати, що пристрій не підключений до цієї папки,&lt;br/&gt;або папка просто порожня.&lt;br/&gt;&lt;br/&gt;Примусово спробувати отримати значення в будь-якому випадку?</translation>
+        <translation>Сховище: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Тека джерела не містить жодного файлу:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Це може означати, що пристрій не підключений до цієї теки,&lt;br/&gt;або тека просто порожня.&lt;br/&gt;&lt;br/&gt;Примусово спробувати отримати значення в будь-якому випадку?</translation>
     </message>
     <message>
         <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>
@@ -6210,7 +6210,7 @@ to the trash?</source>
         <location line="+38"/>
         <location line="+9"/>
         <source>Collection Import</source>
-        <translation>Імпортувати колекцію</translation>
+        <translation>Імпортувати збірку</translation>
     </message>
     <message>
         <location line="-129"/>
@@ -6222,14 +6222,14 @@ to the trash?</source>
         <location filename="../core/collectionimporter.cpp" line="-762"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
-        <translation>Жодна вихідна колекція не відкрита.</translation>
+        <translation>Жодна вихідна збірка не відкрита.</translation>
     </message>
     <message>
         <location line="+88"/>
         <location line="+10"/>
         <location line="+8"/>
         <source>Collection Update</source>
-        <translation>Оновити колекцію</translation>
+        <translation>Оновити збірку</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -7102,7 +7102,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+16"/>
         <source>Exclude folders or files</source>
-        <translation>Виключити папки або файли</translation>
+        <translation>Виключити теки або файли</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7175,7 +7175,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+7"/>
         <source>Excluded folders or files changed</source>
-        <translation>Виключені папки або файли змінено</translation>
+        <translation>Виключені теки або файли змінено</translation>
     </message>
     <message>
         <location line="+105"/>
@@ -7209,9 +7209,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Коментар</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Розташування</translation>
+        <translation type="vanished">Розташування</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Шлях</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7311,7 +7315,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+17"/>
         <source>Exclude folders or files</source>
-        <translation>Виключити папки або файли</translation>
+        <translation>Виключити теки або файли</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7358,7 +7362,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>Мітка</translation>
+        <translation>Напис</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7680,7 +7684,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+5"/>
         <source>Open folder</source>
-        <translation>Відкрити папку</translation>
+        <translation>Відкрити теку</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -7800,17 +7804,17 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+22"/>
         <source>Display folders</source>
-        <translation>Показати папки</translation>
+        <translation>Показати теки</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>and all sub-folders</source>
-        <translation>та всі підпапки</translation>
+        <translation>та всі підтеки</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Order folders first</source>
-        <translation>Спочатку папки</translation>
+        <translation>Спочатку теки</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -7826,7 +7830,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <location line="+346"/>
         <location line="+11"/>
         <source>Open folder</source>
-        <translation>Відкрити папку</translation>
+        <translation>Відкрити теку</translation>
     </message>
     <message>
         <location line="-11"/>
@@ -7841,7 +7845,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+54"/>
         <source>Copy folder path</source>
-        <translation>Копіювати шлях папки</translation>
+        <translation>Копіювати шлях теки</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -7862,7 +7866,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="-187"/>
         <source>Copy folder name</source>
-        <translation>Копіювати назву папки</translation>
+        <translation>Копіювати назву теки</translation>
     </message>
     <message>
         <source>Copy absolute path</source>
@@ -7906,7 +7910,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="-628"/>
         <source>Folder not found.</source>
-        <translation>Папку не знайдено.</translation>
+        <translation>Теку не знайдено.</translation>
     </message>
     <message>
         <source>Verify Checksum (SHA-256)</source>
@@ -7925,7 +7929,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+11"/>
         <source>Move folder to Trash</source>
-        <translation>Перемістити папку в кошик</translation>
+        <translation>Перемістити теку в кошик</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -8027,7 +8031,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location filename="../qt_quick/PageExploreFolders.qml" line="+25"/>
         <source>Tag this folder</source>
-        <translation>Позначити цю папку тегом</translation>
+        <translation>Позначити цю теку міткою</translation>
     </message>
     <message>
         <location line="+326"/>
@@ -8238,13 +8242,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="+1"/>
         <source>File names or Folder paths</source>
-        <translation>Імена файлів або шляхи папок</translation>
+        <translation>Імена файлів або шляхи тек</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="+1"/>
         <source>Folder path only</source>
-        <translation>Тільки шлях папки</translation>
+        <translation>Тільки шлях теки</translation>
     </message>
     <message>
         <location line="-13"/>
@@ -8346,17 +8350,17 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+47"/>
         <source>Folder criteria</source>
-        <translation>Критерії папки</translation>
+        <translation>Критерії теки</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>only list folders in results</source>
-        <translation>показувати тільки папки в результатах</translation>
+        <translation>показувати тільки теки в результатах</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Tag</source>
-        <translation>Тег</translation>
+        <translation>Мітка</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -8520,7 +8524,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+4"/>
         <source>Folder not found.</source>
-        <translation>Папку не знайдено.</translation>
+        <translation>Теку не знайдено.</translation>
     </message>
     <message>
         <location line="+132"/>
@@ -8571,12 +8575,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+6"/>
         <source>Open folder</source>
-        <translation>Відкрити папку</translation>
+        <translation>Відкрити теку</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Explore folder</source>
-        <translation>Переглянути папку</translation>
+        <translation>Переглянути теку</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -8591,7 +8595,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+34"/>
         <source>Copy folder path</source>
-        <translation>Копіювати шлях папки</translation>
+        <translation>Копіювати шлях теки</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -8859,7 +8863,7 @@ Errors: %3</source>
     <message>
         <location line="+14"/>
         <source>Open folder</source>
-        <translation>Відкрити папку</translation>
+        <translation>Відкрити теку</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -8880,7 +8884,7 @@ Errors: %3</source>
     <message>
         <location filename="../qt_quick/PageSettings.qml" line="+10"/>
         <source>Settings</source>
-        <translation>Налаштування</translation>
+        <translation>Параметри</translation>
     </message>
     <message>
         <location line="+299"/>
@@ -8890,7 +8894,7 @@ Errors: %3</source>
     <message>
         <location line="+90"/>
         <source>Collection &amp; Database</source>
-        <translation>Колекція та база даних</translation>
+        <translation>Збірка та база даних</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -8919,7 +8923,7 @@ Errors: %3</source>
         <location line="+245"/>
         <location line="+51"/>
         <source>Collection</source>
-        <translation>Колекція</translation>
+        <translation>Збірка</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -8943,7 +8947,7 @@ Errors: %3</source>
     <message>
         <location line="+52"/>
         <source>Images folder</source>
-        <translation>Папка зображень</translation>
+        <translation>Тека зображень</translation>
     </message>
     <message>
         <location line="-255"/>
@@ -9018,7 +9022,7 @@ Errors: %3</source>
     <message>
         <location line="+12"/>
         <source>Collection Import &amp; Synchronization</source>
-        <translation>Імпорт та синхронізація колекції</translation>
+        <translation>Імпорт та синхронізація збірки</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -9153,7 +9157,7 @@ Errors: %3</source>
     <message>
         <location line="+103"/>
         <source>Select a folder</source>
-        <translation>Вибрати папку</translation>
+        <translation>Вибрати теку</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -9319,7 +9323,7 @@ Errors: %3</source>
     <message>
         <location line="+266"/>
         <source>Settings file</source>
-        <translation>Файл налаштувань</translation>
+        <translation>Файл параметрів</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -9481,34 +9485,34 @@ Errors: %3</source>
     <message>
         <location filename="../qt_quick/PageTagsForm.qml" line="+64"/>
         <source>Add a tag</source>
-        <translation>Додати тег</translation>
+        <translation>Додати мітку</translation>
     </message>
     <message>
         <location line="+4"/>
         <location line="+92"/>
         <source>Folder</source>
-        <translation>Папка</translation>
+        <translation>Тека</translation>
     </message>
     <message>
         <location line="-86"/>
         <source>Folder path</source>
-        <translation>Шлях до папки</translation>
+        <translation>Шлях до теки</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select a folder</source>
-        <translation>Вибрати папку</translation>
+        <translation>Вибрати теку</translation>
     </message>
     <message>
         <location line="+8"/>
         <location line="+78"/>
         <source>Tag</source>
-        <translation>Тег</translation>
+        <translation>Мітка</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Tag the folder</source>
-        <translation>Позначити папку тегом</translation>
+        <translation>Позначити теку міткою</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -9523,7 +9527,7 @@ Errors: %3</source>
     <message>
         <location line="+8"/>
         <source>Folder already tagged with %1.</source>
-        <translation>Папка вже має тег %1.</translation>
+        <translation>Тека вже має мітку %1.</translation>
     </message>
     <message>
         <source>Please enter a tag name.</source>
@@ -9532,7 +9536,7 @@ Errors: %3</source>
     <message>
         <location line="+26"/>
         <source>Current folders and tags</source>
-        <translation>Поточні папки та теги</translation>
+        <translation>Поточні теки та мітки</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -9542,12 +9546,12 @@ Errors: %3</source>
     <message>
         <location line="+41"/>
         <source>Remove this tag</source>
-        <translation>Видалити цей тег</translation>
+        <translation>Видалити цю мітку</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No tags</source>
-        <translation>Немає тегів</translation>
+        <translation>Немає міток</translation>
     </message>
 </context>
 <context>
@@ -9580,7 +9584,7 @@ Errors: %3</source>
     <message>
         <location line="+38"/>
         <source>Collection</source>
-        <translation>Колекція</translation>
+        <translation>Збірка</translation>
     </message>
 </context>
 <context>
@@ -9611,12 +9615,12 @@ Errors: %3</source>
     <message>
         <location line="+1"/>
         <source>Folder</source>
-        <translation>Папка</translation>
+        <translation>Тека</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tag</source>
-        <translation>Тег</translation>
+        <translation>Мітка</translation>
     </message>
 </context>
 </TS>

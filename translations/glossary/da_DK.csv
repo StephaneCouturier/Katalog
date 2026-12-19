@@ -6,7 +6,7 @@ Collection,Samling,samli,,
 Storage,Lager,lage,,
 Tag,Mærke,mærk,,Decided 2026-12-19: KDE word (#834); was Tag.
 Label,Etiket,etik,,
-Selection,Udvælgelse,udvælge,,To review: 'marke…' is also used (38% of texts). To review: 'venst…' is also used (25% of texts).
+Selection,Udvælgelse,udvælge,,"Decided 2026-12-19 (#834): KDE's 'Markering' means highlighted items, not Katalog's Selection (the devices chosen for a search); not adopted. To review: 'marke…' is also used (38% of texts). To review: 'venst…' is also used (25% of texts)."
 Search,Søg,søg,,
 Explore,Udforsk,udfor,,
 Statistics,Statistik,statis,,

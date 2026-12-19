@@ -2,11 +2,11 @@ term,approved,stems,forbidden,note
 Device,设备,设备,,
 Virtual device,虚拟设备,虚拟设备,,
 Catalog,目录,目录,,
-Collection,收藏,收藏,,To review: '集合…' is also used (47% of texts).
+Collection,集合,集合,收藏,Decided 2026-12-19 (#834): 收藏 means 'favourites'; the app uses 集合.
 Storage,存储,存储,,
-Tag,标签,标签,,To review: '标记…' is also used (22% of texts).
+Tag,标签,标签|标记,,Decided 2026-12-19 (#834): verb 标记 (to tag) accepted.
 Label,卷标,卷标,,Decided 2026-12-19: KDE word (#834); was 标签.
-Selection,选择,选择,,
+Selection,选择,选择|所选,,Decided 2026-12-19 (#834): 所选 (selected) accepted.
 Search,搜索,搜索,,
 Explore,浏览,浏览,,
 Statistics,统计,统计,,

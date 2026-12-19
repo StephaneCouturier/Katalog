@@ -181,7 +181,7 @@
     <message>
         <location line="+1"/>
         <source>Checksum</source>
-        <translation>Kontrollsumma</translation>
+        <translation>Checksumma</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -201,12 +201,12 @@
     <message>
         <location line="+3"/>
         <source>Tag</source>
-        <translation>Tagg</translation>
+        <translation>Etikett</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tag: %1</source>
-        <translation>Tagg: %1</translation>
+        <translation>Etikett: %1</translation>
     </message>
     <message>
         <location line="+262"/>
@@ -354,7 +354,7 @@ Välj ett annat namn och försök igen.</translation>
     <message>
         <location line="+15"/>
         <source>Verifying checksums: %1 / %2</source>
-        <translation>Verifierar kontrollsummor: %1 / %2</translation>
+        <translation>Verifierar checksummor: %1 / %2</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -428,7 +428,7 @@ Välj ett annat namn.</translation>
     <message>
         <location line="+4"/>
         <source>Include checksum: %1 → %2</source>
-        <translation>Inkludera kontrollsumma: %1 → %2</translation>
+        <translation>Inkludera checksumma: %1 → %2</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -931,7 +931,7 @@ Välj ett annat namn.</translation>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>Etikett</translation>
+        <translation>Beskrivning</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1021,7 +1021,7 @@ Välj ett annat namn.</translation>
     <message>
         <location line="+1"/>
         <source>Checksum</source>
-        <translation>Kontrollsumma</translation>
+        <translation>Checksumma</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1195,7 +1195,7 @@ Välj ett annat namn.</translation>
         <location line="-1619"/>
         <location line="+1641"/>
         <source>Tags</source>
-        <translation>Taggar</translation>
+        <translation>Etiketter</translation>
     </message>
     <message>
         <location line="-1628"/>
@@ -1225,12 +1225,12 @@ Välj ett annat namn.</translation>
     <message>
         <location line="+24"/>
         <source>Selection shown</source>
-        <translation>Markering visad</translation>
+        <translation>Urval visat</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Selection hidden</source>
-        <translation>Markering dold</translation>
+        <translation>Urval dolt</translation>
     </message>
     <message>
         <source>Card text size</source>
@@ -1738,7 +1738,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Välj databasen att skapa och öppna:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Katalogisera dina enheter för att söka, analysera och säkerhetskopiera dina filer.</translation>
     </message>
@@ -1753,7 +1753,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2346"/>
         <source>Include Checksum</source>
-        <translation>Inkludera kontrollsumma</translation>
+        <translation>Inkludera checksumma</translation>
     </message>
     <message>
         <location line="+525"/>
@@ -1764,7 +1764,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <location line="+15"/>
         <location line="+22"/>
         <source>Verify Checksums</source>
-        <translation>Verifiera kontrollsummor</translation>
+        <translation>Verifiera checksummor</translation>
     </message>
     <message>
         <location line="-45"/>
@@ -1781,12 +1781,12 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
     <message>
         <location line="+21"/>
         <source>No checksums to verify.</source>
-        <translation>Inga kontrollsummor att verifiera.</translation>
+        <translation>Inga checksummor att verifiera.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Verify checksums for %1 files?</source>
-        <translation>Verifiera kontrollsummor för %1 filer?</translation>
+        <translation>Verifiera checksummor för %1 filer?</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -1802,7 +1802,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
     <message>
         <location line="-4"/>
         <source>All checksums match.</source>
-        <translation>Alla kontrollsummor stämmer.</translation>
+        <translation>Alla checksummor stämmer.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1834,36 +1834,36 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <location line="+18"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-864"/>
         <source>Copy Checksum</source>
-        <translation>Kopiera kontrollsumma</translation>
+        <translation>Kopiera checksumma</translation>
     </message>
     <message>
         <location line="-8"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-8"/>
         <source>Calculate Checksum</source>
-        <translation>Beräkna kontrollsumma</translation>
+        <translation>Beräkna checksumma</translation>
     </message>
     <message>
         <location line="+13"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+13"/>
         <source>Verify Checksum</source>
-        <translation>Verifiera kontrollsumma</translation>
+        <translation>Verifiera checksumma</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1256"/>
         <source>Verifying checksum...</source>
-        <translation>Verifierar kontrollsumma...</translation>
+        <translation>Verifierar checksumma...</translation>
     </message>
     <message>
         <location line="+43"/>
         <location line="+58"/>
         <location line="+68"/>
         <source>Checksum saved to database.</source>
-        <translation>Kontrollsumma sparad i databasen.</translation>
+        <translation>Checksumma sparad i databasen.</translation>
     </message>
     <message>
         <location line="-124"/>
         <source>Checksums match.</source>
-        <translation>Kontrollsummorna stämmer.</translation>
+        <translation>Checksummorna stämmer.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1874,7 +1874,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
     <message>
         <location line="-100"/>
         <source>Checksums do not match.</source>
-        <translation>Kontrollsummorna stämmer inte.</translation>
+        <translation>Checksummorna stämmer inte.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1889,7 +1889,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
     <message>
         <location line="+4"/>
         <source>Update Checksum</source>
-        <translation>Uppdatera kontrollsumma</translation>
+        <translation>Uppdatera checksumma</translation>
     </message>
     <message>
         <location line="+35"/>
@@ -1899,12 +1899,12 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
     <message>
         <location line="+4"/>
         <source>Calculating checksum...</source>
-        <translation>Beräknar kontrollsumma...</translation>
+        <translation>Beräknar checksumma...</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Checksum calculation failed.</source>
-        <translation>Beräkning av kontrollsumma misslyckades.</translation>
+        <translation>Beräkning av checksumma misslyckades.</translation>
     </message>
     <message>
         <source>Invalid database hostname.</source>
@@ -1944,7 +1944,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>Den här samlingen skapades med Katalog version %1, som inte längre stöds.&lt;br/&gt;&lt;br/&gt;För att konvertera den, öppna den med Katalog 2.10 först.&lt;br/&gt;&lt;br/&gt;Välj en annan samlingskatalog.</translation>
+        <translation>Den här samlingen skapades med Katalog version %1, som inte längre stöds.&lt;br/&gt;&lt;br/&gt;För att konvertera den, öppna den med Katalog 2.10 först.&lt;br/&gt;&lt;br/&gt;Välj en annan samlingsmapp.</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -1955,7 +1955,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
     <message>
         <location line="+19"/>
         <source>Checksums Calculated</source>
-        <translation>Kontrollsummor beräknade</translation>
+        <translation>Checksummor beräknade</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-5542"/>
@@ -1963,12 +1963,12 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1324"/>
         <location filename="../core/search.cpp" line="+251"/>
         <source>Checksum</source>
-        <translation>Kontrollsumma</translation>
+        <translation>Checksumma</translation>
     </message>
     <message>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Checksum Date</source>
-        <translation>Kontrollsumma datum</translation>
+        <translation>Checksumma datum</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
@@ -1995,7 +1995,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <location line="+2778"/>
         <location line="+2135"/>
         <source>Include files checksum</source>
-        <translation>Inkludera filers kontrollsumma</translation>
+        <translation>Inkludera filers checksumma</translation>
     </message>
     <message>
         <location line="-202"/>
@@ -2074,7 +2074,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
     <message>
         <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
-        <translation>Fillistan är sparad. Genomsökningen av metadata och kontrollsummor är ofullständig och fortsätter när katalogen uppdateras.</translation>
+        <translation>Fillistan är sparad. Genomsökningen av metadata och checksummor är ofullständig och fortsätter när katalogen uppdateras.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2084,7 +2084,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
     <message>
         <location line="+3"/>
         <source>The file list is saved. Checksum scanning is incomplete and continues when the catalog is updated.</source>
-        <translation>Fillistan är sparad. Genomsökningen av kontrollsummor är ofullständig och fortsätter när katalogen uppdateras.</translation>
+        <translation>Fillistan är sparad. Genomsökningen av checksummor är ofullständig och fortsätter när katalogen uppdateras.</translation>
     </message>
     <message>
         <location line="+474"/>
@@ -2382,7 +2382,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
         <source>Invalid Collection Folder</source>
-        <translation>Ogiltig Samplingsmapp</translation>
+        <translation>Ogiltig samlingsmapp</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3536,32 +3536,32 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
     <message>
         <location line="+97"/>
         <source>Tags</source>
-        <translation>Taggar</translation>
+        <translation>Etiketter</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Tagga mappar för sökning och statistik</translation>
+        <translation>Sätt etiketter på mappar för sökning och statistik</translation>
     </message>
     <message>
         <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Lägg till taggen till denna mapp</translation>
+        <translation>Lägg till etiketten till denna mapp</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Tagga mappen</translation>
+        <translation>Sätt etikett på mappen</translation>
     </message>
     <message>
         <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Aktuella mappar och taggar</translation>
+        <translation>Aktuella mappar och etiketter</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Välj en tagg</translation>
+        <translation>Välj en etikett</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -3573,13 +3573,13 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
     <message>
         <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Befintliga taggar</translation>
+        <translation>Befintliga etiketter</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Ladda om filen som lagrar taggarna</translation>
+        <translation>Ladda om filen som lagrar etiketterna</translation>
     </message>
     <message>
         <location line="+1017"/>
@@ -4066,7 +4066,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <location line="-3065"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>Etikett</translation>
+        <translation>Beskrivning</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -4865,7 +4865,7 @@ Delning utfördes inte.</translation>
     <message>
         <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Tagg vald</translation>
+        <translation>Etikett vald</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -5074,7 +5074,7 @@ Delning utfördes inte.</translation>
         <location line="+4008"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>Tagg</translation>
+        <translation>Etikett</translation>
     </message>
     <message>
         <location line="+147"/>
@@ -5170,7 +5170,7 @@ Delning utfördes inte.</translation>
     <message>
         <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Välj att använda taggar för att filtrera resultat</translation>
+        <translation>Välj att använda etiketter för att filtrera resultat</translation>
     </message>
     <message>
         <location line="-3297"/>
@@ -5261,7 +5261,7 @@ till papperskorgen?</translation>
     <message>
         <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Tagga denna mapp</translation>
+        <translation>Sätt etikett på denna mapp</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
@@ -5557,7 +5557,7 @@ till papperskorgen?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Ta bort denna tagg</translation>
+        <translation>Ta bort denna etikett</translation>
     </message>
     <message>
         <source>Catalog with results</source>
@@ -7097,7 +7097,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="+5"/>
         <source>Include checksum</source>
-        <translation>Inkludera kontrollsumma</translation>
+        <translation>Inkludera checksumma</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -7209,9 +7209,13 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Kommentar</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Plats</translation>
+        <translation type="vanished">Plats</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Sökväg</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7306,7 +7310,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="+5"/>
         <source>Include checksum</source>
-        <translation>Inkludera kontrollsumma</translation>
+        <translation>Inkludera checksumma</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -7358,7 +7362,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>Etikett</translation>
+        <translation>Beskrivning</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7471,12 +7475,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="+23"/>
         <source>Verify Checksums</source>
-        <translation>Verifiera kontrollsummor</translation>
+        <translation>Verifiera checksummor</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Verify checksums for &lt;b&gt;%1&lt;/b&gt;?</source>
-        <translation>Verifiera kontrollsummor för &lt;b&gt;%1&lt;/b&gt;?</translation>
+        <translation>Verifiera checksummor för &lt;b&gt;%1&lt;/b&gt;?</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7486,7 +7490,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="+12"/>
         <source>No checksums are stored for this catalog.</source>
-        <translation>Inga kontrollsummor är lagrade för denna katalog.</translation>
+        <translation>Inga checksummor är lagrade för denna katalog.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7511,7 +7515,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="+12"/>
         <source>Checksum Verification</source>
-        <translation>Verifiering av kontrollsumma</translation>
+        <translation>Verifiering av checksumma</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -7565,7 +7569,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="+206"/>
         <source>Filter from Selection</source>
-        <translation>Filtrera från markering</translation>
+        <translation>Filtrera från urval</translation>
     </message>
     <message>
         <location line="-47"/>
@@ -7691,7 +7695,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="-17"/>
         <source>Verify Checksums</source>
-        <translation>Verifiera kontrollsummor</translation>
+        <translation>Verifiera checksummor</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7847,17 +7851,17 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <location line="+27"/>
         <location line="+45"/>
         <source>Calculate Checksum</source>
-        <translation>Beräkna kontrollsumma</translation>
+        <translation>Beräkna checksumma</translation>
     </message>
     <message>
         <location line="-23"/>
         <source>Verify Checksum</source>
-        <translation>Verifiera kontrollsumma</translation>
+        <translation>Verifiera checksumma</translation>
     </message>
     <message>
         <location line="+130"/>
         <source>Checksum</source>
-        <translation>Kontrollsumma</translation>
+        <translation>Checksumma</translation>
     </message>
     <message>
         <location line="-187"/>
@@ -7890,7 +7894,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="+8"/>
         <source>Copy Checksum</source>
-        <translation>Kopiera kontrollsumma</translation>
+        <translation>Kopiera checksumma</translation>
     </message>
     <message>
         <source>Calculate Checksum (SHA-256)</source>
@@ -7974,12 +7978,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="+32"/>
         <source>Checksum saved to database.</source>
-        <translation>Kontrollsumma sparad i databasen.</translation>
+        <translation>Checksumma sparad i databasen.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Checksums match.</source>
-        <translation>Kontrollsummorna stämmer.</translation>
+        <translation>Checksummorna stämmer.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -7989,27 +7993,27 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="+4"/>
         <source>Checksum copied to clipboard</source>
-        <translation>Kontrollsumma kopierad till urklipp</translation>
+        <translation>Checksumma kopierad till urklipp</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Checksum Mismatch</source>
-        <translation>Kontrollsumman matchar inte</translation>
+        <translation>Checksumman matchar inte</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Update Checksum</source>
-        <translation>Uppdatera kontrollsumma</translation>
+        <translation>Uppdatera checksumma</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Checksum saved to database</source>
-        <translation>Kontrollsumma sparad i databasen</translation>
+        <translation>Checksumma sparad i databasen</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Checksums do not match.</source>
-        <translation>Kontrollsummorna stämmer inte.</translation>
+        <translation>Checksummorna stämmer inte.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8027,7 +8031,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location filename="../qt_quick/PageExploreFolders.qml" line="+25"/>
         <source>Tag this folder</source>
-        <translation>Tagga denna mapp</translation>
+        <translation>Sätt etikett på denna mapp</translation>
     </message>
     <message>
         <location line="+326"/>
@@ -8356,7 +8360,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="+12"/>
         <source>Tag</source>
-        <translation>Tagg</translation>
+        <translation>Etikett</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -8385,7 +8389,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <location line="-96"/>
         <location line="+134"/>
         <source>Checksum</source>
-        <translation>Kontrollsumma</translation>
+        <translation>Checksumma</translation>
     </message>
     <message>
         <location line="-120"/>
@@ -8475,23 +8479,23 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <location line="+929"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
-        <translation>Verifiera kontrollsummor</translation>
+        <translation>Verifiera checksummor</translation>
     </message>
     <message>
         <location line="-431"/>
         <location line="+53"/>
         <source>Calculate Checksum</source>
-        <translation>Beräkna kontrollsumma</translation>
+        <translation>Beräkna checksumma</translation>
     </message>
     <message>
         <location line="-22"/>
         <source>Verify Checksum</source>
-        <translation>Verifiera kontrollsumma</translation>
+        <translation>Verifiera checksumma</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>Checksum</source>
-        <translation>Kontrollsumma</translation>
+        <translation>Checksumma</translation>
     </message>
     <message>
         <location line="+200"/>
@@ -8561,7 +8565,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="+369"/>
         <source>(no selection)</source>
-        <translation>(inget val)</translation>
+        <translation>(inget urval)</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -8638,13 +8642,13 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="-42"/>
         <source>Copy Checksum</source>
-        <translation>Kopiera kontrollsumma</translation>
+        <translation>Kopiera checksumma</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+100"/>
         <source>Checksum copied to clipboard</source>
-        <translation>Kontrollsumma kopierad till urklipp</translation>
+        <translation>Checksumma kopierad till urklipp</translation>
     </message>
     <message>
         <source>Verify Checksum (SHA-256)</source>
@@ -8697,12 +8701,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="+37"/>
         <source>Checksum saved to database.</source>
-        <translation>Kontrollsumma sparad i databasen.</translation>
+        <translation>Checksumma sparad i databasen.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Checksums match.</source>
-        <translation>Kontrollsummorna stämmer.</translation>
+        <translation>Checksummorna stämmer.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -8712,12 +8716,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="+15"/>
         <source>Checksum Mismatch</source>
-        <translation>Kontrollsumman matchar inte</translation>
+        <translation>Checksumman matchar inte</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Update Checksum</source>
-        <translation>Uppdatera kontrollsumma</translation>
+        <translation>Uppdatera checksumma</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -8728,12 +8732,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     <message>
         <location line="-45"/>
         <source>Checksum saved to database</source>
-        <translation>Kontrollsumma sparad i databasen</translation>
+        <translation>Checksumma sparad i databasen</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Checksums do not match.</source>
-        <translation>Kontrollsummorna stämmer inte.</translation>
+        <translation>Checksummorna stämmer inte.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8791,7 +8795,7 @@ New checksums calculated: %3
 Errors: %4</source>
         <translation>Matchade: %1
 Matchade inte: %2
-Nya kontrollsummor beräknade: %3
+Nya checksummor beräknade: %3
 Fel: %4</translation>
     </message>
     <message>
@@ -8821,7 +8825,7 @@ Fel: %3</translation>
     <message>
         <location line="+2"/>
         <source>Calculate and verify checksums for all %1 result(s)?</source>
-        <translation>Beräkna och verifiera kontrollsummor för alla %1 resultat?</translation>
+        <translation>Beräkna och verifiera checksummor för alla %1 resultat?</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -9481,7 +9485,7 @@ Fel: %3</translation>
     <message>
         <location filename="../qt_quick/PageTagsForm.qml" line="+64"/>
         <source>Add a tag</source>
-        <translation>Lägg till en tagg</translation>
+        <translation>Lägg till en etikett</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -9503,22 +9507,22 @@ Fel: %3</translation>
         <location line="+8"/>
         <location line="+78"/>
         <source>Tag</source>
-        <translation>Tagg</translation>
+        <translation>Etikett</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Tag the folder</source>
-        <translation>Tagga mappen</translation>
+        <translation>Sätt etikett på mappen</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a folder to tag.</source>
-        <translation>Välj eller ange en mapp att tagga.</translation>
+        <translation>Välj eller ange en mapp att sätta etikett på.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a tag name.</source>
-        <translation>Välj eller ange ett taggnamn.</translation>
+        <translation>Välj eller ange ett etikettnamn.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -9532,7 +9536,7 @@ Fel: %3</translation>
     <message>
         <location line="+26"/>
         <source>Current folders and tags</source>
-        <translation>Aktuella mappar och taggar</translation>
+        <translation>Aktuella mappar och etiketter</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -9542,12 +9546,12 @@ Fel: %3</translation>
     <message>
         <location line="+41"/>
         <source>Remove this tag</source>
-        <translation>Ta bort denna tagg</translation>
+        <translation>Ta bort denna etikett</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No tags</source>
-        <translation>Inga taggar</translation>
+        <translation>Inga etiketter</translation>
     </message>
 </context>
 <context>
@@ -9616,7 +9620,7 @@ Fel: %3</translation>
     <message>
         <location line="+1"/>
         <source>Tag</source>
-        <translation>Tagg</translation>
+        <translation>Etikett</translation>
     </message>
 </context>
 </TS>

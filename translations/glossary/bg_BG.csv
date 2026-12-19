@@ -3,12 +3,12 @@ Device,Устройство,устройс,,
 Virtual device,Виртуално устройство,виртуа|устройс,,To review: no consistent wording found.
 Catalog,Каталог,катал,,
 Collection,Колекция,колекц,,
-Storage,Съхранение,съхране,,
+Storage,Съхранение,съхране|съхранител,,Decided 2026-12-19 (#834): 'съхранително устройство' (storage device) accepted.
 Tag,Етикет,етик,,
-Label,Етикет,етик,,
-Selection,Избор,избо,,
-Search,Търсене,търсе,,
-Explore,Разглеждане,разглежд,,
+Label,Надпис,надпис,,Decided 2026-12-19 (#834): distinct from Tag 'Етикет' (KDE uses Етикет for both; Katalog shows both).
+Selection,Избор,избо,,"Decided 2026-12-19 (#834): KDE's 'Селекция' means highlighted items, not Katalog's Selection (the devices chosen for a search); not adopted."
+Search,Търсене,търсе|търс,,Decided 2026-12-19 (#834): verb forms 'търси/търсите' accepted.
+Explore,Разглеждане,разглежд|разгл,,Decided 2026-12-19 (#834): verb 'Разгледай' accepted.
 Statistics,Статистики,статист,,
 Backup,Резервно копие,резерв|копи,,
 Snapshot,Снимка,сним,,To review: 'отпеч…' is also used (25% of texts).

@@ -2,8 +2,8 @@ term,approved,stems,forbidden,note
 Device,Zariadenie,zariade,,
 Virtual device,Virtuálne zariadenie,virtuá|zariade,,
 Catalog,Katalóg,katal,,
-Collection,Kolekcie,kolekc,,"To review: most texts use 'kolekcie' (62%), the single-word translation is 'Zbierka'. Approved set to the majority; its base form is to confirm. To review: 'zbier…' is also used (38% of texts)."
-Storage,Úložisko,úložis,,
+Collection,Kolekcia,kolekci,,Decided 2026-12-19 (#834): singular form; 22 of 35 texts use kolekcia.
+Storage,Úložisko,úložis|úlož,,Decided 2026-12-19 (#834): 'úložné zariadenie' (storage device) accepted.
 Tag,Štítok,štít,,Decided 2026-12-19: KDE word (#834); was Značka.
 Label,Menovka,menov,,Decided 2026-12-19: KDE word (#834); was Štítok.
 Selection,Výber,výbe,,

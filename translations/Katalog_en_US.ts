@@ -1683,7 +1683,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6917,7 +6917,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+13"/>
-        <source>Location</source>
+        <source>Path</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

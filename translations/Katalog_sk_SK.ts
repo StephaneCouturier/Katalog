@@ -201,22 +201,22 @@
     <message>
         <location line="+3"/>
         <source>Tag</source>
-        <translation>Značka</translation>
+        <translation>Štítok</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tag: %1</source>
-        <translation>Značka: %1</translation>
+        <translation>Štítok: %1</translation>
     </message>
     <message>
         <location line="+262"/>
         <source>Memory collection opened: %1</source>
-        <translation>Pamäťová zbierka otvorená: %1</translation>
+        <translation>Pamäťová kolekcia otvorená: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Failed to open Memory collection: %1</source>
-        <translation>Nepodarilo sa otvoriť pamäťovú zbierku: %1</translation>
+        <translation>Nepodarilo sa otvoriť pamäťovú kolekciu: %1</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -792,17 +792,17 @@ Zvoľte iný názov.</translation>
     <message>
         <location filename="../core/collection.cpp" line="+2785"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
-        <translation>Tento priečinok obsahuje súbory zbierky v režime pamäte, ale momentálne ste v režime súborov.&lt;br/&gt;Prepnite do režimu pamäte alebo vyberte iný priečinok.</translation>
+        <translation>Tento priečinok obsahuje súbory kolekcie v režime pamäte, ale momentálne ste v režime súborov.&lt;br/&gt;Prepnite do režimu pamäte alebo vyberte iný priečinok.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>This folder contains File mode collection files, but you are currently in Memory mode.&lt;br/&gt;Switch to File mode or select a different folder.</source>
-        <translation>Tento priečinok obsahuje súbory zbierky v režime súborov, ale momentálne ste v režime pamäte.&lt;br/&gt;Prepnite do režimu súborov alebo vyberte iný priečinok.</translation>
+        <translation>Tento priečinok obsahuje súbory kolekcie v režime súborov, ale momentálne ste v režime pamäte.&lt;br/&gt;Prepnite do režimu súborov alebo vyberte iný priečinok.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>This folder contains user data and is not suitable for a collection.&lt;br/&gt;Collections should be stored in dedicated folders to avoid mixing with personal files.</source>
-        <translation>Tento priečinok obsahuje používateľské údaje a nie je vhodný pre zbierku.&lt;br/&gt;Zbierky by mali byť uložené vo vyhradených priečinkoch, aby sa predišlo miešaniu s osobnými súbormi.</translation>
+        <translation>Tento priečinok obsahuje používateľské údaje a nie je vhodný pre kolekciu.&lt;br/&gt;Kolekcie by mali byť uložené vo vyhradených priečinkoch, aby sa predišlo miešaniu s osobnými súbormi.</translation>
     </message>
 </context>
 <context>
@@ -931,7 +931,7 @@ Zvoľte iný názov.</translation>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>Štítok</translation>
+        <translation>Menovka</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1138,7 +1138,7 @@ Zvoľte iný názov.</translation>
     <message>
         <location line="+11"/>
         <source>Collection Folder...</source>
-        <translation>Priečinok zbierky...</translation>
+        <translation>Priečinok kolekcie...</translation>
     </message>
     <message>
         <location line="-7"/>
@@ -1154,7 +1154,7 @@ Zvoľte iný názov.</translation>
     <message>
         <location line="+8"/>
         <source>Recent collections</source>
-        <translation>Nedávne zbierky</translation>
+        <translation>Nedávne kolekcie</translation>
     </message>
     <message>
         <location line="+66"/>
@@ -1195,7 +1195,7 @@ Zvoľte iný názov.</translation>
         <location line="-1619"/>
         <location line="+1641"/>
         <source>Tags</source>
-        <translation>Značky</translation>
+        <translation>Štítky</translation>
     </message>
     <message>
         <location line="-1628"/>
@@ -1345,7 +1345,7 @@ Zvoľte iný názov.</translation>
     <message>
         <location line="+48"/>
         <source>A snapshot of this collection was recorded:</source>
-        <translation>Bola zaznamenaná snímka tejto zbierky:</translation>
+        <translation>Bola zaznamenaná snímka tejto kolekcie:</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1725,7 +1725,7 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
     <message>
         <location line="+102"/>
         <source>Select Collection Folder</source>
-        <translation>Vyberte priečinok zbierky</translation>
+        <translation>Vyberte priečinok kolekcie</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -1738,7 +1738,7 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
         <translation>Vyberte databázu na vytvorenie a otvorenie:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Katalogizujte svoje zariadenia na vyhľadávanie, analýzu a zálohovanie súborov.</translation>
     </message>
@@ -3536,32 +3536,32 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
     <message>
         <location line="+97"/>
         <source>Tags</source>
-        <translation>Značky</translation>
+        <translation>Štítky</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Označiť priečinky pre vyhľadávanie a štatistiky</translation>
+        <translation>Priradiť priečinkom štítky pre vyhľadávanie a štatistiky</translation>
     </message>
     <message>
         <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Pridať značku k tomuto priečinku</translation>
+        <translation>Pridať štítok k tomuto priečinku</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Označiť priečinok</translation>
+        <translation>Priradiť priečinku štítok</translation>
     </message>
     <message>
         <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Aktuálne priečinky a značky</translation>
+        <translation>Aktuálne priečinky a štítky</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Vybrať značku</translation>
+        <translation>Vybrať štítok</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -3573,13 +3573,13 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
     <message>
         <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Existujúce značky</translation>
+        <translation>Existujúce štítky</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Znovu načítať súbor obsahujúci značky</translation>
+        <translation>Znovu načítať súbor obsahujúci štítky</translation>
     </message>
     <message>
         <location line="+1017"/>
@@ -4066,7 +4066,7 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
         <location line="-3065"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>Štítok</translation>
+        <translation>Menovka</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -4865,7 +4865,7 @@ Rozdelenie nebolo vykonané.</translation>
     <message>
         <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Vybraná značka</translation>
+        <translation>Vybraný štítok</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -5074,7 +5074,7 @@ Rozdelenie nebolo vykonané.</translation>
         <location line="+4008"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>Značka</translation>
+        <translation>Štítok</translation>
     </message>
     <message>
         <location line="+147"/>
@@ -5106,7 +5106,7 @@ Rozdelenie nebolo vykonané.</translation>
         <location line="+90"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>Vybrať alebo vytvoriť súbor databázy pre túto zbierku</translation>
+        <translation>Vybrať alebo vytvoriť súbor databázy pre túto kolekciu</translation>
     </message>
     <message>
         <location line="-4"/>
@@ -5170,7 +5170,7 @@ Rozdelenie nebolo vykonané.</translation>
     <message>
         <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Vyberte použitie značiek na filtrovanie výsledkov</translation>
+        <translation>Vyberte použitie štítkov na filtrovanie výsledkov</translation>
     </message>
     <message>
         <location line="-3297"/>
@@ -5261,7 +5261,7 @@ do koša?</translation>
     <message>
         <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Označiť tento priečinok</translation>
+        <translation>Priradiť tomuto priečinku štítok</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
@@ -5557,7 +5557,7 @@ do koša?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Odstrániť túto značku</translation>
+        <translation>Odstrániť tento štítok</translation>
     </message>
     <message>
         <source>Catalog with results</source>
@@ -7209,9 +7209,13 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Komentár</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Umiestnenie</translation>
+        <translation type="vanished">Umiestnenie</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Cesta</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7358,7 +7362,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>Štítok</translation>
+        <translation>Menovka</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -8027,7 +8031,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
     <message>
         <location filename="../qt_quick/PageExploreFolders.qml" line="+25"/>
         <source>Tag this folder</source>
-        <translation>Označiť tento priečinok</translation>
+        <translation>Priradiť tomuto priečinku štítok</translation>
     </message>
     <message>
         <location line="+326"/>
@@ -8356,7 +8360,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
     <message>
         <location line="+12"/>
         <source>Tag</source>
-        <translation>Značka</translation>
+        <translation>Štítok</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -8890,7 +8894,7 @@ Chyby: %3</translation>
     <message>
         <location line="+90"/>
         <source>Collection &amp; Database</source>
-        <translation>Zbierka a databáza</translation>
+        <translation>Kolekcia a databáza</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -8919,7 +8923,7 @@ Chyby: %3</translation>
         <location line="+245"/>
         <location line="+51"/>
         <source>Collection</source>
-        <translation>Zbierka</translation>
+        <translation>Kolekcia</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -9018,7 +9022,7 @@ Chyby: %3</translation>
     <message>
         <location line="+12"/>
         <source>Collection Import &amp; Synchronization</source>
-        <translation>Import a synchronizácia zbierky</translation>
+        <translation>Import a synchronizácia kolekcie</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -9481,7 +9485,7 @@ Chyby: %3</translation>
     <message>
         <location filename="../qt_quick/PageTagsForm.qml" line="+64"/>
         <source>Add a tag</source>
-        <translation>Pridať značku</translation>
+        <translation>Pridať štítok</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -9503,22 +9507,22 @@ Chyby: %3</translation>
         <location line="+8"/>
         <location line="+78"/>
         <source>Tag</source>
-        <translation>Značka</translation>
+        <translation>Štítok</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Tag the folder</source>
-        <translation>Označiť priečinok</translation>
+        <translation>Priradiť priečinku štítok</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a folder to tag.</source>
-        <translation>Vyberte alebo zadajte priečinok na označenie.</translation>
+        <translation>Vyberte alebo zadajte priečinok, ktorému sa priradí štítok.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a tag name.</source>
-        <translation>Vyberte alebo zadajte názov značky.</translation>
+        <translation>Vyberte alebo zadajte názov štítka.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -9532,7 +9536,7 @@ Chyby: %3</translation>
     <message>
         <location line="+26"/>
         <source>Current folders and tags</source>
-        <translation>Aktuálne priečinky a značky</translation>
+        <translation>Aktuálne priečinky a štítky</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -9542,12 +9546,12 @@ Chyby: %3</translation>
     <message>
         <location line="+41"/>
         <source>Remove this tag</source>
-        <translation>Odstrániť túto značku</translation>
+        <translation>Odstrániť tento štítok</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No tags</source>
-        <translation>Žiadne značky</translation>
+        <translation>Žiadne štítky</translation>
     </message>
 </context>
 <context>
@@ -9580,7 +9584,7 @@ Chyby: %3</translation>
     <message>
         <location line="+38"/>
         <source>Collection</source>
-        <translation>Zbierka</translation>
+        <translation>Kolekcia</translation>
     </message>
 </context>
 <context>
@@ -9616,7 +9620,7 @@ Chyby: %3</translation>
     <message>
         <location line="+1"/>
         <source>Tag</source>
-        <translation>Značka</translation>
+        <translation>Štítok</translation>
     </message>
 </context>
 </TS>

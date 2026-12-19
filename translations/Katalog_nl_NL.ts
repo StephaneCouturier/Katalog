@@ -492,7 +492,7 @@ Kies een andere naam.</translation>
         <location line="+22"/>
         <location line="+19"/>
         <source>Collection Import</source>
-        <translation>Collectie importeren</translation>
+        <translation>Verzameling importeren</translation>
     </message>
     <message>
         <location line="-38"/>
@@ -557,7 +557,7 @@ Kies een andere naam.</translation>
         <location line="+14"/>
         <location line="+19"/>
         <source>Collection Update</source>
-        <translation>Collectie bijwerken</translation>
+        <translation>Verzameling bijwerken</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -659,7 +659,7 @@ Kies een andere naam.</translation>
     <message>
         <location line="+0"/>
         <source>Backup</source>
-        <translation>Back-up</translation>
+        <translation>Reservekopie</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -711,12 +711,12 @@ Kies een andere naam.</translation>
     <message>
         <location line="+13"/>
         <source>Failed to generate Backup profile</source>
-        <translation>Genereren van back-upprofiel mislukt</translation>
+        <translation>Genereren van reservekopieprofiel mislukt</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Backup profile created.</source>
-        <translation>Back-upprofiel aangemaakt.</translation>
+        <translation>Reservekopieprofiel aangemaakt.</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -792,17 +792,17 @@ Kies een andere naam.</translation>
     <message>
         <location filename="../core/collection.cpp" line="+2785"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
-        <translation>Deze map bevat collectiebestanden in geheugenmodus, maar u bent momenteel in bestandsmodus.&lt;br/&gt;Schakel over naar geheugenmodus of selecteer een andere map.</translation>
+        <translation>Deze map bevat verzamelingsbestanden in geheugenmodus, maar u bent momenteel in bestandsmodus.&lt;br/&gt;Schakel over naar geheugenmodus of selecteer een andere map.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>This folder contains File mode collection files, but you are currently in Memory mode.&lt;br/&gt;Switch to File mode or select a different folder.</source>
-        <translation>Deze map bevat collectiebestanden in bestandsmodus, maar u bent momenteel in geheugenmodus.&lt;br/&gt;Schakel over naar bestandsmodus of selecteer een andere map.</translation>
+        <translation>Deze map bevat verzamelingsbestanden in bestandsmodus, maar u bent momenteel in geheugenmodus.&lt;br/&gt;Schakel over naar bestandsmodus of selecteer een andere map.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>This folder contains user data and is not suitable for a collection.&lt;br/&gt;Collections should be stored in dedicated folders to avoid mixing with personal files.</source>
-        <translation>Deze map bevat gebruikersgegevens en is niet geschikt voor een collectie.&lt;br/&gt;Collecties moeten worden opgeslagen in speciale mappen om vermenging met persoonlijke bestanden te voorkomen.</translation>
+        <translation>Deze map bevat gebruikersgegevens en is niet geschikt voor een verzameling.&lt;br/&gt;Verzamelingen moeten worden opgeslagen in speciale mappen om vermenging met persoonlijke bestanden te voorkomen.</translation>
     </message>
 </context>
 <context>
@@ -1183,7 +1183,7 @@ Kies een andere naam.</translation>
         <location line="-1351"/>
         <location line="+1672"/>
         <source>Backup</source>
-        <translation>Back-up</translation>
+        <translation>Reservekopie</translation>
     </message>
     <message>
         <location line="-1667"/>
@@ -1345,7 +1345,7 @@ Kies een andere naam.</translation>
     <message>
         <location line="+48"/>
         <source>A snapshot of this collection was recorded:</source>
-        <translation>Er is een momentopname van deze verzameling vastgelegd:</translation>
+        <translation>Er is een snapshot van deze verzameling vastgelegd:</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1738,9 +1738,9 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Selecteer de database om te maken en openen:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
-        <translation>Catalogiseer uw apparaten om uw bestanden te zoeken, analyseren en back-uppen.</translation>
+        <translation>Catalogiseer uw apparaten om uw bestanden te zoeken, analyseren en er reservekopieën van te maken.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -1944,7 +1944,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>Deze collectie is aangemaakt met Katalog versie %1, die niet meer wordt ondersteund.&lt;br/&gt;&lt;br/&gt;Om deze te converteren, opent u deze eerst met Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Selecteer een andere collectiemap.</translation>
+        <translation>Deze verzameling is aangemaakt met Katalog versie %1, die niet meer wordt ondersteund.&lt;br/&gt;&lt;br/&gt;Om deze te converteren, opent u deze eerst met Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Selecteer een andere verzamelingsmap.</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2017,7 +2017,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <location line="+38"/>
         <location line="+30"/>
         <source>Backup</source>
-        <translation>Back-up</translation>
+        <translation>Reservekopie</translation>
     </message>
     <message>
         <location line="-867"/>
@@ -2050,12 +2050,12 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+295"/>
         <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>Geen back-uplinks gevonden.</translation>
+        <translation>Geen reservekopielinks gevonden.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>Back-upprofiel aangemaakt.</translation>
+        <translation>Reservekopieprofiel aangemaakt.</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2382,7 +2382,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-430"/>
         <source>Invalid Collection Folder</source>
-        <translation>Ongeldige collectiemap</translation>
+        <translation>Ongeldige verzamelingsmap</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2392,12 +2392,12 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     <message>
         <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Kies voor uw eerste collectie een geschikte map.</translation>
+        <translation>&lt;br/&gt;&lt;br/&gt;Kies voor uw eerste verzameling een geschikte map.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>Nieuwe collectie hier maken</translation>
+        <translation>Nieuwe verzameling hier maken</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2697,7 +2697,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     <message>
         <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>Herlaad alle collectiegegevens</translation>
+        <translation>Herlaad alle verzamelingsgegevens</translation>
     </message>
     <message>
         <location line="+1277"/>
@@ -2760,7 +2760,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     <message>
         <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>Back-up &amp; archief-koppelingen voor apparaat</translation>
+        <translation>Reservekopie- en archiefkoppelingen voor apparaat</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -3340,7 +3340,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     <message>
         <location line="-694"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>Leg de waarden van alle apparaten vast voor statistieken over de volledige collectie.</translation>
+        <translation>Leg de waarden van alle apparaten vast voor statistieken over de volledige verzameling.</translation>
     </message>
     <message>
         <location line="+839"/>
@@ -3467,7 +3467,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     <message>
         <location line="+3"/>
         <source>View collection statistics</source>
-        <translation>Collectiestatistieken bekijken</translation>
+        <translation>Verzamelingsstatistieken bekijken</translation>
     </message>
     <message>
         <location line="+150"/>
@@ -3643,7 +3643,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>Voorbeeld back-up</translation>
+        <translation>Voorbeeld reservekopie</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -3652,7 +3652,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <location line="+993"/>
         <location line="+14"/>
         <source>Run Backup</source>
-        <translation>Back-up uitvoeren</translation>
+        <translation>Reservekopie maken</translation>
     </message>
     <message>
         <location line="+76"/>
@@ -3846,7 +3846,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     <message>
         <location line="-830"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>De collectiegegevens worden opgeslagen in een SQLite .db-bestand.</translation>
+        <translation>De verzamelingsgegevens worden opgeslagen in een SQLite .db-bestand.</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -3862,7 +3862,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     <message>
         <location line="+219"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>Exporteren om de collectie te converteren en openen in &quot;Bestand&quot;-modus.</translation>
+        <translation>Exporteren om de verzameling te converteren en openen in &quot;Bestand&quot;-modus.</translation>
     </message>
     <message>
         <location line="-168"/>
@@ -3884,7 +3884,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     <message>
         <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>De collectiegegevens worden opgeslagen in een database gehost op een lokale of externe server.</translation>
+        <translation>De verzamelingsgegevens worden opgeslagen in een database gehost op een lokale of externe server.</translation>
     </message>
     <message>
         <location line="+163"/>
@@ -3920,13 +3920,13 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     <message>
         <location line="-831"/>
         <source>Collection folder</source>
-        <translation>Collectiemap</translation>
+        <translation>Verzamelingsmap</translation>
     </message>
     <message>
         <location line="-144"/>
         <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>Een andere collectiemap selecteren</translation>
+        <translation>Een andere verzamelingsmap selecteren</translation>
     </message>
     <message>
         <location line="-349"/>
@@ -3938,7 +3938,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <location line="+152"/>
         <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>De collectiemap openen</translation>
+        <translation>De verzamelingsmap openen</translation>
     </message>
     <message>
         <location line="-336"/>
@@ -4027,7 +4027,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="+20"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the directory for this collection</source>
-        <translation>Selecteer de map voor deze collectie</translation>
+        <translation>Selecteer de map voor deze verzameling</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
@@ -4169,7 +4169,7 @@ Splitsen is niet uitgevoerd.</translation>
     <message>
         <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;Een snapshot van deze collectie werd vastgelegd:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogi&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Aantal bestanden: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (toegevoegd: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Totale bestandsgrootte: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (toegevoegd: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Opslag&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Vrije opslagruimte: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (toegevoegd: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Totale opslagruimte: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (toegevoegd: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation>&lt;br/&gt;Een snapshot van deze verzameling werd vastgelegd:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogi&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Aantal bestanden: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (toegevoegd: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Totale bestandsgrootte: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (toegevoegd: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Opslag&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Vrije opslagruimte: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (toegevoegd: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Totale opslagruimte: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (toegevoegd: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
         <location line="+328"/>
@@ -4548,7 +4548,7 @@ Splitsen is niet uitgevoerd.</translation>
     <message>
         <location line="-425"/>
         <source>Auto-backup catalogs</source>
-        <translation>Automatische back-up van catalogi</translation>
+        <translation>Automatische reservekopie van catalogi</translation>
     </message>
     <message>
         <location line="+662"/>
@@ -4645,7 +4645,7 @@ Splitsen is niet uitgevoerd.</translation>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-977"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+15"/>
         <source>Results exported to the collection folder:</source>
-        <translation>Resultaten geëxporteerd naar de collectiemap:</translation>
+        <translation>Resultaten geëxporteerd naar de verzamelingsmap:</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
@@ -5106,7 +5106,7 @@ Splitsen is niet uitgevoerd.</translation>
         <location line="+90"/>
         <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>Selecteer of maak een databasebestand voor deze collectie</translation>
+        <translation>Selecteer of maak een databasebestand voor deze verzameling</translation>
     </message>
     <message>
         <location line="-4"/>
@@ -5328,7 +5328,7 @@ naar de prullenbak verplaatsen?</translation>
     <message>
         <location line="+522"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>De collectiegegevens worden lokaal op de computer opgeslagen in .idx of .csv bestanden.</translation>
+        <translation>De verzamelingsgegevens worden lokaal op de computer opgeslagen in .idx of .csv bestanden.</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -6209,7 +6209,7 @@ naar de prullenbak verplaatsen?</translation>
         <location line="+38"/>
         <location line="+9"/>
         <source>Collection Import</source>
-        <translation>Collectie importeren</translation>
+        <translation>Verzameling importeren</translation>
     </message>
     <message>
         <location line="-129"/>
@@ -6228,7 +6228,7 @@ naar de prullenbak verplaatsen?</translation>
         <location line="+10"/>
         <location line="+8"/>
         <source>Collection Update</source>
-        <translation>Collectie bijwerken</translation>
+        <translation>Verzameling bijwerken</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -6457,7 +6457,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <location line="-18"/>
         <location line="+261"/>
         <source>Backup</source>
-        <translation>Back-up</translation>
+        <translation>Reservekopie</translation>
     </message>
     <message>
         <location line="-260"/>
@@ -6511,7 +6511,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     <message>
         <location line="+8"/>
         <source>%1 backup link(s) - roughly %2 to copy.</source>
-        <translation>%1 back-upkoppeling(en) - ongeveer %2 te kopiëren.</translation>
+        <translation>%1 reservekopiekoppeling(en) - ongeveer %2 te kopiëren.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -6541,12 +6541,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     <message>
         <location line="+14"/>
         <source>No backup links</source>
-        <translation>Geen back-upkoppelingen</translation>
+        <translation>Geen reservekopiekoppelingen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create a link to define a source and target for backup or archive operations.</source>
-        <translation>Maak een koppeling om een bron en doel voor back-up- of archiveringsbewerkingen te definiëren.</translation>
+        <translation>Maak een koppeling om een bron en doel voor reservekopie- of archiveringsbewerkingen te definiëren.</translation>
     </message>
     <message>
         <location line="+144"/>
@@ -6584,7 +6584,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     <message>
         <location line="+1"/>
         <source>Last backup</source>
-        <translation>Laatste back-up</translation>
+        <translation>Laatste reservekopie</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -6604,7 +6604,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     <message>
         <location line="+0"/>
         <source>Run Backup</source>
-        <translation>Back-up uitvoeren</translation>
+        <translation>Reservekopie maken</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6630,7 +6630,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     <message>
         <location line="+0"/>
         <source>Preview Backup</source>
-        <translation>Voorbeeld back-up</translation>
+        <translation>Voorbeeld reservekopie</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -6737,7 +6737,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     <message>
         <location line="+6"/>
         <source>Backup</source>
-        <translation>Back-up</translation>
+        <translation>Reservekopie</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6825,7 +6825,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     <message>
         <location filename="../qt_quick/PageBackupPreviewForm.qml" line="+10"/>
         <source>Backup Preview</source>
-        <translation>Back-upvoorbeeld</translation>
+        <translation>Voorbeeld reservekopie</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -7208,9 +7208,13 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Opmerking</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Locatie</translation>
+        <translation type="vanished">Locatie</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Pad</translation>
     </message>
     <message>
         <location line="+4"/>

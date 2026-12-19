@@ -5,9 +5,9 @@ Catalog,Katalog,katal,,
 Collection,Zbirka,zbir,,
 Storage,Shranjevanje,shranjeva,,
 Tag,Oznaka,ozna,,
-Label,Oznaka,ozna,,
-Selection,Izbira,izbi,,
-Search,Iskanje,iskan,,
+Label,Napis,napis,,Decided 2026-12-19 (#834): distinct from Tag 'Oznaka'.
+Selection,Izbira,izbi,,"Decided 2026-12-19 (#834): KDE's 'Izbor' means highlighted items, not Katalog's Selection (the devices chosen for a search); not adopted."
+Search,Iskanje,iskan|iskal,,Decided 2026-12-19 (#834): 'iskalno besedilo' accepted.
 Explore,Razišči,raziš,,
 Statistics,Statistike,statist,,
 Backup,Varnostna kopija,varnos|kopi,,

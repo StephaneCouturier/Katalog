@@ -931,7 +931,7 @@ Choose a different name.</source>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>Етикет</translation>
+        <translation>Надпис</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1049,7 +1049,7 @@ Choose a different name.</source>
     <message>
         <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+158"/>
         <source>Select a Storage</source>
-        <translation>Изберете хранилище</translation>
+        <translation>Изберете устройство за съхранение</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1310,7 +1310,7 @@ Choose a different name.</source>
     <message>
         <location line="+1"/>
         <source>The storage path changed.</source>
-        <translation>Пътят на хранилището е променен.</translation>
+        <translation>Пътят на устройството за съхранение е променен.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1345,7 +1345,7 @@ Choose a different name.</source>
     <message>
         <location line="+48"/>
         <source>A snapshot of this collection was recorded:</source>
-        <translation>Записан е моментен отпечатък на тази колекция:</translation>
+        <translation>Записана е снимка на тази колекция:</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1379,12 +1379,12 @@ Choose a different name.</source>
     <message>
         <location line="-187"/>
         <source>Storage free space:</source>
-        <translation>Свободно място в хранилището:</translation>
+        <translation>Свободно място в устройството за съхранение:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Storage total space:</source>
-        <translation>Общо място в хранилището:</translation>
+        <translation>Общо място в устройството за съхранение:</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -1738,9 +1738,9 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Избери базата данни за създаване и отваряне:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
-        <translation>Каталогизирайте устройствата си, за да търсите, анализирате и архивирате файловете си.</translation>
+        <translation>Каталогизирайте устройствата си, за да търсите, анализирате и правите резервни копия на файловете си.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -3786,7 +3786,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="-3473"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>Приложи опциите към дървото на избраните устройства.</translation>
+        <translation>Приложи опциите към дървото с устройства в Избор.</translation>
     </message>
     <message>
         <location line="+970"/>
@@ -3920,7 +3920,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="-306"/>
         <source>Auto-backup catalogs</source>
-        <translation>Автоматично архивиране на каталози</translation>
+        <translation>Автоматично резервно копиране на каталози</translation>
     </message>
     <message>
         <location line="+182"/>
@@ -4209,7 +4209,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location line="-3065"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>Етикет</translation>
+        <translation>Надпис</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -4697,7 +4697,7 @@ Split was not performed.</source>
     <message>
         <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>Пътят на хранилището е променен.</translation>
+        <translation>Пътят на устройството за съхранение е променен.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -7209,9 +7209,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Коментар</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Местоположение</translation>
+        <translation type="vanished">Местоположение</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Път</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7348,7 +7352,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+22"/>
         <source>Storage details</source>
-        <translation>Подробности за хранилището</translation>
+        <translation>Подробности за устройството за съхранение</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7358,7 +7362,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>Етикет</translation>
+        <translation>Надпис</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7565,7 +7569,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+206"/>
         <source>Filter from Selection</source>
-        <translation>Филтриране от селекцията</translation>
+        <translation>Филтриране от избора</translation>
     </message>
     <message>
         <location line="-47"/>
@@ -9513,7 +9517,7 @@ Errors: %3</source>
     <message>
         <location line="+5"/>
         <source>Select or enter a folder to tag.</source>
-        <translation>Изберете или въведете папка за маркиране.</translation>
+        <translation>Изберете или въведете папка за етикетиране.</translation>
     </message>
     <message>
         <location line="+5"/>

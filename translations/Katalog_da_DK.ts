@@ -181,7 +181,7 @@
     <message>
         <location line="+1"/>
         <source>Checksum</source>
-        <translation>Kontrolsum</translation>
+        <translation>Tjeksum</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -201,7 +201,7 @@
     <message>
         <location line="+3"/>
         <source>Tag</source>
-        <translation>Tag</translation>
+        <translation>Mærke</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -248,7 +248,7 @@
         <source>Select a Storage for this new catalog.
 (Selection panel on the left and dropdown list)</source>
         <translation>Vælg et lager til dette nye katalog.
-(Udvalgspanel til venstre og rulleliste)</translation>
+(Udvælgelsespanel til venstre og rulleliste)</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -354,7 +354,7 @@ Vælg et andet navn, og prøv igen.</translation>
     <message>
         <location line="+15"/>
         <source>Verifying checksums: %1 / %2</source>
-        <translation>Verificerer kontrolsummer: %1 / %2</translation>
+        <translation>Verificerer tjeksummer: %1 / %2</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -428,7 +428,7 @@ Vælg et andet navn.</translation>
     <message>
         <location line="+4"/>
         <source>Include checksum: %1 → %2</source>
-        <translation>Inkludér kontrolsum: %1 → %2</translation>
+        <translation>Inkludér tjeksum: %1 → %2</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -659,7 +659,7 @@ Vælg et andet navn.</translation>
     <message>
         <location line="+0"/>
         <source>Backup</source>
-        <translation>Sikkerhedskopi</translation>
+        <translation>Backup</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -1021,7 +1021,7 @@ Vælg et andet navn.</translation>
     <message>
         <location line="+1"/>
         <source>Checksum</source>
-        <translation>Kontrolsum</translation>
+        <translation>Tjeksum</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1183,7 +1183,7 @@ Vælg et andet navn.</translation>
         <location line="-1351"/>
         <location line="+1672"/>
         <source>Backup</source>
-        <translation>Sikkerhedskopi</translation>
+        <translation>Backup</translation>
     </message>
     <message>
         <location line="-1667"/>
@@ -1195,7 +1195,7 @@ Vælg et andet navn.</translation>
         <location line="-1619"/>
         <location line="+1641"/>
         <source>Tags</source>
-        <translation>Tags</translation>
+        <translation>Mærker</translation>
     </message>
     <message>
         <location line="-1628"/>
@@ -1225,12 +1225,12 @@ Vælg et andet navn.</translation>
     <message>
         <location line="+24"/>
         <source>Selection shown</source>
-        <translation>Markering vist</translation>
+        <translation>Udvælgelse vist</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Selection hidden</source>
-        <translation>Markering skjult</translation>
+        <translation>Udvælgelse skjult</translation>
     </message>
     <message>
         <source>Card text size</source>
@@ -1310,7 +1310,7 @@ Vælg et andet navn.</translation>
     <message>
         <location line="+1"/>
         <source>The storage path changed.</source>
-        <translation>Lagringsstien er ændret.</translation>
+        <translation>Lagerstien er ændret.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1738,9 +1738,9 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
         <translation>Vælg databasen der skal oprettes og åbnes:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
-        <translation>Katalogisér dine enheder for at søge, analysere og sikkerhedskopiere dine filer.</translation>
+        <translation>Katalogisér dine enheder for at søge, analysere og tage backup af dine filer.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -1753,7 +1753,7 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2346"/>
         <source>Include Checksum</source>
-        <translation>Inkluder kontrolsum</translation>
+        <translation>Inkluder tjeksum</translation>
     </message>
     <message>
         <location line="+525"/>
@@ -1764,7 +1764,7 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
         <location line="+15"/>
         <location line="+22"/>
         <source>Verify Checksums</source>
-        <translation>Verificer kontrolsummer</translation>
+        <translation>Verificer tjeksummer</translation>
     </message>
     <message>
         <location line="-45"/>
@@ -1781,12 +1781,12 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
     <message>
         <location line="+21"/>
         <source>No checksums to verify.</source>
-        <translation>Ingen kontrolsummer at verificere.</translation>
+        <translation>Ingen tjeksummer at verificere.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Verify checksums for %1 files?</source>
-        <translation>Verificer kontrolsummer for %1 filer?</translation>
+        <translation>Verificer tjeksummer for %1 filer?</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -1802,7 +1802,7 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
     <message>
         <location line="-4"/>
         <source>All checksums match.</source>
-        <translation>Alle kontrolsummer matcher.</translation>
+        <translation>Alle tjeksummer matcher.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1834,36 +1834,36 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
         <location line="+18"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-864"/>
         <source>Copy Checksum</source>
-        <translation>Kopier kontrolsum</translation>
+        <translation>Kopier tjeksum</translation>
     </message>
     <message>
         <location line="-8"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-8"/>
         <source>Calculate Checksum</source>
-        <translation>Beregn kontrolsum</translation>
+        <translation>Beregn tjeksum</translation>
     </message>
     <message>
         <location line="+13"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+13"/>
         <source>Verify Checksum</source>
-        <translation>Verificer kontrolsum</translation>
+        <translation>Verificer tjeksum</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1256"/>
         <source>Verifying checksum...</source>
-        <translation>Verificerer kontrolsum...</translation>
+        <translation>Verificerer tjeksum...</translation>
     </message>
     <message>
         <location line="+43"/>
         <location line="+58"/>
         <location line="+68"/>
         <source>Checksum saved to database.</source>
-        <translation>Kontrolsum gemt i database.</translation>
+        <translation>Tjeksum gemt i database.</translation>
     </message>
     <message>
         <location line="-124"/>
         <source>Checksums match.</source>
-        <translation>Kontrolsummer matcher.</translation>
+        <translation>Tjeksummer matcher.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1874,7 +1874,7 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
     <message>
         <location line="-100"/>
         <source>Checksums do not match.</source>
-        <translation>Kontrolsummer matcher ikke.</translation>
+        <translation>Tjeksummer matcher ikke.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1889,7 +1889,7 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
     <message>
         <location line="+4"/>
         <source>Update Checksum</source>
-        <translation>Opdater kontrolsum</translation>
+        <translation>Opdater tjeksum</translation>
     </message>
     <message>
         <location line="+35"/>
@@ -1899,12 +1899,12 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
     <message>
         <location line="+4"/>
         <source>Calculating checksum...</source>
-        <translation>Beregner kontrolsum...</translation>
+        <translation>Beregner tjeksum...</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Checksum calculation failed.</source>
-        <translation>Kontrolsumberegning mislykkedes.</translation>
+        <translation>Tjeksumberegning mislykkedes.</translation>
     </message>
     <message>
         <source>Invalid database hostname.</source>
@@ -1955,7 +1955,7 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
     <message>
         <location line="+19"/>
         <source>Checksums Calculated</source>
-        <translation>Kontrolsummer beregnet</translation>
+        <translation>Tjeksummer beregnet</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-5542"/>
@@ -1963,12 +1963,12 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1324"/>
         <location filename="../core/search.cpp" line="+251"/>
         <source>Checksum</source>
-        <translation>Kontrolsum</translation>
+        <translation>Tjeksum</translation>
     </message>
     <message>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Checksum Date</source>
-        <translation>Kontrolsum dato</translation>
+        <translation>Tjeksum dato</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
@@ -1995,7 +1995,7 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
         <location line="+2778"/>
         <location line="+2135"/>
         <source>Include files checksum</source>
-        <translation>Inkluder filernes kontrolsum</translation>
+        <translation>Inkluder filernes tjeksum</translation>
     </message>
     <message>
         <location line="-202"/>
@@ -2017,7 +2017,7 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
         <location line="+38"/>
         <location line="+30"/>
         <source>Backup</source>
-        <translation>Sikkerhedskopi</translation>
+        <translation>Backup</translation>
     </message>
     <message>
         <location line="-867"/>
@@ -2074,7 +2074,7 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
     <message>
         <location line="+127"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
-        <translation>Fillisten er gemt. Scanning af metadata og kontrolsummer er ufuldstændig og fortsætter, når kataloget opdateres.</translation>
+        <translation>Fillisten er gemt. Scanning af metadata og tjeksummer er ufuldstændig og fortsætter, når kataloget opdateres.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2084,7 +2084,7 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
     <message>
         <location line="+3"/>
         <source>The file list is saved. Checksum scanning is incomplete and continues when the catalog is updated.</source>
-        <translation>Fillisten er gemt. Scanning af kontrolsummer er ufuldstændig og fortsætter, når kataloget opdateres.</translation>
+        <translation>Fillisten er gemt. Scanning af tjeksummer er ufuldstændig og fortsætter, når kataloget opdateres.</translation>
     </message>
     <message>
         <location line="+474"/>
@@ -2760,7 +2760,7 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
     <message>
         <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>Sikkerhedskopi &amp; arkivlinks til enhed</translation>
+        <translation>Backup &amp; arkivlinks til enhed</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -3536,32 +3536,32 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
     <message>
         <location line="+97"/>
         <source>Tags</source>
-        <translation>Tags</translation>
+        <translation>Mærker</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Tag mapper til søgning og statistik</translation>
+        <translation>Mærk mapper til søgning og statistik</translation>
     </message>
     <message>
         <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Tilføj tagget til denne mappe</translation>
+        <translation>Tilføj mærket til denne mappe</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Tag mappen</translation>
+        <translation>Mærk mappen</translation>
     </message>
     <message>
         <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Nuværende mapper og tags</translation>
+        <translation>Nuværende mapper og mærker</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Vælg et tag</translation>
+        <translation>Vælg et mærke</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -3573,13 +3573,13 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
     <message>
         <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Eksisterende tags</translation>
+        <translation>Eksisterende mærker</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Genindlæs filen der gemmer tags</translation>
+        <translation>Genindlæs filen der gemmer mærkerne</translation>
     </message>
     <message>
         <location line="+1017"/>
@@ -3643,7 +3643,7 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
         <location line="+1272"/>
         <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>Forhåndsvis sikkerhedskopi</translation>
+        <translation>Forhåndsvis backup</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -3652,7 +3652,7 @@ Vil du gemme den alligevel (kataloget vil være tomt)?</translation>
         <location line="+993"/>
         <location line="+14"/>
         <source>Run Backup</source>
-        <translation>Kør sikkerhedskopi</translation>
+        <translation>Kør backup</translation>
     </message>
     <message>
         <location line="+76"/>
@@ -4192,7 +4192,7 @@ Opdeling blev ikke udført.</translation>
     <message>
         <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>Lagringsstien er ændret.</translation>
+        <translation>Lagerstien er ændret.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4548,7 +4548,7 @@ Opdeling blev ikke udført.</translation>
     <message>
         <location line="-425"/>
         <source>Auto-backup catalogs</source>
-        <translation>Auto-sikkerhedskopier kataloger</translation>
+        <translation>Automatisk backup af kataloger</translation>
     </message>
     <message>
         <location line="+662"/>
@@ -4865,7 +4865,7 @@ Opdeling blev ikke udført.</translation>
     <message>
         <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Tag valgt</translation>
+        <translation>Mærke valgt</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -5074,7 +5074,7 @@ Opdeling blev ikke udført.</translation>
         <location line="+4008"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>Tag</translation>
+        <translation>Mærke</translation>
     </message>
     <message>
         <location line="+147"/>
@@ -5170,7 +5170,7 @@ Opdeling blev ikke udført.</translation>
     <message>
         <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Vælg at bruge tags til at filtrere resultater</translation>
+        <translation>Vælg at bruge mærker til at filtrere resultater</translation>
     </message>
     <message>
         <location line="-3297"/>
@@ -5261,7 +5261,7 @@ til papirkurven?</translation>
     <message>
         <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Tag denne mappe</translation>
+        <translation>Mærk denne mappe</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
@@ -5557,7 +5557,7 @@ til papirkurven?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Fjern dette tag</translation>
+        <translation>Fjern dette mærke</translation>
     </message>
     <message>
         <source>Catalog with results</source>
@@ -6458,7 +6458,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
         <location line="-18"/>
         <location line="+261"/>
         <source>Backup</source>
-        <translation>Sikkerhedskopi</translation>
+        <translation>Backup</translation>
     </message>
     <message>
         <location line="-260"/>
@@ -6512,7 +6512,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+8"/>
         <source>%1 backup link(s) - roughly %2 to copy.</source>
-        <translation>%1 sikkerhedskopilink - cirka %2 at kopiere.</translation>
+        <translation>%1 backuplink - cirka %2 at kopiere.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -6542,12 +6542,12 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+14"/>
         <source>No backup links</source>
-        <translation>Ingen sikkerhedskopilinks</translation>
+        <translation>Ingen backuplinks</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create a link to define a source and target for backup or archive operations.</source>
-        <translation>Opret et link for at definere en kilde og et mål til sikkerhedskopiering eller arkivering.</translation>
+        <translation>Opret et link for at definere en kilde og et mål til backup eller arkivering.</translation>
     </message>
     <message>
         <location line="+144"/>
@@ -6585,7 +6585,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+1"/>
         <source>Last backup</source>
-        <translation>Seneste sikkerhedskopi</translation>
+        <translation>Seneste backup</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -6605,7 +6605,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+0"/>
         <source>Run Backup</source>
-        <translation>Kør sikkerhedskopi</translation>
+        <translation>Kør backup</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6631,7 +6631,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+0"/>
         <source>Preview Backup</source>
-        <translation>Forhåndsvis sikkerhedskopi</translation>
+        <translation>Forhåndsvis backup</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -6738,7 +6738,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+6"/>
         <source>Backup</source>
-        <translation>Sikkerhedskopi</translation>
+        <translation>Backup</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6826,7 +6826,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location filename="../qt_quick/PageBackupPreviewForm.qml" line="+10"/>
         <source>Backup Preview</source>
-        <translation>Forhåndsvisning af sikkerhedskopi</translation>
+        <translation>Forhåndsvisning af backup</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -6987,7 +6987,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
         <source>Select a Storage for this new catalog.
 (Selection panel on the left and dropdown list)</source>
         <translation>Vælg et lager til dette nye katalog.
-(Udvalgspanel til venstre og rulleliste)</translation>
+(Udvælgelsespanel til venstre og rulleliste)</translation>
     </message>
     <message>
         <location line="+116"/>
@@ -7097,7 +7097,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+5"/>
         <source>Include checksum</source>
-        <translation>Inkludér kontrolsum</translation>
+        <translation>Inkludér tjeksum</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -7209,9 +7209,13 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
         <translation>Kommentar</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Placering</translation>
+        <translation type="vanished">Placering</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Sti</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7306,7 +7310,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+5"/>
         <source>Include checksum</source>
-        <translation>Inkludér kontrolsum</translation>
+        <translation>Inkludér tjeksum</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -7471,12 +7475,12 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+23"/>
         <source>Verify Checksums</source>
-        <translation>Verificer kontrolsummer</translation>
+        <translation>Verificer tjeksummer</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Verify checksums for &lt;b&gt;%1&lt;/b&gt;?</source>
-        <translation>Bekræft kontrolsummer for &lt;b&gt;%1&lt;/b&gt;?</translation>
+        <translation>Bekræft tjeksummer for &lt;b&gt;%1&lt;/b&gt;?</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7486,7 +7490,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+12"/>
         <source>No checksums are stored for this catalog.</source>
-        <translation>Der er ikke gemt nogen kontrolsummer for dette katalog.</translation>
+        <translation>Der er ikke gemt nogen tjeksummer for dette katalog.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7511,7 +7515,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+12"/>
         <source>Checksum Verification</source>
-        <translation>Kontrolsumverifikation</translation>
+        <translation>Tjeksumverifikation</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -7565,7 +7569,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+206"/>
         <source>Filter from Selection</source>
-        <translation>Filtrer fra markering</translation>
+        <translation>Filtrer fra udvælgelse</translation>
     </message>
     <message>
         <location line="-47"/>
@@ -7691,7 +7695,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="-17"/>
         <source>Verify Checksums</source>
-        <translation>Verificer kontrolsummer</translation>
+        <translation>Verificer tjeksummer</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7847,17 +7851,17 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
         <location line="+27"/>
         <location line="+45"/>
         <source>Calculate Checksum</source>
-        <translation>Beregn kontrolsum</translation>
+        <translation>Beregn tjeksum</translation>
     </message>
     <message>
         <location line="-23"/>
         <source>Verify Checksum</source>
-        <translation>Verificer kontrolsum</translation>
+        <translation>Verificer tjeksum</translation>
     </message>
     <message>
         <location line="+130"/>
         <source>Checksum</source>
-        <translation>Kontrolsum</translation>
+        <translation>Tjeksum</translation>
     </message>
     <message>
         <location line="-187"/>
@@ -7890,7 +7894,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+8"/>
         <source>Copy Checksum</source>
-        <translation>Kopier kontrolsum</translation>
+        <translation>Kopier tjeksum</translation>
     </message>
     <message>
         <source>Calculate Checksum (SHA-256)</source>
@@ -7974,12 +7978,12 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+32"/>
         <source>Checksum saved to database.</source>
-        <translation>Kontrolsum gemt i database.</translation>
+        <translation>Tjeksum gemt i database.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Checksums match.</source>
-        <translation>Kontrolsummer matcher.</translation>
+        <translation>Tjeksummer matcher.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -7999,7 +8003,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+11"/>
         <source>Update Checksum</source>
-        <translation>Opdater kontrolsum</translation>
+        <translation>Opdater tjeksum</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -8009,7 +8013,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+8"/>
         <source>Checksums do not match.</source>
-        <translation>Kontrolsummer matcher ikke.</translation>
+        <translation>Tjeksummer matcher ikke.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8027,7 +8031,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location filename="../qt_quick/PageExploreFolders.qml" line="+25"/>
         <source>Tag this folder</source>
-        <translation>Tag denne mappe</translation>
+        <translation>Mærk denne mappe</translation>
     </message>
     <message>
         <location line="+326"/>
@@ -8356,7 +8360,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+12"/>
         <source>Tag</source>
-        <translation>Tag</translation>
+        <translation>Mærke</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -8385,7 +8389,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
         <location line="-96"/>
         <location line="+134"/>
         <source>Checksum</source>
-        <translation>Kontrolsum</translation>
+        <translation>Tjeksum</translation>
     </message>
     <message>
         <location line="-120"/>
@@ -8475,23 +8479,23 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
         <location line="+929"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
-        <translation>Verificer kontrolsummer</translation>
+        <translation>Verificer tjeksummer</translation>
     </message>
     <message>
         <location line="-431"/>
         <location line="+53"/>
         <source>Calculate Checksum</source>
-        <translation>Beregn kontrolsum</translation>
+        <translation>Beregn tjeksum</translation>
     </message>
     <message>
         <location line="-22"/>
         <source>Verify Checksum</source>
-        <translation>Verificer kontrolsum</translation>
+        <translation>Verificer tjeksum</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>Checksum</source>
-        <translation>Kontrolsum</translation>
+        <translation>Tjeksum</translation>
     </message>
     <message>
         <location line="+200"/>
@@ -8561,7 +8565,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+369"/>
         <source>(no selection)</source>
-        <translation>(intet valg)</translation>
+        <translation>(ingen udvælgelse)</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -8638,7 +8642,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="-42"/>
         <source>Copy Checksum</source>
-        <translation>Kopier kontrolsum</translation>
+        <translation>Kopier tjeksum</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -8697,12 +8701,12 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+37"/>
         <source>Checksum saved to database.</source>
-        <translation>Kontrolsum gemt i database.</translation>
+        <translation>Tjeksum gemt i database.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Checksums match.</source>
-        <translation>Kontrolsummer matcher.</translation>
+        <translation>Tjeksummer matcher.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -8717,7 +8721,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+11"/>
         <source>Update Checksum</source>
-        <translation>Opdater kontrolsum</translation>
+        <translation>Opdater tjeksum</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -8733,7 +8737,7 @@ Kontroller, at kildemappen (%1) er korrekt, eller at enheden er monteret i kilde
     <message>
         <location line="+8"/>
         <source>Checksums do not match.</source>
-        <translation>Kontrolsummer matcher ikke.</translation>
+        <translation>Tjeksummer matcher ikke.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -9481,7 +9485,7 @@ Fejl: %3</translation>
     <message>
         <location filename="../qt_quick/PageTagsForm.qml" line="+64"/>
         <source>Add a tag</source>
-        <translation>Tilføj et tag</translation>
+        <translation>Tilføj et mærke</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -9503,22 +9507,22 @@ Fejl: %3</translation>
         <location line="+8"/>
         <location line="+78"/>
         <source>Tag</source>
-        <translation>Tag</translation>
+        <translation>Mærke</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Tag the folder</source>
-        <translation>Tag mappen</translation>
+        <translation>Mærk mappen</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a folder to tag.</source>
-        <translation>Vælg eller indtast en mappe, der skal tagges.</translation>
+        <translation>Vælg eller indtast en mappe, der skal mærkes.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select or enter a tag name.</source>
-        <translation>Vælg eller indtast et tagnavn.</translation>
+        <translation>Vælg eller indtast et mærkenavn.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -9532,7 +9536,7 @@ Fejl: %3</translation>
     <message>
         <location line="+26"/>
         <source>Current folders and tags</source>
-        <translation>Nuværende mapper og tags</translation>
+        <translation>Nuværende mapper og mærker</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -9542,12 +9546,12 @@ Fejl: %3</translation>
     <message>
         <location line="+41"/>
         <source>Remove this tag</source>
-        <translation>Fjern dette tag</translation>
+        <translation>Fjern dette mærke</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No tags</source>
-        <translation>Ingen tags</translation>
+        <translation>Ingen mærker</translation>
     </message>
 </context>
 <context>
@@ -9616,7 +9620,7 @@ Fejl: %3</translation>
     <message>
         <location line="+1"/>
         <source>Tag</source>
-        <translation>Tag</translation>
+        <translation>Mærke</translation>
     </message>
 </context>
 </TS>

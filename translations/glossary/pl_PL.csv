@@ -3,10 +3,10 @@ Device,Urządzenie,urządze,,
 Virtual device,Urządzenie wirtualne,urządze|wirtua,,
 Catalog,Katalog,katal,,
 Collection,Zbiór,zbió,,Decided 2026-12-19: KDE word (#834); was Kolekcja.
-Storage,Miejsce przechowywania,miejs|przechowywa,,
+Storage,Miejsce przechowywania,miejs|przechowywa|przechowuj,,Decided 2026-12-19 (#834): 'urządzenie przechowujące' (storage device) accepted.
 Tag,Znacznik,znaczn,,Decided 2026-12-19: KDE word (#834); was Tag.
 Label,Etykieta,etykie,,
-Selection,Wybór,wybó,,To review: 'lewej…' is also used (25% of texts). To review: 'zazna…' is also used (25% of texts).
+Selection,Wybór,wybó,,"Decided 2026-12-19 (#834): KDE's 'Zaznaczanie' means highlighted items, not Katalog's Selection (the devices chosen for a search); not adopted. To review: 'lewej…' is also used (25% of texts). To review: 'zazna…' is also used (25% of texts)."
 Search,Wyszukiwania,wyszukiwa|szuk,,Noun 'Wyszukiwania' and verb 'Szukaj' (button) are both accepted.
 Explore,Eksploruj,eksplo,,
 Statistics,Statystyki,statyst,,

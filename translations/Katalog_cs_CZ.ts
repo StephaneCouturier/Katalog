@@ -1738,7 +1738,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation>Vyberte databázi, kterou chcete vytvořit a otevřete:</translation>
     </message>
     <message>
-        <location filename="../qt_quick/main.cpp" line="+166"/>
+        <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
         <translation>Katalogizujte svá zařízení pro vyhledávání, analýzu a zálohování souborů.</translation>
     </message>
@@ -7209,9 +7209,13 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
         <translation>Komentář</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Location</source>
-        <translation>Umístění</translation>
+        <translation type="vanished">Umístění</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Path</source>
+        <translation>Cesta</translation>
     </message>
     <message>
         <location line="+4"/>
