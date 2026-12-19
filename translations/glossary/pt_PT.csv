@@ -4,16 +4,16 @@ Virtual device,Dispositivo virtual,disposit|virtu,,To review: no consistent word
 Catalog,Catálogo,catálo,,
 Collection,Coleção,coleç,,
 Storage,Armazenamento,armazename,,
-Tag,Etiqueta,etique,,
-Label,Etiqueta,etique,,
+Tag,Marca,marc,,Decided 2026-12-19: KDE word (#834); was Etiqueta.
+Label,Legenda,legen,,Decided 2026-12-19: KDE word (#834); was Etiqueta.
 Selection,Selecção,selecç,,
-Search,Pesquisar,pesqui,,
+Search,Procurar,procur,,Decided 2026-12-19: KDE word (#834); was Pesquisar.
 Explore,Explorar,explor,,
 Statistics,Estatísticas,estatísti,,
 Backup,Cópia de segurança,cópi|segura,,
 Snapshot,Instantâneo,instantâ,,
 Checksum,Soma de verificação,som|verifica,,
 Duplicates,Duplicados,duplica,,
-Settings,Definições,definiç,,To review: no consistent wording found.
+Settings,Configuração,configura,,Decided 2026-12-19: KDE word (#834); was Definições.
 Folder,Pasta,past,,
-Path,Caminho,camin,,
+Path,Localização,localiza,,Decided 2026-12-19: KDE word (#834); was Caminho.

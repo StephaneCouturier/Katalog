@@ -4,7 +4,7 @@ Virtual device,Dispozitiv virtual,dispozi|virtu,,To review: no consistent wordin
 Catalog,Catalog,catal,,
 Collection,Colecție,colecț,,
 Storage,Stocare,stoca,,
-Tag,Etichetă,etiche,,
+Tag,Marcaj,marc,,Decided 2026-12-19: KDE word (#834); was Etichetă.
 Label,Etichetă,etiche,,
 Selection,Selecție,selecț,,
 Search,Căutare,căuta,,
@@ -14,6 +14,6 @@ Backup,Copie de rezervă,copi|rezer,,To review: 'backu…' is also used (50% of 
 Snapshot,Instantaneu,instanta,,To review: 'captu…' is also used (25% of texts). To review: 'ecran…' is also used (25% of texts).
 Checksum,Sumă de control,sum|contr,,
 Duplicates,Duplicate,duplic,,
-Settings,Setări,setă,,
+Settings,Configurări,configur,,Decided 2026-12-19: KDE word (#834); was Setări.
 Folder,Dosar,dosa,,
 Path,Cale,cal,,

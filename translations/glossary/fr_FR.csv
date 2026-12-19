@@ -5,7 +5,7 @@ Catalog,Catalogue,catalo,,
 Collection,Collection,collect,,
 Storage,Stockage,stocka,,
 Tag,Étiquette,étique,,Decided: Étiquette / Étiquettes; verb 'Étiqueter' (one t).
-Label,Étiquette,étique,,
+Label,Libellé,libel,,Decided 2026-12-19: KDE word (#834); was Étiquette.
 Selection,Sélection,sélect,,
 Search,Recherche,recher|cherch,,Noun 'Recherche' and verb 'Chercher' (button) are both accepted.
 Explore,Explorer,explor,,
@@ -16,4 +16,4 @@ Checksum,Somme de contrôle,somm|contrô,,
 Duplicates,Doublons,doublo,,
 Settings,Paramètres,paramèt,Réglages,Decided 2026-10-11: never Réglages.
 Folder,Dossier,dossi,,
-Path,Chemin,chem,,
+Path,Emplacement,emplacem,,Decided 2026-12-19: KDE word (#834); was Chemin.

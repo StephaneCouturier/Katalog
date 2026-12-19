@@ -1,11 +1,11 @@
 term,approved,stems,forbidden,note
 Device,Laite,lait,,
 Virtual device,Virtuaalilaite,virtuaalila,,
-Catalog,Katalogi,katalo,,To review: 'luett…' is also used (35% of texts).
+Catalog,Luettelo,luette,,Decided 2026-12-19: KDE word (#834); was Katalogi.
 Collection,Kokoelma,kokoel,,
 Storage,Tallennustila,tallennust,,To review: no consistent wording found.
-Tag,Tunniste,tunnis,,
-Label,Nimike,nimi,,
+Tag,Luokitus,luokit,,Decided 2026-12-19: KDE word (#834); was Tunniste.
+Label,Nimiö,nimi,,Decided 2026-12-19: KDE word (#834); was Nimike.
 Selection,Valinta,valin,,
 Search,Haku,hak,,
 Explore,Selaa,sela,,

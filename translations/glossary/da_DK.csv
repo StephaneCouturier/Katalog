@@ -4,15 +4,15 @@ Virtual device,Virtuel enhed,virtu|enhe,,To review: no consistent wording found.
 Catalog,Katalog,katal,,
 Collection,Samling,samli,,
 Storage,Lager,lage,,
-Tag,Tag,tag,,
+Tag,Mærke,mærk,,Decided 2026-12-19: KDE word (#834); was Tag.
 Label,Etiket,etik,,
 Selection,Udvælgelse,udvælge,,To review: 'marke…' is also used (38% of texts). To review: 'venst…' is also used (25% of texts).
 Search,Søg,søg,,
 Explore,Udforsk,udfor,,
 Statistics,Statistik,statis,,
-Backup,Sikkerhedskopi,sikkerhedsk,,To review: 'backu…' is also used (21% of texts).
+Backup,Backup,back,,Decided 2026-12-19: KDE word (#834); was Sikkerhedskopi.
 Snapshot,Øjebliksbillede,øjebliksbill,,
-Checksum,Kontrolsum,kontrol,,
+Checksum,Tjeksum,tjeks,,Decided 2026-12-19: KDE word (#834); was Kontrolsum.
 Duplicates,Dubletter,dublet,,
 Settings,Indstillinger,indstillin,,To review: no consistent wording found.
 Folder,Mappe,mapp,,

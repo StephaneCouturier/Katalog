@@ -2,10 +2,10 @@ term,approved,stems,forbidden,note
 Device,Zařízení,zaříze,,
 Virtual device,Virtuální zařízení,virtuá|zaříze,,
 Catalog,Katalog,katal,,
-Collection,Kolekce,kolek,,"To review: most texts use 'kolekce' (59%), the single-word translation is 'Sbírka'. Approved set to the majority; its base form is to confirm. To review: 'sbírk…' is also used (38% of texts)."
+Collection,Sbírka,sbír,,Decided 2026-12-19: KDE word (#834); was Kolekce.
 Storage,Úložiště,úložiš,,
-Tag,Štítek,štít,,Decided: Štítek / Štítky; verb 'Označit … štítkem'. To review: 'značk…' is also used (33% of texts).
-Label,Označení,označe,,
+Tag,Značka,znač,,Decided 2026-12-19: KDE word (#834); was Štítek.
+Label,Popisek,popis,,Decided 2026-12-19: KDE word (#834); was Označení.
 Selection,Výběr,výbě,,
 Search,Vyhledávání,vyhledáv,,
 Explore,Prozkoumat,prozkou,,
@@ -13,7 +13,7 @@ Statistics,Statistika,statist,,
 Backup,Záloha,zálo,,
 Snapshot,Snímek,sním,,
 Checksum,Kontrolní součet,kontro|souč,,
-Duplicates,Duplikáty,duplik,,
+Duplicates,Duplicity,duplic,,Decided 2026-12-19: KDE word (#834); was Duplikáty.
 Settings,Nastavení,nastav,,
 Folder,Složka,slož,,
 Path,Cesta,cest,,

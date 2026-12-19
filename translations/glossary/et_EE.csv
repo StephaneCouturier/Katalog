@@ -5,15 +5,15 @@ Catalog,Kataloog,katalo,,
 Collection,Kogu,kog,,
 Storage,Salvestusruum,salvestusr,,To review: no consistent wording found.
 Tag,Silt,sil,,To review: 'märgi…' is also used (22% of texts).
-Label,Silt,sil,,
+Label,Nimi,nim,,Decided 2026-12-19: KDE word (#834); was Silt.
 Selection,Valik,vali,,
 Search,Otsing,otsi,,
 Explore,Sirvi,sirv,,
 Statistics,Statistika,statist,,
-Backup,Varundus,varund,,
+Backup,Varukoopia,varukoo,,Decided 2026-12-19: KDE word (#834); was Varundus.
 Snapshot,Hetktõmmis,hetktõm,,
 Checksum,Kontrollsumma,kontrollsu,,
 Duplicates,Duplikaadid,duplikaa,,
 Settings,Seaded,sead,,
 Folder,Kaust,kaus,,
-Path,Tee,tee,,
+Path,Asukoht,asuko,,Decided 2026-12-19: KDE word (#834); was Tee.

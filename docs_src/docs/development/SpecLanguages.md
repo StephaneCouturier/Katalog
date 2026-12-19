@@ -114,6 +114,7 @@ Observable behaviour that can be triggered and watched.
 | LNG-F10 | A check script reports every translation whose English source contains a key term but whose translated text contains none of the accepted forms of that term's approved word, and every translation that contains one of the words the glossary lists as rejected for that term. The report names the language, the source text and the term involved. (Issue #834.) | [Planned] |
 | LNG-F11 | The same check script reports character errors in translations: letters from an alphabet the language does not use (for example Cyrillic letters in Latin-script Serbian), accented letters stored as a base letter plus a separate accent mark instead of the single combined character (Unicode NFC form), and translations whose placeholders (`%1`, `%2`…) or markup tags differ from those of the English source. (Issue #834.) | [Planned] |
 | LNG-F12 | The same check script reports any glossary file that is not valid UTF-8 text, naming the file. (Issue #834.) | [Planned] |
+| LNG-F13 | **No shared word.** Within one language, two different key terms never have the same approved word. The check script reports every language glossary file in which two terms share an approved word, naming the language, the word and both terms. There are no exceptions in the check. If a language genuinely has only one word for two terms, that is a maintainer decision, and the note of both terms' rows in that language's glossary file records it. (Today this is the case for Tag and Label in 12 languages.) (Issue #834.) | [Planned] |
 
 ## Constructional requirements — *how it is built / limits / MUST-NOTs*
 
@@ -136,6 +137,7 @@ Boundaries and implementation constraints, not user-visible behaviour.
 | LNG-C13 | The check script may also be offered as a build target that the maintainer runs by hand. If it is, it is never part of the normal build, and its findings never make the normal build fail. (Issue #834.) | [Planned] |
 | LNG-C14 | The translations agent takes key terms and their approved words **from the glossary files** and keeps no term list of its own, so the glossary files are the single place where an approved word is recorded. (Issue #834.) | [Planned] |
 | LNG-C15 | Qt Linguist phrase books may later be generated from the glossary CSV files, so that translators working in Qt Linguist see the approved words as suggestions. Not to be done now; recorded so it is not lost. (Issue #834.) | [Backlog] |
+| LNG-C16 | **KDE first.** The approved translation of a key term, and Katalog's wording in general, follow KDE practice: the word KDE's translation teams use for the same concept in KDE applications (for example Dolphin or Partition Manager), found with KDE's translation search and compare tools (l10n.kde.org). Microsoft's terminology is used only as a fallback, when KDE has no translation for the term in that language. Reason: Katalog aims to become an official KDE application, so its translations should already match what KDE's translation teams use. (Issue #834.) | [Planned] |
 
 ---
 
@@ -263,3 +265,13 @@ by a macOS tester. Until this list has been walked, the rows above mean *built*.
   key terms from the glossary files only, adopted no reporter wording that
   conflicts with the glossary, and that any change to an approved word updated
   every translation using it in the same change.
+- **LNG-C16** (process review) — For a sample of key terms in a few languages,
+  look up the term on l10n.kde.org in Dolphin or Partition Manager. The approved
+  word in the language's glossary file matches KDE's word; where it does not,
+  the glossary note states that KDE has no translation for the term and which
+  Microsoft term was used instead.
+
+- **LNG-F13** (glossary check) — In a copy of one language's glossary file, give
+  two different terms the same approved word. Run the check script: the file is
+  reported with the language, the shared word and both terms. Restore the file:
+  the report is clean for it.
