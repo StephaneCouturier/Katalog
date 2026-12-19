@@ -147,7 +147,7 @@ La page *À propos* indique la version de Katalog, sa licence et son auteur.
 * le mode et la version de la base de données,
 * le serveur d'affichage et l'environnement de bureau.
 
-Il ne contient **aucune information personnelle** : pas de nom d'utilisateur ni d'ordinateur, aucun chemin vers des fichiers ou des collections, aucun nom de collection, ni adresse de serveur ni mot de passe.
+Il ne contient **aucune information personnelle** : pas de nom d'utilisateur ni d'ordinateur, aucun emplacement vers des fichiers ou des collections, aucun nom de collection, ni adresse de serveur ni mot de passe.
 
 ## Développement
 * Voir le backlog du [développement de l'Interface](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=Interface).

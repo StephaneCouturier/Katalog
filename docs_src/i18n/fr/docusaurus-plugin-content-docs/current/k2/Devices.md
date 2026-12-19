@@ -73,9 +73,9 @@ Lorsqu'elle est activée, toutes les colonnes disponibles sont affichées dans l
 Lorsqu'elle est décochée, les colonnes non nécessaires au quotidien (comme les identifiants internes) sont masquées, ce qui rend la vue plus simple et plus lisible.
 
 ### Mettre à jour le périphérique actif
-Met à jour le périphérique actuellement sélectionné — re-scanne ses fichiers depuis le chemin source.
+Met à jour le périphérique actuellement sélectionné — re-scanne ses fichiers depuis l'emplacement source.
 
-Ce bouton est actif lorsqu'un périphérique dont le chemin source est accessible (affiché avec une icône colorée) est sélectionné dans l'une des trois vues.
+Ce bouton est actif lorsqu'un périphérique dont l'emplacement source est accessible (affiché avec une icône colorée) est sélectionné dans l'une des trois vues.
 
 ### Enregistrer un instantané
 Enregistre les valeurs actuelles de tous les périphériques (nombre de fichiers, taille des fichiers, espace libre, espace total) indépendamment de la sélection ou des filtres en cours.

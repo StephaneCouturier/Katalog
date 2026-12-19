@@ -47,7 +47,7 @@ La fenêtre affiche la page **[Sélection](Selection)** à gauche : l'arborescen
 ### Périphériques et catalogues
 - **[Hiérarchie des périphériques](Devices#model)** : groupe physique, périphériques de stockage et catalogues, et groupes virtuels.
 - **[Mise à jour](Devices#context-menu)** : garder les catalogues à jour, un par un ou tous les disponibles en une fois.
-- **[Changements de chemin](DevicesEdit#path-change)** : lorsqu'un disque est monté ailleurs, corriger tous ses catalogues en quelques secondes, sans lire le disque.
+- **[Changements d'emplacement](DevicesEdit#path-change)** : lorsqu'un disque est monté ailleurs, corriger tous ses catalogues en quelques secondes, sans lire le disque.
 - **[Import et mise à jour de collection](Settings#import-update)** : importer des périphériques depuis une autre collection Katalog ou depuis VVV, et les actualiser plus tard.
 
 ### Analyse et gestion

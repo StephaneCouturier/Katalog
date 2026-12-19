@@ -80,7 +80,7 @@
     <message>
         <location line="-4529"/>
         <source>Empty database path provided</source>
-        <translation>Chemin de base de données vide fourni</translation>
+        <translation>L&apos;emplacement de la base de données fourni est vide</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -241,7 +241,7 @@
     <message>
         <location line="+2"/>
         <source>Provide a path for this new catalog.</source>
-        <translation>Indiquez un chemin pour ce nouveau catalogue.</translation>
+        <translation>Indiquez un emplacement pour ce nouveau catalogue.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -921,7 +921,7 @@ Choisissez un autre nom.</translation>
         <location line="+35"/>
         <location line="+16"/>
         <source>Path</source>
-        <translation>Chemin</translation>
+        <translation>Emplacement</translation>
     </message>
     <message>
         <location line="-50"/>
@@ -931,7 +931,7 @@ Choisissez un autre nom.</translation>
     <message>
         <location line="+1"/>
         <source>Label</source>
-        <translation>Étiquette</translation>
+        <translation>Libellé</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1041,7 +1041,7 @@ Choisissez un autre nom.</translation>
     <message>
         <location line="+1"/>
         <source>File Path</source>
-        <translation>Chemin du fichier</translation>
+        <translation>Emplacement du fichier</translation>
     </message>
 </context>
 <context>
@@ -1077,7 +1077,7 @@ Choisissez un autre nom.</translation>
     <message>
         <location line="+0"/>
         <source>Full path</source>
-        <translation>Chemin complet</translation>
+        <translation>Emplacement complet</translation>
     </message>
 </context>
 <context>
@@ -1118,7 +1118,7 @@ Choisissez un autre nom.</translation>
     <message>
         <location line="-516"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Bienvenue dans Katalog !&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Il semble que c&apos;est la première fois que ce programme est lancé.&lt;br/&gt;&lt;br/&gt;Les réglages suivant ont été appliqués :&lt;br/&gt; - Langue : &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Thème : &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ces choix peuvent être modifiés sur la page %3.</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;Bienvenue dans Katalog !&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Il semble que c&apos;est la première fois que ce programme est lancé.&lt;br/&gt;&lt;br/&gt;Les paramètres suivants ont été appliqués :&lt;br/&gt; - Langue : &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Thème : &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ces choix peuvent être modifiés sur la page %3.</translation>
     </message>
     <message>
         <source>System</source>
@@ -1305,22 +1305,22 @@ Choisissez un autre nom.</translation>
     <message>
         <location line="-333"/>
         <source>The catalog source path changed.</source>
-        <translation>Le chemin source du catalogue a changé.</translation>
+        <translation>L&apos;emplacement source du catalogue a changé.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The storage path changed.</source>
-        <translation>Le chemin du stockage a changé.</translation>
+        <translation>L&apos;emplacement du stockage a changé.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Old path:</source>
-        <translation>Ancien chemin :</translation>
+        <translation>Ancien emplacement :</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New path:</source>
-        <translation>Nouveau chemin :</translation>
+        <translation>Nouvel emplacement :</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1330,7 +1330,7 @@ Choisissez un autre nom.</translation>
     <message>
         <location line="+5"/>
         <source>Replace path root</source>
-        <translation>Remplacer la racine du chemin</translation>
+        <translation>Remplacer la racine de l&apos;emplacement</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1421,7 +1421,7 @@ Choisissez un autre nom.</translation>
         <location line="+14"/>
         <location line="+14"/>
         <source>Path: </source>
-        <translation>Chemin: </translation>
+        <translation>Emplacement : </translation>
     </message>
     <message>
         <location line="-26"/>
@@ -2505,7 +2505,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
     <message>
         <location line="+35"/>
         <source>Paths Updated</source>
-        <translation>Chemins mis à jour</translation>
+        <translation>Emplacements mis à jour</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -2807,7 +2807,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
     <message>
         <location line="+368"/>
         <source>Database File Path</source>
-        <translation>Chemin d&apos;accès au fichier de base de données</translation>
+        <translation>Emplacement du fichier de base de données</translation>
     </message>
     <message>
         <location line="+429"/>
@@ -2862,7 +2862,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
         <location filename="../core/search.cpp" line="+5"/>
         <source>Path</source>
-        <translation>Chemin</translation>
+        <translation>Emplacement</translation>
     </message>
     <message>
         <location line="-9796"/>
@@ -3044,7 +3044,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
     <message>
         <location line="-572"/>
         <source>Select Source path</source>
-        <translation>Sélectionner le chemin source</translation>
+        <translation>Sélectionner l&apos;emplacement source</translation>
     </message>
     <message>
         <location line="-270"/>
@@ -3070,7 +3070,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <location line="+1610"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+742"/>
         <source>Source Path</source>
-        <translation>Chemin Source</translation>
+        <translation>Emplacement source</translation>
     </message>
     <message>
         <location line="-1526"/>
@@ -3176,7 +3176,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <location line="-6488"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>Noms de fichiers ou chemins des dossiers</translation>
+        <translation>Noms de fichiers ou emplacements des dossiers</translation>
     </message>
     <message>
         <location line="-5"/>
@@ -3190,13 +3190,13 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <location line="+10"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>Chemins des Dossiers uniquement</translation>
+        <translation>Emplacements des dossiers uniquement</translation>
     </message>
     <message>
         <location line="+5220"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-964"/>
         <source>Label</source>
-        <translation>Étiquette</translation>
+        <translation>Libellé</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -3333,7 +3333,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
     <message>
         <location line="+483"/>
         <source>The catalog source path changed.</source>
-        <translation>Le chemin source du catalogue a changé.</translation>
+        <translation>L&apos;emplacement source du catalogue a changé.</translation>
     </message>
     <message>
         <location line="-1650"/>
@@ -3354,7 +3354,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <location line="+24"/>
         <location line="+23"/>
         <source>Path: </source>
-        <translation>Chemin: </translation>
+        <translation>Emplacement : </translation>
     </message>
     <message>
         <location line="-100"/>
@@ -3717,7 +3717,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
     <message>
         <location line="+89"/>
         <source>Add a new storage device</source>
-        <translation>Ajouter un nouveau stockage</translation>
+        <translation>Ajouter un nouveau périphérique de stockage</translation>
     </message>
     <message>
         <location line="+56"/>
@@ -3838,7 +3838,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <location line="+134"/>
         <location line="+294"/>
         <source>Select the path</source>
-        <translation>Sélectionner le chemin</translation>
+        <translation>Sélectionner l&apos;emplacement</translation>
     </message>
     <message>
         <location line="-2889"/>
@@ -3903,7 +3903,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
     <message>
         <location line="+2639"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>Chemin ou motif de dossier à exclure</translation>
+        <translation>Emplacement ou motif de dossier à exclure</translation>
     </message>
     <message>
         <location line="-2445"/>
@@ -4192,7 +4192,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <location line="-3432"/>
         <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>Chemin ou nom à exclure</translation>
+        <translation>Emplacement ou nom à exclure</translation>
     </message>
     <message>
         <location line="+1646"/>
@@ -4300,7 +4300,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
     <message>
         <location line="-1193"/>
         <source>Other Settings</source>
-        <translation>Autres réglages</translation>
+        <translation>Autres paramètres</translation>
     </message>
     <message>
         <location line="+718"/>
@@ -4350,13 +4350,13 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <location line="+68"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+64"/>
         <source>Copy folder path</source>
-        <translation>Copier le chemin du répertoire</translation>
+        <translation>Copier l&apos;emplacement du dossier</translation>
     </message>
     <message>
         <location line="-64"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Copier le chemin absolu du fichier</translation>
+        <translation>Copier l&apos;emplacement absolu du fichier</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -4762,7 +4762,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <location line="+434"/>
         <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>Définir si le texte de recherche doit être utilisé pour chercher dans les noms de fichier, ou les chemins de dossiers, ou les deux.</translation>
+        <translation>Définir si le texte de recherche doit être utilisé pour chercher dans les noms de fichier, ou les emplacements de dossiers, ou les deux.</translation>
     </message>
     <message>
         <location line="-2283"/>
@@ -4784,7 +4784,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
     <message>
         <location line="-331"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>Générer un nom de catalogue à partir du chemin.</translation>
+        <translation>Générer un nom de catalogue à partir de l&apos;emplacement.</translation>
     </message>
     <message>
         <location line="-7348"/>
@@ -4907,7 +4907,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
     <message>
         <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>Donner un chemin pour ce nouveau catalogue.&lt;br/&gt;</translation>
+        <translation>Indiquez un emplacement pour ce nouveau catalogue.&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -4952,7 +4952,7 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
     <message>
         <location filename="../qt_widgets/mainwindow_setup.cpp" line="-365"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Bienvenue dans Katalog !&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Il semble que c&apos;est la première fois que ce programme est lancé.&lt;br/&gt;&lt;br/&gt;Les réglages suivant ont été appliqués :&lt;br/&gt; - Langue : &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Thème : &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ces choix peuvent être modifiés dans l&apos;onglet %3.</translation>
+        <translation>&lt;br/&gt;&lt;b&gt;Bienvenue dans Katalog !&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Il semble que c&apos;est la première fois que ce programme est lancé.&lt;br/&gt;&lt;br/&gt;Les paramètres suivants ont été appliqués :&lt;br/&gt; - Langue : &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Thème : &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ces choix peuvent être modifiés dans l&apos;onglet %3.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-1112"/>
@@ -5101,19 +5101,19 @@ La division n&apos;a pas été effectuée.</translation>
     <message>
         <location line="+486"/>
         <source>The storage path changed.</source>
-        <translation>Le chemin du stockage a changé.</translation>
+        <translation>L&apos;emplacement du stockage a changé.</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+1658"/>
         <source>Old path:</source>
-        <translation>Ancien chemin :</translation>
+        <translation>Ancien emplacement :</translation>
     </message>
     <message>
         <location line="-1657"/>
         <location line="+1658"/>
         <source>New path:</source>
-        <translation>Nouveau chemin :</translation>
+        <translation>Nouvel emplacement :</translation>
     </message>
     <message>
         <location line="-1656"/>
@@ -5125,7 +5125,7 @@ La division n&apos;a pas été effectuée.</translation>
         <location line="-1656"/>
         <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>Remplacer la racine du chemin</translation>
+        <translation>Remplacer la racine de l&apos;emplacement</translation>
     </message>
     <message>
         <source>Full re-scan</source>
@@ -5139,7 +5139,7 @@ La division n&apos;a pas été effectuée.</translation>
     <message>
         <location line="+826"/>
         <source>File Path</source>
-        <translation>Chemin du fichier</translation>
+        <translation>Emplacement du fichier</translation>
     </message>
     <message>
         <location line="+682"/>
@@ -5817,7 +5817,7 @@ La division n&apos;a pas été effectuée.</translation>
     <message>
         <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Balise sélectionnée</translation>
+        <translation>Étiquette sélectionnée</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -6168,7 +6168,7 @@ to the trash?</source>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+124"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>Sélectionnez un catalogue avec un chemin valide.</translation>
+        <translation>Sélectionnez un catalogue avec un emplacement valide.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
@@ -6245,7 +6245,7 @@ to the trash?</source>
     <message>
         <location filename="../core/storage.cpp" line="+255"/>
         <source>No Path was provided for the Storage: %1. Edit the device to provide one and try again.</source>
-        <translation>Aucun chemin n&apos;a été indiqué pour le stockage : %1. Modifiez le périphérique pour en indiquer un, puis réessayez.</translation>
+        <translation>Aucun emplacement n&apos;a été indiqué pour le stockage : %1. Modifiez le périphérique pour en indiquer un, puis réessayez.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -6283,7 +6283,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <message>
         <location filename="../core/collectionimporter.cpp" line="-817"/>
         <source>Path does not exist: %1</source>
-        <translation>Le chemin n'existe pas : %1</translation>
+        <translation>L'emplacement n'existe pas : %1</translation>
     </message>
     <message>
         <location line="+257"/>
@@ -6913,7 +6913,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <message>
         <location line="+0"/>
         <source>Path</source>
-        <translation>Chemin</translation>
+        <translation>Emplacement</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -6981,7 +6981,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <message>
         <location line="+4"/>
         <source>Provide a path for this new catalog.</source>
-        <translation>Indiquez un chemin pour ce nouveau catalogue.</translation>
+        <translation>Indiquez un emplacement pour ce nouveau catalogue.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -6998,19 +6998,19 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <message>
         <location line="+4"/>
         <source>Source path</source>
-        <translation>Chemin source</translation>
+        <translation>Emplacement source</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Path to index</source>
-        <translation>Chemin à indexer</translation>
+        <translation>Emplacement à indexer</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+156"/>
         <location line="+81"/>
         <source>Select the path</source>
-        <translation>Sélectionner le chemin</translation>
+        <translation>Sélectionner l&apos;emplacement</translation>
     </message>
     <message>
         <location line="-229"/>
@@ -7030,7 +7030,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <message>
         <location line="+5"/>
         <source>Generate name from path</source>
-        <translation>Générer le nom à partir du chemin</translation>
+        <translation>Générer le nom à partir de l&apos;emplacement</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -7109,7 +7109,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <location line="+4"/>
         <location line="+6"/>
         <source>Path or name to exclude</source>
-        <translation>Chemin ou nom à exclure</translation>
+        <translation>Emplacement ou nom à exclure</translation>
     </message>
     <message>
         <source>Path or text to exclude</source>
@@ -7158,7 +7158,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <message>
         <location line="+10"/>
         <source>Path to exclude globally</source>
-        <translation>Chemin à exclure globalement</translation>
+        <translation>Emplacement à exclure globalement</translation>
     </message>
 </context>
 <context>
@@ -7171,7 +7171,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <message>
         <location line="+23"/>
         <source>Source path: %1 → %2</source>
-        <translation>Chemin source : %1 → %2</translation>
+        <translation>Emplacement source : %1 → %2</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7217,13 +7217,13 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <message>
         <location line="+4"/>
         <source>Source path</source>
-        <translation>Chemin source</translation>
+        <translation>Emplacement source</translation>
     </message>
     <message>
         <location line="+12"/>
         <location line="+135"/>
         <source>Select the path</source>
-        <translation>Sélectionner le chemin</translation>
+        <translation>Sélectionner l&apos;emplacement</translation>
     </message>
     <message>
         <location line="-120"/>
@@ -7318,7 +7318,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <location line="+6"/>
         <location line="+7"/>
         <source>Path or name to exclude</source>
-        <translation>Chemin ou nom à exclure</translation>
+        <translation>Emplacement ou nom à exclure</translation>
     </message>
     <message>
         <source>Path or text to exclude</source>
@@ -7359,7 +7359,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <message>
         <location line="+12"/>
         <source>Label</source>
-        <translation>Étiquette</translation>
+        <translation>Libellé</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7791,7 +7791,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <location filename="../qt_quick/PageExploreFiles.qml" line="+93"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
-        <translation>Le périphérique n&apos;est pas actif. Il est peut-être déconnecté, ou son chemin a peut-être changé.</translation>
+        <translation>Le périphérique n&apos;est pas actif. Il est peut-être déconnecté, ou son emplacement a peut-être changé.</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -7842,7 +7842,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <message>
         <location line="+54"/>
         <source>Copy folder path</source>
-        <translation>Copier le chemin du répertoire</translation>
+        <translation>Copier l&apos;emplacement du dossier</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -7886,7 +7886,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <message>
         <location line="+22"/>
         <source>Copy file absolute path</source>
-        <translation>Copier le chemin absolu du fichier</translation>
+        <translation>Copier l&apos;emplacement absolu du fichier</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -8164,12 +8164,12 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <message>
         <location line="+14"/>
         <source>Path to connected drive or folder</source>
-        <translation>Chemin vers le lecteur ou le dossier connecté</translation>
+        <translation>Emplacement du lecteur ou du dossier connecté</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Select the path</source>
-        <translation>Sélectionner le chemin</translation>
+        <translation>Sélectionner l&apos;emplacement</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -8239,13 +8239,13 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="+1"/>
         <source>File names or Folder paths</source>
-        <translation>Noms de fichiers ou chemins des dossiers</translation>
+        <translation>Noms de fichiers ou emplacements des dossiers</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="+1"/>
         <source>Folder path only</source>
-        <translation>Chemins des Dossiers uniquement</translation>
+        <translation>Emplacements des dossiers uniquement</translation>
     </message>
     <message>
         <location line="-13"/>
@@ -8516,7 +8516,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <location line="-1073"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
-        <translation>Le périphérique n&apos;est pas actif. Il est peut-être déconnecté, ou son chemin a peut-être changé.</translation>
+        <translation>Le périphérique n&apos;est pas actif. Il est peut-être déconnecté, ou son emplacement a peut-être changé.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -8592,22 +8592,22 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <message>
         <location line="+34"/>
         <source>Copy folder path</source>
-        <translation>Copier le chemin du répertoire</translation>
+        <translation>Copier l&apos;emplacement du dossier</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Folder path copied to clipboard</source>
-        <translation>Chemin du dossier copié dans le presse-papiers</translation>
+        <translation>Emplacement du dossier copié dans le presse-papiers</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Copier le chemin absolu du fichier</translation>
+        <translation>Copier l&apos;emplacement absolu du fichier</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Full path copied to clipboard</source>
-        <translation>Chemin complet copié dans le presse-papiers</translation>
+        <translation>Emplacement complet copié dans le presse-papiers</translation>
     </message>
     <message>
         <location line="-22"/>
@@ -9056,7 +9056,7 @@ Erreurs : %3</translation>
     <message>
         <location line="+0"/>
         <source>Path</source>
-        <translation>Chemin</translation>
+        <translation>Emplacement</translation>
     </message>
     <message>
         <location line="-526"/>
@@ -9320,7 +9320,7 @@ Erreurs : %3</translation>
     <message>
         <location line="+266"/>
         <source>Settings file</source>
-        <translation>Fichier de configuration</translation>
+        <translation>Fichier de paramètres</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -9493,7 +9493,7 @@ Erreurs : %3</translation>
     <message>
         <location line="-86"/>
         <source>Folder path</source>
-        <translation>Chemin du dossier</translation>
+        <translation>Emplacement du dossier</translation>
     </message>
     <message>
         <location line="+5"/>

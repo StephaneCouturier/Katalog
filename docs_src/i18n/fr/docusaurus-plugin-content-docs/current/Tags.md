@@ -10,11 +10,11 @@ Une étiquette peut ensuite être utilisée dans la [Recherche](Search#tags-crit
 
 ![Page Étiquettes : ajouter une étiquette, et la liste des dossiers et étiquettes actuels](/img/tags_01_overview.png)
 
-Une étiquette est attribuée à un **chemin de dossier**, pas à un catalogue ni à un périphérique : elle s'applique à chaque catalogue qui contient ce chemin.<br/>
+Une étiquette est attribuée à un **emplacement de dossier**, pas à un catalogue ni à un périphérique : elle s'applique à chaque catalogue qui contient cet emplacement.<br/>
 Un dossier peut avoir plusieurs étiquettes, et une étiquette peut être sur plusieurs dossiers, mais un dossier n'a chaque étiquette qu'une seule fois.
 
 ## Ajouter une étiquette {#add}
-1. *Dossier* : saisissez le chemin du dossier, ou choisissez-le avec *Sélectionner un dossier*. Il est déjà rempli lorsque Étiquettes a été ouvert avec *Étiqueter ce dossier* dans [Explorer](Explore#tag-folder).
+1. *Dossier* : saisissez l'emplacement du dossier, ou choisissez-le avec *Sélectionner un dossier*. Il est déjà rempli lorsque Étiquettes a été ouvert avec *Étiqueter ce dossier* dans [Explorer](Explore#tag-folder).
 1. *Étiquette* : choisissez une étiquette existante dans la liste, ou saisissez un nouveau nom.
 1. Cliquez sur *Étiqueter le dossier*.
 

@@ -7,7 +7,7 @@ version: "3.0"
 ## Résumé
 Cette page décrit la page **Modifier le périphérique**, où la définition d'un périphérique est modifiée :
 * les [champs communs à tous les périphériques](#device) : nom, périphérique parent, commentaire,
-* le [chemin source](#location) d'un catalogue ou d'un stockage, et [ce qui se passe quand il change](#path-change),
+* l'[emplacement source](#location) d'un catalogue ou d'un stockage, et [ce qui se passe quand il change](#path-change),
 * les [options de contenu](#content-options) d'un catalogue,
 * les [détails du stockage](#storage-details) et l'[image](#picture) d'un périphérique de stockage.
 
@@ -40,20 +40,20 @@ Pour tous les périphériques :
 
 ## Emplacement {#location}
 Pour les catalogues et les périphériques de stockage :
-* *Chemin source* : le dossier indexé par un catalogue, ou le dossier où un périphérique de stockage est monté (par exemple `/run/media/username/Photos` sous Linux, `E:\` sous Windows). *Sélectionner le chemin* ouvre une boîte de dialogue de choix de dossier.
+* *Emplacement source* : le dossier indexé par un catalogue, ou le dossier où un périphérique de stockage est monté (par exemple `/run/media/username/Photos` sous Linux, `E:\` sous Windows). *Sélectionner l'emplacement* ouvre une boîte de dialogue de choix de dossier.
 
-Pour un nouveau périphérique de stockage, définir son chemin pour la première fois et enregistrer le met à jour immédiatement, ce qui remplit ses chiffres d'espace.
+Pour un nouveau périphérique de stockage, définir son emplacement pour la première fois et enregistrer le met à jour immédiatement, ce qui remplit ses chiffres d'espace.
 
-### Quand le chemin change {#path-change}
-Lorsque le chemin d'un catalogue ou d'un stockage est modifié et enregistré, une boîte de dialogue montre l'ancien et le nouveau chemin et demande comment les index des catalogues doivent être mis à jour :
+### Quand l'emplacement change {#path-change}
+Lorsque l'emplacement d'un catalogue ou d'un stockage est modifié et enregistré, une boîte de dialogue montre l'ancien et le nouvel emplacement et demande comment les index des catalogues doivent être mis à jour :
 
 | Bouton | Effet |
 |--------|-------|
-| *Remplacer la racine du chemin* | Remplace l'ancien chemin par le nouveau dans tous les fichiers et dossiers indexés : ceux du catalogue, ou de tous les catalogues situés sous le stockage. Rien n'est lu sur le disque : c'est donc instantané et cela fonctionne avec le disque déconnecté. Le panneau d'activité indique combien de catalogues, de fichiers et de dossiers ont été modifiés. |
-| *Ré-indexation complète* | Relit les fichiers depuis le nouveau chemin. Nécessite que le périphérique soit disponible. |
-| *Ignorer* | Enregistre le nouveau chemin sans modifier les index. |
+| *Remplacer la racine de l'emplacement* | Remplace l'ancien emplacement par le nouveau dans tous les fichiers et dossiers indexés : ceux du catalogue, ou de tous les catalogues situés sous le stockage. Rien n'est lu sur le disque : c'est donc instantané et cela fonctionne avec le disque déconnecté. Le panneau d'activité indique combien de catalogues, de fichiers et de dossiers ont été modifiés. |
+| *Ré-indexation complète* | Relit les fichiers depuis le nouvel emplacement. Nécessite que le périphérique soit disponible. |
+| *Ignorer* | Enregistre le nouvel emplacement sans modifier les index. |
 
-*Remplacer la racine du chemin* est le bon choix lorsque les fichiers n'ont pas changé et que seul l'endroit où le disque est monté a changé, par exemple `/mnt/drive1` devenant `/mnt/drive01`, ou `F:\` devenant `G:\`.
+*Remplacer la racine de l'emplacement* est le bon choix lorsque les fichiers n'ont pas changé et que seul l'endroit où le disque est monté a changé, par exemple `/mnt/drive1` devenant `/mnt/drive01`, ou `F:\` devenant `G:\`.
 
 ## Options de contenu {#content-options}
 Pour les catalogues, les mêmes options que lors de la création du catalogue (voir [Créer](Create)) :
@@ -61,13 +61,13 @@ Pour les catalogues, les mêmes options que lors de la création du catalogue (v
 | Champ | Description |
 |-------|-------------|
 | *Type de fichier* | Tous, Audio, Image, Texte, Vidéo, Autre ou Aucun. |
-| *Inclure les sous-dossiers* | Indexe aussi les fichiers des sous-dossiers, ou uniquement ceux situés directement dans le chemin source. |
+| *Inclure les sous-dossiers* | Indexe aussi les fichiers des sous-dossiers, ou uniquement ceux situés directement dans l'emplacement source. |
 | *Inclure les fichiers cachés* | Aucun ou Tous. |
 | *Inclure les métadonnées* | Aucun, Média basique, Média étendu ou Complet étendu. |
 | *Inclure la somme de contrôle* | Aucun ou SHA-256. |
-| *Exclure les dossiers ou fichiers* | Chemins ou noms qui ne sont pas indexés. Saisissez un chemin ou un nom (ou utilisez *Sélectionner le chemin*) et cliquez sur *Ajouter* ; *Supprimer* en retire un de la liste. |
+| *Exclure les dossiers ou fichiers* | Emplacements ou noms qui ne sont pas indexés. Saisissez un emplacement ou un nom (ou utilisez *Sélectionner l'emplacement*) et cliquez sur *Ajouter* ; *Supprimer* en retire un de la liste. |
 
-Lorsqu'une option ou le chemin source change, l'enregistrement liste les modifications et demande une confirmation, car le catalogue ne correspond plus à ce qui a été indexé. Une seconde question propose ensuite de mettre à jour le contenu du catalogue avec les nouveaux critères maintenant (*Oui*), ou plus tard (*Non*).
+Lorsqu'une option ou l'emplacement source change, l'enregistrement liste les modifications et demande une confirmation, car le catalogue ne correspond plus à ce qui a été indexé. Une seconde question propose ensuite de mettre à jour le contenu du catalogue avec les nouveaux critères maintenant (*Oui*), ou plus tard (*Non*).
 
 ## Détails du stockage {#storage-details}
 Pour les périphériques de stockage :
@@ -75,9 +75,9 @@ Pour les périphériques de stockage :
 | Champ | Description |
 |-------|-------------|
 | *ID de stockage* | Le numéro du stockage, par exemple le numéro écrit sur le disque physique. Chaque stockage devrait avoir le sien : lorsqu'un autre stockage utilise déjà ce numéro, la page affiche *Un autre stockage utilise déjà cet ID.* Le numéro est tout de même enregistré, et peut être corrigé. |
-| *Type*, *Étiquette*, *Système de fichiers* | Nature du périphérique, nom du disque, et son système de fichiers (ext4, NTFS, exFAT…). |
+| *Type*, *Libellé*, *Système de fichiers* | Nature du périphérique, nom du disque, et son système de fichiers (ext4, NTFS, exFAT…). |
 | *Espace total (octets)*, *Espace libre (octets)* | Espace du disque, avec la valeur dans une unité lisible à côté. |
-| *Actualiser depuis le disque* | Lit *Type*, *Étiquette*, *Système de fichiers* et les valeurs d'espace depuis le disque. Nécessite que le disque soit disponible, et que son chemin ait d'abord été enregistré. |
+| *Actualiser depuis le disque* | Lit *Type*, *Libellé*, *Système de fichiers* et les valeurs d'espace depuis le disque. Nécessite que le disque soit disponible, et que son emplacement ait d'abord été enregistré. |
 | *Marque*, *Modèle*, *Numéro de série*, *Date de compilation* | Détails du disque, pour référence. |
 | *Commentaire 1*, *Commentaire 2*, *Commentaire 3* | Notes libres. |
 

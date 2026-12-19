@@ -91,8 +91,8 @@ Lorsqu'il n'y a encore aucun lien, la page l'indique et *Ajouter* crée le premi
 
 | Champ | Description |
 |-------|-------------|
-| *Catalogue source* | Le catalogue dont les fichiers sont sauvegardés. Son chemin est affiché sous la sélection. |
-| *Catalogue cible* | Le catalogue où ils sont écrits. Son chemin est affiché sous la sélection. |
+| *Catalogue source* | Le catalogue dont les fichiers sont sauvegardés. Son emplacement est affiché sous la sélection. |
+| *Catalogue cible* | Le catalogue où ils sont écrits. Son emplacement est affiché sous la sélection. |
 | *Nom* | Nom du lien. Le bouton à côté (*Générer le nom automatiquement*) crée `<source> -> <cible>`. |
 | *Type* | *Sauvegarde* (copie) ou *Archive* (déplacement), voir [ci-dessus](#type). |
 | *Dossiers* | *Inclure les vides* (coché par défaut) : les dossiers qui ne contiennent rien, ni fichier ni sous-dossier, sont aussi recréés sur la cible. Décoché, seuls les dossiers qui contiennent quelque chose sont créés. Cela ne supprime jamais un dossier déjà présent sur la cible. |
@@ -106,8 +106,8 @@ Lorsqu'il n'y a encore aucun lien, la page l'indique et *Ajouter* crée le premi
 *Aperçu de la sauvegarde* / *Aperçu de l'archivage* calcule ce que ferait une exécution, **sans rien copier**. Lorsque *Mettre à jour les catalogues* est coché, les deux catalogues sont d'abord mis à jour. Le résultat s'ouvre sur sa propre page :
 * un résumé : fichiers à copier ou à déplacer, conflits, fichiers déjà présents dans la cible, et un avertissement lorsque la source ou la cible est hors ligne,
 * la [vérification de l'espace](#space) de la cible,
-* la liste des fichiers, avec leur *Statut* (*Copier*, *Déplacer* ou *Conflit*), *Nom du fichier*, *Chemin* et *Taille*,
-* *Exporter en CSV* enregistre la liste dans le dossier de la collection (le dossier personnel en mode *Hébergé*), et affiche le chemin du fichier ; un clic dessus ouvre le fichier.
+* la liste des fichiers, avec leur *Statut* (*Copier*, *Déplacer* ou *Conflit*), *Nom du fichier*, *Emplacement* et *Taille*,
+* *Exporter en CSV* enregistre la liste dans le dossier de la collection (le dossier personnel en mode *Hébergé*), et affiche l'emplacement du fichier ; un clic dessus ouvre le fichier.
 
 ![Aperçu de la sauvegarde : résumé, vérification de l'espace et liste des fichiers](/img/backup_03_preview.png)
 
@@ -117,7 +117,7 @@ Lorsqu'il n'y a encore aucun lien, la page l'indique et *Ajouter* crée le premi
 * Avec *Mettre à jour les catalogues* coché (recommandé), les deux catalogues sont mis à jour **avant** la comparaison, pour que la sauvegarde travaille sur des données actuelles. Après une exécution qui n'a pas été annulée, la cible est de nouveau mise à jour (et la source aussi, pour une archive), pour que les catalogues montrent le résultat.
 * Pendant l'exécution, la carte affiche la progression, le fichier en cours de copie, la vitesse et le temps restant (*Reste*). *Pause* la suspend après le fichier en cours, *Reprendre* continue, *Annuler* l'arrête : un fichier en cours de copie est supprimé de la cible, pour ne laisser aucun fichier partiel.
 * À la fin, une ligne en haut de la page donne le résultat : fichiers copiés ou déplacés, archivés et copiés (*Renommer l'ancien*), conflits et erreurs. *Dernière sauvegarde* est mise à jour sur la carte.
-* *Rapport*, sur cette ligne, ouvre la liste des fichiers de l'exécution, une ligne par fichier avec son statut (*Copié*, *Déplacé*, *Archivé & Copié*, *Conflit*, *Erreur*), son nom, son chemin et sa taille, ainsi que les totaux. C'est le rapport de la dernière exécution (du dernier lien, après *Lancer les liens listés*) ; il est conservé jusqu'à l'exécution suivante ou jusqu'à la fermeture de Katalog.
+* *Rapport*, sur cette ligne, ouvre la liste des fichiers de l'exécution, une ligne par fichier avec son statut (*Copié*, *Déplacé*, *Archivé & Copié*, *Conflit*, *Erreur*), son nom, son emplacement et sa taille, ainsi que les totaux. C'est le rapport de la dernière exécution (du dernier lien, après *Lancer les liens listés*) ; il est conservé jusqu'à l'exécution suivante ou jusqu'à la fermeture de Katalog.
 
 ### Lancer les liens listés {#run-listed}
 *Lancer les liens listés* exécute **les liens listés sur la page**, l'un après l'autre : un ensemble de sauvegardes peut ainsi être lancé en une fois et laissé se terminer.
@@ -135,7 +135,7 @@ Lorsqu'il n'y a encore aucun lien, la page l'indique et *Ajouter* crée le premi
 | *Dupliquer* | Crée un nouveau lien avec les mêmes paramètres, pour l'adapter. |
 | *Répliquer les répertoires* | Crée la structure de dossiers de la source sur la cible, sans les fichiers. Le résultat donne les dossiers créés, ceux qui existaient déjà, et les erreurs. |
 | *Inverser (échanger source et cible)* | Échange la source et la cible, par exemple pour une restauration. Lorsque le nom contient une flèche, ses deux moitiés sont aussi échangées. |
-| *Exporter en CSV* | Calcule l'aperçu de ce lien, puis enregistre sa liste de fichiers dans un fichier CSV dans le dossier de la collection (le dossier personnel en mode *Hébergé*), et affiche le chemin du fichier ; un clic dessus ouvre le fichier. |
+| *Exporter en CSV* | Calcule l'aperçu de ce lien, puis enregistre sa liste de fichiers dans un fichier CSV dans le dossier de la collection (le dossier personnel en mode *Hébergé*), et affiche l'emplacement du fichier ; un clic dessus ouvre le fichier. |
 | *Supprimer* | Supprime le lien, après confirmation. Aucun fichier n'est touché, ni sur la source ni sur la cible. |
 
 ### Profil LuckyBackup {#luckybackup}

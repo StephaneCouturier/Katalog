@@ -24,9 +24,9 @@ Après *Créer nouveau...*, un message liste les trois étapes pour créer un pr
 
 ## Créer un catalogue {#create}
 Un **catalogue** est l'index des fichiers d'un dossier.
-1. *Chemin source* : saisissez le dossier à cataloguer, ou choisissez-le avec *Sélectionner le chemin*. Par exemple, votre dossier *Documents*.
+1. *Emplacement source* : saisissez le dossier à cataloguer, ou choisissez-le avec *Sélectionner l'emplacement*. Par exemple, votre dossier *Documents*.
 1. *Stockage* : gardez *Disque local*, le périphérique de stockage que Katalog a créé pour votre ordinateur.
-1. *Nom du catalogue* : saisissez un nom, ou utilisez *Générer le nom à partir du chemin*.
+1. *Nom du catalogue* : saisissez un nom, ou utilisez *Générer le nom à partir de l'emplacement*.
 1. Cliquez sur *Créer* en haut de la page.
 
 ![Page Créer avec un dossier sélectionné](/img/tutorial_02_create.png)

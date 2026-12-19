@@ -17,7 +17,7 @@ Les principales fonctionnalités de cet écran sont :
 
 * Rechercher des fichiers dans les catalogues ou sur des lecteurs connectés
 * Utiliser plusieurs **critères** pour affiner et réduire le nombre de résultats :
-  * filtrer par [texte dans le nom de fichier ou le chemin](Search#search-text-criteria),
+  * filtrer par [texte dans le nom de fichier ou l'emplacement](Search#search-text-criteria),
   * filtrer par [attributs de fichier](Search#file-criteria) tels que la taille, le type ou la date,
   * filtrer par [métadonnées de fichier](Search#file-metadata-criteria) telles que les dimensions d'image ou la durée audio/vidéo,
   * mettre en évidence les [fichiers dupliqués](Search#duplicates-on),
@@ -43,7 +43,7 @@ C'est utile pour chercher dans un dossier précis, ou pour obtenir un aperçu ra
 ## Critères de recherche
 Ce panneau regroupe tous les critères qui affinent et réduisent le nombre de résultats. Le panneau peut être masqué pour économiser de l'espace.
 
-Ils s'appliquent aux chemins et noms de fichiers, aux attributs de fichiers, aux métadonnées, aux étiquettes, et peuvent identifier des doublons ou des différences entre 2 catalogues.
+Ils s'appliquent aux emplacements et noms de fichiers, aux attributs de fichiers, aux métadonnées, aux étiquettes, et peuvent identifier des doublons ou des différences entre 2 catalogues.
 Les résultats peuvent être une liste de fichiers, ou une liste de dossiers contenant les fichiers correspondants.
 
 ![Panneau des critères de recherche affichant les sections texte, fichier, métadonnées, doublons et différences](/img/k2/screen_search_02.png)
@@ -51,7 +51,7 @@ Les résultats peuvent être une liste de fichiers, ou une liste de dossiers con
 ### Critères de texte {#search-text-criteria}
 
 #### Nom de fichier
-Saisir le texte à rechercher dans les noms de fichiers et/ou les chemins de dossiers.
+Saisir le texte à rechercher dans les noms de fichiers et/ou les emplacements de dossiers.
 
 Un « mot » est un groupe de caractères séparé d'un autre groupe par un espace. Cela peut être utilisé pour trouver des dossiers, des fichiers, ou des fichiers dans certains dossiers.
 
@@ -84,19 +84,19 @@ En mode *Regex*, un motif invalide ne retourne aucun résultat. L'option *Sensib
 :::
 
 #### Dans
-Spécifie quelle partie du chemin de fichier doit être recherchée :
+Spécifie quelle partie de l'emplacement de fichier doit être recherchée :
 
 | Option | Comportement |
 |--------|-------------|
 | *Noms de fichiers uniquement* | Recherche uniquement dans les noms de fichiers (par défaut) |
-| *Noms de fichiers ou chemins de dossiers* | Recherche dans les noms de fichiers et les chemins de dossiers |
-| *Chemin de dossier uniquement* | Recherche uniquement dans les chemins de dossiers (non disponible avec *Commence par*) |
+| *Noms de fichiers ou emplacements des dossiers* | Recherche dans les noms de fichiers et les emplacements de dossiers |
+| *Emplacements des dossiers uniquement* | Recherche uniquement dans les emplacements de dossiers (non disponible avec *Commence par*) |
 
 #### Sensible à la casse
 Force la correspondance exacte des caractères (majuscules et minuscules sont distinguées).
 
 #### Exclure
-Exclut les résultats si *l'un quelconque* des mots fournis est trouvé dans le chemin ou le nom du fichier.
+Exclut les résultats si *l'un quelconque* des mots fournis est trouvé dans l'emplacement ou le nom du fichier.
 
 ### Critères de fichier {#file-criteria}
 
@@ -147,7 +147,7 @@ Filtrer par durée de lecture en utilisant une plage horaire.
 ### Critères de dossier
 
 #### Afficher les dossiers uniquement
-Affiche les chemins de dossiers comme résultats au lieu des fichiers individuels.
+Affiche les emplacements de dossiers comme résultats au lieu des fichiers individuels.
 
 :::note
 *Afficher les dossiers uniquement* ne peut pas être combiné avec *Trouver les différences*.
@@ -262,8 +262,8 @@ Un clic droit sur une ligne de résultat ouvre un menu contextuel :
 **Copier dans le presse-papiers :** *(exemple : `/home/user/documents/fichier.txt`)*
 | Action | Valeur copiée |
 |--------|--------------|
-| *Copier le chemin du dossier* | `/home/user/documents` |
-| *Copier le chemin absolu du fichier* | `/home/user/documents/fichier.txt` |
+| *Copier l'emplacement du dossier* | `/home/user/documents` |
+| *Copier l'emplacement absolu du fichier* | `/home/user/documents/fichier.txt` |
 | *Copier le nom du fichier avec extension* | `fichier.txt` |
 | *Copier le nom du fichier sans extension* | `fichier` |
 

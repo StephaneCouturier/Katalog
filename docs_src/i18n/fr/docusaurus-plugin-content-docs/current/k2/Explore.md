@@ -28,7 +28,7 @@ L'écran est divisé en deux panneaux :
 
 Cliquer sur un fichier dans le panneau de droite tentera de l'ouvrir avec l'application par défaut du système, si le périphérique est connecté. Cliquer sur un dossier navigue à l'intérieur de ce dossier.
 
-Lorsque les dossiers sont affichés, chacun indique sa taille totale — les fichiers qu'il contient plus tout ce que contiennent les dossiers en dessous — afin de repérer les dossiers les plus volumineux sans connecter le périphérique. La taille totale du catalogue est affichée en haut, à côté du chemin du dossier.
+Lorsque les dossiers sont affichés, chacun indique sa taille totale — les fichiers qu'il contient plus tout ce que contiennent les dossiers en dessous — afin de repérer les dossiers les plus volumineux sans connecter le périphérique. La taille totale du catalogue est affichée en haut, à côté de l'emplacement du dossier.
 
 ### Arborescence des répertoires
 
@@ -80,8 +80,8 @@ Un clic droit sur une entrée dans le panneau droit affiche un menu contextuel q
 | *Ouvrir le fichier* | Ouvre le fichier avec l'application par défaut du système. Si le périphérique exploré n'est pas connecté, un avertissement s'affiche et le fichier n'est pas ouvert. |
 | *Ouvrir le dossier* | Ouvre le dossier parent du fichier dans le gestionnaire de fichiers |
 | *Afficher les métadonnées étendues (JSON)* | Affiche les métadonnées détaillées (disponible uniquement si le catalogue a été indexé avec les métadonnées étendues) |
-| *Copier le chemin du dossier* | Copie le chemin du dossier parent dans le presse-papiers |
-| *Copier le chemin absolu du fichier* | Copie le chemin complet du fichier dans le presse-papiers |
+| *Copier l'emplacement du dossier* | Copie l'emplacement du dossier parent dans le presse-papiers |
+| *Copier l'emplacement absolu du fichier* | Copie l'emplacement complet du fichier dans le presse-papiers |
 | *Copier le nom du fichier avec extension* | Copie le nom du fichier (avec extension) dans le presse-papiers |
 | *Copier le nom du fichier sans extension* | Copie le nom du fichier (sans extension) dans le presse-papiers |
 | *Copier la somme de contrôle* | Copie la somme de contrôle stockée dans le presse-papiers (affiché uniquement si une somme de contrôle est stockée) |
@@ -95,7 +95,7 @@ Un clic droit sur une entrée dans le panneau droit affiche un menu contextuel q
 | Action | Description |
 |--------|-------------|
 | *Ouvrir le dossier* | Ouvre le dossier dans le gestionnaire de fichiers du système |
-| *Copier le chemin du dossier* | Copie le chemin du dossier dans le presse-papiers |
+| *Copier l'emplacement du dossier* | Copie l'emplacement du dossier dans le presse-papiers |
 | *Copier le nom du dossier* | Copie le nom du dossier dans le presse-papiers |
 | *Déplacer le dossier vers la corbeille* | Déplace le dossier vers la corbeille du système |
 

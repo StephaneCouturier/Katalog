@@ -18,9 +18,9 @@ Cela se fait en trois étapes :
 
 | Champ | Description |
 |-------|-------------|
-| *Chemin source* | Le dossier à indexer. Il est rempli avec le chemin du périphérique sélectionné sur la page [Sélection](Selection), et peut être saisi ou choisi avec *Sélectionner le chemin*. |
+| *Emplacement source* | Le dossier à indexer. Il est rempli avec l'emplacement du périphérique sélectionné sur la page [Sélection](Selection), et peut être saisi ou choisi avec *Sélectionner l'emplacement*. |
 | *Stockage* | Le périphérique de stockage où se trouve le dossier : le disque ou l'ordinateur (voir [Périphériques](Devices#model)). Seuls les périphériques de stockage sont listés. Une nouvelle collection en a déjà un, *Disque local*. Pour en ajouter un autre, utilisez *Ajouter un Stockage* sur la page [Périphériques](Devices#page-actions). |
-| *Nom du catalogue* | Le nom du nouveau catalogue. Chaque catalogue doit avoir son propre nom. *Générer le nom à partir du chemin* (le bouton à côté du champ) en crée un à partir du chemin source, avec `_` à la place de `/` et `:`. |
+| *Nom du catalogue* | Le nom du nouveau catalogue. Chaque catalogue doit avoir son propre nom. *Générer le nom à partir de l'emplacement* (le bouton à côté du champ) en crée un à partir de l'emplacement source, avec `_` à la place de `/` et `:`. |
 
 Lorsqu'un champ manque ou est incorrect, un message en haut de la page indique ce qui est nécessaire, par exemple *Indiquez un nom pour ce nouveau catalogue.* Il disparaît lorsque le champ est corrigé. Il en va de même lorsque le dossier source n'existe pas, ou lorsqu'un autre catalogue porte déjà ce nom.
 
@@ -45,7 +45,7 @@ Le catalogue peut être limité à un type de fichiers.
 Le type d'un fichier est déterminé à partir de son **extension**, à l'aide de la base de données MIME du système : des centaines de formats sont reconnus, et de nouveaux au fil des mises à jour du système. Cela permet une indexation rapide. Un fichier dont l'extension est erronée ou absente peut donc recevoir un mauvais type.
 
 ### Inclure les sous-dossiers {#include-subdirectories}
-Coché (par défaut), les fichiers de tous les sous-dossiers sont indexés. Décoché, uniquement les fichiers situés directement dans le chemin source.
+Coché (par défaut), les fichiers de tous les sous-dossiers sont indexés. Décoché, uniquement les fichiers situés directement dans l'emplacement source.
 
 ### Inclure les fichiers cachés {#include-hidden-files}
 *Aucun* (par défaut) ignore les fichiers et dossiers cachés ; *Tous* les inclut.<br/>
@@ -74,23 +74,23 @@ Fichiers multimédias pris en charge :
 ⚠️ C'est beaucoup plus long que les autres options, car **toutes** les données de chaque fichier sont lues (voir le [Guide de performance](#performance)).
 
 ### Exclure les dossiers ou fichiers {#exclude-folders-or-files}
-Chemins ou noms qui ne sont pas indexés **dans ce catalogue**.<br/>
-Saisissez un chemin ou un nom dans *Chemin ou nom à exclure*, ou choisissez un dossier avec *Sélectionner le chemin*, puis cliquez sur *Ajouter*. Le bouton *Supprimer* à côté d'une entrée la retire de la liste.<br/>
+Emplacements ou noms qui ne sont pas indexés **dans ce catalogue**.<br/>
+Saisissez un emplacement ou un nom dans *Emplacement ou nom à exclure*, ou choisissez un dossier avec *Sélectionner l'emplacement*, puis cliquez sur *Ajouter*. Le bouton *Supprimer* à côté d'une entrée la retire de la liste.<br/>
 La liste est enregistrée avec le catalogue.
 
 ## Paramètres globaux {#global-parameters}
 La section *Paramètres globaux* contient les paramètres partagés par **tous les catalogues** de la collection. Le bouton sur sa ligne de titre la replie ou la déplie.
 
 ### Exclusions globales de dossiers {#exclude-directories}
-Chemins exclus de **chaque catalogue**, lors de sa création et à chacune de ses mises à jour.<br/>
-Saisissez un chemin dans *Chemin à exclure globalement* (ou utilisez *Sélectionner le chemin*), puis cliquez sur *Ajouter*. *Supprimer* à côté d'une entrée la retire.
+Emplacements exclus de **chaque catalogue**, lors de sa création et à chacune de ses mises à jour.<br/>
+Saisissez un emplacement dans *Emplacement à exclure globalement* (ou utilisez *Sélectionner l'emplacement*), puis cliquez sur *Ajouter*. *Supprimer* à côté d'une entrée la retire.
 
 ### Fonctionnement des exclusions
 Les exclusions globales et celles du catalogue s'additionnent : un fichier ou un dossier écarté par l'une ou l'autre liste n'est pas indexé.<br/>
-Une exclusion est une **correspondance de texte** : tout fichier ou dossier dont le chemin complet **contient** le texte est ignoré. La correspondance est sensible à la casse.
-* **Chemin complet** : `/home/username/Downloads/temp` ignore ce dossier et tout son contenu.
+Une exclusion est une **correspondance de texte** : tout fichier ou dossier dont l'emplacement complet **contient** le texte est ignoré. La correspondance est sensible à la casse.
+* **Emplacement complet** : `/home/username/Downloads/temp` ignore ce dossier et tout son contenu.
 * **Nom de dossier** : `node_modules` ignore **tous** les dossiers `node_modules`, où qu'ils soient.
-* **Partie d'un nom** : `.cache` ignore `/home/username/.cache/`, mais aussi `/home/username/.cachedata/`, puisque les deux chemins contiennent le texte.
+* **Partie d'un nom** : `.cache` ignore `/home/username/.cache/`, mais aussi `/home/username/.cachedata/`, puisque les deux emplacements contiennent le texte.
 
 ## Création du catalogue {#creating}
 *Créer* enregistre le catalogue et lance l'indexation. La progression est affichée dans le panneau d'activité en bas de la fenêtre (voir [Interface](Interface)). Si une autre opération est en cours, la création attend dans la file d'attente.
@@ -103,7 +103,7 @@ L'indexation se déroule en deux phases :
 * pendant la première phase, le catalogue n'est pas créé,
 * pendant la seconde phase, le catalogue est **conservé** avec sa liste complète de fichiers ; les métadonnées ou sommes de contrôle pas encore lues sont complétées à la prochaine mise à jour du catalogue.
 
-À la fin de la création, le nouveau catalogue est sélectionné sur la page [Sélection](Selection) et la page [Périphériques](Devices) s'ouvre avec un rapport : le nom et le chemin du catalogue, son nombre de fichiers et sa taille totale, et, lorsque son stockage a été mis à jour, l'espace utilisé, libre et total du stockage avec ce qui a été ajouté. Si une analyse des métadonnées ou des sommes de contrôle n'est pas terminée, un message l'explique à la place.<br/>
+À la fin de la création, le nouveau catalogue est sélectionné sur la page [Sélection](Selection) et la page [Périphériques](Devices) s'ouvre avec un rapport : le nom et l'emplacement du catalogue, son nombre de fichiers et sa taille totale, et, lorsque son stockage a été mis à jour, l'espace utilisé, libre et total du stockage avec ce qui a été ajouté. Si une analyse des métadonnées ou des sommes de contrôle n'est pas terminée, un message l'explique à la place.<br/>
 *Fermer* (ou `Échap`) ferme la page.
 
 ## Guide de performance {#performance}

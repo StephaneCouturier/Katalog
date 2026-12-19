@@ -20,7 +20,7 @@ Le haut de la page indique :
 * le nombre de résultats : fichiers, dossiers, doublons ou différences trouvés,
 * la taille totale des fichiers trouvés, leur plus petite et leur plus grande taille, et l'intervalle de leurs dates.
 
-Lorsque le périphérique d'un fichier n'est pas disponible (déconnecté, ou son chemin a changé), l'ouverture du fichier ou de son dossier est refusée et un court message apparaît en bas de la fenêtre : *Le périphérique n'est pas actif. Il est peut-être déconnecté, ou son chemin a peut-être changé.*
+Lorsque le périphérique d'un fichier n'est pas disponible (déconnecté, ou son emplacement a changé), l'ouverture du fichier ou de son dossier est refusée et un court message apparaît en bas de la fenêtre : *Le périphérique n'est pas actif. Il est peut-être déconnecté, ou son emplacement a peut-être changé.*
 
 Lorsque le périphérique est disponible mais que le fichier ou le dossier n'existe plus (par exemple si le catalogue doit être mis à jour), l'ouverture est également refusée et le message est *Fichier introuvable ou illisible* ou *Dossier introuvable.*
 
@@ -87,8 +87,8 @@ Un clic droit sur une ligne ouvre un menu qui commence par le nom du fichier :
 | *Afficher les métadonnées étendues (JSON)* | Affiche toutes les métadonnées enregistrées pour le fichier, sous forme de tableau, avec *Copier JSON*. |
 | *Copier le nom de fichier sans extension* | Copie `report_2025` depuis `/home/username/Documents/report_2025.pdf`. |
 | *Copier le nom de fichier avec extension* | Copie `report_2025.pdf`. |
-| *Copier le chemin du répertoire* | Copie `/home/username/Documents`. |
-| *Copier le chemin absolu du fichier* | Copie `/home/username/Documents/report_2025.pdf`. |
+| *Copier l'emplacement du dossier* | Copie `/home/username/Documents`. |
+| *Copier l'emplacement absolu du fichier* | Copie `/home/username/Documents/report_2025.pdf`. |
 | *Calculer la somme de contrôle (SHA-256)* | Calcule la somme de contrôle du fichier et l'enregistre. Affiché lorsque le fichier n'a pas encore de somme de contrôle. |
 | *Copier la somme de contrôle* | Copie la somme de contrôle enregistrée. Affiché lorsque le fichier en a une. |
 | *Vérifier la somme de contrôle (SHA-256)* | Calcule à nouveau la somme de contrôle et la compare à celle enregistrée. Si elles diffèrent, les deux valeurs sont affichées, avec *Mettre à jour la somme de contrôle* pour enregistrer la nouvelle. |
@@ -103,7 +103,7 @@ La liste à côté de *Exporter* permet de choisir une action, et le bouton vois
 
 | Action | Description |
 |--------|-------------|
-| *Exporter en CSV* | Enregistre les résultats dans un fichier CSV dans le dossier de la collection (le dossier personnel en mode *Hébergé*) ; son chemin est affiché à la fin, et un clic dessus ouvre le fichier. |
+| *Exporter en CSV* | Enregistre les résultats dans un fichier CSV dans le dossier de la collection (le dossier personnel en mode *Hébergé*) ; son emplacement est affiché à la fin, et un clic dessus ouvre le fichier. |
 | *Exporter vers le catalogue* | Enregistre les résultats comme nouveau catalogue, sous un périphérique virtuel *Résultats de recherche* (voir [Périphériques](Devices)). |
 | *Vérifier les sommes de contrôle* | Calcule les sommes de contrôle de tous les résultats et les compare à celles enregistrées, après confirmation. Un rapport donne le nombre de fichiers concordants, non concordants, nouvellement calculés et en erreur. |
 | *Extraire les métadonnées* | Lit les métadonnées de tous les résultats et les enregistre, après confirmation. Un rapport donne le nombre de fichiers mis à jour, ignorés et en erreur. |

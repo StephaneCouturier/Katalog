@@ -16,9 +16,9 @@ Cette page décrit toutes les fonctionnalités de la vue **Liste de stockage** d
 Un périphérique de **Stockage** représente un lecteur physique, un disque ou tout autre support de stockage à partir duquel un ou plusieurs catalogues peuvent être créés.
 
 Les données associées à un périphérique de stockage combinent trois types d'informations :
-- *Physiques* : **espace libre**, **espace utilisé**, **espace total**, **étiquette**, **système de fichiers** — lus depuis le lecteur lorsqu'il est connecté.
+- *Physiques* : **espace libre**, **espace utilisé**, **espace total**, **libellé**, **système de fichiers** — lus depuis le lecteur lorsqu'il est connecté.
 - *Calculées* : **nombre total de fichiers** et **taille totale des fichiers** — dérivés automatiquement des catalogues associés à ce stockage.
-- *Définies par l'utilisateur* : **chemin**, **type**, **marque**, **modèle**, **numéro de série**, **date de construction**, **commentaires**.
+- *Définies par l'utilisateur* : **emplacement**, **type**, **marque**, **modèle**, **numéro de série**, **date de construction**, **commentaires**.
 
 Les périphériques de stockage ne peuvent être placés qu'à l'intérieur du *Groupe Physique* et de ses sous-éléments.
 
@@ -27,7 +27,7 @@ Les périphériques de stockage ne peuvent être placés qu'à l'intérieur du *
 ## Liste et sélection
 La liste des périphériques de stockage peut être restreinte à l'aide du panneau **[Sélection](Selection)** à gauche.
 
-Lorsque le chemin d'un périphérique de stockage pointe vers un emplacement connecté et monté, l'icône est affichée en couleur, indiquant que le stockage est **actif**.
+Lorsque l'emplacement d'un périphérique de stockage pointe vers un emplacement connecté et monté, l'icône est affichée en couleur, indiquant que le stockage est **actif**.
 
 ## Boutons d'action
 
@@ -49,8 +49,8 @@ Un clic droit sur un périphérique de stockage ouvre un menu contextuel :
 |--------|-----------|-------------|
 | *Mettre à jour* | Toujours | Met à jour le périphérique de stockage sélectionné et tous les catalogues en dessous |
 | *Modifier* | Toujours | Ouvre le [panneau de modification](#edit) pour changer les champs du périphérique de stockage |
-| *Ouvrir le dossier* | Chemin défini | Ouvre le chemin du stockage dans le gestionnaire de fichiers |
-| *Filelight* | Stockage actif uniquement | Ouvre [Filelight](https://apps.kde.org/filelight/) dans le chemin du stockage |
+| *Ouvrir le dossier* | Emplacement défini | Ouvre l'emplacement du stockage dans le gestionnaire de fichiers |
+| *Filelight* | Stockage actif uniquement | Ouvre [Filelight](https://apps.kde.org/filelight/) dans l'emplacement du stockage |
 | *Désaffecter ce stockage* | Stockage dans un sous-groupe | Retire le stockage de son périphérique virtuel parent (le stockage lui-même n'est pas supprimé) |
 | *Supprimer ce stockage* | Toujours | Supprime définitivement le périphérique de stockage (uniquement possible si aucun catalogue ne lui est associé) |
 
@@ -63,9 +63,9 @@ Le panneau de modification permet de changer tous les champs du périphérique d
 | Champ | Description |
 |-------|-------------|
 | *Nom du périphérique* | Le nom affiché du périphérique de stockage |
-| *Chemin source* | Le point de montage ou chemin racine du périphérique (ex. `/media/user/MonDisque` sous Linux, `E:\` sous Windows) |
+| *Emplacement source* | Le point de montage ou emplacement racine du périphérique (ex. `/media/user/MonDisque` sous Linux, `E:\` sous Windows) |
 | *Type* | Le type de périphérique (ex. disque interne, disque externe, USB, NAS…) |
-| *Étiquette* | L'étiquette du système de fichiers du lecteur |
+| *Libellé* | Le libellé du système de fichiers du lecteur |
 | *Système de fichiers* | Le type de système de fichiers (ex. ext4, NTFS, exFAT…) |
 | *Marque* | Le fabricant du lecteur |
 | *Modèle* | Le nom du modèle du lecteur |
@@ -75,17 +75,17 @@ Le panneau de modification permet de changer tous les champs du périphérique d
 | *Image* | Une image associée à ce stockage — voir [Image du périphérique](#device-picture) ci-dessous |
 | *Périphérique parent* | Le périphérique virtuel ou groupe auquel ce stockage appartient |
 
-### Changement du chemin source {#storage-path-change}
+### Changement de l'emplacement source {#storage-path-change}
 
-Lorsque le *Chemin source* est modifié et enregistré, Katalog détecte le changement et propose trois options pour mettre à jour tous les index de catalogues associés :
+Lorsque l'*Emplacement source* est modifié et enregistré, Katalog détecte le changement et propose trois options pour mettre à jour tous les index de catalogues associés :
 
 | Option | Description |
 |--------|-------------|
-| *Remplacer la racine du chemin* | Met à jour instantanément tous les chemins de fichiers et de dossiers indexés dans chaque catalogue associé en remplaçant l'ancien préfixe par le nouveau — aucun re-scan requis, fonctionne sans le périphérique connecté |
-| *Re-scanner complètement* | Re-scanne tous les catalogues sous ce périphérique de stockage depuis le nouveau chemin |
-| *Ignorer* | Enregistre le nouveau chemin sans modifier les index de catalogues |
+| *Remplacer la racine de l'emplacement* | Met à jour instantanément tous les emplacements de fichiers et de dossiers indexés dans chaque catalogue associé en remplaçant l'ancien préfixe par le nouveau — aucun re-scan requis, fonctionne sans le périphérique connecté |
+| *Re-scanner complètement* | Re-scanne tous les catalogues sous ce périphérique de stockage depuis le nouvel emplacement |
+| *Ignorer* | Enregistre le nouvel emplacement sans modifier les index de catalogues |
 
-*Remplacer la racine du chemin* est l'option la plus rapide lorsque le périphérique n'a pas changé physiquement et que seul son point de montage ou sa lettre de lecteur a changé.
+*Remplacer la racine de l'emplacement* est l'option la plus rapide lorsque le périphérique n'a pas changé physiquement et que seul son point de montage ou sa lettre de lecteur a changé.
 
 ## Image du périphérique {#device-picture}
 

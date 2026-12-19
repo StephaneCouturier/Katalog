@@ -16,22 +16,22 @@ Cette page décrit toutes les fonctionnalités de l'écran **Etiquettes** et com
 Cela peut ensuite être utilisé dans l'écran [Recherche](Search) pour affiner les résultats ;<br/>
 
 Le balisage d'un dossier se fait en 3 étapes principales :
-1. Sélectionnez le chemin source du dossier,
+1. Sélectionnez l'emplacement source du dossier,
 1. Sélectionnez ou créez un nouveau Tag,
 1. Cliquez pour étiquetter le dossier.
 
 ![Écran Étiquettes montrant l'interface d'attribution des étiquettes](/img/k2/screen_tags_01.png)
 
 ## Attribuer des étiquettes aux répertoires
-Remarque : Les étiquettes sont attribuées à un chemin de dossier absolu, elles sont donc indépendantes de la hiérarchie des périphériques et des catalogues.
+Remarque : Les étiquettes sont attribuées à un emplacement de dossier absolu, elles sont donc indépendantes de la hiérarchie des périphériques et des catalogues.
 
-### Sélectionnez le chemin source
-Il existe 3 manières de sélectionner le chemin source du dossier contenant les fichiers à inclure dans le nouveau catalogue :
-1. en tapant le chemin dans la zone d'édition de texte
+### Sélectionnez l'emplacement source
+Il existe 3 manières de sélectionner l'emplacement source du dossier contenant les fichiers à inclure dans le nouveau catalogue :
+1. en tapant l'emplacement dans la zone d'édition de texte
 1. en utilisant l'arborescence du système de fichiers, développez simplement et cliquez sur le bon périphérique ou dossier
 1. ou en cliquant sur le bouton *Sélectionner* qui ouvrira une fenêtre de dialogue d'aide à la sélection du dossier.
 
-Le chemin sélectionné apparaîtra toujours dans la zone d'édition de texte et l'application utilisera ce chemin pour la étiquette.
+L'emplacement sélectionné apparaîtra toujours dans la zone d'édition de texte et l'application utilisera cet emplacement pour l'étiquette.
 
 ### Sélectionnez un tag existant ou créez-en un
 * tapez un nouveau nom de tag dans le zome d'édition sous "Sélectionner un tag"

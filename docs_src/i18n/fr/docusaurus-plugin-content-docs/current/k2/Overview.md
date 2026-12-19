@@ -56,7 +56,7 @@ Katalog crée des <b>index complets pour que vous puissiez rechercher dans toute
 - **[Système d'étiquettes de dossier](Tags)** : Organisez et catégorisez les dossiers avec des étiquettes personnalisées
 
 ### Recherche et découverte puissantes
-- **[Paramètres de recherche avancés](Search#search-text-criteria)** : Trouvez des fichiers par nom, chemin, taille, date, type de fichier et métadonnées
+- **[Paramètres de recherche avancés](Search#search-text-criteria)** : Trouvez des fichiers par nom, emplacement, taille, date, type de fichier et métadonnées
 - **[Filtrage intelligent](Search#file-criteria)** : Utilisez plusieurs critères simultanément pour affiner rapidement les résultats
 - **[Trouver les doublons](Search#duplicates-on)** : Identifiez les fichiers en double sur différents périphériques de stockage
 - **[Trouver les différences](Search#differences-on)** : Visualisez les différences entre deux emplacements de stockage ou versions de sauvegarde
@@ -66,7 +66,7 @@ Katalog crée des <b>index complets pour que vous puissiez rechercher dans toute
 - **[Organisation des périphériques](Devices)** : Organisez les périphériques de stockage dans une structure hiérarchique (Virtuel > Stockage > Catalogues)
 - **[Mise à jour](DevicesCatalogs)** : Maintenez les catalogues à jour avec des mises à jour manuelles ou automatiques
 - **[Support d'importation](DevicesCatalogs#import)** : Importez des catalogues d'autres outils comme VVV
-- **[Import et mise à jour de collection](Settings#import-update)** : Importez des appareils depuis une autre collection Katalog, ou actualisez des appareils précédemment importés lorsque la source change
+- **[Import et mise à jour de collection](Settings#import-update)** : Importez des périphériques depuis une autre collection Katalog, ou actualisez des périphériques précédemment importés lorsque la source change
 
 
 ### Analyse et gestion

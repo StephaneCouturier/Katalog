@@ -25,7 +25,7 @@ Les résultats s'ouvrent dans la page **Résultats**, à droite de la page Cherc
 | Option | Description |
 |--------|-------------|
 | *Catalogues* | Cherche dans les catalogues du périphérique sélectionné dans la [Sélection](Selection) : un catalogue, tous les catalogues d'un périphérique de stockage, ou d'un périphérique virtuel. Sans périphérique sélectionné (*Tous*), cherche dans tous les catalogues. |
-| *Lecteur connecté* | Cherche directement dans un dossier de l'ordinateur ou d'un lecteur connecté, sans catalogue. Saisissez le chemin, ou utilisez *Sélectionner le chemin*. Pratique pour chercher dans un dossier qui n'a pas de catalogue, ou pour voir des changements récents sans mettre d'abord un catalogue à jour. |
+| *Lecteur connecté* | Cherche directement dans un dossier de l'ordinateur ou d'un lecteur connecté, sans catalogue. Saisissez l'emplacement, ou utilisez *Sélectionner l'emplacement*. Pratique pour chercher dans un dossier qui n'a pas de catalogue, ou pour voir des changements récents sans mettre d'abord un catalogue à jour. |
 
 ## Critères de recherche
 Les critères sont regroupés en sections. La case à cocher devant le titre d'une section active ou désactive toute la section **sans perdre ce qui y a été saisi**. Il en va de même pour les cases à cocher devant un critère isolé (*Type*, *Taille*, *Date*...).
@@ -65,8 +65,8 @@ Où le texte est recherché :
 | Option | Comportement |
 |--------|--------------|
 | *Noms de fichiers uniquement* | Dans les noms de fichiers (par défaut). |
-| *Noms de fichiers ou chemins des dossiers* | Dans les noms de fichiers et dans les chemins des dossiers. |
-| *Chemins des Dossiers uniquement* | Uniquement dans les chemins des dossiers. |
+| *Noms de fichiers ou emplacements des dossiers* | Dans les noms de fichiers et dans les emplacements des dossiers. |
+| *Emplacements des dossiers uniquement* | Uniquement dans les emplacements des dossiers. |
 
 #### sensible à la casse
 Les majuscules et les minuscules sont considérées comme différentes.

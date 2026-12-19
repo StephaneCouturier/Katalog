@@ -49,12 +49,12 @@ Un clic droit sur un périphérique de l'arborescence ouvre un menu contextuel d
 
 | Action | Condition | Description |
 |--------|-----------|-------------|
-| *Mettre à jour* | Catalogue actif uniquement | Re-scanne le catalogue depuis son chemin source |
+| *Mettre à jour* | Catalogue actif uniquement | Re-scanne le catalogue depuis son emplacement source |
 | *Explorer* | Toujours | Ouvre le catalogue dans l'écran [Explorer](Explore) |
 | *Modifier* | Toujours | Ouvre le panneau de modification pour changer les paramètres du catalogue |
-| *Ouvrir le dossier* | Chemin défini et non un export | Ouvre le dossier source du catalogue dans le gestionnaire de fichiers |
+| *Ouvrir le dossier* | Emplacement défini et non un export | Ouvre le dossier source du catalogue dans le gestionnaire de fichiers |
 | *Vérifier les sommes de contrôle* | Toujours | Recalcule et compare les sommes de contrôle de tous les fichiers du catalogue |
-| *Filelight* | Catalogue actif uniquement | Ouvre [Filelight](https://apps.kde.org/filelight/) dans le chemin source |
+| *Filelight* | Catalogue actif uniquement | Ouvre [Filelight](https://apps.kde.org/filelight/) dans l'emplacement source |
 | *Désaffecter ce catalogue* | Catalogue dans un Groupe Virtuel | Retire le catalogue du groupe virtuel (le catalogue lui-même n'est pas supprimé) |
 | *Supprimer ce catalogue* | Catalogues du groupe physique et exports | Supprime définitivement le catalogue de la collection |
 
@@ -66,8 +66,8 @@ Un clic droit sur un périphérique de l'arborescence ouvre un menu contextuel d
 |--------|-----------|-------------|
 | *Mettre à jour* | Toujours | Met à jour le périphérique de stockage et tous ses catalogues |
 | *Modifier* | Toujours | Ouvre le panneau de modification pour changer les champs du périphérique de stockage |
-| *Ouvrir le dossier* | Chemin défini | Ouvre le chemin du stockage dans le gestionnaire de fichiers |
-| *Filelight* | Stockage actif uniquement | Ouvre [Filelight](https://apps.kde.org/filelight/) dans le chemin du stockage |
+| *Ouvrir le dossier* | Emplacement défini | Ouvre l'emplacement du stockage dans le gestionnaire de fichiers |
+| *Filelight* | Stockage actif uniquement | Ouvre [Filelight](https://apps.kde.org/filelight/) dans l'emplacement du stockage |
 | *Désaffecter ce stockage* | Stockage dans un sous-groupe | Retire le stockage de son périphérique virtuel parent |
 | *Supprimer ce stockage* | Toujours | Supprime définitivement le périphérique de stockage |
 
@@ -82,7 +82,7 @@ Les Groupes Virtuels et les périphériques virtuels partagent le même menu con
 |--------|-----------|-------------|
 | *Mettre à jour* | Toujours | Met à jour tous les catalogues et périphériques de stockage sous ce périphérique virtuel |
 | *Modifier* | Toujours | Ouvre le panneau de modification pour renommer le périphérique virtuel |
-| *Ouvrir le dossier* | Chemin défini | Ouvre le chemin dans le gestionnaire de fichiers |
+| *Ouvrir le dossier* | Emplacement défini | Ouvre l'emplacement dans le gestionnaire de fichiers |
 | *Ajouter un périphérique virtuel* | Toujours | Crée un nouveau périphérique virtuel sous ce périphérique |
 | *Ajouter un périphérique de stockage* | Éléments du Groupe Physique uniquement | Crée un nouveau périphérique de stockage sous ce périphérique |
 | *Attribuer le catalogue sélectionné* | Groupes Virtuels uniquement (un catalogue doit être sélectionné dans [Sélection](Selection)) | Attribue le catalogue actuellement sélectionné à ce périphérique virtuel |

@@ -14,19 +14,19 @@ Cette page est une copie de la documentation de **Katalog 2** (2.13), conservée
 Cette page décrit toutes les fonctionnalités de l'écran **Créer** et comment les utiliser.<br/>
 Depuis cet écran, l'utilisateur peut **créer un catalogue de fichiers**.<br/>
 Cela se fait en 3 étapes principales :
-1. Sélectionner le chemin source : le périphérique ou le répertoire contenant les fichiers à inclure dans le nouveau catalogue.
+1. Sélectionner l'emplacement source : le périphérique ou le répertoire contenant les fichiers à inclure dans le nouveau catalogue.
 1. Sélectionner les options pour inclure ou exclure certains fichiers.
 1. Sélectionner le [Stockage](DevicesStorage), définir le nom du catalogue et créer le catalogue.
 
 ![Aperçu de l'écran Créer](/img/k2/screen_create_01.png)
 
-## Sélectionner le chemin source
-Il existe 3 façons de sélectionner le chemin source du répertoire contenant les fichiers à inclure dans le nouveau [Catalogue](DevicesCatalogs) :
-1. en tapant le chemin dans la zone de texte
+## Sélectionner l'emplacement source
+Il existe 3 façons de sélectionner l'emplacement source du répertoire contenant les fichiers à inclure dans le nouveau [Catalogue](DevicesCatalogs) :
+1. en tapant l'emplacement dans la zone de texte
 1. en utilisant l'arborescence du système de fichiers, développez et cliquez sur le bon périphérique ou répertoire
 1. ou en cliquant sur le bouton *Sélectionner* qui ouvrira une fenêtre de dialogue pour aider à choisir le dossier.
 
-Le chemin sélectionné apparaîtra toujours dans la zone de texte et l'application utilisera ce chemin pour parcourir et cataloguer son contenu.
+L'emplacement sélectionné apparaîtra toujours dans la zone de texte et l'application utilisera cet emplacement pour parcourir et cataloguer son contenu.
 
 ## Sélectionner les options pour inclure/exclure des fichiers {#select-options-to-includeexclude-files}
 Choisissez les types de fichiers à inclure dans votre catalogue.
@@ -112,17 +112,17 @@ Ces exclusions sont **globales** : elles s'appliquent à **tous** les catalogues
 :::
 
 Il est possible d'exclure des répertoires du catalogage, lors de la création ou lors des mises à jour.<br/>
-Saisissez un chemin ou un motif textuel, puis cliquez sur *Ajouter*.<br/>
+Saisissez un emplacement ou un motif textuel, puis cliquez sur *Ajouter*.<br/>
 L'entrée est alors visible dans la liste ci-dessous.<br/>
 Toute entrée peut être supprimée par un clic droit et en sélectionnant *Supprimer*.<br/>
 
 **Fonctionnement de l'exclusion :**
 
-L'exclusion utilise une **correspondance textuelle** : tout fichier ou dossier dont le chemin complet **contient** le texte d'exclusion sera ignoré. Cela signifie :
+L'exclusion utilise une **correspondance textuelle** : tout fichier ou dossier dont l'emplacement complet **contient** le texte d'exclusion sera ignoré. Cela signifie :
 
-- **Chemin complet** : saisir `/home/user/Downloads/temp` exclura ce répertoire spécifique et tout son contenu.
+- **Emplacement complet** : saisir `/home/user/Downloads/temp` exclura ce répertoire spécifique et tout son contenu.
 - **Nom de dossier** : saisir `node_modules` exclura **chaque** répertoire `node_modules` dans tous les catalogues.
-- **Chemin partiel** : saisir `.cache` exclura des répertoires comme `/home/user/.cache/` mais aussi `/home/user/.cachedata/` car la correspondance est basée sur le contenu du texte.
+- **Emplacement partiel** : saisir `.cache` exclura des répertoires comme `/home/user/.cache/` mais aussi `/home/user/.cachedata/` car la correspondance est basée sur le contenu du texte.
 
 La correspondance est **sensible à la casse**.
 
@@ -132,7 +132,7 @@ La correspondance est **sensible à la casse**.
 
 En plus des exclusions globales, il est possible de définir des dossiers exclus s'appliquant uniquement au catalogue en cours de création.
 
-- Saisissez un chemin de dossier manuellement, ou accédez-y à l'aide du bouton *Choisir*.
+- Saisissez un emplacement de dossier manuellement, ou accédez-y à l'aide du bouton *Choisir*.
 - Cliquez sur *Ajouter* pour l'ajouter à la liste en attente.
 - Supprimez toute entrée par un clic droit et en sélectionnant *Supprimer*.
 
@@ -154,10 +154,10 @@ Il peut être modifié ultérieurement en éditant le [Catalogue](DevicesCatalog
 Saisissez un nom pour votre catalogue.<br/>
 Les noms en double ne sont actuellement pas autorisés.
 
-Le bouton *Générer* permet de créer un nom basé sur le chemin du dossier, en remplaçant les barres obliques <code>/</code> par le trait de soulignement <code>_</code>.
+Le bouton *Générer* permet de créer un nom basé sur l'emplacement du dossier, en remplaçant les barres obliques <code>/</code> par le trait de soulignement <code>_</code>.
 
 #### Créer le catalogue
-Lorsque vous êtes prêt, cliquez sur le bouton *Créer un catalogue* pour enregistrer le catalogue et démarrer le processus de catalogage récursif du contenu du chemin (tous les sous-répertoires seront inclus).
+Lorsque vous êtes prêt, cliquez sur le bouton *Créer un catalogue* pour enregistrer le catalogue et démarrer le processus de catalogage récursif du contenu de l'emplacement (tous les sous-répertoires seront inclus).
 
 Une fois le processus terminé,
 - Un message confirme la création et indique le nombre de fichiers et la taille totale des fichiers du dossier sélectionné.

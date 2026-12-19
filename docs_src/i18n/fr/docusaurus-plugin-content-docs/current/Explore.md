@@ -49,11 +49,11 @@ Les branches repliées et dépliées ne sont pas conservées : l'arborescence re
 
 ### Étiqueter ce dossier {#tag-folder}
 **Faites un clic droit** sur un répertoire de l'arborescence (ou un appui long) pour ouvrir son menu, qui contient une entrée : *Étiqueter ce dossier*.<br/>
-Elle ouvre la page [Étiquettes](Tags) par-dessus toute la page Explorer, avec le chemin de ce répertoire déjà rempli ; choisissez l'étiquette et confirmez-la là. Le répertoire sélectionné dans l'arborescence et la liste des fichiers ne changent pas.<br/>
+Elle ouvre la page [Étiquettes](Tags) par-dessus toute la page Explorer, avec l'emplacement de ce répertoire déjà rempli ; choisissez l'étiquette et confirmez-la là. Le répertoire sélectionné dans l'arborescence et la liste des fichiers ne changent pas.<br/>
 *Fermer* (ou `Échap`) sur Étiquettes revient ensuite à la même page Explorer et au même répertoire.
 
 ## Liste des fichiers {#file-list}
-Le haut de la liste des fichiers indique le chemin du dossier sélectionné, ainsi que les options d'affichage :
+Le haut de la liste des fichiers indique l'emplacement du dossier sélectionné, ainsi que les options d'affichage :
 
 | Option | Effet |
 |--------|-------|
@@ -90,7 +90,7 @@ Les colonnes *Largeur* à *Titre* ne sont affichées que pour les catalogues qui
 * **Faites glisser** la ligne entre deux titres de colonnes pour changer la largeur d'une colonne ; **double-cliquez** dessus pour ajuster la colonne à son contenu. La largeur de *Nom* est conservée.
 * Le clavier fonctionne comme dans les [résultats de recherche](SearchResults#keyboard) : flèches, `Page préc.` `Page suiv.`, `Début` `Fin`, `Entrée` pour ouvrir, `Menu` ou `Maj+F10` pour le menu contextuel, saisie de lettres pour aller à un nom.
 
-Lorsque le périphérique du catalogue n'est pas disponible (déconnecté, ou son chemin a changé), le catalogue peut toujours être parcouru, mais l'ouverture d'un fichier, ou d'un dossier dans le gestionnaire de fichiers, est refusée et un court message apparaît en bas de la fenêtre : *Le périphérique n'est pas actif. Il est peut-être déconnecté, ou son chemin a peut-être changé.*
+Lorsque le périphérique du catalogue n'est pas disponible (déconnecté, ou son emplacement a changé), le catalogue peut toujours être parcouru, mais l'ouverture d'un fichier, ou d'un dossier dans le gestionnaire de fichiers, est refusée et un court message apparaît en bas de la fenêtre : *Le périphérique n'est pas actif. Il est peut-être déconnecté, ou son emplacement a peut-être changé.*
 
 Lorsque le périphérique est disponible mais que le fichier ou le dossier n'existe plus (par exemple si le catalogue doit être mis à jour), l'ouverture est également refusée et le message est *Fichier introuvable ou illisible* ou *Dossier introuvable.*
 
@@ -108,8 +108,8 @@ Un clic droit sur une ligne ouvre un menu adapté au type de la ligne.
 | *Afficher les métadonnées étendues (JSON)* | Affiche toutes les métadonnées enregistrées pour le fichier, sous forme de tableau, avec *Copier JSON*. Affiché lorsque le catalogue inclut les métadonnées étendues. |
 | *Copier le nom de fichier sans extension* | Copie `report_2025` depuis `/home/username/Documents/report_2025.pdf`. |
 | *Copier le nom de fichier avec extension* | Copie `report_2025.pdf`. |
-| *Copier le chemin du répertoire* | Copie `/home/username/Documents`. |
-| *Copier le chemin absolu du fichier* | Copie `/home/username/Documents/report_2025.pdf`. |
+| *Copier l'emplacement du dossier* | Copie `/home/username/Documents`. |
+| *Copier l'emplacement absolu du fichier* | Copie `/home/username/Documents/report_2025.pdf`. |
 | *Copier la somme de contrôle* | Copie la somme de contrôle enregistrée. Affiché lorsque le fichier en a une. |
 | *Calculer la somme de contrôle (SHA-256)* | Calcule la somme de contrôle du fichier et l'enregistre. Affiché lorsque le fichier n'a pas encore de somme de contrôle. |
 | *Vérifier la somme de contrôle (SHA-256)* | Calcule à nouveau la somme de contrôle et la compare à celle enregistrée. Si elles diffèrent, les deux valeurs sont affichées, avec *Mettre à jour la somme de contrôle* pour enregistrer la nouvelle. |
@@ -122,7 +122,7 @@ Un clic droit sur une ligne ouvre un menu adapté au type de la ligne.
 |---------|--------|
 | *Ouvrir le dossier* | Ouvre le dossier dans le gestionnaire de fichiers. |
 | *Copier le nom du dossier* | Copie `Documents` depuis `/home/username/Documents`. |
-| *Copier le chemin du répertoire* | Copie `/home/username/Documents`. |
+| *Copier l'emplacement du dossier* | Copie `/home/username/Documents`. |
 | *Déplacer le dossier vers la corbeille* | Déplace le dossier et son contenu dans la corbeille du système. |
 
 ## Développement

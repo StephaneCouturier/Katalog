@@ -26,7 +26,7 @@ Cet écran permet de visualiser le contenu et l'évolution d'une collection :
 ### Option de Données
 * Les données sont basées sur le périphérique sélectionné dans le panneau [Sélection] (Selection).
 * *Source* : choisissez si toutes les données doivent être utilisées, ou les mises à jour et les instantanés indépendamment.
-* *Type de données* : choisissez d'afficher la taille totale du fichier (qui peut inclure l'appareil utilisé et l'espace total) ou le nombre de fichiers uniquement.
+* *Type de données* : choisissez d'afficher la taille totale du fichier (qui peut inclure le périphérique utilisé et l'espace total) ou le nombre de fichiers uniquement.
 * *Afficher chaque valeur* : choisissez d'afficher un petit losange pour chaque point de données
 
 ### Modifier le fichier

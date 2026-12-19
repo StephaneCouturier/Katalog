@@ -11,15 +11,15 @@ Cette page décrit la page **Périphériques**, où les périphériques de la co
 * les [actions de la page](#page-actions) : mettre à jour tous les catalogues actifs, instantané, nouveau groupe ou stockage,
 * le [menu contextuel](#context-menu) d'un périphérique : actualiser, explorer, éditer, sommes de contrôle, diviser, attribuer, supprimer.
 
-La modification d'un périphérique (nom, chemin, options du catalogue, détails du stockage) est décrite sur la page [Modifier un périphérique](DevicesEdit).
+La modification d'un périphérique (nom, emplacement, options du catalogue, détails du stockage) est décrite sur la page [Modifier un périphérique](DevicesEdit).
 
 ![Page Périphériques : tous les périphériques sous forme d'arborescence de cartes](/img/devices_01_overview.png)
 
 ## Modèle des périphériques {#model}
 
 ### Définitions
-* Un **Catalogue** est un index des fichiers d'un répertoire : son **chemin source**. Les catalogues se créent sur la page [Créer](Create).
-* Un périphérique de **Stockage** est un disque ou un autre support physique où des fichiers sont stockés. Il a un chemin où il est monté, et un espace physique.
+* Un **Catalogue** est un index des fichiers d'un répertoire : son **emplacement source**. Les catalogues se créent sur la page [Créer](Create).
+* Un périphérique de **Stockage** est un disque ou un autre support physique où des fichiers sont stockés. Il a un emplacement où il est monté, et un espace physique.
 * Un périphérique **Virtuel** regroupe d'autres périphériques. Il n'a pas de données propres, et additionne les chiffres des périphériques situés en dessous de lui.
 * Un **Groupe** est un périphérique virtuel situé en haut de l'arborescence :
     * le **Groupe physique** est unique et réservé aux périphériques physiques (ordinateur, disque, téléphone…) et à leurs catalogues,
@@ -34,7 +34,7 @@ Tout périphérique peut avoir un **commentaire** : une note libre, affichée à
 Un catalogue appartient à un stockage, dans le Groupe physique. Il peut aussi être attribué à des périphériques virtuels des Groupes virtuels : cela permet de chercher uniquement dans ces catalogues, et de voir leurs totaux.
 
 ### Périphériques disponibles {#available}
-Un périphérique est **disponible** lorsque son chemin est accessible : le disque est connecté et monté. Son icône est affichée en couleur ; un périphérique non disponible a une icône grise.<br/>
+Un périphérique est **disponible** lorsque son emplacement est accessible : le disque est connecté et monté. Son icône est affichée en couleur ; un périphérique non disponible a une icône grise.<br/>
 Les catalogues des périphériques non disponibles peuvent toujours être recherchés et explorés ; seules les actions qui lisent le disque (actualiser, ouvrir, sommes de contrôle…) ont besoin du périphérique.
 
 ## Vues {#views}
@@ -66,7 +66,7 @@ Le bouton de menu à droite d'une carte, un clic droit ou un appui long ouvre le
 
 ### Tableau
 * **Cliquez sur le titre d'une colonne** pour trier selon cette colonne ; cliquez à nouveau pour inverser l'ordre. Les nombres, tailles et dates sont triés selon leur valeur.
-* **Faites glisser** la ligne entre deux titres de colonnes pour changer la largeur d'une colonne ; **double-cliquez** dessus pour ajuster la colonne à son contenu. Les largeurs de *Nom* et *Chemin* sont conservées, séparément pour chaque vue.
+* **Faites glisser** la ligne entre deux titres de colonnes pour changer la largeur d'une colonne ; **double-cliquez** dessus pour ajuster la colonne à son contenu. Les largeurs de *Nom* et *Emplacement* sont conservées, séparément pour chaque vue.
 * Dans *Tous les périphériques*, la flèche devant un nom replie ou déplie les périphériques situés en dessous.
 * **Faites un clic droit** sur une ligne (ou un appui long) pour ouvrir le même [menu contextuel](#context-menu) que sur une carte.
 * Le clavier fonctionne comme dans les [résultats de recherche](SearchResults#keyboard). Dans *Tous les périphériques*, `←` et `→` replient et déplient aussi la ligne sélectionnée.
@@ -75,11 +75,11 @@ Colonnes principales :
 
 | Vue | Colonnes |
 |-----|----------|
-| *Tous les périphériques* | *Nom*, *Nombre de fichiers*, *Taille Totale*, *Espace utilisé*, *Espace libre*, *Espace total*, *Date de mise à jour*, *Chemin*. |
-| *Stockage* | *Nom*, *ID de stockage*, *Nombre de fichiers*, *Taille Totale*, *Espace utilisé*, *Espace libre*, *Espace total*, *Date de mise à jour*, *Chemin*, *Étiquette*, *Système de fichiers*. |
-| *Catalogues* | *Nom*, *Nombre de fichiers*, *Taille Totale*, *Date de mise à jour*, *Chemin*, *Type de Fichier*, *Caché*, *Métadonnées*, *Somme de contrôle*, *Stockage parent*. |
+| *Tous les périphériques* | *Nom*, *Nombre de fichiers*, *Taille Totale*, *Espace utilisé*, *Espace libre*, *Espace total*, *Date de mise à jour*, *Emplacement*. |
+| *Stockage* | *Nom*, *ID de stockage*, *Nombre de fichiers*, *Taille Totale*, *Espace utilisé*, *Espace libre*, *Espace total*, *Date de mise à jour*, *Emplacement*, *Libellé*, *Système de fichiers*. |
+| *Catalogues* | *Nom*, *Nombre de fichiers*, *Taille Totale*, *Date de mise à jour*, *Emplacement*, *Type de Fichier*, *Caché*, *Métadonnées*, *Somme de contrôle*, *Stockage parent*. |
 
-*Tableau complet* ajoute, selon la vue : *Type de périphérique*, *Actif*, les identifiants, *Type*, *Marque*, *Modèle*, *Numéro de Série*, *Date de Fabrication*, *Commentaire 1* à *Commentaire 3*, *Version de l'application*, et en mode Mémoire *Date de chargement* et *Chemin du fichier*.
+*Tableau complet* ajoute, selon la vue : *Type de périphérique*, *Actif*, les identifiants, *Type*, *Marque*, *Modèle*, *Numéro de Série*, *Date de Fabrication*, *Commentaire 1* à *Commentaire 3*, *Version de l'application*, et en mode Mémoire *Date de chargement* et *Emplacement du fichier*.
 
 ## Actions de la page {#page-actions}
 
@@ -105,10 +105,10 @@ Le menu commence par le nom du périphérique. Ses éléments dépendent du type
 | *Actualiser* | Stockage, Virtuel, Catalogue disponible | Relit les fichiers depuis le périphérique et met à jour le catalogue. Sur un périphérique de stockage ou virtuel, met à jour tous les catalogues situés en dessous. |
 | *Explorer* | Catalogue | Ouvre le catalogue dans la page [Explorer](Explore). |
 | *Modifier* | Tous | Ouvre le périphérique dans [Modifier un périphérique](DevicesEdit). |
-| *Ouvrir le dossier* | Périphériques ayant un chemin | Ouvre le chemin dans le gestionnaire de fichiers. |
-| *Filelight* | Stockage et Catalogue disponibles | Ouvre [Filelight](https://apps.kde.org/filelight/) sur le chemin, pour voir ce qui occupe l'espace. Nécessite que Filelight soit installé. |
+| *Ouvrir le dossier* | Périphériques ayant un emplacement | Ouvre l'emplacement dans le gestionnaire de fichiers. |
+| *Filelight* | Stockage et Catalogue disponibles | Ouvre [Filelight](https://apps.kde.org/filelight/) sur l'emplacement, pour voir ce qui occupe l'espace. Nécessite que Filelight soit installé. |
 | *Vérifier les sommes de contrôle* | Catalogue | Calcule à nouveau les sommes de contrôle de tous les fichiers et les compare à celles enregistrées, après confirmation. Un rapport donne le nombre total de fichiers, et ceux vérifiés, non concordants et manquants. |
-| *Vérifier les types MIME* | Catalogue disponible | Lit le contenu de chaque fichier pas encore vérifié, pour trouver son type réel, et corrige le type déduit de l'extension lors de l'indexation. Lorsqu'un type diffère de l'extension, un message donne le nombre de différences et le chemin d'un rapport enregistré dans le dossier de la collection (le dossier personnel en mode *Hébergé*), avec *Ouvrir le rapport*. Non disponible pendant une autre opération sur un périphérique ou pendant une recherche. |
+| *Vérifier les types MIME* | Catalogue disponible | Lit le contenu de chaque fichier pas encore vérifié, pour trouver son type réel, et corrige le type déduit de l'extension lors de l'indexation. Lorsqu'un type diffère de l'extension, un message donne le nombre de différences et l'emplacement d'un rapport enregistré dans le dossier de la collection (le dossier personnel en mode *Hébergé*), avec *Ouvrir le rapport*. Non disponible pendant une autre opération sur un périphérique ou pendant une recherche. |
 | *Diviser le catalogue par sous-répertoire* | Catalogue | Voir [Diviser un catalogue](#split). |
 | *Diviser le catalogue par type de fichier* | Catalogue | Voir [Diviser un catalogue](#split). |
 | *Ajouter un périphérique virtuel* | Virtuel | Crée un périphérique virtuel sous celui-ci et l'ouvre dans [Modifier un périphérique](DevicesEdit). |
@@ -120,8 +120,8 @@ Le menu commence par le nom du périphérique. Ses éléments dépendent du type
 ### Diviser un catalogue {#split}
 Un catalogue peut être remplacé par plusieurs catalogues plus petits. Le catalogue d'origine est supprimé : **cette opération ne peut pas être annulée.**
 
-* *Diviser le catalogue par sous-répertoire* : crée un catalogue pour chaque sous-répertoire situé directement sous le chemin source, nommé `<nom du catalogue>_<sous-répertoire>`, et un catalogue nommé `<nom du catalogue>_(root)` pour les fichiers situés directement dans le chemin source. Une confirmation est d'abord demandée.
-* *Diviser le catalogue par type de fichier* : crée un catalogue par type de fichier trouvé (Audio, Image, Texte, Vidéo, Autre), sur le même chemin source. La boîte de dialogue propose :
+* *Diviser le catalogue par sous-répertoire* : crée un catalogue pour chaque sous-répertoire situé directement sous l'emplacement source, nommé `<nom du catalogue>_<sous-répertoire>`, et un catalogue nommé `<nom du catalogue>_(root)` pour les fichiers situés directement dans l'emplacement source. Une confirmation est d'abord demandée.
+* *Diviser le catalogue par type de fichier* : crée un catalogue par type de fichier trouvé (Audio, Image, Texte, Vidéo, Autre), sur le même emplacement source. La boîte de dialogue propose :
     * *Vérifier puis diviser* : lance d'abord *Vérifier les types MIME*, pour un résultat exact, puis divise. Disponible lorsque le périphérique est disponible.
     * *Diviser sans vérifier* : utilise les types de fichiers déjà enregistrés dans le catalogue.
 

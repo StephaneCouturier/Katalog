@@ -8,7 +8,7 @@ version: "3.0"
 Cette page décrit toutes les fonctionnalités de l'écran **Paramètres** et comment les utiliser. L'écran a deux onglets :
 * *Application* :
   * [Interface](#interface) : langue, thème, taille du texte, taille des icônes, taille de la fenêtre et options de comportement,
-  * [Informations sur l'application](#app-information) : version et fichier de configuration,
+  * [Informations sur l'application](#app-information) : version et fichier de paramètres,
 * *Collection* :
   * [Collection et base de données](#collection-database) : la collection ouverte, son mode de données, l'[export vers un autre mode de données](#export), la version de la base de données et le contrôle qualité, et le dossier d'images,
   * [Importation et synchronisation de la collection](#import-update) : importer des périphériques depuis une autre collection, ou mettre à jour ceux importés précédemment.
@@ -59,8 +59,8 @@ Rend tout le texte de Katalog plus petit ou plus grand, de 80 % à 120 %, avec l
 * La version et la date de publication de Katalog, et *Notes de Version* pour lire ce qui a changé.
 * *Vérifier les nouvelles versions au démarrage* : lorsque cette option est activée, Katalog vérifie au démarrage si une version plus récente est disponible. La version Flatpak ne vérifie pas : Flathub et votre logithèque annoncent ses mises à jour.
 
-#### Fichier de configuration
-Le chemin du fichier dans lequel Katalog conserve ses paramètres et ses derniers choix. *Ouvrir* l'ouvre dans l'application associée.
+#### Fichier de paramètres
+L'emplacement du fichier dans lequel Katalog conserve ses paramètres et ses derniers choix. *Ouvrir* l'ouvre dans l'application associée.
 
 ## Collection et base de données {#collection-database}
 
@@ -133,7 +133,7 @@ La collection ouverte peut être copiée vers un autre mode de données, par exe
 * *Exporter vers un fichier SQLite* demande le fichier à créer, `export.db` dans le dossier de la collection par défaut (dans le dossier personnel en mode *Hébergé*). Si le fichier existe déjà, il est d'abord déplacé dans la corbeille. En mode *Mémoire*, les fichiers et dossiers de tous les catalogues sont d'abord chargés, ce qui peut prendre du temps pour une grande collection.
 * *Exporter vers le mode mémoire (csv)* demande un dossier, qui **doit être vide**. Katalog y écrit les fichiers `.csv` de la collection et les fichiers `.idx` de chaque catalogue.
 
-La progression est affichée en bas de la page, avec *Annuler*. L'annulation supprime ce que l'export avait écrit. Un message indique le chemin de l'export lorsqu'il est terminé. Les boutons d'export ne sont pas disponibles pendant la création ou la mise à jour d'un catalogue, ni pendant une recherche.
+La progression est affichée en bas de la page, avec *Annuler*. L'annulation supprime ce que l'export avait écrit. Un message indique l'emplacement de l'export lorsqu'il est terminé. Les boutons d'export ne sont pas disponibles pendant la création ou la mise à jour d'un catalogue, ni pendant une recherche.
 
 La collection exportée peut ensuite être ouverte depuis le panneau latéral avec *Ouvrir...*.
 
@@ -160,7 +160,7 @@ Le contrôle qualité **ne répare rien** : il se contente de signaler.
 
 ### Dossier d'images {#images-folder}
 Le *Dossier d'images* est le dossier où sont conservées les images des périphériques de stockage. C'est un paramètre propre à chaque collection.
-* Saisissez un chemin dans le champ, ou cliquez sur *Sélectionner* pour choisir un dossier.
+* Saisissez un emplacement dans le champ, ou cliquez sur *Sélectionner* pour choisir un dossier.
 * S'il n'est pas défini, le dossier `images` situé dans le dossier de la collection est utilisé.
 
 Les images placées dans ce dossier peuvent ensuite être choisies pour un périphérique de stockage lors de sa modification dans l'écran [Périphériques](Devices).

@@ -96,7 +96,7 @@ Affiche les informations d'aide et quitte.
 Affiche les informations de version et quitte.
 
 ### `-c, --collection <chemin>`
-Spécifie le chemin vers le dossier de collection.
+Spécifie l'emplacement vers le dossier de collection.
 
 **Exemple :**
 ```bash
@@ -299,7 +299,7 @@ Rechercher dans un périphérique spécifique :
 ./Katalog.sh search --selectedDeviceID 2 --text "documents" --verbose
 ```
 
-### Utilisation d'un Chemin de Collection Personnalisé
+### Utilisation d'un Emplacement de Collection Personnalisé
 
 Rechercher dans une collection différente :
 ```bash
@@ -326,7 +326,7 @@ Mettre à jour les catalogues dans une collection spécifique :
 Assurez-vous que l'ID du périphérique existe en exécutant d'abord `./Katalog.sh list_catalogs`.
 
 **Problèmes de connexion à la base de données :**
-Vérifiez que le chemin de collection est correct et accessible.
+Vérifiez que l'emplacement de collection est correct et accessible.
 
 **La recherche ne retourne aucun résultat :**
 Essayez d'utiliser `--no-history` pour commencer avec les critères par défaut, ou vérifiez si le périphérique sélectionné contient des fichiers indexés.

@@ -61,7 +61,7 @@ Options de gestion des conflits
 
 Katalog peut gérer les conflits de différentes manières, lorsqu'un fichier existe dans la cible mais que la date, la taille ou la somme de contrôle sont différentes.
 
-Un **conflit** survient lorsqu'un fichier existe à la fois dans la source et dans la cible au même chemin, mais que la date, la taille ou la somme de contrôle diffèrent. Le mode contrôle le comportement dans ce cas.
+Un **conflit** survient lorsqu'un fichier existe à la fois dans la source et dans la cible au même emplacement, mais que la date, la taille ou la somme de contrôle diffèrent. Le mode contrôle le comportement dans ce cas.
 
 #### Modes disponibles {#available-modes}
 
@@ -98,7 +98,7 @@ Chaque lien de sauvegarde possède un **Mode source** qui contrôle ce qui est u
 | Mode | Description |
 |------|-------------|
 | **Catalogue** (par défaut) | Utilise l'index du catalogue. Fonctionne hors connexion — le périphérique source n'a pas besoin d'être connecté. Les règles d'exclusion de dossiers du catalogue sont appliquées : les dossiers exclus ne sont pas sauvegardés. |
-| **Disque** | Parcourt directement le système de fichiers source. Le périphérique source **doit être connecté et monté**. Tous les fichiers sous le chemin source sont inclus — l'index du catalogue et les règles d'exclusion de dossiers sont entièrement ignorés. |
+| **Disque** | Parcourt directement le système de fichiers source. Le périphérique source **doit être connecté et monté**. Tous les fichiers sous l'emplacement source sont inclus — l'index du catalogue et les règles d'exclusion de dossiers sont entièrement ignorés. |
 
 **Interface** : la case à cocher *Analyser le disque source directement* dans le panneau Créer un lien contrôle ce paramètre. Décochée = Catalogue (par défaut), cochée = Disque.
 
@@ -120,14 +120,14 @@ Le panneau *Créer un lien* peut être replié ou déplié à l'aide du bouton b
 
 | Champ | Description |
 |-------|-------------|
-| Nom | Étiquette du lien. Peut être généré automatiquement sous la forme `"<nom source> -> <nom cible>"`. |
+| Nom | Libellé du lien. Peut être généré automatiquement sous la forme `"<nom source> -> <nom cible>"`. |
 | Type | `BackUp` (copie) ou `Archive` (déplacement). Contrôle si les fichiers source sont supprimés après le transfert. |
-| Périphérique source | Le catalogue source. Les fichiers sont lus depuis son chemin indexé. |
-| Périphérique cible | Le catalogue de destination de la sauvegarde. Les fichiers sont écrits dans son chemin. |
+| Périphérique source | Le catalogue source. Les fichiers sont lus depuis son emplacement indexé. |
+| Périphérique cible | Le catalogue de destination de la sauvegarde. Les fichiers sont écrits dans son emplacement. |
 | Date de dernière sauvegarde | Date de la dernière sauvegarde complétée. Mise à jour automatiquement. |
 | Taille de la dernière sauvegarde | Total d'octets transférés lors de la dernière sauvegarde. Mise à jour automatiquement. |
-| Copie stricte | Si activé (par défaut), copie les fichiers par chemin — même si le fichier existe déjà ailleurs dans la cible. Si désactivé, ignore les fichiers déjà présents dans la cible (mode dédoublonnage). Non applicable pour les liens *Archive* (désactivé automatiquement). |
-| En cas de conflit | Comportement lorsqu'un fichier existe au même chemin dans la source et la cible mais diffère. Par défaut : `RenommerLePlusAncien`. Voir [Modes disponibles](#available-modes). |
+| Copie stricte | Si activé (par défaut), copie les fichiers par emplacement — même si le fichier existe déjà ailleurs dans la cible. Si désactivé, ignore les fichiers déjà présents dans la cible (mode dédoublonnage). Non applicable pour les liens *Archive* (désactivé automatiquement). |
+| En cas de conflit | Comportement lorsqu'un fichier existe au même emplacement dans la source et la cible mais diffère. Par défaut : `RenommerLePlusAncien`. Voir [Modes disponibles](#available-modes). |
 | Mode source | `Catalogue` (par défaut) ou `Disque`. Contrôle si la source est lue depuis l'index du catalogue ou en parcourant directement le système de fichiers. Voir [Mode source](#source-mode). |
 | Répertoires - Inclure les vides | Si activé (par défaut), les répertoires qui ne contiennent ni fichier ni sous-répertoire sont recréés dans la cible. Si désactivé, seuls les répertoires qui contiennent quelque chose sont créés. |
 
@@ -196,7 +196,7 @@ Katalog peut générer un profil LuckyBackUp prêt à l'emploi à partir des lie
 
 ### Prérequis
 - Un lien BackUp/Archive est sélectionné
-- Les deux catalogues doivent appartenir à des périphériques avec des chemins valides et accessibles.
+- Les deux catalogues doivent appartenir à des périphériques avec des emplacements valides et accessibles.
 - L'espace disponible sur la cible doit être suffisant pour copier/déplacer les fichiers.
 - Bien que facultatif, il est recommandé de garder "Mettre à jour les catalogues" sélectionné pour une mise à jour avant et après la fin du processus.
 
@@ -219,7 +219,7 @@ Après une sauvegarde réussie, le catalogue cible sera mis à jour automatiquem
 ## Comportement principal : copie ou archivage incrémental
 
 Critères de comparaison :
-- Correspondance par **nom de fichier + chemin relatif** (même fichier au même emplacement relatif).
+- Correspondance par **nom de fichier + emplacement relatif** (même fichier au même emplacement relatif).
 - Un fichier est "manquant" si aucune correspondance n'existe dans le catalogue cible.
 
 **Gestion des conflits**
@@ -260,7 +260,7 @@ Dans l'aperçu, le statut de l'espace est ajouté au résumé :
 > **Remarque** : le mode *Renommer le plus ancien* ajoute définitivement des copies renommées sur la cible. Ces fichiers (`nom_AAAAMMJJ-HHmmss.ext`) doivent être supprimés manuellement pour récupérer de l'espace.
 
 ## Rapport
-Après l'exécution, le tableau d'aperçu est remplacé par un **rapport de sauvegarde** — un tableau à quatre colonnes : **Statut**, **Nom du fichier**, **Chemin** et **Taille**.
+Après l'exécution, le tableau d'aperçu est remplacé par un **rapport de sauvegarde** — un tableau à quatre colonnes : **Statut**, **Nom du fichier**, **Emplacement** et **Taille**.
 
 Chaque ligne correspond à un fichier, avec les valeurs de statut suivantes :
 
@@ -269,7 +269,7 @@ Chaque ligne correspond à un fichier, avec les valeurs de statut suivantes :
 | *Copié* | Fichier copié avec succès vers la cible. |
 | *Déplacé* | Fichier déplacé avec succès vers la cible (opération Archive). |
 | *Archivé & Copié* | Un fichier cible en conflit a été renommé (mode RenommerLePlusAncien), puis la source a été copiée. |
-| *Conflit* | Le fichier existe au même chemin dans la source et la cible mais diffère — non écrasé, signalé pour examen. |
+| *Conflit* | Le fichier existe au même emplacement dans la source et la cible mais diffère — non écrasé, signalé pour examen. |
 | *Erreur* | Le fichier n'a pas pu être copié ou déplacé (permissions refusées, disque plein, etc.). |
 
 Une ligne de résumé au-dessus du tableau affiche les totaux : fichiers copiés, archivés & copiés, conflits et erreurs.
