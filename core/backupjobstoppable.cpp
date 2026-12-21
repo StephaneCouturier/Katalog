@@ -83,6 +83,24 @@ void BackupJobStoppable::setArchiveMode(bool archive)
 }
 
 //----------------------------------------------------------------------
+void BackupJobStoppable::setFullHierarchy(bool fullHierarchy)
+{
+    m_fullHierarchy = fullHierarchy;
+}
+
+//----------------------------------------------------------------------
+QString BackupJobStoppable::targetFolderFor(const DifferenceFileEntry &entry) const
+{
+    if (m_fullHierarchy) {
+        const QString rel = fullHierarchyFolder(entry.folderPath);
+        return rel.isEmpty() ? m_targetPath : m_targetPath + QLatin1Char('/') + rel;
+    }
+    // entry.folderPath is the absolute folder in the SOURCE catalog (/media/USB/Photos/2024),
+    // m_sourcePath the catalog root (/media/USB): the relative folder is /Photos/2024
+    return m_targetPath + entry.folderPath.mid(m_sourcePath.length());
+}
+
+//----------------------------------------------------------------------
 QString BackupJobStoppable::buildArchivedFileName(const QString &filePath)
 {
     const QFileInfo fi(filePath);
@@ -240,16 +258,21 @@ void BackupJobStoppable::runBackup()
 
         emit backupProgress(filesDone, totalFiles, bytesCopied, totalBytes, entry.fileName);
 
-        // Compute source and target paths.
-        // entry.folderPath is the absolute folder in the SOURCE catalog
-        //   e.g.  /media/USB/Photos/2024
-        // m_sourcePath is the catalog root
-        //   e.g.  /media/USB
-        // relative folder: /Photos/2024
-        const QString relFolder    = entry.folderPath.mid(m_sourcePath.length());
-        const QString targetFolder = m_targetPath + relFolder;
+        const QString targetFolder = targetFolderFor(entry);
         const QString sourceFile   = QDir(entry.folderPath).filePath(entry.fileName);
         const QString targetFile   = QDir(targetFolder).filePath(entry.fileName);
+
+        // Results Copy: a source spread over several devices is checked file by file;
+        // a missing one is listed and the rest are copied (BKP-F35)
+        if (m_fullHierarchy && !QFileInfo::exists(sourceFile)) {
+            UnavailableFile missing;
+            missing.entry  = entry;
+            missing.reason = QDir(entry.folderPath).exists() ? UnavailableReason::FileNotFound
+                                                             : UnavailableReason::FolderNotFound;
+            report.unavailable.append(missing);
+            ++filesDone;
+            continue;
+        }
 
         // Unexpected conflict: target file already exists despite catalog check
         if (QFileInfo::exists(targetFile)) {
@@ -328,8 +351,7 @@ void BackupJobStoppable::runBackup()
 
             emit backupProgress(filesDone, totalFiles, bytesCopied, totalBytes, entry.fileName);
 
-            const QString relFolder    = entry.folderPath.mid(m_sourcePath.length());
-            const QString targetFolder = m_targetPath + relFolder;
+            const QString targetFolder = targetFolderFor(entry);
             const QString sourceFile   = QDir(entry.folderPath).filePath(entry.fileName);
             const QString targetFile   = QDir(targetFolder).filePath(entry.fileName);
 

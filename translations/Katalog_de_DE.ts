@@ -4,15 +4,15 @@
 <context>
     <name>AppManager</name>
     <message>
-        <location filename="../qt_quick/appmanager.cpp" line="+161"/>
+        <location filename="../qt_quick/appmanager.cpp" line="+163"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+4935"/>
+        <location line="+5018"/>
         <source>Search</source>
         <translation>Suche</translation>
     </message>
     <message>
-        <location line="-5055"/>
+        <location line="-5138"/>
         <source>Stopped</source>
         <translation>Gestoppt</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3368"/>
+        <location line="+3446"/>
         <source>Evaluated</source>
         <translation>Ausgewertet</translation>
     </message>
     <message>
-        <location line="-3486"/>
+        <location line="-3564"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,7 +45,7 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2288"/>
+        <location line="+2366"/>
         <location line="+637"/>
         <location line="+26"/>
         <location line="+20"/>
@@ -53,7 +53,7 @@
         <location line="+33"/>
         <location line="+596"/>
         <location line="+37"/>
-        <location line="+315"/>
+        <location line="+318"/>
         <location line="+11"/>
         <location line="+87"/>
         <location line="+29"/>
@@ -62,23 +62,23 @@
         <location line="+37"/>
         <location line="+9"/>
         <location line="+31"/>
-        <location line="+387"/>
+        <location line="+389"/>
         <source>In Progress</source>
         <translation>In Bearbeitung</translation>
     </message>
     <message>
-        <location line="-4936"/>
-        <location line="+4028"/>
-        <location line="+342"/>
+        <location line="-5019"/>
+        <location line="+4106"/>
+        <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
         <location line="+47"/>
-        <location line="+723"/>
+        <location line="+757"/>
         <source>Completed</source>
         <translation>Abgeschlossen</translation>
     </message>
     <message>
-        <location line="-4529"/>
+        <location line="-4644"/>
         <source>Empty database path provided</source>
         <translation>Leerer Datenbankpfad angegeben</translation>
     </message>
@@ -123,7 +123,7 @@
         <translation>Kein Gerät ausgewählt</translation>
     </message>
     <message>
-        <location line="+325"/>
+        <location line="+336"/>
         <source>search_results</source>
         <translation>Suchergebnisse</translation>
     </message>
@@ -133,7 +133,12 @@
         <translation>Suchergebnisse</translation>
     </message>
     <message>
-        <location line="+283"/>
+        <location line="+61"/>
+        <source>Results Copy</source>
+        <translation>Ergebniskopie</translation>
+    </message>
+    <message>
+        <location line="+289"/>
         <source>Case sensitive</source>
         <translation>Groß-/Kleinschreibung beachten</translation>
     </message>
@@ -169,12 +174,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+2952"/>
+        <location line="+2955"/>
         <source>Size</source>
         <translation>Größe</translation>
     </message>
     <message>
-        <location line="-2951"/>
+        <location line="-2954"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
@@ -470,7 +475,7 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>Ausgewähltes Gerät ist kein Katalog</translation>
     </message>
     <message>
-        <location line="+330"/>
+        <location line="+333"/>
         <source>Error: could not open collection</source>
         <translation>Fehler: Sammlung konnte nicht geöffnet werden</translation>
     </message>
@@ -506,12 +511,13 @@ Wählen Sie einen anderen Namen.</translation>
         <location line="+4"/>
         <location line="+30"/>
         <location line="+32"/>
-        <location line="+738"/>
+        <location line="+762"/>
+        <location line="+8"/>
         <source>Error</source>
         <translation>Fehler</translation>
     </message>
     <message>
-        <location line="-903"/>
+        <location line="-935"/>
         <location line="+17"/>
         <location line="+29"/>
         <location line="+10"/>
@@ -522,18 +528,18 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>Exportieren</translation>
     </message>
     <message>
-        <location line="-492"/>
-        <location line="+411"/>
+        <location line="-495"/>
+        <location line="+414"/>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+684"/>
-        <location line="+92"/>
+        <location line="+707"/>
+        <location line="+103"/>
         <source>Cancelled</source>
         <translation>Abgebrochen</translation>
     </message>
     <message>
-        <location line="-3104"/>
+        <location line="-3141"/>
         <source>The source folder does not exist.</source>
         <translation>Der Quellordner existiert nicht.</translation>
     </message>
@@ -550,7 +556,7 @@ Wählen Sie einen anderen Namen.</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+450"/>
+        <location line="+453"/>
         <location line="+10"/>
         <source>Loaded</source>
         <translation>Geladen</translation>
@@ -578,7 +584,7 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>Kein Speichergerät.</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+171"/>
         <location line="+51"/>
         <source>Provide a link name.</source>
         <translation>Geben Sie einen Linknamen an.</translation>
@@ -616,20 +622,20 @@ Wählen Sie einen anderen Namen.</translation>
     <message>
         <location line="+109"/>
         <location line="+2"/>
-        <location line="+421"/>
+        <location line="+454"/>
         <source>Link not found.</source>
         <translation>Link nicht gefunden.</translation>
     </message>
     <message>
-        <location line="-408"/>
+        <location line="-441"/>
         <location line="+2"/>
-        <location line="+162"/>
-        <location line="+256"/>
+        <location line="+174"/>
+        <location line="+277"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>Quelle und Ziel müssen Kataloggeräte sein.</translation>
     </message>
     <message>
-        <location line="-380"/>
+        <location line="-409"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>Verschieben</translation>
@@ -643,24 +649,24 @@ Wählen Sie einen anderen Namen.</translation>
     <message>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+251"/>
+        <location line="+269"/>
         <source>Conflict</source>
         <translation>Konflikt</translation>
     </message>
     <message>
-        <location line="-142"/>
-        <location line="+254"/>
+        <location line="-148"/>
+        <location line="+271"/>
         <source>Source not available: %1</source>
         <translation>Quelle nicht verfügbar: %1</translation>
     </message>
     <message>
-        <location line="-249"/>
-        <location line="+253"/>
+        <location line="-266"/>
+        <location line="+270"/>
         <source>Target not available: %1</source>
         <translation>Ziel nicht verfügbar: %1</translation>
     </message>
     <message>
-        <location line="-203"/>
+        <location line="-215"/>
         <source>Archive</source>
         <translation>Archiv</translation>
     </message>
@@ -675,24 +681,34 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>Unzureichender Speicherplatz - Benötigt: %1, Verfügbar: %2, Fehlend: %3</translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+76"/>
         <source>Archived</source>
         <translation>Archiviert</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+5"/>
-        <location line="+10"/>
+        <location line="+20"/>
         <source>Copied</source>
         <translation>Kopiert</translation>
     </message>
     <message>
-        <location line="-9"/>
+        <location line="-19"/>
         <source>Moved</source>
         <translation>Verschoben</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
+        <source>Folder not found.</source>
+        <translation>Ordner nicht gefunden.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>File not found:</source>
+        <translation>Datei nicht gefunden:</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Report</source>
         <translation>Bericht</translation>
     </message>
@@ -707,7 +723,7 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>Fehler</translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+131"/>
         <source>No preview data to export.</source>
         <translation>Keine Vorschaudaten zum Exportieren.</translation>
     </message>
@@ -798,7 +814,7 @@ Wählen Sie einen anderen Namen.</translation>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2785"/>
+        <location filename="../core/collection.cpp" line="+2870"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation>Dieser Ordner enthält Sammlungsdateien im Speichermodus, aber Sie befinden sich derzeit im Dateimodus.&lt;br/&gt;Wechseln Sie in den Speichermodus oder wählen Sie einen anderen Ordner.</translation>
     </message>
@@ -1091,7 +1107,7 @@ Wählen Sie einen anderen Namen.</translation>
 <context>
     <name>Main</name>
     <message>
-        <location filename="../qt_quick/Main.qml" line="+1459"/>
+        <location filename="../qt_quick/Main.qml" line="+1472"/>
         <source>Do you want to &lt;b&gt;delete&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Möchten Sie dieses %1-Gerät &lt;b&gt;löschen&lt;/b&gt;?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1735,7 +1751,12 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>LuckyBackup-Profil erstellen</translation>
     </message>
     <message>
-        <location line="+102"/>
+        <location line="+100"/>
+        <source>Select a folder</source>
+        <translation>Wählen Sie einen Ordner</translation>
+    </message>
+    <message>
+        <location line="+15"/>
         <source>Select Collection Folder</source>
         <translation>Sammlungsordner auswählen</translation>
     </message>
@@ -1861,7 +1882,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Prüfsumme überprüfen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1256"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1246"/>
         <source>Verifying checksum...</source>
         <translation>Prüfsumme wird überprüft...</translation>
     </message>
@@ -1948,7 +1969,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Ihre Daten werden an diese Netzwerkdatenbank gesendet.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1997"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1987"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+1"/>
         <source>Continue?</source>
         <translation>Fortfahren?</translation>
@@ -2616,7 +2637,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location line="+53"/>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-2"/>
         <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-371"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1210"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1200"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+95"/>
         <location filename="../core/search.cpp" line="-17"/>
         <source>Date</source>
@@ -2715,7 +2736,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     </message>
     <message>
         <location line="+4071"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1744"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1734"/>
         <source>Keep last 10</source>
         <translation>Letzte 10 behalten</translation>
     </message>
@@ -3663,7 +3684,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-431"/>
         <location line="+694"/>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+273"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+384"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+374"/>
         <location filename="../core/search.cpp" line="+8"/>
         <source>File Type</source>
         <translation>Dateityp</translation>
@@ -3730,7 +3751,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     </message>
     <message>
         <location line="+359"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1787"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1777"/>
         <location line="+13"/>
         <source>Search history</source>
         <translation>Suchverlauf</translation>
@@ -3751,7 +3772,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <location line="+292"/>
         <location line="+3286"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2157"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1840"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1830"/>
         <location line="+117"/>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
         <location line="+107"/>
@@ -3853,7 +3874,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
     </message>
     <message>
         <location line="+465"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-662"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-652"/>
         <source>Select...</source>
         <translation>Wählen...</translation>
     </message>
@@ -4832,12 +4853,12 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Suchergebnisse</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+11"/>
         <source>Search Results</source>
         <translation>Suchergebnisse</translation>
     </message>
     <message>
-        <location line="+215"/>
+        <location line="+204"/>
         <source>Text Phrase selected</source>
         <translation>Textphrase ausgewählt</translation>
     </message>
@@ -5034,7 +5055,7 @@ in den Papierkorb?</translation>
         <translation>&lt;span style=&apos;color:red;&apos;&gt;LÖSCHEN&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-913"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-903"/>
         <location line="+11"/>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>MiB</source>
@@ -6214,7 +6235,7 @@ Aufteilung wurde nicht durchgeführt.</translation>
         <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+6"/>
         <location line="+399"/>
         <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+324"/>
+        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+314"/>
         <source>Catalogs with results</source>
         <translation>Kataloge mit Ergebnissen</translation>
     </message>
@@ -6508,12 +6529,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     </message>
     <message>
         <location line="+1"/>
-        <location line="+623"/>
+        <location line="+631"/>
         <source>Errors: %1</source>
         <translation>Fehler: %1</translation>
     </message>
     <message>
-        <location line="-595"/>
+        <location line="-603"/>
         <source>Exported to: %1</source>
         <translation>Exportiert nach: %1</translation>
     </message>
@@ -6524,41 +6545,47 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     </message>
     <message>
         <location line="+6"/>
-        <location line="+19"/>
+        <location line="+20"/>
         <source>All</source>
         <translation>Alle</translation>
     </message>
     <message>
-        <location line="-18"/>
-        <location line="+261"/>
+        <location line="-19"/>
+        <location line="+264"/>
         <source>Backup</source>
         <translation>Datensicherung</translation>
     </message>
     <message>
-        <location line="-260"/>
-        <location line="+260"/>
+        <location line="-263"/>
+        <location line="+262"/>
         <source>Archive</source>
         <translation>Archiv</translation>
     </message>
     <message>
-        <location line="-248"/>
+        <location line="-261"/>
+        <location line="+262"/>
+        <source>Results Copy</source>
+        <translation>Ergebniskopie</translation>
+    </message>
+    <message>
+        <location line="-250"/>
         <source>Filter</source>
         <translation>Filter</translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+263"/>
+        <location line="+265"/>
         <source>Source</source>
         <translation>Quelle</translation>
     </message>
     <message>
-        <location line="-262"/>
-        <location line="+313"/>
+        <location line="-264"/>
+        <location line="+315"/>
         <source>Target</source>
         <translation>Ziel</translation>
     </message>
     <message>
-        <location line="-292"/>
+        <location line="-294"/>
         <location line="+19"/>
         <source>Run listed links</source>
         <translation>Aufgelistete Links starten</translation>
@@ -6624,7 +6651,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Erstellen Sie eine Verknüpfung, um eine Quelle und ein Ziel für Sicherungs- oder Archivierungsvorgänge festzulegen.</translation>
     </message>
     <message>
-        <location line="+144"/>
+        <location line="+146"/>
         <location line="+47"/>
         <location line="+46"/>
         <location line="+7"/>
@@ -6692,13 +6719,13 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Vertretung</translation>
     </message>
     <message>
-        <location line="+49"/>
+        <location line="+53"/>
         <source>Replicate folders</source>
         <translation>Ordner replizieren</translation>
     </message>
     <message>
-        <location line="-482"/>
-        <location line="+439"/>
+        <location line="-488"/>
+        <location line="+441"/>
         <source>Cancel</source>
         <translation>Abbrechen</translation>
     </message>
@@ -6718,12 +6745,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Weitere Aktionen</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+9"/>
         <source>Edit</source>
         <translation>Bearbeiten</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+6"/>
         <source>Duplicate</source>
         <translation>Duplizieren</translation>
     </message>
@@ -6732,7 +6759,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation type="vanished">Verzeichnisse replizieren</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+20"/>
         <source>Replicate</source>
         <translation>Replizieren</translation>
     </message>
@@ -6752,12 +6779,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Umkehren (Quelle und Ziel tauschen)</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+9"/>
         <source>Export to CSV</source>
         <translation>Als CSV exportieren</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+8"/>
         <source>Delete</source>
         <translation>Löschen</translation>
     </message>
@@ -8319,7 +8346,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-3898"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-3936"/>
         <source>Exact Phrase</source>
         <translation>Exakte Wortfolge</translation>
     </message>
@@ -8586,7 +8613,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     </message>
     <message>
         <location line="+1"/>
-        <location line="+929"/>
+        <source>Copy files</source>
+        <translation>Dateien kopieren</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <location line="+934"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
         <translation>Prüfsummen überprüfen</translation>
@@ -8619,14 +8651,14 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Metadaten einschließen</translation>
     </message>
     <message>
-        <location line="-983"/>
-        <location line="+621"/>
+        <location line="-988"/>
+        <location line="+626"/>
         <location line="+304"/>
         <source>Move to Trash</source>
         <translation>In den Papierkorb verschieben</translation>
     </message>
     <message>
-        <location line="-1073"/>
+        <location line="-1079"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Das Gerät ist nicht aktiv. Es ist möglicherweise nicht verbunden oder sein Pfad hat sich geändert.</translation>
@@ -8637,33 +8669,33 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Ordner nicht gefunden.</translation>
     </message>
     <message>
-        <location line="+132"/>
+        <location line="+133"/>
         <source>Extract Metadata</source>
         <translation>Metadaten extrahieren</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+756"/>
+        <location line="+761"/>
         <source>Delete</source>
         <translation>Löschen</translation>
     </message>
     <message>
-        <location line="-706"/>
+        <location line="-709"/>
         <source>Run process on all results</source>
         <translation>Führen Sie den Prozess für alle Ergebnisse aus</translation>
     </message>
     <message>
-        <location line="-174"/>
+        <location line="-177"/>
         <source>Exported to: %1</source>
         <translation>Exportiert nach: %1</translation>
     </message>
     <message>
-        <location line="+184"/>
+        <location line="+187"/>
         <source>Export failed — no results or write error</source>
         <translation>Export fehlgeschlagen — keine Ergebnisse oder Schreibfehler</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+7"/>
         <source>Results exported to catalog: %1</source>
         <translation>Ergebnisse in Katalog exportiert: %1</translation>
     </message>
@@ -8743,8 +8775,8 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation type="vanished">Prüfsumme berechnen (SHA-256)</translation>
     </message>
     <message>
-        <location line="-658"/>
-        <location line="+712"/>
+        <location line="-664"/>
+        <location line="+718"/>
         <location line="+47"/>
         <source>File not found or could not be read</source>
         <translation>Datei nicht gefunden oder nicht lesbar</translation>

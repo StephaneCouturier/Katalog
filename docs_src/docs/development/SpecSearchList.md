@@ -671,6 +671,154 @@ For each row: set up the stated condition, run the operation, confirm the result
 
 ---
 
+## Approximate match (fuzzy search)
+
+![Status](https://img.shields.io/badge/Status-Draft-orange) ![Approval](https://img.shields.io/badge/Approval-pending-lightgrey)
+
+### Need
+
+Users mistype a name (`holliday`), remember it only roughly (`recieve`), or do
+not know how it was written on disk: with or without accents (`ete` / `Été`),
+with spaces or separators (`my holiday` / `my_holiday-photo`). Every current
+mode is exact, so such a search returns nothing and the user cannot tell whether
+the file is not catalogued or was just written differently.
+
+**Terminology.** "Fuzzy search" is the technical term, used in this spec and on
+the roadmap. The user-facing label says what happens instead ("approximate").
+
+### Design summary
+
+- **A modifier, not a new mode.** One on/off option applies to the selected `with`
+  mode (*All Words*, *Exact Phrase*, *Begins With*, *Any Word*). It does not apply to *Regex*.
+- **Approximate substring.** Each mode keeps its current meaning, but "contains X"
+  becomes "contains something within N edits of X". An edit is one letter
+  inserted, deleted or replaced, or two neighbouring letters swapped (Damerau).
+  Because every exact match is a 0-edit match, the approximate results are always
+  a **superset** of the exact results.
+- **Tolerance from the word length (Auto).** No setting in this phase.
+- **Normalisation on both sides.** Case, accents and separators are ignored, but only in approximate mode.
+- **Exclude stays exact.**
+- **Results unchanged.** Same list, same columns, no ranking.
+
+### Rejected approaches
+
+| Approach | Reason |
+|----------|--------|
+| Phonetic matching (Soundex, Metaphone) | English-centric rules; Katalog serves 30 languages |
+| Subsequence matching (`hldy` → `holiday`) | Too noisy on catalogs of millions of names |
+| Whole-name edit distance | Names are much longer than terms; the distance is dominated by the length difference |
+| Similarity ranking (n-grams) | Only useful with ranked results, which are out of scope |
+| A separate *Approximate* mode in the `with` combo | Would not combine with *Exact Phrase* / *Begins With* / *Any Word* |
+
+### Tolerance (Auto)
+
+The tolerance is computed **per search word** (per phrase for *Exact Phrase*),
+on its normalised length, not counting spaces:
+
+| Length | Edits allowed |
+|--------|---------------|
+| 1–2 | 0 (exact) |
+| 3–5 | 1 |
+| 6 or more | 2 |
+
+### Normalisation (approximate mode only)
+
+Both the term and the searched text are put through the same steps before they are compared:
+
+1. Case folded.
+2. Accents removed: Unicode decomposition (NFD), then combining marks dropped (`Été` → `ete`, `č` → `c`).
+3. Separators `_`, `-`, `.` and any whitespace become one space; runs of spaces collapse.
+
+Exact modes are **not** changed. Accent-insensitive exact search is a separate decision, out of scope here.
+
+### Per-mode semantics
+
+| Mode | Exact (today) | Approximate |
+|------|---------------|-------------|
+| All Words | every word is a substring | every word is an approximate substring |
+| Any Word | at least one word is a substring | at least one word is an approximate substring |
+| Exact Phrase | the phrase is a substring | the whole phrase (spaces included) is an approximate substring |
+| Begins With | the text starts with the term | the text starts with an approximate match of the term |
+| Regex | regular expression | option disabled; ignored if present |
+
+Multi-term rows (SRL-F3) are unchanged: each row is evaluated on its own and the rows are OR'd.
+`Search in` (file names / folder path / both) chooses the searched text exactly as today.
+
+### UI (K3)
+
+- One checkbox on the search form, beside the `with` mode combo, unchecked by default.
+- Disabled while the mode is *Regex*.
+- Label proposed: `Approximate match`. **New translatable string, not yet approved**
+  (no K2 equivalent exists). The wording must be approved before implementation.
+
+### Storage and compatibility
+
+- **Search history:** a new column `search.text_approximate` (NUMERIC, 0/1, default 0).
+  The 3.0 schema is frozen, so this needs a **new versioned migration (3.1)**.
+  Every existing collection is migrated once, and existing entries read as 0, which is exact.
+- **Memory mode:** the search history file gets one more column, appended last.
+  The loader MUST accept files without it and read them as 0, so files written by
+  3.0 keep loading.
+- **K2:** K2 is in maintenance mode and gets no UI for this. When K2 restores an
+  approximate history entry, it runs an exact search. This limitation is documented
+  on the user page. Giving K2 the checkbox is a possible small follow-up, decided separately.
+- **Impact on existing collections:** one schema migration (one column added, no
+  data rewritten). Settings `.ini`: nothing is persisted outside history.
+
+### Scope at a glance
+
+| | |
+|---|---|
+| **In scope** | Core matcher, K3 checkbox, history save/restore, 3.1 migration, Memory-mode history file |
+| **Out of scope** | Tolerance setting, ranking/sorting by closeness, an "exact / approximate" result marker, accent-insensitive exact modes, approximate exclude, K2 UI |
+| **Applies to** | K3 3.1 |
+| **Depends on** | Approval of the label string and of the core change (SRL-C12) |
+
+### Operational requirements
+
+| ID | Requirement | Status |
+|----|-------------|--------|
+| SRL-O7 | A user who mistypes or misremembers a file name still finds the file. | [Planned] |
+| SRL-O8 | A user finds a file regardless of accents, case and separator characters in its name. | [Planned] |
+| SRL-O9 | A user who does not enable the option gets exactly today's results. | [Planned] |
+
+### Functional requirements
+
+| ID | Requirement | Status |
+|----|-------------|--------|
+| SRL-F12 | An on/off *approximate* option applies to the selected `with` mode as defined in *Per-mode semantics*. It is off by default and disabled while the mode is *Regex*. | [Planned] |
+| SRL-F13 | With the option on, a term matches when the searched text contains a substring within the Auto tolerance of it (*Tolerance*), after normalising both sides (*Normalisation*). An adjacent swap counts as one edit. | [Planned] |
+| SRL-F14 | With the option on, the results contain every result of the same search with the option off. | [Planned] |
+| SRL-F15 | Exclude terms are always matched exactly, whatever the option. | [Planned] |
+| SRL-F16 | The option is saved to search history and restored with the other criteria. | [Planned] |
+| SRL-F17 | The results list, its columns and its order are the same as for an exact search. | [Planned] |
+
+### Constructional requirements
+
+| ID | Requirement | Status |
+|----|-------------|--------|
+| SRL-C12 | The approximate matcher lives in `core/` (`Search`), and both matching loops in `SearchJobStoppable` (catalog files and directory listing) MUST use the same matcher. **Core change: approval pending.** | [Planned] |
+| SRL-C13 | Approximate matching is done in C++ on each candidate name, as exact matching already is. It MUST NOT depend on SQL functions, so it behaves the same in Memory, File and Hosted modes. | [Planned] |
+| SRL-C14 | The exclude regex is evaluated first and unchanged (SRL-C11). Only names it lets through reach the approximate matcher. | [Planned] |
+| SRL-C15 | The matcher SHOULD use a bit-parallel approximate-substring algorithm (Myers 1999). The cost of an approximate search MUST be measured against the same exact search on a large collection, and the figures recorded in this spec, before the status moves to Implemented. | [Planned] |
+| SRL-C16 | Normalisation uses Qt built-ins only (`QString::normalized`, `QChar` categories). No new library. | [Planned] |
+| SRL-C17 | `search.text_approximate` is added by a **new 3.1 migration**, never by editing `runMigration_3_0`. The Memory-mode history loader accepts files without the column. | [Planned] |
+| SRL-C18 | When the option is off, the search path is unchanged: same regex, same code path. | [Planned] |
+
+### Manual test charter
+
+- **SRL-O9 / SRL-C18** — Run a set of searches in every mode with the option off. Results are identical to the previous build.
+- **SRL-F13** — With a file `holiday.jpg`, *All Words* + approximate: `holliday` finds it, and so do `hoilday` (swap) and `holidy`. `hollidday` (2 edits, 9 letters) finds it; `hol` with 1 edit (`hal`) does too. `ho` does not match `hi`.
+- **SRL-O8** — File `Été_2024-photo.jpg`: `ete 2024 photo` (*Exact Phrase*, approximate) finds it.
+- **SRL-F14** — For several terms, compare exact and approximate result sets. Exact ⊆ approximate.
+- **SRL-F12** — Select *Regex*: the option is disabled. Switch back: it is re-enabled with its previous state.
+- **SRL-F15** — Approximate search with exclude `thumb`: files containing `thumb` are absent, files containing `thumbs`/`thunb` are excluded or kept exactly as in an exact search.
+- **SRL-F16** — Run an approximate search, then restore it from history: the option is checked and the results are the same.
+- **SRL-C17** — Open a 3.0 collection in File, Memory and Hosted modes. It migrates once, and older history entries restore with the option off.
+- **SRL-C15** — Time exact vs approximate on the largest test collection; record both figures here.
+
+---
+
 ## Backend Impact Summary
 
 ### Term rows phase (S1 / S4 / S6) — what is actually needed

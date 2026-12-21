@@ -159,13 +159,19 @@ public:
      *
      * @param stopRequested Optional cancel flag, polled during the comparison so the UI
      *                      stays responsive and the preview can be cancelled.
+     * @param fullHierarchy Results Copy link (SpecBackup.md BKP-F33/F34): the expected
+     *                      target path is <target>/<fullHierarchyFolder(source folder)>/<name>
+     *                      instead of the path relative to the source root. With strictCopy
+     *                      each file is compared only at that path; without it, the
+     *                      name-and-size deduplication of BKP-F4 applies.
      */
     BackupCompareResult compareForBackup(
         const Device &sourceDevice,
         const Device &targetDevice,
         bool strictCopy,
         bool sourceDrive,
-        bool *stopRequested = nullptr
+        bool *stopRequested = nullptr,
+        bool fullHierarchy = false
     );
 
     /**

@@ -92,6 +92,14 @@ public:
     /** Enable Archive mode: delete source file after each successful copy. */
     void setArchiveMode(bool archive);
 
+    /**
+     * @brief Results Copy mode (SpecBackup.md BKP-F33, BKP-F35).
+     * Each file goes to <target>/<fullHierarchyFolder(source folder)>/<name> instead of
+     * a path relative to the source root, and a file whose source is missing is listed
+     * in BackupReport::unavailable instead of being attempted. Off for Backup/Archive.
+     */
+    void setFullHierarchy(bool fullHierarchy);
+
     /** Request graceful cancellation — checked between files. */
     void stopBackup();
 
@@ -131,6 +139,7 @@ private:
     QString        m_targetPath;
     ConflictMode   m_conflictMode = ConflictMode::RenameOldest;
     bool           m_archiveMode  = false;
+    bool           m_fullHierarchy = false;
     QAtomicInt     m_stopRequested{0};
     QAtomicInt     m_paused{0};
     mutable QMutex m_pauseMutex;
@@ -139,6 +148,9 @@ private:
 
     /** Blocks the calling thread while paused (and not stopped). */
     void waitIfPaused();
+
+    /** Target folder of a file: relative to the source root, or full hierarchy. */
+    QString targetFolderFor(const DifferenceFileEntry &entry) const;
 
     /** Build the archived filename: stem_YYYYMMDD-HHmmss.ext */
     static QString buildArchivedFileName(const QString &filePath);

@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Záloha
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Shrnutí
 Tato stránka popisuje stránku **Záloha**, kde se soubory kopírují nebo přesouvají z jednoho katalogu do druhého, přičemž se z dat katalogů zjišťuje, co chybí:
@@ -34,6 +34,13 @@ Záloha:
 * **nemaže** soubory cíle, které ve zdroji nejsou.
 
 Archivace na stejném souborovém systému přesune soubory okamžitě; mezi různými souborovými systémy se každý soubor zkopíruje a po dokončení kopie ze zdroje smaže. Pokud kopírování selže, zdrojový soubor zůstane nedotčen.
+
+### Kopie výsledků {#results-copy}
+Odkaz **Kopie výsledků** vytvoří akce *Kopírovat soubory* na stránce [Výsledky vyhledávání](SearchResults#copy-files): jeho zdrojem je katalog výsledků, cílem katalog zvolené složky. **Zkopíruje** nalezené soubory, které mohou pocházet z několika zařízení, do této složky, každý s celou cestou své složky. Oproti záloze:
+* cílový katalog se před kopírováním vždy aktualizuje, katalog výsledků nikdy,
+* soubor, který nelze přečíst (zařízení není připojené, soubor byl od vyhledávání přesunut nebo smazán), se přeskočí, ostatní se zkopírují a [sestava](#run) uvede každý přeskočený soubor jako *Chyba*,
+* soubor, který už v cíli je, se nikdy nepřepíše, takže opětovné spuštění odkazu **pokračuje** ve zrušeném nebo neúplném kopírování: zkopíruje se jen to, co chybí,
+* v *Další akce* je dostupné jen *Smazat*. Smazání odkazu ponechá zkopírované soubory i oba katalogy; až nebudou potřeba, smažte je na stránce [Zařízení](Devices).
 
 ### Konflikty {#conflicts}
 **Konflikt** je soubor, který je na stejném místě ve zdroji i v cíli, ale s jiným datem, velikostí nebo kontrolním součtem. Co se stane, určuje volba odkazu *Při konfliktu*:
@@ -69,7 +76,7 @@ Stránka zobrazuje odkazy jako karty.
 ### Filtry
 | Filtr | Účinek |
 |-------|--------|
-| *Typ* | *Všechno*, *Záloha* nebo *Archiv*. |
+| *Typ* | *Všechno*, *Záloha*, *Archiv* nebo *Kopie výsledků*. |
 | *Filtr* | *Všechno*: všechny odkazy, nebo pouze ty, u nichž je zařízení vybrané na stránce [Výběr](Selection) *Zdroj* nebo *Cíl*. |
 
 Řádek nad kartami uvádí pro vybrané zařízení počet odkazů, velikost jejich zdrojů a u záloh procento **pokrytí**: kolik ze zdrojů už je v cílech.

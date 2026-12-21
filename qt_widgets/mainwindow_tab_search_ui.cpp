@@ -1785,20 +1785,10 @@
 
                     fileExtension="idx";
 
-                    //Verify if a virtual device name "Search Results" exists, or create one as parent for search results
-                    Device searchResultsHolder;
-                    searchResultsHolder.name = tr("Search Results");
-                    searchResultsHolder.getIDFromDeviceName();
-                    if(searchResultsHolder.ID>0)
-                        newDevice->parentID = searchResultsHolder.ID;
-                    else{
-                        searchResultsHolder.generateDeviceID();
-                        searchResultsHolder.type = "Virtual";
-                        searchResultsHolder.groupID = 1;
-                        searchResultsHolder.parentID = 0;
-                        searchResultsHolder.insertDevice();
-                        newDevice->parentID = searchResultsHolder.ID;
-                    }
+                    //Virtual "Search Results" device holding the exported catalogs,
+                    //remembered by ID in the collection (SpecSearchResults.md SRS-F14)
+                    newDevice->parentID = collection->getOrCreateHolderDevice(
+                        Collection::SEARCH_RESULTS_DEVICE_PARAMETER, tr("Search Results"));
 
                     //Add Device entry and populate values
                     newDevice->generateDeviceID();

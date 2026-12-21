@@ -29,6 +29,7 @@ specification and the code disagree, the specification is what was agreed.
 | [SpecCollectionOpen](SpecCollectionOpen.md) | COLLECTION OPEN — FIRST RUN AND NEW DATABASE | Approved | complete | — |
 | [SpecComboBoxes](SpecComboBoxes.md) | COMBO BOXES — WIDTH AND DROP-DOWN LIST | Approved | planned | — |
 | [SpecCommandLine](SpecCommandLine.md) | COMMAND LINE — RUNNING KATALOG ACTIONS FROM A TERMINAL | Draft | K2 partial, K3 planned | — |
+| [SpecDBSecurity](SpecDBSecurity.md) | DATABASE SECURITY — ENCRYPTED FILE COLLECTIONS AND HOSTED PASSWORD STORAGE | Draft | — | — |
 | [SpecDeviceActiveStatus](SpecDeviceActiveStatus.md) | DEVICE Active Status | Approved | — | — |
 | [SpecDeviceComment](SpecDeviceComment.md) | DEVICE Comment | Approved | complete | — |
 | [SpecDeviceStorageRoot](SpecDeviceStorageRoot.md) | DEVICE Storage Root | Approved | partial | — |
@@ -48,6 +49,7 @@ specification and the code disagree, the specification is what was agreed.
 | [SpecOperationQueue](SpecOperationQueue.md) | OPERATION Queue | Specified | — | — |
 | [SpecProgressReport](SpecProgressReport.md) | Progress Reporting | — | — | — |
 | [SpecQualityCheck](SpecQualityCheck.md) | QUALITY Check | Draft | planned (phase 1) | — |
+| [SpecSearchDuplicates](SpecSearchDuplicates.md) | SEARCH DUPLICATES | Draft | planned | — |
 | [SpecSearchList](SpecSearchList.md) | SEARCH List as Input | Approved | — | — |
 | [SpecSearchResults](SpecSearchResults.md) | SEARCH RESULTS | Approved | planned | — |
 | [SpecSearchResultsFilters](SpecSearchResultsFilters.md) | SEARCH RESULTS — QUICK FILTER AND CATALOGS FILTER | Approved | planned | — |

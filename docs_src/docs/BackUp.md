@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Backup
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Summary
 This page describes the **Backup** page, where files are copied or moved from one catalog to another, using the data of the catalogs to know what is missing:
@@ -34,6 +34,13 @@ A backup:
 * does **not** delete files of the target that are absent from the source.
 
 An archive on the same file system moves the files instantly; across file systems, each file is copied, then deleted from the source once the copy is complete. If the copy fails, the source file is left untouched.
+
+### Results Copy {#results-copy}
+A **Results Copy** link is created by *Copy files* on the [Search results](SearchResults#copy-files) page: its source is the catalog of the results, its target a catalog of the folder chosen. It **copies** the files found, which may come from several devices, into that folder, each with its full folder path. Compared with a backup:
+* the target catalog is always updated before the copy, and the results catalog never is,
+* a file that cannot be read (device not connected, file moved or deleted since the search) is skipped, the others are copied, and the [report](#run) lists each file skipped as an *Error*,
+* a file already in the target is never overwritten, so running the link again **resumes** a copy that was cancelled or incomplete: only what is missing is copied,
+* in *More actions*, only *Delete* is available. Deleting the link keeps the copied files and the two catalogs; delete them from the [Devices](Devices) page when they are no longer needed.
 
 ### Conflicts {#conflicts}
 A **conflict** is a file present at the same place in the source and the target, but with a different date, size or checksum. The option *On conflict* of the link decides what happens:
@@ -69,7 +76,7 @@ The page lists the links as cards.
 ### Filters
 | Filter | Effect |
 |--------|--------|
-| *Type* | *All*, *Backup* or *Archive*. |
+| *Type* | *All*, *Backup*, *Archive* or *Results Copy*. |
 | *Filter* | *All* links, or only those where the device selected on the [Selection](Selection) page is the *Source* or the *Target*. |
 
 A line above the cards gives, for the selected device, the number of links, the size of their sources and, for backups, the percentage **covered**: how much of the sources is already in the targets.

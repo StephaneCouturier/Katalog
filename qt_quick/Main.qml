@@ -599,6 +599,19 @@ Kirigami.ApplicationWindow {
         }
     }
 
+    // "Copy files" from Search results (SpecSearchResults SRS-F12): the folder is
+    // picked first, so a cancel creates nothing; the link and its catalogs are then
+    // created and the Backup page opens with the run starting at once (BKP-F43).
+    function startCopyFiles() {
+        openFreshDialog(resultsCopyFolderDialogComponent, "")
+    }
+    function showBackupAndRun(mappingId) {
+        appManager1.setLastPage("Backup")
+        showPage(pageBackup)
+        // Paint the Backup page before the run starts its work
+        Qt.callLater(function() { appManager1.runBackup(mappingId) })
+    }
+
     // "Explore folder" from Search results (SpecSearchResults SRS-F8): Explore
     // goes AFTER Results instead of replacing the feature pages, so its Close
     // (and Esc, KBS-F1) can return to the same Results, as K2 keeps its Search
@@ -2862,6 +2875,19 @@ Kirigami.ApplicationWindow {
                 value = Math.round(value * 10) / 10   // keep exact steps (0.8 … 1.2)
                 root.cardScale = value
                 windowSettings.savedCardScale = value
+            }
+        }
+    }
+
+    Component {   // a fresh dialog per open (openFreshDialog), SRS-F12
+        id: resultsCopyFolderDialogComponent
+        Dialogs.FolderDialog {
+            title: qsTr("Select a folder")
+            onAccepted: {
+                var path = appManager1.pathFromFileUrl(selectedFolder.toString())
+                var mappingId = appManager1.createResultsCopyLink(path)
+                if (mappingId >= 0)
+                    root.showBackupAndRun(mappingId)
             }
         }
     }

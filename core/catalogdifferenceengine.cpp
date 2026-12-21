@@ -33,6 +33,7 @@
 #include "catalogdifferenceengine.h"
 #include "device.h"
 #include "backupmappingmanager.h"
+#include "backupjob.h"
 
 #include <QSqlQuery>
 #include <QSqlError>
@@ -40,6 +41,7 @@
 #include <QDebug>
 #include <QDirIterator>
 #include <QFileInfo>
+#include <QHash>
 #include <QCoreApplication>
 #include <QSet>
 
@@ -490,9 +492,71 @@ StrictDifferenceResult CatalogDifferenceEngine::compareStrictFromDrive(
 //----------------------------------------------------------------------
 BackupCompareResult CatalogDifferenceEngine::compareForBackup(
     const Device &sourceDevice, const Device &targetDevice,
-    bool strictCopy, bool sourceDrive, bool *stopRequested)
+    bool strictCopy, bool sourceDrive, bool *stopRequested, bool fullHierarchy)
 {
     BackupCompareResult out;
+
+    if (fullHierarchy && strictCopy && !sourceDrive) {
+        // Results Copy, strict (BKP-F34): each source file is compared only with the
+        // file at its own full-hierarchy path in the target. Absent: to copy. Same
+        // size: already copied (resume). Other size: conflict. Computed per file, as
+        // the path rule cannot be expressed as a root-length SUBSTR in SQL.
+        QHash<QString, QPair<qint64, QString>> targetFiles;   // full path -> size, date
+        {
+            QSqlQuery tq(QSqlDatabase::database(m_connectionName));
+            tq.prepare(QLatin1String(R"(
+                SELECT file_folder_path, file_name, file_size, file_date_updated
+                FROM file WHERE file_catalog_id = :id
+            )"));
+            tq.bindValue(":id", targetDevice.externalID);
+            int yieldN = 0;
+            if (tq.exec()) {
+                while (tq.next()) {
+                    targetFiles.insert(tq.value(0).toString() + QLatin1Char('/') + tq.value(1).toString(),
+                                       { tq.value(2).toLongLong(), tq.value(3).toString() });
+                    if (yieldAndCheckStop(yieldN, stopRequested)) return out;
+                }
+            } else {
+                qWarning() << "CatalogDifferenceEngine::compareForBackup - target files error:"
+                           << tq.lastError().text();
+            }
+        }
+        const QString targetRoot = targetDevice.path.endsWith(QLatin1Char('/'))
+                                       ? targetDevice.path.chopped(1) : targetDevice.path;
+        QSqlQuery sq(QSqlDatabase::database(m_connectionName));
+        sq.prepare(QLatin1String(R"(
+            SELECT file_name, file_folder_path, file_size, file_date_updated
+            FROM file WHERE file_catalog_id = :id
+        )"));
+        sq.bindValue(":id", sourceDevice.externalID);
+        int yieldN = 0;
+        if (sq.exec()) {
+            while (sq.next()) {
+                DifferenceFileEntry e;
+                e.fileName    = sq.value(0).toString();
+                e.folderPath  = sq.value(1).toString();
+                e.fileSize    = sq.value(2).toLongLong();
+                e.dateUpdated = sq.value(3).toString();
+                const QString rel      = fullHierarchyFolder(e.folderPath);
+                const QString expected = (rel.isEmpty() ? targetRoot : targetRoot + QLatin1Char('/') + rel)
+                                         + QLatin1Char('/') + e.fileName;
+                const auto it = targetFiles.constFind(expected);
+                if (it == targetFiles.constEnd()) {
+                    out.filesToCopy.append(e);
+                } else if (it->first != e.fileSize) {
+                    e.targetDateUpdated = it->second;
+                    out.fileConflicts.append(e);
+                } else {
+                    ++out.skippedCount;
+                }
+                if (yieldAndCheckStop(yieldN, stopRequested)) return out;
+            }
+        } else {
+            qWarning() << "CatalogDifferenceEngine::compareForBackup - source files error:"
+                       << sq.lastError().text();
+        }
+        return out;
+    }
 
     if (sourceDrive) {
         // DRIVE mode: walk the source filesystem directly (independent of the source
@@ -521,7 +585,13 @@ BackupCompareResult CatalogDifferenceEngine::compareForBackup(
         const QSet<QString> targetPaths = manager.getCatalogFilePaths(targetDevice.externalID);
         const int           srcRootLen  = sourceDevice.path.length();
         for (const DifferenceFileEntry &e : diff.onlyInSource) {
-            const QString relFolder    = e.folderPath.mid(srcRootLen);
+            QString relFolder;
+            if (fullHierarchy) {
+                const QString rel = fullHierarchyFolder(e.folderPath);
+                relFolder = rel.isEmpty() ? QString() : QLatin1Char('/') + rel;
+            } else {
+                relFolder = e.folderPath.mid(srcRootLen);
+            }
             const QString expectedPath = targetDevice.path + relFolder + QLatin1Char('/') + e.fileName;
             if (targetPaths.contains(expectedPath))
                 out.fileConflicts.append(e);

@@ -13,7 +13,7 @@ ColumnLayout {
 
     // Internal state
     property string filterType:        "None"   // "None"|"Source"|"Target"
-    property string mappingTypeFilter: "All"    // "All"|"Backup"|"Archive"
+    property string mappingTypeFilter: "All"    // "All"|"Backup"|"Archive"|"ResultsCopy"
     property var    mappings:          []
     property var    totals:            ({})
     property int    runningMappingId:  -1
@@ -214,7 +214,8 @@ ColumnLayout {
                 model: [
                     { value: "All",     text: qsTr("All")     },
                     { value: "Backup",  text: qsTr("Backup")  },
-                    { value: "Archive", text: qsTr("Archive") }
+                    { value: "Archive", text: qsTr("Archive") },
+                    { value: "ResultsCopy", text: qsTr("Results Copy") }   // BKP-F32
                 ]
                 onActivated: {
                     root.mappingTypeFilter = currentValue
@@ -462,7 +463,8 @@ ColumnLayout {
                     spacing: Kirigami.Units.smallSpacing
 
                     Kirigami.Icon {
-                        source: modelData.mappingType === "Archive" ? "archive-extract" : "backup"
+                        source: modelData.mappingType === "Archive" ? "archive-extract"
+                              : modelData.mappingType === "ResultsCopy" ? "edit-copy" : "backup"
                         implicitWidth:  Kirigami.Units.iconSizes.small
                         implicitHeight: Kirigami.Units.iconSizes.small
                     }
@@ -474,7 +476,8 @@ ColumnLayout {
                         Layout.fillWidth: true
                     }
                     Controls.Label {
-                        text:  modelData.mappingType === "Archive" ? qsTr("Archive") : qsTr("Backup")
+                        text:  modelData.mappingType === "Archive" ? qsTr("Archive")
+                             : modelData.mappingType === "ResultsCopy" ? qsTr("Results Copy") : qsTr("Backup")
                         color: modelData.mappingType === "Archive"
                                ? Kirigami.Theme.neutralTextColor
                                : Kirigami.Theme.positiveTextColor
@@ -746,13 +749,17 @@ ColumnLayout {
 
                         Controls.Menu {
                             id: moreMenu
+                            // A Results Copy only offers Delete for now (BKP-F32, BKP-F41)
+                            readonly property bool resultsCopy: modelData.mappingType === "ResultsCopy"
                             Controls.MenuItem {
                                 text: qsTr("Edit")
+                                enabled: !moreMenu.resultsCopy
                                 icon.name: "document-edit"
                                 onTriggered: root.requestEditMapping(modelData)
                             }
                             Controls.MenuItem {
                                 text: qsTr("Duplicate")
+                                enabled: !moreMenu.resultsCopy
                                 icon.name: "edit-copy"
                                 onTriggered: {
                                     // SpecBackup.md BKP-F22: creates the copy and
@@ -767,6 +774,7 @@ ColumnLayout {
                             }
                             Controls.MenuItem {
                                 text: qsTr("Replicate folders")
+                                enabled: !moreMenu.resultsCopy
                                 icon.name: "folder-sync"
                                 onTriggered: {
                                     var r = appManager1.replicateDirectories(modelData.mappingId)
@@ -778,6 +786,7 @@ ColumnLayout {
                             }
                             Controls.MenuItem {
                                 text: qsTr("Invert (swap source and target)")
+                                enabled: !moreMenu.resultsCopy
                                 icon.name: "object-flip-horizontal"
                                 onTriggered: {
                                     if (appManager1.invertBackupMapping(modelData.mappingId))
@@ -786,6 +795,7 @@ ColumnLayout {
                             }
                             Controls.MenuItem {
                                 text: qsTr("Export to CSV")
+                                enabled: !moreMenu.resultsCopy
                                 icon.name: "document-export"
                                 // This link's preview, computed then exported (BKP-F26)
                                 onTriggered: appManager1.exportBackupLinkToCsv(modelData.mappingId)

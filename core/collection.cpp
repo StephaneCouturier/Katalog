@@ -214,6 +214,91 @@ void Collection::saveImageFolderPath()
         saveParameterTableToFile();
 }
 //----------------------------------------------------------------------
+int Collection::getOrCreateHolderDevice(const QString &parameterName, const QString &displayName)
+{
+    QSqlDatabase db = QSqlDatabase::database(m_connectionName);
+
+    // 1. The remembered device, whatever its current name
+    QSqlQuery paramQuery(db);
+    paramQuery.prepare(QLatin1String(R"(
+        SELECT parameter_value1
+        FROM parameter
+        WHERE parameter_type = 'collection'
+        AND parameter_name = :name
+    )"));
+    paramQuery.bindValue(":name", parameterName);
+    const bool remembered = paramQuery.exec() && paramQuery.next();
+    if (remembered) {
+        const int rememberedId = paramQuery.value(0).toInt();
+        if (rememberedId > 0) {
+            QSqlQuery existsQuery(db);
+            existsQuery.prepare(QLatin1String("SELECT COUNT(*) FROM device WHERE device_id = :id"));
+            existsQuery.bindValue(":id", rememberedId);
+            if (existsQuery.exec() && existsQuery.next() && existsQuery.value(0).toInt() > 0)
+                return rememberedId;
+        }
+    }
+
+    // 2. Adopted once: a Virtual device of that name, made before IDs were remembered
+    int holderId = 0;
+    if (!remembered) {
+        QSqlQuery adoptQuery(db);
+        adoptQuery.prepare(QLatin1String(R"(
+            SELECT device_id
+            FROM device
+            WHERE device_name = :name
+            AND device_type = 'Virtual'
+            ORDER BY device_id
+        )"));
+        adoptQuery.bindValue(":name", displayName);
+        if (adoptQuery.exec() && adoptQuery.next())
+            holderId = adoptQuery.value(0).toInt();
+    }
+
+    // 3. Created
+    if (holderId <= 0) {
+        Device holder;
+        holder.setConnectionName(m_connectionName);
+        holder.catalog->setConnectionName(m_connectionName);
+        holder.name     = displayName;
+        holder.generateDeviceID();
+        holder.type     = "Virtual";
+        holder.groupID  = 1;
+        holder.parentID = 0;
+        holder.insertDevice();
+        holderId = holder.ID;
+        saveDeviceTableToFile();   // Memory mode only
+    }
+
+    // Remember it. UPDATE or INSERT is chosen from the read above, not from
+    // numRowsAffected(): MySQL reports 0 rows when the value is unchanged.
+    if (remembered) {
+        QSqlQuery updateQuery(db);
+        updateQuery.prepare(QLatin1String(R"(
+            UPDATE parameter
+            SET parameter_value1 = :value
+            WHERE parameter_type = 'collection'
+            AND parameter_name = :name
+        )"));
+        updateQuery.bindValue(":value", QString::number(holderId));
+        updateQuery.bindValue(":name", parameterName);
+        updateQuery.exec();
+    } else {
+        QSqlQuery insertQuery(db);
+        insertQuery.prepare(QLatin1String(R"(
+            INSERT INTO parameter (parameter_name, parameter_type, parameter_value1)
+            VALUES (:name, 'collection', :value)
+        )"));
+        insertQuery.bindValue(":name", parameterName);
+        insertQuery.bindValue(":value", QString::number(holderId));
+        insertQuery.exec();
+    }
+    if (databaseMode == "Memory")
+        saveParameterTableToFile();
+
+    return holderId;
+}
+//----------------------------------------------------------------------
 
 //File paths and creation -----------------------------------------------
 void Collection::generateCollectionFilesPaths()

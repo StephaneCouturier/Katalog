@@ -74,6 +74,25 @@ public:
     void loadImageFolderPath();
     void saveImageFolderPath();
 
+    // Parameter names remembering the virtual holder devices (SpecSearchResults.md SRS-C8)
+    static constexpr const char *SEARCH_RESULTS_DEVICE_PARAMETER = "search_results_device_id";
+    static constexpr const char *RESULTS_COPY_DEVICE_PARAMETER   = "results_copy_device_id";
+
+    /**
+     * @brief Find or create the virtual device that holds generated catalogs
+     *        (SpecSearchResults.md SRS-F14 / SRS-C8).
+     *
+     * The device is remembered by ID in the parameter table, so renaming it, or a
+     * different interface language, never creates a second one. When no ID is
+     * remembered, a Virtual device named displayName is adopted once (collections
+     * made before this); otherwise one is created with that name. Memory mode saves
+     * the device and parameter files.
+     * @param parameterName One of the *_DEVICE_PARAMETER names above.
+     * @param displayName   Translated name, used only to adopt or create.
+     * @return The holder's device ID.
+     */
+    int getOrCreateHolderDevice(const QString &parameterName, const QString &displayName);
+
     //Database management
     QString databaseMode;
     QString databaseType;

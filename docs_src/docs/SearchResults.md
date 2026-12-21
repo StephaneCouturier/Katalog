@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Search results
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Summary
 This page describes the **Results** page, which opens to the right of the [Search](Search) page when a search runs:
@@ -10,7 +10,7 @@ This page describes the **Results** page, which opens to the right of the [Searc
 * the [list of results](#results-list), sorted and navigated with the mouse or the keyboard,
 * the [filters](#filters) that narrow the list without searching again,
 * the [context menu](#file-context-menu) of a file,
-* the [actions on all results](#batch-process): export, checksums, metadata, trash and delete.
+* the [actions on all results](#batch-process): export, copy, checksums, metadata, trash and delete.
 
 ![Results page: summary line, list of files found, filters at the bottom](/img/searchresults_01_overview.png)
 
@@ -105,10 +105,21 @@ The list next to *Export* chooses an action, and the button beside it (*Run proc
 |--------|-------------|
 | *Export to CSV* | Saves the results to a CSV file in the collection folder (the home folder in *Hosted* mode); its path is shown when done, and clicking it opens the file. |
 | *Export to Catalog* | Saves the results as a new catalog, under a virtual device *Search Results* (see [Devices](Devices)). |
+| *Copy files* | Copies the files found to a folder of your choice, see [below](#copy-files). Not available when the results list folders only. |
 | *Verify Checksums* | Calculates the checksums of all results and compares them with the saved ones, after confirmation. A report gives the number of files matched, mismatched, newly calculated and in error. |
 | *Extract Metadata* | Reads the metadata of all results and saves it, after confirmation. A report gives the number of files updated, skipped and in error. |
 | *Move to Trash* | Moves all results to the trash, after confirmation. |
 | *Delete* | Deletes all results **permanently**, after confirmation. Available only when *Authorize actions that delete files (no recovery)* is enabled in the [Settings](Settings#behavior). |
+
+### Copy files {#copy-files}
+*Copy files* asks for the folder where the files go. It starts in the collection folder (the folder of the database file in *File* mode, the home folder in *Hosted* mode). Cancelling creates nothing.
+
+Once the folder is chosen, Katalog:
+* saves the results as a catalog, as *Export to Catalog* does,
+* creates a catalog of the chosen folder, named *Results_copy_* followed by the date and time, under a virtual device *Results Copy*,
+* creates a *Results Copy* link between the two, opens the [Backup](BackUp#results-copy) page and starts the copy.
+
+Each file is copied with its **full folder path**, so files of the same name never collide: `/media/USB/Photos/2024/a.jpg` copied to `/media/Copy` becomes `/media/Copy/media/USB/Photos/2024/a.jpg`; on Windows, `C:/Users/me/a.jpg` copied to `D:/Copy` becomes `D:/Copy/C/Users/me/a.jpg`.
 
 ## Development
 * See the backlog of [Search development](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=search).

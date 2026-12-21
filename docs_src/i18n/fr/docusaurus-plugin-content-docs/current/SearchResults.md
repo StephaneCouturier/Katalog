@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Résultats de recherche
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Résumé
 Cette page décrit la page **Résultats**, qui s'ouvre à droite de la page [Chercher](Search) lorsqu'une recherche est lancée :
@@ -10,7 +10,7 @@ Cette page décrit la page **Résultats**, qui s'ouvre à droite de la page [Che
 * la [liste des résultats](#results-list), triée et parcourue avec la souris ou le clavier,
 * les [filtres](#filters) qui réduisent la liste sans relancer la recherche,
 * le [menu contextuel](#file-context-menu) d'un fichier,
-* les [actions sur tous les résultats](#batch-process) : export, sommes de contrôle, métadonnées, corbeille et suppression.
+* les [actions sur tous les résultats](#batch-process) : export, copie, sommes de contrôle, métadonnées, corbeille et suppression.
 
 ![Page Résultats : ligne de résumé, liste des fichiers trouvés, filtres en bas](/img/searchresults_01_overview.png)
 
@@ -105,10 +105,21 @@ La liste à côté de *Exporter* permet de choisir une action, et le bouton vois
 |--------|-------------|
 | *Exporter en CSV* | Enregistre les résultats dans un fichier CSV dans le dossier de la collection (le dossier personnel en mode *Hébergé*) ; son emplacement est affiché à la fin, et un clic dessus ouvre le fichier. |
 | *Exporter vers le catalogue* | Enregistre les résultats comme nouveau catalogue, sous un périphérique virtuel *Résultats de recherche* (voir [Périphériques](Devices)). |
+| *Copier les fichiers* | Copie les fichiers trouvés dans un dossier de votre choix, voir [ci-dessous](#copy-files). Non disponible lorsque les résultats ne listent que des dossiers. |
 | *Vérifier les sommes de contrôle* | Calcule les sommes de contrôle de tous les résultats et les compare à celles enregistrées, après confirmation. Un rapport donne le nombre de fichiers concordants, non concordants, nouvellement calculés et en erreur. |
 | *Extraire les métadonnées* | Lit les métadonnées de tous les résultats et les enregistre, après confirmation. Un rapport donne le nombre de fichiers mis à jour, ignorés et en erreur. |
 | *Déplacer dans la corbeille* | Déplace tous les résultats dans la corbeille, après confirmation. |
 | *Supprimer* | Supprime tous les résultats **définitivement**, après confirmation. Disponible uniquement lorsque *Autoriser les actions qui suppriment des fichiers (sans récupération)* est activé dans les [Paramètres](Settings#behavior). |
+
+### Copier les fichiers {#copy-files}
+*Copier les fichiers* demande le dossier où vont les fichiers. Il s'ouvre sur le dossier de la collection (le dossier du fichier de base de données en mode *Fichier*, le dossier personnel en mode *Hébergé*). Annuler ne crée rien.
+
+Une fois le dossier choisi, Katalog :
+* enregistre les résultats comme catalogue, comme *Exporter vers le catalogue*,
+* crée un catalogue du dossier choisi, nommé *Results_copy_* suivi de la date et de l'heure, sous un périphérique virtuel *Copie de résultats*,
+* crée un lien *Copie de résultats* entre les deux, ouvre la page [Sauvegarde](BackUp#results-copy) et lance la copie.
+
+Chaque fichier est copié avec son **chemin de dossier complet**, si bien que des fichiers de même nom n'entrent jamais en collision : `/media/USB/Photos/2024/a.jpg` copié vers `/media/Copie` devient `/media/Copie/media/USB/Photos/2024/a.jpg` ; sous Windows, `C:/Users/moi/a.jpg` copié vers `D:/Copie` devient `D:/Copie/C/Users/moi/a.jpg`.
 
 ## Développement
 * Voir le backlog du [développement de la Recherche](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=search).

@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Výsledky vyhledávání
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Shrnutí
 Tato stránka popisuje stránku **Výsledky**, která se otevře vpravo od stránky [Vyhledávání](Search) při spuštění vyhledávání:
@@ -10,7 +10,7 @@ Tato stránka popisuje stránku **Výsledky**, která se otevře vpravo od strá
 * [seznam výsledků](#results-list), řazený a procházený myší nebo klávesnicí,
 * [filtry](#filters), které zúží seznam bez nového vyhledávání,
 * [místní nabídka](#file-context-menu) souboru,
-* [akce se všemi výsledky](#batch-process): export, kontrolní součty, metadata, koš a smazání.
+* [akce se všemi výsledky](#batch-process): export, kopírování, kontrolní součty, metadata, koš a smazání.
 
 ![Stránka Výsledky: řádek shrnutí, seznam nalezených souborů, filtry dole](/img/searchresults_01_overview.png)
 
@@ -105,10 +105,21 @@ Seznam vedle *Exportovat* volí akci a tlačítko vedle něj (*Spusťte proces u
 |------|-------|
 | *Exportovat do CSV* | Uloží výsledky do souboru CSV ve složce sbírky (v režimu *Hostováno* do domovské složky); po dokončení se zobrazí jeho cesta a kliknutím na ni se soubor otevře. |
 | *Exportovat do katalogu* | Uloží výsledky jako nový katalog pod virtuální zařízení *Výsledky vyhledávání* (viz [Zařízení](Devices)). |
+| *Kopírovat soubory* | Zkopíruje nalezené soubory do zvolené složky, viz [níže](#copy-files). Není dostupné, když výsledky obsahují jen složky. |
 | *Ověřit kontrolní součty* | Po potvrzení vypočítá kontrolní součty všech výsledků a porovná je s uloženými. Zpráva uvede počet souborů shodných, neshodných, nově vypočítaných a s chybou. |
 | *Extrahovat metadata* | Po potvrzení přečte metadata všech výsledků a uloží je. Zpráva uvede počet souborů aktualizovaných, přeskočených a s chybou. |
 | *Přesunout do koše* | Po potvrzení přesune všechny výsledky do koše. |
 | *Smazat* | Po potvrzení **trvale** smaže všechny výsledky. Dostupné pouze tehdy, když je v [Nastavení](Settings#behavior) zapnuto *Povolit akce, které mažou soubory (bez možnosti obnovení)*. |
+
+### Kopírovat soubory {#copy-files}
+*Kopírovat soubory* se zeptá na složku, kam se soubory zkopírují. Otevře se ve složce sbírky (v režimu *Soubor* ve složce databázového souboru, v režimu *Hostováno* v domovské složce). Zrušení nic nevytvoří.
+
+Po výběru složky Katalog:
+* uloží výsledky jako katalog, stejně jako *Exportovat do katalogu*,
+* vytvoří katalog zvolené složky s názvem *Results_copy_* a datem a časem, pod virtuálním zařízením *Kopie výsledků*,
+* vytvoří mezi nimi odkaz *Kopie výsledků*, otevře stránku [Záloha](BackUp#results-copy) a spustí kopírování.
+
+Každý soubor se zkopíruje s **celou cestou své složky**, takže soubory se stejným názvem se nikdy nepřepíší: `/media/USB/Fotky/2024/a.jpg` zkopírovaný do `/media/Kopie` bude `/media/Kopie/media/USB/Fotky/2024/a.jpg`; ve Windows bude `C:/Users/ja/a.jpg` zkopírovaný do `D:/Kopie` uložen jako `D:/Kopie/C/Users/ja/a.jpg`.
 
 ## Vývoj
 * Viz backlog [vývoje Vyhledávání](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=search).

@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Sauvegarde
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Résumé
 Cette page décrit la page **Sauvegarde**, où des fichiers sont copiés ou déplacés d'un catalogue vers un autre, en utilisant les données des catalogues pour savoir ce qui manque :
@@ -34,6 +34,13 @@ Une sauvegarde :
 * ne supprime **pas** les fichiers de la cible absents de la source.
 
 Un archivage sur le même système de fichiers déplace les fichiers instantanément ; entre systèmes de fichiers différents, chaque fichier est copié, puis supprimé de la source une fois la copie terminée. Si la copie échoue, le fichier source reste intact.
+
+### Copie de résultats {#results-copy}
+Un lien **Copie de résultats** est créé par *Copier les fichiers* sur la page [Résultats de recherche](SearchResults#copy-files) : sa source est le catalogue des résultats, sa cible un catalogue du dossier choisi. Il **copie** les fichiers trouvés, qui peuvent venir de plusieurs périphériques, dans ce dossier, chacun avec son chemin de dossier complet. Par rapport à une sauvegarde :
+* le catalogue cible est toujours mis à jour avant la copie, et le catalogue des résultats jamais,
+* un fichier illisible (périphérique non connecté, fichier déplacé ou supprimé depuis la recherche) est ignoré, les autres sont copiés, et le [rapport](#run) liste chaque fichier ignoré comme *Erreur*,
+* un fichier déjà présent dans la cible n'est jamais écrasé : relancer le lien **reprend** une copie annulée ou incomplète, seul ce qui manque est copié,
+* dans *Plus d'actions*, seul *Supprimer* est disponible. Supprimer le lien conserve les fichiers copiés et les deux catalogues ; supprimez-les depuis la page [Périphériques](Devices) quand ils ne sont plus utiles.
 
 ### Conflits {#conflicts}
 Un **conflit** est un fichier présent au même endroit dans la source et dans la cible, mais avec une date, une taille ou une somme de contrôle différente. L'option *En cas de conflit* du lien décide de ce qui se passe :
@@ -69,7 +76,7 @@ La page liste les liens sous forme de cartes.
 ### Filtres
 | Filtre | Effet |
 |--------|-------|
-| *Type* | *Tous*, *Sauvegarde* ou *Archive*. |
+| *Type* | *Tous*, *Sauvegarde*, *Archive* ou *Copie de résultats*. |
 | *Filtre* | *Tous* les liens, ou uniquement ceux dont le périphérique sélectionné sur la page [Sélection](Selection) est la *Source* ou la *Cible*. |
 
 Une ligne au-dessus des cartes donne, pour le périphérique sélectionné, le nombre de liens, la taille de leurs sources et, pour les sauvegardes, le pourcentage **couvert** : la part des sources déjà présente dans les cibles.

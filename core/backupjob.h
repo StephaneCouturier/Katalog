@@ -82,12 +82,39 @@ inline ConflictMode conflictModeFromString(const QString &s)
  * "Already in target" (skipped) is not re-listed here; the count can be
  * derived as (total source files) - copied - renamed - conflicts - errors.
  */
+/**
+ * @brief Why a Results Copy file could not be copied (SpecBackup.md BKP-F35).
+ * The UI layer turns the reason into its translated text.
+ */
+enum class UnavailableReason {
+    FolderNotFound,   ///< The file's source folder does not exist (device not connected, folder moved)
+    FileNotFound,     ///< The folder exists but the file no longer does
+};
+
+struct UnavailableFile {
+    DifferenceFileEntry entry;
+    UnavailableReason   reason = UnavailableReason::FileNotFound;
+};
+
+/**
+ * @brief Full-hierarchy form of an absolute source folder (SpecBackup.md BKP-F33).
+ *
+ * Leading slashes are removed and a Windows drive "X:" becomes the folder "X", so the
+ * result can be appended under a target folder:
+ *   "/media/USB/Photos"  -> "media/USB/Photos"
+ *   "C:/Users/me/Photos" -> "C/Users/me/Photos"
+ *   "//server/share/x"   -> "server/share/x"
+ * The one rule shared by the Results Copy comparison and copy job (BKP-C19).
+ */
+QString fullHierarchyFolder(const QString &absoluteFolder);
+
 struct BackupReport {
     QList<DifferenceFileEntry> copied;      // Backup mode: copy succeeded
     QList<DifferenceFileEntry> moved;       // Archive mode: copy + source delete succeeded
     QList<DifferenceFileEntry> renamed;     // archived old target + replaced with source
     QList<DifferenceFileEntry> conflicts;   // exist in target but differ — skipped
     QStringList                errors;      // "<path>: <reason>"
+    QList<UnavailableFile>     unavailable; // Results Copy: source missing, not copied (BKP-F35)
     qint64                     totalBytesCopied = 0;
     bool                       wasCancelled     = false;
 
@@ -96,6 +123,7 @@ struct BackupReport {
     int renamedCount()   const { return renamed.size();   }
     int conflictCount()  const { return conflicts.size(); }
     int errorCount()     const { return errors.size();    }
+    int unavailableCount() const { return unavailable.size(); }
 };
 
 /**

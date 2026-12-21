@@ -32,6 +32,21 @@
 
 #include "backupjob.h"
 
+#include <QDir>
+
+QString fullHierarchyFolder(const QString &absoluteFolder)
+{
+    QString path = QDir::fromNativeSeparators(absoluteFolder);
+    // Windows drive "X:" -> folder "X"
+    if (path.size() >= 2 && path.at(1) == QLatin1Char(':') && path.at(0).isLetter())
+        path = path.left(1) + path.mid(2);
+    while (path.startsWith(QLatin1Char('/')))
+        path.remove(0, 1);
+    while (path.endsWith(QLatin1Char('/')))
+        path.chop(1);
+    return path;
+}
+
 BackupSpaceCheck evaluateBackupSpace(
     qint64 availableBytes,
     const QList<DifferenceFileEntry> &filesToCopy,

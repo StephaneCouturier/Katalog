@@ -556,6 +556,7 @@ public slots:
     Q_INVOKABLE QString systemInformation();
     Q_INVOKABLE QString exportSearchResultsToCSV();
     Q_INVOKABLE QString exportSearchResultsAsCatalog();
+    Q_INVOKABLE int     createResultsCopyLink(const QString &targetFolder);
     Q_INVOKABLE int          batchMoveSearchResultsToTrash();
     Q_INVOKABLE int          batchDeleteSearchResults();
     Q_INVOKABLE QVariantMap  batchVerifyChecksums();
@@ -856,6 +857,8 @@ private:
     void startNextDeviceUpdate();
     QVariantMap buildUpdateReport(int deviceId, const QList<qint64> &results);
     QVariantMap buildBatchUpdateReport(const QList<qint64> &results);
+    int         createSearchResultsCatalog(const QString &timestamp, QString *catalogNameOut);
+    bool        isResultsCopyMapping(int mappingId) const;
 
     ExploreFilesModel *m_exploreFilesModel = nullptr;
     FilesView         *m_exploreSortModel  = nullptr;

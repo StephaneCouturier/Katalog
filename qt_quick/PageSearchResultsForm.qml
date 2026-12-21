@@ -295,6 +295,7 @@ ColumnLayout {
                 model: [
                     { text: qsTr("Export to CSV"),     value: "csv",              iconName: "document-save"    },
                     { text: qsTr("Export to Catalog"), value: "catalog",          iconName: "media-optical"    },
+                    { text: qsTr("Copy files"),        value: "copy-files",       iconName: "edit-copy"        },
                     { text: qsTr("Verify Checksums"),  value: "verify-checksums", iconName: "dialog-ok-apply"  },
                     { text: qsTr("Extract Metadata"),  value: "get-metadata",     iconName: "video-mp4"        },
                     { text: qsTr("Move to Trash"),     value: "trash",            iconName: "user-trash"       },
@@ -308,8 +309,10 @@ ColumnLayout {
                     highlighted: batchActionCombo.highlightedIndex === index
                     // Permanent deletion is greyed unless enabled in Settings.
                     // "trash" is deliberately not gated: it is recoverable.
+                    // Copy files is greyed out in folders-only results (SRS-F12)
                     enabled: modelData.value !== "---"
                              && (modelData.value !== "delete" || appManager1.allowFileDeletion)
+                             && (modelData.value !== "copy-files" || !pageSearchResults_column.foldersOnly)
                     background: Rectangle {
                         color: modelData.value === "---"
                                ? Kirigami.Theme.backgroundColor
@@ -359,6 +362,9 @@ ColumnLayout {
                             pageSearchResults_column.showExportedFile(path)
                         else
                             showPassiveNotification(qsTr("Export failed — no results or write error"))
+                    } else if (action === "copy-files") {
+                        if (!pageSearchResults_column.foldersOnly)
+                            applicationWindow().startCopyFiles()
                     } else if (action === "catalog") {
                         let name = appManager1.exportSearchResultsAsCatalog()
                         if (name)
