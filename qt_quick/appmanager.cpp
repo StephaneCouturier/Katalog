@@ -1657,9 +1657,10 @@ QString AppManager::exportSearchResultsAsCatalog()
 
     searchObject->saveResultsToCatalog(newDevice->catalog->ID, conn);
 
-    // Memory mode: persist the new catalog (.idx / .folders.idx) and the device
-    // table, as K2 does; both calls do nothing in File/Hosted mode (SRS-F15)
+    // Memory mode: persist the new catalog (.idx and .folders.idx) and the device
+    // table, as K2 does; these calls do nothing in File/Hosted mode (SRS-F15)
     newDevice->catalog->saveCatalogToFile(collection->databaseMode, collection->folder);
+    newDevice->catalog->saveFoldersToFile(collection->databaseMode, collection->folder);
     collection->saveDeviceTableToFile();
 
     // Refresh device list so the new catalog appears in Selection
@@ -4369,7 +4370,10 @@ QVariantList AppManager::getExploreFolders()
     const QString conn = m_connectionName;
     const QString catalogPath = exploreDevice->path;
     int pos = catalogPath.lastIndexOf(QLatin1Char('/'));
-    const QString pathRoot = (pos >= 0) ? catalogPath.left(pos) : QString();
+    // A path with no separator (the "EXPORT" of a search-results catalog) gets an
+    // empty, non-null root, as K2 ExploreTreeModel: a null QString binds as SQL
+    // NULL and REPLACE(folder_path, NULL, '') returns NULL, emptying the tree
+    const QString pathRoot = (pos >= 0) ? catalogPath.left(pos) : QStringLiteral("");
 
     QList<FolderNode*> nodes = FolderTreeLoader::loadExploreTree(conn, exploreDevice->externalID, pathRoot);
 
