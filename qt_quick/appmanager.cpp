@@ -1657,6 +1657,11 @@ QString AppManager::exportSearchResultsAsCatalog()
 
     searchObject->saveResultsToCatalog(newDevice->catalog->ID, conn);
 
+    // Memory mode: persist the new catalog (.idx / .folders.idx) and the device
+    // table, as K2 does; both calls do nothing in File/Hosted mode (SRS-F15)
+    newDevice->catalog->saveCatalogToFile(collection->databaseMode, collection->folder);
+    collection->saveDeviceTableToFile();
+
     // Refresh device list so the new catalog appears in Selection
     refreshDeviceList();
 
