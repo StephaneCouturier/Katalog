@@ -125,7 +125,7 @@
     <message>
         <location line="+336"/>
         <source>search_results</source>
-        <translation>resultados_pesquisa</translation>
+        <translation>resultados_procura</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -4791,7 +4791,7 @@ Esta operação não pode ser desfeita.</translation>
     <message>
         <location line="+10"/>
         <source>search_results</source>
-        <translation>resultados_pesquisa</translation>
+        <translation>resultados_procura</translation>
     </message>
     <message>
         <location line="+11"/>

@@ -3339,7 +3339,7 @@ Haluatko tallentaa sen silti (luettelo olisi tyhjä)?</translation>
     <message>
         <location line="-2182"/>
         <source>Launch the cataloging and save it to a file</source>
-        <translation>Käynnistä katalogis ja tallenna se tiedostoon</translation>
+        <translation>Käynnistä luettelointi ja tallenna se tiedostoon</translation>
     </message>
     <message>
         <location line="+6"/>
