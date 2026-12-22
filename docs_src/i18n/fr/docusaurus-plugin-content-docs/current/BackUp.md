@@ -40,7 +40,13 @@ Un lien **Sauvegarde de résultats** est créé par *Copier les fichiers* sur la
 * le catalogue cible est toujours mis à jour avant la copie, et le catalogue des résultats jamais,
 * un fichier illisible (périphérique non connecté, fichier déplacé ou supprimé depuis la recherche) est ignoré, les autres sont copiés, et le [rapport](#run) liste chaque fichier ignoré comme *Erreur*,
 * un fichier déjà présent dans la cible n'est jamais écrasé : relancer le lien **reprend** une copie annulée ou incomplète, seul ce qui manque est copié,
+* lorsqu'une exécution se termine sans aucun reste (aucune erreur, aucun fichier indisponible, aucun conflit), une fenêtre propose de supprimer le lien et ses deux catalogues. *Supprimer* les supprime et conserve tous les fichiers ; *Annuler* les garde. S'il reste quelque chose, rien n'est proposé, pour que relancer le lien puisse terminer la copie. Avec *Lancer les liens listés*, les propositions viennent après toute la séquence,
 * dans *Plus d'actions*, seul *Supprimer* est disponible. Supprimer le lien conserve les fichiers copiés et les deux catalogues ; supprimez-les depuis la page [Périphériques](Devices) quand ils ne sont plus utiles.
+
+### Archive de résultats {#results-archive}
+Un lien **Archive de résultats** est créé par *Déplacer les fichiers* sur la page [Résultats de recherche](SearchResults#move-files). Il fonctionne comme une Sauvegarde de résultats, mais **déplace** les fichiers : chaque fichier n'est supprimé de sa source qu'une fois sa copie dans la cible terminée. Un fichier ignoré (non disponible, en conflit ou déjà présent dans la cible) reste dans sa source, et les dossiers vides laissés dans les sources ne sont pas supprimés. Relancer le lien déplace ce qui reste.
+
+Après un déplacement, les catalogues d'où venaient les fichiers, ainsi que le catalogue des résultats, listent encore les fichiers déplacés tant qu'ils ne sont pas mis à jour.
 
 ### Conflits {#conflicts}
 Un **conflit** est un fichier présent au même endroit dans la source et dans la cible, mais avec une date, une taille ou une somme de contrôle différente. L'option *En cas de conflit* du lien décide de ce qui se passe :
@@ -76,7 +82,7 @@ La page liste les liens sous forme de cartes.
 ### Filtres
 | Filtre | Effet |
 |--------|-------|
-| *Type* | *Tous*, *Sauvegarde de catalogue*, *Archive de catalogue* ou *Sauvegarde de résultats*. |
+| *Type* | *Tous*, *Sauvegarde de catalogue*, *Archive de catalogue*, *Sauvegarde de résultats* ou *Archive de résultats*. |
 | *Filtre* | *Tous* les liens, ou uniquement ceux dont le périphérique sélectionné sur la page [Sélection](Selection) est la *Source* ou la *Cible*. |
 
 Une ligne au-dessus des cartes donne, pour le périphérique sélectionné, le nombre de liens, la taille de leurs sources et, pour les sauvegardes, le pourcentage **couvert** : la part des sources déjà présente dans les cibles.

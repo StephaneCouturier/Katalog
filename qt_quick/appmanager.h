@@ -424,6 +424,9 @@ public slots:
     Q_INVOKABLE QString      deleteDevice(int deviceId);
     // Backup page links that deleting this device also deletes (BKP-F44 warning)
     Q_INVOKABLE int          countBackupLinksForDevice(int deviceId) const;
+    // Deletes a results link's two catalogs, and so the link (BKP-F39, BKP-F44).
+    // No file on disk is touched. Returns "" or an error message.
+    Q_INVOKABLE QString      deleteResultsLink(int mappingId);
 
     // Devices page operations
     Q_INVOKABLE QVariantList getDeviceList(const QString &viewFilter = "All", int scopeDeviceId = 0) const;
@@ -558,7 +561,7 @@ public slots:
     Q_INVOKABLE QString systemInformation();
     Q_INVOKABLE QString exportSearchResultsToCSV();
     Q_INVOKABLE QString exportSearchResultsAsCatalog();
-    Q_INVOKABLE int     createResultsCopyLink(const QString &targetFolder);
+    Q_INVOKABLE int     createResultsCopyLink(const QString &targetFolder, bool move = false);
     Q_INVOKABLE int          batchMoveSearchResultsToTrash();
     Q_INVOKABLE int          batchDeleteSearchResults();
     Q_INVOKABLE QVariantMap  batchVerifyChecksums();
@@ -670,6 +673,9 @@ signals:
     void backupProgress(int filesDone, int totalFiles, qint64 bytesCopied, qint64 totalBytes, const QString &currentFile);
     void backupReportChanged();
     void backupFinished(int copiedCount, int movedCount, int renamedCount, int conflictCount, int errorCount, qint64 totalBytesCopied, bool wasCancelled);
+    // Results Backup / Results Archive links completed with nothing left over:
+    // list of { mappingId, mappingName, moved } offered for deletion (BKP-F39)
+    void resultsCleanupOffered(const QVariantList &offers);
     void backupNotification(const QString &message, bool isError);
     void backupCsvExported(const QString &filePath);
     void updateBeforeBackupChanged();
@@ -770,6 +776,12 @@ private:
     BackupJobStoppable     *m_backupJob             = nullptr;
     QThread                *m_backupThread          = nullptr;
     bool                    m_backupIsArchive        = false;
+    // Skip-mode conflicts of the running link: left over, never passed to the job (BKP-F39)
+    int                     m_backupSkippedConflicts = 0;
+    // Results links whose last run left nothing over, offered for deletion once the
+    // run or the listed-links sequence ends (BKP-F39)
+    QList<int>              m_resultsCleanupOffers;
+    void                    offerResultsCleanup();
     QElapsedTimer           m_backupTimer;
     Device                  m_backupSourceDevice;
     Device                  m_backupTargetDevice;

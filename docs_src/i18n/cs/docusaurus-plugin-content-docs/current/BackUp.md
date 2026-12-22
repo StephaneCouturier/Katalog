@@ -40,7 +40,13 @@ Odkaz **Záloha výsledků** vytvoří akce *Kopírovat soubory* na stránce [V�
 * cílový katalog se před kopírováním vždy aktualizuje, katalog výsledků nikdy,
 * soubor, který nelze přečíst (zařízení není připojené, soubor byl od vyhledávání přesunut nebo smazán), se přeskočí, ostatní se zkopírují a [sestava](#run) uvede každý přeskočený soubor jako *Chyba*,
 * soubor, který už v cíli je, se nikdy nepřepíše, takže opětovné spuštění odkazu **pokračuje** ve zrušeném nebo neúplném kopírování: zkopíruje se jen to, co chybí,
+* když spuštění skončí bez jakéhokoli zbytku (žádná chyba, žádný nedostupný soubor, žádný konflikt), dialog nabídne smazání odkazu a jeho dvou katalogů. *Smazat* je odstraní a všechny soubory zachová; *Zrušit* je ponechá. Pokud něco zbývá, nic se nenabízí, aby opětovné spuštění odkazu mohlo kopírování dokončit. U *Spustit uvedené odkazy* přijdou nabídky až po celé sekvenci,
 * v *Další akce* je dostupné jen *Smazat*. Smazání odkazu ponechá zkopírované soubory i oba katalogy; až nebudou potřeba, smažte je na stránce [Zařízení](Devices).
+
+### Archiv výsledků {#results-archive}
+Odkaz **Archiv výsledků** vytvoří akce *Přesunout soubory* na stránce [Výsledky vyhledávání](SearchResults#move-files). Funguje jako Záloha výsledků, ale soubory **přesouvá**: každý soubor se ze zdroje odstraní teprve tehdy, když je jeho kopie v cíli dokončena. Přeskočený soubor (nedostupný, v konfliktu nebo už v cíli) zůstane ve zdroji a prázdné složky, které ve zdrojích zůstanou, se nemažou. Opětovné spuštění odkazu přesune, co zbývá.
+
+Po přesunu katalogy, ze kterých soubory pocházely, i katalog výsledků stále uvádějí přesunuté soubory, dokud se neaktualizují.
 
 ### Konflikty {#conflicts}
 **Konflikt** je soubor, který je na stejném místě ve zdroji i v cíli, ale s jiným datem, velikostí nebo kontrolním součtem. Co se stane, určuje volba odkazu *Při konfliktu*:
@@ -76,7 +82,7 @@ Stránka zobrazuje odkazy jako karty.
 ### Filtry
 | Filtr | Účinek |
 |-------|--------|
-| *Typ* | *Všechno*, *Záloha katalogu*, *Archiv katalogu* nebo *Záloha výsledků*. |
+| *Typ* | *Všechno*, *Záloha katalogu*, *Archiv katalogu*, *Záloha výsledků* nebo *Archiv výsledků*. |
 | *Filtr* | *Všechno*: všechny odkazy, nebo pouze ty, u nichž je zařízení vybrané na stránce [Výběr](Selection) *Zdroj* nebo *Cíl*. |
 
 Řádek nad kartami uvádí pro vybrané zařízení počet odkazů, velikost jejich zdrojů a u záloh procento **pokrytí**: kolik ze zdrojů už je v cílech.

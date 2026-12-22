@@ -4,15 +4,15 @@
 <context>
     <name>AppManager</name>
     <message>
-        <location filename="../qt_quick/appmanager.cpp" line="+163"/>
+        <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5052"/>
+        <location line="+5056"/>
         <source>Search</source>
         <translation>Hľadať</translation>
     </message>
     <message>
-        <location line="-5172"/>
+        <location line="-5176"/>
         <source>Stopped</source>
         <translation>Zastavené</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3480"/>
+        <location line="+3484"/>
         <source>Evaluated</source>
         <translation>Vyhodnotené</translation>
     </message>
     <message>
-        <location line="-3598"/>
+        <location line="-3602"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,7 +45,7 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2368"/>
+        <location line="+2372"/>
         <location line="+669"/>
         <location line="+26"/>
         <location line="+20"/>
@@ -67,18 +67,18 @@
         <translation>Prebieha</translation>
     </message>
     <message>
-        <location line="-5053"/>
-        <location line="+4140"/>
+        <location line="-5057"/>
+        <location line="+4144"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
         <location line="+47"/>
-        <location line="+759"/>
+        <location line="+800"/>
         <source>Completed</source>
         <translation>Dokončené</translation>
     </message>
     <message>
-        <location line="-4680"/>
+        <location line="-4725"/>
         <source>Empty database path provided</source>
         <translation>Zadaná prázdna cesta k databáze</translation>
     </message>
@@ -123,12 +123,13 @@
         <translation>Nie je vybrané žiadne zariadenie</translation>
     </message>
     <message>
-        <location line="+336"/>
         <source>search_results</source>
-        <translation>výsledky_vyhľadávania</translation>
+        <translation type="vanished">výsledky_vyhľadávania</translation>
     </message>
     <message>
+        <location line="+337"/>
         <location line="+4"/>
+        <location line="+63"/>
         <source>Search Results</source>
         <translation>Výsledky vyhľadávania</translation>
     </message>
@@ -137,7 +138,7 @@
         <translation type="vanished">Kópia výsledkov</translation>
     </message>
     <message>
-        <location line="+352"/>
+        <location line="+292"/>
         <source>Case sensitive</source>
         <translation>Rozlišovať veľkosť písmen</translation>
     </message>
@@ -255,12 +256,12 @@
 (Panel výberu vľavo a rozbaľovací zoznam)</translation>
     </message>
     <message>
-        <location line="+3072"/>
+        <location line="+3112"/>
         <source>Catalog Archive</source>
         <translation>Archív katalógu</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+1"/>
         <source>Catalog Backup</source>
         <translation>Záloha katalógu</translation>
     </message>
@@ -269,7 +270,7 @@
         <translation type="vanished">Zdrojový adresár neexistuje.</translation>
     </message>
     <message>
-        <location line="-3062"/>
+        <location line="-3101"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -520,13 +521,13 @@ Zvoľte iný názov.</translation>
         <location line="+4"/>
         <location line="+30"/>
         <location line="+32"/>
-        <location line="+764"/>
+        <location line="+805"/>
         <location line="+8"/>
         <source>Error</source>
         <translation>Chyba</translation>
     </message>
     <message>
-        <location line="-937"/>
+        <location line="-978"/>
         <location line="+17"/>
         <location line="+29"/>
         <location line="+10"/>
@@ -542,19 +543,25 @@ Zvoľte iný názov.</translation>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+709"/>
-        <location line="+103"/>
+        <location line="+748"/>
+        <location line="+105"/>
         <source>Cancelled</source>
         <translation>Zrušené</translation>
     </message>
     <message>
-        <location line="-4044"/>
-        <location line="+3939"/>
+        <location line="-4082"/>
+        <location line="+3974"/>
         <source>Results Backup</source>
         <translation>Záloha výsledkov</translation>
     </message>
     <message>
-        <location line="-3070"/>
+        <location line="-3974"/>
+        <location line="+3973"/>
+        <source>Results Archive</source>
+        <translation>Archív výsledkov</translation>
+    </message>
+    <message>
+        <location line="-3107"/>
         <source>The source folder does not exist.</source>
         <translation>Zdrojový priečinok neexistuje.</translation>
     </message>
@@ -637,20 +644,21 @@ Zvoľte iný názov.</translation>
     <message>
         <location line="+109"/>
         <location line="+2"/>
-        <location line="+456"/>
+        <location line="+199"/>
+        <location line="+304"/>
         <source>Link not found.</source>
         <translation>Odkaz sa nenašiel.</translation>
     </message>
     <message>
-        <location line="-443"/>
+        <location line="-490"/>
         <location line="+2"/>
-        <location line="+174"/>
-        <location line="+279"/>
+        <location line="+210"/>
+        <location line="+290"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>Zdroj aj cieľ musia byť katalógové zariadenia.</translation>
     </message>
     <message>
-        <location line="-411"/>
+        <location line="-458"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>Presunúť</translation>
@@ -664,19 +672,19 @@ Zvoľte iný názov.</translation>
     <message>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+271"/>
+        <location line="+312"/>
         <source>Conflict</source>
         <translation>Konflikt</translation>
     </message>
     <message>
-        <location line="-150"/>
-        <location line="+273"/>
+        <location line="-155"/>
+        <location line="+284"/>
         <source>Source not available: %1</source>
         <translation>Zdroj nie je dostupný: %1</translation>
     </message>
     <message>
-        <location line="-268"/>
-        <location line="+272"/>
+        <location line="-279"/>
+        <location line="+283"/>
         <source>Target not available: %1</source>
         <translation>Cieľ nie je dostupný: %1</translation>
     </message>
@@ -689,12 +697,12 @@ Zvoľte iný názov.</translation>
         <translation type="vanished">Záloha</translation>
     </message>
     <message>
-        <location line="-211"/>
+        <location line="-219"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
         <translation>Nedostatok miesta na disku - Potrebné: %1, Dostupné: %2, Chýba: %3</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+78"/>
         <source>Archived</source>
         <translation>Archivované</translation>
     </message>
@@ -736,7 +744,7 @@ Zvoľte iný názov.</translation>
         <translation>Chyby</translation>
     </message>
     <message>
-        <location line="+131"/>
+        <location line="+137"/>
         <source>No preview data to export.</source>
         <translation>Žiadne údaje náhľadu na export.</translation>
     </message>
@@ -1120,7 +1128,7 @@ Zvoľte iný názov.</translation>
 <context>
     <name>Main</name>
     <message>
-        <location filename="../qt_quick/Main.qml" line="+1472"/>
+        <location filename="../qt_quick/Main.qml" line="+1477"/>
         <source>Do you want to &lt;b&gt;delete&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Chcete &lt;b&gt;odstrániť&lt;/b&gt; toto zariadenie %1?&lt;br/&gt;&lt;br/&gt;Názov: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1765,11 +1773,22 @@ Chcete ho aj tak uložiť (katalóg by bol prázdny)?</translation>
     </message>
     <message>
         <location line="+100"/>
+        <location line="+13"/>
         <source>Select a folder</source>
         <translation>Vybrať priečinok</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+12"/>
+        <source>Move files</source>
+        <translation>Presunúť súbory</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Move all %1 result(s) to %2?</source>
+        <translation>Presunúť všetkých %1 výsledkov do %2?</translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Select Collection Folder</source>
         <translation>Vyberte priečinok kolekcie</translation>
     </message>
@@ -6511,7 +6530,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation type="vanished">synchronizované</translation>
     </message>
     <message>
-        <location filename="../qt_quick/PageBackupForm.qml" line="+146"/>
+        <location filename="../qt_quick/PageBackupForm.qml" line="+154"/>
         <source>Cancelled</source>
         <translation>Zrušené</translation>
     </message>
@@ -6542,12 +6561,12 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
     </message>
     <message>
         <location line="+1"/>
-        <location line="+631"/>
+        <location line="+674"/>
         <source>Errors: %1</source>
         <translation>Chyby: %1</translation>
     </message>
     <message>
-        <location line="-603"/>
+        <location line="-646"/>
         <source>Exported to: %1</source>
         <translation>Exportované do: %1</translation>
     </message>
@@ -6558,7 +6577,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
     </message>
     <message>
         <location line="+6"/>
-        <location line="+20"/>
+        <location line="+21"/>
         <source>All</source>
         <translation>Všetko</translation>
     </message>
@@ -6581,29 +6600,44 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
     </message>
     <message>
         <location line="+6"/>
-        <location line="+265"/>
+        <location line="+306"/>
         <source>Source</source>
         <translation>Zdroj</translation>
     </message>
     <message>
-        <location line="-264"/>
-        <location line="+315"/>
+        <location line="-305"/>
+        <location line="+356"/>
         <source>Target</source>
         <translation>Cieľ</translation>
     </message>
     <message>
-        <location line="-294"/>
-        <location line="+19"/>
+        <location line="-335"/>
+        <location line="+59"/>
         <source>Run listed links</source>
         <translation>Spustiť uvedené odkazy</translation>
     </message>
     <message>
-        <location line="-9"/>
+        <location line="-49"/>
         <source>Update catalogs</source>
         <translation>Aktualizovať katalógy</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+22"/>
+        <source>All files of &quot;%1&quot; were moved.</source>
+        <translation>Všetky súbory z „%1“ boli presunuté.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All files of &quot;%1&quot; were copied.</source>
+        <translation>Všetky súbory z „%1“ boli skopírované.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Delete this link and its two catalogs? No file is deleted.</source>
+        <translation>Odstrániť tento odkaz a jeho dva katalógy? Žiadny súbor sa neodstráni.</translation>
+    </message>
+    <message>
+        <location line="+31"/>
         <source>Continue</source>
         <translation>Pokračovať</translation>
     </message>
@@ -6658,7 +6692,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Vytvorte odkaz na definovanie zdroja a cieľa pre operácie zálohovania alebo archivácie.</translation>
     </message>
     <message>
-        <location line="+146"/>
+        <location line="+147"/>
         <location line="+47"/>
         <location line="+46"/>
         <location line="+7"/>
@@ -6726,36 +6760,43 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Pokračovať</translation>
     </message>
     <message>
-        <location line="+53"/>
+        <location line="+54"/>
         <source>Replicate folders</source>
         <translation>Replikovať priečinky</translation>
     </message>
     <message>
-        <location line="-488"/>
-        <location line="+441"/>
+        <location line="-517"/>
+        <location line="+27"/>
+        <location line="+442"/>
         <source>Cancel</source>
         <translation>Zrušiť</translation>
     </message>
     <message>
-        <location line="-513"/>
-        <location line="+264"/>
+        <location line="-555"/>
+        <location line="+306"/>
         <source>Catalog Backup</source>
         <translation>Záloha katalógu</translation>
     </message>
     <message>
-        <location line="-263"/>
-        <location line="+262"/>
+        <location line="-305"/>
+        <location line="+303"/>
         <source>Catalog Archive</source>
         <translation>Archív katalógu</translation>
     </message>
     <message>
-        <location line="-261"/>
-        <location line="+262"/>
+        <location line="-302"/>
+        <location line="+304"/>
         <source>Results Backup</source>
         <translation>Záloha výsledkov</translation>
     </message>
     <message>
-        <location line="+255"/>
+        <location line="-303"/>
+        <location line="+302"/>
+        <source>Results Archive</source>
+        <translation>Archív výsledkov</translation>
+    </message>
+    <message>
+        <location line="+256"/>
         <source>Preview Archive</source>
         <translation>Náhľad archívu</translation>
     </message>
@@ -6770,7 +6811,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Ďalšie akcie</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Edit</source>
         <translation>Upraviť</translation>
     </message>
@@ -6809,12 +6850,14 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Exportovať do CSV</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="-543"/>
+        <location line="+551"/>
         <source>Delete</source>
         <translation>Zmazať</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="-559"/>
+        <location line="+567"/>
         <source>Delete link</source>
         <translation>Odstrániť odkaz</translation>
     </message>
@@ -8384,7 +8427,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-3970"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4017"/>
         <source>Exact Phrase</source>
         <translation>Presná fráza</translation>
     </message>
@@ -8656,7 +8699,12 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
     </message>
     <message>
         <location line="+1"/>
-        <location line="+934"/>
+        <source>Move files</source>
+        <translation>Presunúť súbory</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <location line="+939"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
         <translation>Overiť kontrolné súčty</translation>
@@ -8689,14 +8737,14 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Zahrnúť metadáta</translation>
     </message>
     <message>
-        <location line="-988"/>
-        <location line="+626"/>
+        <location line="-993"/>
+        <location line="+631"/>
         <location line="+304"/>
         <source>Move to Trash</source>
         <translation>Presunúť do koša</translation>
     </message>
     <message>
-        <location line="-1079"/>
+        <location line="-1085"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Zariadenie nie je aktívne. Môže byť odpojené alebo sa zmenila jeho cesta.</translation>
@@ -8707,33 +8755,33 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Priečinok sa nenašiel.</translation>
     </message>
     <message>
-        <location line="+133"/>
+        <location line="+134"/>
         <source>Extract Metadata</source>
         <translation>Extrahovať metadáta</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+761"/>
+        <location line="+766"/>
         <source>Delete</source>
         <translation>Zmazať</translation>
     </message>
     <message>
-        <location line="-709"/>
+        <location line="-712"/>
         <source>Run process on all results</source>
         <translation>Spustiť proces na všetkých výsledkoch</translation>
     </message>
     <message>
-        <location line="-177"/>
+        <location line="-180"/>
         <source>Exported to: %1</source>
         <translation>Exportované do: %1</translation>
     </message>
     <message>
-        <location line="+187"/>
+        <location line="+190"/>
         <source>Export failed — no results or write error</source>
         <translation>Export zlyhal — žiadne výsledky alebo chyba zápisu</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Results exported to catalog: %1</source>
         <translation>Výsledky exportované do katalógu: %1</translation>
     </message>
@@ -8813,8 +8861,8 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation type="vanished">Vypočítať kontrolný súčet (SHA-256)</translation>
     </message>
     <message>
-        <location line="-664"/>
-        <location line="+718"/>
+        <location line="-670"/>
+        <location line="+724"/>
         <location line="+47"/>
         <source>File not found or could not be read</source>
         <translation>Súbor sa nenašiel alebo sa nedá prečítať</translation>

@@ -4,15 +4,15 @@
 <context>
     <name>AppManager</name>
     <message>
-        <location filename="../qt_quick/appmanager.cpp" line="+163"/>
+        <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5052"/>
+        <location line="+5056"/>
         <source>Search</source>
         <translation>搜索</translation>
     </message>
     <message>
-        <location line="-5172"/>
+        <location line="-5176"/>
         <source>Stopped</source>
         <translation>已停止</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3480"/>
+        <location line="+3484"/>
         <source>Evaluated</source>
         <translation>已评估</translation>
     </message>
     <message>
-        <location line="-3598"/>
+        <location line="-3602"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,7 +45,7 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2368"/>
+        <location line="+2372"/>
         <location line="+669"/>
         <location line="+26"/>
         <location line="+20"/>
@@ -67,18 +67,18 @@
         <translation>进行中</translation>
     </message>
     <message>
-        <location line="-5053"/>
-        <location line="+4140"/>
+        <location line="-5057"/>
+        <location line="+4144"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
         <location line="+47"/>
-        <location line="+759"/>
+        <location line="+800"/>
         <source>Completed</source>
         <translation>已完成</translation>
     </message>
     <message>
-        <location line="-4680"/>
+        <location line="-4725"/>
         <source>Empty database path provided</source>
         <translation>提供的数据库路径为空</translation>
     </message>
@@ -123,12 +123,13 @@
         <translation>未选择设备</translation>
     </message>
     <message>
-        <location line="+336"/>
         <source>search_results</source>
-        <translation>搜索结果</translation>
+        <translation type="vanished">搜索结果</translation>
     </message>
     <message>
+        <location line="+337"/>
         <location line="+4"/>
+        <location line="+63"/>
         <source>Search Results</source>
         <translation>搜索结果</translation>
     </message>
@@ -137,7 +138,7 @@
         <translation type="vanished">结果副本</translation>
     </message>
     <message>
-        <location line="+352"/>
+        <location line="+292"/>
         <source>Case sensitive</source>
         <translation>区分大小写</translation>
     </message>
@@ -255,12 +256,12 @@
 （左侧选择面板和下拉列表）</translation>
     </message>
     <message>
-        <location line="+3072"/>
+        <location line="+3112"/>
         <source>Catalog Archive</source>
         <translation>目录存档</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+1"/>
         <source>Catalog Backup</source>
         <translation>目录备份</translation>
     </message>
@@ -269,7 +270,7 @@
         <translation type="vanished">源目录不存在。</translation>
     </message>
     <message>
-        <location line="-3062"/>
+        <location line="-3101"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -520,13 +521,13 @@ Choose a different name.</source>
         <location line="+4"/>
         <location line="+30"/>
         <location line="+32"/>
-        <location line="+764"/>
+        <location line="+805"/>
         <location line="+8"/>
         <source>Error</source>
         <translation>错误</translation>
     </message>
     <message>
-        <location line="-937"/>
+        <location line="-978"/>
         <location line="+17"/>
         <location line="+29"/>
         <location line="+10"/>
@@ -542,19 +543,25 @@ Choose a different name.</source>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+709"/>
-        <location line="+103"/>
+        <location line="+748"/>
+        <location line="+105"/>
         <source>Cancelled</source>
         <translation>已取消</translation>
     </message>
     <message>
-        <location line="-4044"/>
-        <location line="+3939"/>
+        <location line="-4082"/>
+        <location line="+3974"/>
         <source>Results Backup</source>
         <translation>结果备份</translation>
     </message>
     <message>
-        <location line="-3070"/>
+        <location line="-3974"/>
+        <location line="+3973"/>
+        <source>Results Archive</source>
+        <translation>结果存档</translation>
+    </message>
+    <message>
+        <location line="-3107"/>
         <source>The source folder does not exist.</source>
         <translation>源文件夹不存在。</translation>
     </message>
@@ -637,20 +644,21 @@ Choose a different name.</source>
     <message>
         <location line="+109"/>
         <location line="+2"/>
-        <location line="+456"/>
+        <location line="+199"/>
+        <location line="+304"/>
         <source>Link not found.</source>
         <translation>未找到链接。</translation>
     </message>
     <message>
-        <location line="-443"/>
+        <location line="-490"/>
         <location line="+2"/>
-        <location line="+174"/>
-        <location line="+279"/>
+        <location line="+210"/>
+        <location line="+290"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>源和目标都必须是目录设备。</translation>
     </message>
     <message>
-        <location line="-411"/>
+        <location line="-458"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>移动</translation>
@@ -664,19 +672,19 @@ Choose a different name.</source>
     <message>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+271"/>
+        <location line="+312"/>
         <source>Conflict</source>
         <translation>冲突</translation>
     </message>
     <message>
-        <location line="-150"/>
-        <location line="+273"/>
+        <location line="-155"/>
+        <location line="+284"/>
         <source>Source not available: %1</source>
         <translation>源不可用：%1</translation>
     </message>
     <message>
-        <location line="-268"/>
-        <location line="+272"/>
+        <location line="-279"/>
+        <location line="+283"/>
         <source>Target not available: %1</source>
         <translation>目标不可用：%1</translation>
     </message>
@@ -689,12 +697,12 @@ Choose a different name.</source>
         <translation type="vanished">备份</translation>
     </message>
     <message>
-        <location line="-211"/>
+        <location line="-219"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
         <translation>磁盘空间不足 - 需要: %1，可用: %2，缺少: %3</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+78"/>
         <source>Archived</source>
         <translation>已存档</translation>
     </message>
@@ -736,7 +744,7 @@ Choose a different name.</source>
         <translation>错误</translation>
     </message>
     <message>
-        <location line="+131"/>
+        <location line="+137"/>
         <source>No preview data to export.</source>
         <translation>没有可导出的预览数据。</translation>
     </message>
@@ -1120,7 +1128,7 @@ Choose a different name.</source>
 <context>
     <name>Main</name>
     <message>
-        <location filename="../qt_quick/Main.qml" line="+1472"/>
+        <location filename="../qt_quick/Main.qml" line="+1477"/>
         <source>Do you want to &lt;b&gt;delete&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>是否要&lt;b&gt;删除&lt;/b&gt;此 %1 设备？&lt;br/&gt;&lt;br/&gt;名称：&lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1765,11 +1773,22 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location line="+100"/>
+        <location line="+13"/>
         <source>Select a folder</source>
         <translation>选择文件夹</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+12"/>
+        <source>Move files</source>
+        <translation>移动文件</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Move all %1 result(s) to %2?</source>
+        <translation>将所有 %1 个结果移至 %2？</translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Select Collection Folder</source>
         <translation>选择集合文件夹文件夹</translation>
     </message>
@@ -6511,7 +6530,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">已同步</translation>
     </message>
     <message>
-        <location filename="../qt_quick/PageBackupForm.qml" line="+146"/>
+        <location filename="../qt_quick/PageBackupForm.qml" line="+154"/>
         <source>Cancelled</source>
         <translation>已取消</translation>
     </message>
@@ -6542,12 +6561,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location line="+631"/>
+        <location line="+674"/>
         <source>Errors: %1</source>
         <translation>错误：%1</translation>
     </message>
     <message>
-        <location line="-603"/>
+        <location line="-646"/>
         <source>Exported to: %1</source>
         <translation>已导出到：%1</translation>
     </message>
@@ -6558,7 +6577,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+6"/>
-        <location line="+20"/>
+        <location line="+21"/>
         <source>All</source>
         <translation>全部</translation>
     </message>
@@ -6581,29 +6600,44 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+6"/>
-        <location line="+265"/>
+        <location line="+306"/>
         <source>Source</source>
         <translation>源</translation>
     </message>
     <message>
-        <location line="-264"/>
-        <location line="+315"/>
+        <location line="-305"/>
+        <location line="+356"/>
         <source>Target</source>
         <translation>目标</translation>
     </message>
     <message>
-        <location line="-294"/>
-        <location line="+19"/>
+        <location line="-335"/>
+        <location line="+59"/>
         <source>Run listed links</source>
         <translation>运行列出的链接</translation>
     </message>
     <message>
-        <location line="-9"/>
+        <location line="-49"/>
         <source>Update catalogs</source>
         <translation>更新目录</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+22"/>
+        <source>All files of &quot;%1&quot; were moved.</source>
+        <translation>“%1”的所有文件均已移动。</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All files of &quot;%1&quot; were copied.</source>
+        <translation>“%1”的所有文件均已复制。</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Delete this link and its two catalogs? No file is deleted.</source>
+        <translation>删除此链接及其两个目录？不会删除任何文件。</translation>
+    </message>
+    <message>
+        <location line="+31"/>
         <source>Continue</source>
         <translation>继续</translation>
     </message>
@@ -6658,7 +6692,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>创建链接以定义备份或归档操作的源和目标。</translation>
     </message>
     <message>
-        <location line="+146"/>
+        <location line="+147"/>
         <location line="+47"/>
         <location line="+46"/>
         <location line="+7"/>
@@ -6726,36 +6760,43 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>恢复</translation>
     </message>
     <message>
-        <location line="+53"/>
+        <location line="+54"/>
         <source>Replicate folders</source>
         <translation>复制文件夹</translation>
     </message>
     <message>
-        <location line="-488"/>
-        <location line="+441"/>
+        <location line="-517"/>
+        <location line="+27"/>
+        <location line="+442"/>
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location line="-513"/>
-        <location line="+264"/>
+        <location line="-555"/>
+        <location line="+306"/>
         <source>Catalog Backup</source>
         <translation>目录备份</translation>
     </message>
     <message>
-        <location line="-263"/>
-        <location line="+262"/>
+        <location line="-305"/>
+        <location line="+303"/>
         <source>Catalog Archive</source>
         <translation>目录存档</translation>
     </message>
     <message>
-        <location line="-261"/>
-        <location line="+262"/>
+        <location line="-302"/>
+        <location line="+304"/>
         <source>Results Backup</source>
         <translation>结果备份</translation>
     </message>
     <message>
-        <location line="+255"/>
+        <location line="-303"/>
+        <location line="+302"/>
+        <source>Results Archive</source>
+        <translation>结果存档</translation>
+    </message>
+    <message>
+        <location line="+256"/>
         <source>Preview Archive</source>
         <translation>存档预览</translation>
     </message>
@@ -6770,7 +6811,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>更多操作</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Edit</source>
         <translation>编辑</translation>
     </message>
@@ -6809,12 +6850,14 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>导出为 CSV</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="-543"/>
+        <location line="+551"/>
         <source>Delete</source>
         <translation>删除</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="-559"/>
+        <location line="+567"/>
         <source>Delete link</source>
         <translation>删除链接</translation>
     </message>
@@ -8384,7 +8427,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-3970"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4017"/>
         <source>Exact Phrase</source>
         <translation>精确短语</translation>
     </message>
@@ -8656,7 +8699,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location line="+934"/>
+        <source>Move files</source>
+        <translation>移动文件</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <location line="+939"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
         <translation>验证校验和</translation>
@@ -8689,14 +8737,14 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>包括元数据</translation>
     </message>
     <message>
-        <location line="-988"/>
-        <location line="+626"/>
+        <location line="-993"/>
+        <location line="+631"/>
         <location line="+304"/>
         <source>Move to Trash</source>
         <translation>移动到回收站</translation>
     </message>
     <message>
-        <location line="-1079"/>
+        <location line="-1085"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>设备未激活。它可能已断开连接，或者其路径已更改。</translation>
@@ -8707,33 +8755,33 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>找不到文件夹。</translation>
     </message>
     <message>
-        <location line="+133"/>
+        <location line="+134"/>
         <source>Extract Metadata</source>
         <translation>提取元数据</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+761"/>
+        <location line="+766"/>
         <source>Delete</source>
         <translation>删除</translation>
     </message>
     <message>
-        <location line="-709"/>
+        <location line="-712"/>
         <source>Run process on all results</source>
         <translation>对所有结果运行处理</translation>
     </message>
     <message>
-        <location line="-177"/>
+        <location line="-180"/>
         <source>Exported to: %1</source>
         <translation>已导出到：%1</translation>
     </message>
     <message>
-        <location line="+187"/>
+        <location line="+190"/>
         <source>Export failed — no results or write error</source>
         <translation>导出失败 — 无结果或写入错误</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Results exported to catalog: %1</source>
         <translation>结果已导出到目录：%1</translation>
     </message>
@@ -8813,8 +8861,8 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">计算校验和 (SHA-256)</translation>
     </message>
     <message>
-        <location line="-664"/>
-        <location line="+718"/>
+        <location line="-670"/>
+        <location line="+724"/>
         <location line="+47"/>
         <source>File not found or could not be read</source>
         <translation>找不到文件或无法读取</translation>

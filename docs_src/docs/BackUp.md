@@ -40,7 +40,13 @@ A **Results Backup** link is created by *Copy files* on the [Search results](Sea
 * the target catalog is always updated before the copy, and the results catalog never is,
 * a file that cannot be read (device not connected, file moved or deleted since the search) is skipped, the others are copied, and the [report](#run) lists each file skipped as an *Error*,
 * a file already in the target is never overwritten, so running the link again **resumes** a copy that was cancelled or incomplete: only what is missing is copied,
+* when a run ends with nothing left over (no error, no file unavailable, no conflict), a dialog offers to delete the link and its two catalogs. *Delete* removes them and keeps every file; *Cancel* keeps them. When anything is left over, no offer is made, so that running the link again can finish the copy. With *Run listed links*, the offers come after the whole sequence,
 * in *More actions*, only *Delete* is available. Deleting the link keeps the copied files and the two catalogs; delete them from the [Devices](Devices) page when they are no longer needed.
+
+### Results Archive {#results-archive}
+A **Results Archive** link is created by *Move files* on the [Search results](SearchResults#move-files) page. It works like a Results Backup, but **moves** the files: each file is removed from its source only once its copy in the target is complete. A file that is skipped (not available, conflict, or already in the target) stays in its source, and empty folders left in the sources are not deleted. Running the link again moves what is left.
+
+After a move, the catalogs the files came from, and the catalog of the results, still list the moved files until they are updated.
 
 ### Conflicts {#conflicts}
 A **conflict** is a file present at the same place in the source and the target, but with a different date, size or checksum. The option *On conflict* of the link decides what happens:
@@ -76,7 +82,7 @@ The page lists the links as cards.
 ### Filters
 | Filter | Effect |
 |--------|--------|
-| *Type* | *All*, *Catalog Backup*, *Catalog Archive* or *Results Backup*. |
+| *Type* | *All*, *Catalog Backup*, *Catalog Archive*, *Results Backup* or *Results Archive*. |
 | *Filter* | *All* links, or only those where the device selected on the [Selection](Selection) page is the *Source* or the *Target*. |
 
 A line above the cards gives, for the selected device, the number of links, the size of their sources and, for backups, the percentage **covered**: how much of the sources is already in the targets.

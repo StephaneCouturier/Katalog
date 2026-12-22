@@ -296,6 +296,7 @@ ColumnLayout {
                     { text: qsTr("Export to CSV"),     value: "csv",              iconName: "document-save"    },
                     { text: qsTr("Export to Catalog"), value: "catalog",          iconName: "media-optical"    },
                     { text: qsTr("Copy files"),        value: "copy-files",       iconName: "edit-copy"        },
+                    { text: qsTr("Move files"),        value: "move-files",       iconName: "archive-extract"  },
                     { text: qsTr("Verify Checksums"),  value: "verify-checksums", iconName: "dialog-ok-apply"  },
                     { text: qsTr("Extract Metadata"),  value: "get-metadata",     iconName: "video-mp4"        },
                     { text: qsTr("Move to Trash"),     value: "trash",            iconName: "user-trash"       },
@@ -309,10 +310,12 @@ ColumnLayout {
                     highlighted: batchActionCombo.highlightedIndex === index
                     // Permanent deletion is greyed unless enabled in Settings.
                     // "trash" is deliberately not gated: it is recoverable.
-                    // Copy files is greyed out in folders-only results (SRS-F12)
+                    // Copy files and Move files are greyed out in folders-only results (SRS-F12, SRS-F18).
+                    // Move files is not gated by deletion: every file is moved, none lost.
                     enabled: modelData.value !== "---"
                              && (modelData.value !== "delete" || appManager1.allowFileDeletion)
-                             && (modelData.value !== "copy-files" || !pageSearchResults_column.foldersOnly)
+                             && ((modelData.value !== "copy-files" && modelData.value !== "move-files")
+                                 || !pageSearchResults_column.foldersOnly)
                     background: Rectangle {
                         color: modelData.value === "---"
                                ? Kirigami.Theme.backgroundColor
@@ -365,6 +368,9 @@ ColumnLayout {
                     } else if (action === "copy-files") {
                         if (!pageSearchResults_column.foldersOnly)
                             applicationWindow().startCopyFiles()
+                    } else if (action === "move-files") {
+                        if (!pageSearchResults_column.foldersOnly)
+                            applicationWindow().startMoveFiles()
                     } else if (action === "catalog") {
                         let name = appManager1.exportSearchResultsAsCatalog()
                         if (name)

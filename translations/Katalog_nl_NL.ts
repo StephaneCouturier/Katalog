@@ -4,15 +4,15 @@
 <context>
     <name>AppManager</name>
     <message>
-        <location filename="../qt_quick/appmanager.cpp" line="+163"/>
+        <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5052"/>
+        <location line="+5056"/>
         <source>Search</source>
         <translation>Zoeken</translation>
     </message>
     <message>
-        <location line="-5172"/>
+        <location line="-5176"/>
         <source>Stopped</source>
         <translation>Gestopt</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3480"/>
+        <location line="+3484"/>
         <source>Evaluated</source>
         <translation>Geëvalueerd</translation>
     </message>
     <message>
-        <location line="-3598"/>
+        <location line="-3602"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,7 +45,7 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2368"/>
+        <location line="+2372"/>
         <location line="+669"/>
         <location line="+26"/>
         <location line="+20"/>
@@ -67,18 +67,18 @@
         <translation>Bezig</translation>
     </message>
     <message>
-        <location line="-5053"/>
-        <location line="+4140"/>
+        <location line="-5057"/>
+        <location line="+4144"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
         <location line="+47"/>
-        <location line="+759"/>
+        <location line="+800"/>
         <source>Completed</source>
         <translation>Voltooid</translation>
     </message>
     <message>
-        <location line="-4680"/>
+        <location line="-4725"/>
         <source>Empty database path provided</source>
         <translation>Leeg databasepad opgegeven</translation>
     </message>
@@ -123,12 +123,13 @@
         <translation>Geen apparaat geselecteerd</translation>
     </message>
     <message>
-        <location line="+336"/>
         <source>search_results</source>
-        <translation>zoekresultaten</translation>
+        <translation type="vanished">zoekresultaten</translation>
     </message>
     <message>
+        <location line="+337"/>
         <location line="+4"/>
+        <location line="+63"/>
         <source>Search Results</source>
         <translation>Zoekresultaten</translation>
     </message>
@@ -137,7 +138,7 @@
         <translation type="vanished">Resultatenkopie</translation>
     </message>
     <message>
-        <location line="+352"/>
+        <location line="+292"/>
         <source>Case sensitive</source>
         <translation>Hoofdlettergevoelig</translation>
     </message>
@@ -255,12 +256,12 @@
 (Selectiepaneel links en keuzelijst)</translation>
     </message>
     <message>
-        <location line="+3072"/>
+        <location line="+3112"/>
         <source>Catalog Archive</source>
         <translation>Catalogusarchief</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+1"/>
         <source>Catalog Backup</source>
         <translation>Reservekopie van catalogus</translation>
     </message>
@@ -269,7 +270,7 @@
         <translation type="vanished">De bronmap bestaat niet.</translation>
     </message>
     <message>
-        <location line="-3062"/>
+        <location line="-3101"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -520,13 +521,13 @@ Kies een andere naam.</translation>
         <location line="+4"/>
         <location line="+30"/>
         <location line="+32"/>
-        <location line="+764"/>
+        <location line="+805"/>
         <location line="+8"/>
         <source>Error</source>
         <translation>Fout</translation>
     </message>
     <message>
-        <location line="-937"/>
+        <location line="-978"/>
         <location line="+17"/>
         <location line="+29"/>
         <location line="+10"/>
@@ -542,19 +543,25 @@ Kies een andere naam.</translation>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+709"/>
-        <location line="+103"/>
+        <location line="+748"/>
+        <location line="+105"/>
         <source>Cancelled</source>
         <translation>Geannuleerd</translation>
     </message>
     <message>
-        <location line="-4044"/>
-        <location line="+3939"/>
+        <location line="-4082"/>
+        <location line="+3974"/>
         <source>Results Backup</source>
         <translation>Reservekopie van resultaten</translation>
     </message>
     <message>
-        <location line="-3070"/>
+        <location line="-3974"/>
+        <location line="+3973"/>
+        <source>Results Archive</source>
+        <translation>Resultatenarchief</translation>
+    </message>
+    <message>
+        <location line="-3107"/>
         <source>The source folder does not exist.</source>
         <translation>De bronmap bestaat niet.</translation>
     </message>
@@ -637,20 +644,21 @@ Kies een andere naam.</translation>
     <message>
         <location line="+109"/>
         <location line="+2"/>
-        <location line="+456"/>
+        <location line="+199"/>
+        <location line="+304"/>
         <source>Link not found.</source>
         <translation>Koppeling niet gevonden.</translation>
     </message>
     <message>
-        <location line="-443"/>
+        <location line="-490"/>
         <location line="+2"/>
-        <location line="+174"/>
-        <location line="+279"/>
+        <location line="+210"/>
+        <location line="+290"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>Bron en doel moeten catalogusapparaten zijn.</translation>
     </message>
     <message>
-        <location line="-411"/>
+        <location line="-458"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>Verplaatsen</translation>
@@ -664,19 +672,19 @@ Kies een andere naam.</translation>
     <message>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+271"/>
+        <location line="+312"/>
         <source>Conflict</source>
         <translation>Conflict</translation>
     </message>
     <message>
-        <location line="-150"/>
-        <location line="+273"/>
+        <location line="-155"/>
+        <location line="+284"/>
         <source>Source not available: %1</source>
         <translation>Bron niet beschikbaar: %1</translation>
     </message>
     <message>
-        <location line="-268"/>
-        <location line="+272"/>
+        <location line="-279"/>
+        <location line="+283"/>
         <source>Target not available: %1</source>
         <translation>Doel niet beschikbaar: %1</translation>
     </message>
@@ -689,12 +697,12 @@ Kies een andere naam.</translation>
         <translation type="vanished">Reservekopie</translation>
     </message>
     <message>
-        <location line="-211"/>
+        <location line="-219"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
         <translation>Onvoldoende schijfruimte - Vereist: %1, Beschikbaar: %2, Ontbrekend: %3</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+78"/>
         <source>Archived</source>
         <translation>Gearchiveerd</translation>
     </message>
@@ -736,7 +744,7 @@ Kies een andere naam.</translation>
         <translation>Fouten</translation>
     </message>
     <message>
-        <location line="+131"/>
+        <location line="+137"/>
         <source>No preview data to export.</source>
         <translation>Geen voorbeeldgegevens om te exporteren.</translation>
     </message>
@@ -1120,7 +1128,7 @@ Kies een andere naam.</translation>
 <context>
     <name>Main</name>
     <message>
-        <location filename="../qt_quick/Main.qml" line="+1472"/>
+        <location filename="../qt_quick/Main.qml" line="+1477"/>
         <source>Do you want to &lt;b&gt;delete&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Wilt u dit %1-apparaat &lt;b&gt;verwijderen&lt;/b&gt;?&lt;br/&gt;&lt;br/&gt;Naam: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1765,11 +1773,22 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     </message>
     <message>
         <location line="+100"/>
+        <location line="+13"/>
         <source>Select a folder</source>
         <translation>Een map selecteren</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+12"/>
+        <source>Move files</source>
+        <translation>Bestanden verplaatsen</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Move all %1 result(s) to %2?</source>
+        <translation>Alle %1 resulta(a)t(en) naar %2 verplaatsen?</translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Select Collection Folder</source>
         <translation>Verzamelingsmap selecteren</translation>
     </message>
@@ -6510,7 +6529,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation type="vanished">gesynchroniseerd</translation>
     </message>
     <message>
-        <location filename="../qt_quick/PageBackupForm.qml" line="+146"/>
+        <location filename="../qt_quick/PageBackupForm.qml" line="+154"/>
         <source>Cancelled</source>
         <translation>Geannuleerd</translation>
     </message>
@@ -6541,12 +6560,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     </message>
     <message>
         <location line="+1"/>
-        <location line="+631"/>
+        <location line="+674"/>
         <source>Errors: %1</source>
         <translation>Fouten: %1</translation>
     </message>
     <message>
-        <location line="-603"/>
+        <location line="-646"/>
         <source>Exported to: %1</source>
         <translation>Geëxporteerd naar: %1</translation>
     </message>
@@ -6557,7 +6576,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     </message>
     <message>
         <location line="+6"/>
-        <location line="+20"/>
+        <location line="+21"/>
         <source>All</source>
         <translation>Alle</translation>
     </message>
@@ -6580,29 +6599,44 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     </message>
     <message>
         <location line="+6"/>
-        <location line="+265"/>
+        <location line="+306"/>
         <source>Source</source>
         <translation>Bron</translation>
     </message>
     <message>
-        <location line="-264"/>
-        <location line="+315"/>
+        <location line="-305"/>
+        <location line="+356"/>
         <source>Target</source>
         <translation>Doel</translation>
     </message>
     <message>
-        <location line="-294"/>
-        <location line="+19"/>
+        <location line="-335"/>
+        <location line="+59"/>
         <source>Run listed links</source>
         <translation>Vermelde koppelingen uitvoeren</translation>
     </message>
     <message>
-        <location line="-9"/>
+        <location line="-49"/>
         <source>Update catalogs</source>
         <translation>Catalogi bijwerken</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+22"/>
+        <source>All files of &quot;%1&quot; were moved.</source>
+        <translation>Alle bestanden van &apos;%1&apos; zijn verplaatst.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All files of &quot;%1&quot; were copied.</source>
+        <translation>Alle bestanden van &apos;%1&apos; zijn gekopieerd.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Delete this link and its two catalogs? No file is deleted.</source>
+        <translation>Deze koppeling en de twee catalogi ervan verwijderen? Er wordt geen bestand verwijderd.</translation>
+    </message>
+    <message>
+        <location line="+31"/>
         <source>Continue</source>
         <translation>Doorgaan</translation>
     </message>
@@ -6657,7 +6691,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Maak een koppeling om een bron en doel voor reservekopie- of archiveringsbewerkingen te definiëren.</translation>
     </message>
     <message>
-        <location line="+146"/>
+        <location line="+147"/>
         <location line="+47"/>
         <location line="+46"/>
         <location line="+7"/>
@@ -6725,36 +6759,43 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Hervatten</translation>
     </message>
     <message>
-        <location line="+53"/>
+        <location line="+54"/>
         <source>Replicate folders</source>
         <translation>Mappen repliceren</translation>
     </message>
     <message>
-        <location line="-488"/>
-        <location line="+441"/>
+        <location line="-517"/>
+        <location line="+27"/>
+        <location line="+442"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location line="-513"/>
-        <location line="+264"/>
+        <location line="-555"/>
+        <location line="+306"/>
         <source>Catalog Backup</source>
         <translation>Reservekopie van catalogus</translation>
     </message>
     <message>
-        <location line="-263"/>
-        <location line="+262"/>
+        <location line="-305"/>
+        <location line="+303"/>
         <source>Catalog Archive</source>
         <translation>Catalogusarchief</translation>
     </message>
     <message>
-        <location line="-261"/>
-        <location line="+262"/>
+        <location line="-302"/>
+        <location line="+304"/>
         <source>Results Backup</source>
         <translation>Reservekopie van resultaten</translation>
     </message>
     <message>
-        <location line="+255"/>
+        <location line="-303"/>
+        <location line="+302"/>
+        <source>Results Archive</source>
+        <translation>Resultatenarchief</translation>
+    </message>
+    <message>
+        <location line="+256"/>
         <source>Preview Archive</source>
         <translation>Voorbeeld archief</translation>
     </message>
@@ -6769,7 +6810,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Meer acties</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Edit</source>
         <translation>Bewerken</translation>
     </message>
@@ -6808,12 +6849,14 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Exporteren naar CSV</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="-543"/>
+        <location line="+551"/>
         <source>Delete</source>
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="-559"/>
+        <location line="+567"/>
         <source>Delete link</source>
         <translation>Koppeling verwijderen</translation>
     </message>
@@ -8383,7 +8426,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-3970"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4017"/>
         <source>Exact Phrase</source>
         <translation>Exacte zin</translation>
     </message>
@@ -8655,7 +8698,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     </message>
     <message>
         <location line="+1"/>
-        <location line="+934"/>
+        <source>Move files</source>
+        <translation>Bestanden verplaatsen</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <location line="+939"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
         <translation>Controleersommen verifiëren</translation>
@@ -8688,14 +8736,14 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Metadata opnemen</translation>
     </message>
     <message>
-        <location line="-988"/>
-        <location line="+626"/>
+        <location line="-993"/>
+        <location line="+631"/>
         <location line="+304"/>
         <source>Move to Trash</source>
         <translation>Naar prullenbak verplaatsen</translation>
     </message>
     <message>
-        <location line="-1079"/>
+        <location line="-1085"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Het apparaat is niet actief. Het is mogelijk losgekoppeld of het pad is gewijzigd.</translation>
@@ -8706,33 +8754,33 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Map niet gevonden.</translation>
     </message>
     <message>
-        <location line="+133"/>
+        <location line="+134"/>
         <source>Extract Metadata</source>
         <translation>Metadata extraheren</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+761"/>
+        <location line="+766"/>
         <source>Delete</source>
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location line="-709"/>
+        <location line="-712"/>
         <source>Run process on all results</source>
         <translation>Proces uitvoeren op alle resultaten</translation>
     </message>
     <message>
-        <location line="-177"/>
+        <location line="-180"/>
         <source>Exported to: %1</source>
         <translation>Geëxporteerd naar: %1</translation>
     </message>
     <message>
-        <location line="+187"/>
+        <location line="+190"/>
         <source>Export failed — no results or write error</source>
         <translation>Export mislukt — geen resultaten of schrijffout</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Results exported to catalog: %1</source>
         <translation>Resultaten geëxporteerd naar catalogus: %1</translation>
     </message>
@@ -8812,8 +8860,8 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation type="vanished">Controlesom berekenen (SHA-256)</translation>
     </message>
     <message>
-        <location line="-664"/>
-        <location line="+718"/>
+        <location line="-670"/>
+        <location line="+724"/>
         <location line="+47"/>
         <source>File not found or could not be read</source>
         <translation>Bestand niet gevonden of kon niet worden gelezen</translation>

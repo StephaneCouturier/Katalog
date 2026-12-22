@@ -44,7 +44,9 @@ K2's UI must also change to use it correctly.
 | Date | Difference | Spec | What K2 would need |
 |------|------------|------|--------------------|
 | 2026-12-22 | New link type value `ResultsCopy` in `device_mapping.mapping_type` (no schema change). K2 lists such links with the raw value as type, cannot run them (the source path `EXPORT` counts as inactive), and its Edit form can change their type or catalogs. | `BKP-F32`, `BKP-F36` | Show the label *Results Backup*; disable Edit, Duplicate, Invert and Replicate for this type, as K3 does. |
-| 2026-12-22 | New `parameter` rows `search_results_device_id` and `results_copy_device_id` (`parameter_type = 'collection'`). K2's *Export to Catalog* already uses them through `core/`. | `SRS-C8` | Nothing. |
+| 2026-12-22 | New `parameter` row `search_results_device_id` (`parameter_type = 'collection'`). K2's *Export to Catalog* already uses it through `core/`. (`results_copy_device_id` is no longer written: Results Backup targets go under *Search Results*.) | `SRS-C8` | Nothing. |
+| 2026-12-22 | Generated catalog names: K3 names the results catalog `Search Results_<datetime>`; K2 still names it `search_results_<datetime>` (translated `search_results`). | `BKP-F37` | Use `tr("Search Results")` in K2's *Export to Catalog*. |
+| 2026-12-22 | New link type value `ResultsArchive` in `device_mapping.mapping_type` (no schema change). K2 lists it with the raw value and treats it as a backup; it cannot run it (source `EXPORT` inactive). | `BKP-F46` | Show the label *Results Archive* and treat it as an archive link; restrict its menu as for `ResultsCopy`. |
 
 ## Major UX/UI divergences
 
@@ -52,5 +54,5 @@ K2's UI must also change to use it correctly.
 |------|------------|------|--------------------|
 | 2026-12-22 | Link type labels renamed in K3: *Backup* → *Catalog Backup*, *Archive* → *Catalog Archive*, plus *Results Backup*. K2 keeps *Backup* / *Archive* in its two link-type combos (`mainwindow_setup.cpp:448-453`, and the `.ui` file). | `BKP-F45` | Use the three labels in both combos. |
 | 2026-12-22 | Status bar operation names for link runs renamed in K3: *CATALOG BACKUP*, *CATALOG ARCHIVE*, *RESULTS BACKUP*. K2 keeps *BACKUP* / *ARCHIVE* in its status bar and run summary title (`mainwindow_tab_backup.cpp`). | `BKP-F45`, `SpecProgressReport.md` | Use the three labels as operation names. |
-| 2026-12-22 | *Copy files* batch option on search results (creates a Results Backup and runs it). K2 has no equivalent. | `SRS-F12` | Port the batch option, or accept the gap. |
+| 2026-12-22 | *Copy files* and *Move files* batch options on search results (create a Results Backup / Results Archive link and run it). K2 has no equivalent. | `SRS-F12`, `SRS-F18` | Port the batch options, or accept the gap. |
 | 2026-12-22 | Generated catalogs (Search Results, Results Backup targets) offer *Delete*, never *Unassign*, on the K3 Devices page. K2 offers Unassign for a Results Backup target catalog. | `SRS-F16` | Same rule in K2's device context menu. |

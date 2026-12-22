@@ -106,6 +106,7 @@ La liste à côté de *Exporter* permet de choisir une action, et le bouton vois
 | *Exporter en CSV* | Enregistre les résultats dans un fichier CSV dans le dossier de la collection (le dossier personnel en mode *Hébergé*) ; son emplacement est affiché à la fin, et un clic dessus ouvre le fichier. |
 | *Exporter vers le catalogue* | Enregistre les résultats comme nouveau catalogue, sous un périphérique virtuel *Résultats de recherche* (voir [Périphériques](Devices)). |
 | *Copier les fichiers* | Copie les fichiers trouvés dans un dossier de votre choix, voir [ci-dessous](#copy-files). Non disponible lorsque les résultats ne listent que des dossiers. |
+| *Déplacer les fichiers* | Déplace les fichiers trouvés dans un dossier de votre choix, après confirmation, voir [ci-dessous](#move-files). Non disponible lorsque les résultats ne listent que des dossiers. |
 | *Vérifier les sommes de contrôle* | Calcule les sommes de contrôle de tous les résultats et les compare à celles enregistrées, après confirmation. Un rapport donne le nombre de fichiers concordants, non concordants, nouvellement calculés et en erreur. |
 | *Extraire les métadonnées* | Lit les métadonnées de tous les résultats et les enregistre, après confirmation. Un rapport donne le nombre de fichiers mis à jour, ignorés et en erreur. |
 | *Déplacer dans la corbeille* | Déplace tous les résultats dans la corbeille, après confirmation. |
@@ -116,10 +117,15 @@ La liste à côté de *Exporter* permet de choisir une action, et le bouton vois
 
 Une fois le dossier choisi, Katalog :
 * enregistre les résultats comme catalogue, comme *Exporter vers le catalogue*,
-* crée un catalogue du dossier choisi, nommé *Results_backup_* suivi de la date et de l'heure, sous un périphérique virtuel *Sauvegarde de résultats*,
+* crée un catalogue du dossier choisi, nommé *Sauvegarde de résultats_* suivi de la date et de l'heure, sous le même périphérique virtuel *Résultats de recherche*,
 * crée un lien *Sauvegarde de résultats* entre les deux, ouvre la page [Sauvegarde](BackUp#results-copy) et lance la copie.
 
 Chaque fichier est copié avec son **chemin de dossier complet**, si bien que des fichiers de même nom n'entrent jamais en collision : `/media/USB/Photos/2024/a.jpg` copié vers `/media/Copie` devient `/media/Copie/media/USB/Photos/2024/a.jpg` ; sous Windows, `C:/Users/moi/a.jpg` copié vers `D:/Copie` devient `D:/Copie/C/Users/moi/a.jpg`.
+
+### Déplacer les fichiers {#move-files}
+*Déplacer les fichiers* fonctionne comme *Copier les fichiers*, mais **déplace** les fichiers. Une fois le dossier choisi, une confirmation indique le nombre de résultats et le dossier ; annuler à l'une ou l'autre étape ne crée rien. Katalog crée alors les catalogues comme ci-dessus, la cible nommée *Archive de résultats_* suivi de la date et de l'heure, et un lien *Archive de résultats*, ouvre la page [Sauvegarde](BackUp#results-archive) et lance le déplacement.
+
+Chaque fichier garde son chemin de dossier complet dans la cible, et n'est supprimé de sa source qu'une fois copié. Les catalogues d'où viennent les fichiers ne sont pas mis à jour : ils listent encore les fichiers déplacés jusqu'à ce que vous les mettiez à jour.
 
 ## Développement
 * Voir le backlog du [développement de la Recherche](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=search).

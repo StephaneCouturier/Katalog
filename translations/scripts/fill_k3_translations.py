@@ -88,7 +88,9 @@ def lang_of(ts_path):
 def _esc(text):
     return (text.replace("&", "&amp;")
                 .replace("<", "&lt;")
-                .replace(">", "&gt;"))
+                .replace(">", "&gt;")
+                .replace('"', "&quot;")
+                .replace("'", "&apos;"))
 
 
 def extract():
@@ -155,10 +157,13 @@ def _apply_to_text(content, contexts, src_to_tr):
             if not src_m:
                 return msg
             # Unescape the source to look it up in the (plain) JSON keys
+            # (lupdate writes quotes as &quot; / &apos;; &amp; goes last)
             src_plain = (src_m.group(1)
-                         .replace("&amp;", "&")
                          .replace("&lt;", "<")
-                         .replace("&gt;", ">"))
+                         .replace("&gt;", ">")
+                         .replace("&quot;", '"')
+                         .replace("&apos;", "'")
+                         .replace("&amp;", "&"))
             tr = src_to_tr.get(src_plain)
             if not tr:
                 return msg

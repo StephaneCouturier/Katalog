@@ -605,6 +605,11 @@ Kirigami.ApplicationWindow {
     function startCopyFiles() {
         openFreshDialog(resultsCopyFolderDialogComponent, "")
     }
+    // "Move files" (SRS-F18): folder first, then a confirmation, then the
+    // Results Archive link is created and run (BKP-F46). Either cancel creates nothing.
+    function startMoveFiles() {
+        openFreshDialog(resultsMoveFolderDialogComponent, "")
+    }
     function showBackupAndRun(mappingId) {
         appManager1.setLastPage("Backup")
         showPage(pageBackup)
@@ -2889,6 +2894,33 @@ Kirigami.ApplicationWindow {
                 if (mappingId >= 0)
                     root.showBackupAndRun(mappingId)
             }
+        }
+    }
+
+    Component {   // a fresh dialog per open (openFreshDialog), SRS-F18
+        id: resultsMoveFolderDialogComponent
+        Dialogs.FolderDialog {
+            title: qsTr("Select a folder")
+            onAccepted: {
+                moveFilesConfirmDialog.targetFolder =
+                    appManager1.pathFromFileUrl(selectedFolder.toString())
+                moveFilesConfirmDialog.open()
+            }
+        }
+    }
+
+    Kirigami.PromptDialog {   // SRS-F18
+        id: moveFilesConfirmDialog
+        property string targetFolder: ""
+        title: qsTr("Move files")
+        subtitle: qsTr("Move all %1 result(s) to %2?")
+                  .arg(newSearch1.properties.filesFoundNumber ?? 0)
+                  .arg(targetFolder)
+        standardButtons: Kirigami.Dialog.Ok | Kirigami.Dialog.Cancel
+        onAccepted: {
+            var mappingId = appManager1.createResultsCopyLink(targetFolder, true)
+            if (mappingId >= 0)
+                root.showBackupAndRun(mappingId)
         }
     }
 

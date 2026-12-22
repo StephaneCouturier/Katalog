@@ -13,7 +13,11 @@ ColumnLayout {
 
     // Internal state
     property string filterType:        "None"   // "None"|"Source"|"Target"
-    property string mappingTypeFilter: "All"    // "All"|"Backup"|"Archive"|"ResultsCopy"
+    property string mappingTypeFilter: "All"    // "All"|"Backup"|"Archive"|"ResultsCopy"|"ResultsArchive"
+
+    // Links that move files out of their source: Catalog Archive and Results
+    // Archive share the archive wording, icon and colour (BKP-F46)
+    function isArchiveType(t) { return t === "Archive" || t === "ResultsArchive" }
     property var    mappings:          []
     property var    totals:            ({})
     property int    runningMappingId:  -1
@@ -54,7 +58,7 @@ ColumnLayout {
             var m = root.mappings[i]
             if (!m.sourceActive || !m.targetActive) { r.skipped++; continue }
             r.total++
-            if (m.mappingType === "Archive") {
+            if (root.isArchiveType(m.mappingType)) {
                 r.archiveCount++
                 r.archiveBytes += m.sourceSize
             } else {
@@ -116,6 +120,10 @@ ColumnLayout {
 
     Connections {
         target: appManager1
+        function onResultsCleanupOffered(offers) {   // BKP-F39
+            resultsCleanupDialog.offers = offers
+            resultsCleanupDialog.showNext()
+        }
         function onSelectedDeviceChanged()   { root.requestRefresh() }
         function onBackupMappingsChanged()   { root.requestRefresh() }
         function onBackupProgress(filesDone, totalFiles, bytesCopied, totalBytes, currentFile) {
@@ -163,7 +171,7 @@ ColumnLayout {
             root.runningIsArchive   = false
             for (var i = 0; i < root.mappings.length; i++)
                 if (root.mappings[i].mappingId === id)
-                    root.runningIsArchive = (root.mappings[i].mappingType === "Archive")
+                    root.runningIsArchive = root.isArchiveType(root.mappings[i].mappingType)
             root.isPaused           = false
             root.progressFraction   = 0
             root.progressFilesDone  = 0
@@ -215,7 +223,8 @@ ColumnLayout {
                     { value: "All",     text: qsTr("All")     },
                     { value: "Backup",  text: qsTr("Catalog Backup")  },   // BKP-F45
                     { value: "Archive", text: qsTr("Catalog Archive") },
-                    { value: "ResultsCopy", text: qsTr("Results Backup") }   // BKP-F32
+                    { value: "ResultsCopy", text: qsTr("Results Backup") },   // BKP-F32
+                    { value: "ResultsArchive", text: qsTr("Results Archive") }   // BKP-F46
                 ]
                 onActivated: {
                     root.mappingTypeFilter = currentValue
@@ -269,6 +278,46 @@ ColumnLayout {
                 checked: appManager1.updateBeforeBackup
                 onToggled: appManager1.updateBeforeBackup = checked
             }
+        }
+    }
+
+    // After a Results Backup / Results Archive run that left nothing over, offer to
+    // delete its link and two catalogs, one link at a time; Cancel keeps all (BKP-F39).
+    Kirigami.PromptDialog {
+        id: resultsCleanupDialog
+        property var offers: []
+        property var current: offers.length > 0 ? offers[0] : null
+        function showNext() { if (offers.length > 0) open() }
+        onClosed: advance()   // buttons, Esc or close button: next link, if any
+        function advance() {
+            var rest = offers.slice(1)
+            offers = rest
+            if (rest.length > 0) Qt.callLater(showNext)
+        }
+        title: qsTr("Delete link")
+        subtitle: current
+                  ? (current.moved ? qsTr("All files of \"%1\" were moved.")
+                                   : qsTr("All files of \"%1\" were copied.")).arg(current.mappingName)
+                    + "\n" + qsTr("Delete this link and its two catalogs? No file is deleted.")
+                  : ""
+        footer: Controls.DialogButtonBox {
+            Controls.Button {
+                text: qsTr("Delete")
+                icon.name: "edit-delete"
+                Controls.DialogButtonBox.buttonRole: Controls.DialogButtonBox.AcceptRole
+            }
+            Controls.Button {
+                text: qsTr("Cancel")
+                icon.name: "dialog-cancel"
+                Controls.DialogButtonBox.buttonRole: Controls.DialogButtonBox.RejectRole
+            }
+            onAccepted: {
+                var err = appManager1.deleteResultsLink(resultsCleanupDialog.current.mappingId)
+                if (err.length > 0)
+                    showPassiveNotification(err)
+                resultsCleanupDialog.close()
+            }
+            onRejected: resultsCleanupDialog.close()
         }
     }
 
@@ -349,7 +398,7 @@ ColumnLayout {
             var base = root.totals.deviceName
                 + " - " + (root.totals.totalMappings || 0) + " " + qsTr("link(s)")
                 + " · " + (root.totals.totalSourceSizeStr || "0") + " " + qsTr("source")
-            if (root.mappingTypeFilter === "Archive")
+            if (root.isArchiveType(root.mappingTypeFilter))
                 return base
             return base + " · " + (root.totals.coveragePct || "0") + "% " + qsTr("covered")
         }
@@ -463,7 +512,7 @@ ColumnLayout {
                     spacing: Kirigami.Units.smallSpacing
 
                     Kirigami.Icon {
-                        source: modelData.mappingType === "Archive" ? "archive-extract"
+                        source: root.isArchiveType(modelData.mappingType) ? "archive-extract"
                               : modelData.mappingType === "ResultsCopy" ? "edit-copy" : "backup"
                         implicitWidth:  Kirigami.Units.iconSizes.small
                         implicitHeight: Kirigami.Units.iconSizes.small
@@ -477,8 +526,9 @@ ColumnLayout {
                     }
                     Controls.Label {
                         text:  modelData.mappingType === "Archive" ? qsTr("Catalog Archive")
+                             : modelData.mappingType === "ResultsArchive" ? qsTr("Results Archive")
                              : modelData.mappingType === "ResultsCopy" ? qsTr("Results Backup") : qsTr("Catalog Backup")
-                        color: modelData.mappingType === "Archive"
+                        color: root.isArchiveType(modelData.mappingType)
                                ? Kirigami.Theme.neutralTextColor
                                : Kirigami.Theme.positiveTextColor
                         font.pointSize: mappingCard.cardFontSize
@@ -598,7 +648,7 @@ ColumnLayout {
                     Layout.fillWidth: true
                     spacing: Kirigami.Units.smallSpacing
                     Controls.Label {
-                        text:    modelData.mappingType === "Archive" ? qsTr("To move") : qsTr("Diff")
+                        text:    root.isArchiveType(modelData.mappingType) ? qsTr("To move") : qsTr("Diff")
                         opacity: 0.7
                         font.pointSize: mappingCard.cardFontSize
                         // A floor, not a fixed width: gridUnit * 4 is too narrow for a
@@ -622,7 +672,7 @@ ColumnLayout {
                             elide: Text.ElideRight
                             font.pointSize: mappingCard.cardFontSize
                             text: {
-                                if (modelData.mappingType === "Archive") {
+                                if (root.isArchiveType(modelData.mappingType)) {
                                     if (modelData.sourceFileCount === 0)
                                         return qsTr("Nothing to move")
                                     return modelData.sourceFileCount + " " + qsTr("files")
@@ -637,7 +687,7 @@ ColumnLayout {
                             }
                             // Archive: highlight when there are files to move (source not empty).
                             // Backup: highlight when the source is larger than the target.
-                            color: (modelData.mappingType === "Archive"
+                            color: (root.isArchiveType(modelData.mappingType)
                                         ? modelData.sourceFileCount > 0
                                         : modelData.sizeDiff > 0)
                                    ? Kirigami.Theme.neutralTextColor
@@ -653,7 +703,7 @@ ColumnLayout {
                             Layout.minimumWidth: 0
                             Layout.preferredWidth: implicitWidth
                             horizontalAlignment: mappingCard.narrow ? Text.AlignLeft : Text.AlignRight
-                            text: (modelData.mappingType === "Archive" ? qsTr("Last archive")
+                            text: (root.isArchiveType(modelData.mappingType) ? qsTr("Last archive")
                                                                        : qsTr("Last backup"))
                                   + ": "
                                   + (modelData.lastBackupDate
@@ -700,7 +750,7 @@ ColumnLayout {
 
                     Controls.Button {
                         visible:   !mappingCard.isRunning
-                        text:      modelData.mappingType === "Archive" ? qsTr("Run Archive") : qsTr("Run Backup")
+                        text:      root.isArchiveType(modelData.mappingType) ? qsTr("Run Archive") : qsTr("Run Backup")
                         icon.name: "media-playback-start"
                         enabled:   modelData.sourceActive && modelData.targetActive
                                    && root.runningMappingId === -1
@@ -732,7 +782,7 @@ ColumnLayout {
                     }
                     Controls.Button {
                         visible:   !mappingCard.isRunning
-                        text:      modelData.mappingType === "Archive" ? qsTr("Preview Archive") : qsTr("Preview Backup")
+                        text:      root.isArchiveType(modelData.mappingType) ? qsTr("Preview Archive") : qsTr("Preview Backup")
                         icon.name: "view-preview"
                         enabled:   root.runningMappingId === -1
                                    && !appManager1.catalogUpdateForBackupRunning
@@ -751,6 +801,7 @@ ColumnLayout {
                             id: moreMenu
                             // A Results Copy only offers Delete for now (BKP-F32, BKP-F41)
                             readonly property bool resultsCopy: modelData.mappingType === "ResultsCopy"
+                                                         || modelData.mappingType === "ResultsArchive"
                             Controls.MenuItem {
                                 text: qsTr("Edit")
                                 enabled: !moreMenu.resultsCopy

@@ -42,6 +42,19 @@ namespace {
 constexpr int kStartDeferralMs = 50;
 // Stored device_mapping.mapping_type of a Results Copy link, not translated (BKP-F32)
 const QString kResultsCopyType = QStringLiteral("ResultsCopy");
+// Stored type of a Results Archive link, not translated (BKP-F46)
+const QString kResultsArchiveType = QStringLiteral("ResultsArchive");
+// A link whose source is a search-results catalog: Results Backup or Results Archive.
+// Its source path is "EXPORT", files keep their full hierarchy (BKP-F33..F36, F46).
+static bool isResultsLinkType(const QString &type)
+{
+    return type == kResultsCopyType || type == kResultsArchiveType;
+}
+// A link that moves files out of its source (BKP-F6, BKP-F46)
+static bool isArchiveLinkType(const QString &type)
+{
+    return type == QLatin1String("Archive") || type == kResultsArchiveType;
+}
 
 // Render a stored search phrase or exclude string for a single-line display.
 // Terms are stored joined with '\n'; each is quoted separately and the quoted
@@ -1631,7 +1644,8 @@ QString AppManager::exportSearchResultsAsCatalog()
 int AppManager::createSearchResultsCatalog(const QString &timestamp, QString *catalogNameOut)
 {
     const QString conn = m_connectionName;
-    const QString catalogName = tr("search_results") + "_" + timestamp;
+    // Named from the translated device label, like every generated catalog (BKP-F37)
+    const QString catalogName = tr("Search Results") + "_" + timestamp;
 
     // Virtual "Search Results" parent device, remembered by ID (SRS-F14)
     const int holderId = collection->getOrCreateHolderDevice(
@@ -1676,10 +1690,11 @@ int AppManager::createSearchResultsCatalog(const QString &timestamp, QString *ca
 }
 //----------------------------------------------------------------------
 // Copy files (SRS-F12, BKP-F32/F37/F42): the results catalog, an empty catalog of
-// the chosen folder under the "Results Copy" device, and a ResultsCopy link between
-// them. Nothing is copied here; QML starts the run (BKP-F43). Returns the link ID,
+// the chosen folder, both under the "Search Results" device, and a ResultsCopy link between
+// them. Nothing is copied here; QML starts the run (BKP-F43). With move, a
+// ResultsArchive link instead (Move files, SRS-F18, BKP-F46). Returns the link ID,
 // or -1 when nothing could be created.
-int AppManager::createResultsCopyLink(const QString &targetFolder)
+int AppManager::createResultsCopyLink(const QString &targetFolder, bool move)
 {
     // Not in folders-only results (SRS-F4, SRS-F12)
     if (!searchObject || searchObject->fileNames.isEmpty()
@@ -1693,14 +1708,15 @@ int AppManager::createResultsCopyLink(const QString &targetFolder)
     QString sourceName;
     const int sourceId = createSearchResultsCatalog(timestamp, &sourceName);
 
-    // Target: an actual catalog whose root is the chosen folder (BKP-F37). Its name
-    // carries no translated text; it is filled by the target refresh of the run.
+    // Target: an actual catalog whose root is the chosen folder, under the same
+    // "Search Results" device as the results catalog (BKP-F37). It is filled by the
+    // target refresh of the run.
     const int holderId = collection->getOrCreateHolderDevice(
-        Collection::RESULTS_COPY_DEVICE_PARAMETER, tr("Results Backup"));
+        Collection::SEARCH_RESULTS_DEVICE_PARAMETER, tr("Search Results"));
     Device *target = new Device();
     target->generateDeviceID();
     target->type     = "Catalog";
-    target->name     = QStringLiteral("Results_backup_") + timestamp;
+    target->name     = (move ? tr("Results Archive") : tr("Results Backup")) + "_" + timestamp;
     target->groupID  = 1;
     target->parentID = holderId;
     target->path     = folder;
@@ -1730,7 +1746,8 @@ int AppManager::createResultsCopyLink(const QString &targetFolder)
     // getAllMappingIds() lists Backup links only: list every type to find the new one.
     const MappingFilter allTypes(MappingFilter::None, -1, QStringLiteral("All"));
     const QList<int> before = manager.getFilteredMappingIds(allTypes);
-    if (!manager.createMapping(sourceName + QStringLiteral(" -> ") + targetName, kResultsCopyType,
+    if (!manager.createMapping(sourceName + QStringLiteral(" -> ") + targetName,
+                               move ? kResultsArchiveType : kResultsCopyType,
                                sourceId, targetId, true, QStringLiteral("Skip"), false, false)) {
         refreshDeviceList();
         return -1;
@@ -2908,10 +2925,10 @@ QVariantList AppManager::getDeviceList(const QString &viewFilter, int scopeDevic
     const bool wantStorageDetail = (viewFilter == QLatin1String("Storage"));
     const bool wantCatalogDetail = (viewFilter == QLatin1String("Catalogs"));
 
-    // Catalogs under the Results Copy holder are generated targets: deleted, never
-    // unassigned, like Search Results catalogs (SRS-F16). Read by ID, so a rename holds.
-    const int resultsCopyHolderId = collection->getHolderDeviceId(
-        QString::fromLatin1(Collection::RESULTS_COPY_DEVICE_PARAMETER));
+    // Catalogs under the Search Results holder are generated (results and Results
+    // Backup targets): deleted, never unassigned (SRS-F16). Read by ID, so a rename holds.
+    const int searchResultsHolderId = collection->getHolderDeviceId(
+        QString::fromLatin1(Collection::SEARCH_RESULTS_DEVICE_PARAMETER));
 
     QVariantList result;
     result.reserve(nodes.size());
@@ -2941,7 +2958,7 @@ QVariantList AppManager::getDeviceList(const QString &viewFilter, int scopeDevic
         item[QStringLiteral("externalId")]    = n.externalId;
         item[QStringLiteral("comment")]       = n.comment;
         item[QStringLiteral("generated")]     = (n.path == QLatin1String("EXPORT"))
-            || (resultsCopyHolderId > 0 && n.parentId == resultsCopyHolderId);
+            || (searchResultsHolderId > 0 && n.parentId == searchResultsHolderId);
         // Used space is not stored; K2 derives it the same way
         // (mainwindow_tab_device_pr.cpp:1519).
         item[QStringLiteral("usedSpace")]     = n.totalSpace - n.freeSpace;
@@ -5145,7 +5162,7 @@ QVariantList AppManager::getBackupMappings(const QString &filterType, int device
         map[QStringLiteral("sourceSizeStr")]       = QLocale().formattedDataSize(m.sourceSize);
         map[QStringLiteral("sourceFileCount")]     = m.sourceFileCount;
         // A Results Copy source spans several devices: availability is per file (BKP-F35)
-        map[QStringLiteral("sourceActive")]        = (m.mappingType == kResultsCopyType)
+        map[QStringLiteral("sourceActive")]        = isResultsLinkType(m.mappingType)
                                                      || activeByDeviceId.value(m.sourceDeviceId, false);
         map[QStringLiteral("sourceDateUpdated")]   = m.sourceDateUpdated;
         map[QStringLiteral("targetName")]          = m.targetName;
@@ -5404,7 +5421,7 @@ void AppManager::runPreviewCompare(int mappingId)
     if (m_previewStopRequested) { finish(false, true); return; }
 
     CatalogDifferenceEngine cmpEngine(m_connectionName);
-    const bool isResultsCopy = (mapping.mappingType == kResultsCopyType);
+    const bool isResultsCopy = isResultsLinkType(mapping.mappingType);
     const BackupCompareResult cmp = isResultsCopy
         ? cmpEngine.compareForBackup(sourceDevice, targetDevice, mapping.strictCopy, false,
                                      &m_previewStopRequested, true)   // BKP-F33/F34
@@ -5412,7 +5429,7 @@ void AppManager::runPreviewCompare(int mappingId)
                                      mapping.sourceDrive, &m_previewStopRequested);
     if (m_previewStopRequested) { finish(false, true); return; }
 
-    const bool                isArchive = (mapping.mappingType == QLatin1String("Archive"));
+    const bool                isArchive = isArchiveLinkType(mapping.mappingType);
 
     const BackupSpaceCheck spaceCheck = evaluateBackupSpace(
         Storage::availableSpace(targetDevice.path),
@@ -5487,7 +5504,7 @@ void AppManager::runPreviewCompare(int mappingId)
 bool AppManager::isResultsCopyMapping(int mappingId) const
 {
     BackupMappingManager manager(m_connectionName);
-    return manager.getMappingById(mappingId).mappingType == kResultsCopyType;
+    return isResultsLinkType(manager.getMappingById(mappingId).mappingType);
 }
 //----------------------------------------------------------------------
 void AppManager::runBackup(int mappingId)
@@ -5533,8 +5550,10 @@ void AppManager::runListedBackups(const QVariantList &mappingIds)
 //----------------------------------------------------------------------
 void AppManager::startNextListedBackup()
 {
-    if (m_pendingBackupMappings.isEmpty())
+    if (m_pendingBackupMappings.isEmpty()) {
+        offerResultsCleanup();   // the run, or the whole sequence, has ended (BKP-F39)
         return;
+    }
 
     const int next = m_pendingBackupMappings.takeFirst();
     // Through runBackup(), never executeBackupJob(): each link keeps its own
@@ -5542,6 +5561,40 @@ void AppManager::startNextListedBackup()
     // Deferred by a turn of the event loop so the finished job's thread has been
     // deleteLater'd before the next one is built (BKP-C10).
     QTimer::singleShot(0, this, [this, next]() { runBackup(next); });
+}
+//----------------------------------------------------------------------
+void AppManager::offerResultsCleanup()
+{
+    if (m_resultsCleanupOffers.isEmpty())
+        return;
+    BackupMappingManager manager(m_connectionName);
+    QVariantList offers;
+    for (int id : std::as_const(m_resultsCleanupOffers)) {
+        const MappingInfo m = manager.getMappingById(id);
+        if (m.mappingId < 0)
+            continue;
+        QVariantMap o;
+        o[QStringLiteral("mappingId")]   = m.mappingId;
+        o[QStringLiteral("mappingName")] = m.mappingName;
+        o[QStringLiteral("moved")]       = (m.mappingType == kResultsArchiveType);
+        offers.append(o);
+    }
+    m_resultsCleanupOffers.clear();
+    if (!offers.isEmpty())
+        emit resultsCleanupOffered(offers);
+}
+//----------------------------------------------------------------------
+QString AppManager::deleteResultsLink(int mappingId)
+{
+    BackupMappingManager manager(m_connectionName);
+    const MappingInfo m = manager.getMappingById(mappingId);
+    if (m.mappingId < 0 || !isResultsLinkType(m.mappingType))
+        return tr("Link not found.");
+    // Deleting a device deletes the links that use it (BKP-F44)
+    QString err = deleteDevice(m.targetDeviceId);
+    if (err.isEmpty())
+        err = deleteDevice(m.sourceDeviceId);
+    return err;
 }
 //----------------------------------------------------------------------
 void AppManager::executeBackupJob(int mappingId)
@@ -5568,7 +5621,7 @@ void AppManager::executeBackupJob(int mappingId)
 
     // A Results Copy source spans several devices and its path is "EXPORT": its
     // availability is checked file by file during the run instead (BKP-F35)
-    const bool isResultsCopy = (mapping.mappingType == kResultsCopyType);
+    const bool isResultsCopy = isResultsLinkType(mapping.mappingType);
 
     sourceDevice.updateActiveState(m_connectionName);
     targetDevice.updateActiveState(m_connectionName);
@@ -5617,12 +5670,14 @@ void AppManager::executeBackupJob(int mappingId)
     clearBackupReport();   // a new run replaces the last report (BKP-F29)
     if (cmp.filesToCopy.isEmpty() && cmp.fileConflicts.isEmpty()) {
         setRunningBackupMappingId(-1);
+        if (isResultsCopy)   // nothing left over (BKP-F39)
+            m_resultsCleanupOffers.append(mappingId);
         emit backupFinished(0, 0, 0, 0, 0, 0, false);
         startNextListedBackup();
         return;
     }
 
-    const bool isArchive = (mapping.mappingType == QLatin1String("Archive"));
+    const bool isArchive = isArchiveLinkType(mapping.mappingType);
     m_backupIsArchive = isArchive;
 
     // Space check at run time, as K2 (BKP-F8): insufficient blocks the run;
@@ -5634,9 +5689,10 @@ void AppManager::executeBackupJob(int mappingId)
         setRunningBackupMappingId(-1);
         emit backupNotification(
             StatusBarMessageBuilder()
-                .setOperation(isArchive ? tr("Catalog Archive")
+                .setOperation(mapping.mappingType == kResultsArchiveType ? tr("Results Archive")
                               : mapping.mappingType == kResultsCopyType ? tr("Results Backup")
-                              : tr("Catalog Backup"))   // BKP-F45
+                              : isArchive ? tr("Catalog Archive")
+                              : tr("Catalog Backup"))   // BKP-F45, BKP-F46
                 .setStatus(tr("Cancelled"))
                 .build()
             + QStringLiteral(" | \u26a0 ")
@@ -5650,6 +5706,8 @@ void AppManager::executeBackupJob(int mappingId)
     }
 
     m_backupJob = new BackupJobStoppable();
+    m_backupSkippedConflicts = (mapping.conflictMode == ConflictMode::RenameOldest)
+                                   ? 0 : int(cmp.fileConflicts.size());
     m_backupJob->setFiles(cmp.filesToCopy);
     m_backupJob->setConflictMode(mapping.conflictMode);
     if (mapping.conflictMode == ConflictMode::RenameOldest)
@@ -5777,9 +5835,15 @@ void AppManager::onBackupFinishedInternal(const BackupReport &report)
     // Backup only changes the target; Archive moves files out of the source, so re-scan
     // both — source first so the visible "To move" count updates, then target.
     const bool resultsCopyRun = isResultsCopyMapping(finishedMappingId);
+    // Nothing left over (no error, unavailable file or conflict): offer to delete the
+    // link and its catalogs once the run or sequence ends; otherwise keep it for a resume
+    if (resultsCopyRun && !report.wasCancelled && errorTotal == 0
+        && report.conflictCount() == 0 && m_backupSkippedConflicts == 0)
+        m_resultsCleanupOffers.append(finishedMappingId);
     if (!report.wasCancelled && (updateBeforeBackup() || resultsCopyRun) && !m_catalogUpdateForBackupRunning) {
         m_postBackupUpdateQueue.clear();
-        if (m_backupIsArchive)
+        // A results link's source is the results catalog: never rescanned (BKP-F36, F46)
+        if (m_backupIsArchive && !resultsCopyRun)
             m_postBackupUpdateQueue.append(m_backupSourceDevice.ID);
         m_postBackupUpdateQueue.append(m_backupTargetDevice.ID);
         // Defer past DeviceUpdateManager's ~10 ms post-operation cleanup window (same
@@ -5959,7 +6023,7 @@ void AppManager::prepareCatalogsForMapping(int mappingId)
 
     // A Results Copy source is the results catalog (path "EXPORT"): never rescanned,
     // only the target is refreshed (BKP-F36)
-    if (mapping.mappingType == kResultsCopyType)
+    if (isResultsLinkType(mapping.mappingType))
         m_backupCatalogUpdatePhase = BackupCatalogUpdatePhase::UpdatingTarget;
 
     setupCatalogUpdateForBackupConnections();
