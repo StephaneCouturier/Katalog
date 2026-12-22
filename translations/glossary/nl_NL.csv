@@ -2,7 +2,7 @@ term,approved,stems,forbidden,note
 Device,Apparaat,appara,,
 Virtual device,Virtueel apparaat,virtue|appara,,To review: no consistent wording found.
 Catalog,Catalogus,catalo,,
-Collection,Verzameling,verzamel,,Decided 2026-12-19: KDE word (#834); was Collectie.
+Collection,Verzameling,verzamel,Collectie,Decided 2026-12-19: KDE word (#834); was Collectie.
 Storage,Opslag,opsl,,
 Tag,Tag,tag,,
 Label,Label,labe,,
@@ -10,7 +10,7 @@ Selection,Selectie,select,,
 Search,Zoeken,zoek,,
 Explore,Verkennen,verken,,
 Statistics,Statistieken,statistie,,
-Backup,Reservekopie,reserveko,,Decided 2026-12-19: KDE word (#834); was Back-up.
+Backup,Reservekopie,reserveko,Back-up,Decided 2026-12-19: KDE word (#834); was Back-up.
 Snapshot,Snapshot,snapsh,,
 Checksum,Controlesom,controle,,
 Duplicates,Duplicaten,duplica,,

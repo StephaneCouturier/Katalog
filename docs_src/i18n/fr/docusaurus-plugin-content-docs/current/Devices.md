@@ -2,7 +2,7 @@
 version: "3.0"
 ---
 # Périphériques
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Résumé
 Cette page décrit la page **Périphériques**, où les périphériques de la collection sont listés et gérés :
@@ -114,8 +114,8 @@ Le menu commence par le nom du périphérique. Ses éléments dépendent du type
 | *Ajouter un périphérique virtuel* | Virtuel | Crée un périphérique virtuel sous celui-ci et l'ouvre dans [Modifier un périphérique](DevicesEdit). |
 | *Ajouter un périphérique de stockage* | Virtuel, dans le Groupe physique | Crée un périphérique de stockage sous celui-ci et l'ouvre dans [Modifier un périphérique](DevicesEdit). |
 | *Attribuer le catalogue sélectionné* | Virtuel, dans un Groupe virtuel | Attribue à ce périphérique virtuel le catalogue sélectionné sur la page [Sélection](Selection). Disponible lorsqu'un catalogue est sélectionné. |
-| *Désattribuer ce catalogue*, *Désattribuer ce stockage* | Catalogue ou stockage dans un Groupe virtuel | Retire le périphérique de ce périphérique virtuel, après confirmation. Le périphérique lui-même est conservé. |
-| *Supprimer ce catalogue*, *Supprimer ce stockage*, *Supprimer* | Tous les autres | Supprime le périphérique de la collection, après confirmation. Un périphérique qui a encore des périphériques en dessous de lui ne peut pas être supprimé. Les fichiers sur le disque ne sont pas touchés. |
+| *Désattribuer ce catalogue*, *Désattribuer ce stockage* | Catalogue ou stockage dans un Groupe virtuel, sauf les catalogues créés par Katalog (résultats de recherche, Sauvegarde de résultats) | Retire le périphérique de ce périphérique virtuel, après confirmation. Le périphérique lui-même est conservé. |
+| *Supprimer ce catalogue*, *Supprimer ce stockage*, *Supprimer* | Tous les autres | Supprime le périphérique de la collection, après confirmation. Un périphérique qui a encore des périphériques en dessous de lui ne peut pas être supprimé. Les liens de [Sauvegarde](BackUp) qui utilisent le périphérique sont supprimés avec lui ; la confirmation en donne le nombre. Les fichiers sur le disque ne sont pas touchés. |
 
 ### Diviser un catalogue {#split}
 Un catalogue peut être remplacé par plusieurs catalogues plus petits. Le catalogue d'origine est supprimé : **cette opération ne peut pas être annulée.**

@@ -2,7 +2,7 @@ term,approved,stems,forbidden,note
 Device,Пристрій,пристр,,
 Virtual device,Віртуальний пристрій,віртуаль|пристр,,
 Catalog,Каталог,катал,,
-Collection,Збірка,збір,,Decided 2026-12-19: KDE word (#834); was Колекція.
+Collection,Збірка,збір,Колекція,Decided 2026-12-19: KDE word (#834); was Колекція.
 Storage,Сховище,схови,,
 Tag,Мітка,мітк|міто,,"Decided 2026-12-19 (#834): KDE word (Dolphin, digiKam); was Тег."
 Label,Напис,напис,,Decided 2026-12-19 (#834): distinct from Tag 'Мітка'.
@@ -14,6 +14,6 @@ Backup,Резервна копія,резерв|копі,,
 Snapshot,Знімок,знім,,
 Checksum,Контрольна сума,контрол|сум,,
 Duplicates,Дублікати,дублік,,
-Settings,Параметри,параме,,Decided 2026-12-19: KDE word (#834); was Налаштування.
-Folder,Тека,тек,,Decided 2026-12-19: KDE word (#834); was Папка.
+Settings,Параметри,параме,Налаштування,Decided 2026-12-19: KDE word (#834); was Налаштування.
+Folder,Тека,тек,Папка,Decided 2026-12-19: KDE word (#834); was Папка.
 Path,Шлях,шля,,

@@ -2,7 +2,7 @@
 version: "3.0"
 ---
 # Zařízení
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Shrnutí
 Tato stránka popisuje stránku **Zařízení**, kde se zobrazují a spravují zařízení sbírky:
@@ -114,8 +114,8 @@ Nabídka začíná názvem zařízení. Její položky závisí na typu zaříze
 | *Přidat virtuální zařízení* | Virtuální | Vytvoří pod tímto zařízením virtuální zařízení a otevře ho v [Úpravě zařízení](DevicesEdit). |
 | *Přidat úložné zařízení* | Virtuální, ve Fyzické skupině | Vytvoří pod tímto zařízením úložné zařízení a otevře ho v [Úpravě zařízení](DevicesEdit). |
 | *Přiřadit vybraný katalog* | Virtuální, ve Virtuální skupině | Přiřadí tomuto virtuálnímu zařízení katalog vybraný na stránce [Výběr](Selection). Dostupné, když je vybrán katalog. |
-| *Zrušit přiřazení tohoto katalogu*, *Zrušit přiřazení tohoto úložiště* | Katalog nebo úložiště ve Virtuální skupině | Po potvrzení odebere zařízení z tohoto virtuálního zařízení. Samotné zařízení se zachová. |
-| *Smazat tento katalog*, *Smazat toto úložiště*, *Smazat* | Všechna ostatní | Po potvrzení smaže zařízení ze sbírky. Zařízení, pod kterým jsou ještě jiná zařízení, smazat nelze. Soubory na disku zůstanou nedotčeny. |
+| *Zrušit přiřazení tohoto katalogu*, *Zrušit přiřazení tohoto úložiště* | Katalog nebo úložiště ve Virtuální skupině, kromě katalogů vytvořených Katalogem (výsledky vyhledávání, Záloha výsledků) | Po potvrzení odebere zařízení z tohoto virtuálního zařízení. Samotné zařízení se zachová. |
+| *Smazat tento katalog*, *Smazat toto úložiště*, *Smazat* | Všechna ostatní | Po potvrzení smaže zařízení ze sbírky. Zařízení, pod kterým jsou ještě jiná zařízení, smazat nelze. Odkazy [Zálohy](BackUp), které zařízení používají, se smažou s ním; potvrzení uvádí jejich počet. Soubory na disku zůstanou nedotčeny. |
 
 ### Rozdělení katalogu {#split}
 Katalog lze nahradit několika menšími katalogy. Původní katalog se odstraní: **tuto akci nelze vrátit zpět.**

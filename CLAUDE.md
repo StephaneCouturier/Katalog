@@ -31,7 +31,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 > **CRITICAL — UI structure:**
 > - **NEVER create a new source file** (`.cpp`, `.h`, `.qml`) for a new tab (Katalog2), section, or Page (Katalog3) without the user explicitly requesting it.
 > - If unsure where new code belongs, **ask before creating new files**.
-> - **K2 UI is in maintenance mode:** keep K2 changes minimal (bug fixes, small tweaks). New major UI features are designed and built in K3 only, and only after the full K2 feature set has been migrated to K3.
+> - **K2 support has stopped (decided 2026-12-22):** K3 is the only focus. Do not change K2 to follow K3, and **never ask whether a change should also go to K2**. K2 code stays the reference for porting existing features (see below).
+>   - **Log what K2 would need** in `docs_src/docs/development/SpecK2Divergence.md`: every database difference (schema, new stored values, new parameter rows) and every major UX/UI divergence a K3 change creates. Small visual differences are not logged. A `core/` change reaches K2 by itself; log it only if K2's UI would also need to change.
+>   - Rationale: K3 3.0 is released with no blocking or major bug, and no user is known to need K2. The log is a backup plan, kept at least until the 3.1 release.
 
 > **CRITICAL — K3 migration process:**
 > - **K3 is a portage of K2, not a new design.** Almost every K3 page/feature already exists in K2. Before proposing or asking anything about a K3 feature, **assume K2 already implements it and go find it.** Investigate the K2 *why / what / how* first, then propose the best portage. **Do NOT ask the user open design questions (e.g. multiple-choice on behavior, persistence, or triggers) for behavior that K2 already defines** — read K2, state what it does, and propose the matching K3 portage. Only ask the user when K2 and K3 architectures genuinely diverge (e.g. K2 side-panel vs K3 page-stack) and a real decision remains.
@@ -47,7 +49,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 > **CRITICAL — User-visible text:**
 > - **Never add, change, or delete any user-visible string** (`tr`/`qsTr`/label/message) without quoting the exact before/after and getting explicit per-string approval — even if trivial or a side effect. Matching is byte-for-byte: one character drops the string to English across all 30 languages. Porting K2→K3: copy the K2 source verbatim. Full architecture & rationale: `.claude/agents/translations.md`.
 > - If a layout is too wide, solve it with layout changes only. Never shorten label text as a workaround.
-> - K3 labels must stay in sync with K2 unless the user explicitly requests a change in both.
+> - K3 labels may now diverge from K2 (K2 support stopped); log a major divergence in `SpecK2Divergence.md`.
 > - **Before writing any K3 user-visible text** (labels, status messages, progress reports, dialog text, tooltips, notifications) **always read the K2 equivalent first** and reuse its exact `tr()` string. Creating a new string when K2 already has one wastes a translation slot across 30 languages.
 > - **Progress/status messages in K3 MUST follow `SpecProgressReport.md`** (`docs_src/docs/SpecProgressReport.md`). Every status bar message must use `StatusBarMessageBuilder`. NEVER write a raw string where the builder is the specification. Read the spec before implementing any progress or status message.
 > - **No "Please" / no imperative orders to the user.** State what is *needed*, do not give a command. Write requirement-style copy in sentence case, e.g. `"Select or enter a tag name."`, `"Provide a name for this new catalog."` — never `"Please enter a tag name."`. This applies to all user-visible text (validation, dialogs, tooltips, status). When porting a K2 string that uses "Please", reword to the requirement form (this is the one allowed deviation from verbatim K2 copy — still needs per-string approval).

@@ -5,7 +5,7 @@ Catalog,Luettelo,luettel,,Decided 2026-12-19 (#834): KDE word (#834); was Katalo
 Collection,Kokoelma,kokoel,,
 Storage,Tallennustila,tallennust|tallennuslait,,Decided 2026-12-19 (#834): 'tallennuslaite' (storage device) accepted.
 Tag,Luokitus,luokit,,Decided 2026-12-19: KDE word (#834); was Tunniste.
-Label,Nimiö,nimi,,Decided 2026-12-19: KDE word (#834); was Nimike.
+Label,Nimiö,nimi,Nimike,Decided 2026-12-19: KDE word (#834); was Nimike.
 Selection,Valinta,valin,,
 Search,Haku,hak|etsi|hae|haun,,Decided 2026-12-19 (#834): forms 'Etsi/hae/hakua/haun' accepted (KDE: Etsi).
 Explore,Selaa,sela,,

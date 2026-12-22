@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+163"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5018"/>
+        <location line="+5052"/>
         <source>Search</source>
         <translation>Procurar</translation>
     </message>
     <message>
-        <location line="-5138"/>
+        <location line="-5172"/>
         <source>Stopped</source>
         <translation>Parado</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3446"/>
+        <location line="+3480"/>
         <source>Evaluated</source>
         <translation>Avaliado</translation>
     </message>
     <message>
-        <location line="-3564"/>
+        <location line="-3598"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,8 +45,8 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2366"/>
-        <location line="+637"/>
+        <location line="+2368"/>
+        <location line="+669"/>
         <location line="+26"/>
         <location line="+20"/>
         <location line="+380"/>
@@ -67,18 +67,18 @@
         <translation>Em progresso</translation>
     </message>
     <message>
-        <location line="-5019"/>
-        <location line="+4106"/>
+        <location line="-5053"/>
+        <location line="+4140"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
         <location line="+47"/>
-        <location line="+757"/>
+        <location line="+759"/>
         <source>Completed</source>
         <translation>Concluído</translation>
     </message>
     <message>
-        <location line="-4644"/>
+        <location line="-4680"/>
         <source>Empty database path provided</source>
         <translation>Localização da base de dados vazia fornecida</translation>
     </message>
@@ -133,12 +133,11 @@
         <translation>Resultados da procura</translation>
     </message>
     <message>
-        <location line="+61"/>
         <source>Results Copy</source>
-        <translation>Cópia de resultados</translation>
+        <translation type="vanished">Cópia de resultados</translation>
     </message>
     <message>
-        <location line="+289"/>
+        <location line="+352"/>
         <source>Case sensitive</source>
         <translation>Distinguir maiúsculas de minúsculas</translation>
     </message>
@@ -174,12 +173,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+2955"/>
+        <location line="+2987"/>
         <source>Size</source>
         <translation>Tamanho</translation>
     </message>
     <message>
-        <location line="-2954"/>
+        <location line="-2986"/>
         <source>Date</source>
         <translation>Data</translation>
     </message>
@@ -256,11 +255,21 @@
 (Painel de seleção à esquerda e lista pendente)</translation>
     </message>
     <message>
+        <location line="+3072"/>
+        <source>Catalog Archive</source>
+        <translation>Arquivo de catálogo</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Catalog Backup</source>
+        <translation>Cópia de segurança de catálogo</translation>
+    </message>
+    <message>
         <source>The source directory does not exist.</source>
         <translation type="vanished">O diretório de origem não existe.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-3062"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -272,25 +281,25 @@ Escolha um nome diferente e tente novamente.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1140"/>
+        <location line="+1172"/>
         <location line="+607"/>
         <source>A device operation is already running.</source>
         <translation>Uma operação do dispositivo já está em execução.</translation>
     </message>
     <message>
-        <location line="-1663"/>
-        <location line="+662"/>
+        <location line="-1695"/>
+        <location line="+694"/>
         <source>Create</source>
         <translation>Criar</translation>
     </message>
     <message>
-        <location line="-543"/>
+        <location line="-575"/>
         <source>Catalog creation was stopped.</source>
         <translation>A criação do catálogo foi interrompida.</translation>
     </message>
     <message>
         <location line="+34"/>
-        <location line="+19"/>
+        <location line="+42"/>
         <source>The selected device cannot be deleted as long as it has sub-devices.</source>
         <translation>O dispositivo selecionado não pode ser eliminado enquanto tiver subdispositivos.</translation>
     </message>
@@ -300,12 +309,12 @@ Escolha um nome diferente e tente novamente.</translation>
         <translation>Eliminação cancelada.</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+24"/>
         <source>Deletion failed</source>
         <translation>Falha na eliminação</translation>
     </message>
     <message>
-        <location line="+135"/>
+        <location line="+142"/>
         <source>Virtual</source>
         <translation>Virtual</translation>
     </message>
@@ -511,13 +520,13 @@ Escolha um nome diferente.</translation>
         <location line="+4"/>
         <location line="+30"/>
         <location line="+32"/>
-        <location line="+762"/>
+        <location line="+764"/>
         <location line="+8"/>
         <source>Error</source>
         <translation>Erro</translation>
     </message>
     <message>
-        <location line="-935"/>
+        <location line="-937"/>
         <location line="+17"/>
         <location line="+29"/>
         <location line="+10"/>
@@ -533,18 +542,24 @@ Escolha um nome diferente.</translation>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+707"/>
+        <location line="+709"/>
         <location line="+103"/>
         <source>Cancelled</source>
         <translation>Cancelado</translation>
     </message>
     <message>
-        <location line="-3141"/>
+        <location line="-4044"/>
+        <location line="+3939"/>
+        <source>Results Backup</source>
+        <translation>Cópia de segurança de resultados</translation>
+    </message>
+    <message>
+        <location line="-3070"/>
         <source>The source folder does not exist.</source>
         <translation>A pasta de origem não existe.</translation>
     </message>
     <message>
-        <location line="+1528"/>
+        <location line="+1560"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Incluir subpastas: %1 → %2</translation>
     </message>
@@ -622,20 +637,20 @@ Escolha um nome diferente.</translation>
     <message>
         <location line="+109"/>
         <location line="+2"/>
-        <location line="+454"/>
+        <location line="+456"/>
         <source>Link not found.</source>
         <translation>Ligação não encontrada.</translation>
     </message>
     <message>
-        <location line="-441"/>
+        <location line="-443"/>
         <location line="+2"/>
         <location line="+174"/>
-        <location line="+277"/>
+        <location line="+279"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>A origem e o destino devem ser dispositivos de catálogo.</translation>
     </message>
     <message>
-        <location line="-409"/>
+        <location line="-411"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>Mover</translation>
@@ -649,34 +664,32 @@ Escolha um nome diferente.</translation>
     <message>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+269"/>
+        <location line="+271"/>
         <source>Conflict</source>
         <translation>Conflito</translation>
     </message>
     <message>
-        <location line="-148"/>
-        <location line="+271"/>
+        <location line="-150"/>
+        <location line="+273"/>
         <source>Source not available: %1</source>
         <translation>Origem não disponível: %1</translation>
     </message>
     <message>
-        <location line="-266"/>
-        <location line="+270"/>
+        <location line="-268"/>
+        <location line="+272"/>
         <source>Target not available: %1</source>
         <translation>Destino não disponível: %1</translation>
     </message>
     <message>
-        <location line="-215"/>
         <source>Archive</source>
-        <translation>Arquivo</translation>
+        <translation type="vanished">Arquivo</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Backup</source>
-        <translation>Cópia de segurança</translation>
+        <translation type="vanished">Cópia de segurança</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="-211"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
         <translation>Espaço em disco insuficiente - Necessário: %1, Disponível: %2, Em falta: %3</translation>
     </message>
@@ -814,7 +827,7 @@ Escolha um nome diferente.</translation>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2870"/>
+        <location filename="../core/collection.cpp" line="+2884"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation>Esta pasta contém ficheiros de coleção no modo Memória, mas está atualmente no modo Ficheiro.&lt;br/&gt;Mude para o modo Memória ou selecione uma pasta diferente.</translation>
     </message>
@@ -1784,7 +1797,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2346"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2347"/>
         <source>Include Checksum</source>
         <translation>Incluir soma de verificação</translation>
     </message>
@@ -4142,7 +4155,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <translation>Data de construção</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1315"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1316"/>
         <source>The catalog is already assigned to this Virtual device.</source>
         <translation>O catálogo já está atribuído a este dispositivo virtual.</translation>
     </message>
@@ -4152,7 +4165,7 @@ Deseja guardá-lo mesmo assim (o catálogo ficaria vazio)?</translation>
         <translation>Deseja desatribuir este catálogo deste dispositivo virtual?</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+40"/>
         <source>Deletion failed</source>
         <translation>Falha na eliminação</translation>
     </message>
@@ -6116,7 +6129,7 @@ para o lixo?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-19"/>
         <source>Searching...</source>
-        <translation>A pesquisar...</translation>
+        <translation>A procurar...</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -6244,7 +6257,7 @@ para o lixo?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="-29"/>
         <source>It seems this catalog was not correctly imported or has an old format.&lt;br/&gt;Edit it and make sure it has the following first 2 lines:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copy/paste these lines at the beginning of the file and modify the values after the &gt;:&lt;br/&gt;- the catalogSourcePath is the folder to catalog the files from.&lt;br/&gt;- the catalogFileCount number does not matter as much, it can be updated.&lt;br/&gt;</source>
-        <translation>Parece que este catálogo não foi correctamente importado ou tem um formato antigo.&lt;br/&gt;Edite-o e certifique-se de que tem as seguintes primeiras 2 linhas:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/caminhopasta&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copie/cole estas linhas no início do ficheiro e modifique os valores após o &gt;:&lt;br/&gt;- o catalogSourcePath é a pasta para catalogar os ficheiros.&lt;br/&gt;- o número catalogFileCount não importa tanto, pode ser actualizado.&lt;br/&gt;</translation>
+        <translation>Parece que este catálogo não foi correctamente importado ou tem um formato antigo.&lt;br/&gt;Edite-o e certifique-se de que tem as seguintes primeiras 2 linhas:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/localizaçãopasta&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copie/cole estas linhas no início do ficheiro e modifique os valores após o &gt;:&lt;br/&gt;- o catalogSourcePath é a pasta para catalogar os ficheiros.&lt;br/&gt;- o número catalogFileCount não importa tanto, pode ser actualizado.&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -6550,25 +6563,19 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Todos</translation>
     </message>
     <message>
-        <location line="-19"/>
-        <location line="+264"/>
         <source>Backup</source>
-        <translation>Cópia de segurança</translation>
+        <translation type="vanished">Cópia de segurança</translation>
     </message>
     <message>
-        <location line="-263"/>
-        <location line="+262"/>
         <source>Archive</source>
-        <translation>Arquivo</translation>
+        <translation type="vanished">Arquivo</translation>
     </message>
     <message>
-        <location line="-261"/>
-        <location line="+262"/>
         <source>Results Copy</source>
-        <translation>Cópia de resultados</translation>
+        <translation type="vanished">Cópia de resultados</translation>
     </message>
     <message>
-        <location line="-250"/>
+        <location line="-5"/>
         <source>Filter</source>
         <translation>Filtro</translation>
     </message>
@@ -6730,7 +6737,25 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="-513"/>
+        <location line="+264"/>
+        <source>Catalog Backup</source>
+        <translation>Cópia de segurança de catálogo</translation>
+    </message>
+    <message>
+        <location line="-263"/>
+        <location line="+262"/>
+        <source>Catalog Archive</source>
+        <translation>Arquivo de catálogo</translation>
+    </message>
+    <message>
+        <location line="-261"/>
+        <location line="+262"/>
+        <source>Results Backup</source>
+        <translation>Cópia de segurança de resultados</translation>
+    </message>
+    <message>
+        <location line="+255"/>
         <source>Preview Archive</source>
         <translation>Pré-visualização de arquivo</translation>
     </message>
@@ -6841,17 +6866,15 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Tipo</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Backup</source>
-        <translation>Cópia de segurança</translation>
+        <translation type="vanished">Cópia de segurança</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Archive</source>
-        <translation>Arquivo</translation>
+        <translation type="vanished">Arquivo</translation>
     </message>
     <message>
-        <location line="-95"/>
+        <location line="-88"/>
         <source>Source</source>
         <translation>Origem</translation>
     </message>
@@ -6881,7 +6904,17 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>ex. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+18"/>
+        <source>Catalog Backup</source>
+        <translation>Cópia de segurança de catálogo</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Catalog Archive</source>
+        <translation>Arquivo de catálogo</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Folders</source>
         <translation>Pastas</translation>
     </message>
@@ -7573,12 +7606,12 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <location line="+62"/>
         <location line="+28"/>
         <location line="+68"/>
-        <location line="+39"/>
+        <location line="+47"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location line="-168"/>
+        <location line="-176"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by file type:</source>
         <translation>Dividir &lt;b&gt;%1&lt;/b&gt; em subcatálogos por tipo de ficheiro:</translation>
     </message>
@@ -7639,13 +7672,13 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     </message>
     <message>
         <location line="+13"/>
-        <location line="+110"/>
+        <location line="+118"/>
         <location line="+22"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location line="-121"/>
+        <location line="-129"/>
         <source>Unassign Device</source>
         <translation>Desatribuir dispositivo</translation>
     </message>
@@ -7660,7 +7693,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Desatribuir</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Delete Device</source>
         <translation>Eliminar dispositivo</translation>
     </message>
@@ -7671,6 +7704,11 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     </message>
     <message>
         <location line="+9"/>
+        <source>%1 Backup link(s) using this device will also be deleted.</source>
+        <translation>%1 ligação(ões) de Cópia de segurança que usam este dispositivo também serão eliminadas.</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Yes</source>
         <translation>Sim</translation>
     </message>
@@ -7713,7 +7751,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Catálogos</translation>
     </message>
     <message>
-        <location line="-486"/>
+        <location line="-494"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>Verificação MIME falhou:&lt;br/&gt;%1</translation>
     </message>
@@ -7733,7 +7771,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Dividir &lt;b&gt;%1&lt;/b&gt; em subcatálogos por subpasta?&lt;br/&gt;&lt;br/&gt;Isto criará um subcatálogo por cada subpasta imediata e removerá o catálogo original. Esta operação não pode ser anulada.</translation>
     </message>
     <message>
-        <location line="+227"/>
+        <location line="+235"/>
         <source>MIME Verification Complete</source>
         <translation>Verificação MIME concluída</translation>
     </message>
@@ -7784,7 +7822,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     </message>
     <message>
         <location line="+29"/>
-        <location line="+154"/>
+        <location line="+155"/>
         <source>No devices</source>
         <translation>Sem dispositivos</translation>
     </message>
@@ -7792,7 +7830,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+104"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+105"/>
         <source>Update</source>
         <translation>Actualizar</translation>
     </message>
@@ -8346,7 +8384,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-3936"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-3970"/>
         <source>Exact Phrase</source>
         <translation>Frase Exacta</translation>
     </message>
@@ -9669,7 +9707,7 @@ Erros: %3</translation>
     <message>
         <location line="+8"/>
         <source>Folder already tagged with %1.</source>
-        <translation>Pasta já etiquetada com %1.</translation>
+        <translation>Pasta já marcada com %1.</translation>
     </message>
     <message>
         <source>Please enter a tag name.</source>

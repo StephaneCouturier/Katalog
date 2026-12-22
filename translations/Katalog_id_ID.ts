@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+163"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5018"/>
+        <location line="+5052"/>
         <source>Search</source>
         <translation>Cari</translation>
     </message>
     <message>
-        <location line="-5138"/>
+        <location line="-5172"/>
         <source>Stopped</source>
         <translation>Dihentikan</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3446"/>
+        <location line="+3480"/>
         <source>Evaluated</source>
         <translation>Dievaluasi</translation>
     </message>
     <message>
-        <location line="-3564"/>
+        <location line="-3598"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,8 +45,8 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2366"/>
-        <location line="+637"/>
+        <location line="+2368"/>
+        <location line="+669"/>
         <location line="+26"/>
         <location line="+20"/>
         <location line="+380"/>
@@ -67,20 +67,20 @@
         <translation>Sedang berlangsung</translation>
     </message>
     <message>
-        <location line="-5019"/>
-        <location line="+4106"/>
+        <location line="-5053"/>
+        <location line="+4140"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
         <location line="+47"/>
-        <location line="+757"/>
+        <location line="+759"/>
         <source>Completed</source>
         <translation>Selesai</translation>
     </message>
     <message>
-        <location line="-4644"/>
+        <location line="-4680"/>
         <source>Empty database path provided</source>
-        <translation>Jalur basis data kosong diberikan</translation>
+        <translation>Alur basis data kosong diberikan</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -110,7 +110,7 @@
     <message>
         <location line="+1"/>
         <source>Virtual device</source>
-        <translation>Perangkat virtual</translation>
+        <translation>Peranti virtual</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -120,7 +120,7 @@
     <message>
         <location line="+151"/>
         <source>No device selected</source>
-        <translation>Tidak ada perangkat dipilih</translation>
+        <translation>Tidak ada peranti dipilih</translation>
     </message>
     <message>
         <location line="+336"/>
@@ -133,12 +133,11 @@
         <translation>Hasil Pencarian</translation>
     </message>
     <message>
-        <location line="+61"/>
         <source>Results Copy</source>
-        <translation>Salinan Hasil</translation>
+        <translation type="vanished">Salinan Hasil</translation>
     </message>
     <message>
-        <location line="+289"/>
+        <location line="+352"/>
         <source>Case sensitive</source>
         <translation>Peka huruf besar/kecil</translation>
     </message>
@@ -174,12 +173,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+2955"/>
+        <location line="+2987"/>
         <source>Size</source>
         <translation>Ukuran</translation>
     </message>
     <message>
-        <location line="-2954"/>
+        <location line="-2986"/>
         <source>Date</source>
         <translation>Tanggal</translation>
     </message>
@@ -246,7 +245,7 @@
     <message>
         <location line="+2"/>
         <source>Provide a path for this new catalog.</source>
-        <translation>Berikan jalur untuk katalog baru ini.</translation>
+        <translation>Berikan alur untuk katalog baru ini.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -256,11 +255,21 @@
 (Panel pemilihan di kiri dan daftar dropdown)</translation>
     </message>
     <message>
+        <location line="+3072"/>
+        <source>Catalog Archive</source>
+        <translation>Arsip Katalog</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Catalog Backup</source>
+        <translation>Backup Katalog</translation>
+    </message>
+    <message>
         <source>The source directory does not exist.</source>
         <translation type="vanished">Direktori sumber tidak ada.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-3062"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -272,27 +281,27 @@ Pilih nama lain dan coba lagi.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1140"/>
+        <location line="+1172"/>
         <location line="+607"/>
         <source>A device operation is already running.</source>
-        <translation>Operasi perangkat sudah berjalan.</translation>
+        <translation>Operasi peranti sudah berjalan.</translation>
     </message>
     <message>
-        <location line="-1663"/>
-        <location line="+662"/>
+        <location line="-1695"/>
+        <location line="+694"/>
         <source>Create</source>
         <translation>Buat</translation>
     </message>
     <message>
-        <location line="-543"/>
+        <location line="-575"/>
         <source>Catalog creation was stopped.</source>
         <translation>Pembuatan katalog dihentikan.</translation>
     </message>
     <message>
         <location line="+34"/>
-        <location line="+19"/>
+        <location line="+42"/>
         <source>The selected device cannot be deleted as long as it has sub-devices.</source>
-        <translation>Perangkat yang dipilih tidak dapat dihapus selama masih memiliki subperangkat.</translation>
+        <translation>Peranti yang dipilih tidak dapat dihapus selama masih memiliki subperanti.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -300,12 +309,12 @@ Pilih nama lain dan coba lagi.</translation>
         <translation>Penghapusan dibatalkan.</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+24"/>
         <source>Deletion failed</source>
         <translation>Penghapusan gagal</translation>
     </message>
     <message>
-        <location line="+135"/>
+        <location line="+142"/>
         <source>Virtual</source>
         <translation>Virtual</translation>
     </message>
@@ -328,17 +337,17 @@ Pilih nama lain dan coba lagi.</translation>
     <message>
         <location line="+243"/>
         <source>The selected device is not a catalog.</source>
-        <translation>Perangkat yang dipilih bukan katalog.</translation>
+        <translation>Peranti yang dipilih bukan katalog.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>Katalog sudah ditetapkan ke perangkat Virtual ini.</translation>
+        <translation>Katalog sudah ditetapkan ke peranti Virtual ini.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Failed to assign catalog to device.</source>
-        <translation>Gagal menetapkan katalog ke perangkat.</translation>
+        <translation>Gagal menetapkan katalog ke peranti.</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -353,7 +362,7 @@ Pilih nama lain dan coba lagi.</translation>
     <message>
         <location line="+112"/>
         <source>Device has no catalog.</source>
-        <translation>Perangkat tidak memiliki katalog.</translation>
+        <translation>Peranti tidak memiliki katalog.</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -363,7 +372,7 @@ Pilih nama lain dan coba lagi.</translation>
     <message>
         <location line="+30"/>
         <source>Failed to unassign device.</source>
-        <translation>Gagal membatalkan penetapan perangkat.</translation>
+        <translation>Gagal membatalkan penetapan peranti.</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -395,7 +404,7 @@ Pilih nama lain.</translation>
     <message>
         <location line="+18"/>
         <source>A Catalog in the Physical group can only be set under a Storage device.</source>
-        <translation>Katalog dalam grup Fisik hanya dapat ditempatkan di bawah perangkat penyimpanan.</translation>
+        <translation>Katalog dalam grup Fisik hanya dapat ditempatkan di bawah peranti penyimpanan.</translation>
     </message>
     <message>
         <location line="+68"/>
@@ -436,7 +445,7 @@ Pilih nama lain.</translation>
     <message>
         <location line="+6"/>
         <source>Is full device: %1 → %2</source>
-        <translation>Perangkat penuh: %1 → %2</translation>
+        <translation>Peranti penuh: %1 → %2</translation>
     </message>
     <message>
         <location line="-21"/>
@@ -472,7 +481,7 @@ Pilih nama lain.</translation>
     <message>
         <location line="+199"/>
         <source>Selected device is not a catalog</source>
-        <translation>Perangkat yang dipilih bukan katalog</translation>
+        <translation>Peranti yang dipilih bukan katalog</translation>
     </message>
     <message>
         <location line="+333"/>
@@ -511,13 +520,13 @@ Pilih nama lain.</translation>
         <location line="+4"/>
         <location line="+30"/>
         <location line="+32"/>
-        <location line="+762"/>
+        <location line="+764"/>
         <location line="+8"/>
         <source>Error</source>
         <translation>Kesalahan</translation>
     </message>
     <message>
-        <location line="-935"/>
+        <location line="-937"/>
         <location line="+17"/>
         <location line="+29"/>
         <location line="+10"/>
@@ -533,18 +542,24 @@ Pilih nama lain.</translation>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+707"/>
+        <location line="+709"/>
         <location line="+103"/>
         <source>Cancelled</source>
         <translation>Dibatalkan</translation>
     </message>
     <message>
-        <location line="-3141"/>
+        <location line="-4044"/>
+        <location line="+3939"/>
+        <source>Results Backup</source>
+        <translation>Backup Hasil</translation>
+    </message>
+    <message>
+        <location line="-3070"/>
         <source>The source folder does not exist.</source>
         <translation>Folder sumber tidak ada.</translation>
     </message>
     <message>
-        <location line="+1528"/>
+        <location line="+1560"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Sertakan subfolder: %1 → %2</translation>
     </message>
@@ -581,7 +596,7 @@ Pilih nama lain.</translation>
     <message>
         <location line="+32"/>
         <source>Not a Storage device.</source>
-        <translation>Bukan perangkat penyimpanan.</translation>
+        <translation>Bukan peranti penyimpanan.</translation>
     </message>
     <message>
         <location line="+171"/>
@@ -605,7 +620,7 @@ Pilih nama lain.</translation>
         <location line="-49"/>
         <location line="+51"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
-        <translation>Pilih sumber atau target yang berbeda (perangkat tidak boleh dipetakan ke dirinya sendiri).</translation>
+        <translation>Pilih sumber atau target yang berbeda (peranti tidak boleh dipetakan ke dirinya sendiri).</translation>
     </message>
     <message>
         <location line="-47"/>
@@ -622,20 +637,20 @@ Pilih nama lain.</translation>
     <message>
         <location line="+109"/>
         <location line="+2"/>
-        <location line="+454"/>
+        <location line="+456"/>
         <source>Link not found.</source>
         <translation>Tautan tidak ditemukan.</translation>
     </message>
     <message>
-        <location line="-441"/>
+        <location line="-443"/>
         <location line="+2"/>
         <location line="+174"/>
-        <location line="+277"/>
+        <location line="+279"/>
         <source>Both source and target must be Catalog devices.</source>
-        <translation>Sumber dan target harus berupa perangkat katalog.</translation>
+        <translation>Sumber dan target harus berupa peranti katalog.</translation>
     </message>
     <message>
-        <location line="-409"/>
+        <location line="-411"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>Pindah</translation>
@@ -649,34 +664,32 @@ Pilih nama lain.</translation>
     <message>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+269"/>
+        <location line="+271"/>
         <source>Conflict</source>
         <translation>Konflik</translation>
     </message>
     <message>
-        <location line="-148"/>
-        <location line="+271"/>
+        <location line="-150"/>
+        <location line="+273"/>
         <source>Source not available: %1</source>
         <translation>Sumber tidak tersedia: %1</translation>
     </message>
     <message>
-        <location line="-266"/>
-        <location line="+270"/>
+        <location line="-268"/>
+        <location line="+272"/>
         <source>Target not available: %1</source>
         <translation>Target tidak tersedia: %1</translation>
     </message>
     <message>
-        <location line="-215"/>
         <source>Archive</source>
-        <translation>Arsip</translation>
+        <translation type="vanished">Arsip</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Backup</source>
-        <translation>Backup</translation>
+        <translation type="vanished">Backup</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="-211"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
         <translation>Ruang disk tidak mencukupi - Diperlukan: %1, Tersedia: %2, Kurang: %3</translation>
     </message>
@@ -814,7 +827,7 @@ Pilih nama lain.</translation>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2870"/>
+        <location filename="../core/collection.cpp" line="+2884"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation>Folder ini berisi file koleksi mode Memori, tetapi Anda saat ini dalam mode File.&lt;br/&gt;Beralih ke mode Memori atau pilih folder lain.</translation>
     </message>
@@ -844,7 +857,7 @@ Pilih nama lain.</translation>
     <message>
         <location line="+0"/>
         <source>Device ID</source>
-        <translation>ID Perangkat</translation>
+        <translation>ID Peranti</translation>
     </message>
 </context>
 <context>
@@ -945,7 +958,7 @@ Pilih nama lain.</translation>
         <location line="+35"/>
         <location line="+16"/>
         <source>Path</source>
-        <translation>Jalur</translation>
+        <translation>Alur</translation>
     </message>
     <message>
         <location line="-50"/>
@@ -1000,7 +1013,7 @@ Pilih nama lain.</translation>
     <message>
         <location line="+14"/>
         <source>Device Type</source>
-        <translation>Tipe Perangkat</translation>
+        <translation>Tipe Peranti</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1065,7 +1078,7 @@ Pilih nama lain.</translation>
     <message>
         <location line="+1"/>
         <source>File Path</source>
-        <translation>Jalur File</translation>
+        <translation>Alur File</translation>
     </message>
 </context>
 <context>
@@ -1101,7 +1114,7 @@ Pilih nama lain.</translation>
     <message>
         <location line="+0"/>
         <source>Full path</source>
-        <translation>Jalur lengkap</translation>
+        <translation>Alur lengkap</translation>
     </message>
 </context>
 <context>
@@ -1109,7 +1122,7 @@ Pilih nama lain.</translation>
     <message>
         <location filename="../qt_quick/Main.qml" line="+1472"/>
         <source>Do you want to &lt;b&gt;delete&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
-        <translation>Apakah Anda ingin &lt;b&gt;menghapus&lt;/b&gt; perangkat %1 ini?&lt;br/&gt;&lt;br/&gt;Nama: &lt;b&gt;%2&lt;/b&gt;</translation>
+        <translation>Apakah Anda ingin &lt;b&gt;menghapus&lt;/b&gt; peranti %1 ini?&lt;br/&gt;&lt;br/&gt;Nama: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -1195,7 +1208,7 @@ Pilih nama lain.</translation>
         <location line="-917"/>
         <location line="+1269"/>
         <source>Devices</source>
-        <translation>Perangkat</translation>
+        <translation>Peranti</translation>
     </message>
     <message>
         <location line="-1264"/>
@@ -1328,22 +1341,22 @@ Pilih nama lain.</translation>
     <message>
         <location line="-333"/>
         <source>The catalog source path changed.</source>
-        <translation>Jalur sumber katalog telah berubah.</translation>
+        <translation>Alur sumber katalog telah berubah.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The storage path changed.</source>
-        <translation>Jalur penyimpanan telah berubah.</translation>
+        <translation>Alur penyimpanan telah berubah.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Old path:</source>
-        <translation>Jalur lama:</translation>
+        <translation>Alur lama:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New path:</source>
-        <translation>Jalur baru:</translation>
+        <translation>Alur baru:</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1353,7 +1366,7 @@ Pilih nama lain.</translation>
     <message>
         <location line="+5"/>
         <source>Replace path root</source>
-        <translation>Ganti root jalur</translation>
+        <translation>Ganti root alur</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1444,7 +1457,7 @@ Pilih nama lain.</translation>
         <location line="+14"/>
         <location line="+14"/>
         <source>Path: </source>
-        <translation>Jalur: </translation>
+        <translation>Alur: </translation>
     </message>
     <message>
         <location line="-26"/>
@@ -1515,7 +1528,7 @@ Pilih nama lain.</translation>
     <message>
         <location line="-35"/>
         <source>Virtual device updated: </source>
-        <translation>Perangkat virtual diperbarui: </translation>
+        <translation>Peranti virtual diperbarui: </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -1540,7 +1553,7 @@ Pilih nama lain.</translation>
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Folder sumber tidak berisi berkas apa pun.
-Ini bisa berarti sumber kosong atau perangkat tidak terpasang ke folder ini.
+Ini bisa berarti sumber kosong atau peranti tidak terpasang ke folder ini.
 Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     </message>
     <message>
@@ -1636,7 +1649,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="+14"/>
         <source>Show device info</source>
-        <translation>Tampilkan info perangkat</translation>
+        <translation>Tampilkan info peranti</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -1706,7 +1719,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="+33"/>
         <source>Edit Device</source>
-        <translation>Edit perangkat</translation>
+        <translation>Edit peranti</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -1773,7 +1786,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location filename="../qt_quick/main.cpp" line="+172"/>
         <source>Catalog your devices to search, analyze, and backup your files.</source>
-        <translation>Katalogkan perangkat Anda untuk mencari, menganalisis, dan mem-backup berkas Anda.</translation>
+        <translation>Katalogkan peranti Anda untuk mencari, menganalisis, dan mem-backup berkas Anda.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -1784,7 +1797,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2346"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2347"/>
         <source>Include Checksum</source>
         <translation>Sertakan checksum</translation>
     </message>
@@ -2006,12 +2019,12 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
         <source>Within selected device</source>
-        <translation>Dalam perangkat yang dipilih</translation>
+        <translation>Dalam peranti yang dipilih</translation>
     </message>
     <message>
         <location line="+89"/>
         <source>Compare two devices</source>
-        <translation>Bandingkan dua perangkat</translation>
+        <translation>Bandingkan dua peranti</translation>
     </message>
     <message>
         <location line="+170"/>
@@ -2096,7 +2109,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location line="+287"/>
         <location line="+270"/>
         <source>No device or catalog configured</source>
-        <translation>Tidak ada perangkat atau katalog yang dikonfigurasi</translation>
+        <translation>Tidak ada peranti atau katalog yang dikonfigurasi</translation>
     </message>
     <message>
         <location line="-1144"/>
@@ -2482,7 +2495,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location filename="../core/device.cpp" line="+727"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
-        <translation>Apakah Anda ingin &lt;span style=&apos;color: red&apos;;&gt;menghapus&lt;/span&gt; perangkat %1 ini?</translation>
+        <translation>Apakah Anda ingin &lt;span style=&apos;color: red&apos;;&gt;menghapus&lt;/span&gt; peranti %1 ini?</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+789"/>
@@ -2493,7 +2506,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="-14"/>
         <source>Virtual device updated: </source>
-        <translation>Perangkat virtual diperbarui: </translation>
+        <translation>Peranti virtual diperbarui: </translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-1331"/>
@@ -2508,7 +2521,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
         <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
-        <translation>Folder sumber tidak mengandung file apapun.&lt;br/&gt;Ini bisa berarti sumber kosong atau perangkat tidak terpasang ke folder ini.&lt;br/&gt;Apakah Anda ingin menyimpannya tetap (katalog akan kosong)?</translation>
+        <translation>Folder sumber tidak mengandung file apapun.&lt;br/&gt;Ini bisa berarti sumber kosong atau peranti tidak terpasang ke folder ini.&lt;br/&gt;Apakah Anda ingin menyimpannya tetap (katalog akan kosong)?</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+81"/>
@@ -2521,7 +2534,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+246"/>
         <location line="+40"/>
         <source>A device operation is already running.</source>
-        <translation>Operasi perangkat sudah berjalan.</translation>
+        <translation>Operasi peranti sudah berjalan.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1796"/>
@@ -2532,17 +2545,17 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
         <source>Invalid storage device</source>
-        <translation>Perangkat penyimpanan tidak valid</translation>
+        <translation>Peranti penyimpanan tidak valid</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Paths Updated</source>
-        <translation>Jalur diperbarui</translation>
+        <translation>Alur diperbarui</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Invalid root device provided</source>
-        <translation>Perangkat root yang diberikan tidak valid</translation>
+        <translation>Peranti root yang diberikan tidak valid</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2649,7 +2662,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location line="+34"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>Nama file atau jalur folder</translation>
+        <translation>Nama file atau alur folder</translation>
     </message>
     <message>
         <location line="-5"/>
@@ -2663,7 +2676,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location line="+10"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>Hanya jalur folder</translation>
+        <translation>Hanya alur folder</translation>
     </message>
     <message>
         <location line="+3328"/>
@@ -2695,7 +2708,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="-583"/>
         <source>Database File Path</source>
-        <translation>Jalur File Database</translation>
+        <translation>Alur File Database</translation>
     </message>
     <message>
         <location line="+429"/>
@@ -2729,7 +2742,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location line="-3679"/>
         <location line="+5261"/>
         <source>Device tree</source>
-        <translation>Pohon perangkat</translation>
+        <translation>Pohon peranti</translation>
     </message>
     <message>
         <location line="-4923"/>
@@ -2797,7 +2810,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>Tautan backup &amp; arsip untuk perangkat</translation>
+        <translation>Tautan backup &amp; arsip untuk peranti</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -3023,7 +3036,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="+6"/>
         <source>Path</source>
-        <translation>Jalur</translation>
+        <translation>Alur</translation>
     </message>
     <message>
         <source>Directories</source>
@@ -3113,7 +3126,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="+2639"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>Jalur folder atau pola yang dikecualikan</translation>
+        <translation>Alur folder atau pola yang dikecualikan</translation>
     </message>
     <message>
         <location line="-2445"/>
@@ -3166,32 +3179,32 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="+79"/>
         <source>Display the *Physical Group* and its related Devices.</source>
-        <translation>Tampilkan *Grup Fisik* dan Perangkat terkaitnya.</translation>
+        <translation>Tampilkan *Grup Fisik* dan Peranti terkaitnya.</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Display the *Virtual Groups* and their related Devices.</source>
-        <translation>Tampilkan *Grup Virtual* dan Perangkat terkaitnya.</translation>
+        <translation>Tampilkan *Grup Virtual* dan Peranti terkaitnya.</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Display the *Storage* devices (if unticked, the Catalogs would be hidden too).</source>
-        <translation>Tampilkan perangkat *Penyimpanan* (jika tidak dicentang, Katalog juga akan disembunyikan).</translation>
+        <translation>Tampilkan peranti *Penyimpanan* (jika tidak dicentang, Katalog juga akan disembunyikan).</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Display the *Catalog* devices.</source>
-        <translation>Tampilkan perangkat *Katalog*.</translation>
+        <translation>Tampilkan peranti *Katalog*.</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>Create and insert a new Virtual Group device at the top of the hierarchy, and open the Edit panel.</source>
-        <translation>Buat dan masukkan perangkat Grup Virtual baru di atas hierarki, dan buka panel Edit.</translation>
+        <translation>Buat dan masukkan peranti Grup Virtual baru di atas hierarki, dan buka panel Edit.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Create and insert a new Virtual device under the selected device in the hierarchy, and open the Edit panel.</source>
-        <translation>Buat dan masukkan perangkat Virtual baru di bawah perangkat yang dipilih dalam hierarki, dan buka panel Edit.</translation>
+        <translation>Buat dan masukkan peranti Virtual baru di bawah peranti yang dipilih dalam hierarki, dan buka panel Edit.</translation>
     </message>
     <message>
         <location line="+120"/>
@@ -3294,7 +3307,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="+25"/>
         <source>Add a new storage device</source>
-        <translation>Tambah perangkat penyimpanan baru</translation>
+        <translation>Tambah peranti penyimpanan baru</translation>
     </message>
     <message>
         <location line="-2004"/>
@@ -3341,7 +3354,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="+16"/>
         <source>Select Source path</source>
-        <translation>Pilih jalur Sumber</translation>
+        <translation>Pilih alur Sumber</translation>
     </message>
     <message>
         <location line="-1328"/>
@@ -3387,12 +3400,12 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="-242"/>
         <source>Device Picture</source>
-        <translation>Gambar Perangkat</translation>
+        <translation>Gambar Peranti</translation>
     </message>
     <message>
         <location line="-694"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>Rekam nilai semua perangkat untuk statistik pada koleksi lengkap.</translation>
+        <translation>Rekam nilai semua peranti untuk statistik pada koleksi lengkap.</translation>
     </message>
     <message>
         <location line="+839"/>
@@ -3452,7 +3465,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location line="+134"/>
         <location line="+294"/>
         <source>Select the path</source>
-        <translation>Pilih jalur</translation>
+        <translation>Pilih alur</translation>
     </message>
     <message>
         <location line="-8248"/>
@@ -3490,7 +3503,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location line="-5119"/>
         <location line="+261"/>
         <source>Devices</source>
-        <translation>Perangkat</translation>
+        <translation>Peranti</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -3556,7 +3569,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location line="-4007"/>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
-        <translation>Nama Perangkat</translation>
+        <translation>Nama Peranti</translation>
     </message>
     <message>
         <location line="+73"/>
@@ -3568,7 +3581,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location line="+13"/>
         <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1"/>
         <source>Device ID</source>
-        <translation>ID Perangkat</translation>
+        <translation>ID Peranti</translation>
     </message>
     <message>
         <location line="+2877"/>
@@ -3652,7 +3665,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location line="-3461"/>
         <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>Jalur atau nama yang dikecualikan</translation>
+        <translation>Alur atau nama yang dikecualikan</translation>
     </message>
     <message>
         <location line="+1139"/>
@@ -3805,7 +3818,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="-3473"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>Terapkan opsi ke pohon perangkat Pilihan.</translation>
+        <translation>Terapkan opsi ke pohon peranti Pilihan.</translation>
     </message>
     <message>
         <location line="+1493"/>
@@ -3853,7 +3866,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="+811"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reload links and refresh statistics for the selected device.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Muat ulang tautan dan segarkan statistik untuk perangkat yang dipilih.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Muat ulang tautan dan segarkan statistik untuk peranti yang dipilih.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+265"/>
@@ -4019,13 +4032,13 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location line="+68"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+64"/>
         <source>Copy folder path</source>
-        <translation>Salin jalur folder</translation>
+        <translation>Salin alur folder</translation>
     </message>
     <message>
         <location line="-64"/>
         <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Salin jalur absolut file</translation>
+        <translation>Salin alur absolut file</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -4087,7 +4100,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <location line="+1610"/>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+742"/>
         <source>Source Path</source>
-        <translation>Jalur Sumber</translation>
+        <translation>Alur Sumber</translation>
     </message>
     <message>
         <location line="-1526"/>
@@ -4142,17 +4155,17 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Tanggal Pembuatan</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1315"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1316"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>Katalog sudah ditetapkan ke perangkat Virtual ini.</translation>
+        <translation>Katalog sudah ditetapkan ke peranti Virtual ini.</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Do you want to unassign this catalog from this virtual device?</source>
-        <translation>Apakah Anda ingin membatalkan penugasan katalog ini dari perangkat virtual ini?</translation>
+        <translation>Apakah Anda ingin membatalkan penugasan katalog ini dari peranti virtual ini?</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+40"/>
         <source>Deletion failed</source>
         <translation>Penghapusan gagal</translation>
     </message>
@@ -4184,7 +4197,7 @@ Operasi ini tidak dapat dibatalkan.</translation>
     <message>
         <location line="+1"/>
         <source>File types in the catalog may be based on file extensions only. Running a verification reads each file from disk and ensures the split uses accurate types. The device must be connected.</source>
-        <translation>Tipe file dalam katalog mungkin hanya didasarkan pada ekstensi file. Menjalankan verifikasi membaca setiap file dari disk dan memastikan pembagian menggunakan tipe yang akurat. Perangkat harus terhubung.</translation>
+        <translation>Tipe file dalam katalog mungkin hanya didasarkan pada ekstensi file. Menjalankan verifikasi membaca setiap file dari disk dan memastikan pembagian menggunakan tipe yang akurat. Peranti harus terhubung.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -4199,7 +4212,7 @@ Operasi ini tidak dapat dibatalkan.</translation>
     <message>
         <location line="+6"/>
         <source>The device must be connected to verify file types.</source>
-        <translation>Perangkat harus terhubung untuk memverifikasi tipe file.</translation>
+        <translation>Peranti harus terhubung untuk memverifikasi tipe file.</translation>
     </message>
     <message>
         <location line="+49"/>
@@ -4229,24 +4242,24 @@ Pembagian tidak dilakukan.</translation>
     <message>
         <location line="+31"/>
         <source>A Catalog in the Physical group can only be set under a Storage or this group. Select a Storage in this group.&lt;br/&gt;&lt;br/&gt;To use this catalog under a device in a virtual group, use the Assign command.&lt;b&gt;</source>
-        <translation>Katalog di grup Fisik hanya dapat diatur di bawah Penyimpanan atau grup ini. Pilih Penyimpanan di grup ini.&lt;br/&gt;&lt;br/&gt;Untuk menggunakan katalog ini di bawah perangkat di grup virtual, gunakan perintah Assign.&lt;b&gt;</translation>
+        <translation>Katalog di grup Fisik hanya dapat diatur di bawah Penyimpanan atau grup ini. Pilih Penyimpanan di grup ini.&lt;br/&gt;&lt;br/&gt;Untuk menggunakan katalog ini di bawah peranti di grup virtual, gunakan perintah Assign.&lt;b&gt;</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>Jalur penyimpanan telah berubah.</translation>
+        <translation>Alur penyimpanan telah berubah.</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+1658"/>
         <source>Old path:</source>
-        <translation>Jalur lama:</translation>
+        <translation>Alur lama:</translation>
     </message>
     <message>
         <location line="-1657"/>
         <location line="+1658"/>
         <source>New path:</source>
-        <translation>Jalur baru:</translation>
+        <translation>Alur baru:</translation>
     </message>
     <message>
         <location line="-1656"/>
@@ -4258,7 +4271,7 @@ Pembagian tidak dilakukan.</translation>
         <location line="-1656"/>
         <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>Ganti root jalur</translation>
+        <translation>Ganti root alur</translation>
     </message>
     <message>
         <source>Full re-scan</source>
@@ -4332,7 +4345,7 @@ Pembagian tidak dilakukan.</translation>
     <message>
         <location line="+1"/>
         <source>Fulldevice</source>
-        <translation>Perangkat penuh</translation>
+        <translation>Peranti penuh</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4347,7 +4360,7 @@ Pembagian tidak dilakukan.</translation>
     <message>
         <location line="+1"/>
         <source>File Path</source>
-        <translation>Jalur File</translation>
+        <translation>Alur File</translation>
     </message>
     <message>
         <location line="+275"/>
@@ -4382,7 +4395,7 @@ Pembagian tidak dilakukan.</translation>
     <message>
         <location line="+19"/>
         <source>Is Full Device</source>
-        <translation>Adalah Perangkat Penuh</translation>
+        <translation>Adalah Peranti Penuh</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -4392,7 +4405,7 @@ Pembagian tidak dilakukan.</translation>
     <message>
         <location line="+34"/>
         <source>The catalog source path changed.</source>
-        <translation>Jalur sumber katalog telah berubah.</translation>
+        <translation>Alur sumber katalog telah berubah.</translation>
     </message>
     <message>
         <location line="-1650"/>
@@ -4452,7 +4465,7 @@ Operasi ini tidak dapat dibatalkan.</translation>
         <location line="+24"/>
         <location line="+23"/>
         <source>Path: </source>
-        <translation>Jalur: </translation>
+        <translation>Alur: </translation>
     </message>
     <message>
         <location line="-100"/>
@@ -4555,7 +4568,7 @@ Operasi ini tidak dapat dibatalkan.</translation>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-199"/>
         <source>All device records</source>
-        <translation>Semua rekaman perangkat</translation>
+        <translation>Semua rekaman peranti</translation>
     </message>
     <message>
         <location line="+187"/>
@@ -4569,7 +4582,7 @@ Operasi ini tidak dapat dibatalkan.</translation>
         <location line="+434"/>
         <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>Tentukan apakah teks pencarian harus digunakan untuk mencari hanya dalam nama file, atau jalur folder, atau keduanya.</translation>
+        <translation>Tentukan apakah teks pencarian harus digunakan untuk mencari hanya dalam nama file, atau alur folder, atau keduanya.</translation>
     </message>
     <message>
         <location line="-2283"/>
@@ -4591,7 +4604,7 @@ Operasi ini tidak dapat dibatalkan.</translation>
     <message>
         <location line="-331"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>Hasilkan nama katalog berdasarkan jalur.</translation>
+        <translation>Hasilkan nama katalog berdasarkan alur.</translation>
     </message>
     <message>
         <location line="-7348"/>
@@ -4966,12 +4979,12 @@ Operasi ini tidak dapat dibatalkan.</translation>
     <message>
         <location line="+1"/>
         <source>Selected Device ID List</source>
-        <translation>Daftar ID Perangkat Terpilih</translation>
+        <translation>Daftar ID Peranti Terpilih</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow.ui" line="-665"/>
         <source>Always keep one back of each catalog</source>
-        <translation>Selalu simpan satu cadangan setiap katalog</translation>
+        <translation>Selalu simpan satu backup setiap katalog</translation>
     </message>
     <message>
         <location line="-5024"/>
@@ -5016,7 +5029,7 @@ Operasi ini tidak dapat dibatalkan.</translation>
     <message>
         <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>Berikan jalur untuk katalog baru ini.&lt;br/&gt;</translation>
+        <translation>Berikan alur untuk katalog baru ini.&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -5074,7 +5087,7 @@ Operasi ini tidak dapat dibatalkan.</translation>
     <message>
         <location line="-3246"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update all the catalogs that are active, if the device is available.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Perbarui semua katalog yang aktif, jika perangkat tersedia.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Perbarui semua katalog yang aktif, jika peranti tersedia.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+1289"/>
@@ -5112,7 +5125,7 @@ Operasi ini tidak dapat dibatalkan.</translation>
         <location line="-895"/>
         <location line="+991"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update the selected catalog&apos;s files, if the device is available&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Perbarui file katalog yang dipilih, jika perangkat tersedia&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Perbarui file katalog yang dipilih, jika peranti tersedia&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Directory</source>
@@ -5243,12 +5256,12 @@ Operasi ini tidak dapat dibatalkan.</translation>
     <message>
         <location line="+4590"/>
         <source>is full device</source>
-        <translation>adalah perangkat penuh</translation>
+        <translation>adalah peranti penuh</translation>
     </message>
     <message>
         <location line="+1695"/>
         <source>catalog is for the full device</source>
-        <translation>katalog adalah untuk perangkat penuh</translation>
+        <translation>katalog adalah untuk peranti penuh</translation>
     </message>
     <message>
         <location line="-5438"/>
@@ -5389,7 +5402,7 @@ ke sampah?</translation>
         <location line="+87"/>
         <location line="+5743"/>
         <source>Device</source>
-        <translation>Perangkat</translation>
+        <translation>Peranti</translation>
     </message>
     <message>
         <source>Delete selected</source>
@@ -5479,7 +5492,7 @@ ke sampah?</translation>
         <location line="+255"/>
         <location line="+1746"/>
         <source>Device Type</source>
-        <translation>Tipe Perangkat</translation>
+        <translation>Tipe Peranti</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-356"/>
@@ -5629,7 +5642,7 @@ ke sampah?</translation>
     <message>
         <location line="+71"/>
         <source>Some changes in the Storage device list have not been saved.&lt;br/&gt;Save and exit, discard and exit, or cancel exit?</source>
-        <translation>Beberapa perubahan dalam daftar perangkat Penyimpanan belum disimpan.&lt;br/&gt;Simpan dan keluar, buang dan keluar, atau batal keluar?</translation>
+        <translation>Beberapa perubahan dalam daftar peranti Penyimpanan belum disimpan.&lt;br/&gt;Simpan dan keluar, buang dan keluar, atau batal keluar?</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+276"/>
@@ -5639,7 +5652,7 @@ ke sampah?</translation>
     <message>
         <location line="+7"/>
         <source>Virtual device</source>
-        <translation>Perangkat virtual</translation>
+        <translation>Peranti virtual</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
@@ -5735,7 +5748,7 @@ ke sampah?</translation>
         <location line="+111"/>
         <location line="+236"/>
         <source>Both source and target must be Catalog devices.</source>
-        <translation>Sumber dan target harus berupa perangkat katalog.</translation>
+        <translation>Sumber dan target harus berupa peranti katalog.</translation>
     </message>
     <message>
         <location line="-335"/>
@@ -5949,7 +5962,7 @@ ke sampah?</translation>
     <message>
         <location line="+70"/>
         <source>Parent Device</source>
-        <translation>Perangkat Induk</translation>
+        <translation>Peranti Induk</translation>
     </message>
     <message>
         <location line="+168"/>
@@ -5989,7 +6002,7 @@ ke sampah?</translation>
     <message>
         <location line="+5"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
-        <translation>Pilih sumber atau target yang berbeda (perangkat tidak boleh dipetakan ke dirinya sendiri).</translation>
+        <translation>Pilih sumber atau target yang berbeda (peranti tidak boleh dipetakan ke dirinya sendiri).</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-100"/>
@@ -5999,7 +6012,7 @@ ke sampah?</translation>
     <message>
         <location line="+22"/>
         <source>A Virtual device can only be added to another virtual device.&lt;br/&gt;</source>
-        <translation>Perangkat Virtual hanya dapat ditambahkan ke perangkat virtual lain.&lt;br/&gt;</translation>
+        <translation>Peranti Virtual hanya dapat ditambahkan ke peranti virtual lain.&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+271"/>
@@ -6044,12 +6057,12 @@ ke sampah?</translation>
     <message>
         <location line="+55"/>
         <source>Add Virtual device</source>
-        <translation>Tambah perangkat Virtual</translation>
+        <translation>Tambah peranti Virtual</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add Storage device</source>
-        <translation>Tambah perangkat Penyimpanan</translation>
+        <translation>Tambah peranti Penyimpanan</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -6255,7 +6268,7 @@ ke sampah?</translation>
     <message>
         <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>Katalog &lt;b&gt;%1&lt;/b&gt; tidak dapat diperbarui.&lt;br/&gt;&lt;br/&gt; Folder sumber tidak ditemukan.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Kemungkinan alasan:&lt;br/&gt;    - perangkat tidak terhubung dan terpasang,&lt;br/&gt;    - folder sumber dipindah atau diubah nama.,&lt;br/&gt;    - folder sumber yang dimasukkan salah.</translation>
+        <translation>Katalog &lt;b&gt;%1&lt;/b&gt; tidak dapat diperbarui.&lt;br/&gt;&lt;br/&gt; Folder sumber tidak ditemukan.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Kemungkinan alasan:&lt;br/&gt;    - peranti tidak terhubung dan terpasang,&lt;br/&gt;    - folder sumber dipindah atau diubah nama.,&lt;br/&gt;    - folder sumber yang dimasukkan salah.</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6271,12 +6284,12 @@ ke sampah?</translation>
     <message>
         <location line="+35"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>Pilih katalog dengan jalur yang valid.</translation>
+        <translation>Pilih katalog dengan alur yang valid.</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>Penyimpanan: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Folder sumber tidak berisi file apa pun:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ini bisa berarti bahwa perangkat tidak terpasang ke folder ini,&lt;br/&gt;atau folder memang kosong.&lt;br/&gt;&lt;br/&gt;Paksa mencoba mendapatkan nilai tetap?</translation>
+        <translation>Penyimpanan: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Folder sumber tidak berisi file apa pun:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ini bisa berarti bahwa peranti tidak terpasang ke folder ini,&lt;br/&gt;atau folder memang kosong.&lt;br/&gt;&lt;br/&gt;Paksa mencoba mendapatkan nilai tetap?</translation>
     </message>
     <message>
         <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>
@@ -6339,7 +6352,7 @@ ke sampah?</translation>
     <message>
         <location filename="../core/storage.cpp" line="+255"/>
         <source>No Path was provided for the Storage: %1. Edit the device to provide one and try again.</source>
-        <translation>Tidak ada jalur yang diberikan untuk Penyimpanan: %1. Edit perangkat untuk memberikan jalur, lalu coba lagi.</translation>
+        <translation>Tidak ada alur yang diberikan untuk Penyimpanan: %1. Edit peranti untuk memberikan alur, lalu coba lagi.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -6352,7 +6365,7 @@ This could mean that the device is not mounted to this folder, or the folder is 
 
 Folder sumber tidak berisi file apa pun: &apos;%2&apos;
 
-Ini bisa berarti perangkat tidak dipasang ke folder ini, atau folder tersebut memang kosong.</translation>
+Ini bisa berarti peranti tidak dipasang ke folder ini, atau folder tersebut memang kosong.</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6361,7 +6374,7 @@ Ini bisa berarti perangkat tidak dipasang ke folder ini, atau folder tersebut me
 Check that the source folder (%1) is correct, or that the device is mounted to the source folder.</source>
         <translation>Katalog tidak dapat memperoleh nilai.
 
-Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke folder sumber.</translation>
+Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke folder sumber.</translation>
     </message>
     <message>
         <location filename="../core/catalogmanager.cpp" line="-219"/>
@@ -6377,7 +6390,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location filename="../core/collectionimporter.cpp" line="-817"/>
         <source>Path does not exist: %1</source>
-        <translation>Jalur tidak ada: %1</translation>
+        <translation>Alur tidak ada: %1</translation>
     </message>
     <message>
         <location line="+257"/>
@@ -6387,7 +6400,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+64"/>
         <source>Source device id %1 not found</source>
-        <translation>ID perangkat sumber %1 tidak ditemukan</translation>
+        <translation>ID peranti sumber %1 tidak ditemukan</translation>
     </message>
     <message>
         <location line="+457"/>
@@ -6402,7 +6415,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+110"/>
         <source>No CollectionImport link found for target device</source>
-        <translation>Tautan CollectionImport untuk perangkat target tidak ditemukan</translation>
+        <translation>Tautan CollectionImport untuk peranti target tidak ditemukan</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -6417,7 +6430,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+456"/>
         <source>No previously imported devices found from this source</source>
-        <translation>Tidak ditemukan perangkat yang sebelumnya diimpor dari sumber ini</translation>
+        <translation>Tidak ditemukan peranti yang sebelumnya diimpor dari sumber ini</translation>
     </message>
 </context>
 <context>
@@ -6550,25 +6563,19 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Semua</translation>
     </message>
     <message>
-        <location line="-19"/>
-        <location line="+264"/>
         <source>Backup</source>
-        <translation>Backup</translation>
+        <translation type="vanished">Backup</translation>
     </message>
     <message>
-        <location line="-263"/>
-        <location line="+262"/>
         <source>Archive</source>
-        <translation>Arsip</translation>
+        <translation type="vanished">Arsip</translation>
     </message>
     <message>
-        <location line="-261"/>
-        <location line="+262"/>
         <source>Results Copy</source>
-        <translation>Salinan Hasil</translation>
+        <translation type="vanished">Salinan Hasil</translation>
     </message>
     <message>
-        <location line="-250"/>
+        <location line="-5"/>
         <source>Filter</source>
         <translation>Filter</translation>
     </message>
@@ -6730,7 +6737,25 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Batal</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="-513"/>
+        <location line="+264"/>
+        <source>Catalog Backup</source>
+        <translation>Backup Katalog</translation>
+    </message>
+    <message>
+        <location line="-263"/>
+        <location line="+262"/>
+        <source>Catalog Archive</source>
+        <translation>Arsip Katalog</translation>
+    </message>
+    <message>
+        <location line="-261"/>
+        <location line="+262"/>
+        <source>Results Backup</source>
+        <translation>Backup Hasil</translation>
+    </message>
+    <message>
+        <location line="+255"/>
         <source>Preview Archive</source>
         <translation>Pratinjau arsip</translation>
     </message>
@@ -6841,17 +6866,15 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Tipe</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Backup</source>
-        <translation>Backup</translation>
+        <translation type="vanished">Backup</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Archive</source>
-        <translation>Arsip</translation>
+        <translation type="vanished">Arsip</translation>
     </message>
     <message>
-        <location line="-95"/>
+        <location line="-88"/>
         <source>Source</source>
         <translation>Sumber</translation>
     </message>
@@ -6881,7 +6904,17 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>mis. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+18"/>
+        <source>Catalog Backup</source>
+        <translation>Backup Katalog</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Catalog Archive</source>
+        <translation>Arsip Katalog</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Folders</source>
         <translation>Folder</translation>
     </message>
@@ -7021,7 +7054,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+0"/>
         <source>Path</source>
-        <translation>Jalur</translation>
+        <translation>Alur</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -7089,7 +7122,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+4"/>
         <source>Provide a path for this new catalog.</source>
-        <translation>Berikan jalur untuk katalog baru ini.</translation>
+        <translation>Berikan alur untuk katalog baru ini.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7106,19 +7139,19 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+4"/>
         <source>Source path</source>
-        <translation>Jalur sumber</translation>
+        <translation>Alur sumber</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Path to index</source>
-        <translation>Jalur untuk diindeks</translation>
+        <translation>Alur untuk diindeks</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+156"/>
         <location line="+81"/>
         <source>Select the path</source>
-        <translation>Pilih jalur</translation>
+        <translation>Pilih alur</translation>
     </message>
     <message>
         <location line="-229"/>
@@ -7138,7 +7171,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+5"/>
         <source>Generate name from path</source>
-        <translation>Hasilkan nama dari jalur</translation>
+        <translation>Hasilkan nama dari alur</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -7221,7 +7254,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <location line="+4"/>
         <location line="+6"/>
         <source>Path or name to exclude</source>
-        <translation>Jalur atau nama yang dikecualikan</translation>
+        <translation>Alur atau nama yang dikecualikan</translation>
     </message>
     <message>
         <location line="+71"/>
@@ -7274,7 +7307,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+18"/>
         <source>Path to exclude globally</source>
-        <translation>Jalur yang dikecualikan secara global</translation>
+        <translation>Alur yang dikecualikan secara global</translation>
     </message>
 </context>
 <context>
@@ -7282,12 +7315,12 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location filename="../qt_quick/PageDeviceEditForm.qml" line="+117"/>
         <source>Provide a name for this device.</source>
-        <translation>Berikan nama untuk perangkat ini.</translation>
+        <translation>Berikan nama untuk peranti ini.</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Source path: %1 → %2</source>
-        <translation>Jalur sumber: %1 → %2</translation>
+        <translation>Alur sumber: %1 → %2</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7302,7 +7335,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+22"/>
         <source>Device</source>
-        <translation>Perangkat</translation>
+        <translation>Peranti</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7318,7 +7351,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+7"/>
         <source>Parent device</source>
-        <translation>Perangkat induk</translation>
+        <translation>Peranti induk</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -7332,18 +7365,18 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+13"/>
         <source>Path</source>
-        <translation>Jalur</translation>
+        <translation>Alur</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Source path</source>
-        <translation>Jalur sumber</translation>
+        <translation>Alur sumber</translation>
     </message>
     <message>
         <location line="+12"/>
         <location line="+135"/>
         <source>Select the path</source>
-        <translation>Pilih jalur</translation>
+        <translation>Pilih alur</translation>
     </message>
     <message>
         <location line="-120"/>
@@ -7437,7 +7470,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <location line="+6"/>
         <location line="+7"/>
         <source>Path or name to exclude</source>
-        <translation>Jalur atau nama yang dikecualikan</translation>
+        <translation>Alur atau nama yang dikecualikan</translation>
     </message>
     <message>
         <source>Path or text to exclude</source>
@@ -7573,12 +7606,12 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <location line="+62"/>
         <location line="+28"/>
         <location line="+68"/>
-        <location line="+39"/>
+        <location line="+47"/>
         <source>Cancel</source>
         <translation>Batal</translation>
     </message>
     <message>
-        <location line="-168"/>
+        <location line="-176"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by file type:</source>
         <translation>Pisah &lt;b&gt;%1&lt;/b&gt; menjadi subkatalog berdasarkan jenis berkas:</translation>
     </message>
@@ -7639,20 +7672,20 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     </message>
     <message>
         <location line="+13"/>
-        <location line="+110"/>
+        <location line="+118"/>
         <location line="+22"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location line="-121"/>
+        <location line="-129"/>
         <source>Unassign Device</source>
-        <translation>Batalkan penetapan perangkat</translation>
+        <translation>Batalkan penetapan peranti</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Unassign &lt;b&gt;%1&lt;/b&gt; from its parent device?</source>
-        <translation>Batalkan penetapan &lt;b&gt;%1&lt;/b&gt; dari perangkat induknya?</translation>
+        <translation>Batalkan penetapan &lt;b&gt;%1&lt;/b&gt; dari peranti induknya?</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7660,17 +7693,22 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Batalkan penetapan</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Delete Device</source>
-        <translation>Hapus perangkat</translation>
+        <translation>Hapus peranti</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Do you want to &lt;b&gt;delete&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
-        <translation>Apakah Anda ingin &lt;b&gt;menghapus&lt;/b&gt; perangkat %1 ini?&lt;br/&gt;&lt;br/&gt;Nama: &lt;b&gt;%2&lt;/b&gt;</translation>
+        <translation>Apakah Anda ingin &lt;b&gt;menghapus&lt;/b&gt; peranti %1 ini?&lt;br/&gt;&lt;br/&gt;Nama: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+9"/>
+        <source>%1 Backup link(s) using this device will also be deleted.</source>
+        <translation>%1 tautan Backup yang menggunakan peranti ini juga akan dihapus.</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Yes</source>
         <translation>Ya</translation>
     </message>
@@ -7713,7 +7751,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Katalog</translation>
     </message>
     <message>
-        <location line="-486"/>
+        <location line="-494"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>Verifikasi MIME gagal:&lt;br/&gt;%1</translation>
     </message>
@@ -7733,7 +7771,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <translation>Pisah &lt;b&gt;%1&lt;/b&gt; menjadi subkatalog berdasarkan subfolder?&lt;br/&gt;&lt;br/&gt;Ini akan membuat satu subkatalog per subfolder langsung dan menghapus katalog asli. Operasi ini tidak dapat dibatalkan.</translation>
     </message>
     <message>
-        <location line="+227"/>
+        <location line="+235"/>
         <source>MIME Verification Complete</source>
         <translation>Verifikasi MIME selesai</translation>
     </message>
@@ -7745,7 +7783,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+79"/>
         <source>All devices</source>
-        <translation>Semua perangkat</translation>
+        <translation>Semua peranti</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -7765,7 +7803,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+8"/>
         <source>Devices</source>
-        <translation>Perangkat</translation>
+        <translation>Peranti</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7784,15 +7822,15 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     </message>
     <message>
         <location line="+29"/>
-        <location line="+154"/>
+        <location line="+155"/>
         <source>No devices</source>
-        <translation>Tidak ada perangkat</translation>
+        <translation>Tidak ada peranti</translation>
     </message>
 </context>
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+104"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+105"/>
         <source>Update</source>
         <translation>Perbarui</translation>
     </message>
@@ -7844,12 +7882,12 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+9"/>
         <source>Add Virtual device</source>
-        <translation>Tambah perangkat Virtual</translation>
+        <translation>Tambah peranti Virtual</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Add Storage device</source>
-        <translation>Tambah perangkat Penyimpanan</translation>
+        <translation>Tambah peranti Penyimpanan</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7923,7 +7961,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <location filename="../qt_quick/PageExploreFiles.qml" line="+93"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
-        <translation>Perangkat tidak aktif. Perangkat mungkin terputus, atau jalurnya mungkin telah berubah.</translation>
+        <translation>Peranti tidak aktif. Peranti mungkin terputus, atau alurnya mungkin telah berubah.</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -7978,7 +8016,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+54"/>
         <source>Copy folder path</source>
-        <translation>Salin jalur folder</translation>
+        <translation>Salin alur folder</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -8022,7 +8060,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+22"/>
         <source>Copy file absolute path</source>
-        <translation>Salin jalur absolut file</translation>
+        <translation>Salin alur absolut file</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -8304,12 +8342,12 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+14"/>
         <source>Path to connected drive or folder</source>
-        <translation>Jalur ke drive atau folder terhubung</translation>
+        <translation>Alur ke drive atau folder terhubung</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Select the path</source>
-        <translation>Pilih jalur</translation>
+        <translation>Pilih alur</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -8346,7 +8384,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-3936"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-3970"/>
         <source>Exact Phrase</source>
         <translation>Frasa Tepat</translation>
     </message>
@@ -8379,13 +8417,13 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="+1"/>
         <source>File names or Folder paths</source>
-        <translation>Nama file atau jalur folder</translation>
+        <translation>Nama file atau alur folder</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../qt_quick/appmanager.cpp" line="+1"/>
         <source>Folder path only</source>
-        <translation>Hanya jalur folder</translation>
+        <translation>Hanya alur folder</translation>
     </message>
     <message>
         <location line="-13"/>
@@ -8536,22 +8574,22 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+9"/>
         <source>Within selected device</source>
-        <translation>Dalam perangkat yang dipilih</translation>
+        <translation>Dalam peranti yang dipilih</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Compare two devices</source>
-        <translation>Bandingkan dua perangkat</translation>
+        <translation>Bandingkan dua peranti</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Device 1</source>
-        <translation>Perangkat 1</translation>
+        <translation>Peranti 1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Device 2</source>
-        <translation>Perangkat 2</translation>
+        <translation>Peranti 2</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -8661,7 +8699,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
         <location line="-1079"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
-        <translation>Perangkat tidak aktif. Perangkat mungkin terputus, atau jalurnya mungkin telah berubah.</translation>
+        <translation>Peranti tidak aktif. Peranti mungkin terputus, atau alurnya mungkin telah berubah.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -8737,22 +8775,22 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah perangkat dipasang ke
     <message>
         <location line="+34"/>
         <source>Copy folder path</source>
-        <translation>Salin jalur folder</translation>
+        <translation>Salin alur folder</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Folder path copied to clipboard</source>
-        <translation>Jalur folder disalin ke papan klip</translation>
+        <translation>Alur folder disalin ke papan klip</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Salin jalur absolut file</translation>
+        <translation>Salin alur absolut file</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Full path copied to clipboard</source>
-        <translation>Jalur lengkap disalin ke papan klip</translation>
+        <translation>Alur lengkap disalin ke papan klip</translation>
     </message>
     <message>
         <location line="-22"/>
@@ -9201,7 +9239,7 @@ Kesalahan: %3</translation>
     <message>
         <location line="+0"/>
         <source>Path</source>
-        <translation>Jalur</translation>
+        <translation>Alur</translation>
     </message>
     <message>
         <location line="-526"/>
@@ -9210,17 +9248,17 @@ Kesalahan: %3</translation>
         <location line="+0"/>
         <location line="+541"/>
         <source>Device</source>
-        <translation>Perangkat</translation>
+        <translation>Peranti</translation>
     </message>
     <message>
         <location line="-569"/>
         <source>Storage devices linked to a missing storage</source>
-        <translation>Perangkat penyimpanan yang tertaut ke penyimpanan yang hilang</translation>
+        <translation>Peranti penyimpanan yang tertaut ke penyimpanan yang hilang</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Storage not linked to any device</source>
-        <translation>Penyimpanan yang tidak tertaut ke perangkat mana pun</translation>
+        <translation>Penyimpanan yang tidak tertaut ke peranti mana pun</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -9230,17 +9268,17 @@ Kesalahan: %3</translation>
     <message>
         <location line="+1"/>
         <source>Catalog devices linked to a missing catalog</source>
-        <translation>Perangkat katalog yang tertaut ke katalog yang hilang</translation>
+        <translation>Peranti katalog yang tertaut ke katalog yang hilang</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Catalogs not linked to any device</source>
-        <translation>Katalog yang tidak tertaut ke perangkat mana pun</translation>
+        <translation>Katalog yang tidak tertaut ke peranti mana pun</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Devices with a missing parent device</source>
-        <translation>Perangkat dengan perangkat induk yang hilang</translation>
+        <translation>Peranti dengan peranti induk yang hilang</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -9405,7 +9443,7 @@ Kesalahan: %3</translation>
     <message>
         <location line="+6"/>
         <source>Refresh device status when returning to the application</source>
-        <translation>Segarkan status perangkat saat kembali ke aplikasi</translation>
+        <translation>Segarkan status peranti saat kembali ke aplikasi</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -9528,7 +9566,7 @@ Kesalahan: %3</translation>
     <message>
         <location line="-169"/>
         <source>Device</source>
-        <translation>Perangkat</translation>
+        <translation>Peranti</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -9638,7 +9676,7 @@ Kesalahan: %3</translation>
     <message>
         <location line="-86"/>
         <source>Folder path</source>
-        <translation>Jalur folder</translation>
+        <translation>Alur folder</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -9716,7 +9754,7 @@ Kesalahan: %3</translation>
     <message>
         <location line="+0"/>
         <source>Device ID</source>
-        <translation>ID Perangkat</translation>
+        <translation>ID Peranti</translation>
     </message>
     <message>
         <location line="+1"/>

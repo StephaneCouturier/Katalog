@@ -408,6 +408,7 @@ Item {
         id: deleteConfirmDialog
         property int    deviceId:   0
         property string deviceType: ""
+        property int    linkCount:  0   // links deleted with the device (BKP-F44)
         title: qsTr("Delete Device")
         modal: true
         anchors.centerIn: parent
@@ -419,6 +420,13 @@ Item {
                       .arg(deleteConfirmDialog.deviceType)
                       .arg(root.operationDeviceName)
                 textFormat: Text.RichText
+                wrapMode: Text.WordWrap
+            }
+            Controls.Label {
+                Layout.fillWidth: true
+                visible: deleteConfirmDialog.linkCount > 0
+                text: qsTr("%1 Backup link(s) using this device will also be deleted.")
+                      .arg(deleteConfirmDialog.linkCount)
                 wrapMode: Text.WordWrap
             }
         }
@@ -797,6 +805,7 @@ Item {
                     root.operationDeviceName = name
                     deleteConfirmDialog.deviceId   = id
                     deleteConfirmDialog.deviceType = type
+                    deleteConfirmDialog.linkCount  = appManager1.countBackupLinksForDevice(id)
                     deleteConfirmDialog.open()
                 }
 
@@ -1185,6 +1194,7 @@ Item {
             root.operationDeviceName = name
             deleteConfirmDialog.deviceId   = id
             deleteConfirmDialog.deviceType = type
+            deleteConfirmDialog.linkCount  = appManager1.countBackupLinksForDevice(id)
             deleteConfirmDialog.open()
         }
         onAddVirtualChildRequested: (parentId) => root.createChildAndEdit(parentId, "Virtual")

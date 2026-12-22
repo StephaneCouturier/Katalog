@@ -205,8 +205,8 @@ ScrollablePageFitted {
                 textRole:  "text"
                 valueRole: "value"
                 model: [
-                    { value: "Backup",  text: qsTr("Backup")  },
-                    { value: "Archive", text: qsTr("Archive") }
+                    { value: "Backup",  text: qsTr("Catalog Backup")  },   // BKP-F45
+                    { value: "Archive", text: qsTr("Catalog Archive") }
                 ]
                 onCurrentValueChanged: {
                     // Archive mode disables strict copy

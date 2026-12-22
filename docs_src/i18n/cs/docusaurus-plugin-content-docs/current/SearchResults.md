@@ -116,8 +116,8 @@ Seznam vedle *Exportovat* volí akci a tlačítko vedle něj (*Spusťte proces u
 
 Po výběru složky Katalog:
 * uloží výsledky jako katalog, stejně jako *Exportovat do katalogu*,
-* vytvoří katalog zvolené složky s názvem *Results_copy_* a datem a časem, pod virtuálním zařízením *Kopie výsledků*,
-* vytvoří mezi nimi odkaz *Kopie výsledků*, otevře stránku [Záloha](BackUp#results-copy) a spustí kopírování.
+* vytvoří katalog zvolené složky s názvem *Results_backup_* a datem a časem, pod virtuálním zařízením *Záloha výsledků*,
+* vytvoří mezi nimi odkaz *Záloha výsledků*, otevře stránku [Záloha](BackUp#results-copy) a spustí kopírování.
 
 Každý soubor se zkopíruje s **celou cestou své složky**, takže soubory se stejným názvem se nikdy nepřepíší: `/media/USB/Fotky/2024/a.jpg` zkopírovaný do `/media/Kopie` bude `/media/Kopie/media/USB/Fotky/2024/a.jpg`; ve Windows bude `C:/Users/ja/a.jpg` zkopírovaný do `D:/Kopie` uložen jako `D:/Kopie/C/Users/ja/a.jpg`.
 

@@ -214,11 +214,10 @@ void Collection::saveImageFolderPath()
         saveParameterTableToFile();
 }
 //----------------------------------------------------------------------
-int Collection::getOrCreateHolderDevice(const QString &parameterName, const QString &displayName)
+int Collection::getHolderDeviceId(const QString &parameterName, bool *remembered) const
 {
     QSqlDatabase db = QSqlDatabase::database(m_connectionName);
 
-    // 1. The remembered device, whatever its current name
     QSqlQuery paramQuery(db);
     paramQuery.prepare(QLatin1String(R"(
         SELECT parameter_value1
@@ -227,17 +226,32 @@ int Collection::getOrCreateHolderDevice(const QString &parameterName, const QStr
         AND parameter_name = :name
     )"));
     paramQuery.bindValue(":name", parameterName);
-    const bool remembered = paramQuery.exec() && paramQuery.next();
-    if (remembered) {
-        const int rememberedId = paramQuery.value(0).toInt();
-        if (rememberedId > 0) {
-            QSqlQuery existsQuery(db);
-            existsQuery.prepare(QLatin1String("SELECT COUNT(*) FROM device WHERE device_id = :id"));
-            existsQuery.bindValue(":id", rememberedId);
-            if (existsQuery.exec() && existsQuery.next() && existsQuery.value(0).toInt() > 0)
-                return rememberedId;
-        }
-    }
+    const bool found = paramQuery.exec() && paramQuery.next();
+    if (remembered)
+        *remembered = found;
+    if (!found)
+        return 0;
+
+    const int rememberedId = paramQuery.value(0).toInt();
+    if (rememberedId <= 0)
+        return 0;
+    QSqlQuery existsQuery(db);
+    existsQuery.prepare(QLatin1String("SELECT COUNT(*) FROM device WHERE device_id = :id"));
+    existsQuery.bindValue(":id", rememberedId);
+    if (existsQuery.exec() && existsQuery.next() && existsQuery.value(0).toInt() > 0)
+        return rememberedId;
+    return 0;
+}
+//----------------------------------------------------------------------
+int Collection::getOrCreateHolderDevice(const QString &parameterName, const QString &displayName)
+{
+    QSqlDatabase db = QSqlDatabase::database(m_connectionName);
+
+    // 1. The remembered device, whatever its current name
+    bool remembered = false;
+    const int rememberedId = getHolderDeviceId(parameterName, &remembered);
+    if (rememberedId > 0)
+        return rememberedId;
 
     // 2. Adopted once: a Virtual device of that name, made before IDs were remembered
     int holderId = 0;

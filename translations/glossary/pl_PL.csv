@@ -2,9 +2,9 @@ term,approved,stems,forbidden,note
 Device,Urządzenie,urządze,,
 Virtual device,Urządzenie wirtualne,urządze|wirtua,,
 Catalog,Katalog,katal,,
-Collection,Zbiór,zbió,,Decided 2026-12-19: KDE word (#834); was Kolekcja.
+Collection,Zbiór,zbió,Kolekcja,Decided 2026-12-19: KDE word (#834); was Kolekcja.
 Storage,Miejsce przechowywania,miejs|przechowywa|przechowuj,,Decided 2026-12-19 (#834): 'urządzenie przechowujące' (storage device) accepted.
-Tag,Znacznik,znaczn,,Decided 2026-12-19: KDE word (#834); was Tag.
+Tag,Znacznik,znaczn,Tag,Decided 2026-12-19: KDE word (#834); was Tag.
 Label,Etykieta,etykie,,
 Selection,Wybór,wybó,,"Decided 2026-12-19 (#834): KDE's 'Zaznaczanie' means highlighted items, not Katalog's Selection (the devices chosen for a search); not adopted. To review: 'lewej…' is also used (25% of texts). To review: 'zazna…' is also used (25% of texts)."
 Search,Wyszukiwania,wyszukiwa|szuk,,Noun 'Wyszukiwania' and verb 'Szukaj' (button) are both accepted.
@@ -13,7 +13,7 @@ Statistics,Statystyki,statyst,,
 Backup,Kopia zapasowa,kopi|zapaso,,
 Snapshot,Migawka,migaw,,
 Checksum,Suma kontrolna,sum|kontro,,
-Duplicates,Powielenia,powiele,,Decided 2026-12-19: KDE word (#834); was Duplikaty.
+Duplicates,Powielenia,powiele,Duplikaty,Decided 2026-12-19: KDE word (#834); was Duplikaty.
 Settings,Ustawienia,ustawie,,
 Folder,Folder,fold,,
 Path,Ścieżka,ścież,,

@@ -1,5 +1,5 @@
 term,approved,stems,forbidden,note
-Device,Peranti,peran,,Decided 2026-12-19: KDE word (#834); was Perangkat.
+Device,Peranti,peran,Perangkat,Decided 2026-12-19: KDE word (#834); was Perangkat.
 Virtual device,Perangkat virtual,perang|virtu,,
 Catalog,Katalog,katal,,
 Collection,Koleksi,kolek,,
@@ -10,10 +10,10 @@ Selection,Pilihan,pilih|pemilih,,"Decided 2026-12-19 (#834): KDE's 'Pemilihan' m
 Search,Pencarian,pencar|car,,Noun 'Pencarian' and verb 'Cari' (button) are both accepted.
 Explore,Jelajahi,jelaja,,
 Statistics,Statistik,statis,,
-Backup,Backup,back,,Decided 2026-12-19: KDE word (#834); was Cadangan.
+Backup,Backup,back,Cadangan,Decided 2026-12-19: KDE word (#834); was Cadangan.
 Snapshot,Snapshot,snapsh,,
 Checksum,Checksum,checks,,
 Duplicates,Duplikat,duplik,,
 Settings,Pengaturan,pengatu,,To review: no consistent wording found.
 Folder,Folder,fold,,
-Path,Alur,alu,,Decided 2026-12-19: KDE word (#834); was Jalur.
+Path,Alur,alu,Jalur,Decided 2026-12-19: KDE word (#834); was Jalur.

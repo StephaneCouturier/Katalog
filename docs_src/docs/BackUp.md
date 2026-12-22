@@ -21,12 +21,12 @@ A **link** associates a **source** catalog with a **target** catalog, where its 
 
 Katalog compares the two catalogs to find the files of the source **missing from the target**, then copies or moves them. It needs no external tool.
 
-### Backup or Archive {#type}
+### Catalog Backup or Catalog Archive {#type}
 
 | Type | Operation | Purpose |
 |------|-----------|---------|
-| **Backup** | **Copies** the missing files to the target. | The source is never changed. The goal is redundancy and recovery. |
-| **Archive** | **Moves** the files to the target. | Each file is removed from the source once its copy is confirmed. The goal is to free the source, for long-term storage. Empty folders left in the source are **not** deleted. |
+| **Catalog Backup** | **Copies** the missing files to the target. | The source is never changed. The goal is redundancy and recovery. |
+| **Catalog Archive** | **Moves** the files to the target. | Each file is removed from the source once its copy is confirmed. The goal is to free the source, for long-term storage. Empty folders left in the source are **not** deleted. |
 
 A backup:
 * recreates the folder structure of the source on the target, then copies the missing files,
@@ -35,8 +35,8 @@ A backup:
 
 An archive on the same file system moves the files instantly; across file systems, each file is copied, then deleted from the source once the copy is complete. If the copy fails, the source file is left untouched.
 
-### Results Copy {#results-copy}
-A **Results Copy** link is created by *Copy files* on the [Search results](SearchResults#copy-files) page: its source is the catalog of the results, its target a catalog of the folder chosen. It **copies** the files found, which may come from several devices, into that folder, each with its full folder path. Compared with a backup:
+### Results Backup {#results-copy}
+A **Results Backup** link is created by *Copy files* on the [Search results](SearchResults#copy-files) page: its source is the catalog of the results, its target a catalog of the folder chosen. It **copies** the files found, which may come from several devices, into that folder, each with its full folder path. Compared with a backup:
 * the target catalog is always updated before the copy, and the results catalog never is,
 * a file that cannot be read (device not connected, file moved or deleted since the search) is skipped, the others are copied, and the [report](#run) lists each file skipped as an *Error*,
 * a file already in the target is never overwritten, so running the link again **resumes** a copy that was cancelled or incomplete: only what is missing is copied,
@@ -63,9 +63,9 @@ These renamed files stay on the target and take space: they are cleaned up manua
 
 | Operation | Space needed on the target | Effect on the source |
 |-----------|---------------------------|----------------------|
-| **Backup** | All files to copy. | None. |
-| **Archive, same file system** | None: the files are only moved. | Space freed. |
-| **Archive, another file system** | All files to move. | Space freed after each file is deleted. |
+| **Catalog Backup** | All files to copy. | None. |
+| **Catalog Archive, same file system** | None: the files are only moved. | Space freed. |
+| **Catalog Archive, another file system** | All files to move. | Space freed after each file is deleted. |
 | ***Rename oldest*** **conflicts** | The renamed files are kept: one more copy each. | None. |
 
 The [preview](#preview) checks the space available on the target and warns when it is insufficient or low (less than 512 MB left after the operation). A run is checked again before it starts: with insufficient space it is refused, and the message gives the space required, available and missing. When the space of the target cannot be read (network or virtual drives), there is no check.
@@ -76,7 +76,7 @@ The page lists the links as cards.
 ### Filters
 | Filter | Effect |
 |--------|--------|
-| *Type* | *All*, *Backup*, *Archive* or *Results Copy*. |
+| *Type* | *All*, *Catalog Backup*, *Catalog Archive* or *Results Backup*. |
 | *Filter* | *All* links, or only those where the device selected on the [Selection](Selection) page is the *Source* or the *Target*. |
 
 A line above the cards gives, for the selected device, the number of links, the size of their sources and, for backups, the percentage **covered**: how much of the sources is already in the targets.
@@ -101,7 +101,7 @@ When there is no link yet, the page says so and *Add* creates the first one.
 | *Source catalog* | The catalog whose files are backed up. Its path is shown below the selection. |
 | *Target catalog* | The catalog where they are written. Its path is shown below the selection. |
 | *Name* | Name of the link. The button beside it (*Auto-generate name*) makes `<source> -> <target>`. |
-| *Type* | *Backup* (copy) or *Archive* (move), see [above](#type). |
+| *Type* | *Catalog Backup* (copy) or *Catalog Archive* (move), see [above](#type). |
 | *Folders* | *Include empty* (ticked by default): folders that hold nothing, no file and no subfolder, are recreated on the target too. Unticked, only folders that hold something are created. It never removes a folder already on the target. |
 | *Strict copy* | *Mirror folder structure exactly (default)*: every file is copied to its own place, even if the same file is already somewhere else in the target. Unticked, a file is skipped when a file with the same name and size is already anywhere in the target: no duplicates. Always off for an archive. |
 | *On conflict* | See [conflicts](#conflicts). |

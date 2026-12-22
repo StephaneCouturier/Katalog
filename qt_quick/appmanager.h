@@ -422,6 +422,8 @@ public slots:
     // Device delete
     Q_INVOKABLE QVariantMap  checkDeviceDeleteAllowed(int deviceId) const;
     Q_INVOKABLE QString      deleteDevice(int deviceId);
+    // Backup page links that deleting this device also deletes (BKP-F44 warning)
+    Q_INVOKABLE int          countBackupLinksForDevice(int deviceId) const;
 
     // Devices page operations
     Q_INVOKABLE QVariantList getDeviceList(const QString &viewFilter = "All", int scopeDeviceId = 0) const;

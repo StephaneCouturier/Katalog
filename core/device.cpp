@@ -744,6 +744,27 @@ Device::DeleteOperationResult Device::deleteDevice(bool askConfirmation, const U
         }
     }
 
+    // Delete the links that use this device, or for a catalog any of its virtual
+    // assignment rows removed below: a reused device ID would otherwise bring them
+    // back on another device (SpecBackup.md BKP-F44). Callers save the mapping file.
+    QSqlQuery queryLinks(QSqlDatabase::database(m_connectionName));
+    queryLinks.prepare(QLatin1String(R"(
+        DELETE FROM device_mapping
+        WHERE mapping_device_source_id IN (SELECT device_id FROM device WHERE device_id = :id1
+                OR (:isCatalog = 1 AND device_type = 'Catalog' AND device_external_id = :ext1))
+           OR mapping_device_target_id IN (SELECT device_id FROM device WHERE device_id = :id2
+                OR (:isCatalog2 = 1 AND device_type = 'Catalog' AND device_external_id = :ext2))
+    )"));
+    const int isCatalog = (type == "Catalog") ? 1 : 0;
+    queryLinks.bindValue(":id1", ID);
+    queryLinks.bindValue(":id2", ID);
+    queryLinks.bindValue(":isCatalog", isCatalog);
+    queryLinks.bindValue(":isCatalog2", isCatalog);
+    queryLinks.bindValue(":ext1", externalID);
+    queryLinks.bindValue(":ext2", externalID);
+    if (!queryLinks.exec())
+        qWarning() << "WARNING: Device::deleteDevice - links:" << queryLinks.lastError().text();
+
     // Perform the actual deletion
     QSqlQuery query(QSqlDatabase::database(m_connectionName));
     QString querySQL = QLatin1String(R"(

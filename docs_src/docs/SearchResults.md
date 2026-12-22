@@ -116,8 +116,8 @@ The list next to *Export* chooses an action, and the button beside it (*Run proc
 
 Once the folder is chosen, Katalog:
 * saves the results as a catalog, as *Export to Catalog* does,
-* creates a catalog of the chosen folder, named *Results_copy_* followed by the date and time, under a virtual device *Results Copy*,
-* creates a *Results Copy* link between the two, opens the [Backup](BackUp#results-copy) page and starts the copy.
+* creates a catalog of the chosen folder, named *Results_backup_* followed by the date and time, under a virtual device *Results Backup*,
+* creates a *Results Backup* link between the two, opens the [Backup](BackUp#results-copy) page and starts the copy.
 
 Each file is copied with its **full folder path**, so files of the same name never collide: `/media/USB/Photos/2024/a.jpg` copied to `/media/Copy` becomes `/media/Copy/media/USB/Photos/2024/a.jpg`; on Windows, `C:/Users/me/a.jpg` copied to `D:/Copy` becomes `D:/Copy/C/Users/me/a.jpg`.
 

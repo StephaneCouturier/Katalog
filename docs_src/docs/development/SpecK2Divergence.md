@@ -1,0 +1,56 @@
+---
+id: SpecK2Divergence
+title: K2 Divergence — What K2 Would Need to Align Back With K3
+description: Decision to stop K2 support, and the log of database and major UI differences that would have to be closed to bring K2 back in line with K3
+---
+
+# K2 DIVERGENCE — WHAT K2 WOULD NEED TO ALIGN BACK WITH K3
+
+![Status](https://img.shields.io/badge/Status-Reference-lightgrey) ![K2](https://img.shields.io/badge/K2-not%20supported-lightgrey) ![K3](https://img.shields.io/badge/K3-3.1-blue)
+
+## Decision
+
+**K2 support stops (decided by the maintainer 2026-12-22).** From now on, K3 is the only
+version developed. K2 is no longer changed to follow K3, and K2 alignment is not asked
+about when a K3 change is made.
+
+**Rationale.** K3 3.0 is released and no blocking or major bug has been reported against
+it. No user is known to have a reason to stay on K2.
+
+**Backup plan.** In case a reason to bring K2 back appears, the differences that would
+have to be closed are logged on this page. The log is kept at least until the next
+release (3.1); the maintainer may stop it then.
+
+## What is logged
+
+Only what would block or confuse a K2 user of a collection that K3 has used:
+
+1. **Database differences** — schema changes, new stored values, new parameter rows.
+   These come first: K2 must read and write the same collection safely before any UI
+   alignment matters.
+2. **Major UX/UI divergences** — a feature, label or behaviour that K2 shows differently
+   or lacks, where a user switching between the two would be misled.
+
+Small visual differences are not logged. Each entry names the spec rows concerned and
+what K2 would need.
+
+`core/` is shared: a `core/` change reaches K2 with no K2 work, so it is logged only when
+K2's UI must also change to use it correctly.
+
+---
+
+## Database differences
+
+| Date | Difference | Spec | What K2 would need |
+|------|------------|------|--------------------|
+| 2026-12-22 | New link type value `ResultsCopy` in `device_mapping.mapping_type` (no schema change). K2 lists such links with the raw value as type, cannot run them (the source path `EXPORT` counts as inactive), and its Edit form can change their type or catalogs. | `BKP-F32`, `BKP-F36` | Show the label *Results Backup*; disable Edit, Duplicate, Invert and Replicate for this type, as K3 does. |
+| 2026-12-22 | New `parameter` rows `search_results_device_id` and `results_copy_device_id` (`parameter_type = 'collection'`). K2's *Export to Catalog* already uses them through `core/`. | `SRS-C8` | Nothing. |
+
+## Major UX/UI divergences
+
+| Date | Difference | Spec | What K2 would need |
+|------|------------|------|--------------------|
+| 2026-12-22 | Link type labels renamed in K3: *Backup* → *Catalog Backup*, *Archive* → *Catalog Archive*, plus *Results Backup*. K2 keeps *Backup* / *Archive* in its two link-type combos (`mainwindow_setup.cpp:448-453`, and the `.ui` file). | `BKP-F45` | Use the three labels in both combos. |
+| 2026-12-22 | Status bar operation names for link runs renamed in K3: *CATALOG BACKUP*, *CATALOG ARCHIVE*, *RESULTS BACKUP*. K2 keeps *BACKUP* / *ARCHIVE* in its status bar and run summary title (`mainwindow_tab_backup.cpp`). | `BKP-F45`, `SpecProgressReport.md` | Use the three labels as operation names. |
+| 2026-12-22 | *Copy files* batch option on search results (creates a Results Backup and runs it). K2 has no equivalent. | `SRS-F12` | Port the batch option, or accept the gap. |
+| 2026-12-22 | Generated catalogs (Search Results, Results Backup targets) offer *Delete*, never *Unassign*, on the K3 Devices page. K2 offers Unassign for a Results Backup target catalog. | `SRS-F16` | Same rule in K2's device context menu. |

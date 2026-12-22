@@ -4,13 +4,13 @@ Virtual device,Virtuelles Gerät,virtuel|gerä,,
 Catalog,Katalog,katal,,
 Collection,Sammlung,sammlu,,
 Storage,Speicher,speicher,Datenträger,"Decided 2026-12-19: KDE word (Dolphin 'Lokaler Speicher', Kup 'Externer Speicher'); 'Speichergerät' for 'storage device'. #833 proposal 'Datenträger' (Windows word) declined."
-Tag,Stichwort,stichw,,Decided 2026-12-19: KDE word (#834); was Etikett.
-Label,Bezeichnung,bezeichn,,Decided 2026-12-19: KDE word (#834); was Etikett.
+Tag,Stichwort,stichw,Etikett,Decided 2026-12-19: KDE word (#834); was Etikett.
+Label,Bezeichnung,bezeichn,Etikett,Decided 2026-12-19: KDE word (#834); was Etikett.
 Selection,Auswahl,auswa,,
 Search,Suche,such,,
 Explore,Entdecken,entdec,,To review: 'explo…' is also used (25% of texts).
 Statistics,Statistiken,statisti,,
-Backup,Sicherung,sicher,,Decided 2026-12-19: KDE word (#834); was Datensicherung.
+Backup,Sicherung,sicher,Datensicherung,Decided 2026-12-19: KDE word (#834); was Datensicherung.
 Snapshot,Momentaufnahme,momentaufnahm,Schnappschuss,"Decided 2026-12-19: KDE word (digiKam); was Schnappschuss. #833 proposal 'Statistikstand speichern' declined (describes the action, not the thing)."
 Checksum,Prüfsumme,prüfsu,,
 Duplicates,Duplikate,duplik,,

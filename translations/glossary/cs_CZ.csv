@@ -2,10 +2,10 @@ term,approved,stems,forbidden,note
 Device,Zařízení,zaříze,,
 Virtual device,Virtuální zařízení,virtuá|zaříze,,
 Catalog,Katalog,katal,,
-Collection,Sbírka,sbír,,Decided 2026-12-19: KDE word (#834); was Kolekce.
+Collection,Sbírka,sbír,Kolekce,Decided 2026-12-19: KDE word (#834); was Kolekce.
 Storage,Úložiště,úložiš|úlož,,Decided 2026-12-19: Also accepted: 'úložné zařízení' (storage device).
-Tag,Značka,znač,,Decided 2026-12-19: KDE word (#834); was Štítek.
-Label,Popisek,popis,,Decided 2026-12-19: KDE word (#834); was Označení.
+Tag,Značka,znač,Štítek,Decided 2026-12-19: KDE word (#834); was Štítek.
+Label,Popisek,popis,Označení,Decided 2026-12-19: KDE word (#834); was Označení.
 Selection,Výběr,výbě,,
 Search,Vyhledávání,vyhledáv|hled,,Decided 2026-12-19: Also accepted: hledat / hledání (KDE: Hledat).
 Explore,Prozkoumat,prozkou,,
@@ -13,7 +13,7 @@ Statistics,Statistika,statist,,
 Backup,Záloha,zálo,,
 Snapshot,Snímek,sním,,
 Checksum,Kontrolní součet,kontro|souč,,
-Duplicates,Duplicity,duplic,,Decided 2026-12-19: KDE word (#834); was Duplikáty.
+Duplicates,Duplicity,duplic,Duplikáty,Decided 2026-12-19: KDE word (#834); was Duplikáty.
 Settings,Nastavení,nastav,,
 Folder,Složka,slož,,
 Path,Cesta,cest,,

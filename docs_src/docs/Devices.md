@@ -2,7 +2,7 @@
 version: "3.0"
 ---
 # Devices
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Summary
 This page describes the **Devices** page, where the devices of the collection are listed and managed:
@@ -114,8 +114,8 @@ The menu starts with the device name. Its items depend on the type of device:
 | *Add Virtual device* | Virtual | Creates a virtual device below this one and opens it in [Edit device](DevicesEdit). |
 | *Add Storage device* | Virtual, in the Physical Group | Creates a storage device below this one and opens it in [Edit device](DevicesEdit). |
 | *Assign selected catalog* | Virtual, in a Virtual Group | Assigns the catalog selected on the [Selection](Selection) page to this virtual device. Available when a catalog is selected. |
-| *Unassign this catalog*, *Unassign this storage* | Catalog or storage in a Virtual Group | Removes the device from this virtual device, after confirmation. The device itself is kept. |
-| *Delete this catalog*, *Delete this storage*, *Delete* | All others | Deletes the device from the collection, after confirmation. A device that still has devices below it cannot be deleted. The files on the drive are not touched. |
+| *Unassign this catalog*, *Unassign this storage* | Catalog or storage in a Virtual Group, except catalogs made by Katalog (search results, Results Backup) | Removes the device from this virtual device, after confirmation. The device itself is kept. |
+| *Delete this catalog*, *Delete this storage*, *Delete* | All others | Deletes the device from the collection, after confirmation. A device that still has devices below it cannot be deleted. The [Backup](BackUp) links that use the device are deleted with it; the confirmation gives their number. The files on the drive are not touched. |
 
 ### Split a catalog {#split}
 A catalog can be replaced by several smaller catalogs. The original catalog is removed: **this cannot be undone.**

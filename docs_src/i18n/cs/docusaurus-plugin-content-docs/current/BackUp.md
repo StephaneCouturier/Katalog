@@ -21,12 +21,12 @@ Tato stránka popisuje stránku **Záloha**, kde se soubory kopírují nebo pře
 
 Katalog porovná oba katalogy, najde soubory zdroje, které **v cíli chybí**, a pak je zkopíruje nebo přesune. Nepotřebuje žádný externí nástroj.
 
-### Záloha nebo Archiv {#type}
+### Záloha katalogu nebo Archiv katalogu {#type}
 
 | Typ | Operace | Účel |
 |-----|---------|------|
-| **Záloha** | **Zkopíruje** chybějící soubory do cíle. | Zdroj se nikdy nemění. Cílem je redundance a obnova. |
-| **Archiv** | **Přesune** soubory do cíle. | Každý soubor se ze zdroje odstraní, jakmile je potvrzena jeho kopie. Cílem je uvolnit zdroj pro dlouhodobé uložení. Prázdné složky, které ve zdroji zůstanou, se **nemažou**. |
+| **Záloha katalogu** | **Zkopíruje** chybějící soubory do cíle. | Zdroj se nikdy nemění. Cílem je redundance a obnova. |
+| **Archiv katalogu** | **Přesune** soubory do cíle. | Každý soubor se ze zdroje odstraní, jakmile je potvrzena jeho kopie. Cílem je uvolnit zdroj pro dlouhodobé uložení. Prázdné složky, které ve zdroji zůstanou, se **nemažou**. |
 
 Záloha:
 * znovu vytvoří strukturu složek zdroje v cíli a pak zkopíruje chybějící soubory,
@@ -35,8 +35,8 @@ Záloha:
 
 Archivace na stejném souborovém systému přesune soubory okamžitě; mezi různými souborovými systémy se každý soubor zkopíruje a po dokončení kopie ze zdroje smaže. Pokud kopírování selže, zdrojový soubor zůstane nedotčen.
 
-### Kopie výsledků {#results-copy}
-Odkaz **Kopie výsledků** vytvoří akce *Kopírovat soubory* na stránce [Výsledky vyhledávání](SearchResults#copy-files): jeho zdrojem je katalog výsledků, cílem katalog zvolené složky. **Zkopíruje** nalezené soubory, které mohou pocházet z několika zařízení, do této složky, každý s celou cestou své složky. Oproti záloze:
+### Záloha výsledků {#results-copy}
+Odkaz **Záloha výsledků** vytvoří akce *Kopírovat soubory* na stránce [Výsledky vyhledávání](SearchResults#copy-files): jeho zdrojem je katalog výsledků, cílem katalog zvolené složky. **Zkopíruje** nalezené soubory, které mohou pocházet z několika zařízení, do této složky, každý s celou cestou své složky. Oproti záloze:
 * cílový katalog se před kopírováním vždy aktualizuje, katalog výsledků nikdy,
 * soubor, který nelze přečíst (zařízení není připojené, soubor byl od vyhledávání přesunut nebo smazán), se přeskočí, ostatní se zkopírují a [sestava](#run) uvede každý přeskočený soubor jako *Chyba*,
 * soubor, který už v cíli je, se nikdy nepřepíše, takže opětovné spuštění odkazu **pokračuje** ve zrušeném nebo neúplném kopírování: zkopíruje se jen to, co chybí,
@@ -63,9 +63,9 @@ Tyto přejmenované soubory zůstávají v cíli a zabírají místo: odstraňuj
 
 | Operace | Místo potřebné v cíli | Účinek na zdroj |
 |---------|-----------------------|-----------------|
-| **Záloha** | Všechny soubory ke kopírování. | Žádný. |
-| **Archiv, stejný souborový systém** | Žádné: soubory se pouze přesouvají. | Místo uvolněno. |
-| **Archiv, jiný souborový systém** | Všechny soubory k přesunutí. | Místo uvolněno po smazání každého souboru. |
+| **Záloha katalogu** | Všechny soubory ke kopírování. | Žádný. |
+| **Archiv katalogu, stejný souborový systém** | Žádné: soubory se pouze přesouvají. | Místo uvolněno. |
+| **Archiv katalogu, jiný souborový systém** | Všechny soubory k přesunutí. | Místo uvolněno po smazání každého souboru. |
 | **Konflikty** ***Přejmenovat nejstarší*** | Přejmenované soubory se zachovají: o jednu kopii více u každého. | Žádný. |
 
 [Náhled](#preview) zkontroluje volné místo v cíli a upozorní, když je nedostatečné nebo malé (méně než 512 MB zbývajících po operaci). Spuštění se před startem znovu zkontroluje: při nedostatku místa se odmítne a zpráva uvede potřebné, dostupné a chybějící místo. Když nelze místo v cíli zjistit (síťové nebo virtuální disky), kontrola neproběhne.
@@ -76,7 +76,7 @@ Stránka zobrazuje odkazy jako karty.
 ### Filtry
 | Filtr | Účinek |
 |-------|--------|
-| *Typ* | *Všechno*, *Záloha*, *Archiv* nebo *Kopie výsledků*. |
+| *Typ* | *Všechno*, *Záloha katalogu*, *Archiv katalogu* nebo *Záloha výsledků*. |
 | *Filtr* | *Všechno*: všechny odkazy, nebo pouze ty, u nichž je zařízení vybrané na stránce [Výběr](Selection) *Zdroj* nebo *Cíl*. |
 
 Řádek nad kartami uvádí pro vybrané zařízení počet odkazů, velikost jejich zdrojů a u záloh procento **pokrytí**: kolik ze zdrojů už je v cílech.
@@ -101,7 +101,7 @@ Když ještě žádný odkaz neexistuje, stránka to oznámí a *Přidat* vytvo�
 | *Zdrojový katalog* | Katalog, jehož soubory se zálohují. Pod výběrem se zobrazí jeho cesta. |
 | *Cílový katalog* | Katalog, do kterého se zapisují. Pod výběrem se zobrazí jeho cesta. |
 | *Název* | Název odkazu. Tlačítko vedle (*Automaticky vygenerovat název*) vytvoří `<zdroj> -> <cíl>`. |
-| *Typ* | *Záloha* (kopírování) nebo *Archiv* (přesun), viz [výše](#type). |
+| *Typ* | *Záloha katalogu* (kopírování) nebo *Archiv katalogu* (přesun), viz [výše](#type). |
 | *Složky* | *Zahrnout prázdné* (ve výchozím stavu zaškrtnuto): složky, které nic neobsahují, žádný soubor ani podsložku, se v cíli také vytvoří. Nezaškrtnuto: vytvoří se pouze složky, které něco obsahují. Nikdy neodstraní složku, která již v cíli je. |
 | *Přesné kopírování* | *Přesně zrcadlit strukturu složek (výchozí)*: každý soubor se zkopíruje na své vlastní místo, i když stejný soubor už je jinde v cíli. Nezaškrtnuto: soubor se přeskočí, když soubor se stejným názvem a velikostí už je kdekoli v cíli: žádné duplicity. U archivu vždy vypnuto. |
 | *Při konfliktu* | Viz [konflikty](#conflicts). |

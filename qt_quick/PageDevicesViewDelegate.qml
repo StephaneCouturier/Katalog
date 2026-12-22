@@ -44,7 +44,8 @@ Kirigami.AbstractCard {
 
     // Unassign: only Catalog and Storage devices assigned to a Virtual Group (groupId != 0).
     // Virtual devices are never unassigned - they can only be deleted.
-    readonly property bool canUnassign: devType !== "Virtual" && devGroupId !== 0 && devPath !== "EXPORT"
+    // Generated catalogs (Search Results, Results Copy targets) are deleted, never unassigned (SRS-F16).
+    readonly property bool canUnassign: devType !== "Virtual" && devGroupId !== 0 && !(modelData.generated ?? false)
 
     // The icon size the user chose, shared with K2 (THM-F7). One level of the
     // tree's indent is exactly that size (DVP-F22), so the indent grows and

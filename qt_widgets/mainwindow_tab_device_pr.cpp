@@ -124,9 +124,10 @@ void MainWindow::deleteDeviceItem()
     parentDevice.updateNumbersFromChildren();
     parentDevice.updateParentsNumbers();
 
-    //Save data to files
+    //Save data to files (links using the device were deleted with it)
     collection->saveDeviceTableToFile();
     collection->saveStorageTableToFile();
+    collection->saveMappingTableToFile();
 
     //Delete the corresponding catalog file in memory mode
     if(activeDevice->type =="Catalog"){

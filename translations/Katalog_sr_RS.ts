@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+163"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5018"/>
+        <location line="+5052"/>
         <source>Search</source>
         <translation>Pretraga</translation>
     </message>
     <message>
-        <location line="-5138"/>
+        <location line="-5172"/>
         <source>Stopped</source>
         <translation>Zaustavljeno</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3446"/>
+        <location line="+3480"/>
         <source>Evaluated</source>
         <translation>Evaluirano</translation>
     </message>
     <message>
-        <location line="-3564"/>
+        <location line="-3598"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,8 +45,8 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2366"/>
-        <location line="+637"/>
+        <location line="+2368"/>
+        <location line="+669"/>
         <location line="+26"/>
         <location line="+20"/>
         <location line="+380"/>
@@ -67,18 +67,18 @@
         <translation>U toku</translation>
     </message>
     <message>
-        <location line="-5019"/>
-        <location line="+4106"/>
+        <location line="-5053"/>
+        <location line="+4140"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
         <location line="+47"/>
-        <location line="+757"/>
+        <location line="+759"/>
         <source>Completed</source>
         <translation>Završeno</translation>
     </message>
     <message>
-        <location line="-4644"/>
+        <location line="-4680"/>
         <source>Empty database path provided</source>
         <translation>Navedena prazna putanja baze podataka</translation>
     </message>
@@ -133,12 +133,11 @@
         <translation>Rezultati pretrage</translation>
     </message>
     <message>
-        <location line="+61"/>
         <source>Results Copy</source>
-        <translation>Kopija rezultata</translation>
+        <translation type="vanished">Kopija rezultata</translation>
     </message>
     <message>
-        <location line="+289"/>
+        <location line="+352"/>
         <source>Case sensitive</source>
         <translation>Razlikuj velika i mala slova</translation>
     </message>
@@ -174,12 +173,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+2955"/>
+        <location line="+2987"/>
         <source>Size</source>
         <translation>Veličina</translation>
     </message>
     <message>
-        <location line="-2954"/>
+        <location line="-2986"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
@@ -256,11 +255,21 @@
 (Tabla za izbor levo i padajuća lista)</translation>
     </message>
     <message>
+        <location line="+3072"/>
+        <source>Catalog Archive</source>
+        <translation>Arhiva kataloga</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Catalog Backup</source>
+        <translation>Rezervna kopija kataloga</translation>
+    </message>
+    <message>
         <source>The source directory does not exist.</source>
         <translation type="vanished">Izvorni direktorijum ne postoji.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-3062"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -272,25 +281,25 @@ Izaberite drugi naziv i pokušajte ponovo.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1140"/>
+        <location line="+1172"/>
         <location line="+607"/>
         <source>A device operation is already running.</source>
         <translation>Operacija uređaja se već izvršava.</translation>
     </message>
     <message>
-        <location line="-1663"/>
-        <location line="+662"/>
+        <location line="-1695"/>
+        <location line="+694"/>
         <source>Create</source>
         <translation>Kreiraj</translation>
     </message>
     <message>
-        <location line="-543"/>
+        <location line="-575"/>
         <source>Catalog creation was stopped.</source>
         <translation>Pravljenje kataloga je zaustavljeno.</translation>
     </message>
     <message>
         <location line="+34"/>
-        <location line="+19"/>
+        <location line="+42"/>
         <source>The selected device cannot be deleted as long as it has sub-devices.</source>
         <translation>Izabrani uređaj nije moguće izbrisati dok ima poduređaje.</translation>
     </message>
@@ -300,12 +309,12 @@ Izaberite drugi naziv i pokušajte ponovo.</translation>
         <translation>Brisanje otkazano.</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+24"/>
         <source>Deletion failed</source>
         <translation>Brisanje neuspešno</translation>
     </message>
     <message>
-        <location line="+135"/>
+        <location line="+142"/>
         <source>Virtual</source>
         <translation>Virtuelni</translation>
     </message>
@@ -511,13 +520,13 @@ Izaberite drugi naziv.</translation>
         <location line="+4"/>
         <location line="+30"/>
         <location line="+32"/>
-        <location line="+762"/>
+        <location line="+764"/>
         <location line="+8"/>
         <source>Error</source>
         <translation>Greška</translation>
     </message>
     <message>
-        <location line="-935"/>
+        <location line="-937"/>
         <location line="+17"/>
         <location line="+29"/>
         <location line="+10"/>
@@ -533,18 +542,24 @@ Izaberite drugi naziv.</translation>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+707"/>
+        <location line="+709"/>
         <location line="+103"/>
         <source>Cancelled</source>
         <translation>Otkazano</translation>
     </message>
     <message>
-        <location line="-3141"/>
+        <location line="-4044"/>
+        <location line="+3939"/>
+        <source>Results Backup</source>
+        <translation>Rezervna kopija rezultata</translation>
+    </message>
+    <message>
+        <location line="-3070"/>
         <source>The source folder does not exist.</source>
         <translation>Izvorna fascikla ne postoji.</translation>
     </message>
     <message>
-        <location line="+1528"/>
+        <location line="+1560"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Uključi podfascikle: %1 → %2</translation>
     </message>
@@ -622,20 +637,20 @@ Izaberite drugi naziv.</translation>
     <message>
         <location line="+109"/>
         <location line="+2"/>
-        <location line="+454"/>
+        <location line="+456"/>
         <source>Link not found.</source>
         <translation>Veza nije pronađena.</translation>
     </message>
     <message>
-        <location line="-441"/>
+        <location line="-443"/>
         <location line="+2"/>
         <location line="+174"/>
-        <location line="+277"/>
+        <location line="+279"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>Izvor i odredište moraju biti kataloški uređaji.</translation>
     </message>
     <message>
-        <location line="-409"/>
+        <location line="-411"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>Premesti</translation>
@@ -649,34 +664,32 @@ Izaberite drugi naziv.</translation>
     <message>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+269"/>
+        <location line="+271"/>
         <source>Conflict</source>
         <translation>Konflikt</translation>
     </message>
     <message>
-        <location line="-148"/>
-        <location line="+271"/>
+        <location line="-150"/>
+        <location line="+273"/>
         <source>Source not available: %1</source>
         <translation>Izvor nije dostupan: %1</translation>
     </message>
     <message>
-        <location line="-266"/>
-        <location line="+270"/>
+        <location line="-268"/>
+        <location line="+272"/>
         <source>Target not available: %1</source>
         <translation>Odredište nije dostupno: %1</translation>
     </message>
     <message>
-        <location line="-215"/>
         <source>Archive</source>
-        <translation>Arhiva</translation>
+        <translation type="vanished">Arhiva</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Backup</source>
-        <translation>Rezervna kopija</translation>
+        <translation type="vanished">Rezervna kopija</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="-211"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
         <translation>Nedovoljno prostora na disku - Potrebno: %1, Dostupno: %2, Nedostaje: %3</translation>
     </message>
@@ -814,7 +827,7 @@ Izaberite drugi naziv.</translation>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2870"/>
+        <location filename="../core/collection.cpp" line="+2884"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation>Ova fascikla sadrži fajlove kolekcije u režimu memorije, ali trenutno ste u režimu fajla.&lt;br/&gt;Prebacite se u režim memorije ili izaberite drugu fasciklu.</translation>
     </message>
@@ -1784,7 +1797,7 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2346"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2347"/>
         <source>Include Checksum</source>
         <translation>Uključi kontrolnu sumu</translation>
     </message>
@@ -4142,7 +4155,7 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
         <translation>Datum izgradnje</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1315"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1316"/>
         <source>The catalog is already assigned to this Virtual device.</source>
         <translation>Katalog je već dodeljen ovom virtuelnom uređaju.</translation>
     </message>
@@ -4152,7 +4165,7 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
         <translation>Da li želiš da ukloniš ovaj katalog sa ovog virtuelnog uređaja?</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+40"/>
         <source>Deletion failed</source>
         <translation>Brisanje neuspešno</translation>
     </message>
@@ -6550,25 +6563,19 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Sve</translation>
     </message>
     <message>
-        <location line="-19"/>
-        <location line="+264"/>
         <source>Backup</source>
-        <translation>Rezervna kopija</translation>
+        <translation type="vanished">Rezervna kopija</translation>
     </message>
     <message>
-        <location line="-263"/>
-        <location line="+262"/>
         <source>Archive</source>
-        <translation>Arhiva</translation>
+        <translation type="vanished">Arhiva</translation>
     </message>
     <message>
-        <location line="-261"/>
-        <location line="+262"/>
         <source>Results Copy</source>
-        <translation>Kopija rezultata</translation>
+        <translation type="vanished">Kopija rezultata</translation>
     </message>
     <message>
-        <location line="-250"/>
+        <location line="-5"/>
         <source>Filter</source>
         <translation>Filter</translation>
     </message>
@@ -6730,7 +6737,25 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Otkaži</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="-513"/>
+        <location line="+264"/>
+        <source>Catalog Backup</source>
+        <translation>Rezervna kopija kataloga</translation>
+    </message>
+    <message>
+        <location line="-263"/>
+        <location line="+262"/>
+        <source>Catalog Archive</source>
+        <translation>Arhiva kataloga</translation>
+    </message>
+    <message>
+        <location line="-261"/>
+        <location line="+262"/>
+        <source>Results Backup</source>
+        <translation>Rezervna kopija rezultata</translation>
+    </message>
+    <message>
+        <location line="+255"/>
         <source>Preview Archive</source>
         <translation>Pregled arhive</translation>
     </message>
@@ -6841,17 +6866,15 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Tip</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Backup</source>
-        <translation>Rezervna kopija</translation>
+        <translation type="vanished">Rezervna kopija</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Archive</source>
-        <translation>Arhiva</translation>
+        <translation type="vanished">Arhiva</translation>
     </message>
     <message>
-        <location line="-95"/>
+        <location line="-88"/>
         <source>Source</source>
         <translation>Izvor</translation>
     </message>
@@ -6881,7 +6904,17 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>npr. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+18"/>
+        <source>Catalog Backup</source>
+        <translation>Rezervna kopija kataloga</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Catalog Archive</source>
+        <translation>Arhiva kataloga</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Folders</source>
         <translation>Fascikle</translation>
     </message>
@@ -7573,12 +7606,12 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <location line="+62"/>
         <location line="+28"/>
         <location line="+68"/>
-        <location line="+39"/>
+        <location line="+47"/>
         <source>Cancel</source>
         <translation>Otkaži</translation>
     </message>
     <message>
-        <location line="-168"/>
+        <location line="-176"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by file type:</source>
         <translation>Podeli &lt;b&gt;%1&lt;/b&gt; na podkataloge prema tipu datoteke:</translation>
     </message>
@@ -7639,13 +7672,13 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
     </message>
     <message>
         <location line="+13"/>
-        <location line="+110"/>
+        <location line="+118"/>
         <location line="+22"/>
         <source>OK</source>
         <translation>U redu</translation>
     </message>
     <message>
-        <location line="-121"/>
+        <location line="-129"/>
         <source>Unassign Device</source>
         <translation>Ukloni dodelu uređaja</translation>
     </message>
@@ -7660,7 +7693,7 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Ukloni dodelu</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Delete Device</source>
         <translation>Obriši uređaj</translation>
     </message>
@@ -7671,6 +7704,11 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
     </message>
     <message>
         <location line="+9"/>
+        <source>%1 Backup link(s) using this device will also be deleted.</source>
+        <translation>%1 veza(e) Rezervne kopije koje koriste ovaj uređaj takođe će biti obrisane.</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Yes</source>
         <translation>Da</translation>
     </message>
@@ -7713,7 +7751,7 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Katalozi</translation>
     </message>
     <message>
-        <location line="-486"/>
+        <location line="-494"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME provera nije uspela:&lt;br/&gt;%1</translation>
     </message>
@@ -7733,7 +7771,7 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Podeliti &lt;b&gt;%1&lt;/b&gt; na podkataloge prema podfascikli?&lt;br/&gt;&lt;br/&gt;Ovo će kreirati jedan podkatalog po svakoj neposrednoj podfascikli i ukloniti originalni katalog. Ova operacija se ne može opozvati.</translation>
     </message>
     <message>
-        <location line="+227"/>
+        <location line="+235"/>
         <source>MIME Verification Complete</source>
         <translation>MIME Provera Završena</translation>
     </message>
@@ -7784,7 +7822,7 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
     </message>
     <message>
         <location line="+29"/>
-        <location line="+154"/>
+        <location line="+155"/>
         <source>No devices</source>
         <translation>Nema uređaja</translation>
     </message>
@@ -7792,7 +7830,7 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+104"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+105"/>
         <source>Update</source>
         <translation>Ažuriraj</translation>
     </message>
@@ -8346,7 +8384,7 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-3936"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-3970"/>
         <source>Exact Phrase</source>
         <translation>Tačna fraza</translation>
     </message>

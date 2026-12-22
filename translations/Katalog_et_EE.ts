@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+163"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5018"/>
+        <location line="+5052"/>
         <source>Search</source>
         <translation>Otsing</translation>
     </message>
     <message>
-        <location line="-5138"/>
+        <location line="-5172"/>
         <source>Stopped</source>
         <translation>Peatatud</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3446"/>
+        <location line="+3480"/>
         <source>Evaluated</source>
         <translation>Hinnatud</translation>
     </message>
     <message>
-        <location line="-3564"/>
+        <location line="-3598"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,8 +45,8 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2366"/>
-        <location line="+637"/>
+        <location line="+2368"/>
+        <location line="+669"/>
         <location line="+26"/>
         <location line="+20"/>
         <location line="+380"/>
@@ -67,18 +67,18 @@
         <translation>Pooleli</translation>
     </message>
     <message>
-        <location line="-5019"/>
-        <location line="+4106"/>
+        <location line="-5053"/>
+        <location line="+4140"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
         <location line="+47"/>
-        <location line="+757"/>
+        <location line="+759"/>
         <source>Completed</source>
         <translation>Lõpetatud</translation>
     </message>
     <message>
-        <location line="-4644"/>
+        <location line="-4680"/>
         <source>Empty database path provided</source>
         <translation>Sisestati tühi andmebaasi asukoht</translation>
     </message>
@@ -133,12 +133,11 @@
         <translation>Otsingu tulemused</translation>
     </message>
     <message>
-        <location line="+61"/>
         <source>Results Copy</source>
-        <translation>Tulemuste koopia</translation>
+        <translation type="vanished">Tulemuste koopia</translation>
     </message>
     <message>
-        <location line="+289"/>
+        <location line="+352"/>
         <source>Case sensitive</source>
         <translation>Tõstutundlik</translation>
     </message>
@@ -174,12 +173,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+2955"/>
+        <location line="+2987"/>
         <source>Size</source>
         <translation>Suurus</translation>
     </message>
     <message>
-        <location line="-2954"/>
+        <location line="-2986"/>
         <source>Date</source>
         <translation>Kuupäev</translation>
     </message>
@@ -256,11 +255,21 @@
 (Valikupaneel vasakul ja rippmenüü)</translation>
     </message>
     <message>
+        <location line="+3072"/>
+        <source>Catalog Archive</source>
+        <translation>Kataloogi arhiiv</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Catalog Backup</source>
+        <translation>Kataloogi varukoopia</translation>
+    </message>
+    <message>
         <source>The source directory does not exist.</source>
         <translation type="vanished">Lähtekaust ei eksisteeri.</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-3062"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -272,25 +281,25 @@ Vali teine nimi ja proovi uuesti.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1140"/>
+        <location line="+1172"/>
         <location line="+607"/>
         <source>A device operation is already running.</source>
         <translation>Seadme operatsioon on juba käimas.</translation>
     </message>
     <message>
-        <location line="-1663"/>
-        <location line="+662"/>
+        <location line="-1695"/>
+        <location line="+694"/>
         <source>Create</source>
         <translation>Loo</translation>
     </message>
     <message>
-        <location line="-543"/>
+        <location line="-575"/>
         <source>Catalog creation was stopped.</source>
         <translation>Kataloogi loomine peatati.</translation>
     </message>
     <message>
         <location line="+34"/>
-        <location line="+19"/>
+        <location line="+42"/>
         <source>The selected device cannot be deleted as long as it has sub-devices.</source>
         <translation>Valitud seadet ei saa kustutada, kuni sellel on alamseadmeid.</translation>
     </message>
@@ -300,12 +309,12 @@ Vali teine nimi ja proovi uuesti.</translation>
         <translation>Kustutamine tühistati.</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+24"/>
         <source>Deletion failed</source>
         <translation>Kustutamine ebaõnnestus</translation>
     </message>
     <message>
-        <location line="+135"/>
+        <location line="+142"/>
         <source>Virtual</source>
         <translation>Virtuaalne</translation>
     </message>
@@ -511,13 +520,13 @@ Vali teine nimi.</translation>
         <location line="+4"/>
         <location line="+30"/>
         <location line="+32"/>
-        <location line="+762"/>
+        <location line="+764"/>
         <location line="+8"/>
         <source>Error</source>
         <translation>Viga</translation>
     </message>
     <message>
-        <location line="-935"/>
+        <location line="-937"/>
         <location line="+17"/>
         <location line="+29"/>
         <location line="+10"/>
@@ -533,18 +542,24 @@ Vali teine nimi.</translation>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+707"/>
+        <location line="+709"/>
         <location line="+103"/>
         <source>Cancelled</source>
         <translation>Tühistatud</translation>
     </message>
     <message>
-        <location line="-3141"/>
+        <location line="-4044"/>
+        <location line="+3939"/>
+        <source>Results Backup</source>
+        <translation>Tulemuste varukoopia</translation>
+    </message>
+    <message>
+        <location line="-3070"/>
         <source>The source folder does not exist.</source>
         <translation>Lähtekaust ei eksisteeri.</translation>
     </message>
     <message>
-        <location line="+1528"/>
+        <location line="+1560"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Kaasa alamkaustad: %1 → %2</translation>
     </message>
@@ -622,20 +637,20 @@ Vali teine nimi.</translation>
     <message>
         <location line="+109"/>
         <location line="+2"/>
-        <location line="+454"/>
+        <location line="+456"/>
         <source>Link not found.</source>
         <translation>Linki ei leitud.</translation>
     </message>
     <message>
-        <location line="-441"/>
+        <location line="-443"/>
         <location line="+2"/>
         <location line="+174"/>
-        <location line="+277"/>
+        <location line="+279"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>Nii lähte- kui ka sihtseade peavad olema kataloogiseadmed.</translation>
     </message>
     <message>
-        <location line="-409"/>
+        <location line="-411"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>Teisalda</translation>
@@ -649,34 +664,32 @@ Vali teine nimi.</translation>
     <message>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+269"/>
+        <location line="+271"/>
         <source>Conflict</source>
         <translation>Konflikt</translation>
     </message>
     <message>
-        <location line="-148"/>
-        <location line="+271"/>
+        <location line="-150"/>
+        <location line="+273"/>
         <source>Source not available: %1</source>
         <translation>Allikas pole saadaval: %1</translation>
     </message>
     <message>
-        <location line="-266"/>
-        <location line="+270"/>
+        <location line="-268"/>
+        <location line="+272"/>
         <source>Target not available: %1</source>
         <translation>Sihtkoht pole saadaval: %1</translation>
     </message>
     <message>
-        <location line="-215"/>
         <source>Archive</source>
-        <translation>Arhiiv</translation>
+        <translation type="vanished">Arhiiv</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Backup</source>
-        <translation>Varukoopia</translation>
+        <translation type="vanished">Varukoopia</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="-211"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
         <translation>Ebapiisav kettaruum - Nõutav: %1, Saadaval: %2, Puudub: %3</translation>
     </message>
@@ -814,7 +827,7 @@ Vali teine nimi.</translation>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2870"/>
+        <location filename="../core/collection.cpp" line="+2884"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation>See kaust sisaldab mälu režiimi kogumisfaile, kuid olete praegu faili režiimis.&lt;br/&gt;Lülituge mälu režiimi või valige teine kaust.</translation>
     </message>
@@ -1784,7 +1797,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2346"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2347"/>
         <source>Include Checksum</source>
         <translation>Kaasa kontrollsumma</translation>
     </message>
@@ -4443,7 +4456,7 @@ Kas soovite selle ikkagi salvestada (kataloog oleks tühi)?</translation>
     <message>
         <location line="-48"/>
         <source>Back up</source>
-        <translation>Varundus</translation>
+        <translation>Varukoopia</translation>
     </message>
     <message>
         <location line="-160"/>
@@ -4694,7 +4707,7 @@ prügikasti?</translation>
         <translation>Vali teine nimi ja proovi uuesti.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-618"/>
+        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-619"/>
         <source>The catalog is already assigned to this Virtual device.</source>
         <translation>Kataloog on juba sellele virtuaalsele seadmele määratud.</translation>
     </message>
@@ -4704,7 +4717,7 @@ prügikasti?</translation>
         <translation>Kas soovid selle kataloogi sellelt virtuaalseadmelt eemaldada?</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+40"/>
         <source>Deletion failed</source>
         <translation>Kustutamine ebaõnnestus</translation>
     </message>
@@ -6550,25 +6563,19 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Kõik</translation>
     </message>
     <message>
-        <location line="-19"/>
-        <location line="+264"/>
         <source>Backup</source>
-        <translation>Varukoopia</translation>
+        <translation type="vanished">Varukoopia</translation>
     </message>
     <message>
-        <location line="-263"/>
-        <location line="+262"/>
         <source>Archive</source>
-        <translation>Arhiiv</translation>
+        <translation type="vanished">Arhiiv</translation>
     </message>
     <message>
-        <location line="-261"/>
-        <location line="+262"/>
         <source>Results Copy</source>
-        <translation>Tulemuste koopia</translation>
+        <translation type="vanished">Tulemuste koopia</translation>
     </message>
     <message>
-        <location line="-250"/>
+        <location line="-5"/>
         <source>Filter</source>
         <translation>Filter</translation>
     </message>
@@ -6730,7 +6737,25 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Tühista</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="-513"/>
+        <location line="+264"/>
+        <source>Catalog Backup</source>
+        <translation>Kataloogi varukoopia</translation>
+    </message>
+    <message>
+        <location line="-263"/>
+        <location line="+262"/>
+        <source>Catalog Archive</source>
+        <translation>Kataloogi arhiiv</translation>
+    </message>
+    <message>
+        <location line="-261"/>
+        <location line="+262"/>
+        <source>Results Backup</source>
+        <translation>Tulemuste varukoopia</translation>
+    </message>
+    <message>
+        <location line="+255"/>
         <source>Preview Archive</source>
         <translation>Arhiivi eelvaade</translation>
     </message>
@@ -6841,17 +6866,15 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Tüüp</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Backup</source>
-        <translation>Varukoopia</translation>
+        <translation type="vanished">Varukoopia</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Archive</source>
-        <translation>Arhiiv</translation>
+        <translation type="vanished">Arhiiv</translation>
     </message>
     <message>
-        <location line="-95"/>
+        <location line="-88"/>
         <source>Source</source>
         <translation>Allikas</translation>
     </message>
@@ -6881,7 +6904,17 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>nt Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+18"/>
+        <source>Catalog Backup</source>
+        <translation>Kataloogi varukoopia</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Catalog Archive</source>
+        <translation>Kataloogi arhiiv</translation>
+    </message>
+    <message>
+        <location line="+9"/>
         <source>Folders</source>
         <translation>Kaustad</translation>
     </message>
@@ -7573,12 +7606,12 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <location line="+62"/>
         <location line="+28"/>
         <location line="+68"/>
-        <location line="+39"/>
+        <location line="+47"/>
         <source>Cancel</source>
         <translation>Tühista</translation>
     </message>
     <message>
-        <location line="-168"/>
+        <location line="-176"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by file type:</source>
         <translation>Tükelda &lt;b&gt;%1&lt;/b&gt; alamkataloogideks failitüübi järgi:</translation>
     </message>
@@ -7639,13 +7672,13 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     </message>
     <message>
         <location line="+13"/>
-        <location line="+110"/>
+        <location line="+118"/>
         <location line="+22"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location line="-121"/>
+        <location line="-129"/>
         <source>Unassign Device</source>
         <translation>Eemalda seadme määrang</translation>
     </message>
@@ -7660,7 +7693,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Eemalda määrang</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Delete Device</source>
         <translation>Kustuta seade</translation>
     </message>
@@ -7671,6 +7704,11 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     </message>
     <message>
         <location line="+9"/>
+        <source>%1 Backup link(s) using this device will also be deleted.</source>
+        <translation>%1 Varukoopia link(i), mis kasutavad seda seadet, kustutatakse samuti.</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Yes</source>
         <translation>Jah</translation>
     </message>
@@ -7713,7 +7751,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Kataloogid</translation>
     </message>
     <message>
-        <location line="-486"/>
+        <location line="-494"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME kontrollimine ebaõnnestus:&lt;br/&gt;%1</translation>
     </message>
@@ -7733,7 +7771,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
         <translation>Kas tükeldada &lt;b&gt;%1&lt;/b&gt; alamkataloogideks alamkausta järgi?&lt;br/&gt;&lt;br/&gt;See loob ühe alamkataloogi iga vahetu alamkausta kohta ja eemaldab algse kataloogi. Seda toimingut ei saa tagasi võtta.</translation>
     </message>
     <message>
-        <location line="+227"/>
+        <location line="+235"/>
         <source>MIME Verification Complete</source>
         <translation>MIME kontroll lõpetatud</translation>
     </message>
@@ -7784,7 +7822,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     </message>
     <message>
         <location line="+29"/>
-        <location line="+154"/>
+        <location line="+155"/>
         <source>No devices</source>
         <translation>Seadmed puuduvad</translation>
     </message>
@@ -7792,7 +7830,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+104"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+105"/>
         <source>Update</source>
         <translation>Värskenda</translation>
     </message>
@@ -8346,7 +8384,7 @@ Kontrollige, et lähtekaust (%1) on õige või et seade on lähtekausta ühendat
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-3936"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-3970"/>
         <source>Exact Phrase</source>
         <translation>Täpne fraas</translation>
     </message>

@@ -213,9 +213,9 @@ ColumnLayout {
                 valueRole: "value"
                 model: [
                     { value: "All",     text: qsTr("All")     },
-                    { value: "Backup",  text: qsTr("Backup")  },
-                    { value: "Archive", text: qsTr("Archive") },
-                    { value: "ResultsCopy", text: qsTr("Results Copy") }   // BKP-F32
+                    { value: "Backup",  text: qsTr("Catalog Backup")  },   // BKP-F45
+                    { value: "Archive", text: qsTr("Catalog Archive") },
+                    { value: "ResultsCopy", text: qsTr("Results Backup") }   // BKP-F32
                 ]
                 onActivated: {
                     root.mappingTypeFilter = currentValue
@@ -476,8 +476,8 @@ ColumnLayout {
                         Layout.fillWidth: true
                     }
                     Controls.Label {
-                        text:  modelData.mappingType === "Archive" ? qsTr("Archive")
-                             : modelData.mappingType === "ResultsCopy" ? qsTr("Results Copy") : qsTr("Backup")
+                        text:  modelData.mappingType === "Archive" ? qsTr("Catalog Archive")
+                             : modelData.mappingType === "ResultsCopy" ? qsTr("Results Backup") : qsTr("Catalog Backup")
                         color: modelData.mappingType === "Archive"
                                ? Kirigami.Theme.neutralTextColor
                                : Kirigami.Theme.positiveTextColor

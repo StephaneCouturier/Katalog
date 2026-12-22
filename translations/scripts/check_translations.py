@@ -13,7 +13,8 @@ It never modifies any file (SpecLanguages.md LNG-C11). It reports:
     - key term: the English source contains a key term, but the translation
       contains none of the accepted forms ("stems") of its approved word (LNG-F8/F10)
     - forbidden: the translation contains a word the glossary rejects for a
-      key term found in the source (LNG-F10)
+      key term found in the source (LNG-F10). The source match is wider here:
+      word forms (tagged, Searching), "Back up", camelCase parts (NewCatalog)
     - Katalog: the source contains "Katalog" but the translation does not (LNG-F9)
     - script: a letter from an alphabet the language does not use, or a word
       mixing look-alike alphabets: Latin, Cyrillic, Greek (LNG-F11)
@@ -87,6 +88,25 @@ def source_pattern(term):
     return re.compile(r"\b" + t + r"(?:s|es)?\b")
 
 
+def loose_source_pattern(term):
+    """Wider English pattern, used only for the forbidden-word check: any word
+    starting with the term (tagged, Searching, pathname), a space or hyphen
+    inside it ("Back up"), and camelCase parts (NewCatalog, see split_camel).
+    The approved-stem check keeps source_pattern: a verb form such as "tagged"
+    may be translated without the noun's stem."""
+    t = re.escape(term.lower()).replace(r"\ ", r"\s+")
+    if term == "Catalog":
+        t = r"catalog"
+    elif term == "Backup":
+        t = r"back[\s-]?up"
+    return re.compile(r"\b" + t + r"\w*")
+
+
+def split_camel(text):
+    """'NewCatalog' -> 'New Catalog', so a camelCase part starts a word."""
+    return re.sub(r"(?<=[a-z])(?=[A-Z])", " ", text)
+
+
 def fold(text):
     """Lower case without accents, for word matching: the accent of a word can
     move when it is declined (Greek κατάλογος → καταλόγου)."""
@@ -157,16 +177,19 @@ def ts_pairs(path):
 def check_language(lang, path, known, glossary, findings, wanted):
     allowed = NON_LATIN.get(lang, set())
     patterns = {t: source_pattern(t) for t in known if t != "Katalog"}
+    loose = {t: loose_source_pattern(t) for t in known if t != "Katalog"}
     for src, text in ts_pairs(path):
         low_src, low = src.lower(), fold(text)
+        loose_src = split_camel(src).lower()
         quoted = src if len(src) <= 90 else src[:87] + "..."
 
         if "term" in wanted and glossary:
             for term, rx in patterns.items():
                 g = glossary.get(term)
-                if not g or not rx.search(low_src):
+                if not g or not loose[term].search(loose_src):
                     continue
-                if g["stems"] and not any(s in low for s in g["stems"]):
+                if (rx.search(low_src) and g["stems"]
+                        and not any(s in low for s in g["stems"])):
                     findings[lang]["key term"].append(
                         f"[{term} → {g['approved']}] {quoted!r} → {text!r}")
                 bad = [w for w in g["forbidden"] if w in low]

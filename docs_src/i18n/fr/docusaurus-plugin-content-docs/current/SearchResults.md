@@ -116,8 +116,8 @@ La liste à côté de *Exporter* permet de choisir une action, et le bouton vois
 
 Une fois le dossier choisi, Katalog :
 * enregistre les résultats comme catalogue, comme *Exporter vers le catalogue*,
-* crée un catalogue du dossier choisi, nommé *Results_copy_* suivi de la date et de l'heure, sous un périphérique virtuel *Copie de résultats*,
-* crée un lien *Copie de résultats* entre les deux, ouvre la page [Sauvegarde](BackUp#results-copy) et lance la copie.
+* crée un catalogue du dossier choisi, nommé *Results_backup_* suivi de la date et de l'heure, sous un périphérique virtuel *Sauvegarde de résultats*,
+* crée un lien *Sauvegarde de résultats* entre les deux, ouvre la page [Sauvegarde](BackUp#results-copy) et lance la copie.
 
 Chaque fichier est copié avec son **chemin de dossier complet**, si bien que des fichiers de même nom n'entrent jamais en collision : `/media/USB/Photos/2024/a.jpg` copié vers `/media/Copie` devient `/media/Copie/media/USB/Photos/2024/a.jpg` ; sous Windows, `C:/Users/moi/a.jpg` copié vers `D:/Copie` devient `D:/Copie/C/Users/moi/a.jpg`.
 

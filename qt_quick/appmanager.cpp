@@ -1696,11 +1696,11 @@ int AppManager::createResultsCopyLink(const QString &targetFolder)
     // Target: an actual catalog whose root is the chosen folder (BKP-F37). Its name
     // carries no translated text; it is filled by the target refresh of the run.
     const int holderId = collection->getOrCreateHolderDevice(
-        Collection::RESULTS_COPY_DEVICE_PARAMETER, tr("Results Copy"));
+        Collection::RESULTS_COPY_DEVICE_PARAMETER, tr("Results Backup"));
     Device *target = new Device();
     target->generateDeviceID();
     target->type     = "Catalog";
-    target->name     = QStringLiteral("Results_copy_") + timestamp;
+    target->name     = QStringLiteral("Results_backup_") + timestamp;
     target->groupID  = 1;
     target->parentID = holderId;
     target->path     = folder;
@@ -1727,14 +1727,16 @@ int AppManager::createResultsCopyLink(const QString &targetFolder)
 
     // The link: Skip, Include empty off, strictCopy on, Catalog mode (BKP-F42, BKP-F32)
     BackupMappingManager manager(m_connectionName);
-    const QList<int> before = manager.getAllMappingIds();
+    // getAllMappingIds() lists Backup links only: list every type to find the new one.
+    const MappingFilter allTypes(MappingFilter::None, -1, QStringLiteral("All"));
+    const QList<int> before = manager.getFilteredMappingIds(allTypes);
     if (!manager.createMapping(sourceName + QStringLiteral(" -> ") + targetName, kResultsCopyType,
                                sourceId, targetId, true, QStringLiteral("Skip"), false, false)) {
         refreshDeviceList();
         return -1;
     }
     int mappingId = -1;
-    for (int id : manager.getAllMappingIds())
+    for (int id : manager.getFilteredMappingIds(allTypes))
         if (!before.contains(id) && id > mappingId)
             mappingId = id;
     collection->saveMappingTableToFile();
@@ -2797,6 +2799,29 @@ QVariantMap AppManager::checkDeviceDeleteAllowed(int deviceId) const
     return result;
 }
 //----------------------------------------------------------------------
+int AppManager::countBackupLinksForDevice(int deviceId) const
+{
+    // The device itself, and for a catalog its virtual assignment rows, which
+    // Device::deleteDevice() removes together with their links (BKP-F44).
+    Device dev;
+    dev.ID = deviceId;
+    dev.loadDevice(m_connectionName);
+    QSet<int> ids { deviceId };
+    if (dev.type == QLatin1String("Catalog")) {
+        for (const Device::DeviceTreeNode &n : Device::loadDeviceTree(m_connectionName, 0))
+            if (n.type == QLatin1String("Catalog") && n.externalId == dev.externalID)
+                ids.insert(n.id);
+    }
+
+    BackupMappingManager manager(m_connectionName);
+    int count = 0;
+    for (const MappingInfo &m : manager.getFilteredMappings(
+             MappingFilter(MappingFilter::None, -1, QStringLiteral("All"))))
+        if (ids.contains(m.sourceDeviceId) || ids.contains(m.targetDeviceId))
+            ++count;
+    return count;
+}
+//----------------------------------------------------------------------
 QString AppManager::deleteDevice(int deviceId)
 {
     const QString conn = m_connectionName;
@@ -2826,9 +2851,11 @@ QString AppManager::deleteDevice(int deviceId)
         parent.updateParentsNumbers();
     }
 
-    // Persist to files
+    // Persist to files (links using the device were deleted with it, BKP-F44)
     collection->saveDeviceTableToFile();
     collection->saveStorageTableToFile();
+    collection->saveMappingTableToFile();
+    emit backupMappingsChanged();
 
     // In Memory mode, move the catalog index files to trash
     if (dev.type == "Catalog") {
@@ -2881,6 +2908,11 @@ QVariantList AppManager::getDeviceList(const QString &viewFilter, int scopeDevic
     const bool wantStorageDetail = (viewFilter == QLatin1String("Storage"));
     const bool wantCatalogDetail = (viewFilter == QLatin1String("Catalogs"));
 
+    // Catalogs under the Results Copy holder are generated targets: deleted, never
+    // unassigned, like Search Results catalogs (SRS-F16). Read by ID, so a rename holds.
+    const int resultsCopyHolderId = collection->getHolderDeviceId(
+        QString::fromLatin1(Collection::RESULTS_COPY_DEVICE_PARAMETER));
+
     QVariantList result;
     result.reserve(nodes.size());
 
@@ -2908,6 +2940,8 @@ QVariantList AppManager::getDeviceList(const QString &viewFilter, int scopeDevic
         item[QStringLiteral("groupId")]       = n.groupId;
         item[QStringLiteral("externalId")]    = n.externalId;
         item[QStringLiteral("comment")]       = n.comment;
+        item[QStringLiteral("generated")]     = (n.path == QLatin1String("EXPORT"))
+            || (resultsCopyHolderId > 0 && n.parentId == resultsCopyHolderId);
         // Used space is not stored; K2 derives it the same way
         // (mainwindow_tab_device_pr.cpp:1519).
         item[QStringLiteral("usedSpace")]     = n.totalSpace - n.freeSpace;
@@ -5600,7 +5634,9 @@ void AppManager::executeBackupJob(int mappingId)
         setRunningBackupMappingId(-1);
         emit backupNotification(
             StatusBarMessageBuilder()
-                .setOperation(isArchive ? tr("Archive") : tr("Backup"))
+                .setOperation(isArchive ? tr("Catalog Archive")
+                              : mapping.mappingType == kResultsCopyType ? tr("Results Backup")
+                              : tr("Catalog Backup"))   // BKP-F45
                 .setStatus(tr("Cancelled"))
                 .build()
             + QStringLiteral(" | \u26a0 ")

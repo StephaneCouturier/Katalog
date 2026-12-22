@@ -21,12 +21,12 @@ Un **lien** associe un catalogue **source** à un catalogue **cible**, où ses f
 
 Katalog compare les deux catalogues pour trouver les fichiers de la source **absents de la cible**, puis les copie ou les déplace. Il n'a besoin d'aucun outil externe.
 
-### Sauvegarde ou Archive {#type}
+### Sauvegarde de catalogue ou Archive de catalogue {#type}
 
 | Type | Opération | Objectif |
 |------|-----------|----------|
-| **Sauvegarde** | **Copie** les fichiers manquants vers la cible. | La source n'est jamais modifiée. L'objectif est la redondance et la récupération. |
-| **Archive** | **Déplace** les fichiers vers la cible. | Chaque fichier est supprimé de la source une fois sa copie confirmée. L'objectif est de libérer la source, pour un stockage à long terme. Les dossiers vides laissés dans la source ne sont **pas** supprimés. |
+| **Sauvegarde de catalogue** | **Copie** les fichiers manquants vers la cible. | La source n'est jamais modifiée. L'objectif est la redondance et la récupération. |
+| **Archive de catalogue** | **Déplace** les fichiers vers la cible. | Chaque fichier est supprimé de la source une fois sa copie confirmée. L'objectif est de libérer la source, pour un stockage à long terme. Les dossiers vides laissés dans la source ne sont **pas** supprimés. |
 
 Une sauvegarde :
 * recrée la structure de dossiers de la source sur la cible, puis copie les fichiers manquants,
@@ -35,8 +35,8 @@ Une sauvegarde :
 
 Un archivage sur le même système de fichiers déplace les fichiers instantanément ; entre systèmes de fichiers différents, chaque fichier est copié, puis supprimé de la source une fois la copie terminée. Si la copie échoue, le fichier source reste intact.
 
-### Copie de résultats {#results-copy}
-Un lien **Copie de résultats** est créé par *Copier les fichiers* sur la page [Résultats de recherche](SearchResults#copy-files) : sa source est le catalogue des résultats, sa cible un catalogue du dossier choisi. Il **copie** les fichiers trouvés, qui peuvent venir de plusieurs périphériques, dans ce dossier, chacun avec son chemin de dossier complet. Par rapport à une sauvegarde :
+### Sauvegarde de résultats {#results-copy}
+Un lien **Sauvegarde de résultats** est créé par *Copier les fichiers* sur la page [Résultats de recherche](SearchResults#copy-files) : sa source est le catalogue des résultats, sa cible un catalogue du dossier choisi. Il **copie** les fichiers trouvés, qui peuvent venir de plusieurs périphériques, dans ce dossier, chacun avec son chemin de dossier complet. Par rapport à une sauvegarde :
 * le catalogue cible est toujours mis à jour avant la copie, et le catalogue des résultats jamais,
 * un fichier illisible (périphérique non connecté, fichier déplacé ou supprimé depuis la recherche) est ignoré, les autres sont copiés, et le [rapport](#run) liste chaque fichier ignoré comme *Erreur*,
 * un fichier déjà présent dans la cible n'est jamais écrasé : relancer le lien **reprend** une copie annulée ou incomplète, seul ce qui manque est copié,
@@ -63,9 +63,9 @@ Ces fichiers renommés restent sur la cible et occupent de l'espace : ils se net
 
 | Opération | Espace nécessaire sur la cible | Effet sur la source |
 |-----------|-------------------------------|---------------------|
-| **Sauvegarde** | Tous les fichiers à copier. | Aucun. |
-| **Archive, même système de fichiers** | Aucun : les fichiers sont seulement déplacés. | Espace libéré. |
-| **Archive, autre système de fichiers** | Tous les fichiers à déplacer. | Espace libéré après la suppression de chaque fichier. |
+| **Sauvegarde de catalogue** | Tous les fichiers à copier. | Aucun. |
+| **Archive de catalogue, même système de fichiers** | Aucun : les fichiers sont seulement déplacés. | Espace libéré. |
+| **Archive de catalogue, autre système de fichiers** | Tous les fichiers à déplacer. | Espace libéré après la suppression de chaque fichier. |
 | **Conflits** ***Renommer l'ancien*** | Les fichiers renommés sont conservés : une copie de plus pour chacun. | Aucun. |
 
 L'[aperçu](#preview) vérifie l'espace disponible sur la cible et avertit lorsqu'il est insuffisant ou faible (moins de 512 Mo restants après l'opération). Une exécution est vérifiée à nouveau avant de démarrer : si l'espace est insuffisant, elle est refusée, et le message indique l'espace requis, disponible et manquant. Lorsque l'espace de la cible ne peut pas être lu (disques réseau ou virtuels), il n'y a pas de vérification.
@@ -76,7 +76,7 @@ La page liste les liens sous forme de cartes.
 ### Filtres
 | Filtre | Effet |
 |--------|-------|
-| *Type* | *Tous*, *Sauvegarde*, *Archive* ou *Copie de résultats*. |
+| *Type* | *Tous*, *Sauvegarde de catalogue*, *Archive de catalogue* ou *Sauvegarde de résultats*. |
 | *Filtre* | *Tous* les liens, ou uniquement ceux dont le périphérique sélectionné sur la page [Sélection](Selection) est la *Source* ou la *Cible*. |
 
 Une ligne au-dessus des cartes donne, pour le périphérique sélectionné, le nombre de liens, la taille de leurs sources et, pour les sauvegardes, le pourcentage **couvert** : la part des sources déjà présente dans les cibles.
@@ -101,7 +101,7 @@ Lorsqu'il n'y a encore aucun lien, la page l'indique et *Ajouter* crée le premi
 | *Catalogue source* | Le catalogue dont les fichiers sont sauvegardés. Son emplacement est affiché sous la sélection. |
 | *Catalogue cible* | Le catalogue où ils sont écrits. Son emplacement est affiché sous la sélection. |
 | *Nom* | Nom du lien. Le bouton à côté (*Générer le nom automatiquement*) crée `<source> -> <cible>`. |
-| *Type* | *Sauvegarde* (copie) ou *Archive* (déplacement), voir [ci-dessus](#type). |
+| *Type* | *Sauvegarde de catalogue* (copie) ou *Archive de catalogue* (déplacement), voir [ci-dessus](#type). |
 | *Dossiers* | *Inclure les vides* (coché par défaut) : les dossiers qui ne contiennent rien, ni fichier ni sous-dossier, sont aussi recréés sur la cible. Décoché, seuls les dossiers qui contiennent quelque chose sont créés. Cela ne supprime jamais un dossier déjà présent sur la cible. |
 | *Copie stricte* | *Reproduire exactement la structure des dossiers (par défaut)* : chaque fichier est copié à sa propre place, même si le même fichier se trouve déjà ailleurs dans la cible. Décoché, un fichier est ignoré lorsqu'un fichier de même nom et de même taille se trouve déjà n'importe où dans la cible : pas de doublons. Toujours désactivé pour une archive. |
 | *En cas de conflit* | Voir [conflits](#conflicts). |

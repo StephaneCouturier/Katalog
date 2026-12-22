@@ -93,6 +93,15 @@ public:
      */
     int getOrCreateHolderDevice(const QString &parameterName, const QString &displayName);
 
+    /**
+     * @brief Read-only: the holder device remembered under parameterName
+     *        (SpecSearchResults.md SRS-C8). Never creates or adopts anything.
+     * @param remembered Set to true when a parameter row exists, even if its
+     *        device no longer does.
+     * @return The holder's device ID, or 0 when none is remembered or it is gone.
+     */
+    int getHolderDeviceId(const QString &parameterName, bool *remembered = nullptr) const;
+
     //Database management
     QString databaseMode;
     QString databaseType;
