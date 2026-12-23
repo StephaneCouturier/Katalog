@@ -6557,7 +6557,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation type="vanished">synkroniserad</translation>
     </message>
     <message>
-        <location filename="../qt_quick/PageBackupForm.qml" line="+154"/>
+        <location filename="../qt_quick/PageBackupForm.qml" line="+150"/>
         <source>Cancelled</source>
         <translation>Avbruten</translation>
     </message>
@@ -6588,12 +6588,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     </message>
     <message>
         <location line="+1"/>
-        <location line="+674"/>
+        <location line="+634"/>
         <source>Errors: %1</source>
         <translation>Fel: %1</translation>
     </message>
     <message>
-        <location line="-646"/>
+        <location line="-606"/>
         <source>Exported to: %1</source>
         <translation>Exporterad till: %1</translation>
     </message>
@@ -6627,44 +6627,41 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     </message>
     <message>
         <location line="+6"/>
-        <location line="+306"/>
+        <location line="+266"/>
         <source>Source</source>
         <translation>Källa</translation>
     </message>
     <message>
-        <location line="-305"/>
-        <location line="+356"/>
+        <location line="-265"/>
+        <location line="+316"/>
         <source>Target</source>
         <translation>Mål</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+59"/>
+        <location line="-295"/>
+        <location line="+19"/>
         <source>Run listed links</source>
         <translation>Kör listade länkar</translation>
     </message>
     <message>
-        <location line="-49"/>
+        <location line="-9"/>
         <source>Update catalogs</source>
         <translation>Uppdatera kataloger</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>All files of &quot;%1&quot; were moved.</source>
-        <translation>Alla filer i &apos;%1&apos; har flyttats.</translation>
+        <translation type="vanished">Alla filer i &apos;%1&apos; har flyttats.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>All files of &quot;%1&quot; were copied.</source>
-        <translation>Alla filer i &apos;%1&apos; har kopierats.</translation>
+        <translation type="vanished">Alla filer i &apos;%1&apos; har kopierats.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Delete this link and its two catalogs? No file is deleted.</source>
-        <translation>Ta bort den här länken och dess två kataloger? Inga filer tas bort.</translation>
+        <translation type="vanished">Ta bort den här länken och dess två kataloger? Inga filer tas bort.</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+15"/>
         <source>Continue</source>
         <translation>Fortsätt</translation>
     </message>
@@ -6792,33 +6789,32 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Replikera mappar</translation>
     </message>
     <message>
-        <location line="-517"/>
-        <location line="+27"/>
+        <location line="-490"/>
         <location line="+442"/>
         <source>Cancel</source>
         <translation>Avbryt</translation>
     </message>
     <message>
-        <location line="-555"/>
-        <location line="+306"/>
+        <location line="-515"/>
+        <location line="+266"/>
         <source>Catalog Backup</source>
         <translation>Katalogsäkerhetskopia</translation>
     </message>
     <message>
-        <location line="-305"/>
-        <location line="+303"/>
+        <location line="-265"/>
+        <location line="+263"/>
         <source>Catalog Archive</source>
         <translation>Katalogarkiv</translation>
     </message>
     <message>
-        <location line="-302"/>
-        <location line="+304"/>
+        <location line="-262"/>
+        <location line="+264"/>
         <source>Results Backup</source>
         <translation>Resultatsäkerhetskopia</translation>
     </message>
     <message>
-        <location line="-303"/>
-        <location line="+302"/>
+        <location line="-263"/>
+        <location line="+262"/>
         <source>Results Archive</source>
         <translation>Resultatarkiv</translation>
     </message>
@@ -6877,14 +6873,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Exportera till CSV</translation>
     </message>
     <message>
-        <location line="-543"/>
-        <location line="+551"/>
+        <location line="+8"/>
         <source>Delete</source>
         <translation>Ta bort</translation>
     </message>
     <message>
-        <location line="-559"/>
-        <location line="+567"/>
+        <location line="+8"/>
         <source>Delete link</source>
         <translation>Ta bort länk</translation>
     </message>

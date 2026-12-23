@@ -155,6 +155,20 @@ Some ideas of developments for this screen:
 ```
 
 ---
+## Release reviews {#release-review}
+
+Before (or just after) each release, a **review page** lists the user
+documentation sections that changed since the previous release, each with a
+link and a short summary. It lets the maintainer, or users willing to help,
+review only what changed instead of whole pages.
+
+- One page per release: `development/Dev-DocReview-<version>.md`, English only,
+  built from `git diff v<previous>..HEAD` on `docs_src/docs/` (feature pages only).
+- New sections are marked **NEW**; wording-only changes are grouped at the end.
+- The `documentation` agent prepares it on request.
+
+Current: [Documentation review 3.1](Dev-DocReview-3.1).
+
 ## Docusaurus rendering
 
 This project uses **Docusaurus `^3.10.0`** (configured in `package.json`).

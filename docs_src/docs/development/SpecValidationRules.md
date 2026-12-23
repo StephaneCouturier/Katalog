@@ -186,12 +186,12 @@ neighbouring folders. Rules use the `P` prefix.
 
 | # | Rule | Applies to | Status |
 |---|------|------------|--------|
-| P1 | `P2`–`P5` apply to every K3 folder or file dialog opened by a "Select the path"-style button or a drawer action: Create (source path, per-catalog exclude folder, global exclude directory); Device edit (path, exclude folder); Tags (folder); Settings (image folder, export to folder, import file, import folder); drawer Open → SQLite Database and Open → Collection Folder. Each listed dialog is a separate dialog for `P3`. | K3 (`qt_quick/`) | [Implemented] |
+| P1 | `P2`–`P5` apply to **every** K3 folder or file dialog, whatever opens it (a "Select the path"-style button, a drawer action, a batch action), except the exceptions written in this table (`P6`). Each dialog is a separate dialog for `P3`: it remembers only its own pick. Known dialogs on 2026-12-23: Create (source path, per-catalog exclude folder, global exclude directory); Device edit (path, exclude folder); Tags (folder); Search (connected drive); Settings (image folder, export to folder, import file, import folder); Search results *Copy files* and *Move files* (two separate dialogs, `SpecSearchResults.md` SRS-F12, SRS-F18); drawer Open → SQLite Database, Open → Collection Folder. A new dialog follows `P2`–`P5` without being added here. *(Amended 2026-12-23 by the user: "keep the last folder, consistently across the app" — the rule went from a list of dialogs to every dialog.)* | K3 (`qt_quick/`) | [Implemented] |
 | P2 | If the dialog's related field holds a path, the dialog opens on that path. For a file picker whose field holds a file, it opens on that file's folder. | Dialogs in `P1` | [Implemented] |
 | P3 | If the related field is empty, or the dialog has no related field, the dialog opens on the last folder picked in **that same dialog** during the current session. For a file picker, the picked folder is the folder containing the picked file. Cancelling a dialog does not change its remembered folder. | Dialogs in `P1` | [Implemented] |
 | P4 | If nothing has been picked in that dialog yet this session, it opens on the collection browse folder: the `.db` file's folder in File mode, the collection folder in Memory mode, the user's home folder in Hosted mode (`AppManager::getCollectionBrowsePath`). | Dialogs in `P1` | [Implemented] |
 | P5 | The remembered folder of `P3` is never persisted: no settings key is written, and it is forgotten when K3 closes. | K3 (`qt_quick/`) | [Implemented] |
-| P6 | Settings "Export to SQLite file" is outside `P1`. Its save dialog keeps proposing `<browse folder>/export.db` (`SpecCollectionExport.md` CEX-F3). | K3 (`qt_quick/`) | [Implemented] |
+| P6 | Settings "Export to SQLite file" is outside `P1`. Its save dialog keeps proposing `<browse folder>/export.db` (`SpecCollectionExport.md` CEX-F3). Drawer New → SQLite Database is outside `P1` too: its save dialog keeps proposing `<browse folder>/katalog.db`. *(Decided 2026-12-23 by the user: the location of a database or collection is a different thing from where user files go, so these dialogs do not take a remembered folder.)* | K3 (`qt_quick/`) | [Implemented] |
 | P7 | K2 (`qt_widgets/`) is out of scope and unchanged: `QFileDialog::getExistingDirectory` uses the field's path or the system default. This rule adds no user-visible string and no `core/` change. | K2, `core/` | [Implemented] |
 
 ## Copy style
@@ -340,6 +340,10 @@ For the picker start folder rules (P*), in K3:
   folder, because each dialog remembers only its own pick. Pick a file in Open →
   SQLite Database, reopen it: it opens on that file's folder. Open a dialog,
   browse elsewhere, cancel, reopen: it opens where it opened before.
+- P1 — open every dialog listed in P1 (including Search connected drive, Search
+  results *Copy files* / *Move files*, drawer New → SQLite Database) and check
+  P2–P5 on each. Pick a folder in *Copy files* (cancel the options dialog), run
+  *Copy files* again: it opens on that folder; *Move files* does not.
 - P4 — just after starting K3, open each P1 dialog with its field empty. File
   mode: the `.db` file's folder. Memory mode: the collection folder. Hosted mode:
   the home folder.

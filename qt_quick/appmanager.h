@@ -424,7 +424,7 @@ public slots:
     Q_INVOKABLE QString      deleteDevice(int deviceId);
     // Backup page links that deleting this device also deletes (BKP-F44 warning)
     Q_INVOKABLE int          countBackupLinksForDevice(int deviceId) const;
-    // Deletes a results link's two catalogs, and so the link (BKP-F39, BKP-F44).
+    // Deletes a results link's two catalogs, and so the link (BKP-F48, BKP-F44).
     // No file on disk is touched. Returns "" or an error message.
     Q_INVOKABLE QString      deleteResultsLink(int mappingId);
 
@@ -674,9 +674,6 @@ signals:
     void backupProgress(int filesDone, int totalFiles, qint64 bytesCopied, qint64 totalBytes, const QString &currentFile);
     void backupReportChanged();
     void backupFinished(int copiedCount, int movedCount, int renamedCount, int conflictCount, int errorCount, qint64 totalBytesCopied, bool wasCancelled);
-    // Results Backup / Results Archive links completed with nothing left over:
-    // list of { mappingId, mappingName, moved } offered for deletion (BKP-F39)
-    void resultsCleanupOffered(const QVariantList &offers);
     void backupNotification(const QString &message, bool isError);
     void backupCsvExported(const QString &filePath);
     void updateBeforeBackupChanged();
@@ -777,11 +774,11 @@ private:
     BackupJobStoppable     *m_backupJob             = nullptr;
     QThread                *m_backupThread          = nullptr;
     bool                    m_backupIsArchive        = false;
-    // Skip-mode conflicts of the running link: left over, never passed to the job (BKP-F39)
+    // Skip-mode conflicts of the running link: left over, never passed to the job (BKP-F48)
     int                     m_backupSkippedConflicts = 0;
-    // Results links whose last run left nothing over, offered for deletion once the
-    // run or the listed-links sequence ends (BKP-F39)
-    QList<int>              m_resultsCleanupOffers;
+    // Results links whose first run ended clean with delete when done: deleted once the
+    // run or the listed-links sequence ends (BKP-F48)
+    QList<int>              m_resultsLinksToDelete;
     void                    deleteFinishedResultsLinks();
     QSet<int>               m_resultsAutoDeleteIds;     // links created with delete when done, until their first run (BKP-F48)
     bool                    m_backupAutoDelete = false; // the running link is on its first run with delete when done

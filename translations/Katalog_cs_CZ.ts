@@ -6557,7 +6557,7 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
         <translation type="vanished">synchronizováno</translation>
     </message>
     <message>
-        <location filename="../qt_quick/PageBackupForm.qml" line="+154"/>
+        <location filename="../qt_quick/PageBackupForm.qml" line="+150"/>
         <source>Cancelled</source>
         <translation>Zrušeno</translation>
     </message>
@@ -6588,12 +6588,12 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
     </message>
     <message>
         <location line="+1"/>
-        <location line="+674"/>
+        <location line="+634"/>
         <source>Errors: %1</source>
         <translation>Chyby: %1</translation>
     </message>
     <message>
-        <location line="-646"/>
+        <location line="-606"/>
         <source>Exported to: %1</source>
         <translation>Exportováno do: %1</translation>
     </message>
@@ -6627,44 +6627,41 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
     </message>
     <message>
         <location line="+6"/>
-        <location line="+306"/>
+        <location line="+266"/>
         <source>Source</source>
         <translation>Zdroj</translation>
     </message>
     <message>
-        <location line="-305"/>
-        <location line="+356"/>
+        <location line="-265"/>
+        <location line="+316"/>
         <source>Target</source>
         <translation>Cíl</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+59"/>
+        <location line="-295"/>
+        <location line="+19"/>
         <source>Run listed links</source>
         <translation>Spustit uvedené odkazy</translation>
     </message>
     <message>
-        <location line="-49"/>
+        <location line="-9"/>
         <source>Update catalogs</source>
         <translation>Aktualizovat katalogy</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>All files of &quot;%1&quot; were moved.</source>
-        <translation>Všechny soubory z „%1“ byly přesunuty.</translation>
+        <translation type="vanished">Všechny soubory z „%1“ byly přesunuty.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>All files of &quot;%1&quot; were copied.</source>
-        <translation>Všechny soubory z „%1“ byly zkopírovány.</translation>
+        <translation type="vanished">Všechny soubory z „%1“ byly zkopírovány.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Delete this link and its two catalogs? No file is deleted.</source>
-        <translation>Smazat tento odkaz a jeho dva katalogy? Žádný soubor se nesmaže.</translation>
+        <translation type="vanished">Smazat tento odkaz a jeho dva katalogy? Žádný soubor se nesmaže.</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+15"/>
         <source>Continue</source>
         <translation>Pokračovat</translation>
     </message>
@@ -6792,33 +6789,32 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
         <translation>Replikovat složky</translation>
     </message>
     <message>
-        <location line="-517"/>
-        <location line="+27"/>
+        <location line="-490"/>
         <location line="+442"/>
         <source>Cancel</source>
         <translation>Zrušit</translation>
     </message>
     <message>
-        <location line="-555"/>
-        <location line="+306"/>
+        <location line="-515"/>
+        <location line="+266"/>
         <source>Catalog Backup</source>
         <translation>Záloha katalogu</translation>
     </message>
     <message>
-        <location line="-305"/>
-        <location line="+303"/>
+        <location line="-265"/>
+        <location line="+263"/>
         <source>Catalog Archive</source>
         <translation>Archiv katalogu</translation>
     </message>
     <message>
-        <location line="-302"/>
-        <location line="+304"/>
+        <location line="-262"/>
+        <location line="+264"/>
         <source>Results Backup</source>
         <translation>Záloha výsledků</translation>
     </message>
     <message>
-        <location line="-303"/>
-        <location line="+302"/>
+        <location line="-263"/>
+        <location line="+262"/>
         <source>Results Archive</source>
         <translation>Archiv výsledků</translation>
     </message>
@@ -6877,14 +6873,12 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
         <translation>Exportovat do CSV</translation>
     </message>
     <message>
-        <location line="-543"/>
-        <location line="+551"/>
+        <location line="+8"/>
         <source>Delete</source>
         <translation>Smazat</translation>
     </message>
     <message>
-        <location line="-559"/>
-        <location line="+567"/>
+        <location line="+8"/>
         <source>Delete link</source>
         <translation>Smazat odkaz</translation>
     </message>

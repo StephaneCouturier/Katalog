@@ -6556,7 +6556,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">同期済み</translation>
     </message>
     <message>
-        <location filename="../qt_quick/PageBackupForm.qml" line="+154"/>
+        <location filename="../qt_quick/PageBackupForm.qml" line="+150"/>
         <source>Cancelled</source>
         <translation>キャンセル済み</translation>
     </message>
@@ -6587,12 +6587,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location line="+674"/>
+        <location line="+634"/>
         <source>Errors: %1</source>
         <translation>エラー: %1</translation>
     </message>
     <message>
-        <location line="-646"/>
+        <location line="-606"/>
         <source>Exported to: %1</source>
         <translation>エクスポート先: %1</translation>
     </message>
@@ -6626,44 +6626,41 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+6"/>
-        <location line="+306"/>
+        <location line="+266"/>
         <source>Source</source>
         <translation>ソース</translation>
     </message>
     <message>
-        <location line="-305"/>
-        <location line="+356"/>
+        <location line="-265"/>
+        <location line="+316"/>
         <source>Target</source>
         <translation>ターゲット</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+59"/>
+        <location line="-295"/>
+        <location line="+19"/>
         <source>Run listed links</source>
         <translation>リストのリンクを実行</translation>
     </message>
     <message>
-        <location line="-49"/>
+        <location line="-9"/>
         <source>Update catalogs</source>
         <translation>カタログを更新</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>All files of &quot;%1&quot; were moved.</source>
-        <translation>「%1」のすべてのファイルが移動されました。</translation>
+        <translation type="vanished">「%1」のすべてのファイルが移動されました。</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>All files of &quot;%1&quot; were copied.</source>
-        <translation>「%1」のすべてのファイルがコピーされました。</translation>
+        <translation type="vanished">「%1」のすべてのファイルがコピーされました。</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Delete this link and its two catalogs? No file is deleted.</source>
-        <translation>このリンクとその2つのカタログを削除しますか？ファイルは削除されません。</translation>
+        <translation type="vanished">このリンクとその2つのカタログを削除しますか？ファイルは削除されません。</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+15"/>
         <source>Continue</source>
         <translation>続行</translation>
     </message>
@@ -6791,33 +6788,32 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>フォルダを複製</translation>
     </message>
     <message>
-        <location line="-517"/>
-        <location line="+27"/>
+        <location line="-490"/>
         <location line="+442"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location line="-555"/>
-        <location line="+306"/>
+        <location line="-515"/>
+        <location line="+266"/>
         <source>Catalog Backup</source>
         <translation>カタログのバックアップ</translation>
     </message>
     <message>
-        <location line="-305"/>
-        <location line="+303"/>
+        <location line="-265"/>
+        <location line="+263"/>
         <source>Catalog Archive</source>
         <translation>カタログのアーカイブ</translation>
     </message>
     <message>
-        <location line="-302"/>
-        <location line="+304"/>
+        <location line="-262"/>
+        <location line="+264"/>
         <source>Results Backup</source>
         <translation>結果のバックアップ</translation>
     </message>
     <message>
-        <location line="-303"/>
-        <location line="+302"/>
+        <location line="-263"/>
+        <location line="+262"/>
         <source>Results Archive</source>
         <translation>結果のアーカイブ</translation>
     </message>
@@ -6876,14 +6872,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>CSV にエクスポート</translation>
     </message>
     <message>
-        <location line="-543"/>
-        <location line="+551"/>
+        <location line="+8"/>
         <source>Delete</source>
         <translation>削除</translation>
     </message>
     <message>
-        <location line="-559"/>
-        <location line="+567"/>
+        <location line="+8"/>
         <source>Delete link</source>
         <translation>リンクを削除</translation>
     </message>

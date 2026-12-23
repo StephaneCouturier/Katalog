@@ -6,7 +6,7 @@ version: "3.1"
 
 ## Summary
 This page describes the **Backup** page, where files are copied or moved from one catalog to another, using the data of the catalogs to know what is missing:
-* the [concepts](#concepts): links, backup and archive, conflicts, source mode,
+* the [concepts](#concepts): links, backup and archive, results backup and archive, conflicts, source mode,
 * the [list of links](#links), with their coverage and last run,
 * [creating and editing a link](#link-form),
 * [preview](#preview) and [run](#run) of a link, or of [all listed links](#run-listed),
@@ -21,33 +21,26 @@ A **link** associates a **source** catalog with a **target** catalog, where its 
 
 Katalog compares the two catalogs to find the files of the source **missing from the target**, then copies or moves them. It needs no external tool.
 
-### Catalog Backup or Catalog Archive {#type}
+### Link types {#type}
 
-| Type | Operation | Purpose |
-|------|-----------|---------|
-| **Catalog Backup** | **Copies** the missing files to the target. | The source is never changed. The goal is redundancy and recovery. |
-| **Catalog Archive** | **Moves** the files to the target. | Each file is removed from the source once its copy is confirmed. The goal is to free the source, for long-term storage. Empty folders left in the source are **not** deleted. |
+| Type | Created from | What it does |
+|------|--------------|--------------|
+| **Catalog Backup** | The [link form](#link-form) | **Copies** the files missing from the target, in the same folders as in the source. The source is never changed. |
+| **Catalog Archive** | The [link form](#link-form) | **Moves** the files to the target, to free the source. |
+| **Results Backup** | *Copy files* on [Search results](SearchResults#copy-files) | **Copies** the files found by a search into one folder. |
+| **Results Archive** | *Move files* on [Search results](SearchResults#move-files) | **Moves** the files found by a search into one folder. |
 
-A backup:
-* recreates the folder structure of the source on the target, then copies the missing files,
-* does **not** overwrite a file already in the target, even if it is different (see [conflicts](#conflicts)),
-* does **not** delete files of the target that are absent from the source.
+For every type:
+* a file already in the target is never overwritten (see [conflicts](#conflicts)),
+* files of the target that are not in the source are never deleted,
+* a moved file leaves its source only once its copy is complete; empty folders stay.
 
-An archive on the same file system moves the files instantly; across file systems, each file is copied, then deleted from the source once the copy is complete. If the copy fails, the source file is left untouched.
-
-### Results Backup {#results-copy}
-A **Results Backup** link is created by *Copy files* on the [Search results](SearchResults#copy-files) page: its source is the catalog of the results, its target a catalog of the folder chosen. It **copies** the files found, which may come from several devices, into that folder, each with its full folder path, or all directly in the folder when *Keep folder structure* was unticked (see [Copy files](SearchResults#copy-files)). Compared with a backup:
-* the target catalog is always updated before the copy, and the results catalog never is,
-* a file that cannot be read (device not connected, file moved or deleted since the search) is skipped, the others are copied, and the [report](#run) lists each file skipped as an *Error*,
-* a file already in the target is never overwritten, so running the link again **resumes** a copy that was cancelled or incomplete: only what is missing is copied,
-* when *Delete the link and its two catalogs when done* was ticked and the **first run** ends with nothing left over (no error, no file unavailable, no conflict), the link and its two catalogs are deleted automatically; every file is kept. Otherwise the link stays, so that running it again can finish the copy, and a later run never deletes it: delete it from its card when it is no longer needed,
-* without folder structure, a file copied under a new name is listed in the report as *Copied & Renamed*, with its new name. Running the link again recognises a file copied under its own name or its date-based name; a file that needed `_2`, `_3` is copied once more,
-* in *More actions*, only *Delete* is available. Deleting the link keeps the copied files and the two catalogs; delete them from the [Devices](Devices) page when they are no longer needed.
-
-### Results Archive {#results-archive}
-A **Results Archive** link is created by *Move files* on the [Search results](SearchResults#move-files) page. It works like a Results Backup, but **moves** the files: each file is removed from its source only once its copy in the target is complete. A file that is skipped (not available, conflict, or already in the target) stays in its source, and empty folders left in the sources are not deleted. Running the link again moves what is left.
-
-After a move, the catalogs the files came from, and the catalog of the results, still list the moved files until they are updated.
+### Results links {#results-copy}
+* **Created and started** by *Copy files* or *Move files*, with the options chosen there.
+* **Files from several devices:** only the target must be connected. A file that cannot be read is skipped and reported as *Error*.
+* **Resume:** run the link again to finish an interrupted copy or move.
+* **Renamed files** (when the folder structure is not kept): reported as *Copied & Renamed* or *Moved & Renamed*.
+* **After a move**, the catalogs still list the moved files until they are updated.
 
 ### Conflicts {#conflicts}
 A **conflict** is a file present at the same place in the source and the target, but with a different date, size or checksum. The option *On conflict* of the link decides what happens:
@@ -131,7 +124,7 @@ When there is no link yet, the page says so and *Add* creates the first one.
 * With *Update catalogs* ticked (recommended), both catalogs are updated **before** the comparison, so the backup works on current data. After a run that was not cancelled, the target is updated again (and the source too, for an archive), so the catalogs show the result.
 * While it runs, the card shows the progress, the file being copied, the speed and the time left (*ETA*). *Pause* suspends it after the current file, *Resume* continues, *Cancel* stops it: a file being copied is removed from the target, so no partial file is left.
 * At the end, a line at the top of the page gives the result: files copied or moved, archived & copied (*Rename oldest*), conflicts and errors. *Last backup* is updated on the card.
-* *Report*, on that line, opens the list of the files of the run, one row per file with its status (*Copied*, *Moved*, *Archived & Copied*, *Conflict*, *Error*), name, path and size, and the totals. It is the report of the last run (of the last link, after *Run listed links*); it is kept until the next run or until Katalog is closed.
+* *Report*, on that line, opens the list of the files of the run, one row per file with its status (*Copied*, *Moved*, *Archived & Copied*, *Copied & Renamed*, *Moved & Renamed*, *Conflict*, *Error*), name, path and size, and the totals. It is the report of the last run (of the last link, after *Run listed links*); it is kept until the next run or until Katalog is closed.
 
 ### Run listed links {#run-listed}
 *Run listed links* runs **the links listed on the page**, one after another, so a set of backups can be started at once and left to finish.

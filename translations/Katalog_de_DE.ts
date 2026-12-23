@@ -6557,7 +6557,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation type="vanished">synchronisiert</translation>
     </message>
     <message>
-        <location filename="../qt_quick/PageBackupForm.qml" line="+154"/>
+        <location filename="../qt_quick/PageBackupForm.qml" line="+150"/>
         <source>Cancelled</source>
         <translation>Abgebrochen</translation>
     </message>
@@ -6588,12 +6588,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     </message>
     <message>
         <location line="+1"/>
-        <location line="+674"/>
+        <location line="+634"/>
         <source>Errors: %1</source>
         <translation>Fehler: %1</translation>
     </message>
     <message>
-        <location line="-646"/>
+        <location line="-606"/>
         <source>Exported to: %1</source>
         <translation>Exportiert nach: %1</translation>
     </message>
@@ -6627,44 +6627,41 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     </message>
     <message>
         <location line="+6"/>
-        <location line="+306"/>
+        <location line="+266"/>
         <source>Source</source>
         <translation>Quelle</translation>
     </message>
     <message>
-        <location line="-305"/>
-        <location line="+356"/>
+        <location line="-265"/>
+        <location line="+316"/>
         <source>Target</source>
         <translation>Ziel</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+59"/>
+        <location line="-295"/>
+        <location line="+19"/>
         <source>Run listed links</source>
         <translation>Aufgelistete Links starten</translation>
     </message>
     <message>
-        <location line="-49"/>
+        <location line="-9"/>
         <source>Update catalogs</source>
         <translation>Kataloge aktualisieren</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>All files of &quot;%1&quot; were moved.</source>
-        <translation>Alle Dateien von „%1“ wurden verschoben.</translation>
+        <translation type="vanished">Alle Dateien von „%1“ wurden verschoben.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>All files of &quot;%1&quot; were copied.</source>
-        <translation>Alle Dateien von „%1“ wurden kopiert.</translation>
+        <translation type="vanished">Alle Dateien von „%1“ wurden kopiert.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Delete this link and its two catalogs? No file is deleted.</source>
-        <translation>Diese Verknüpfung und ihre zwei Kataloge löschen? Es wird keine Datei gelöscht.</translation>
+        <translation type="vanished">Diese Verknüpfung und ihre zwei Kataloge löschen? Es wird keine Datei gelöscht.</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+15"/>
         <source>Continue</source>
         <translation>Fortfahren</translation>
     </message>
@@ -6792,33 +6789,32 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Ordner replizieren</translation>
     </message>
     <message>
-        <location line="-517"/>
-        <location line="+27"/>
+        <location line="-490"/>
         <location line="+442"/>
         <source>Cancel</source>
         <translation>Abbrechen</translation>
     </message>
     <message>
-        <location line="-555"/>
-        <location line="+306"/>
+        <location line="-515"/>
+        <location line="+266"/>
         <source>Catalog Backup</source>
         <translation>Katalogsicherung</translation>
     </message>
     <message>
-        <location line="-305"/>
-        <location line="+303"/>
+        <location line="-265"/>
+        <location line="+263"/>
         <source>Catalog Archive</source>
         <translation>Katalogarchiv</translation>
     </message>
     <message>
-        <location line="-302"/>
-        <location line="+304"/>
+        <location line="-262"/>
+        <location line="+264"/>
         <source>Results Backup</source>
         <translation>Ergebnissicherung</translation>
     </message>
     <message>
-        <location line="-303"/>
-        <location line="+302"/>
+        <location line="-263"/>
+        <location line="+262"/>
         <source>Results Archive</source>
         <translation>Ergebnisarchiv</translation>
     </message>
@@ -6877,14 +6873,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Als CSV exportieren</translation>
     </message>
     <message>
-        <location line="-543"/>
-        <location line="+551"/>
+        <location line="+8"/>
         <source>Delete</source>
         <translation>Löschen</translation>
     </message>
     <message>
-        <location line="-559"/>
-        <location line="+567"/>
+        <location line="+8"/>
         <source>Delete link</source>
         <translation>Verknüpfung löschen</translation>
     </message>

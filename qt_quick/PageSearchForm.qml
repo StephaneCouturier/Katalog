@@ -3,6 +3,7 @@ import QtQuick.Layouts
 import QtQuick.Controls as Controls
 import org.kde.kirigami as Kirigami
 import Qt.labs.platform
+import QtQuick.Dialogs as Dialogs
 
 ColumnLayout {
     id: pageSearchForm
@@ -605,9 +606,12 @@ ColumnLayout {
     }
 
     // ── Section 0: Search scope ───────────────────────────────────────────────
-    FolderDialog {
-        id: connectedDirectoryDialog
-        onAccepted: search_lineEdit_ConnectedDirectory.text = folder.toString().replace("file://", "")
+    Component {   // a fresh dialog per open (openFreshDialog, SpecValidationRules P1-P5)
+        id: connectedDirectoryDialogComponent
+        Dialogs.FolderDialog {
+            onAccepted: search_lineEdit_ConnectedDirectory.text =
+                            appManager1.pathFromFileUrl(selectedFolder.toString())
+        }
     }
 
     RowLayout {
@@ -643,7 +647,8 @@ ColumnLayout {
         IconButton {
             icon.name: "folder-open"
             text: qsTr("Select the path")
-            onClicked: connectedDirectoryDialog.open()
+            onClicked: applicationWindow().openFreshDialog(connectedDirectoryDialogComponent,
+                                                           search_lineEdit_ConnectedDirectory.text.trim())
         }
     }
 

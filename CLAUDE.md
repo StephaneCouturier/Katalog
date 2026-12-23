@@ -15,8 +15,14 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 > - **NEVER delete any file** without the user explicitly and unambiguously saying to delete it.
 
 > **CRITICAL — GitHub is read-only:**
-> - **NEVER post or write anything to GitHub** — no issue/PR comments, no new issues or PRs, no edits, labels, reactions, closing, releases or pushes. Only READ (e.g. `gh issue view`, `gh pr view`).
+> - **NEVER post or write anything to GitHub** — no issue/PR comments, no PRs, no edits, labels, reactions, closing, releases, pushes, and no project changes. Only READ (e.g. `gh issue view`, `gh pr view`). The single exception is below.
 > - Reply drafts stay in the chat; the maintainer posts them himself. Do not ask whether to post them.
+> - **Only exception — creating a new issue** (decided 2026-12-23): allowed with `gh issue create` (it runs under the maintainer's account) **only after the maintainer has approved, in the chat, the exact title, body, type, label and milestone** of that issue. Creating it includes, for that new issue only: setting its type, adding it to project 7 and setting its project Status to *Release Backlog*. Nothing else is ever written: no comment, no edit of an existing issue or of any other project item, no closing, no assignee. The login now has the `project` write permission; this rule, not the permission, is the limit.
+>   - Title: `AREA: description` (e.g. `SEARCH: update a Search Results catalog from original search`).
+>   - **Spec reference required:** the body cites the requirement it comes from (e.g. `Spec: SpecBackup.md BKP-F41`), however light the preparation. If no row exists yet, add a `[Backlog]` row to the relevant `Spec*.md` first (through the `specifications` agent), then create the issue.
+>   - Type: `Feature`, `Bug` or `Task`. Labels (one): `1_Major_feature`, `2_Minor_feature`, `3_Code_improvement`, `4_Bug`, `5_Documentation`.
+>   - **Major or Minor:** Major = the user can do something they could not do at all before (a new capability, its own "New: …" headline in the release notes; often a new page or top-level action). Minor = it changes or extends something that exists (a new option, an extra action, a wider scope, a better display; a sub-bullet under an existing feature).
+>   - Milestone: the next one after the release in progress (propose it; e.g. `3.2` while 3.1 is in progress). Project: `Katalog` (project 7). No assignee.
 
 > **CRITICAL — Specifications gate:**
 > - Before implementing any feature-scope change, new request, or non-trivial bug fix, obtain a verdict from the `specifications` agent (`.claude/agents/specifications.md`).

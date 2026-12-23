@@ -64,6 +64,7 @@ Language & documentation
 - [ ] Language updates: no unfinished translation left, `.qm` files copied to `translations/`
 - [ ] Comments, code style, and structure.
 - [ ] Documentation: English, French and Czech pages, version badges, `npm run build` without error, copy to /docs
+- [ ] Documentation review page `Dev-DocReview-<version>.md` up to date and reviewed, and its *New screenshots* done (`grep -la screenshot-placeholder docs_src/static/img/*.png` lists none) (see [Documentation](Dev-Documentation#release-review))
 - [ ] Flatpak metainfo (`packaging/linux/io.github.stephanecouturier.katalog.appdata.xml`): new `<release>` entry with its notes, screenshot URLs still valid on `katalog_master`
 - [ ] Release notes: changes affecting existing users (settings file, compatibility of collections with older versions — see [SpecVersions](SpecVersions))
 

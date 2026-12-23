@@ -6557,7 +6557,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation type="vanished">sincronizado</translation>
     </message>
     <message>
-        <location filename="../qt_quick/PageBackupForm.qml" line="+154"/>
+        <location filename="../qt_quick/PageBackupForm.qml" line="+150"/>
         <source>Cancelled</source>
         <translation>Cancelado</translation>
     </message>
@@ -6588,12 +6588,12 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     </message>
     <message>
         <location line="+1"/>
-        <location line="+674"/>
+        <location line="+634"/>
         <source>Errors: %1</source>
         <translation>Erros: %1</translation>
     </message>
     <message>
-        <location line="-646"/>
+        <location line="-606"/>
         <source>Exported to: %1</source>
         <translation>Exportado para: %1</translation>
     </message>
@@ -6627,44 +6627,41 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
     </message>
     <message>
         <location line="+6"/>
-        <location line="+306"/>
+        <location line="+266"/>
         <source>Source</source>
         <translation>Origem</translation>
     </message>
     <message>
-        <location line="-305"/>
-        <location line="+356"/>
+        <location line="-265"/>
+        <location line="+316"/>
         <source>Target</source>
         <translation>Destino</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+59"/>
+        <location line="-295"/>
+        <location line="+19"/>
         <source>Run listed links</source>
         <translation>Executar as ligações listadas</translation>
     </message>
     <message>
-        <location line="-49"/>
+        <location line="-9"/>
         <source>Update catalogs</source>
         <translation>Atualizar catálogos</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>All files of &quot;%1&quot; were moved.</source>
-        <translation>Todos os ficheiros de «%1» foram movidos.</translation>
+        <translation type="vanished">Todos os ficheiros de «%1» foram movidos.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>All files of &quot;%1&quot; were copied.</source>
-        <translation>Todos os ficheiros de «%1» foram copiados.</translation>
+        <translation type="vanished">Todos os ficheiros de «%1» foram copiados.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Delete this link and its two catalogs? No file is deleted.</source>
-        <translation>Eliminar esta ligação e os seus dois catálogos? Nenhum ficheiro é eliminado.</translation>
+        <translation type="vanished">Eliminar esta ligação e os seus dois catálogos? Nenhum ficheiro é eliminado.</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+15"/>
         <source>Continue</source>
         <translation>Continuar</translation>
     </message>
@@ -6792,33 +6789,32 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Replicar pastas</translation>
     </message>
     <message>
-        <location line="-517"/>
-        <location line="+27"/>
+        <location line="-490"/>
         <location line="+442"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location line="-555"/>
-        <location line="+306"/>
+        <location line="-515"/>
+        <location line="+266"/>
         <source>Catalog Backup</source>
         <translation>Cópia de segurança de catálogo</translation>
     </message>
     <message>
-        <location line="-305"/>
-        <location line="+303"/>
+        <location line="-265"/>
+        <location line="+263"/>
         <source>Catalog Archive</source>
         <translation>Arquivo de catálogo</translation>
     </message>
     <message>
-        <location line="-302"/>
-        <location line="+304"/>
+        <location line="-262"/>
+        <location line="+264"/>
         <source>Results Backup</source>
         <translation>Cópia de segurança de resultados</translation>
     </message>
     <message>
-        <location line="-303"/>
-        <location line="+302"/>
+        <location line="-263"/>
+        <location line="+262"/>
         <source>Results Archive</source>
         <translation>Arquivo de resultados</translation>
     </message>
@@ -6877,14 +6873,12 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Exportar para CSV</translation>
     </message>
     <message>
-        <location line="-543"/>
-        <location line="+551"/>
+        <location line="+8"/>
         <source>Delete</source>
         <translation>Eliminar</translation>
     </message>
     <message>
-        <location line="-559"/>
-        <location line="+567"/>
+        <location line="+8"/>
         <source>Delete link</source>
         <translation>Eliminar ligação</translation>
     </message>

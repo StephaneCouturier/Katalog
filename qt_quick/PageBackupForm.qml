@@ -120,10 +120,6 @@ ColumnLayout {
 
     Connections {
         target: appManager1
-        function onResultsCleanupOffered(offers) {   // BKP-F39
-            resultsCleanupDialog.offers = offers
-            resultsCleanupDialog.showNext()
-        }
         function onSelectedDeviceChanged()   { root.requestRefresh() }
         function onBackupMappingsChanged()   { root.requestRefresh() }
         function onBackupProgress(filesDone, totalFiles, bytesCopied, totalBytes, currentFile) {
@@ -278,46 +274,6 @@ ColumnLayout {
                 checked: appManager1.updateBeforeBackup
                 onToggled: appManager1.updateBeforeBackup = checked
             }
-        }
-    }
-
-    // After a Results Backup / Results Archive run that left nothing over, offer to
-    // delete its link and two catalogs, one link at a time; Cancel keeps all (BKP-F39).
-    Kirigami.PromptDialog {
-        id: resultsCleanupDialog
-        property var offers: []
-        property var current: offers.length > 0 ? offers[0] : null
-        function showNext() { if (offers.length > 0) open() }
-        onClosed: advance()   // buttons, Esc or close button: next link, if any
-        function advance() {
-            var rest = offers.slice(1)
-            offers = rest
-            if (rest.length > 0) Qt.callLater(showNext)
-        }
-        title: qsTr("Delete link")
-        subtitle: current
-                  ? (current.moved ? qsTr("All files of \"%1\" were moved.")
-                                   : qsTr("All files of \"%1\" were copied.")).arg(current.mappingName)
-                    + "\n" + qsTr("Delete this link and its two catalogs? No file is deleted.")
-                  : ""
-        footer: Controls.DialogButtonBox {
-            Controls.Button {
-                text: qsTr("Delete")
-                icon.name: "edit-delete"
-                Controls.DialogButtonBox.buttonRole: Controls.DialogButtonBox.AcceptRole
-            }
-            Controls.Button {
-                text: qsTr("Cancel")
-                icon.name: "dialog-cancel"
-                Controls.DialogButtonBox.buttonRole: Controls.DialogButtonBox.RejectRole
-            }
-            onAccepted: {
-                var err = appManager1.deleteResultsLink(resultsCleanupDialog.current.mappingId)
-                if (err.length > 0)
-                    showPassiveNotification(err)
-                resultsCleanupDialog.close()
-            }
-            onRejected: resultsCleanupDialog.close()
         }
     }
 

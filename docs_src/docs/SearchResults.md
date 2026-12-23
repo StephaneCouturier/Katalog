@@ -10,7 +10,7 @@ This page describes the **Results** page, which opens to the right of the [Searc
 * the [list of results](#results-list), sorted and navigated with the mouse or the keyboard,
 * the [filters](#filters) that narrow the list without searching again,
 * the [context menu](#file-context-menu) of a file,
-* the [actions on all results](#batch-process): export, copy, checksums, metadata, trash and delete.
+* the [actions on all results](#batch-process): export, copy, move, checksums, metadata, trash and delete.
 
 ![Results page: summary line, list of files found, filters at the bottom](/img/searchresults_01_overview.png)
 
@@ -49,7 +49,7 @@ When the search lists **folders only** (see [Folder criteria](Search#folder-crit
 * **Click a column title** to sort by that column; click again to reverse the order. The sort is kept for the next searches.
 * **Drag** the line between two column titles to change a column width; **double-click** it to fit the column to its content. The widths of *Name*, *Folder* and *Catalog Name* are kept.
 
-### Keyboard
+### Keyboard {#keyboard}
 After a search, or after clicking a row, the list can be used with the keyboard. After a search no row is selected yet: `↓` selects the first one.
 
 | Key | Action |
@@ -96,7 +96,7 @@ Right-clicking a row opens a menu that starts with the file name:
 | *Move to Trash* | Moves the file to the trash of the system. |
 | *Delete file* | Deletes the file **permanently**, after confirmation. Available only when *Authorize actions that delete files (no recovery)* is enabled in the [Settings](Settings#behavior). |
 
-When the results are folders, the items about a file name are shown but disabled.
+When the results are folders, the items about a file name are shown but disabled, and so are *Move to Trash* and *Delete file*: to remove a folder, open it with *Open folder* and delete it in the file manager.
 
 ## Actions on all results {#batch-process}
 The list next to *Export* chooses an action, and the button beside it (*Run process on all results*) applies it to **all the results**:
@@ -109,27 +109,30 @@ The list next to *Export* chooses an action, and the button beside it (*Run proc
 | *Move files* | Moves the files found to a folder of your choice, see [below](#move-files). Not available when the results list folders only. |
 | *Verify Checksums* | Calculates the checksums of all results and compares them with the saved ones, after confirmation. A report gives the number of files matched, mismatched, newly calculated and in error. |
 | *Extract Metadata* | Reads the metadata of all results and saves it, after confirmation. A report gives the number of files updated, skipped and in error. |
-| *Move to Trash* | Moves all results to the trash, after confirmation. |
-| *Delete* | Deletes all results **permanently**, after confirmation. Available only when *Authorize actions that delete files (no recovery)* is enabled in the [Settings](Settings#behavior). |
+| *Move to Trash* | Moves all results to the trash, after confirmation. Not available when the results list folders only. |
+| *Delete* | Deletes all results **permanently**, after confirmation. Available only when *Authorize actions that delete files (no recovery)* is enabled in the [Settings](Settings#behavior), and not when the results list folders only. |
 
 ### Copy files {#copy-files}
-*Copy files* asks for the folder where the files go. It starts in the collection folder (the folder of the database file in *File* mode, the home folder in *Hosted* mode). A dialog then gives the number of results and the folder, with two options, both ticked each time:
-* *Keep folder structure*: see below,
-* *Delete the link and its two catalogs when done*: once every file is copied, the link and its two catalogs are deleted, see [Backup](BackUp#results-copy). The copied files are kept.
+Copies all the files found into one folder, from every device that is connected:
+1. **Choose the folder.** The picker opens on the last folder used for *Copy files* (the collection folder the first time).
+2. **Check the options** (below), then *OK*.
+3. **The copy starts** on the [Backup](BackUp#results-copy) page.
 
-Cancelling at either step creates nothing. On *OK*, Katalog:
-* saves the results as a catalog, as *Export to Catalog* does,
-* creates a catalog of the chosen folder, named *Results Backup_* followed by the date and time, under the same virtual device *Search Results*,
-* creates a *Results Backup* link between the two, opens the [Backup](BackUp#results-copy) page and starts the copy.
+| Option | Ticked (default) | Unticked |
+|--------|------------------|----------|
+| *Keep folder structure* | Full path kept: `/media/USB/a.jpg` → `<folder>/media/USB/a.jpg` | All files in the folder itself; a name already taken gets the date: `a_20240512-143000.jpg` |
+| *Delete the link and its two catalogs when done* | Once all files are copied, the link and its catalogs are deleted. Files are kept. | The link stays on the Backup page. |
 
-With *Keep folder structure* ticked, each file is copied with its **full folder path**, so files of the same name never collide: `/media/USB/Photos/2024/a.jpg` copied to `/media/Copy` becomes `/media/Copy/media/USB/Photos/2024/a.jpg`; on Windows, `C:/Users/me/a.jpg` copied to `D:/Copy` becomes `D:/Copy/C/Users/me/a.jpg`.
+![Copy files dialog: number of results, target folder and the two options](/img/searchresults_04_copy_files.png)
 
-Unticked, every file goes **directly into the chosen folder**. A file whose name is already taken there, by a file already in the folder or by another result, is copied under a new name: its name followed by its modification date and time, for example `a_20240512-143000.jpg`, then `_2`, `_3` if needed. Nothing in the folder is ever replaced.
+* **Nothing is overwritten** in the chosen folder.
+* **Cancel** at any step creates nothing.
+* **Report:** the [Backup report](BackUp#run) lists each file copied, and each file not copied with the reason (device not connected, file moved or deleted since the search).
+* **Behind the scenes**, Katalog creates a *Results Backup* link and two catalogs under the *Search Results* device (see [Results links](BackUp#results-copy)).
 
 ### Move files {#move-files}
-*Move files* works like *Copy files*, with the same dialog and options, but **moves** the files. Cancelling at either step creates nothing. Katalog then creates the catalogs as above, the target named *Results Archive_* followed by the date and time, and a *Results Archive* link, opens the [Backup](BackUp#results-archive) page and starts the move.
-
-Each file keeps its full folder path in the target (or goes directly into the folder, when *Keep folder structure* is unticked), and is removed from its source only once it is copied. The catalogs the files came from are not updated: they still list the moved files until you update them.
+Same as *Copy files*, but the files are **moved**: each file leaves its source once copied. Katalog creates a *Results Archive* link.<br/>
+The catalogs the files came from still list them until you update those catalogs.
 
 ## Development
 * See the backlog of [Search development](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=search).

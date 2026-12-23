@@ -1773,6 +1773,9 @@ int AppManager::batchMoveSearchResultsToTrash()
 {
     if (!searchObject || searchObject->fileNames.isEmpty())
         return 0;
+    // Folders-only results list folders: never trashed or deleted from here (SRS-F20)
+    if (searchObject->searchOnFolderCriteria && searchObject->showFoldersOnly)
+        return 0;
     int count = 0;
     int total = searchObject->fileNames.size();
     for (int i = 0; i < total; ++i) {
@@ -1793,6 +1796,9 @@ int AppManager::batchDeleteSearchResults()
         return 0;
     }
     if (!searchObject || searchObject->fileNames.isEmpty())
+        return 0;
+    // Folders-only results list folders: never trashed or deleted from here (SRS-F20)
+    if (searchObject->searchOnFolderCriteria && searchObject->showFoldersOnly)
         return 0;
     int count = 0;
     int total = searchObject->fileNames.size();
@@ -5572,8 +5578,8 @@ void AppManager::startNextListedBackup()
 void AppManager::deleteFinishedResultsLinks()
 {
     // Delete when done (BKP-F48): no dialog; deleting the two catalogs deletes the link
-    const QList<int> ids = m_resultsCleanupOffers;
-    m_resultsCleanupOffers.clear();
+    const QList<int> ids = m_resultsLinksToDelete;
+    m_resultsLinksToDelete.clear();
     for (int id : ids) {
         const QString err = deleteResultsLink(id);
         if (!err.isEmpty())
@@ -5619,8 +5625,6 @@ void AppManager::executeBackupJob(int mappingId)
     // A Results Copy source spans several devices and its path is "EXPORT": its
     // availability is checked file by file during the run instead (BKP-F35)
     const bool isResultsCopy = isResultsLinkType(mapping.mappingType);
-    // Delete when done applies to the first run only, whatever its outcome (BKP-F48)
-    m_backupAutoDelete = m_resultsAutoDeleteIds.remove(mappingId);
 
     sourceDevice.updateActiveState(m_connectionName);
     targetDevice.updateActiveState(m_connectionName);
@@ -5638,6 +5642,9 @@ void AppManager::executeBackupJob(int mappingId)
     m_backupSourceDevice     = sourceDevice;
     m_backupTargetDevice     = targetDevice;
     setRunningBackupMappingId(mappingId);
+    // Delete when done applies to the first run that reaches this stage, whatever its
+    // outcome, a start refused for lack of space included (BKP-F48)
+    m_backupAutoDelete = m_resultsAutoDeleteIds.remove(mappingId);
 
     if (collection->databaseMode == QLatin1String("Memory")) {
         QMutex mutex;
@@ -5671,7 +5678,7 @@ void AppManager::executeBackupJob(int mappingId)
     if (cmp.filesToCopy.isEmpty() && cmp.fileConflicts.isEmpty()) {
         setRunningBackupMappingId(-1);
         if (isResultsCopy && m_backupAutoDelete)   // nothing left over (BKP-F48)
-            m_resultsCleanupOffers.append(mappingId);
+            m_resultsLinksToDelete.append(mappingId);
         emit backupFinished(0, 0, 0, 0, 0, 0, false);
         startNextListedBackup();
         return;
@@ -5850,7 +5857,7 @@ void AppManager::onBackupFinishedInternal(const BackupReport &report)
     // otherwise keep it for a resume (BKP-F48)
     if (resultsCopyRun && m_backupAutoDelete && !report.wasCancelled && errorTotal == 0
         && report.conflictCount() == 0 && m_backupSkippedConflicts == 0)
-        m_resultsCleanupOffers.append(finishedMappingId);
+        m_resultsLinksToDelete.append(finishedMappingId);
     if (!report.wasCancelled && (updateBeforeBackup() || resultsCopyRun) && !m_catalogUpdateForBackupRunning) {
         m_postBackupUpdateQueue.clear();
         // A results link's source is the results catalog: never rescanned (BKP-F36, F46)

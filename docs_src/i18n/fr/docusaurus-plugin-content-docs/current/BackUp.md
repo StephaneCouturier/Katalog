@@ -6,7 +6,7 @@ version: "3.1"
 
 ## Résumé
 Cette page décrit la page **Sauvegarde**, où des fichiers sont copiés ou déplacés d'un catalogue vers un autre, en utilisant les données des catalogues pour savoir ce qui manque :
-* les [concepts](#concepts) : liens, sauvegarde et archivage, conflits, mode source,
+* les [concepts](#concepts) : liens, sauvegarde et archivage, sauvegarde et archive de résultats, conflits, mode source,
 * la [liste des liens](#links), avec leur couverture et leur dernière exécution,
 * la [création et la modification d'un lien](#link-form),
 * l'[aperçu](#preview) et l'[exécution](#run) d'un lien, ou de [tous les liens listés](#run-listed),
@@ -21,33 +21,26 @@ Un **lien** associe un catalogue **source** à un catalogue **cible**, où ses f
 
 Katalog compare les deux catalogues pour trouver les fichiers de la source **absents de la cible**, puis les copie ou les déplace. Il n'a besoin d'aucun outil externe.
 
-### Sauvegarde de catalogue ou Archive de catalogue {#type}
+### Types de lien {#type}
 
-| Type | Opération | Objectif |
-|------|-----------|----------|
-| **Sauvegarde de catalogue** | **Copie** les fichiers manquants vers la cible. | La source n'est jamais modifiée. L'objectif est la redondance et la récupération. |
-| **Archive de catalogue** | **Déplace** les fichiers vers la cible. | Chaque fichier est supprimé de la source une fois sa copie confirmée. L'objectif est de libérer la source, pour un stockage à long terme. Les dossiers vides laissés dans la source ne sont **pas** supprimés. |
+| Type | Créé depuis | Ce qu'il fait |
+|------|-------------|---------------|
+| **Sauvegarde de catalogue** | Le [formulaire de lien](#link-form) | **Copie** les fichiers manquants dans la cible, dans les mêmes dossiers que dans la source. La source n'est jamais modifiée. |
+| **Archive de catalogue** | Le [formulaire de lien](#link-form) | **Déplace** les fichiers vers la cible, pour libérer la source. |
+| **Sauvegarde de résultats** | *Copier les fichiers* dans les [Résultats de recherche](SearchResults#copy-files) | **Copie** les fichiers trouvés par une recherche dans un dossier. |
+| **Archive de résultats** | *Déplacer les fichiers* dans les [Résultats de recherche](SearchResults#move-files) | **Déplace** les fichiers trouvés par une recherche dans un dossier. |
 
-Une sauvegarde :
-* recrée la structure de dossiers de la source sur la cible, puis copie les fichiers manquants,
-* n'écrase **pas** un fichier déjà présent dans la cible, même s'il est différent (voir [conflits](#conflicts)),
-* ne supprime **pas** les fichiers de la cible absents de la source.
+Pour tous les types :
+* un fichier déjà présent dans la cible n'est jamais écrasé (voir [conflits](#conflicts)),
+* les fichiers de la cible absents de la source ne sont jamais supprimés,
+* un fichier déplacé ne quitte sa source qu'une fois sa copie terminée ; les dossiers vides restent.
 
-Un archivage sur le même système de fichiers déplace les fichiers instantanément ; entre systèmes de fichiers différents, chaque fichier est copié, puis supprimé de la source une fois la copie terminée. Si la copie échoue, le fichier source reste intact.
-
-### Sauvegarde de résultats {#results-copy}
-Un lien **Sauvegarde de résultats** est créé par *Copier les fichiers* sur la page [Résultats de recherche](SearchResults#copy-files) : sa source est le catalogue des résultats, sa cible un catalogue du dossier choisi. Il **copie** les fichiers trouvés, qui peuvent venir de plusieurs périphériques, dans ce dossier, chacun avec son chemin de dossier complet, ou tous directement dans le dossier lorsque *Conserver la structure des dossiers* était décochée (voir [Copier les fichiers](SearchResults#copy-files)). Par rapport à une sauvegarde :
-* le catalogue cible est toujours mis à jour avant la copie, et le catalogue des résultats jamais,
-* un fichier illisible (périphérique non connecté, fichier déplacé ou supprimé depuis la recherche) est ignoré, les autres sont copiés, et le [rapport](#run) liste chaque fichier ignoré comme *Erreur*,
-* un fichier déjà présent dans la cible n'est jamais écrasé : relancer le lien **reprend** une copie annulée ou incomplète, seul ce qui manque est copié,
-* lorsque *Supprimer le lien et ses deux catalogues une fois terminé* était cochée et que la **première exécution** se termine sans aucun reste (aucune erreur, aucun fichier indisponible, aucun conflit), le lien et ses deux catalogues sont supprimés automatiquement ; tous les fichiers sont conservés. Sinon le lien reste, pour que le relancer puisse terminer la copie, et une exécution ultérieure ne le supprime jamais : supprimez-le depuis sa carte quand il n'est plus utile,
-* sans structure des dossiers, un fichier copié sous un nouveau nom est listé dans le rapport comme *Copié & Renommé*, avec son nouveau nom. Relancer le lien reconnaît un fichier copié sous son propre nom ou sous son nom daté ; un fichier qui a reçu `_2`, `_3` est copié une fois de plus,
-* dans *Plus d'actions*, seul *Supprimer* est disponible. Supprimer le lien conserve les fichiers copiés et les deux catalogues ; supprimez-les depuis la page [Périphériques](Devices) quand ils ne sont plus utiles.
-
-### Archive de résultats {#results-archive}
-Un lien **Archive de résultats** est créé par *Déplacer les fichiers* sur la page [Résultats de recherche](SearchResults#move-files). Il fonctionne comme une Sauvegarde de résultats, mais **déplace** les fichiers : chaque fichier n'est supprimé de sa source qu'une fois sa copie dans la cible terminée. Un fichier ignoré (non disponible, en conflit ou déjà présent dans la cible) reste dans sa source, et les dossiers vides laissés dans les sources ne sont pas supprimés. Relancer le lien déplace ce qui reste.
-
-Après un déplacement, les catalogues d'où venaient les fichiers, ainsi que le catalogue des résultats, listent encore les fichiers déplacés tant qu'ils ne sont pas mis à jour.
+### Liens de résultats {#results-copy}
+* **Créés et lancés** par *Copier les fichiers* ou *Déplacer les fichiers*, avec les options choisies à ce moment-là.
+* **Fichiers de plusieurs périphériques :** seule la cible doit être connectée. Un fichier illisible est ignoré et signalé comme *Erreur*.
+* **Reprise :** relancez le lien pour terminer une copie ou un déplacement interrompu.
+* **Fichiers renommés** (lorsque la structure des dossiers n'est pas conservée) : signalés comme *Copié & Renommé* ou *Déplacé & Renommé*.
+* **Après un déplacement**, les catalogues listent encore les fichiers déplacés tant qu'ils ne sont pas mis à jour.
 
 ### Conflits {#conflicts}
 Un **conflit** est un fichier présent au même endroit dans la source et dans la cible, mais avec une date, une taille ou une somme de contrôle différente. L'option *En cas de conflit* du lien décide de ce qui se passe :
@@ -131,7 +124,7 @@ Lorsqu'il n'y a encore aucun lien, la page l'indique et *Ajouter* crée le premi
 * Avec *Mettre à jour les catalogues* coché (recommandé), les deux catalogues sont mis à jour **avant** la comparaison, pour que la sauvegarde travaille sur des données actuelles. Après une exécution qui n'a pas été annulée, la cible est de nouveau mise à jour (et la source aussi, pour une archive), pour que les catalogues montrent le résultat.
 * Pendant l'exécution, la carte affiche la progression, le fichier en cours de copie, la vitesse et le temps restant (*Reste*). *Pause* la suspend après le fichier en cours, *Reprendre* continue, *Annuler* l'arrête : un fichier en cours de copie est supprimé de la cible, pour ne laisser aucun fichier partiel.
 * À la fin, une ligne en haut de la page donne le résultat : fichiers copiés ou déplacés, archivés et copiés (*Renommer l'ancien*), conflits et erreurs. *Dernière sauvegarde* est mise à jour sur la carte.
-* *Rapport*, sur cette ligne, ouvre la liste des fichiers de l'exécution, une ligne par fichier avec son statut (*Copié*, *Déplacé*, *Archivé & Copié*, *Conflit*, *Erreur*), son nom, son emplacement et sa taille, ainsi que les totaux. C'est le rapport de la dernière exécution (du dernier lien, après *Lancer les liens listés*) ; il est conservé jusqu'à l'exécution suivante ou jusqu'à la fermeture de Katalog.
+* *Rapport*, sur cette ligne, ouvre la liste des fichiers de l'exécution, une ligne par fichier avec son statut (*Copié*, *Déplacé*, *Archivé & Copié*, *Copié & Renommé*, *Déplacé & Renommé*, *Conflit*, *Erreur*), son nom, son emplacement et sa taille, ainsi que les totaux. C'est le rapport de la dernière exécution (du dernier lien, après *Lancer les liens listés*) ; il est conservé jusqu'à l'exécution suivante ou jusqu'à la fermeture de Katalog.
 
 ### Lancer les liens listés {#run-listed}
 *Lancer les liens listés* exécute **les liens listés sur la page**, l'un après l'autre : un ensemble de sauvegardes peut ainsi être lancé en une fois et laissé se terminer.

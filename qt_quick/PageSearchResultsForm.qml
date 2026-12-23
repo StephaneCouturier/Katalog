@@ -314,8 +314,9 @@ ColumnLayout {
                     // Move files is not gated by deletion: every file is moved, none lost.
                     enabled: modelData.value !== "---"
                              && (modelData.value !== "delete" || appManager1.allowFileDeletion)
-                             && ((modelData.value !== "copy-files" && modelData.value !== "move-files")
-                                 || !pageSearchResults_column.foldersOnly)
+                             && ((modelData.value !== "copy-files" && modelData.value !== "move-files"
+                                  && modelData.value !== "trash" && modelData.value !== "delete")
+                                 || !pageSearchResults_column.foldersOnly)   // SRS-F12, SRS-F20
                     background: Rectangle {
                         color: modelData.value === "---"
                                ? Kirigami.Theme.backgroundColor
@@ -377,6 +378,9 @@ ColumnLayout {
                             showPassiveNotification(qsTr("Results exported to catalog: %1").arg(name))
                         else
                             showPassiveNotification(qsTr("Export failed — no results or database error"))
+                    } else if ((action === "trash" || action === "delete")
+                               && pageSearchResults_column.foldersOnly) {
+                        return   // no deletion of folders from results (SRS-F20)
                     } else {
                         batchConfirmDialog.batchAction = action
                         batchConfirmDialog.open()
@@ -932,7 +936,7 @@ ColumnLayout {
         Controls.MenuItem {
             text: qsTr("Move to Trash")
             icon.name: "user-trash"
-            enabled: resultContextMenu.fileName !== ""
+            enabled: resultContextMenu.fileName !== "" && !pageSearchResults_column.foldersOnly   // SRS-F20
             onTriggered: {
                 if (appManager1.moveFileToTrash(resultContextMenu.fullPath))
                     showPassiveNotification(qsTr("File moved to trash"))
@@ -946,6 +950,7 @@ ColumnLayout {
             // Greyed rather than hidden while permanent deletion is switched off,
             // so the action stays discoverable and the setting can be found.
             enabled: resultContextMenu.fileName !== "" && appManager1.allowFileDeletion
+                     && !pageSearchResults_column.foldersOnly   // SRS-F20
             onTriggered: {
                 deleteFileDialog.open()
             }

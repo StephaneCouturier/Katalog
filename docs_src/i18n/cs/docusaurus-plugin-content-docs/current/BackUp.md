@@ -6,7 +6,7 @@ version: "3.1"
 
 ## Shrnutí
 Tato stránka popisuje stránku **Záloha**, kde se soubory kopírují nebo přesouvají z jednoho katalogu do druhého, přičemž se z dat katalogů zjišťuje, co chybí:
-* [pojmy](#concepts): odkazy, záloha a archiv, konflikty, zdrojový režim,
+* [pojmy](#concepts): odkazy, záloha a archiv, záloha a archiv výsledků, konflikty, zdrojový režim,
 * [seznam odkazů](#links) s jejich pokrytím a posledním spuštěním,
 * [vytvoření a úprava odkazu](#link-form),
 * [náhled](#preview) a [spuštění](#run) odkazu nebo [všech uvedených odkazů](#run-listed),
@@ -21,33 +21,26 @@ Tato stránka popisuje stránku **Záloha**, kde se soubory kopírují nebo pře
 
 Katalog porovná oba katalogy, najde soubory zdroje, které **v cíli chybí**, a pak je zkopíruje nebo přesune. Nepotřebuje žádný externí nástroj.
 
-### Záloha katalogu nebo Archiv katalogu {#type}
+### Typy odkazů {#type}
 
-| Typ | Operace | Účel |
-|-----|---------|------|
-| **Záloha katalogu** | **Zkopíruje** chybějící soubory do cíle. | Zdroj se nikdy nemění. Cílem je redundance a obnova. |
-| **Archiv katalogu** | **Přesune** soubory do cíle. | Každý soubor se ze zdroje odstraní, jakmile je potvrzena jeho kopie. Cílem je uvolnit zdroj pro dlouhodobé uložení. Prázdné složky, které ve zdroji zůstanou, se **nemažou**. |
+| Typ | Vytváří se z | Co dělá |
+|-----|--------------|---------|
+| **Záloha katalogu** | [Formulář odkazu](#link-form) | **Zkopíruje** soubory, které v cíli chybějí, do stejných složek jako ve zdroji. Zdroj se nikdy nemění. |
+| **Archiv katalogu** | [Formulář odkazu](#link-form) | **Přesune** soubory do cíle, aby se uvolnil zdroj. |
+| **Záloha výsledků** | *Kopírovat soubory* ve [Výsledcích vyhledávání](SearchResults#copy-files) | **Zkopíruje** soubory nalezené vyhledáváním do jedné složky. |
+| **Archiv výsledků** | *Přesunout soubory* ve [Výsledcích vyhledávání](SearchResults#move-files) | **Přesune** soubory nalezené vyhledáváním do jedné složky. |
 
-Záloha:
-* znovu vytvoří strukturu složek zdroje v cíli a pak zkopíruje chybějící soubory,
-* **nepřepíše** soubor, který již v cíli je, i když se liší (viz [konflikty](#conflicts)),
-* **nemaže** soubory cíle, které ve zdroji nejsou.
+Pro všechny typy:
+* soubor, který už v cíli je, se nikdy nepřepíše (viz [konflikty](#conflicts)),
+* soubory cíle, které ve zdroji nejsou, se nikdy nemažou,
+* přesouvaný soubor opustí zdroj až po dokončení své kopie; prázdné složky zůstanou.
 
-Archivace na stejném souborovém systému přesune soubory okamžitě; mezi různými souborovými systémy se každý soubor zkopíruje a po dokončení kopie ze zdroje smaže. Pokud kopírování selže, zdrojový soubor zůstane nedotčen.
-
-### Záloha výsledků {#results-copy}
-Odkaz **Záloha výsledků** vytvoří akce *Kopírovat soubory* na stránce [Výsledky vyhledávání](SearchResults#copy-files): jeho zdrojem je katalog výsledků, cílem katalog zvolené složky. **Zkopíruje** nalezené soubory, které mohou pocházet z několika zařízení, do této složky, každý s celou cestou své složky, nebo všechny přímo do složky, když volba *Zachovat strukturu složek* nebyla zaškrtnutá (viz [Kopírovat soubory](SearchResults#copy-files)). Oproti záloze:
-* cílový katalog se před kopírováním vždy aktualizuje, katalog výsledků nikdy,
-* soubor, který nelze přečíst (zařízení není připojené, soubor byl od vyhledávání přesunut nebo smazán), se přeskočí, ostatní se zkopírují a [sestava](#run) uvede každý přeskočený soubor jako *Chyba*,
-* soubor, který už v cíli je, se nikdy nepřepíše, takže opětovné spuštění odkazu **pokračuje** ve zrušeném nebo neúplném kopírování: zkopíruje se jen to, co chybí,
-* když byla zaškrtnutá volba *Po dokončení smazat odkaz a jeho dva katalogy* a **první spuštění** skončí bez jakéhokoli zbytku (žádná chyba, žádný nedostupný soubor, žádný konflikt), odkaz a jeho dva katalogy se smažou automaticky; všechny soubory zůstanou. Jinak odkaz zůstane, aby jeho opětovné spuštění mohlo kopírování dokončit, a pozdější spuštění ho nikdy nesmaže: smažte ho z jeho karty, až nebude potřeba,
-* bez struktury složek je soubor zkopírovaný pod novým názvem uveden v sestavě jako *Zkopírováno & Přejmenováno* se svým novým názvem. Opětovné spuštění odkazu rozpozná soubor zkopírovaný pod vlastním názvem nebo pod názvem s datem; soubor, který dostal `_2`, `_3`, se zkopíruje ještě jednou,
-* v *Další akce* je dostupné jen *Smazat*. Smazání odkazu ponechá zkopírované soubory i oba katalogy; až nebudou potřeba, smažte je na stránce [Zařízení](Devices).
-
-### Archiv výsledků {#results-archive}
-Odkaz **Archiv výsledků** vytvoří akce *Přesunout soubory* na stránce [Výsledky vyhledávání](SearchResults#move-files). Funguje jako Záloha výsledků, ale soubory **přesouvá**: každý soubor se ze zdroje odstraní teprve tehdy, když je jeho kopie v cíli dokončena. Přeskočený soubor (nedostupný, v konfliktu nebo už v cíli) zůstane ve zdroji a prázdné složky, které ve zdrojích zůstanou, se nemažou. Opětovné spuštění odkazu přesune, co zbývá.
-
-Po přesunu katalogy, ze kterých soubory pocházely, i katalog výsledků stále uvádějí přesunuté soubory, dokud se neaktualizují.
+### Odkazy výsledků {#results-copy}
+* **Vytvoří a spustí je** *Kopírovat soubory* nebo *Přesunout soubory*, s volbami zvolenými tam.
+* **Soubory z několika zařízení:** připojený musí být jen cíl. Soubor, který nelze přečíst, se přeskočí a uvede jako *Chyba*.
+* **Pokračování:** spusťte odkaz znovu a dokončete přerušené kopírování nebo přesun.
+* **Přejmenované soubory** (když se struktura složek nezachovává): uvedeny jako *Zkopírováno & Přejmenováno* nebo *Přesunuto & Přejmenováno*.
+* **Po přesunu** katalogy stále uvádějí přesunuté soubory, dokud se neaktualizují.
 
 ### Konflikty {#conflicts}
 **Konflikt** je soubor, který je na stejném místě ve zdroji i v cíli, ale s jiným datem, velikostí nebo kontrolním součtem. Co se stane, určuje volba odkazu *Při konfliktu*:
@@ -131,7 +124,7 @@ Když ještě žádný odkaz neexistuje, stránka to oznámí a *Přidat* vytvo�
 * Se zaškrtnutým *Aktualizovat katalogy* (doporučeno) se oba katalogy aktualizují **před** porovnáním, takže záloha pracuje s aktuálními daty. Po spuštění, které nebylo zrušeno, se cíl znovu aktualizuje (u archivu i zdroj), aby katalogy ukazovaly výsledek.
 * Během běhu karta ukazuje průběh, právě kopírovaný soubor, rychlost a zbývající čas (*Zbývá*). *Pauza* běh pozastaví po aktuálním souboru, *Obnovit* pokračuje, *Zrušit* ho zastaví: právě kopírovaný soubor se z cíle odstraní, takže nezůstane žádný neúplný soubor.
 * Na konci řádek v horní části stránky uvede výsledek: zkopírované nebo přesunuté soubory, archivované a zkopírované (*Přejmenovat nejstarší*), konflikty a chyby. Na kartě se aktualizuje *Poslední záloha*.
-* *Sestava* na tomto řádku otevře seznam souborů spuštění, jeden řádek na soubor s jeho stavem (*Zkopírováno*, *Přesunuto*, *Archivováno & Zkopírováno*, *Konflikt*, *Chyba*), názvem, cestou a velikostí, a součty. Je to sestava posledního spuštění (posledního odkazu, po *Spustit uvedené odkazy*); uchovává se do dalšího spuštění nebo do zavření Katalogu.
+* *Sestava* na tomto řádku otevře seznam souborů spuštění, jeden řádek na soubor s jeho stavem (*Zkopírováno*, *Přesunuto*, *Archivováno & Zkopírováno*, *Zkopírováno & Přejmenováno*, *Přesunuto & Přejmenováno*, *Konflikt*, *Chyba*), názvem, cestou a velikostí, a součty. Je to sestava posledního spuštění (posledního odkazu, po *Spustit uvedené odkazy*); uchovává se do dalšího spuštění nebo do zavření Katalogu.
 
 ### Spustit uvedené odkazy {#run-listed}
 *Spustit uvedené odkazy* spustí **odkazy uvedené na stránce**, jeden po druhém, takže sadu záloh lze spustit najednou a nechat doběhnout.
