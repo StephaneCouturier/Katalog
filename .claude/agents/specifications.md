@@ -130,6 +130,13 @@ hand-edit them, because that is how typed tables rot.
   `SpecBacklogNotes.md`), never in the requirement tables.
 - When you add or change a requirement, also add/adjust a line in the spec's
   **Manual test charter**.
+- **Every GitHub backlog issue cites a spec row** (CLAUDE.md, decided
+  2026-12-23). When asked to prepare one, however light the preparation, make
+  sure a requirement row exists: reuse the existing row, or add a `[Backlog]`
+  row (one short, testable statement, in the right table) with the user's
+  approval. Report its ID so the issue body can cite it as
+  `Spec: Spec<Topic>.md <ID>`. A `[Backlog]` row is a requirement not yet
+  scheduled; it is not a place for status notes or to-do lists.
 
 ## Hard guardrails (never violate)
 

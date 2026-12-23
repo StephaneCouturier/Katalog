@@ -511,11 +511,17 @@ ColumnLayout {
                         // longer translation, or for any label at a large card scale.
                         Layout.preferredWidth: Kirigami.Units.gridUnit * 4
                         Layout.minimumWidth: implicitWidth
+                        // Stays on the catalog-name line, not centred on the name and
+                        // path lines below it.
+                        Layout.alignment: Qt.AlignTop
                     }
                     Rectangle {
                         implicitWidth:  Kirigami.Units.iconSizes.small * 0.55
                         implicitHeight: implicitWidth
                         radius: width / 2
+                        // Centred on the catalog-name line only.
+                        Layout.alignment: Qt.AlignTop
+                        Layout.topMargin: Math.max(0, (sourceNameLabel.height - height) / 2)
                         color: modelData.sourceActive ? Kirigami.Theme.positiveTextColor
                                                       : Kirigami.Theme.disabledTextColor
                     }
@@ -530,6 +536,7 @@ ColumnLayout {
                         columnSpacing: Kirigami.Units.smallSpacing
 
                         Controls.Label {
+                            id:    sourceNameLabel
                             text:  modelData.sourceName
                             font.pointSize: mappingCard.cardFontSize
                             elide: Text.ElideRight
@@ -547,6 +554,23 @@ ColumnLayout {
                             Layout.preferredWidth: implicitWidth
                             horizontalAlignment: mappingCard.narrow ? Text.AlignLeft : Text.AlignRight
                         }
+                        // BKP-F31: the device path, under the name column. Data, not
+                        // translated text. Preferred width 0 so a long path elides and
+                        // never widens the card.
+                        Controls.Label {
+                            visible: modelData.sourcePath !== ""
+                                     // Results links: the source is the placeholder EXPORT.
+                                     && modelData.mappingType !== "ResultsCopy"
+                                     && modelData.mappingType !== "ResultsArchive"
+                            text:    modelData.sourcePath
+                            opacity: 0.7
+                            font.pointSize: mappingCard.cardFontSize
+                            elide:   Text.ElideMiddle
+                            Layout.columnSpan: mappingCard.narrow ? 1 : 2
+                            Layout.fillWidth: true
+                            Layout.minimumWidth: 0
+                            Layout.preferredWidth: 0
+                        }
                     }
                 }
 
@@ -562,11 +586,17 @@ ColumnLayout {
                         // longer translation, or for any label at a large card scale.
                         Layout.preferredWidth: Kirigami.Units.gridUnit * 4
                         Layout.minimumWidth: implicitWidth
+                        // Stays on the catalog-name line, not centred on the name and
+                        // path lines below it.
+                        Layout.alignment: Qt.AlignTop
                     }
                     Rectangle {
                         implicitWidth:  Kirigami.Units.iconSizes.small * 0.55
                         implicitHeight: implicitWidth
                         radius: width / 2
+                        // Centred on the catalog-name line only.
+                        Layout.alignment: Qt.AlignTop
+                        Layout.topMargin: Math.max(0, (targetNameLabel.height - height) / 2)
                         color: modelData.targetActive ? Kirigami.Theme.positiveTextColor
                                                       : Kirigami.Theme.disabledTextColor
                     }
@@ -577,6 +607,7 @@ ColumnLayout {
                         columnSpacing: Kirigami.Units.smallSpacing
 
                         Controls.Label {
+                            id:    targetNameLabel
                             text:  modelData.targetName
                             font.pointSize: mappingCard.cardFontSize
                             elide: Text.ElideRight
@@ -593,6 +624,20 @@ ColumnLayout {
                             Layout.minimumWidth: 0
                             Layout.preferredWidth: implicitWidth
                             horizontalAlignment: mappingCard.narrow ? Text.AlignLeft : Text.AlignRight
+                        }
+                        // BKP-F31: the device path, under the name column. Data, not
+                        // translated text. Preferred width 0 so a long path elides and
+                        // never widens the card.
+                        Controls.Label {
+                            visible: modelData.targetPath !== ""
+                            text:    modelData.targetPath
+                            opacity: 0.7
+                            font.pointSize: mappingCard.cardFontSize
+                            elide:   Text.ElideMiddle
+                            Layout.columnSpan: mappingCard.narrow ? 1 : 2
+                            Layout.fillWidth: true
+                            Layout.minimumWidth: 0
+                            Layout.preferredWidth: 0
                         }
                     }
                 }
