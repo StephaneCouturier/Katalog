@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5056"/>
+        <location line="+5062"/>
         <source>Search</source>
         <translation>खोज</translation>
     </message>
     <message>
-        <location line="-5176"/>
+        <location line="-5182"/>
         <source>Stopped</source>
         <translation>रोका गया</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3484"/>
+        <location line="+3490"/>
         <source>Evaluated</source>
         <translation>मूल्यांकन किया गया</translation>
     </message>
     <message>
-        <location line="-3602"/>
+        <location line="-3608"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,7 +45,7 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2372"/>
+        <location line="+2378"/>
         <location line="+669"/>
         <location line="+26"/>
         <location line="+20"/>
@@ -67,8 +67,8 @@
         <translation>प्रगति में</translation>
     </message>
     <message>
-        <location line="-5057"/>
-        <location line="+4144"/>
+        <location line="-5063"/>
+        <location line="+4150"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -78,7 +78,7 @@
         <translation>पूर्ण हुआ</translation>
     </message>
     <message>
-        <location line="-4725"/>
+        <location line="-4731"/>
         <source>Empty database path provided</source>
         <translation>रिक्त डेटाबेस पथ प्रदान किया गया</translation>
     </message>
@@ -129,7 +129,7 @@
     <message>
         <location line="+337"/>
         <location line="+4"/>
-        <location line="+63"/>
+        <location line="+66"/>
         <source>Search Results</source>
         <translation>खोज परिणाम</translation>
     </message>
@@ -138,7 +138,7 @@
         <translation type="vanished">परिणामों की कॉपी</translation>
     </message>
     <message>
-        <location line="+292"/>
+        <location line="+295"/>
         <source>Case sensitive</source>
         <translation>केस संवेदनशील</translation>
     </message>
@@ -256,7 +256,7 @@
 (बाईं ओर चयन पैनल और ड्रॉपडाउन सूची)</translation>
     </message>
     <message>
-        <location line="+3112"/>
+        <location line="+3106"/>
         <source>Catalog Archive</source>
         <translation>कैटलॉग आर्काइव</translation>
     </message>
@@ -270,7 +270,7 @@
         <translation type="vanished">स्रोत डायरेक्टरी मौजूद नहीं है।</translation>
     </message>
     <message>
-        <location line="-3101"/>
+        <location line="-3095"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -543,25 +543,25 @@ Choose a different name.</source>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+748"/>
-        <location line="+105"/>
+        <location line="+742"/>
+        <location line="+111"/>
         <source>Cancelled</source>
         <translation>रद्द किया गया</translation>
     </message>
     <message>
-        <location line="-4082"/>
-        <location line="+3974"/>
+        <location line="-4085"/>
+        <location line="+3971"/>
         <source>Results Backup</source>
         <translation>परिणाम बैकअप</translation>
     </message>
     <message>
-        <location line="-3974"/>
-        <location line="+3973"/>
+        <location line="-3971"/>
+        <location line="+3970"/>
         <source>Results Archive</source>
         <translation>परिणाम आर्काइव</translation>
     </message>
     <message>
-        <location line="-3107"/>
+        <location line="-3101"/>
         <source>The source folder does not exist.</source>
         <translation>स्रोत फ़ोल्डर मौजूद नहीं है।</translation>
     </message>
@@ -644,21 +644,21 @@ Choose a different name.</source>
     <message>
         <location line="+109"/>
         <location line="+2"/>
-        <location line="+199"/>
-        <location line="+304"/>
+        <location line="+190"/>
+        <location line="+318"/>
         <source>Link not found.</source>
         <translation>लिंक नहीं मिला।</translation>
     </message>
     <message>
-        <location line="-490"/>
+        <location line="-495"/>
         <location line="+2"/>
-        <location line="+210"/>
-        <location line="+290"/>
+        <location line="+201"/>
+        <location line="+304"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>स्रोत और लक्ष्य दोनों कैटलॉग उपकरण होने चाहिए।</translation>
     </message>
     <message>
-        <location line="-458"/>
+        <location line="-463"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>स्थानांतरित करें</translation>
@@ -677,14 +677,14 @@ Choose a different name.</source>
         <translation>विरोध</translation>
     </message>
     <message>
-        <location line="-155"/>
-        <location line="+284"/>
+        <location line="-162"/>
+        <location line="+296"/>
         <source>Source not available: %1</source>
         <translation>स्रोत उपलब्ध नहीं है: %1</translation>
     </message>
     <message>
-        <location line="-279"/>
-        <location line="+283"/>
+        <location line="-291"/>
+        <location line="+295"/>
         <source>Target not available: %1</source>
         <translation>लक्ष्य उपलब्ध नहीं है: %1</translation>
     </message>
@@ -697,29 +697,36 @@ Choose a different name.</source>
         <translation type="vanished">बैकअप</translation>
     </message>
     <message>
-        <location line="-219"/>
+        <location line="-230"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
         <translation>अपर्याप्त डिस्क स्थान - आवश्यक: %1, उपलब्ध: %2, कमी: %3</translation>
     </message>
     <message>
-        <location line="+78"/>
+        <location line="+79"/>
         <source>Archived</source>
         <translation>आर्काइव किया गया</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+5"/>
-        <location line="+20"/>
+        <location line="+4"/>
+        <location line="+21"/>
         <source>Copied</source>
         <translation>कॉपी किया गया</translation>
     </message>
     <message>
-        <location line="-19"/>
+        <location line="-24"/>
+        <location line="+3"/>
         <source>Moved</source>
         <translation>स्थानांतरित</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+1"/>
+        <source>Renamed</source>
+        <translation>नाम बदला गया</translation>
+    </message>
+    <message>
+        <location line="+11"/>
         <source>Folder not found.</source>
         <translation>फ़ोल्डर नहीं मिला।</translation>
     </message>
@@ -734,7 +741,7 @@ Choose a different name.</source>
         <translation>रिपोर्ट</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+7"/>
         <source>Conflicts</source>
         <translation>विरोध</translation>
     </message>
@@ -744,7 +751,7 @@ Choose a different name.</source>
         <translation>त्रुटियाँ</translation>
     </message>
     <message>
-        <location line="+137"/>
+        <location line="+139"/>
         <source>No preview data to export.</source>
         <translation>निर्यात करने के लिए कोई पूर्वावलोकन डेटा नहीं है।</translation>
     </message>
@@ -835,7 +842,7 @@ Choose a different name.</source>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2884"/>
+        <location filename="../core/collection.cpp" line="+2892"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation>इस फ़ोल्डर में मेमोरी मोड संग्रह फ़ाइलें हैं, लेकिन आप वर्तमान में फ़ाइल मोड में हैं।&lt;br/&gt;मेमोरी मोड पर स्विच करें या कोई भिन्न फ़ोल्डर चुनें।</translation>
     </message>
@@ -853,7 +860,7 @@ Choose a different name.</source>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1624"/>
+        <location filename="../core/collectionimporter.cpp" line="+1629"/>
         <source>Name</source>
         <translation>नाम</translation>
     </message>
@@ -1773,22 +1780,42 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location line="+100"/>
-        <location line="+13"/>
+        <location line="+9"/>
         <source>Select a folder</source>
         <translation>एक फ़ोल्डर चुनें</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+19"/>
         <source>Move files</source>
         <translation>फ़ाइलें स्थानांतरित करें</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+0"/>
+        <source>Copy files</source>
+        <translation>फ़ाइलें कॉपी करें</translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Move all %1 result(s) to %2?</source>
         <translation>सभी %1 परिणाम %2 में ले जाएँ?</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+1"/>
+        <source>Copy all %1 result(s) to %2?</source>
+        <translation>सभी %1 परिणाम %2 में कॉपी करें?</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Keep folder structure</source>
+        <translation>फ़ोल्डर संरचना बनाए रखें</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Delete the link and its two catalogs when done</source>
+        <translation>पूरा होने पर लिंक और इसके दोनों कैटलॉग हटाएँ</translation>
+    </message>
+    <message>
+        <location line="+11"/>
         <source>Select Collection Folder</source>
         <translation>संग्रह फ़ोल्डर चुनें</translation>
     </message>
@@ -6345,7 +6372,7 @@ to the trash?</source>
     </message>
     <message>
         <location line="+58"/>
-        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location filename="../core/collectionimporter.cpp" line="-767"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>कोई स्रोत संग्रह खुला नहीं है।</translation>
@@ -6446,7 +6473,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>अपडेट ट्रांज़ैक्शन कमिट करने में विफल</translation>
     </message>
     <message>
-        <location line="+456"/>
+        <location line="+461"/>
         <source>No previously imported devices found from this source</source>
         <translation>इस स्रोत से पहले आयात किया गया कोई उपकरण नहीं मिला</translation>
     </message>
@@ -8426,7 +8453,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4017"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4022"/>
         <source>Exact Phrase</source>
         <translation>सटीक वाक्य</translation>
     </message>

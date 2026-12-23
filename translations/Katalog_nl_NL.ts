@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5056"/>
+        <location line="+5062"/>
         <source>Search</source>
         <translation>Zoeken</translation>
     </message>
     <message>
-        <location line="-5176"/>
+        <location line="-5182"/>
         <source>Stopped</source>
         <translation>Gestopt</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3484"/>
+        <location line="+3490"/>
         <source>Evaluated</source>
         <translation>Geëvalueerd</translation>
     </message>
     <message>
-        <location line="-3602"/>
+        <location line="-3608"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,7 +45,7 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2372"/>
+        <location line="+2378"/>
         <location line="+669"/>
         <location line="+26"/>
         <location line="+20"/>
@@ -67,8 +67,8 @@
         <translation>Bezig</translation>
     </message>
     <message>
-        <location line="-5057"/>
-        <location line="+4144"/>
+        <location line="-5063"/>
+        <location line="+4150"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -78,7 +78,7 @@
         <translation>Voltooid</translation>
     </message>
     <message>
-        <location line="-4725"/>
+        <location line="-4731"/>
         <source>Empty database path provided</source>
         <translation>Leeg databasepad opgegeven</translation>
     </message>
@@ -129,7 +129,7 @@
     <message>
         <location line="+337"/>
         <location line="+4"/>
-        <location line="+63"/>
+        <location line="+66"/>
         <source>Search Results</source>
         <translation>Zoekresultaten</translation>
     </message>
@@ -138,7 +138,7 @@
         <translation type="vanished">Resultatenkopie</translation>
     </message>
     <message>
-        <location line="+292"/>
+        <location line="+295"/>
         <source>Case sensitive</source>
         <translation>Hoofdlettergevoelig</translation>
     </message>
@@ -256,7 +256,7 @@
 (Selectiepaneel links en keuzelijst)</translation>
     </message>
     <message>
-        <location line="+3112"/>
+        <location line="+3106"/>
         <source>Catalog Archive</source>
         <translation>Catalogusarchief</translation>
     </message>
@@ -270,7 +270,7 @@
         <translation type="vanished">De bronmap bestaat niet.</translation>
     </message>
     <message>
-        <location line="-3101"/>
+        <location line="-3095"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -543,25 +543,25 @@ Kies een andere naam.</translation>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+748"/>
-        <location line="+105"/>
+        <location line="+742"/>
+        <location line="+111"/>
         <source>Cancelled</source>
         <translation>Geannuleerd</translation>
     </message>
     <message>
-        <location line="-4082"/>
-        <location line="+3974"/>
+        <location line="-4085"/>
+        <location line="+3971"/>
         <source>Results Backup</source>
         <translation>Reservekopie van resultaten</translation>
     </message>
     <message>
-        <location line="-3974"/>
-        <location line="+3973"/>
+        <location line="-3971"/>
+        <location line="+3970"/>
         <source>Results Archive</source>
         <translation>Resultatenarchief</translation>
     </message>
     <message>
-        <location line="-3107"/>
+        <location line="-3101"/>
         <source>The source folder does not exist.</source>
         <translation>De bronmap bestaat niet.</translation>
     </message>
@@ -644,21 +644,21 @@ Kies een andere naam.</translation>
     <message>
         <location line="+109"/>
         <location line="+2"/>
-        <location line="+199"/>
-        <location line="+304"/>
+        <location line="+190"/>
+        <location line="+318"/>
         <source>Link not found.</source>
         <translation>Koppeling niet gevonden.</translation>
     </message>
     <message>
-        <location line="-490"/>
+        <location line="-495"/>
         <location line="+2"/>
-        <location line="+210"/>
-        <location line="+290"/>
+        <location line="+201"/>
+        <location line="+304"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>Bron en doel moeten catalogusapparaten zijn.</translation>
     </message>
     <message>
-        <location line="-458"/>
+        <location line="-463"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>Verplaatsen</translation>
@@ -677,14 +677,14 @@ Kies een andere naam.</translation>
         <translation>Conflict</translation>
     </message>
     <message>
-        <location line="-155"/>
-        <location line="+284"/>
+        <location line="-162"/>
+        <location line="+296"/>
         <source>Source not available: %1</source>
         <translation>Bron niet beschikbaar: %1</translation>
     </message>
     <message>
-        <location line="-279"/>
-        <location line="+283"/>
+        <location line="-291"/>
+        <location line="+295"/>
         <source>Target not available: %1</source>
         <translation>Doel niet beschikbaar: %1</translation>
     </message>
@@ -697,29 +697,36 @@ Kies een andere naam.</translation>
         <translation type="vanished">Reservekopie</translation>
     </message>
     <message>
-        <location line="-219"/>
+        <location line="-230"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
         <translation>Onvoldoende schijfruimte - Vereist: %1, Beschikbaar: %2, Ontbrekend: %3</translation>
     </message>
     <message>
-        <location line="+78"/>
+        <location line="+79"/>
         <source>Archived</source>
         <translation>Gearchiveerd</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+5"/>
-        <location line="+20"/>
+        <location line="+4"/>
+        <location line="+21"/>
         <source>Copied</source>
         <translation>Gekopieerd</translation>
     </message>
     <message>
-        <location line="-19"/>
+        <location line="-24"/>
+        <location line="+3"/>
         <source>Moved</source>
         <translation>Verplaatst</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+1"/>
+        <source>Renamed</source>
+        <translation>Hernoemd</translation>
+    </message>
+    <message>
+        <location line="+11"/>
         <source>Folder not found.</source>
         <translation>Map niet gevonden.</translation>
     </message>
@@ -734,7 +741,7 @@ Kies een andere naam.</translation>
         <translation>Rapport</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+7"/>
         <source>Conflicts</source>
         <translation>Conflicten</translation>
     </message>
@@ -744,7 +751,7 @@ Kies een andere naam.</translation>
         <translation>Fouten</translation>
     </message>
     <message>
-        <location line="+137"/>
+        <location line="+139"/>
         <source>No preview data to export.</source>
         <translation>Geen voorbeeldgegevens om te exporteren.</translation>
     </message>
@@ -835,7 +842,7 @@ Kies een andere naam.</translation>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2884"/>
+        <location filename="../core/collection.cpp" line="+2892"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation>Deze map bevat verzamelingsbestanden in geheugenmodus, maar u bent momenteel in bestandsmodus.&lt;br/&gt;Schakel over naar geheugenmodus of selecteer een andere map.</translation>
     </message>
@@ -853,7 +860,7 @@ Kies een andere naam.</translation>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1624"/>
+        <location filename="../core/collectionimporter.cpp" line="+1629"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>
@@ -1773,22 +1780,42 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     </message>
     <message>
         <location line="+100"/>
-        <location line="+13"/>
+        <location line="+9"/>
         <source>Select a folder</source>
         <translation>Een map selecteren</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+19"/>
         <source>Move files</source>
         <translation>Bestanden verplaatsen</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+0"/>
+        <source>Copy files</source>
+        <translation>Bestanden kopiëren</translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Move all %1 result(s) to %2?</source>
         <translation>Alle %1 resulta(a)t(en) naar %2 verplaatsen?</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+1"/>
+        <source>Copy all %1 result(s) to %2?</source>
+        <translation>Alle %1 resulta(a)t(en) naar %2 kopiëren?</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Keep folder structure</source>
+        <translation>Mapstructuur behouden</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Delete the link and its two catalogs when done</source>
+        <translation>Koppeling en de twee catalogi ervan verwijderen wanneer klaar</translation>
+    </message>
+    <message>
+        <location line="+11"/>
         <source>Select Collection Folder</source>
         <translation>Verzamelingsmap selecteren</translation>
     </message>
@@ -6345,7 +6372,7 @@ naar de prullenbak verplaatsen?</translation>
     </message>
     <message>
         <location line="+58"/>
-        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location filename="../core/collectionimporter.cpp" line="-767"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Er is geen bronverzameling geopend.</translation>
@@ -6446,7 +6473,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Vastleggen van bijwerktransactie mislukt</translation>
     </message>
     <message>
-        <location line="+456"/>
+        <location line="+461"/>
         <source>No previously imported devices found from this source</source>
         <translation>Geen eerder geïmporteerde apparaten gevonden uit deze bron</translation>
     </message>
@@ -8426,7 +8453,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4017"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4022"/>
         <source>Exact Phrase</source>
         <translation>Exacte zin</translation>
     </message>

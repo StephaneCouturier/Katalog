@@ -106,26 +106,30 @@ La liste à côté de *Exporter* permet de choisir une action, et le bouton vois
 | *Exporter en CSV* | Enregistre les résultats dans un fichier CSV dans le dossier de la collection (le dossier personnel en mode *Hébergé*) ; son emplacement est affiché à la fin, et un clic dessus ouvre le fichier. |
 | *Exporter vers le catalogue* | Enregistre les résultats comme nouveau catalogue, sous un périphérique virtuel *Résultats de recherche* (voir [Périphériques](Devices)). |
 | *Copier les fichiers* | Copie les fichiers trouvés dans un dossier de votre choix, voir [ci-dessous](#copy-files). Non disponible lorsque les résultats ne listent que des dossiers. |
-| *Déplacer les fichiers* | Déplace les fichiers trouvés dans un dossier de votre choix, après confirmation, voir [ci-dessous](#move-files). Non disponible lorsque les résultats ne listent que des dossiers. |
+| *Déplacer les fichiers* | Déplace les fichiers trouvés dans un dossier de votre choix, voir [ci-dessous](#move-files). Non disponible lorsque les résultats ne listent que des dossiers. |
 | *Vérifier les sommes de contrôle* | Calcule les sommes de contrôle de tous les résultats et les compare à celles enregistrées, après confirmation. Un rapport donne le nombre de fichiers concordants, non concordants, nouvellement calculés et en erreur. |
 | *Extraire les métadonnées* | Lit les métadonnées de tous les résultats et les enregistre, après confirmation. Un rapport donne le nombre de fichiers mis à jour, ignorés et en erreur. |
 | *Déplacer dans la corbeille* | Déplace tous les résultats dans la corbeille, après confirmation. |
 | *Supprimer* | Supprime tous les résultats **définitivement**, après confirmation. Disponible uniquement lorsque *Autoriser les actions qui suppriment des fichiers (sans récupération)* est activé dans les [Paramètres](Settings#behavior). |
 
 ### Copier les fichiers {#copy-files}
-*Copier les fichiers* demande le dossier où vont les fichiers. Il s'ouvre sur le dossier de la collection (le dossier du fichier de base de données en mode *Fichier*, le dossier personnel en mode *Hébergé*). Annuler ne crée rien.
+*Copier les fichiers* demande le dossier où vont les fichiers. Il s'ouvre sur le dossier de la collection (le dossier du fichier de base de données en mode *Fichier*, le dossier personnel en mode *Hébergé*). Une fenêtre indique ensuite le nombre de résultats et le dossier, avec deux options, cochées à chaque fois :
+* *Conserver la structure des dossiers* : voir ci-dessous,
+* *Supprimer le lien et ses deux catalogues une fois terminé* : une fois tous les fichiers copiés, le lien et ses deux catalogues sont supprimés, voir [Sauvegarde](BackUp#results-copy). Les fichiers copiés sont conservés.
 
-Une fois le dossier choisi, Katalog :
+Annuler à l'une ou l'autre étape ne crée rien. Sur *OK*, Katalog :
 * enregistre les résultats comme catalogue, comme *Exporter vers le catalogue*,
 * crée un catalogue du dossier choisi, nommé *Sauvegarde de résultats_* suivi de la date et de l'heure, sous le même périphérique virtuel *Résultats de recherche*,
 * crée un lien *Sauvegarde de résultats* entre les deux, ouvre la page [Sauvegarde](BackUp#results-copy) et lance la copie.
 
-Chaque fichier est copié avec son **chemin de dossier complet**, si bien que des fichiers de même nom n'entrent jamais en collision : `/media/USB/Photos/2024/a.jpg` copié vers `/media/Copie` devient `/media/Copie/media/USB/Photos/2024/a.jpg` ; sous Windows, `C:/Users/moi/a.jpg` copié vers `D:/Copie` devient `D:/Copie/C/Users/moi/a.jpg`.
+Avec *Conserver la structure des dossiers* cochée, chaque fichier est copié avec son **chemin de dossier complet**, si bien que des fichiers de même nom n'entrent jamais en collision : `/media/USB/Photos/2024/a.jpg` copié vers `/media/Copie` devient `/media/Copie/media/USB/Photos/2024/a.jpg` ; sous Windows, `C:/Users/moi/a.jpg` copié vers `D:/Copie` devient `D:/Copie/C/Users/moi/a.jpg`.
+
+Décochée, chaque fichier va **directement dans le dossier choisi**. Un fichier dont le nom y est déjà pris, par un fichier déjà présent ou par un autre résultat, est copié sous un nouveau nom : son nom suivi de sa date et heure de modification, par exemple `a_20240512-143000.jpg`, puis `_2`, `_3` si nécessaire. Rien dans le dossier n'est jamais remplacé.
 
 ### Déplacer les fichiers {#move-files}
-*Déplacer les fichiers* fonctionne comme *Copier les fichiers*, mais **déplace** les fichiers. Une fois le dossier choisi, une confirmation indique le nombre de résultats et le dossier ; annuler à l'une ou l'autre étape ne crée rien. Katalog crée alors les catalogues comme ci-dessus, la cible nommée *Archive de résultats_* suivi de la date et de l'heure, et un lien *Archive de résultats*, ouvre la page [Sauvegarde](BackUp#results-archive) et lance le déplacement.
+*Déplacer les fichiers* fonctionne comme *Copier les fichiers*, avec la même fenêtre et les mêmes options, mais **déplace** les fichiers. Annuler à l'une ou l'autre étape ne crée rien. Katalog crée alors les catalogues comme ci-dessus, la cible nommée *Archive de résultats_* suivi de la date et de l'heure, et un lien *Archive de résultats*, ouvre la page [Sauvegarde](BackUp#results-archive) et lance le déplacement.
 
-Chaque fichier garde son chemin de dossier complet dans la cible, et n'est supprimé de sa source qu'une fois copié. Les catalogues d'où viennent les fichiers ne sont pas mis à jour : ils listent encore les fichiers déplacés jusqu'à ce que vous les mettiez à jour.
+Chaque fichier garde son chemin de dossier complet dans la cible (ou va directement dans le dossier, lorsque *Conserver la structure des dossiers* est décochée), et n'est supprimé de sa source qu'une fois copié. Les catalogues d'où viennent les fichiers ne sont pas mis à jour : ils listent encore les fichiers déplacés jusqu'à ce que vous les mettiez à jour.
 
 ## Développement
 * Voir le backlog du [développement de la Recherche](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=search).

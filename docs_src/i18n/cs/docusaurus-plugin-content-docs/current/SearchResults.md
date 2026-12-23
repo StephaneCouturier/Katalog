@@ -106,26 +106,30 @@ Seznam vedle *Exportovat* volí akci a tlačítko vedle něj (*Spusťte proces u
 | *Exportovat do CSV* | Uloží výsledky do souboru CSV ve složce sbírky (v režimu *Hostováno* do domovské složky); po dokončení se zobrazí jeho cesta a kliknutím na ni se soubor otevře. |
 | *Exportovat do katalogu* | Uloží výsledky jako nový katalog pod virtuální zařízení *Výsledky vyhledávání* (viz [Zařízení](Devices)). |
 | *Kopírovat soubory* | Zkopíruje nalezené soubory do zvolené složky, viz [níže](#copy-files). Není dostupné, když výsledky obsahují jen složky. |
-| *Přesunout soubory* | Po potvrzení přesune nalezené soubory do zvolené složky, viz [níže](#move-files). Není dostupné, když výsledky obsahují jen složky. |
+| *Přesunout soubory* | Přesune nalezené soubory do zvolené složky, viz [níže](#move-files). Není dostupné, když výsledky obsahují jen složky. |
 | *Ověřit kontrolní součty* | Po potvrzení vypočítá kontrolní součty všech výsledků a porovná je s uloženými. Zpráva uvede počet souborů shodných, neshodných, nově vypočítaných a s chybou. |
 | *Extrahovat metadata* | Po potvrzení přečte metadata všech výsledků a uloží je. Zpráva uvede počet souborů aktualizovaných, přeskočených a s chybou. |
 | *Přesunout do koše* | Po potvrzení přesune všechny výsledky do koše. |
 | *Smazat* | Po potvrzení **trvale** smaže všechny výsledky. Dostupné pouze tehdy, když je v [Nastavení](Settings#behavior) zapnuto *Povolit akce, které mažou soubory (bez možnosti obnovení)*. |
 
 ### Kopírovat soubory {#copy-files}
-*Kopírovat soubory* se zeptá na složku, kam se soubory zkopírují. Otevře se ve složce sbírky (v režimu *Soubor* ve složce databázového souboru, v režimu *Hostováno* v domovské složce). Zrušení nic nevytvoří.
+*Kopírovat soubory* se zeptá na složku, kam se soubory zkopírují. Otevře se ve složce sbírky (v režimu *Soubor* ve složce databázového souboru, v režimu *Hostováno* v domovské složce). Potom dialog uvede počet výsledků a složku se dvěma volbami, pokaždé zaškrtnutými:
+* *Zachovat strukturu složek*: viz níže,
+* *Po dokončení smazat odkaz a jeho dva katalogy*: jakmile jsou všechny soubory zkopírovány, odkaz a jeho dva katalogy se smažou, viz [Záloha](BackUp#results-copy). Zkopírované soubory zůstanou.
 
-Po výběru složky Katalog:
+Zrušení v kterémkoli kroku nic nevytvoří. Po *OK* Katalog:
 * uloží výsledky jako katalog, stejně jako *Exportovat do katalogu*,
 * vytvoří katalog zvolené složky s názvem *Záloha výsledků_* a datem a časem, pod stejným virtuálním zařízením *Výsledky vyhledávání*,
 * vytvoří mezi nimi odkaz *Záloha výsledků*, otevře stránku [Záloha](BackUp#results-copy) a spustí kopírování.
 
-Každý soubor se zkopíruje s **celou cestou své složky**, takže soubory se stejným názvem se nikdy nepřepíší: `/media/USB/Fotky/2024/a.jpg` zkopírovaný do `/media/Kopie` bude `/media/Kopie/media/USB/Fotky/2024/a.jpg`; ve Windows bude `C:/Users/ja/a.jpg` zkopírovaný do `D:/Kopie` uložen jako `D:/Kopie/C/Users/ja/a.jpg`.
+Se zaškrtnutou volbou *Zachovat strukturu složek* se každý soubor zkopíruje s **celou cestou své složky**, takže soubory se stejným názvem se nikdy nepřepíší: `/media/USB/Fotky/2024/a.jpg` zkopírovaný do `/media/Kopie` bude `/media/Kopie/media/USB/Fotky/2024/a.jpg`; ve Windows bude `C:/Users/ja/a.jpg` zkopírovaný do `D:/Kopie` uložen jako `D:/Kopie/C/Users/ja/a.jpg`.
+
+Bez zaškrtnutí jde každý soubor **přímo do zvolené složky**. Soubor, jehož název už je v ní obsazen, souborem, který tam už je, nebo jiným výsledkem, se zkopíruje pod novým názvem: jeho název, za nímž následuje datum a čas změny, například `a_20240512-143000.jpg`, a v případě potřeby `_2`, `_3`. Nic ve složce se nikdy nenahradí.
 
 ### Přesunout soubory {#move-files}
-*Přesunout soubory* funguje jako *Kopírovat soubory*, ale soubory **přesouvá**. Po výběru složky se zobrazí potvrzení s počtem výsledků a složkou; zrušení v kterémkoli kroku nic nevytvoří. Katalog pak vytvoří katalogy jako výše, cíl s názvem *Archiv výsledků_* a datem a časem, a odkaz *Archiv výsledků*, otevře stránku [Záloha](BackUp#results-archive) a spustí přesun.
+*Přesunout soubory* funguje jako *Kopírovat soubory*, se stejným dialogem a volbami, ale soubory **přesouvá**. Zrušení v kterémkoli kroku nic nevytvoří. Katalog pak vytvoří katalogy jako výše, cíl s názvem *Archiv výsledků_* a datem a časem, a odkaz *Archiv výsledků*, otevře stránku [Záloha](BackUp#results-archive) a spustí přesun.
 
-Každý soubor si v cíli zachová celou cestu své složky a ze zdroje se odstraní, až když je zkopírován. Katalogy, ze kterých soubory pocházejí, se neaktualizují: přesunuté soubory v nich zůstanou uvedeny, dokud je neaktualizujete.
+Každý soubor si v cíli zachová celou cestu své složky (nebo jde přímo do složky, když volba *Zachovat strukturu složek* není zaškrtnutá) a ze zdroje se odstraní, až když je zkopírován. Katalogy, ze kterých soubory pocházejí, se neaktualizují: přesunuté soubory v nich zůstanou uvedeny, dokud je neaktualizujete.
 
 ## Vývoj
 * Viz backlog [vývoje Vyhledávání](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=search).

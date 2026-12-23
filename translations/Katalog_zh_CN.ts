@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5056"/>
+        <location line="+5062"/>
         <source>Search</source>
         <translation>搜索</translation>
     </message>
     <message>
-        <location line="-5176"/>
+        <location line="-5182"/>
         <source>Stopped</source>
         <translation>已停止</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3484"/>
+        <location line="+3490"/>
         <source>Evaluated</source>
         <translation>已评估</translation>
     </message>
     <message>
-        <location line="-3602"/>
+        <location line="-3608"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,7 +45,7 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2372"/>
+        <location line="+2378"/>
         <location line="+669"/>
         <location line="+26"/>
         <location line="+20"/>
@@ -67,8 +67,8 @@
         <translation>进行中</translation>
     </message>
     <message>
-        <location line="-5057"/>
-        <location line="+4144"/>
+        <location line="-5063"/>
+        <location line="+4150"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -78,7 +78,7 @@
         <translation>已完成</translation>
     </message>
     <message>
-        <location line="-4725"/>
+        <location line="-4731"/>
         <source>Empty database path provided</source>
         <translation>提供的数据库路径为空</translation>
     </message>
@@ -129,7 +129,7 @@
     <message>
         <location line="+337"/>
         <location line="+4"/>
-        <location line="+63"/>
+        <location line="+66"/>
         <source>Search Results</source>
         <translation>搜索结果</translation>
     </message>
@@ -138,7 +138,7 @@
         <translation type="vanished">结果副本</translation>
     </message>
     <message>
-        <location line="+292"/>
+        <location line="+295"/>
         <source>Case sensitive</source>
         <translation>区分大小写</translation>
     </message>
@@ -256,7 +256,7 @@
 （左侧选择面板和下拉列表）</translation>
     </message>
     <message>
-        <location line="+3112"/>
+        <location line="+3106"/>
         <source>Catalog Archive</source>
         <translation>目录存档</translation>
     </message>
@@ -270,7 +270,7 @@
         <translation type="vanished">源目录不存在。</translation>
     </message>
     <message>
-        <location line="-3101"/>
+        <location line="-3095"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -543,25 +543,25 @@ Choose a different name.</source>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+748"/>
-        <location line="+105"/>
+        <location line="+742"/>
+        <location line="+111"/>
         <source>Cancelled</source>
         <translation>已取消</translation>
     </message>
     <message>
-        <location line="-4082"/>
-        <location line="+3974"/>
+        <location line="-4085"/>
+        <location line="+3971"/>
         <source>Results Backup</source>
         <translation>结果备份</translation>
     </message>
     <message>
-        <location line="-3974"/>
-        <location line="+3973"/>
+        <location line="-3971"/>
+        <location line="+3970"/>
         <source>Results Archive</source>
         <translation>结果存档</translation>
     </message>
     <message>
-        <location line="-3107"/>
+        <location line="-3101"/>
         <source>The source folder does not exist.</source>
         <translation>源文件夹不存在。</translation>
     </message>
@@ -644,21 +644,21 @@ Choose a different name.</source>
     <message>
         <location line="+109"/>
         <location line="+2"/>
-        <location line="+199"/>
-        <location line="+304"/>
+        <location line="+190"/>
+        <location line="+318"/>
         <source>Link not found.</source>
         <translation>未找到链接。</translation>
     </message>
     <message>
-        <location line="-490"/>
+        <location line="-495"/>
         <location line="+2"/>
-        <location line="+210"/>
-        <location line="+290"/>
+        <location line="+201"/>
+        <location line="+304"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>源和目标都必须是目录设备。</translation>
     </message>
     <message>
-        <location line="-458"/>
+        <location line="-463"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>移动</translation>
@@ -677,14 +677,14 @@ Choose a different name.</source>
         <translation>冲突</translation>
     </message>
     <message>
-        <location line="-155"/>
-        <location line="+284"/>
+        <location line="-162"/>
+        <location line="+296"/>
         <source>Source not available: %1</source>
         <translation>源不可用：%1</translation>
     </message>
     <message>
-        <location line="-279"/>
-        <location line="+283"/>
+        <location line="-291"/>
+        <location line="+295"/>
         <source>Target not available: %1</source>
         <translation>目标不可用：%1</translation>
     </message>
@@ -697,29 +697,36 @@ Choose a different name.</source>
         <translation type="vanished">备份</translation>
     </message>
     <message>
-        <location line="-219"/>
+        <location line="-230"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
         <translation>磁盘空间不足 - 需要: %1，可用: %2，缺少: %3</translation>
     </message>
     <message>
-        <location line="+78"/>
+        <location line="+79"/>
         <source>Archived</source>
         <translation>已存档</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+5"/>
-        <location line="+20"/>
+        <location line="+4"/>
+        <location line="+21"/>
         <source>Copied</source>
         <translation>已复制</translation>
     </message>
     <message>
-        <location line="-19"/>
+        <location line="-24"/>
+        <location line="+3"/>
         <source>Moved</source>
         <translation>已移动</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+1"/>
+        <source>Renamed</source>
+        <translation>已重命名</translation>
+    </message>
+    <message>
+        <location line="+11"/>
         <source>Folder not found.</source>
         <translation>找不到文件夹。</translation>
     </message>
@@ -734,7 +741,7 @@ Choose a different name.</source>
         <translation>报告</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+7"/>
         <source>Conflicts</source>
         <translation>冲突</translation>
     </message>
@@ -744,7 +751,7 @@ Choose a different name.</source>
         <translation>错误</translation>
     </message>
     <message>
-        <location line="+137"/>
+        <location line="+139"/>
         <source>No preview data to export.</source>
         <translation>没有可导出的预览数据。</translation>
     </message>
@@ -835,7 +842,7 @@ Choose a different name.</source>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2884"/>
+        <location filename="../core/collection.cpp" line="+2892"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation>此文件夹包含内存模式的集合文件，但您当前处于文件模式。&lt;br/&gt;切换到内存模式或选择其他文件夹。</translation>
     </message>
@@ -853,7 +860,7 @@ Choose a different name.</source>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1624"/>
+        <location filename="../core/collectionimporter.cpp" line="+1629"/>
         <source>Name</source>
         <translation>名称</translation>
     </message>
@@ -1773,22 +1780,42 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location line="+100"/>
-        <location line="+13"/>
+        <location line="+9"/>
         <source>Select a folder</source>
         <translation>选择文件夹</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+19"/>
         <source>Move files</source>
         <translation>移动文件</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+0"/>
+        <source>Copy files</source>
+        <translation>复制文件</translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Move all %1 result(s) to %2?</source>
         <translation>将所有 %1 个结果移至 %2？</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+1"/>
+        <source>Copy all %1 result(s) to %2?</source>
+        <translation>将所有 %1 个结果复制到 %2？</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Keep folder structure</source>
+        <translation>保留文件夹结构</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Delete the link and its two catalogs when done</source>
+        <translation>完成后删除链接及其两个目录</translation>
+    </message>
+    <message>
+        <location line="+11"/>
         <source>Select Collection Folder</source>
         <translation>选择集合文件夹文件夹</translation>
     </message>
@@ -6346,7 +6373,7 @@ to the trash?</source>
     </message>
     <message>
         <location line="+58"/>
-        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location filename="../core/collectionimporter.cpp" line="-767"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>没有打开源集合集。</translation>
@@ -6447,7 +6474,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>无法提交更新事务</translation>
     </message>
     <message>
-        <location line="+456"/>
+        <location line="+461"/>
         <source>No previously imported devices found from this source</source>
         <translation>未找到之前从此源导入的设备</translation>
     </message>
@@ -8427,7 +8454,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4017"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4022"/>
         <source>Exact Phrase</source>
         <translation>精确短语</translation>
     </message>

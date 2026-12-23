@@ -33,6 +33,7 @@
 #include "backupjob.h"
 
 #include <QDir>
+#include <QFileInfo>
 
 QString fullHierarchyFolder(const QString &absoluteFolder)
 {
@@ -45,6 +46,25 @@ QString fullHierarchyFolder(const QString &absoluteFolder)
     while (path.endsWith(QLatin1Char('/')))
         path.chop(1);
     return path;
+}
+
+QDateTime catalogFileDate(const QString &dateText)
+{
+    QDateTime date = QDateTime::fromString(dateText, QStringLiteral("yyyy/MM/dd hh:mm:ss"));
+    if (!date.isValid())
+        date = QDateTime::fromString(dateText, Qt::ISODate);
+    return date;
+}
+
+QString flatRenamedFileName(const QString &fileName, const QDateTime &sourceDate, int attempt)
+{
+    const QFileInfo fi(fileName);
+    const QString   ext  = fi.suffix();
+    QString         stem = fi.completeBaseName() + QLatin1Char('_')
+                           + sourceDate.toString(QStringLiteral("yyyyMMdd-HHmmss"));
+    if (attempt > 1)
+        stem += QLatin1Char('_') + QString::number(attempt);
+    return ext.isEmpty() ? stem : stem + QLatin1Char('.') + ext;
 }
 
 BackupSpaceCheck evaluateBackupSpace(

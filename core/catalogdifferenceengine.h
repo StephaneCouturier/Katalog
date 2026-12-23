@@ -164,6 +164,10 @@ public:
      *                      instead of the path relative to the source root. With strictCopy
      *                      each file is compared only at that path; without it, the
      *                      name-and-size deduplication of BKP-F4 applies.
+     * @param flat          Flat Results link (BKP-F38): each source file is looked for in the
+     *                      target folder itself, under its own name or its date-based name
+     *                      (flatRenamedFileName); same size there means already copied (resume),
+     *                      anything else is to copy. A flat link has no conflict.
      */
     BackupCompareResult compareForBackup(
         const Device &sourceDevice,
@@ -171,7 +175,8 @@ public:
         bool strictCopy,
         bool sourceDrive,
         bool *stopRequested = nullptr,
-        bool fullHierarchy = false
+        bool fullHierarchy = false,
+        bool flat = false
     );
 
     /**

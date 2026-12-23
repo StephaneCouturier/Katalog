@@ -561,7 +561,8 @@ public slots:
     Q_INVOKABLE QString systemInformation();
     Q_INVOKABLE QString exportSearchResultsToCSV();
     Q_INVOKABLE QString exportSearchResultsAsCatalog();
-    Q_INVOKABLE int     createResultsCopyLink(const QString &targetFolder, bool move = false);
+    Q_INVOKABLE int     createResultsCopyLink(const QString &targetFolder, bool move = false,
+                                              bool flat = false, bool deleteWhenDone = false);
     Q_INVOKABLE int          batchMoveSearchResultsToTrash();
     Q_INVOKABLE int          batchDeleteSearchResults();
     Q_INVOKABLE QVariantMap  batchVerifyChecksums();
@@ -781,7 +782,9 @@ private:
     // Results links whose last run left nothing over, offered for deletion once the
     // run or the listed-links sequence ends (BKP-F39)
     QList<int>              m_resultsCleanupOffers;
-    void                    offerResultsCleanup();
+    void                    deleteFinishedResultsLinks();
+    QSet<int>               m_resultsAutoDeleteIds;     // links created with delete when done, until their first run (BKP-F48)
+    bool                    m_backupAutoDelete = false; // the running link is on its first run with delete when done
     QElapsedTimer           m_backupTimer;
     Device                  m_backupSourceDevice;
     Device                  m_backupTargetDevice;

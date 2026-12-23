@@ -33,6 +33,7 @@
 #define BACKUPJOB_H
 
 #include "catalogdifferenceengine.h"
+#include <QDateTime>
 #include <QList>
 #include <QStringList>
 
@@ -108,6 +109,29 @@ struct UnavailableFile {
  */
 QString fullHierarchyFolder(const QString &absoluteFolder);
 
+/**
+ * @brief Date of a catalogued file, from its stored date text (SpecBackup.md BKP-F38).
+ *
+ * Accepts the catalog format "yyyy/MM/dd hh:mm:ss" and ISO dates (drive walks).
+ * Returns an invalid QDateTime when the text cannot be read.
+ */
+QDateTime catalogFileDate(const QString &dateText);
+
+/**
+ * @brief Name given to an incoming file of a flat Results link when its name is taken
+ *        (SpecBackup.md BKP-F38, BKP-C22).
+ *
+ * attempt 1: "name_YYYYMMDD-HHmmss.ext" from the source file's modification date;
+ * attempt 2, 3, ...: "name_YYYYMMDD-HHmmss_2.ext", "..._3.ext".
+ * The one rule shared by the flat comparison (resume) and the copy job.
+ */
+QString flatRenamedFileName(const QString &fileName, const QDateTime &sourceDate, int attempt = 1);
+
+struct RenamedCopy {
+    DifferenceFileEntry entry;     ///< the source file
+    QString             newName;   ///< its name in the target (SpecBackup.md BKP-F38)
+};
+
 struct BackupReport {
     QList<DifferenceFileEntry> copied;      // Backup mode: copy succeeded
     QList<DifferenceFileEntry> moved;       // Archive mode: copy + source delete succeeded
@@ -115,6 +139,7 @@ struct BackupReport {
     QList<DifferenceFileEntry> conflicts;   // exist in target but differ — skipped
     QStringList                errors;      // "<path>: <reason>"
     QList<UnavailableFile>     unavailable; // Results Copy: source missing, not copied (BKP-F35)
+    QList<RenamedCopy>         renamedCopies; // flat Results link: copied or moved under a new name (BKP-F38)
     qint64                     totalBytesCopied = 0;
     bool                       wasCancelled     = false;
 
@@ -124,6 +149,7 @@ struct BackupReport {
     int conflictCount()  const { return conflicts.size(); }
     int errorCount()     const { return errors.size();    }
     int unavailableCount() const { return unavailable.size(); }
+    int renamedCopyCount() const { return renamedCopies.size(); }
 };
 
 /**

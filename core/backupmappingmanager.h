@@ -67,6 +67,7 @@ struct MappingInfo {
     ConflictMode conflictMode;        // how to handle files that exist in target but differ
     bool sourceDrive;                 // false (default) = 'Catalog' mode (use index); true = 'Drive' mode (full filesystem walk, requires connected source)
     bool includeEmptyDirs;            // true (default) = replicate directories that hold no entry at all; false = create only directories that hold something (SpecBackup.md BKP-F17)
+    bool flat;                        // Results links only: false (default) = full hierarchy (BKP-F33); true = flat (BKP-F38, BKP-C21)
 
     MappingInfo()
         : sourceSize(0)
@@ -83,6 +84,7 @@ struct MappingInfo {
         , conflictMode(ConflictMode::RenameOldest)
         , sourceDrive(false)
         , includeEmptyDirs(true)
+        , flat(false)
     {}
 };
 
@@ -176,7 +178,8 @@ public:
     bool createMapping(const QString &name, const QString &type,
                        int sourceId, int targetId,
                        bool strictCopy, const QString &conflictMode,
-                       bool sourceDrive, bool includeEmptyDirs);
+                       bool sourceDrive, bool includeEmptyDirs,
+                       bool flat = false);
     bool updateMapping(int mappingId,
                        const QString &name, const QString &type,
                        int sourceId, int targetId,

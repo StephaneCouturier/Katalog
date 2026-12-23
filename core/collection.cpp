@@ -426,7 +426,7 @@ bool Collection::load()
     QDir dir(folder);
     dir.setFilter(QDir::AllEntries | QDir::NoDotAndDotDot);
     if(dir.entryList().isEmpty()){
-        dbSchemaVersion = "3.0";
+        dbSchemaVersion = "3.1";
         setDatabaseSchemaVersion();
     }
 
@@ -1354,7 +1354,8 @@ void Collection::loadMappingFileToTable()
                                             mapping_conflict_mode,
                                             mapping_source_mode,
                                             mapping_source_collection,
-                                            mapping_include_empty_dirs
+                                            mapping_include_empty_dirs,
+                                            mapping_flat
                                         )
                                         VALUES(
                                             :mapping_id,
@@ -1368,7 +1369,8 @@ void Collection::loadMappingFileToTable()
                                             :mapping_conflict_mode,
                                             :mapping_source_mode,
                                             :mapping_source_collection,
-                                            :mapping_include_empty_dirs
+                                            :mapping_include_empty_dirs,
+                                            :mapping_flat
                                         )
                                         )");
                 insertQuery.prepare(insertQuerySQL);
@@ -1395,6 +1397,10 @@ void Collection::loadMappingFileToTable()
                 // they default to 1 (SpecBackup.md BKP-F17).
                 insertQuery.bindValue(":mapping_include_empty_dirs",
                     fieldList.size() > 11 ? fieldList[11].toInt() : 1);
+                // field[12] = flat (Results links, SpecBackup.md BKP-C21) — absent in files
+                // written before 3.1: full hierarchy (0)
+                insertQuery.bindValue(":mapping_flat",
+                    fieldList.size() > 12 ? fieldList[12].toInt() : 0);
                 insertQuery.exec();
             }
         }
@@ -1935,6 +1941,7 @@ void Collection::saveMappingTableToFile()
             << "source_mode"               << "\t"
             << "source_collection"         << "\t"
             << "include_empty_dirs"        << "\t"
+            << "flat"                      << "\t"
             << '\n';
 
         //Get data
@@ -1952,7 +1959,8 @@ void Collection::saveMappingTableToFile()
                                         mapping_conflict_mode,
                                         mapping_source_mode,
                                         mapping_source_collection,
-                                        mapping_include_empty_dirs
+                                        mapping_include_empty_dirs,
+                                        COALESCE(mapping_flat, 0)
                                     FROM device_mapping
                                 )");
         query.prepare(querySQL);

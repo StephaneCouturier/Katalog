@@ -399,7 +399,8 @@ QString Database::getSQLCreateTableBackupMapping(DatabaseType databaseType)
                     mapping_conflict_mode                 TEXT DEFAULT 'RenameOldest',
                     mapping_source_mode                   TEXT DEFAULT 'Catalog',
                     mapping_include_empty_dirs            INTEGER DEFAULT 1,
-                    mapping_source_collection             TEXT)
+                    mapping_source_collection             TEXT,
+                    mapping_flat                          INTEGER DEFAULT 0)
             )").arg(autoIncrementSyntax, largeNumeric);
 }
 
@@ -1390,6 +1391,26 @@ QSqlError Database::ensureStorageUserIdColumn(const QString &connectionName)
             "UPDATE storage SET storage_user_id = storage_id");
         if (err.type() != QSqlError::NoError) {
             qWarning() << "WARNING: Failed to back-fill storage_user_id:" << err.text();
+            return err;
+        }
+    }
+    return QSqlError();
+}
+//----------------------------------------------------------------------
+
+QSqlError Database::runMigration_3_1(const QString &connectionName)
+{
+    // 3.0 -> 3.1 (SpecVersions.md "Schema changes 3.0 -> 3.1"). Until Release 3.1
+    // every step below must be harmless to repeat.
+
+    // Results Backup / Results Archive folder layout (SpecBackup.md BKP-F38, BKP-C21):
+    // 0 = full hierarchy (BKP-F33), 1 = flat. Default 0 keeps every existing link as it was.
+    QStringList mappingColumns = getTableColumns(connectionName, "device_mapping");
+    if (!mappingColumns.contains("mapping_flat")) {
+        QSqlError err = executeSql(connectionName,
+            "ALTER TABLE device_mapping ADD COLUMN mapping_flat INTEGER DEFAULT 0");
+        if (err.type() != QSqlError::NoError) {
+            qWarning() << "WARNING: Failed to add mapping_flat column:" << err.text();
             return err;
         }
     }

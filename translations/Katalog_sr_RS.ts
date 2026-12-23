@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5056"/>
+        <location line="+5062"/>
         <source>Search</source>
         <translation>Pretraga</translation>
     </message>
     <message>
-        <location line="-5176"/>
+        <location line="-5182"/>
         <source>Stopped</source>
         <translation>Zaustavljeno</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3484"/>
+        <location line="+3490"/>
         <source>Evaluated</source>
         <translation>Evaluirano</translation>
     </message>
     <message>
-        <location line="-3602"/>
+        <location line="-3608"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,7 +45,7 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2372"/>
+        <location line="+2378"/>
         <location line="+669"/>
         <location line="+26"/>
         <location line="+20"/>
@@ -67,8 +67,8 @@
         <translation>U toku</translation>
     </message>
     <message>
-        <location line="-5057"/>
-        <location line="+4144"/>
+        <location line="-5063"/>
+        <location line="+4150"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -78,7 +78,7 @@
         <translation>Završeno</translation>
     </message>
     <message>
-        <location line="-4725"/>
+        <location line="-4731"/>
         <source>Empty database path provided</source>
         <translation>Navedena prazna putanja baze podataka</translation>
     </message>
@@ -129,7 +129,7 @@
     <message>
         <location line="+337"/>
         <location line="+4"/>
-        <location line="+63"/>
+        <location line="+66"/>
         <source>Search Results</source>
         <translation>Rezultati pretrage</translation>
     </message>
@@ -138,7 +138,7 @@
         <translation type="vanished">Kopija rezultata</translation>
     </message>
     <message>
-        <location line="+292"/>
+        <location line="+295"/>
         <source>Case sensitive</source>
         <translation>Razlikuj velika i mala slova</translation>
     </message>
@@ -256,7 +256,7 @@
 (Tabla za izbor levo i padajuća lista)</translation>
     </message>
     <message>
-        <location line="+3112"/>
+        <location line="+3106"/>
         <source>Catalog Archive</source>
         <translation>Arhiva kataloga</translation>
     </message>
@@ -270,7 +270,7 @@
         <translation type="vanished">Izvorni direktorijum ne postoji.</translation>
     </message>
     <message>
-        <location line="-3101"/>
+        <location line="-3095"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -543,25 +543,25 @@ Izaberite drugi naziv.</translation>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+748"/>
-        <location line="+105"/>
+        <location line="+742"/>
+        <location line="+111"/>
         <source>Cancelled</source>
         <translation>Otkazano</translation>
     </message>
     <message>
-        <location line="-4082"/>
-        <location line="+3974"/>
+        <location line="-4085"/>
+        <location line="+3971"/>
         <source>Results Backup</source>
         <translation>Rezervna kopija rezultata</translation>
     </message>
     <message>
-        <location line="-3974"/>
-        <location line="+3973"/>
+        <location line="-3971"/>
+        <location line="+3970"/>
         <source>Results Archive</source>
         <translation>Arhiva rezultata</translation>
     </message>
     <message>
-        <location line="-3107"/>
+        <location line="-3101"/>
         <source>The source folder does not exist.</source>
         <translation>Izvorna fascikla ne postoji.</translation>
     </message>
@@ -644,21 +644,21 @@ Izaberite drugi naziv.</translation>
     <message>
         <location line="+109"/>
         <location line="+2"/>
-        <location line="+199"/>
-        <location line="+304"/>
+        <location line="+190"/>
+        <location line="+318"/>
         <source>Link not found.</source>
         <translation>Veza nije pronađena.</translation>
     </message>
     <message>
-        <location line="-490"/>
+        <location line="-495"/>
         <location line="+2"/>
-        <location line="+210"/>
-        <location line="+290"/>
+        <location line="+201"/>
+        <location line="+304"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>Izvor i odredište moraju biti kataloški uređaji.</translation>
     </message>
     <message>
-        <location line="-458"/>
+        <location line="-463"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>Premesti</translation>
@@ -677,14 +677,14 @@ Izaberite drugi naziv.</translation>
         <translation>Konflikt</translation>
     </message>
     <message>
-        <location line="-155"/>
-        <location line="+284"/>
+        <location line="-162"/>
+        <location line="+296"/>
         <source>Source not available: %1</source>
         <translation>Izvor nije dostupan: %1</translation>
     </message>
     <message>
-        <location line="-279"/>
-        <location line="+283"/>
+        <location line="-291"/>
+        <location line="+295"/>
         <source>Target not available: %1</source>
         <translation>Odredište nije dostupno: %1</translation>
     </message>
@@ -697,29 +697,36 @@ Izaberite drugi naziv.</translation>
         <translation type="vanished">Rezervna kopija</translation>
     </message>
     <message>
-        <location line="-219"/>
+        <location line="-230"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
         <translation>Nedovoljno prostora na disku - Potrebno: %1, Dostupno: %2, Nedostaje: %3</translation>
     </message>
     <message>
-        <location line="+78"/>
+        <location line="+79"/>
         <source>Archived</source>
         <translation>Arhivirano</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+5"/>
-        <location line="+20"/>
+        <location line="+4"/>
+        <location line="+21"/>
         <source>Copied</source>
         <translation>Kopirano</translation>
     </message>
     <message>
-        <location line="-19"/>
+        <location line="-24"/>
+        <location line="+3"/>
         <source>Moved</source>
         <translation>Premešteno</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+1"/>
+        <source>Renamed</source>
+        <translation>Preimenovano</translation>
+    </message>
+    <message>
+        <location line="+11"/>
         <source>Folder not found.</source>
         <translation>Fascikla nije pronađena.</translation>
     </message>
@@ -734,7 +741,7 @@ Izaberite drugi naziv.</translation>
         <translation>Izveštaj</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+7"/>
         <source>Conflicts</source>
         <translation>Konflikti</translation>
     </message>
@@ -744,7 +751,7 @@ Izaberite drugi naziv.</translation>
         <translation>Greške</translation>
     </message>
     <message>
-        <location line="+137"/>
+        <location line="+139"/>
         <source>No preview data to export.</source>
         <translation>Nema podataka pregleda za izvoz.</translation>
     </message>
@@ -835,7 +842,7 @@ Izaberite drugi naziv.</translation>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2884"/>
+        <location filename="../core/collection.cpp" line="+2892"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation>Ova fascikla sadrži fajlove kolekcije u režimu memorije, ali trenutno ste u režimu fajla.&lt;br/&gt;Prebacite se u režim memorije ili izaberite drugu fasciklu.</translation>
     </message>
@@ -853,7 +860,7 @@ Izaberite drugi naziv.</translation>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1624"/>
+        <location filename="../core/collectionimporter.cpp" line="+1629"/>
         <source>Name</source>
         <translation>Ime</translation>
     </message>
@@ -1773,22 +1780,42 @@ To može značiti da je izvor prazan ili da uređaj nije montiran na ovu fascikl
     </message>
     <message>
         <location line="+100"/>
-        <location line="+13"/>
+        <location line="+9"/>
         <source>Select a folder</source>
         <translation>Izaberi fasciklu</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+19"/>
         <source>Move files</source>
         <translation>Premesti datoteke</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+0"/>
+        <source>Copy files</source>
+        <translation>Kopiraj datoteke</translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Move all %1 result(s) to %2?</source>
         <translation>Premestiti svih %1 rezultata u %2?</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+1"/>
+        <source>Copy all %1 result(s) to %2?</source>
+        <translation>Kopirati svih %1 rezultata u %2?</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Keep folder structure</source>
+        <translation>Zadrži strukturu fascikli</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Delete the link and its two catalogs when done</source>
+        <translation>Po završetku obriši vezu i njena dva kataloga</translation>
+    </message>
+    <message>
+        <location line="+11"/>
         <source>Select Collection Folder</source>
         <translation>Izaberite fasciklu kolekcije</translation>
     </message>
@@ -6346,7 +6373,7 @@ u smeće?</translation>
     </message>
     <message>
         <location line="+58"/>
-        <location filename="../core/collectionimporter.cpp" line="-762"/>
+        <location filename="../core/collectionimporter.cpp" line="-767"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Nijedna izvorna kolekcija nije otvorena.</translation>
@@ -6447,7 +6474,7 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
         <translation>Potvrđivanje transakcije ažuriranja nije uspelo</translation>
     </message>
     <message>
-        <location line="+456"/>
+        <location line="+461"/>
         <source>No previously imported devices found from this source</source>
         <translation>Nisu pronađeni prethodno uvezeni uređaji iz ovog izvora</translation>
     </message>
@@ -8427,7 +8454,7 @@ Proverite da li je izvorna fascikla (%1) ispravna ili da li je uređaj montiran 
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4017"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4022"/>
         <source>Exact Phrase</source>
         <translation>Tačna fraza</translation>
     </message>

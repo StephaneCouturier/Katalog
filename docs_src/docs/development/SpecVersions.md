@@ -347,6 +347,40 @@ its change is already present.
   `storage.csv` and the `<catalogStorage>` line of each `.idx` are written empty.
 - Collections older than 2.6 are expected to be opened with 2.12 first.
 
+### Schema changes 3.0 → 3.1
+
+Decided by the user 2026-12-22: **3.1 gets a schema migration**, the first after 3.0,
+for the flat choice of results links (`SpecBackup.md` `BKP-F38`, `BKP-C21`).
+
+- **New versioned migration.** `runMigration_3_0` is frozen and runs only on schemas
+  older than 3.0, so the change goes in a new migration (`runMigration_3_1`), called
+  by `DatabaseManager::runMigrations` after the 3.0 step when the stored schema is
+  older than 3.1. Each of its steps is skipped when its change is already present.
+- **Schema number.** A collection that runs it is stamped **3.1**; new collections
+  are created at **3.1** with the column in their table definition. A 2.12 or older
+  collection runs 2.12 → 3.0 and then 3.0 → 3.1 in the same open.
+- **Development rule for the 3.1 cycle.** The 3.1 migration has not shipped, so,
+  as in the 2.13 cycle, any further 3.1 schema step goes into `runMigration_3_1`
+  and MUST be harmless to repeat, until 3.1 is released; after that it is frozen in
+  turn.
+
+| Change | Table / column | Note |
+|---|---|---|
+| Added | `device_mapping.mapping_flat INTEGER DEFAULT 0` (0 = full hierarchy, 1 = flat) | Added by `Database::runMigration_3_1` (gated `< 3.1`, skipped when the column exists, stamps 3.1); in `getSQLCreateTableDeviceMapping`. Default = full hierarchy, so existing links are unchanged with no data rewrite; read only by `ResultsCopy` / `ResultsArchive` links (`BKP-C21`) |
+
+- **Memory mode:** `device_mapping.csv` gains field 12 `flat` after `include_empty_dirs`;
+  absent (files written by 3.0 or older) → 0, full hierarchy.
+- **New collections** (`Collection` load of an empty folder) are stamped 3.1.
+- **Collection import** keeps the flat choice; a source collection older than 3.1
+  (no column) gives full hierarchy, through a fallback query.
+- **3.0 opening a 3.1 collection.** 3.0 has no newer-schema guard (see the open
+  option below): it opens a 3.1 collection silently and does not change the stamp.
+  In File / Hosted mode it never names the new column, so links it creates get the
+  default and flat links keep their value. In Memory mode, any 3.0 save of the
+  mapping file writes it without the new field, so **flat links revert to full
+  hierarchy** (same pattern as risk 4 below). Accepted by the user 2026-12-22, with a
+  release note.
+
 ### Facts (verified by code reading, 2026-09-27)
 
 - **2.12 has no newer-schema check.** The released 2.12 (tag `v2.12.1`,

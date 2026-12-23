@@ -100,6 +100,13 @@ public:
      */
     void setFullHierarchy(bool fullHierarchy);
 
+    /**
+     * @brief Flat Results link (SpecBackup.md BKP-F38): every file goes directly into the
+     * target folder; a taken name gives the incoming copy flatRenamedFileName(). Used with
+     * setFullHierarchy(true), which keeps the per-file availability check (BKP-F35).
+     */
+    void setFlat(bool flat);
+
     /** Request graceful cancellation — checked between files. */
     void stopBackup();
 
@@ -140,6 +147,7 @@ private:
     ConflictMode   m_conflictMode = ConflictMode::RenameOldest;
     bool           m_archiveMode  = false;
     bool           m_fullHierarchy = false;
+    bool           m_flat          = false;
     QAtomicInt     m_stopRequested{0};
     QAtomicInt     m_paused{0};
     mutable QMutex m_pauseMutex;

@@ -106,26 +106,30 @@ The list next to *Export* chooses an action, and the button beside it (*Run proc
 | *Export to CSV* | Saves the results to a CSV file in the collection folder (the home folder in *Hosted* mode); its path is shown when done, and clicking it opens the file. |
 | *Export to Catalog* | Saves the results as a new catalog, under a virtual device *Search Results* (see [Devices](Devices)). |
 | *Copy files* | Copies the files found to a folder of your choice, see [below](#copy-files). Not available when the results list folders only. |
-| *Move files* | Moves the files found to a folder of your choice, after confirmation, see [below](#move-files). Not available when the results list folders only. |
+| *Move files* | Moves the files found to a folder of your choice, see [below](#move-files). Not available when the results list folders only. |
 | *Verify Checksums* | Calculates the checksums of all results and compares them with the saved ones, after confirmation. A report gives the number of files matched, mismatched, newly calculated and in error. |
 | *Extract Metadata* | Reads the metadata of all results and saves it, after confirmation. A report gives the number of files updated, skipped and in error. |
 | *Move to Trash* | Moves all results to the trash, after confirmation. |
 | *Delete* | Deletes all results **permanently**, after confirmation. Available only when *Authorize actions that delete files (no recovery)* is enabled in the [Settings](Settings#behavior). |
 
 ### Copy files {#copy-files}
-*Copy files* asks for the folder where the files go. It starts in the collection folder (the folder of the database file in *File* mode, the home folder in *Hosted* mode). Cancelling creates nothing.
+*Copy files* asks for the folder where the files go. It starts in the collection folder (the folder of the database file in *File* mode, the home folder in *Hosted* mode). A dialog then gives the number of results and the folder, with two options, both ticked each time:
+* *Keep folder structure*: see below,
+* *Delete the link and its two catalogs when done*: once every file is copied, the link and its two catalogs are deleted, see [Backup](BackUp#results-copy). The copied files are kept.
 
-Once the folder is chosen, Katalog:
+Cancelling at either step creates nothing. On *OK*, Katalog:
 * saves the results as a catalog, as *Export to Catalog* does,
 * creates a catalog of the chosen folder, named *Results Backup_* followed by the date and time, under the same virtual device *Search Results*,
 * creates a *Results Backup* link between the two, opens the [Backup](BackUp#results-copy) page and starts the copy.
 
-Each file is copied with its **full folder path**, so files of the same name never collide: `/media/USB/Photos/2024/a.jpg` copied to `/media/Copy` becomes `/media/Copy/media/USB/Photos/2024/a.jpg`; on Windows, `C:/Users/me/a.jpg` copied to `D:/Copy` becomes `D:/Copy/C/Users/me/a.jpg`.
+With *Keep folder structure* ticked, each file is copied with its **full folder path**, so files of the same name never collide: `/media/USB/Photos/2024/a.jpg` copied to `/media/Copy` becomes `/media/Copy/media/USB/Photos/2024/a.jpg`; on Windows, `C:/Users/me/a.jpg` copied to `D:/Copy` becomes `D:/Copy/C/Users/me/a.jpg`.
+
+Unticked, every file goes **directly into the chosen folder**. A file whose name is already taken there, by a file already in the folder or by another result, is copied under a new name: its name followed by its modification date and time, for example `a_20240512-143000.jpg`, then `_2`, `_3` if needed. Nothing in the folder is ever replaced.
 
 ### Move files {#move-files}
-*Move files* works like *Copy files*, but **moves** the files. After the folder is chosen, a confirmation gives the number of results and the folder; cancelling at either step creates nothing. Katalog then creates the catalogs as above, the target named *Results Archive_* followed by the date and time, and a *Results Archive* link, opens the [Backup](BackUp#results-archive) page and starts the move.
+*Move files* works like *Copy files*, with the same dialog and options, but **moves** the files. Cancelling at either step creates nothing. Katalog then creates the catalogs as above, the target named *Results Archive_* followed by the date and time, and a *Results Archive* link, opens the [Backup](BackUp#results-archive) page and starts the move.
 
-Each file keeps its full folder path in the target, and is removed from its source only once it is copied. The catalogs the files came from are not updated: they still list the moved files until you update them.
+Each file keeps its full folder path in the target (or goes directly into the folder, when *Keep folder structure* is unticked), and is removed from its source only once it is copied. The catalogs the files came from are not updated: they still list the moved files until you update them.
 
 ## Development
 * See the backlog of [Search development](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=search).

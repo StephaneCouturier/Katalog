@@ -36,11 +36,12 @@ A backup:
 An archive on the same file system moves the files instantly; across file systems, each file is copied, then deleted from the source once the copy is complete. If the copy fails, the source file is left untouched.
 
 ### Results Backup {#results-copy}
-A **Results Backup** link is created by *Copy files* on the [Search results](SearchResults#copy-files) page: its source is the catalog of the results, its target a catalog of the folder chosen. It **copies** the files found, which may come from several devices, into that folder, each with its full folder path. Compared with a backup:
+A **Results Backup** link is created by *Copy files* on the [Search results](SearchResults#copy-files) page: its source is the catalog of the results, its target a catalog of the folder chosen. It **copies** the files found, which may come from several devices, into that folder, each with its full folder path, or all directly in the folder when *Keep folder structure* was unticked (see [Copy files](SearchResults#copy-files)). Compared with a backup:
 * the target catalog is always updated before the copy, and the results catalog never is,
 * a file that cannot be read (device not connected, file moved or deleted since the search) is skipped, the others are copied, and the [report](#run) lists each file skipped as an *Error*,
 * a file already in the target is never overwritten, so running the link again **resumes** a copy that was cancelled or incomplete: only what is missing is copied,
-* when a run ends with nothing left over (no error, no file unavailable, no conflict), a dialog offers to delete the link and its two catalogs. *Delete* removes them and keeps every file; *Cancel* keeps them. When anything is left over, no offer is made, so that running the link again can finish the copy. With *Run listed links*, the offers come after the whole sequence,
+* when *Delete the link and its two catalogs when done* was ticked and the **first run** ends with nothing left over (no error, no file unavailable, no conflict), the link and its two catalogs are deleted automatically; every file is kept. Otherwise the link stays, so that running it again can finish the copy, and a later run never deletes it: delete it from its card when it is no longer needed,
+* without folder structure, a file copied under a new name is listed in the report as *Copied & Renamed*, with its new name. Running the link again recognises a file copied under its own name or its date-based name; a file that needed `_2`, `_3` is copied once more,
 * in *More actions*, only *Delete* is available. Deleting the link keeps the copied files and the two catalogs; delete them from the [Devices](Devices) page when they are no longer needed.
 
 ### Results Archive {#results-archive}

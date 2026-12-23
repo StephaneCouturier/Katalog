@@ -1429,14 +1429,18 @@ void CollectionImporter::importStatisticsForDevice(int srcDeviceId, int newDevic
 //----------------------------------------------------------------------
 void CollectionImporter::importBackupMappings()
 {
-    QSqlQuery srcQ(QSqlDatabase::database(m_sourceConnectionName));
-    srcQ.exec(QLatin1String(R"(
+    // The source collection is not migrated: a pre-3.1 one has no mapping_flat column,
+    // and its links are all full hierarchy (SpecBackup.md BKP-C21)
+    const QString selectSQL = QStringLiteral(R"(
         SELECT mapping_type, mapping_name, mapping_device_source_id, mapping_device_target_id,
                mapping_backup_last_date, mapping_backup_last_size,
                mapping_strict_copy, mapping_conflict_mode, mapping_source_mode,
-               COALESCE(mapping_include_empty_dirs, 1)
+               COALESCE(mapping_include_empty_dirs, 1), %1
         FROM device_mapping WHERE mapping_type != 'CollectionImport'
-    )"));
+    )");
+    QSqlQuery srcQ(QSqlDatabase::database(m_sourceConnectionName));
+    if (!srcQ.exec(selectSQL.arg(QStringLiteral("COALESCE(mapping_flat, 0)"))))
+        srcQ.exec(selectSQL.arg(QStringLiteral("0")));
 
     QSqlQuery ins(QSqlDatabase::database(m_target->connectionName()));
     ins.prepare(QLatin1String(R"(
@@ -1445,12 +1449,12 @@ void CollectionImporter::importBackupMappings()
             mapping_device_source_id, mapping_device_target_id,
             mapping_backup_last_date, mapping_backup_last_size,
             mapping_strict_copy, mapping_conflict_mode, mapping_source_mode,
-            mapping_include_empty_dirs)
+            mapping_include_empty_dirs, mapping_flat)
         VALUES (
             :type, :name,
             :src, :tgt,
             :date, :size,
-            :strict, :conflict, :srcmode, :emptydirs)
+            :strict, :conflict, :srcmode, :emptydirs, :flat)
     )"));
 
     while (srcQ.next()) {
@@ -1469,6 +1473,7 @@ void CollectionImporter::importBackupMappings()
         ins.bindValue(":strict",  srcQ.value(6));
         ins.bindValue(":conflict",srcQ.value(7));
         ins.bindValue(":emptydirs", srcQ.value(9));
+        ins.bindValue(":flat",      srcQ.value(10));
         ins.bindValue(":srcmode", srcQ.value(8));
         ins.exec();
     }

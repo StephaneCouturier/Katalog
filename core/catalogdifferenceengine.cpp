@@ -492,9 +492,69 @@ StrictDifferenceResult CatalogDifferenceEngine::compareStrictFromDrive(
 //----------------------------------------------------------------------
 BackupCompareResult CatalogDifferenceEngine::compareForBackup(
     const Device &sourceDevice, const Device &targetDevice,
-    bool strictCopy, bool sourceDrive, bool *stopRequested, bool fullHierarchy)
+    bool strictCopy, bool sourceDrive, bool *stopRequested, bool fullHierarchy, bool flat)
 {
     BackupCompareResult out;
+
+    if (flat && !sourceDrive) {
+        // Flat Results link (BKP-F38): only the files directly in the target folder count
+        const QString targetRoot = targetDevice.path.endsWith(QLatin1Char('/'))
+                                       ? targetDevice.path.chopped(1) : targetDevice.path;
+        QHash<QString, qint64> targetFiles;   // name -> size
+        {
+            QSqlQuery tq(QSqlDatabase::database(m_connectionName));
+            tq.prepare(QLatin1String(R"(
+                SELECT file_folder_path, file_name, file_size
+                FROM file WHERE file_catalog_id = :id
+            )"));
+            tq.bindValue(":id", targetDevice.externalID);
+            int yieldN = 0;
+            if (tq.exec()) {
+                while (tq.next()) {
+                    QString folder = tq.value(0).toString();
+                    if (folder.endsWith(QLatin1Char('/')))
+                        folder.chop(1);
+                    if (folder == targetRoot)
+                        targetFiles.insert(tq.value(1).toString(), tq.value(2).toLongLong());
+                    if (yieldAndCheckStop(yieldN, stopRequested)) return out;
+                }
+            } else {
+                qWarning() << "CatalogDifferenceEngine::compareForBackup - target files error:"
+                           << tq.lastError().text();
+            }
+        }
+        QSqlQuery sq(QSqlDatabase::database(m_connectionName));
+        sq.prepare(QLatin1String(R"(
+            SELECT file_name, file_folder_path, file_size, file_date_updated
+            FROM file WHERE file_catalog_id = :id
+        )"));
+        sq.bindValue(":id", sourceDevice.externalID);
+        int yieldN = 0;
+        if (sq.exec()) {
+            while (sq.next()) {
+                DifferenceFileEntry e;
+                e.fileName    = sq.value(0).toString();
+                e.folderPath  = sq.value(1).toString();
+                e.fileSize    = sq.value(2).toLongLong();
+                e.dateUpdated = sq.value(3).toString();
+                bool done = targetFiles.value(e.fileName, -1) == e.fileSize;
+                if (!done) {
+                    const QDateTime date = catalogFileDate(e.dateUpdated);
+                    if (date.isValid())
+                        done = targetFiles.value(flatRenamedFileName(e.fileName, date), -1) == e.fileSize;
+                }
+                if (done)
+                    ++out.skippedCount;
+                else
+                    out.filesToCopy.append(e);
+                if (yieldAndCheckStop(yieldN, stopRequested)) return out;
+            }
+        } else {
+            qWarning() << "CatalogDifferenceEngine::compareForBackup - source files error:"
+                       << sq.lastError().text();
+        }
+        return out;
+    }
 
     if (fullHierarchy && strictCopy && !sourceDrive) {
         // Results Copy, strict (BKP-F34): each source file is compared only with the

@@ -148,6 +148,7 @@ public:
     static QSqlError runMigration_2_11(const QString &connectionName);
     static QSqlError runMigration_2_12(const QString &connectionName);
     static QSqlError runMigration_3_0(const QString &connectionName);
+    static QSqlError runMigration_3_1(const QString &connectionName);
     static QSqlError ensureMappingSourceCollectionColumn(const QString &connectionName);
     static QSqlError ensureMappingIncludeEmptyDirsColumn(const QString &connectionName);
     static QSqlError ensureDeviceCommentColumn(const QString &connectionName);

@@ -2888,12 +2888,8 @@ Kirigami.ApplicationWindow {
         id: resultsCopyFolderDialogComponent
         Dialogs.FolderDialog {
             title: qsTr("Select a folder")
-            onAccepted: {
-                var path = appManager1.pathFromFileUrl(selectedFolder.toString())
-                var mappingId = appManager1.createResultsCopyLink(path)
-                if (mappingId >= 0)
-                    root.showBackupAndRun(mappingId)
-            }
+            onAccepted: resultsOptionsDialog.openFor(
+                            appManager1.pathFromFileUrl(selectedFolder.toString()), false)
         }
     }
 
@@ -2901,26 +2897,57 @@ Kirigami.ApplicationWindow {
         id: resultsMoveFolderDialogComponent
         Dialogs.FolderDialog {
             title: qsTr("Select a folder")
-            onAccepted: {
-                moveFilesConfirmDialog.targetFolder =
-                    appManager1.pathFromFileUrl(selectedFolder.toString())
-                moveFilesConfirmDialog.open()
-            }
+            onAccepted: resultsOptionsDialog.openFor(
+                            appManager1.pathFromFileUrl(selectedFolder.toString()), true)
         }
     }
 
-    Kirigami.PromptDialog {   // SRS-F18
-        id: moveFilesConfirmDialog
+    // Options of Copy files / Move files, after the folder pick (SRS-F19): folder layout
+    // (BKP-F33 / BKP-F38) and delete when done (BKP-F48). Both ticked each time.
+    Kirigami.Dialog {
+        id: resultsOptionsDialog
         property string targetFolder: ""
-        title: qsTr("Move files")
-        subtitle: qsTr("Move all %1 result(s) to %2?")
-                  .arg(newSearch1.properties.filesFoundNumber ?? 0)
-                  .arg(targetFolder)
+        property bool   move: false
+        function openFor(folder, isMove) {
+            targetFolder = folder
+            move = isMove
+            keepStructureBox.checked = true
+            deleteWhenDoneBox.checked = true
+            open()
+        }
+        title: move ? qsTr("Move files") : qsTr("Copy files")
+        preferredWidth: Kirigami.Units.gridUnit * 28
+        padding: Kirigami.Units.largeSpacing
         standardButtons: Kirigami.Dialog.Ok | Kirigami.Dialog.Cancel
         onAccepted: {
-            var mappingId = appManager1.createResultsCopyLink(targetFolder, true)
+            var mappingId = appManager1.createResultsCopyLink(targetFolder, move,
+                                                              !keepStructureBox.checked,
+                                                              deleteWhenDoneBox.checked)
             if (mappingId >= 0)
                 root.showBackupAndRun(mappingId)
+        }
+
+        contentItem: ColumnLayout {
+            Controls.Label {
+                Layout.fillWidth: true
+                wrapMode: Text.Wrap
+                text: (resultsOptionsDialog.move ? qsTr("Move all %1 result(s) to %2?")
+                                                 : qsTr("Copy all %1 result(s) to %2?"))
+                      .arg(newSearch1.properties.filesFoundNumber ?? 0)
+                      .arg(resultsOptionsDialog.targetFolder)
+            }
+            Controls.CheckBox {
+                id: keepStructureBox
+                Layout.fillWidth: true
+                text: qsTr("Keep folder structure")
+                checked: true
+            }
+            Controls.CheckBox {
+                id: deleteWhenDoneBox
+                Layout.fillWidth: true
+                text: qsTr("Delete the link and its two catalogs when done")
+                checked: true
+            }
         }
     }
 

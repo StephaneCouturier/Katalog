@@ -36,11 +36,12 @@ Záloha:
 Archivace na stejném souborovém systému přesune soubory okamžitě; mezi různými souborovými systémy se každý soubor zkopíruje a po dokončení kopie ze zdroje smaže. Pokud kopírování selže, zdrojový soubor zůstane nedotčen.
 
 ### Záloha výsledků {#results-copy}
-Odkaz **Záloha výsledků** vytvoří akce *Kopírovat soubory* na stránce [Výsledky vyhledávání](SearchResults#copy-files): jeho zdrojem je katalog výsledků, cílem katalog zvolené složky. **Zkopíruje** nalezené soubory, které mohou pocházet z několika zařízení, do této složky, každý s celou cestou své složky. Oproti záloze:
+Odkaz **Záloha výsledků** vytvoří akce *Kopírovat soubory* na stránce [Výsledky vyhledávání](SearchResults#copy-files): jeho zdrojem je katalog výsledků, cílem katalog zvolené složky. **Zkopíruje** nalezené soubory, které mohou pocházet z několika zařízení, do této složky, každý s celou cestou své složky, nebo všechny přímo do složky, když volba *Zachovat strukturu složek* nebyla zaškrtnutá (viz [Kopírovat soubory](SearchResults#copy-files)). Oproti záloze:
 * cílový katalog se před kopírováním vždy aktualizuje, katalog výsledků nikdy,
 * soubor, který nelze přečíst (zařízení není připojené, soubor byl od vyhledávání přesunut nebo smazán), se přeskočí, ostatní se zkopírují a [sestava](#run) uvede každý přeskočený soubor jako *Chyba*,
 * soubor, který už v cíli je, se nikdy nepřepíše, takže opětovné spuštění odkazu **pokračuje** ve zrušeném nebo neúplném kopírování: zkopíruje se jen to, co chybí,
-* když spuštění skončí bez jakéhokoli zbytku (žádná chyba, žádný nedostupný soubor, žádný konflikt), dialog nabídne smazání odkazu a jeho dvou katalogů. *Smazat* je odstraní a všechny soubory zachová; *Zrušit* je ponechá. Pokud něco zbývá, nic se nenabízí, aby opětovné spuštění odkazu mohlo kopírování dokončit. U *Spustit uvedené odkazy* přijdou nabídky až po celé sekvenci,
+* když byla zaškrtnutá volba *Po dokončení smazat odkaz a jeho dva katalogy* a **první spuštění** skončí bez jakéhokoli zbytku (žádná chyba, žádný nedostupný soubor, žádný konflikt), odkaz a jeho dva katalogy se smažou automaticky; všechny soubory zůstanou. Jinak odkaz zůstane, aby jeho opětovné spuštění mohlo kopírování dokončit, a pozdější spuštění ho nikdy nesmaže: smažte ho z jeho karty, až nebude potřeba,
+* bez struktury složek je soubor zkopírovaný pod novým názvem uveden v sestavě jako *Zkopírováno & Přejmenováno* se svým novým názvem. Opětovné spuštění odkazu rozpozná soubor zkopírovaný pod vlastním názvem nebo pod názvem s datem; soubor, který dostal `_2`, `_3`, se zkopíruje ještě jednou,
 * v *Další akce* je dostupné jen *Smazat*. Smazání odkazu ponechá zkopírované soubory i oba katalogy; až nebudou potřeba, smažte je na stránce [Zařízení](Devices).
 
 ### Archiv výsledků {#results-archive}

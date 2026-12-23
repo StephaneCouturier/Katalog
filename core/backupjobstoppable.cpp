@@ -89,8 +89,16 @@ void BackupJobStoppable::setFullHierarchy(bool fullHierarchy)
 }
 
 //----------------------------------------------------------------------
+void BackupJobStoppable::setFlat(bool flat)
+{
+    m_flat = flat;
+}
+
+//----------------------------------------------------------------------
 QString BackupJobStoppable::targetFolderFor(const DifferenceFileEntry &entry) const
 {
+    if (m_flat)
+        return m_targetPath;
     if (m_fullHierarchy) {
         const QString rel = fullHierarchyFolder(entry.folderPath);
         return rel.isEmpty() ? m_targetPath : m_targetPath + QLatin1Char('/') + rel;
@@ -260,7 +268,7 @@ void BackupJobStoppable::runBackup()
 
         const QString targetFolder = targetFolderFor(entry);
         const QString sourceFile   = QDir(entry.folderPath).filePath(entry.fileName);
-        const QString targetFile   = QDir(targetFolder).filePath(entry.fileName);
+        QString       targetFile   = QDir(targetFolder).filePath(entry.fileName);
 
         // Results Copy: a source spread over several devices is checked file by file;
         // a missing one is listed and the rest are copied (BKP-F35)
@@ -272,6 +280,21 @@ void BackupJobStoppable::runBackup()
             report.unavailable.append(missing);
             ++filesDone;
             continue;
+        }
+
+        // Flat Results link: a taken name, by a file already there or by an earlier
+        // file of this run, gives the incoming copy a new name; nothing in the target
+        // is renamed or overwritten (BKP-F38, BKP-C1)
+        QString renamedTo;
+        if (m_flat && QFileInfo::exists(targetFile)) {
+            QDateTime sourceDate = catalogFileDate(entry.dateUpdated);
+            if (!sourceDate.isValid())
+                sourceDate = QFileInfo(sourceFile).lastModified();
+            int attempt = 1;
+            do {
+                renamedTo  = flatRenamedFileName(entry.fileName, sourceDate, attempt++);
+                targetFile = QDir(targetFolder).filePath(renamedTo);
+            } while (QFileInfo::exists(targetFile));
         }
 
         // Unexpected conflict: target file already exists despite catalog check
@@ -296,7 +319,8 @@ void BackupJobStoppable::runBackup()
             if (QFile::rename(sourceFile, targetFile)) {
                 report.totalBytesCopied += entry.fileSize;
                 bytesCopied += entry.fileSize;
-                report.moved.append(entry);
+                if (renamedTo.isEmpty()) report.moved.append(entry);
+                else                     report.renamedCopies.append({ entry, renamedTo });
             } else if (copyFileChunked(sourceFile, targetFile, entry.fileSize,
                                        filesDone, totalFiles, bytesCopied, totalBytes,
                                        entry.fileName)) {
@@ -305,7 +329,8 @@ void BackupJobStoppable::runBackup()
                 // bytesCopied already updated chunk-by-chunk inside copyFileChunked
                 if (!QFile::remove(sourceFile))
                     report.errors.append(sourceFile + ": copied to target but source delete failed");
-                report.moved.append(entry);
+                if (renamedTo.isEmpty()) report.moved.append(entry);
+                else                     report.renamedCopies.append({ entry, renamedTo });
             } else {
                 if (!shouldContinue()) {
                     report.wasCancelled = true;
@@ -321,7 +346,8 @@ void BackupJobStoppable::runBackup()
                                 entry.fileName)) {
                 report.totalBytesCopied += entry.fileSize;
                 // bytesCopied already updated chunk-by-chunk inside copyFileChunked
-                report.copied.append(entry);
+                if (renamedTo.isEmpty()) report.copied.append(entry);
+                else                     report.renamedCopies.append({ entry, renamedTo });
             } else {
                 if (!shouldContinue()) {
                     report.wasCancelled = true;

@@ -124,5 +124,14 @@ QSqlError DatabaseManager::runMigrations(const QString &connectionName, Collecti
         collection->setDatabaseSchemaVersion();
     }
 
+    // 3.0 -> 3.1 (SpecVersions.md "Schema changes 3.0 -> 3.1"): stays harmless to
+    // repeat until 3.1 is released.
+    if (schemaVersion < QVersionNumber::fromString("3.1")) {
+        collection->dbSchemaVersion = "3.1";
+        QSqlError err = Database::runMigration_3_1(connectionName);
+        if (err.type() != QSqlError::NoError) return err;
+        collection->setDatabaseSchemaVersion();
+    }
+
     return QSqlError();
 }

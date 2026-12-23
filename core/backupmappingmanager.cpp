@@ -74,6 +74,7 @@ QString BackupMappingManager::buildSelectFromJoin()
             COALESCE(dm.mapping_conflict_mode, 'RenameOldest') AS mapping_conflict_mode,
             COALESCE(dm.mapping_source_mode, 'Catalog') AS mapping_source_mode,
             COALESCE(dm.mapping_include_empty_dirs, 1) AS mapping_include_empty_dirs,
+            COALESCE(dm.mapping_flat, 0) AS mapping_flat,
             dm.mapping_backup_last_date AS backup_last_date,
             COALESCE(dm.mapping_backup_last_size, 0) AS backup_last_size
         FROM device_mapping dm
@@ -209,6 +210,7 @@ MappingInfo BackupMappingManager::parseMappingFromQuery(const QSqlQuery& query)
     info.conflictMode              = conflictModeFromString(query.value("mapping_conflict_mode").toString());
     info.sourceDrive               = query.value("mapping_source_mode").toString() == QLatin1String("Drive");
     info.includeEmptyDirs          = query.value("mapping_include_empty_dirs").toInt() != 0;
+    info.flat                      = query.value("mapping_flat").toInt() != 0;
     info.lastBackupDate            = query.value("backup_last_date").toString();
     info.lastBackupSize            = query.value("backup_last_size").toLongLong();
 
@@ -357,17 +359,18 @@ bool BackupMappingManager::createMapping(
     const QString &name, const QString &type,
     int sourceId, int targetId,
     bool strictCopy, const QString &conflictMode,
-    bool sourceDrive, bool includeEmptyDirs)
+    bool sourceDrive, bool includeEmptyDirs, bool flat)
 {
     QSqlQuery query(QSqlDatabase::database(m_connectionName));
     query.prepare(QLatin1String(R"(
         INSERT INTO device_mapping
         (mapping_name, mapping_type, mapping_device_source_id, mapping_device_target_id,
          mapping_strict_copy, mapping_conflict_mode, mapping_source_mode,
-         mapping_include_empty_dirs)
+         mapping_include_empty_dirs, mapping_flat)
         VALUES (:name, :type, :sourceId, :targetId, :strictCopy, :conflictMode, :sourceMode,
-                :includeEmptyDirs)
+                :includeEmptyDirs, :flat)
     )"));
+    query.bindValue(":flat",         flat ? 1 : 0);
     query.bindValue(":name",         name);
     query.bindValue(":type",         type);
     query.bindValue(":sourceId",     sourceId);

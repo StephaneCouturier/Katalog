@@ -1692,9 +1692,12 @@ int AppManager::createSearchResultsCatalog(const QString &timestamp, QString *ca
 // Copy files (SRS-F12, BKP-F32/F37/F42): the results catalog, an empty catalog of
 // the chosen folder, both under the "Search Results" device, and a ResultsCopy link between
 // them. Nothing is copied here; QML starts the run (BKP-F43). With move, a
-// ResultsArchive link instead (Move files, SRS-F18, BKP-F46). Returns the link ID,
-// or -1 when nothing could be created.
-int AppManager::createResultsCopyLink(const QString &targetFolder, bool move)
+// ResultsArchive link instead (Move files, SRS-F18, BKP-F46). flat and deleteWhenDone
+// come from the options dialog (SRS-F19): flat is stored with the link (BKP-F38,
+// BKP-C21); deleteWhenDone is kept for the first run only, in memory (BKP-F48).
+// Returns the link ID, or -1 when nothing could be created.
+int AppManager::createResultsCopyLink(const QString &targetFolder, bool move, bool flat,
+                                      bool deleteWhenDone)
 {
     // Not in folders-only results (SRS-F4, SRS-F12)
     if (!searchObject || searchObject->fileNames.isEmpty()
@@ -1748,7 +1751,8 @@ int AppManager::createResultsCopyLink(const QString &targetFolder, bool move)
     const QList<int> before = manager.getFilteredMappingIds(allTypes);
     if (!manager.createMapping(sourceName + QStringLiteral(" -> ") + targetName,
                                move ? kResultsArchiveType : kResultsCopyType,
-                               sourceId, targetId, true, QStringLiteral("Skip"), false, false)) {
+                               sourceId, targetId, true, QStringLiteral("Skip"), false, false,
+                               flat)) {
         refreshDeviceList();
         return -1;
     }
@@ -1757,6 +1761,8 @@ int AppManager::createResultsCopyLink(const QString &targetFolder, bool move)
         if (!before.contains(id) && id > mappingId)
             mappingId = id;
     collection->saveMappingTableToFile();
+    if (deleteWhenDone && mappingId >= 0)
+        m_resultsAutoDeleteIds.insert(mappingId);
 
     refreshDeviceList();
     emit backupMappingsChanged();
@@ -5424,7 +5430,7 @@ void AppManager::runPreviewCompare(int mappingId)
     const bool isResultsCopy = isResultsLinkType(mapping.mappingType);
     const BackupCompareResult cmp = isResultsCopy
         ? cmpEngine.compareForBackup(sourceDevice, targetDevice, mapping.strictCopy, false,
-                                     &m_previewStopRequested, true)   // BKP-F33/F34
+                                     &m_previewStopRequested, true, mapping.flat)   // BKP-F33/F34/F38
         : cmpEngine.compareForBackup(sourceDevice, targetDevice, mapping.strictCopy,
                                      mapping.sourceDrive, &m_previewStopRequested);
     if (m_previewStopRequested) { finish(false, true); return; }
@@ -5551,7 +5557,7 @@ void AppManager::runListedBackups(const QVariantList &mappingIds)
 void AppManager::startNextListedBackup()
 {
     if (m_pendingBackupMappings.isEmpty()) {
-        offerResultsCleanup();   // the run, or the whole sequence, has ended (BKP-F39)
+        deleteFinishedResultsLinks();   // the run, or the whole sequence, has ended (BKP-F48)
         return;
     }
 
@@ -5563,25 +5569,16 @@ void AppManager::startNextListedBackup()
     QTimer::singleShot(0, this, [this, next]() { runBackup(next); });
 }
 //----------------------------------------------------------------------
-void AppManager::offerResultsCleanup()
+void AppManager::deleteFinishedResultsLinks()
 {
-    if (m_resultsCleanupOffers.isEmpty())
-        return;
-    BackupMappingManager manager(m_connectionName);
-    QVariantList offers;
-    for (int id : std::as_const(m_resultsCleanupOffers)) {
-        const MappingInfo m = manager.getMappingById(id);
-        if (m.mappingId < 0)
-            continue;
-        QVariantMap o;
-        o[QStringLiteral("mappingId")]   = m.mappingId;
-        o[QStringLiteral("mappingName")] = m.mappingName;
-        o[QStringLiteral("moved")]       = (m.mappingType == kResultsArchiveType);
-        offers.append(o);
-    }
+    // Delete when done (BKP-F48): no dialog; deleting the two catalogs deletes the link
+    const QList<int> ids = m_resultsCleanupOffers;
     m_resultsCleanupOffers.clear();
-    if (!offers.isEmpty())
-        emit resultsCleanupOffered(offers);
+    for (int id : ids) {
+        const QString err = deleteResultsLink(id);
+        if (!err.isEmpty())
+            qWarning() << "AppManager::deleteFinishedResultsLinks: link" << id << err;
+    }
 }
 //----------------------------------------------------------------------
 QString AppManager::deleteResultsLink(int mappingId)
@@ -5622,6 +5619,8 @@ void AppManager::executeBackupJob(int mappingId)
     // A Results Copy source spans several devices and its path is "EXPORT": its
     // availability is checked file by file during the run instead (BKP-F35)
     const bool isResultsCopy = isResultsLinkType(mapping.mappingType);
+    // Delete when done applies to the first run only, whatever its outcome (BKP-F48)
+    m_backupAutoDelete = m_resultsAutoDeleteIds.remove(mappingId);
 
     sourceDevice.updateActiveState(m_connectionName);
     targetDevice.updateActiveState(m_connectionName);
@@ -5665,12 +5664,13 @@ void AppManager::executeBackupJob(int mappingId)
 
     CatalogDifferenceEngine cmpEngine(m_connectionName);
     const BackupCompareResult cmp = isResultsCopy
-        ? cmpEngine.compareForBackup(sourceDevice, targetDevice, mapping.strictCopy, false, nullptr, true)   // BKP-F33/F34
+        ? cmpEngine.compareForBackup(sourceDevice, targetDevice, mapping.strictCopy, false, nullptr,
+                                     true, mapping.flat)   // BKP-F33/F34/F38
         : cmpEngine.compareForBackup(sourceDevice, targetDevice, mapping.strictCopy, mapping.sourceDrive);
     clearBackupReport();   // a new run replaces the last report (BKP-F29)
     if (cmp.filesToCopy.isEmpty() && cmp.fileConflicts.isEmpty()) {
         setRunningBackupMappingId(-1);
-        if (isResultsCopy)   // nothing left over (BKP-F39)
+        if (isResultsCopy && m_backupAutoDelete)   // nothing left over (BKP-F48)
             m_resultsCleanupOffers.append(mappingId);
         emit backupFinished(0, 0, 0, 0, 0, 0, false);
         startNextListedBackup();
@@ -5716,6 +5716,7 @@ void AppManager::executeBackupJob(int mappingId)
     m_backupJob->setTargetPath(targetDevice.path);
     m_backupJob->setArchiveMode(isArchive);
     m_backupJob->setFullHierarchy(isResultsCopy);
+    m_backupJob->setFlat(isResultsCopy && mapping.flat);   // BKP-F38
 
     m_backupThread = new QThread();
     m_backupJob->moveToThread(m_backupThread);
@@ -5782,6 +5783,11 @@ void AppManager::onBackupFinishedInternal(const BackupReport &report)
     addRows(report.copied,    tr("Copied"));
     addRows(report.moved,     tr("Moved"));
     addRows(report.renamed,   archivedCopied);
+    // Flat Results link: copied or moved under a new name, shown with that name (BKP-F38)
+    const QString renamedStatus = (m_backupIsArchive ? tr("Moved") : tr("Copied"))
+                                  + " & " + tr("Renamed");
+    for (const RenamedCopy &r : report.renamedCopies)
+        m_lastReportRows.append({ renamedStatus, r.newName, r.entry.folderPath, r.entry.fileSize });
     addRows(report.conflicts, tr("Conflict"));
     for (const QString &err : report.errors)
         m_lastReportRows.append({ tr("Error"), err, QString(), 0 });
@@ -5796,11 +5802,14 @@ void AppManager::onBackupFinishedInternal(const BackupReport &report)
     }
     const int errorTotal = report.errorCount() + report.unavailableCount();
     m_lastReportFlaggedCount = report.conflictCount() + errorTotal;
-    m_lastReportSummary = StatusBarMessageBuilder()
-        .setOperation(tr("Report"))
+    StatusBarMessageBuilder summary;
+    summary.setOperation(tr("Report"))
         .setStatus(report.wasCancelled ? tr("Cancelled") : tr("Completed"))
         .addResult(tr("Copied"),     report.copiedCount(), report.totalBytesCopied)
-        .addResult(archivedCopied,   report.renamedCount())
+        .addResult(archivedCopied,   report.renamedCount());
+    if (report.renamedCopyCount() > 0)   // flat Results link only (BKP-F38)
+        summary.addResult(renamedStatus, report.renamedCopyCount());
+    m_lastReportSummary = summary
         .addResult(tr("Conflicts"),  report.conflictCount())
         .addResult(tr("Errors"),     errorTotal)
         .build();
@@ -5810,9 +5819,10 @@ void AppManager::onBackupFinishedInternal(const BackupReport &report)
     m_backupJob              = nullptr;
     m_backupThread           = nullptr;
     setRunningBackupMappingId(-1);
+    // A renamed copy (flat Results link, BKP-F38) is a transferred file too
     emit backupFinished(
-        report.copiedCount(),
-        report.movedCount(),
+        report.copiedCount() + (m_backupIsArchive ? 0 : report.renamedCopyCount()),
+        report.movedCount()  + (m_backupIsArchive ? report.renamedCopyCount() : 0),
         report.renamedCount(),
         report.conflictCount(),
         errorTotal,
@@ -5835,9 +5845,10 @@ void AppManager::onBackupFinishedInternal(const BackupReport &report)
     // Backup only changes the target; Archive moves files out of the source, so re-scan
     // both — source first so the visible "To move" count updates, then target.
     const bool resultsCopyRun = isResultsCopyMapping(finishedMappingId);
-    // Nothing left over (no error, unavailable file or conflict): offer to delete the
-    // link and its catalogs once the run or sequence ends; otherwise keep it for a resume
-    if (resultsCopyRun && !report.wasCancelled && errorTotal == 0
+    // First run with delete when done, nothing left over (no error, unavailable file or
+    // conflict): delete the link and its catalogs once the run or sequence ends;
+    // otherwise keep it for a resume (BKP-F48)
+    if (resultsCopyRun && m_backupAutoDelete && !report.wasCancelled && errorTotal == 0
         && report.conflictCount() == 0 && m_backupSkippedConflicts == 0)
         m_resultsCleanupOffers.append(finishedMappingId);
     if (!report.wasCancelled && (updateBeforeBackup() || resultsCopyRun) && !m_catalogUpdateForBackupRunning) {
