@@ -262,7 +262,20 @@ QString Search::buildMetadataSearchConditions() const
     }
 
     // Simple text search - just "contains" logic
-    QString searchPattern = caseSensitive ? metadataTextSearch : metadataTextSearch.toLower();
+    const QString text = caseSensitive ? metadataTextSearch : metadataTextSearch.toLower();
+
+    // The text is taken literally (CMT-F1): escape the LIKE wildcards ('!' is declared
+    // as the escape character below), then what is special inside a quoted SQL string.
+    const bool isMySQL = (Database::getDatabaseType(m_connectionName) == Database::DatabaseType::MySQL);
+    auto toLikePattern = [isMySQL](QString value) {
+        value.replace("!", "!!").replace("%", "!%").replace("_", "!_").replace("'", "''");
+        if (isMySQL)
+            value.replace("\\", "\\\\");
+        return value;
+    };
+    const QString searchPattern = toLikePattern(text);
+    // metadata_extended is JSON, where a backslash and a double quote are stored escaped
+    const QString jsonPattern = toLikePattern(QString(text).replace("\\", "\\\\").replace("\"", "\\\""));
 
     // Define basic metadata text fields to search in
     QStringList basicMetadataFields = {
@@ -275,9 +288,9 @@ QString Search::buildMetadataSearchConditions() const
     for (const QString &field : basicMetadataFields) {
         QString condition;
         if (caseSensitive) {
-            condition = QString("%1 LIKE '%%2%'").arg(field, searchPattern);
+            condition = QString("%1 LIKE '%%2%' ESCAPE '!'").arg(field, searchPattern);
         } else {
-            condition = QString("LOWER(%1) LIKE '%%2%'").arg(field, searchPattern);
+            condition = QString("LOWER(%1) LIKE '%%2%' ESCAPE '!'").arg(field, searchPattern);
         }
         basicConditions.append(condition);
     }
@@ -285,9 +298,9 @@ QString Search::buildMetadataSearchConditions() const
     // Add condition for JSON metadata_extended field
     QString jsonCondition;
     if (caseSensitive) {
-        jsonCondition = QString("metadata_extended LIKE '%%1%'").arg(searchPattern);
+        jsonCondition = QString("metadata_extended LIKE '%%1%' ESCAPE '!'").arg(jsonPattern);
     } else {
-        jsonCondition = QString("LOWER(metadata_extended) LIKE '%%1%'").arg(searchPattern);
+        jsonCondition = QString("LOWER(metadata_extended) LIKE '%%1%' ESCAPE '!'").arg(jsonPattern);
     }
 
     // Combine all conditions with OR

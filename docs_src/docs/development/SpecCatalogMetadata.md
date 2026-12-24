@@ -43,6 +43,22 @@ This document specifices the use and Implementation of catalog and related files
 - **includeMetadata = "None"**: Only updates  exact file changes (unchanged/deleted/added/modified)
 - **includeMetadata != "None"**: also extracts metadata for changed files or files missing `metadata_extraction_date`
 
+## Requirements
+
+IDs are permanent: never renumbered or reused.
+
+| ID | Requirement | Status |
+|----|-------------|--------|
+| CMT-F1 | The text of the metadata search is matched literally: every character typed, including `'`, `%`, `_` and `\`, stands for itself. | [Implemented] |
+
+Approved by the maintainer on 2026-12-25 (#464). Hosted mode is untested.
+
+### Manual test charter
+
+- **CMT-F1** — In Memory and File modes, search the metadata text for values holding `'`, `%`, `_`, `\` and `"`, once in a basic field (e.g. Artist, Title) and once in an extended field. Each search finds the files whose metadata holds that exact text, and no others: `l'eau` returns its file, `100%` does not find `100`, `a_b` does not find `axb`.
+
+---
+
 ## **Database Schema: Metadata Fields**
 
 #### 2. Incremental Indexing
