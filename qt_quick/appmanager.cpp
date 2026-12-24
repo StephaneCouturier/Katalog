@@ -2975,24 +2975,42 @@ QVariantList AppManager::getDeviceList(const QString &viewFilter, int scopeDevic
         // (mainwindow_tab_device_pr.cpp:1519).
         item[QStringLiteral("usedSpace")]     = n.totalSpace - n.freeSpace;
 
-        if (wantStorageDetail && n.type == QLatin1String("Storage")) {
+        if (n.type == QLatin1String("Storage")) {
             Storage storage;
             storage.ID = n.externalId;
             storage.setConnectionName(conn);
             storage.loadStorage(conn);
-            // The number the user wrote on the disk; device_external_id stays the
-            // internal key and is not shown (STI-F10).
-            item[QStringLiteral("storageUserId")]       = storage.userID;
-            item[QStringLiteral("storageType")]         = storage.type;
-            item[QStringLiteral("storageLabel")]        = storage.label;
-            item[QStringLiteral("storageFileSystem")]   = storage.fileSystem;
-            item[QStringLiteral("storageBrand")]        = storage.brand;
-            item[QStringLiteral("storageModel")]        = storage.model;
-            item[QStringLiteral("storageSerialNumber")] = storage.serialNumber;
-            item[QStringLiteral("storageBuildDate")]    = storage.buildDate;
-            item[QStringLiteral("storageComment1")]     = storage.comment1;
-            item[QStringLiteral("storageComment2")]     = storage.comment2;
-            item[QStringLiteral("storageComment3")]     = storage.comment3;
+
+            // The card thumbnail (DVP-F34): the chosen picture, else
+            // <user Storage ID>.jpg (STI-C8), as the edit form shows it. Only a
+            // file that exists is passed on, so a card without one keeps its
+            // layout (DVP-C29). No images folder set: no picture.
+            QString picture;
+            if (!collection->imageFolderPath.isEmpty()) {
+                const QString fileName = !storage.picturePath.isEmpty()
+                    ? storage.picturePath
+                    : QString::number(storage.userID) + QStringLiteral(".jpg");
+                const QString full = QDir(collection->imageFolderPath).filePath(fileName);
+                if (QFileInfo(full).isFile())
+                    picture = full;
+            }
+            item[QStringLiteral("storagePictureFile")] = picture;
+
+            if (wantStorageDetail) {
+                // The number the user wrote on the disk; device_external_id stays the
+                // internal key and is not shown (STI-F10).
+                item[QStringLiteral("storageUserId")]       = storage.userID;
+                item[QStringLiteral("storageType")]         = storage.type;
+                item[QStringLiteral("storageLabel")]        = storage.label;
+                item[QStringLiteral("storageFileSystem")]   = storage.fileSystem;
+                item[QStringLiteral("storageBrand")]        = storage.brand;
+                item[QStringLiteral("storageModel")]        = storage.model;
+                item[QStringLiteral("storageSerialNumber")] = storage.serialNumber;
+                item[QStringLiteral("storageBuildDate")]    = storage.buildDate;
+                item[QStringLiteral("storageComment1")]     = storage.comment1;
+                item[QStringLiteral("storageComment2")]     = storage.comment2;
+                item[QStringLiteral("storageComment3")]     = storage.comment3;
+            }
         }
 
         if (wantCatalogDetail && n.type == QLatin1String("Catalog")) {

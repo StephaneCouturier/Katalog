@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5062"/>
+        <location line="+5086"/>
         <source>Search</source>
         <translation>Căutare</translation>
     </message>
     <message>
-        <location line="-5182"/>
+        <location line="-5206"/>
         <source>Stopped</source>
         <translation>Oprit</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3490"/>
+        <location line="+3514"/>
         <source>Evaluated</source>
         <translation>Evaluat</translation>
     </message>
     <message>
-        <location line="-3608"/>
+        <location line="-3632"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,8 +45,8 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2378"/>
-        <location line="+669"/>
+        <location line="+2384"/>
+        <location line="+687"/>
         <location line="+26"/>
         <location line="+20"/>
         <location line="+380"/>
@@ -67,18 +67,18 @@
         <translation>În curs</translation>
     </message>
     <message>
-        <location line="-5063"/>
-        <location line="+4150"/>
+        <location line="-5087"/>
+        <location line="+4174"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
         <location line="+47"/>
-        <location line="+800"/>
+        <location line="+801"/>
         <source>Completed</source>
         <translation>Finalizat</translation>
     </message>
     <message>
-        <location line="-4731"/>
+        <location line="-4756"/>
         <source>Empty database path provided</source>
         <translation>Cale de bază de date goală furnizată</translation>
     </message>
@@ -138,7 +138,7 @@
         <translation type="vanished">Copie a rezultatelor</translation>
     </message>
     <message>
-        <location line="+295"/>
+        <location line="+301"/>
         <source>Case sensitive</source>
         <translation>Sensibil la majuscule</translation>
     </message>
@@ -174,12 +174,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+2987"/>
+        <location line="+3005"/>
         <source>Size</source>
         <translation>Dimensiune</translation>
     </message>
     <message>
-        <location line="-2986"/>
+        <location line="-3004"/>
         <source>Date</source>
         <translation>Dată</translation>
     </message>
@@ -256,7 +256,7 @@
 (Panoul de selecție din stânga și lista derulantă)</translation>
     </message>
     <message>
-        <location line="+3106"/>
+        <location line="+3125"/>
         <source>Catalog Archive</source>
         <translation>Arhivă a catalogului</translation>
     </message>
@@ -270,7 +270,7 @@
         <translation type="vanished">Directorul sursă nu există.</translation>
     </message>
     <message>
-        <location line="-3095"/>
+        <location line="-3114"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -282,19 +282,19 @@ Alegeți alt nume și încercați din nou.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1172"/>
+        <location line="+1190"/>
         <location line="+607"/>
         <source>A device operation is already running.</source>
         <translation>O operație pe dispozitiv rulează deja.</translation>
     </message>
     <message>
-        <location line="-1695"/>
-        <location line="+694"/>
+        <location line="-1713"/>
+        <location line="+712"/>
         <source>Create</source>
         <translation>Creează</translation>
     </message>
     <message>
-        <location line="-575"/>
+        <location line="-593"/>
         <source>Catalog creation was stopped.</source>
         <translation>Crearea catalogului a fost oprită.</translation>
     </message>
@@ -315,7 +315,7 @@ Alegeți alt nume și încercați din nou.</translation>
         <translation>Ștergerea a eșuat</translation>
     </message>
     <message>
-        <location line="+142"/>
+        <location line="+160"/>
         <source>Virtual</source>
         <translation>Virtual</translation>
     </message>
@@ -521,13 +521,13 @@ Alegeți alt nume.</translation>
         <location line="+4"/>
         <location line="+30"/>
         <location line="+32"/>
-        <location line="+805"/>
+        <location line="+806"/>
         <location line="+8"/>
         <source>Error</source>
         <translation>Eroare</translation>
     </message>
     <message>
-        <location line="-978"/>
+        <location line="-979"/>
         <location line="+17"/>
         <location line="+29"/>
         <location line="+10"/>
@@ -543,30 +543,30 @@ Alegeți alt nume.</translation>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+742"/>
+        <location line="+743"/>
         <location line="+111"/>
         <source>Cancelled</source>
         <translation>Anulat</translation>
     </message>
     <message>
-        <location line="-4085"/>
-        <location line="+3971"/>
+        <location line="-4110"/>
+        <location line="+3996"/>
         <source>Results Backup</source>
         <translation>Copie de rezervă a rezultatelor</translation>
     </message>
     <message>
-        <location line="-3971"/>
-        <location line="+3970"/>
+        <location line="-3996"/>
+        <location line="+3995"/>
         <source>Results Archive</source>
         <translation>Arhivă a rezultatelor</translation>
     </message>
     <message>
-        <location line="-3101"/>
+        <location line="-3120"/>
         <source>The source folder does not exist.</source>
         <translation>Dosarul sursă nu există.</translation>
     </message>
     <message>
-        <location line="+1560"/>
+        <location line="+1578"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Include subdosarele: %1 → %2</translation>
     </message>
@@ -645,20 +645,20 @@ Alegeți alt nume.</translation>
         <location line="+109"/>
         <location line="+2"/>
         <location line="+190"/>
-        <location line="+318"/>
+        <location line="+319"/>
         <source>Link not found.</source>
         <translation>Legătura nu a fost găsită.</translation>
     </message>
     <message>
-        <location line="-495"/>
+        <location line="-496"/>
         <location line="+2"/>
         <location line="+201"/>
-        <location line="+304"/>
+        <location line="+305"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>Sursa și destinația trebuie să fie dispozitive de catalog.</translation>
     </message>
     <message>
-        <location line="-463"/>
+        <location line="-464"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>Mută</translation>
@@ -672,19 +672,19 @@ Alegeți alt nume.</translation>
     <message>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+312"/>
+        <location line="+313"/>
         <source>Conflict</source>
         <translation>Conflict</translation>
     </message>
     <message>
-        <location line="-162"/>
-        <location line="+296"/>
+        <location line="-165"/>
+        <location line="+299"/>
         <source>Source not available: %1</source>
         <translation>Sursă indisponibilă: %1</translation>
     </message>
     <message>
-        <location line="-291"/>
-        <location line="+295"/>
+        <location line="-294"/>
+        <location line="+298"/>
         <source>Target not available: %1</source>
         <translation>Destinație indisponibilă: %1</translation>
     </message>
@@ -1153,13 +1153,13 @@ Alegeți alt nume.</translation>
         <location line="-464"/>
         <location line="+64"/>
         <location line="+250"/>
-        <location line="+907"/>
+        <location line="+913"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Anulare</translation>
     </message>
     <message>
-        <location line="-1497"/>
+        <location line="-1503"/>
         <location line="+114"/>
         <location line="+73"/>
         <location line="+179"/>
@@ -1227,30 +1227,30 @@ Alegeți alt nume.</translation>
     </message>
     <message>
         <location line="-1264"/>
-        <location line="+1361"/>
+        <location line="+1367"/>
         <source>Explore</source>
         <translation>Explorează</translation>
     </message>
     <message>
-        <location line="-1351"/>
-        <location line="+1672"/>
+        <location line="-1357"/>
+        <location line="+1678"/>
         <source>Backup</source>
         <translation>Copie de rezervă</translation>
     </message>
     <message>
-        <location line="-1667"/>
-        <location line="+1624"/>
+        <location line="-1673"/>
+        <location line="+1630"/>
         <source>Statistics</source>
         <translation>Statistici</translation>
     </message>
     <message>
-        <location line="-1619"/>
-        <location line="+1641"/>
+        <location line="-1625"/>
+        <location line="+1647"/>
         <source>Tags</source>
         <translation>Marcaje</translation>
     </message>
     <message>
-        <location line="-1628"/>
+        <location line="-1634"/>
         <source>Documentation</source>
         <translation>Documentație</translation>
     </message>
@@ -1606,12 +1606,12 @@ Doriți să îl salvați oricum (catalogul ar fi gol)?</translation>
     <message>
         <location line="+7"/>
         <location line="+116"/>
-        <location line="+259"/>
+        <location line="+265"/>
         <source>Stop</source>
         <translation>Stop</translation>
     </message>
     <message>
-        <location line="-368"/>
+        <location line="-374"/>
         <source>Reset</source>
         <translation>Resetare</translation>
     </message>
@@ -1625,7 +1625,7 @@ Doriți să îl salvați oricum (catalogul ar fi gol)?</translation>
         <location line="+288"/>
         <location line="+39"/>
         <location line="+108"/>
-        <location line="+39"/>
+        <location line="+45"/>
         <location line="+174"/>
         <location line="+104"/>
         <location line="+20"/>
@@ -1642,7 +1642,7 @@ Doriți să îl salvați oricum (catalogul ar fi gol)?</translation>
 </translation>
     </message>
     <message>
-        <location line="-824"/>
+        <location line="-830"/>
         <source>Copy version and system information</source>
         <translation>Copiază informațiile despre versiune și sistem</translation>
     </message>
@@ -1720,13 +1720,13 @@ Doriți să îl salvați oricum (catalogul ar fi gol)?</translation>
         <translation type="vanished">Catalog creat cu succes.</translation>
     </message>
     <message>
-        <location line="+205"/>
+        <location line="+211"/>
         <source>Catalog creation failed: </source>
         <translation>Crearea catalogului a eșuat: </translation>
     </message>
     <message>
-        <location line="-1506"/>
-        <location line="+1490"/>
+        <location line="-1512"/>
+        <location line="+1496"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Creează</translation>
@@ -6588,12 +6588,12 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     </message>
     <message>
         <location line="+1"/>
-        <location line="+634"/>
+        <location line="+679"/>
         <source>Errors: %1</source>
         <translation>Erori: %1</translation>
     </message>
     <message>
-        <location line="-606"/>
+        <location line="-651"/>
         <source>Exported to: %1</source>
         <translation>Exportat în: %1</translation>
     </message>
@@ -6633,12 +6633,12 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     </message>
     <message>
         <location line="-265"/>
-        <location line="+316"/>
+        <location line="+340"/>
         <source>Target</source>
         <translation>Ținta</translation>
     </message>
     <message>
-        <location line="-295"/>
+        <location line="-319"/>
         <location line="+19"/>
         <source>Run listed links</source>
         <translation>Rulează legăturile listate</translation>
@@ -6716,9 +6716,9 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Creați o legătură pentru a defini o sursă și o țintă pentru operațiunile de copiere de rezervă sau arhivare.</translation>
     </message>
     <message>
-        <location line="+147"/>
-        <location line="+47"/>
-        <location line="+46"/>
+        <location line="+154"/>
+        <location line="+71"/>
+        <location line="+60"/>
         <location line="+7"/>
         <source>files</source>
         <translation>fișiere</translation>
@@ -6789,13 +6789,13 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Replică dosarele</translation>
     </message>
     <message>
-        <location line="-490"/>
-        <location line="+442"/>
+        <location line="-535"/>
+        <location line="+487"/>
         <source>Cancel</source>
         <translation>Anulare</translation>
     </message>
     <message>
-        <location line="-515"/>
+        <location line="-560"/>
         <location line="+266"/>
         <source>Catalog Backup</source>
         <translation>Copie de rezervă a catalogului</translation>
@@ -6819,7 +6819,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Arhivă a rezultatelor</translation>
     </message>
     <message>
-        <location line="+256"/>
+        <location line="+301"/>
         <source>Preview Archive</source>
         <translation>Previzualizare arhivă</translation>
     </message>
@@ -7651,7 +7651,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
 <context>
     <name>PageDevicesView</name>
     <message>
-        <location filename="../qt_quick/PageDevicesView.qml" line="+216"/>
+        <location filename="../qt_quick/PageDevicesView.qml" line="+217"/>
         <location line="+40"/>
         <source>Split Catalog</source>
         <translation>Împarte catalogul</translation>
@@ -7886,7 +7886,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     </message>
     <message>
         <location line="+29"/>
-        <location line="+155"/>
+        <location line="+156"/>
         <source>No devices</source>
         <translation>Fără dispozitive</translation>
     </message>
@@ -7894,7 +7894,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+105"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+115"/>
         <source>Update</source>
         <translation>Actualizare</translation>
     </message>
@@ -7934,7 +7934,12 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation type="vanished">Împarte catalogul după subdirector</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="-54"/>
+        <source>Search</source>
+        <translation>Căutare</translation>
+    </message>
+    <message>
+        <location line="+71"/>
         <source>Split catalog by subfolder</source>
         <translation>Împarte catalogul după subdosar</translation>
     </message>
@@ -8004,7 +8009,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>total</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+52"/>
         <source>Expand</source>
         <translation>Extinde</translation>
     </message>
@@ -8311,14 +8316,14 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
 <context>
     <name>PageSearchForm</name>
     <message>
-        <location filename="../qt_quick/PageSearchForm.qml" line="+367"/>
-        <location line="+590"/>
+        <location filename="../qt_quick/PageSearchForm.qml" line="+368"/>
+        <location line="+594"/>
         <location line="+18"/>
         <source>Select a date</source>
         <translation>Selectați o dată</translation>
     </message>
     <message>
-        <location line="-603"/>
+        <location line="-607"/>
         <source>Now</source>
         <translation>Acum</translation>
     </message>
@@ -8379,12 +8384,12 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     </message>
     <message>
         <location line="+6"/>
-        <location line="+540"/>
+        <location line="+544"/>
         <source>Clear</source>
         <translation>Golește</translation>
     </message>
     <message>
-        <location line="-534"/>
+        <location line="-538"/>
         <source>Cancel</source>
         <translation>Anulare</translation>
     </message>
@@ -8394,7 +8399,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>(fără filtru de text)</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+29"/>
         <source>Catalogs</source>
         <translation>Cataloage</translation>
     </message>
@@ -8414,7 +8419,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Selectați calea</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+18"/>
         <source>File name</source>
         <translation>Numele fișierului</translation>
     </message>
@@ -8448,7 +8453,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4022"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4041"/>
         <source>Exact Phrase</source>
         <translation>Fraza exactă</translation>
     </message>
@@ -8515,8 +8520,8 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Tip</translation>
     </message>
     <message>
-        <location line="-239"/>
-        <location line="+251"/>
+        <location line="-243"/>
+        <location line="+255"/>
         <source>All</source>
         <translation>Toate</translation>
     </message>
@@ -8725,13 +8730,13 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     </message>
     <message>
         <location line="+1"/>
-        <location line="+939"/>
+        <location line="+944"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
         <translation>Verificați sumele de control</translation>
     </message>
     <message>
-        <location line="-431"/>
+        <location line="-432"/>
         <location line="+53"/>
         <source>Calculate Checksum</source>
         <translation>Calculați suma de control</translation>
@@ -8742,7 +8747,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Verificați suma de control</translation>
     </message>
     <message>
-        <location line="+70"/>
+        <location line="+71"/>
         <source>Checksum</source>
         <translation>Sumă de control</translation>
     </message>
@@ -8758,14 +8763,14 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Include metadatele</translation>
     </message>
     <message>
-        <location line="-993"/>
-        <location line="+631"/>
-        <location line="+304"/>
+        <location line="-998"/>
+        <location line="+635"/>
+        <location line="+305"/>
         <source>Move to Trash</source>
         <translation>Mutați la coșul de gunoi</translation>
     </message>
     <message>
-        <location line="-1085"/>
+        <location line="-1090"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Dispozitivul nu este activ. Este posibil să fie deconectat sau calea sa să se fi schimbat.</translation>
@@ -8782,22 +8787,22 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     </message>
     <message>
         <location line="+2"/>
-        <location line="+766"/>
+        <location line="+771"/>
         <source>Delete</source>
         <translation>Șterge</translation>
     </message>
     <message>
-        <location line="-712"/>
+        <location line="-716"/>
         <source>Run process on all results</source>
         <translation>Rulați procesul pe toate rezultatele</translation>
     </message>
     <message>
-        <location line="-180"/>
+        <location line="-181"/>
         <source>Exported to: %1</source>
         <translation>Exportat în: %1</translation>
     </message>
     <message>
-        <location line="+190"/>
+        <location line="+191"/>
         <source>Export failed — no results or write error</source>
         <translation>Exportul a eșuat — niciun rezultat sau eroare de scriere</translation>
     </message>
@@ -8812,7 +8817,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Exportul a eșuat — niciun rezultat sau eroare de bază de date</translation>
     </message>
     <message>
-        <location line="+369"/>
+        <location line="+372"/>
         <source>(no selection)</source>
         <translation>(nicio selecție)</translation>
     </message>
@@ -8882,8 +8887,8 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation type="vanished">Calculează suma de control (SHA-256)</translation>
     </message>
     <message>
-        <location line="-670"/>
-        <location line="+724"/>
+        <location line="-674"/>
+        <location line="+728"/>
         <location line="+47"/>
         <source>File not found or could not be read</source>
         <translation>Fișierul nu a fost găsit sau nu a putut fi citit</translation>
@@ -8895,7 +8900,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
     </message>
     <message>
         <location line="+6"/>
-        <location line="+100"/>
+        <location line="+101"/>
         <source>Checksum copied to clipboard</source>
         <translation>Suma de control a fost copiată în clipboard</translation>
     </message>
@@ -8904,7 +8909,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation type="vanished">Verifică suma de control (SHA-256)</translation>
     </message>
     <message>
-        <location line="-79"/>
+        <location line="-80"/>
         <source>Error: </source>
         <translation>Eroare: </translation>
     </message>
@@ -8948,7 +8953,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation type="vanished">Sumă de control (SHA-256)</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+38"/>
         <source>Checksum saved to database.</source>
         <translation>Suma de control salvată în baza de date.</translation>
     </message>

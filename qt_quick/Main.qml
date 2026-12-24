@@ -2443,6 +2443,12 @@ Kirigami.ApplicationWindow {
                 exploreFolders.openByDeviceId(deviceId)
                 root.showPage(pageExplore)
             }
+            // Same steps as the Selection card's Search (DVP-F35, SEL-F3).
+            onSearchDeviceRequested: (deviceId) => {
+                appManager1.selectDeviceById(deviceId)
+                appManager1.setLastPage("Search")
+                root.showPage(pageSearch)
+            }
         }
     }
 

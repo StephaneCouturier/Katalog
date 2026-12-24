@@ -96,7 +96,7 @@ This page does two things, in this order:
 
 | | |
 |---|---|
-| **In scope** | The rule that the device name is the only name read (`STI-C13`) and the removal of `storage.storage_name`, `catalog.catalog_storage` (`STI-C16`) and `catalog.catalog_name` (`STI-C17`); Catalog device name uniqueness (`STI-C18`, `STI-F15`); the upkeep of the catalog's synced name copies on rename (`STI-F14`, `STI-C15`); the storage import path in `CollectionImporter`; `storage_user_id NUMERIC` and its column guard; the "Storage ID" field in the K2 and K3 device edit forms; the "Storage ID" column in the K2 storage tree and the K3 Devices storage table; duplicate-number handling; `Storage::generateID()`; the Memory-mode `storage.csv` round trip; the storage-picture filename rule |
+| **In scope** | The rule that the device name is the only name read (`STI-C13`) and the removal of `storage.storage_name`, `catalog.catalog_storage` (`STI-C16`) and `catalog.catalog_name` (`STI-C17`); Catalog device name uniqueness (`STI-C18`, `STI-F15`); the upkeep of the catalog's synced name copies on rename (`STI-F14`, `STI-C15`); the storage import path in `CollectionImporter`; `storage_user_id NUMERIC` and its column guard; the "Storage ID" field in the K2 and K3 device edit forms; the "Storage ID" column in the K2 storage tree and the K3 Devices storage table; duplicate-number handling; `Storage::generateID()`; the Memory-mode `storage.csv` round trip; the storage-picture filename rule; the storage picture picker of the K3 device edit form (`STI-F16`) |
 | **Out of scope** | Repairing collections already damaged (that is `SpecQualityCheck.md`, issue #809); re-keying `storage`; removing `file.file_catalog` (a later topic, per the user); changing the Memory-mode file formats (`storage.csv`, `.idx` header); the dormant `statistics_storage` table; any new Storage field beyond the user number |
 | **Applies to** | K2 2.13 and K3 3.0 — both UIs edit this field, so unlike most 2.13 work this is **not** K3-only |
 
@@ -194,9 +194,10 @@ it being complete:
   Storage history actually lives in `statistics_device`, keyed by `device_id`.
   **Statistics history is therefore unaffected by this page.**
 - **`virtual_storage.virtual_storage_id`** is an unrelated legacy table.
-- **The storage picture filename** is built from the storage id
-  (`imageFolderPath + "/" + <id> + ".jpg"`). It keeps following the internal key
-  — see `STI-C8`.
+- **The storage picture filename**, when no picture is chosen, is built from
+  the **user** Storage ID (`imageFolderPath + "/" + <storage_user_id> + ".jpg"`),
+  never from the internal key — see `STI-C8`. *(Corrected 2026-12-23: this note
+  still said the internal key, which `STI-C8` changed on 2026-10-10.)*
 
 ### The shadow columns on `storage` — removed
 
@@ -276,6 +277,7 @@ Observable behaviour that can be triggered and watched.
 | STI-F13 | Importing a Catalog device without its parent Storage device imports **no** storage row: no storage row is looked up from the catalog's `catalog_storage` or created for it. | [Planned] |
 | STI-F14 | Renaming a Catalog device updates `file.file_catalog` and, in Memory mode, the `.idx` file name (and `catalog_file_path`) in the same operation, in K2 and K3, in every database mode, so no file row or file keeps the old catalog name. | [Planned] |
 | STI-F15 | When an imported Catalog device's name is already used by a Catalog device in the target, Collection Import renames the imported **device** (`resolveNameConflict()` → `<name> (2)`, `(3)`, …), so the device, its `.idx` file and its `file.file_catalog` values all carry that same new name. | [Planned] |
+| STI-F16 | The K3 device edit form of a **Storage** device has a **Picture** field: a combo box listing an empty entry (no picture) and the image files (`png`, `jpg`, `jpeg`, `bmp`, `gif`, `webp`) of the collection's images folder, a reload button that re-reads the folder and keeps the current choice when it is still there, and a preview of the picture. The preview shows the chosen file, else `<user Storage ID>.jpg` (`STI-C8`), and nothing when that file does not exist or no images folder is set. Saving stores the chosen file name with the storage. Port of K2's edit panel (`qt_widgets/mainwindow_tab_device_pr.cpp:2173-2223`). *(Ratifies behaviour that already existed but had never been authorised; approved by the user on 2026-12-23, #836.)* | [Implemented] |
 
 ## Constructional requirements — *how it is built / limits / MUST-NOTs*
 
@@ -371,6 +373,7 @@ For each row: set up the stated condition, perform the action, confirm the resul
 - **STI-C5 (2.12 regression)** — Open the 18-column collection with a released **2.12** binary. It opens correctly. Save it there, reopen in 2.13: the user numbers are gone and the back-fill has restored them from the internal ids. This is the documented one-way loss, not a bug to fix.
 - **STI-C6** — Save a Storage device from the edit form in K2 and in K3 without changing anything. `storage_id` and `device_external_id` are unchanged in both cases, and the device still shows its own details.
 - **STI-C8** — Change a storage's user number on a device that has a picture. The picture is still displayed afterwards.
+- **STI-F16** — Edit a Storage device in K3: the Picture combo lists an empty entry and the images folder's image files. Choose one: the preview shows it; save and reopen: the choice is kept. Add a file to the folder and press reload: it appears and the current choice stays. Choose the empty entry: the preview shows `<Storage ID>.jpg` if it exists, else nothing.
 
 ---
 

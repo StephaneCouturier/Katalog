@@ -20,6 +20,7 @@ Item {
 
     signal editDeviceRequested(int deviceId)
     signal exploreDeviceRequested(int deviceId)
+    signal searchDeviceRequested(int deviceId)
 
     property real   cardScale: 1.0
     // Restored from the collection's stored choice (DVP-F7). A property
@@ -765,6 +766,7 @@ Item {
 
                 onEditRequested:    (id) => root.editDeviceRequested(id)
                 onExploreRequested: (id) => root.exploreDeviceRequested(id)
+                onSearchRequested:  (id) => root.searchDeviceRequested(id)
 
                 onSplitSubDirRequested: (id, name) => {
                     root.operationDeviceName = name
@@ -1159,6 +1161,7 @@ Item {
 
         onEditRequested:    (id) => root.editDeviceRequested(id)
         onExploreRequested: (id) => root.exploreDeviceRequested(id)
+        onSearchRequested:  (id) => root.searchDeviceRequested(id)
 
         onSplitSubDirRequested: (id, name) => {
             root.operationDeviceName = name

@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5062"/>
+        <location line="+5086"/>
         <source>Search</source>
         <translation>Paieška</translation>
     </message>
     <message>
-        <location line="-5182"/>
+        <location line="-5206"/>
         <source>Stopped</source>
         <translation>Sustabdyta</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3490"/>
+        <location line="+3514"/>
         <source>Evaluated</source>
         <translation>Įvertinta</translation>
     </message>
     <message>
-        <location line="-3608"/>
+        <location line="-3632"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,8 +45,8 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2378"/>
-        <location line="+669"/>
+        <location line="+2384"/>
+        <location line="+687"/>
         <location line="+26"/>
         <location line="+20"/>
         <location line="+380"/>
@@ -67,18 +67,18 @@
         <translation>Vykdoma</translation>
     </message>
     <message>
-        <location line="-5063"/>
-        <location line="+4150"/>
+        <location line="-5087"/>
+        <location line="+4174"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
         <location line="+47"/>
-        <location line="+800"/>
+        <location line="+801"/>
         <source>Completed</source>
         <translation>Užbaigta</translation>
     </message>
     <message>
-        <location line="-4731"/>
+        <location line="-4756"/>
         <source>Empty database path provided</source>
         <translation>Pateiktas tuščias duomenų bazės kelias</translation>
     </message>
@@ -138,7 +138,7 @@
         <translation type="vanished">Rezultatų kopija</translation>
     </message>
     <message>
-        <location line="+295"/>
+        <location line="+301"/>
         <source>Case sensitive</source>
         <translation>Skirti didžiąsias ir mažąsias raides</translation>
     </message>
@@ -174,12 +174,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+2987"/>
+        <location line="+3005"/>
         <source>Size</source>
         <translation>Dydis</translation>
     </message>
     <message>
-        <location line="-2986"/>
+        <location line="-3004"/>
         <source>Date</source>
         <translation>Data</translation>
     </message>
@@ -256,7 +256,7 @@
 (Pasirinkimo skydelis kairėje ir išskleidžiamasis sąrašas)</translation>
     </message>
     <message>
-        <location line="+3106"/>
+        <location line="+3125"/>
         <source>Catalog Archive</source>
         <translation>Katalogo archyvas</translation>
     </message>
@@ -270,7 +270,7 @@
         <translation type="vanished">Šaltinio katalogas neegzistuoja.</translation>
     </message>
     <message>
-        <location line="-3095"/>
+        <location line="-3114"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -282,19 +282,19 @@ Pasirinkite kitą pavadinimą ir bandykite dar kartą.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1172"/>
+        <location line="+1190"/>
         <location line="+607"/>
         <source>A device operation is already running.</source>
         <translation>Įrenginio operacija jau vykdoma.</translation>
     </message>
     <message>
-        <location line="-1695"/>
-        <location line="+694"/>
+        <location line="-1713"/>
+        <location line="+712"/>
         <source>Create</source>
         <translation>Sukurti</translation>
     </message>
     <message>
-        <location line="-575"/>
+        <location line="-593"/>
         <source>Catalog creation was stopped.</source>
         <translation>Katalogo kūrimas buvo sustabdytas.</translation>
     </message>
@@ -315,7 +315,7 @@ Pasirinkite kitą pavadinimą ir bandykite dar kartą.</translation>
         <translation>Trynimas nepavyko</translation>
     </message>
     <message>
-        <location line="+142"/>
+        <location line="+160"/>
         <source>Virtual</source>
         <translation>Virtualus</translation>
     </message>
@@ -521,13 +521,13 @@ Pasirinkite kitą pavadinimą.</translation>
         <location line="+4"/>
         <location line="+30"/>
         <location line="+32"/>
-        <location line="+805"/>
+        <location line="+806"/>
         <location line="+8"/>
         <source>Error</source>
         <translation>Klaida</translation>
     </message>
     <message>
-        <location line="-978"/>
+        <location line="-979"/>
         <location line="+17"/>
         <location line="+29"/>
         <location line="+10"/>
@@ -543,30 +543,30 @@ Pasirinkite kitą pavadinimą.</translation>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+742"/>
+        <location line="+743"/>
         <location line="+111"/>
         <source>Cancelled</source>
         <translation>Atšaukta</translation>
     </message>
     <message>
-        <location line="-4085"/>
-        <location line="+3971"/>
+        <location line="-4110"/>
+        <location line="+3996"/>
         <source>Results Backup</source>
         <translation>Rezultatų atsarginė kopija</translation>
     </message>
     <message>
-        <location line="-3971"/>
-        <location line="+3970"/>
+        <location line="-3996"/>
+        <location line="+3995"/>
         <source>Results Archive</source>
         <translation>Rezultatų archyvas</translation>
     </message>
     <message>
-        <location line="-3101"/>
+        <location line="-3120"/>
         <source>The source folder does not exist.</source>
         <translation>Šaltinio aplankas neegzistuoja.</translation>
     </message>
     <message>
-        <location line="+1560"/>
+        <location line="+1578"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Įtraukti poaplankius: %1 → %2</translation>
     </message>
@@ -645,20 +645,20 @@ Pasirinkite kitą pavadinimą.</translation>
         <location line="+109"/>
         <location line="+2"/>
         <location line="+190"/>
-        <location line="+318"/>
+        <location line="+319"/>
         <source>Link not found.</source>
         <translation>Saitas nerastas.</translation>
     </message>
     <message>
-        <location line="-495"/>
+        <location line="-496"/>
         <location line="+2"/>
         <location line="+201"/>
-        <location line="+304"/>
+        <location line="+305"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>Šaltinis ir tikslas turi būti katalogų įrenginiai.</translation>
     </message>
     <message>
-        <location line="-463"/>
+        <location line="-464"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>Perkelti</translation>
@@ -672,19 +672,19 @@ Pasirinkite kitą pavadinimą.</translation>
     <message>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+312"/>
+        <location line="+313"/>
         <source>Conflict</source>
         <translation>Konfliktas</translation>
     </message>
     <message>
-        <location line="-162"/>
-        <location line="+296"/>
+        <location line="-165"/>
+        <location line="+299"/>
         <source>Source not available: %1</source>
         <translation>Šaltinis nepasiekiamas: %1</translation>
     </message>
     <message>
-        <location line="-291"/>
-        <location line="+295"/>
+        <location line="-294"/>
+        <location line="+298"/>
         <source>Target not available: %1</source>
         <translation>Paskirtis nepasiekiama: %1</translation>
     </message>
@@ -1153,13 +1153,13 @@ Pasirinkite kitą pavadinimą.</translation>
         <location line="-464"/>
         <location line="+64"/>
         <location line="+250"/>
-        <location line="+907"/>
+        <location line="+913"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Atšaukti</translation>
     </message>
     <message>
-        <location line="-1497"/>
+        <location line="-1503"/>
         <location line="+114"/>
         <location line="+73"/>
         <location line="+179"/>
@@ -1227,30 +1227,30 @@ Pasirinkite kitą pavadinimą.</translation>
     </message>
     <message>
         <location line="-1264"/>
-        <location line="+1361"/>
+        <location line="+1367"/>
         <source>Explore</source>
         <translation>Naršyti</translation>
     </message>
     <message>
-        <location line="-1351"/>
-        <location line="+1672"/>
+        <location line="-1357"/>
+        <location line="+1678"/>
         <source>Backup</source>
         <translation>Atsarginė kopija</translation>
     </message>
     <message>
-        <location line="-1667"/>
-        <location line="+1624"/>
+        <location line="-1673"/>
+        <location line="+1630"/>
         <source>Statistics</source>
         <translation>Statistika</translation>
     </message>
     <message>
-        <location line="-1619"/>
-        <location line="+1641"/>
+        <location line="-1625"/>
+        <location line="+1647"/>
         <source>Tags</source>
         <translation>Žymos</translation>
     </message>
     <message>
-        <location line="-1628"/>
+        <location line="-1634"/>
         <source>Documentation</source>
         <translation>Dokumentacija</translation>
     </message>
@@ -1606,12 +1606,12 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
     <message>
         <location line="+7"/>
         <location line="+116"/>
-        <location line="+259"/>
+        <location line="+265"/>
         <source>Stop</source>
         <translation>Sustabdyti</translation>
     </message>
     <message>
-        <location line="-368"/>
+        <location line="-374"/>
         <source>Reset</source>
         <translation>Atstatyti</translation>
     </message>
@@ -1625,7 +1625,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <location line="+288"/>
         <location line="+39"/>
         <location line="+108"/>
-        <location line="+39"/>
+        <location line="+45"/>
         <location line="+174"/>
         <location line="+104"/>
         <location line="+20"/>
@@ -1642,7 +1642,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
 </translation>
     </message>
     <message>
-        <location line="-824"/>
+        <location line="-830"/>
         <source>Copy version and system information</source>
         <translation>Kopijuoti versijos ir sistemos informaciją</translation>
     </message>
@@ -1720,13 +1720,13 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation type="vanished">Katalogas sėkmingai sukurtas.</translation>
     </message>
     <message>
-        <location line="+205"/>
+        <location line="+211"/>
         <source>Catalog creation failed: </source>
         <translation>Nepavyko sukurti katalogo: </translation>
     </message>
     <message>
-        <location line="-1506"/>
-        <location line="+1490"/>
+        <location line="-1512"/>
+        <location line="+1496"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Sukurti</translation>
@@ -6587,12 +6587,12 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
     </message>
     <message>
         <location line="+1"/>
-        <location line="+634"/>
+        <location line="+679"/>
         <source>Errors: %1</source>
         <translation>Klaidos: %1</translation>
     </message>
     <message>
-        <location line="-606"/>
+        <location line="-651"/>
         <source>Exported to: %1</source>
         <translation>Eksportuota į: %1</translation>
     </message>
@@ -6632,12 +6632,12 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
     </message>
     <message>
         <location line="-265"/>
-        <location line="+316"/>
+        <location line="+340"/>
         <source>Target</source>
         <translation>Paskirtis</translation>
     </message>
     <message>
-        <location line="-295"/>
+        <location line="-319"/>
         <location line="+19"/>
         <source>Run listed links</source>
         <translation>Paleisti išvardytas nuorodas</translation>
@@ -6715,9 +6715,9 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Sukurkite nuorodą, kad apibrėžtumėte atsarginės kopijos arba archyvavimo operacijų šaltinį ir paskirtį.</translation>
     </message>
     <message>
-        <location line="+147"/>
-        <location line="+47"/>
-        <location line="+46"/>
+        <location line="+154"/>
+        <location line="+71"/>
+        <location line="+60"/>
         <location line="+7"/>
         <source>files</source>
         <translation>failai</translation>
@@ -6788,13 +6788,13 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Replikuoti aplankus</translation>
     </message>
     <message>
-        <location line="-490"/>
-        <location line="+442"/>
+        <location line="-535"/>
+        <location line="+487"/>
         <source>Cancel</source>
         <translation>Atšaukti</translation>
     </message>
     <message>
-        <location line="-515"/>
+        <location line="-560"/>
         <location line="+266"/>
         <source>Catalog Backup</source>
         <translation>Katalogo atsarginė kopija</translation>
@@ -6818,7 +6818,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Rezultatų archyvas</translation>
     </message>
     <message>
-        <location line="+256"/>
+        <location line="+301"/>
         <source>Preview Archive</source>
         <translation>Archyvo peržiūra</translation>
     </message>
@@ -7650,7 +7650,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
 <context>
     <name>PageDevicesView</name>
     <message>
-        <location filename="../qt_quick/PageDevicesView.qml" line="+216"/>
+        <location filename="../qt_quick/PageDevicesView.qml" line="+217"/>
         <location line="+40"/>
         <source>Split Catalog</source>
         <translation>Skaidyti katalogą</translation>
@@ -7885,7 +7885,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
     </message>
     <message>
         <location line="+29"/>
-        <location line="+155"/>
+        <location line="+156"/>
         <source>No devices</source>
         <translation>Nėra įrenginių</translation>
     </message>
@@ -7893,7 +7893,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+105"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+115"/>
         <source>Update</source>
         <translation>Atnaujinti</translation>
     </message>
@@ -7933,7 +7933,12 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation type="vanished">Padalinti katalogą pagal pakatalogį</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="-54"/>
+        <source>Search</source>
+        <translation>Paieška</translation>
+    </message>
+    <message>
+        <location line="+71"/>
         <source>Split catalog by subfolder</source>
         <translation>Padalinti katalogą pagal poaplankį</translation>
     </message>
@@ -8003,7 +8008,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>iš viso</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+52"/>
         <source>Expand</source>
         <translation>Išskleisti</translation>
     </message>
@@ -8310,14 +8315,14 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
 <context>
     <name>PageSearchForm</name>
     <message>
-        <location filename="../qt_quick/PageSearchForm.qml" line="+367"/>
-        <location line="+590"/>
+        <location filename="../qt_quick/PageSearchForm.qml" line="+368"/>
+        <location line="+594"/>
         <location line="+18"/>
         <source>Select a date</source>
         <translation>Pasirinkite datą</translation>
     </message>
     <message>
-        <location line="-603"/>
+        <location line="-607"/>
         <source>Now</source>
         <translation>Dabar</translation>
     </message>
@@ -8378,12 +8383,12 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
     </message>
     <message>
         <location line="+6"/>
-        <location line="+540"/>
+        <location line="+544"/>
         <source>Clear</source>
         <translation>Išvalyti</translation>
     </message>
     <message>
-        <location line="-534"/>
+        <location line="-538"/>
         <source>Cancel</source>
         <translation>Atšaukti</translation>
     </message>
@@ -8393,7 +8398,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>(nėra teksto filtro)</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+29"/>
         <source>Catalogs</source>
         <translation>Katalogai</translation>
     </message>
@@ -8413,7 +8418,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Pasirinkti kelią</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+18"/>
         <source>File name</source>
         <translation>Failo pavadinimas</translation>
     </message>
@@ -8447,7 +8452,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4022"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4041"/>
         <source>Exact Phrase</source>
         <translation>Tiksli frazė</translation>
     </message>
@@ -8514,8 +8519,8 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Tipas</translation>
     </message>
     <message>
-        <location line="-239"/>
-        <location line="+251"/>
+        <location line="-243"/>
+        <location line="+255"/>
         <source>All</source>
         <translation>Visi</translation>
     </message>
@@ -8724,13 +8729,13 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
     </message>
     <message>
         <location line="+1"/>
-        <location line="+939"/>
+        <location line="+944"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
         <translation>Patikrinti kontrolines sumas</translation>
     </message>
     <message>
-        <location line="-431"/>
+        <location line="-432"/>
         <location line="+53"/>
         <source>Calculate Checksum</source>
         <translation>Apskaičiuoti kontrolinę sumą</translation>
@@ -8741,7 +8746,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Patikrinti kontrolinę sumą</translation>
     </message>
     <message>
-        <location line="+70"/>
+        <location line="+71"/>
         <source>Checksum</source>
         <translation>Kontrolinė suma</translation>
     </message>
@@ -8757,14 +8762,14 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Įtraukti metaduomenis</translation>
     </message>
     <message>
-        <location line="-993"/>
-        <location line="+631"/>
-        <location line="+304"/>
+        <location line="-998"/>
+        <location line="+635"/>
+        <location line="+305"/>
         <source>Move to Trash</source>
         <translation>Perkelti į šiukšlinę</translation>
     </message>
     <message>
-        <location line="-1085"/>
+        <location line="-1090"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Įrenginys neaktyvus. Jis gali būti atjungtas arba pasikeitė jo kelias.</translation>
@@ -8781,22 +8786,22 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
     </message>
     <message>
         <location line="+2"/>
-        <location line="+766"/>
+        <location line="+771"/>
         <source>Delete</source>
         <translation>Ištrinti</translation>
     </message>
     <message>
-        <location line="-712"/>
+        <location line="-716"/>
         <source>Run process on all results</source>
         <translation>Vykdyti procesą su visais rezultatais</translation>
     </message>
     <message>
-        <location line="-180"/>
+        <location line="-181"/>
         <source>Exported to: %1</source>
         <translation>Eksportuota į: %1</translation>
     </message>
     <message>
-        <location line="+190"/>
+        <location line="+191"/>
         <source>Export failed — no results or write error</source>
         <translation>Eksportuoti nepavyko — nėra rezultatų arba rašymo klaida</translation>
     </message>
@@ -8811,7 +8816,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Eksportuoti nepavyko — nėra rezultatų arba duomenų bazės klaida</translation>
     </message>
     <message>
-        <location line="+369"/>
+        <location line="+372"/>
         <source>(no selection)</source>
         <translation>(nieko nepasirinkta)</translation>
     </message>
@@ -8881,8 +8886,8 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation type="vanished">Apskaičiuoti kontrolinę sumą (SHA-256)</translation>
     </message>
     <message>
-        <location line="-670"/>
-        <location line="+724"/>
+        <location line="-674"/>
+        <location line="+728"/>
         <location line="+47"/>
         <source>File not found or could not be read</source>
         <translation>Failas nerastas arba jo nepavyko nuskaityti</translation>
@@ -8894,7 +8899,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
     </message>
     <message>
         <location line="+6"/>
-        <location line="+100"/>
+        <location line="+101"/>
         <source>Checksum copied to clipboard</source>
         <translation>Kontrolinė suma nukopijuota į iškarpinę</translation>
     </message>
@@ -8903,7 +8908,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation type="vanished">Patikrinti kontrolinę sumą (SHA-256)</translation>
     </message>
     <message>
-        <location line="-79"/>
+        <location line="-80"/>
         <source>Error: </source>
         <translation>Klaida: </translation>
     </message>
@@ -8947,7 +8952,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation type="vanished">Kontrolinė suma (SHA-256)</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+38"/>
         <source>Checksum saved to database.</source>
         <translation>Kontrolinė suma išsaugota duomenų bazėje.</translation>
     </message>

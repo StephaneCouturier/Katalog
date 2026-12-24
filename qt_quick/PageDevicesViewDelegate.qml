@@ -31,6 +31,7 @@ Kirigami.AbstractCard {
     signal addStorageChildRequested(int parentId)
     signal assignCatalogRequested(int virtualDeviceId)
     signal filelightRequested(int deviceId)
+    signal searchRequested(int deviceId)
 
     readonly property int    devId:        modelData.deviceId
     readonly property int    devParent:    modelData.parentId
@@ -98,6 +99,15 @@ Kirigami.AbstractCard {
             enabled: false
             font.bold: true
         }
+
+        // Quick jump to the Search page, as on the Selection card: selects
+        // the device first, then opens Search (DVP-F35, SEL-F3).
+        Controls.MenuItem {
+            text:      qsTr("Search")
+            icon.name: "edit-find"
+            onTriggered: card.searchRequested(card.devId)
+        }
+        Controls.MenuSeparator {}
 
         // K2 has NO separator between the header and the first action items.
         // Update: Catalog only if active; Storage and Virtual always
@@ -328,6 +338,32 @@ Kirigami.AbstractCard {
                         return parts.join("  ·  ")
                     }
                     visible: text.length > 0
+                }
+            }
+
+            // The storage picture (DVP-F34 / DVP-C29): only a Storage card
+            // whose picture file exists, so every other card keeps its layout.
+            // Click opens it full size in the system image viewer.
+            Image {
+                id: storagePicture
+                readonly property string file: card.devType === "Storage"
+                                               ? (card.modelData.storagePictureFile ?? "") : ""
+                readonly property real thumbSize: Kirigami.Units.iconSizes.huge
+                visible: file.length > 0 && status !== Image.Error
+                Layout.preferredWidth:  thumbSize
+                Layout.preferredHeight: thumbSize
+                Layout.alignment: Qt.AlignVCenter
+                fillMode: Image.PreserveAspectFit
+                asynchronous: true
+                // Decoded at thumbnail size, not at the photo's full size.
+                sourceSize.width:  thumbSize * 2
+                sourceSize.height: thumbSize * 2
+                source: file.length > 0 ? appManager1.pathToFileUrl(file) : ""
+
+                HoverHandler { cursorShape: Qt.PointingHandCursor }
+                TapHandler {
+                    acceptedButtons: Qt.LeftButton
+                    onTapped: Qt.openUrlExternally(storagePicture.source)
                 }
             }
 
