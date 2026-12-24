@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5086"/>
+        <location line="+5130"/>
         <source>Search</source>
         <translation>Hľadať</translation>
     </message>
     <message>
-        <location line="-5206"/>
+        <location line="-5250"/>
         <source>Stopped</source>
         <translation>Zastavené</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3514"/>
+        <location line="+3520"/>
         <source>Evaluated</source>
         <translation>Vyhodnotené</translation>
     </message>
     <message>
-        <location line="-3632"/>
+        <location line="-3638"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,13 +45,14 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2384"/>
+        <location line="+2390"/>
         <location line="+687"/>
         <location line="+26"/>
         <location line="+20"/>
         <location line="+380"/>
         <location line="+33"/>
-        <location line="+596"/>
+        <location line="+78"/>
+        <location line="+556"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -67,8 +68,8 @@
         <translation>Prebieha</translation>
     </message>
     <message>
-        <location line="-5087"/>
-        <location line="+4174"/>
+        <location line="-5131"/>
+        <location line="+4218"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -78,7 +79,7 @@
         <translation>Dokončené</translation>
     </message>
     <message>
-        <location line="-4756"/>
+        <location line="-4797"/>
         <source>Empty database path provided</source>
         <translation>Zadaná prázdna cesta k databáze</translation>
     </message>
@@ -118,7 +119,7 @@
         <translation>Lokálny disk</translation>
     </message>
     <message>
-        <location line="+151"/>
+        <location line="+154"/>
         <source>No device selected</source>
         <translation>Nie je vybrané žiadne zariadenie</translation>
     </message>
@@ -174,12 +175,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3005"/>
+        <location line="+3043"/>
         <source>Size</source>
         <translation>Veľkosť</translation>
     </message>
     <message>
-        <location line="-3004"/>
+        <location line="-3042"/>
         <source>Date</source>
         <translation>Dátum</translation>
     </message>
@@ -256,7 +257,12 @@
 (Panel výberu vľavo a rozbaľovací zoznam)</translation>
     </message>
     <message>
-        <location line="+3125"/>
+        <location line="+1318"/>
+        <source>Failed to duplicate device.</source>
+        <translation>Duplikovanie zariadenia zlyhalo.</translation>
+    </message>
+    <message>
+        <location line="+1845"/>
         <source>Catalog Archive</source>
         <translation>Archív katalógu</translation>
     </message>
@@ -270,7 +276,7 @@
         <translation type="vanished">Zdrojový adresár neexistuje.</translation>
     </message>
     <message>
-        <location line="-3114"/>
+        <location line="-3152"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -283,12 +289,13 @@ Zvoľte iný názov a skúste to znova.</translation>
     <message>
         <location line="-20"/>
         <location line="+1190"/>
-        <location line="+607"/>
+        <location line="+111"/>
+        <location line="+534"/>
         <source>A device operation is already running.</source>
         <translation>Operácia zariadenia už beží.</translation>
     </message>
     <message>
-        <location line="-1713"/>
+        <location line="-1751"/>
         <location line="+712"/>
         <source>Create</source>
         <translation>Vytvoriť</translation>
@@ -371,7 +378,7 @@ Zvoľte iný názov a skúste to znova.</translation>
         <translation>Overujú sa kontrolné súčty: %1 / %2</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+68"/>
         <source>Failed to unassign device.</source>
         <translation>Zrušenie priradenia zariadenia zlyhalo.</translation>
     </message>
@@ -457,7 +464,7 @@ Zvoľte iný názov.</translation>
         <translation>áno</translation>
     </message>
     <message>
-        <location line="-451"/>
+        <location line="-489"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME overenie zlyhalo:&lt;br/&gt;%1</translation>
     </message>
@@ -468,7 +475,7 @@ Zvoľte iný názov.</translation>
         <translation>Overiť typy MIME</translation>
     </message>
     <message>
-        <location line="+361"/>
+        <location line="+399"/>
         <location line="+1"/>
         <location line="+21"/>
         <location line="+1"/>
@@ -549,24 +556,24 @@ Zvoľte iný názov.</translation>
         <translation>Zrušené</translation>
     </message>
     <message>
-        <location line="-4110"/>
-        <location line="+3996"/>
+        <location line="-4148"/>
+        <location line="+4034"/>
         <source>Results Backup</source>
         <translation>Záloha výsledkov</translation>
     </message>
     <message>
-        <location line="-3996"/>
-        <location line="+3995"/>
+        <location line="-4034"/>
+        <location line="+4033"/>
         <source>Results Archive</source>
         <translation>Archív výsledkov</translation>
     </message>
     <message>
-        <location line="-3120"/>
+        <location line="-3158"/>
         <source>The source folder does not exist.</source>
         <translation>Zdrojový priečinok neexistuje.</translation>
     </message>
     <message>
-        <location line="+1578"/>
+        <location line="+1616"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Zahrnúť podpriečinky: %1 → %2</translation>
     </message>
@@ -7377,7 +7384,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
 <context>
     <name>PageDeviceEditForm</name>
     <message>
-        <location filename="../qt_quick/PageDeviceEditForm.qml" line="+117"/>
+        <location filename="../qt_quick/PageDeviceEditForm.qml" line="+122"/>
         <source>Provide a name for this device.</source>
         <translation>Zadajte názov tohto zariadenia.</translation>
     </message>
@@ -7397,28 +7404,28 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Toto ID už používa iné úložisko.</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+23"/>
         <source>Device</source>
         <translation>Zariadenie</translation>
     </message>
     <message>
         <location line="+4"/>
-        <location line="+264"/>
+        <location line="+361"/>
         <source>Type</source>
         <translation>Typ</translation>
     </message>
     <message>
-        <location line="-261"/>
+        <location line="-300"/>
         <source>Name</source>
         <translation>Názov</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+8"/>
         <source>Parent device</source>
         <translation>Nadradené zariadenie</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+21"/>
         <source>Comment</source>
         <translation>Komentár</translation>
     </message>
@@ -7427,7 +7434,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation type="vanished">Umiestnenie</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+47"/>
         <source>Path</source>
         <translation>Cesta</translation>
     </message>
@@ -7437,7 +7444,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Zdrojová cesta</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+13"/>
         <location line="+135"/>
         <source>Select the path</source>
         <translation>Vybrať cestu</translation>
@@ -7568,7 +7575,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Odstrániť</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+23"/>
         <source>Storage details</source>
         <translation>Podrobnosti úložiska</translation>
     </message>
@@ -7578,7 +7585,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>ID úložiska</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+13"/>
         <source>Label</source>
         <translation>Menovka</translation>
     </message>
@@ -7638,12 +7645,12 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Komentár 3</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-349"/>
         <source>Picture</source>
         <translation>Obrázok</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+17"/>
         <source>Reload pictures</source>
         <translation>Znovu načítať obrázky</translation>
     </message>
@@ -7651,7 +7658,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
 <context>
     <name>PageDevicesView</name>
     <message>
-        <location filename="../qt_quick/PageDevicesView.qml" line="+217"/>
+        <location filename="../qt_quick/PageDevicesView.qml" line="+224"/>
         <location line="+40"/>
         <source>Split Catalog</source>
         <translation>Rozdeliť katalóg</translation>
@@ -7815,7 +7822,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Katalógy</translation>
     </message>
     <message>
-        <location line="-494"/>
+        <location line="-501"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME overenie zlyhalo:&lt;br/&gt;%1</translation>
     </message>
@@ -7830,7 +7837,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>MIME overenie dokončené.&lt;br/&gt;Našlo sa %1 nezrovnalosť(-í) medzi príponami súborov a skutočným obsahom.&lt;br/&gt;&lt;br/&gt;Správa uložená do:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+37"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
         <translation>Rozdeliť &lt;b&gt;%1&lt;/b&gt; na podkatalógy podľa podpriečinka?&lt;br/&gt;&lt;br/&gt;Tým sa vytvorí jeden podkatalóg pre každý priamy podpriečinok a pôvodný katalóg sa odstráni. Túto operáciu nie je možné vrátiť späť.</translation>
     </message>
@@ -7886,7 +7893,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
     </message>
     <message>
         <location line="+29"/>
-        <location line="+156"/>
+        <location line="+157"/>
         <source>No devices</source>
         <translation>Žiadne zariadenia</translation>
     </message>
@@ -7894,7 +7901,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+115"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+116"/>
         <source>Update</source>
         <translation>Aktualizovať</translation>
     </message>
@@ -7909,7 +7916,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation>Upraviť</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+14"/>
         <source>Open folder</source>
         <translation>Otvoriť priečinok</translation>
     </message>
@@ -7934,12 +7941,17 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
         <translation type="vanished">Rozdeliť katalóg podľa podadresára</translation>
     </message>
     <message>
-        <location line="-54"/>
+        <location line="-63"/>
         <source>Search</source>
         <translation>Hľadať</translation>
     </message>
     <message>
-        <location line="+71"/>
+        <location line="+31"/>
+        <source>Duplicate</source>
+        <translation>Duplikovať</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>Split catalog by subfolder</source>
         <translation>Rozdeliť katalóg podľa podpriečinka</translation>
     </message>
@@ -8453,7 +8465,7 @@ Skontrolujte, či je zdrojový priečinok (%1) správny, alebo či je zariadenie
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4041"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4079"/>
         <source>Exact Phrase</source>
         <translation>Presná fráza</translation>
     </message>

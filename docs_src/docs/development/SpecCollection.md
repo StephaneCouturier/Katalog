@@ -15,8 +15,8 @@
 
 | Table / data | Import | Update | Notes |
 |---|:---:|:---:|---|
-| `device` | ✅ | ✅ | All types (Catalog, Virtual, Storage). Update: source authoritative for all metadata. |
-| `catalog` | ✅ | ✅ | Metadata + file indexes. |
+| `device` | ✅ | ✅ | All types (Catalog, Virtual, Storage). Import carries the device comment. Update: source authoritative for all metadata except the comment, which is never changed. |
+| `catalog` | ✅ | ✅ | Metadata + file indexes. Import carries the include-subfolders option. |
 | `file` | ✅ | ✅ | Full file list per catalog. |
 | `folder` | ✅ | ✅ | Folder structure per catalog. |
 | `catalog_filter` | ✅ | ✅ | Per-catalog exclude folders. Update: replaced from source. |
@@ -28,6 +28,8 @@
 | `storage` image files | ❌ | ❌ | Not yet — storage picture files not transferred. |
 | `parameter` (exclude dirs) | ✅ | ❌ | Import: `exclude_directory` rows copied, skipping duplicates by path. Update: not covered. |
 | `parameter` (other: imageFolderPath, …) | ❌ | ❌ | Not imported — collection-level settings stay in the target collection. |
+
+**Open, not decided:** the missing parent Virtual devices created when importing a single device get no comment.
 
 Source modes: **File** (`.db`) and **Memory** (CSV folder). Hosted source: use export first (see below).
 
@@ -78,8 +80,8 @@ One `mapping_type = 'CollectionImport'` row is created per Catalog-type device o
 
 1. Recursive CTE on target `device_mapping` to collect all `CollectionImport` rows for the selected device and its descendants.
 2. Auto-open source from stored `mapping_source_collection` — no user browse needed.
-3. For each mapped device, update the device row from source (source authoritative for all metadata), then branch on type:
-   - **Catalog**: delete file/folder/catalog_filter, re-insert from source, update catalog metadata.
+3. For each mapped device, update the device row from source (source authoritative for all metadata, except the device comment: the target's is never changed; maintainer, 2026-12-24), then branch on type:
+   - **Catalog**: delete file/folder/catalog_filter, re-insert from source, update catalog metadata. The include-subfolders option is replaced from the source; if the source lacks it (older collection), the target's value is kept (maintainer, 2026-12-24).
    - **Storage**: UPDATE storage table row via `device_external_id → storage_id` (both source and target).
    - **Virtual** and other containers: device row update only.
 4. Missing source device: skip with warning, continue remaining.
@@ -140,7 +142,7 @@ Errors: `.setOperation(...).setStatus(tr("Error")).setCurrentItem(message)`.
 | 3 | Schema mismatch: strict abort |
 | 4 | Update scope: full sub-tree under selected device; respects device type (Catalog, Storage, Virtual) |
 | 5 | Update ID remapping: none needed (IDs already in target) |
-| 6 | Update — device row: source authoritative for all metadata |
+| 6 | Update — device row: source authoritative for all metadata, except the device comment |
 | 7 | catalog_filter on Update: Replace from source |
 | 8 | Update source: auto-opens from stored path; no manual browse |
 | 9 | Manual mapping of existing devices (no prior Import): backlog |
@@ -160,3 +162,4 @@ Errors: `.setOperation(...).setStatus(tr("Error")).setCurrentItem(message)`.
 | Import completed but device lost (Memory target) | `loadCollection()` wiped in-memory tables before CSV was saved | `persistImportToFiles()` called before every `loadCollection()` |
 | Physical group duplicated on import | `ensureAncestors()` tried to re-insert source `device_id = 1` | Early-exit: map source id=1 → target id=1 directly |
 | Catalog path warning / wrong file deleted after import | `loadCatalogFilesToTable()` inserted into wrong connection | `setConnectionName()` called before insert; `insertFileData()` does full SELECT before `saveCatalogToFile()` |
+| Import lost the device comment and the include-subfolders option (#847) | `remapAndInsertDevice()` / `remapAndInsertCatalog()` did not copy the columns; `insertFileData()` never set the option before writing the `.idx` (Memory target) | Both columns copied; option set before the `.idx` is written |

@@ -336,6 +336,15 @@ void Catalog::deleteCatalog()
     query.prepare(querySQL);
     query.bindValue(":folder_catalog_id", ID);
     query.exec();
+
+    // Its exclusions too: the ID may be reused by the next catalog
+    querySQL = QLatin1String(R"(
+                        DELETE FROM catalog_filter
+                        WHERE filter_catalog_id =:filter_catalog_id
+                    )");
+    query.prepare(querySQL);
+    query.bindValue(":filter_catalog_id", ID);
+    query.exec();
 }
 
 void Catalog::saveCatalog()

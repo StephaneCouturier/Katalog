@@ -36,6 +36,7 @@
 #include <QFile>
 #include <QDir>
 #include <QSet>
+#include <QSqlRecord>
 #include <QSqlDatabase>
 #include <QSqlQuery>
 #include <QSqlError>
@@ -356,15 +357,18 @@ QString CollectionImporter::resolveNameConflict(const QString &name,
 //----------------------------------------------------------------------
 int CollectionImporter::remapAndInsertCatalog(int srcCatalogId, const QString &catalogName)
 {
+    // The source collection is not migrated: an older one may lack this column
+    const QString subDirColumn = QSqlDatabase::database(m_sourceConnectionName).record("catalog")
+                                     .contains("catalog_include_sub_dir") ? "catalog_include_sub_dir" : "NULL";
     QSqlQuery srcQ(QSqlDatabase::database(m_sourceConnectionName));
-    srcQ.prepare(QLatin1String(R"(
+    srcQ.prepare(QString(R"(
         SELECT catalog_id, catalog_file_path, catalog_date_updated,
                catalog_include_hidden, catalog_file_type,
                catalog_include_symblinks, catalog_is_full_device,
                catalog_date_loaded, catalog_include_metadata, catalog_include_checksum,
-               catalog_app_version
+               catalog_app_version, %1
         FROM catalog WHERE catalog_id = :id
-    )"));
+    )").arg(subDirColumn));
     srcQ.bindValue(":id", srcCatalogId);
     srcQ.exec();
     if (!srcQ.next()) {
@@ -389,13 +393,13 @@ int CollectionImporter::remapAndInsertCatalog(int srcCatalogId, const QString &c
             catalog_include_hidden, catalog_file_type,
             catalog_include_symblinks, catalog_is_full_device,
             catalog_date_loaded, catalog_include_metadata, catalog_include_checksum,
-            catalog_app_version)
+            catalog_app_version, catalog_include_sub_dir)
         VALUES (
             :catalog_id, :catalog_file_path, :catalog_date_updated,
             :catalog_include_hidden, :catalog_file_type,
             :catalog_include_symblinks, :catalog_is_full_device,
             :catalog_date_loaded, :catalog_include_metadata, :catalog_include_checksum,
-            :catalog_app_version)
+            :catalog_app_version, :catalog_include_sub_dir)
     )"));
     ins.bindValue(":catalog_id",                    newCatalogId);
     ins.bindValue(":catalog_file_path",              newFilePath);
@@ -408,6 +412,7 @@ int CollectionImporter::remapAndInsertCatalog(int srcCatalogId, const QString &c
     ins.bindValue(":catalog_include_metadata",       srcQ.value(8));
     ins.bindValue(":catalog_include_checksum",       srcQ.value(9));
     ins.bindValue(":catalog_app_version",            srcQ.value(10));
+    ins.bindValue(":catalog_include_sub_dir",        srcQ.value(11));
 
     if (!ins.exec()) {
         m_lastError = ins.lastError().text();
@@ -421,14 +426,17 @@ int CollectionImporter::remapAndInsertCatalog(int srcCatalogId, const QString &c
 //----------------------------------------------------------------------
 int CollectionImporter::remapAndInsertDevice(int srcDeviceId, int newParentId)
 {
+    // The source collection is not migrated: an older one may lack this column
+    const QString commentColumn = QSqlDatabase::database(m_sourceConnectionName).record("device")
+                                      .contains("device_comment") ? "device_comment" : "NULL";
     QSqlQuery srcQ(QSqlDatabase::database(m_sourceConnectionName));
-    srcQ.prepare(QLatin1String(R"(
+    srcQ.prepare(QString(R"(
         SELECT device_id, device_name, device_type, device_external_id,
                device_path, device_total_file_size, device_total_file_count,
                device_total_space, device_free_space, device_active,
-               device_group_id, device_date_updated, device_order
+               device_group_id, device_date_updated, device_order, %1
         FROM device WHERE device_id = :id
-    )"));
+    )").arg(commentColumn));
     srcQ.bindValue(":id", srcDeviceId);
     srcQ.exec();
     if (!srcQ.next()) {
@@ -475,12 +483,12 @@ int CollectionImporter::remapAndInsertDevice(int srcDeviceId, int newParentId)
             device_id, device_parent_id, device_name, device_type, device_external_id,
             device_path, device_total_file_size, device_total_file_count,
             device_total_space, device_free_space, device_active,
-            device_group_id, device_date_updated, device_order)
+            device_group_id, device_date_updated, device_order, device_comment)
         VALUES (
             :device_id, :device_parent_id, :device_name, :device_type, :device_external_id,
             :device_path, :device_total_file_size, :device_total_file_count,
             :device_total_space, :device_free_space, :device_active,
-            :device_group_id, :device_date_updated, :device_order)
+            :device_group_id, :device_date_updated, :device_order, :device_comment)
     )"));
     ins.bindValue(":device_id",              newDeviceId);
     ins.bindValue(":device_parent_id",       newParentId == 0 ? QVariant() : QVariant(newParentId));
@@ -496,6 +504,7 @@ int CollectionImporter::remapAndInsertDevice(int srcDeviceId, int newParentId)
     ins.bindValue(":device_group_id",        srcQ.value(10));
     ins.bindValue(":device_date_updated",    srcQ.value(11));
     ins.bindValue(":device_order",           srcQ.value(12));
+    ins.bindValue(":device_comment",         srcQ.value(13));
 
     if (!ins.exec()) {
         m_lastError = ins.lastError().text();
@@ -681,7 +690,8 @@ void CollectionImporter::insertFileData(int srcCatalogId, int newCatalogId,
                      ORDER BY d.device_group_id LIMIT 1),
                    catalog_include_hidden, catalog_file_type,
                    catalog_include_symblinks, catalog_is_full_device,
-                   catalog_include_metadata, catalog_include_checksum, catalog_app_version
+                   catalog_include_metadata, catalog_include_checksum, catalog_app_version,
+                   catalog_include_sub_dir
             FROM catalog WHERE catalog_id = :id
         )"));
         catQ.bindValue(":id", newCatalogId);
@@ -702,6 +712,8 @@ void CollectionImporter::insertFileData(int srcCatalogId, int newCatalogId,
         saveCat.includeMetadata  = catQ.value(7).toString();
         saveCat.includeChecksum  = catQ.value(8).toString();
         saveCat.appVersion       = catQ.value(9).toString();
+        // Not set means included, as in Catalog::loadCatalog()
+        saveCat.includeSubDir    = catQ.value(10).isNull() || catQ.value(10).toBool();
 
         if (!saveCat.saveCatalogToFile(m_target->databaseMode, m_target->folder))
             qWarning() << "WARNING: insertFileData: failed to write .idx for catalog" << newCatalogId;
@@ -1176,6 +1188,22 @@ bool CollectionImporter::updateDeviceFromExternalCollection(int targetDeviceId)
             del.bindValue(":id", targetCatalogId); del.exec();
             del.prepare("DELETE FROM catalog_filter WHERE filter_catalog_id = :id");
             del.bindValue(":id", targetCatalogId); del.exec();
+        }
+
+        // The subfolders option follows the source; the device comment stays the
+        // target's own. Done before insertFileData, which writes the option to the
+        // .idx in Memory mode. An older source may lack the column: keep the value.
+        if (QSqlDatabase::database(m_sourceConnectionName).record("catalog").contains("catalog_include_sub_dir")) {
+            QSqlQuery srcOptQ(QSqlDatabase::database(m_sourceConnectionName));
+            srcOptQ.prepare("SELECT catalog_include_sub_dir FROM catalog WHERE catalog_id = :id");
+            srcOptQ.bindValue(":id", srcCatalogId);
+            if (srcOptQ.exec() && srcOptQ.next()) {
+                QSqlQuery upd(QSqlDatabase::database(tgtConn));
+                upd.prepare("UPDATE catalog SET catalog_include_sub_dir = :sub WHERE catalog_id = :id");
+                upd.bindValue(":sub", srcOptQ.value(0));
+                upd.bindValue(":id",  targetCatalogId);
+                upd.exec();
+            }
         }
 
         // insertFileData / insertCatalogFilter use the explicit IDs passed as arguments;

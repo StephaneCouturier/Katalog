@@ -21,6 +21,11 @@ ColumnLayout {
     // Remembering that they changed lets Save offer the same re-scan.
     property bool   _excludesChanged: false
     property var    storagePictureList:    [""]
+    // Under this form width the storage picture sits below its combo box instead
+    // of at the top right (STI-F16; the one exception to PGL-C11).
+    readonly property int pictureBelowWidth: 650
+    // Largest share of the form width the picture takes at the top right.
+    readonly property real pictureWidthShare: 0.45
 
     // Signals - dialogs live in Main.qml
     signal saveError(string message)
@@ -259,6 +264,7 @@ ColumnLayout {
 
     // ═══ Main Form ═════════════════════════════════════════════════════════════
     GridLayout {
+        id: mainGrid
         Layout.fillWidth: true
         Layout.margins: Kirigami.Units.gridUnit
         columns: 2
@@ -276,12 +282,71 @@ ColumnLayout {
         }
 
         Controls.Label { text: qsTr("Type"); opacity: 0.7 }
-        Controls.Label { text: root.deviceType; font.bold: true }
+        Controls.Label {
+            id: deviceTypeLabel
+            text: root.deviceType
+            font.bold: true
+            Layout.fillWidth: true
+            Layout.rightMargin: storagePicture.reservedWidth
+
+            // The storage picture (STI-F16). On a wide form it is at the top right,
+            // drawn in the right margin that the rows beside it leave free, from
+            // this row down to the File system row. On a narrow one it is drawn in
+            // the space the Picture row leaves below itself. With no picture to
+            // show both spaces are 0. Click opens it full size in the system image
+            // viewer, as on the Devices cards.
+            Image {
+                id: storagePicture
+                readonly property bool shown: root.deviceType === "Storage" && status === Image.Ready
+                readonly property bool below: root.width < root.pictureBelowWidth
+                readonly property real ratio: implicitHeight > 0 ? implicitWidth / implicitHeight : 1
+                readonly property real reservedWidth:  shown && !below ? width + Kirigami.Units.largeSpacing : 0
+                readonly property real reservedHeight: shown && below ? height + Kirigami.Units.largeSpacing : 0
+                visible: shown
+                x: below ? (mainGrid.width - width) / 2 - deviceTypeLabel.x
+                         : deviceTypeLabel.width + Kirigami.Units.largeSpacing
+                y: below ? storagePictureRow.y + storagePictureRow.height + Kirigami.Units.largeSpacing - deviceTypeLabel.y
+                         : 0
+                // Beside: as high as the rows next to it, up to a share of the form
+                // width. Below: a fixed size, the one that share gives where the
+                // layout switches, never higher than wide; smaller only when the
+                // form itself is narrower.
+                // Kept apart from width and height, which would depend on each other.
+                readonly property real belowMaximum: Math.min(mainGrid.width, root.pictureBelowWidth * root.pictureWidthShare)
+                readonly property real belowWidth:   Math.min(belowMaximum, belowMaximum * ratio)
+                readonly property real besideHeight: edit_lineEdit_StorageFS.y + edit_lineEdit_StorageFS.height - deviceTypeLabel.y
+                width:  below ? belowWidth : Math.min(besideHeight * ratio, root.width * root.pictureWidthShare)
+                height: below ? belowWidth / ratio : besideHeight
+                fillMode: Image.PreserveAspectFit
+                verticalAlignment: Image.AlignTop
+
+                HoverHandler { cursorShape: Qt.PointingHandCursor }
+                TapHandler {
+                    acceptedButtons: Qt.LeftButton
+                    onTapped: Qt.openUrlExternally(storagePicture.source)
+                }
+
+                source: {
+                    if (root.deviceType !== "Storage") return ""
+                    var folder = appManager1.getStorageImageFolderPath()
+                    if (folder === "") return ""
+                    var sel = (edit_comboBox_StoragePicture.currentIndex >= 0 && root.storagePictureList.length > 0)
+                              ? root.storagePictureList[edit_comboBox_StoragePicture.currentIndex] : ""
+                    if (sel !== "")
+                        return appManager1.pathToFileUrl(folder + "/" + sel)
+                    // No picture chosen: <user Storage ID>.jpg, as K2 (STI-C8)
+                    var storageId = edit_lineEdit_StorageExtId.text.trim()
+                    if (storageId === "") return ""
+                    return appManager1.pathToFileUrl(folder + "/" + storageId + ".jpg")
+                }
+            }
+        }
 
         Controls.Label { text: qsTr("Name"); opacity: 0.7 }
         Controls.TextField {
             id: edit_lineEdit_Name
             Layout.fillWidth: true
+            Layout.rightMargin: storagePicture.reservedWidth
             onTextEdited: saveErrorMessage.visible = false
         }
 
@@ -301,6 +366,7 @@ ColumnLayout {
             // structural top of the Physical hierarchy and must never be re-parented.
             enabled: root.deviceId !== 1
             Layout.fillWidth: true
+            Layout.rightMargin: storagePicture.reservedWidth
         }
 
         // A free-text note available on every device type. Storage keeps its own
@@ -309,12 +375,46 @@ ColumnLayout {
         Controls.TextField {
             id: edit_lineEdit_Comment
             Layout.fillWidth: true
+            Layout.rightMargin: storagePicture.reservedWidth
+        }
+
+        // Last row of the section, so the choice and the picture are seen
+        // together (STI-F16).
+        Controls.Label {
+            text: qsTr("Picture"); opacity: 0.7; visible: root.deviceType === "Storage"
+            Layout.bottomMargin: storagePicture.reservedHeight
+        }
+        RowLayout {
+            id: storagePictureRow
+            Layout.fillWidth: true
+            Layout.bottomMargin: storagePicture.reservedHeight
+            Layout.rightMargin: storagePicture.reservedWidth
+            visible: root.deviceType === "Storage"
+            ComboBoxFitted {
+                id: edit_comboBox_StoragePicture
+                Layout.fillWidth: true
+                Layout.maximumWidth: Number.POSITIVE_INFINITY  // stretches with the form (CBX-C7)
+                model: root.storagePictureList
+            }
+            IconButton {
+                icon.name: "view-refresh"
+                Controls.ToolTip.text: qsTr("Reload pictures")
+                Controls.ToolTip.visible: hovered
+                onClicked: {
+                    var prev = edit_comboBox_StoragePicture.currentIndex >= 0
+                               ? edit_comboBox_StoragePicture.model[edit_comboBox_StoragePicture.currentIndex] : ""
+                    root.storagePictureList = appManager1.getStoragePictureList()
+                    var idx = root.storagePictureList.indexOf(prev)
+                    edit_comboBox_StoragePicture.currentIndex = idx >= 0 ? idx : 0
+                }
+            }
         }
 
         // ── Section: Path (Storage + Catalog) ─────────────────────────────────
         RowLayout {
             Layout.columnSpan: 2
             Layout.fillWidth: true
+            Layout.rightMargin: storagePicture.reservedWidth
             Layout.topMargin: Kirigami.Units.largeSpacing + Kirigami.Units.smallSpacing
             visible: root.deviceType !== "Virtual"
             spacing: Kirigami.Units.largeSpacing
@@ -325,6 +425,7 @@ ColumnLayout {
         Controls.Label { text: qsTr("Source path"); opacity: 0.7; visible: root.deviceType !== "Virtual" }
         RowLayout {
             Layout.fillWidth: true
+            Layout.rightMargin: storagePicture.reservedWidth
             visible: root.deviceType !== "Virtual"
             Controls.TextField {
                 id: edit_lineEdit_Path
@@ -523,6 +624,7 @@ ColumnLayout {
         RowLayout {
             Layout.columnSpan: 2
             Layout.fillWidth: true
+            Layout.rightMargin: storagePicture.reservedWidth
             Layout.topMargin: Kirigami.Units.largeSpacing + Kirigami.Units.smallSpacing
             visible: root.deviceType === "Storage"
             spacing: Kirigami.Units.largeSpacing
@@ -534,19 +636,20 @@ ColumnLayout {
         Controls.TextField {
             id: edit_lineEdit_StorageExtId
             Layout.fillWidth: true
+            Layout.rightMargin: storagePicture.reservedWidth
             visible: root.deviceType === "Storage"
             // The warning goes away as soon as the number it complained about is edited.
             onTextEdited: storageUserIdWarning.visible = false
         }
 
         Controls.Label { text: qsTr("Type"); opacity: 0.7; visible: root.deviceType === "Storage" }
-        Controls.TextField { id: edit_lineEdit_StorageType; Layout.fillWidth: true; visible: root.deviceType === "Storage" }
+        Controls.TextField { id: edit_lineEdit_StorageType; Layout.fillWidth: true; Layout.rightMargin: storagePicture.reservedWidth; visible: root.deviceType === "Storage" }
 
         Controls.Label { text: qsTr("Label"); opacity: 0.7; visible: root.deviceType === "Storage" }
-        Controls.TextField { id: edit_lineEdit_StorageLabel; Layout.fillWidth: true; visible: root.deviceType === "Storage" }
+        Controls.TextField { id: edit_lineEdit_StorageLabel; Layout.fillWidth: true; Layout.rightMargin: storagePicture.reservedWidth; visible: root.deviceType === "Storage" }
 
         Controls.Label { text: qsTr("File system"); opacity: 0.7; visible: root.deviceType === "Storage" }
-        Controls.TextField { id: edit_lineEdit_StorageFS; Layout.fillWidth: true; visible: root.deviceType === "Storage" }
+        Controls.TextField { id: edit_lineEdit_StorageFS; Layout.fillWidth: true; Layout.rightMargin: storagePicture.reservedWidth; visible: root.deviceType === "Storage" }
 
         Controls.Label { text: qsTr("Total space (bytes)"); opacity: 0.7; visible: root.deviceType === "Storage" }
         RowLayout {
@@ -629,58 +732,6 @@ ColumnLayout {
 
         Controls.Label { text: qsTr("Comment 3"); opacity: 0.7; visible: root.deviceType === "Storage" }
         Controls.TextField { id: edit_lineEdit_Comment3; Layout.fillWidth: true; visible: root.deviceType === "Storage" }
-
-        // ── Storage picture ────────────────────────────────────────────────────
-        Kirigami.Separator {
-            Layout.fillWidth: true; Layout.columnSpan: 2
-            Layout.topMargin: Kirigami.Units.largeSpacing
-            visible: root.deviceType === "Storage"
-        }
-
-        Controls.Label { text: qsTr("Picture"); opacity: 0.7; visible: root.deviceType === "Storage" }
-        RowLayout {
-            Layout.fillWidth: true
-            visible: root.deviceType === "Storage"
-            ComboBoxFitted {
-                id: edit_comboBox_StoragePicture
-                Layout.fillWidth: true
-                Layout.maximumWidth: Number.POSITIVE_INFINITY  // stretches with the form (CBX-C7)
-                model: root.storagePictureList
-            }
-            IconButton {
-                icon.name: "view-refresh"
-                Controls.ToolTip.text: qsTr("Reload pictures")
-                Controls.ToolTip.visible: hovered
-                onClicked: {
-                    var prev = edit_comboBox_StoragePicture.currentIndex >= 0
-                               ? edit_comboBox_StoragePicture.model[edit_comboBox_StoragePicture.currentIndex] : ""
-                    root.storagePictureList = appManager1.getStoragePictureList()
-                    var idx = root.storagePictureList.indexOf(prev)
-                    edit_comboBox_StoragePicture.currentIndex = idx >= 0 ? idx : 0
-                }
-            }
-        }
-
-        Item { visible: root.deviceType === "Storage"; Layout.preferredWidth: 1 }
-        Image {
-            visible: root.deviceType === "Storage"
-            Layout.preferredWidth:  300
-            Layout.preferredHeight: 250
-            fillMode: Image.PreserveAspectFit
-            source: {
-                if (root.deviceType !== "Storage") return ""
-                var folder = appManager1.getStorageImageFolderPath()
-                if (folder === "") return ""
-                var sel = (edit_comboBox_StoragePicture.currentIndex >= 0 && root.storagePictureList.length > 0)
-                          ? root.storagePictureList[edit_comboBox_StoragePicture.currentIndex] : ""
-                if (sel !== "")
-                    return appManager1.pathToFileUrl(folder + "/" + sel)
-                // No picture chosen: <user Storage ID>.jpg, as K2 (STI-C8)
-                var storageId = edit_lineEdit_StorageExtId.text.trim()
-                if (storageId === "") return ""
-                return appManager1.pathToFileUrl(folder + "/" + storageId + ".jpg")
-            }
-        }
 
         Item { Layout.columnSpan: 2; Layout.preferredHeight: Kirigami.Units.gridUnit }
     }

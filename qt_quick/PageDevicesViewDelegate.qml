@@ -20,6 +20,7 @@ Kirigami.AbstractCard {
     signal collapseToggleRequested(int deviceId)
 
     signal editRequested(int deviceId)
+    signal duplicateRequested(int deviceId, string deviceName)
     signal exploreRequested(int deviceId)
     signal splitSubDirRequested(int deviceId, string deviceName)
     signal splitFileTypeRequested(int deviceId, string deviceName, bool deviceActive)
@@ -131,6 +132,15 @@ Kirigami.AbstractCard {
             text: qsTr("Edit")
             icon.name: "document-edit-sign"
             onTriggered: card.editRequested(card.devId)
+        }
+        // SpecDeviceDuplicate DDU-F3 / DDU-F11
+        Controls.MenuItem {
+            text: qsTr("Duplicate")
+            icon.name: "edit-copy"
+            visible: card.devType !== "Virtual" && card.devGroupId === 0
+            enabled: !appManager1.deviceUpdateIsRunning && !appManager1.catalogIsCreating
+                     && !appManager1.searchIsRunning && !appManager1.exploreLoadIsRunning
+            onTriggered: card.duplicateRequested(card.devId, card.devName)
         }
         Controls.MenuItem {
             text: qsTr("Open folder")

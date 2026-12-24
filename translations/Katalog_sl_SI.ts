@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5086"/>
+        <location line="+5130"/>
         <source>Search</source>
         <translation>Iskanje</translation>
     </message>
     <message>
-        <location line="-5206"/>
+        <location line="-5250"/>
         <source>Stopped</source>
         <translation>Ustavljeno</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3514"/>
+        <location line="+3520"/>
         <source>Evaluated</source>
         <translation>Ovrednoteno</translation>
     </message>
     <message>
-        <location line="-3632"/>
+        <location line="-3638"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,13 +45,14 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2384"/>
+        <location line="+2390"/>
         <location line="+687"/>
         <location line="+26"/>
         <location line="+20"/>
         <location line="+380"/>
         <location line="+33"/>
-        <location line="+596"/>
+        <location line="+78"/>
+        <location line="+556"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -67,8 +68,8 @@
         <translation>V teku</translation>
     </message>
     <message>
-        <location line="-5087"/>
-        <location line="+4174"/>
+        <location line="-5131"/>
+        <location line="+4218"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -78,7 +79,7 @@
         <translation>Končano</translation>
     </message>
     <message>
-        <location line="-4756"/>
+        <location line="-4797"/>
         <source>Empty database path provided</source>
         <translation>Podana prazna pot do zbirke podatkov</translation>
     </message>
@@ -118,7 +119,7 @@
         <translation>Lokalni disk</translation>
     </message>
     <message>
-        <location line="+151"/>
+        <location line="+154"/>
         <source>No device selected</source>
         <translation>Nobena naprava ni izbrana</translation>
     </message>
@@ -174,12 +175,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3005"/>
+        <location line="+3043"/>
         <source>Size</source>
         <translation>Velikost</translation>
     </message>
     <message>
-        <location line="-3004"/>
+        <location line="-3042"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
@@ -256,7 +257,12 @@
 (Plošča za izbiro na levi in spustni seznam)</translation>
     </message>
     <message>
-        <location line="+3125"/>
+        <location line="+1318"/>
+        <source>Failed to duplicate device.</source>
+        <translation>Podvojitev naprave ni uspela.</translation>
+    </message>
+    <message>
+        <location line="+1845"/>
         <source>Catalog Archive</source>
         <translation>Arhiv kataloga</translation>
     </message>
@@ -270,7 +276,7 @@
         <translation type="vanished">Izvorna mapa ne obstaja.</translation>
     </message>
     <message>
-        <location line="-3114"/>
+        <location line="-3152"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -283,12 +289,13 @@ Izberite drugo ime in poskusite znova.</translation>
     <message>
         <location line="-20"/>
         <location line="+1190"/>
-        <location line="+607"/>
+        <location line="+111"/>
+        <location line="+534"/>
         <source>A device operation is already running.</source>
         <translation>Operacija naprave že poteka.</translation>
     </message>
     <message>
-        <location line="-1713"/>
+        <location line="-1751"/>
         <location line="+712"/>
         <source>Create</source>
         <translation>Ustvari</translation>
@@ -371,7 +378,7 @@ Izberite drugo ime in poskusite znova.</translation>
         <translation>Preverjanje nadzornih vsot: %1 / %2</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+68"/>
         <source>Failed to unassign device.</source>
         <translation>Preklic dodelitve naprave ni uspel.</translation>
     </message>
@@ -457,7 +464,7 @@ Izberite drugo ime.</translation>
         <translation>da</translation>
     </message>
     <message>
-        <location line="-451"/>
+        <location line="-489"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME preverjanje ni uspelo:&lt;br/&gt;%1</translation>
     </message>
@@ -468,7 +475,7 @@ Izberite drugo ime.</translation>
         <translation>Preveri tipe MIME</translation>
     </message>
     <message>
-        <location line="+361"/>
+        <location line="+399"/>
         <location line="+1"/>
         <location line="+21"/>
         <location line="+1"/>
@@ -549,24 +556,24 @@ Izberite drugo ime.</translation>
         <translation>Preklicano</translation>
     </message>
     <message>
-        <location line="-4110"/>
-        <location line="+3996"/>
+        <location line="-4148"/>
+        <location line="+4034"/>
         <source>Results Backup</source>
         <translation>Varnostna kopija rezultatov</translation>
     </message>
     <message>
-        <location line="-3996"/>
-        <location line="+3995"/>
+        <location line="-4034"/>
+        <location line="+4033"/>
         <source>Results Archive</source>
         <translation>Arhiv rezultatov</translation>
     </message>
     <message>
-        <location line="-3120"/>
+        <location line="-3158"/>
         <source>The source folder does not exist.</source>
         <translation>Izvorna mapa ne obstaja.</translation>
     </message>
     <message>
-        <location line="+1578"/>
+        <location line="+1616"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Vključi podmape: %1 → %2</translation>
     </message>
@@ -7378,7 +7385,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
 <context>
     <name>PageDeviceEditForm</name>
     <message>
-        <location filename="../qt_quick/PageDeviceEditForm.qml" line="+117"/>
+        <location filename="../qt_quick/PageDeviceEditForm.qml" line="+122"/>
         <source>Provide a name for this device.</source>
         <translation>Vnesite ime za to napravo.</translation>
     </message>
@@ -7398,28 +7405,28 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Ta ID že uporablja drugo shranjevanje.</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+23"/>
         <source>Device</source>
         <translation>Naprava</translation>
     </message>
     <message>
         <location line="+4"/>
-        <location line="+264"/>
+        <location line="+361"/>
         <source>Type</source>
         <translation>Tip</translation>
     </message>
     <message>
-        <location line="-261"/>
+        <location line="-300"/>
         <source>Name</source>
         <translation>Ime</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+8"/>
         <source>Parent device</source>
         <translation>Nadrejena naprava</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+21"/>
         <source>Comment</source>
         <translation>Komentar</translation>
     </message>
@@ -7428,7 +7435,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation type="vanished">Lokacija</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+47"/>
         <source>Path</source>
         <translation>Pot</translation>
     </message>
@@ -7438,7 +7445,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Izvorna pot</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+13"/>
         <location line="+135"/>
         <source>Select the path</source>
         <translation>Izberi pot</translation>
@@ -7569,7 +7576,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Odstrani</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+23"/>
         <source>Storage details</source>
         <translation>Podrobnosti naprave za shranjevanje</translation>
     </message>
@@ -7579,7 +7586,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>ID shranjevanja</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+13"/>
         <source>Label</source>
         <translation>Napis</translation>
     </message>
@@ -7639,12 +7646,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Komentar 3</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-349"/>
         <source>Picture</source>
         <translation>Slika</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+17"/>
         <source>Reload pictures</source>
         <translation>Znova naloži slike</translation>
     </message>
@@ -7652,7 +7659,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
 <context>
     <name>PageDevicesView</name>
     <message>
-        <location filename="../qt_quick/PageDevicesView.qml" line="+217"/>
+        <location filename="../qt_quick/PageDevicesView.qml" line="+224"/>
         <location line="+40"/>
         <source>Split Catalog</source>
         <translation>Razdeli katalog</translation>
@@ -7816,7 +7823,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Katalogi</translation>
     </message>
     <message>
-        <location line="-494"/>
+        <location line="-501"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME preverjanje ni uspelo:&lt;br/&gt;%1</translation>
     </message>
@@ -7831,7 +7838,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>MIME preverjanje zaključeno.&lt;br/&gt;Najdeno %1 neskladje(-ij) med končnicami datotek in dejansko vsebino.&lt;br/&gt;&lt;br/&gt;Poročilo shranjeno v:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+37"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
         <translation>Razdelim &lt;b&gt;%1&lt;/b&gt; na podkataloge po podmapi?&lt;br/&gt;&lt;br/&gt;S tem boste ustvarili en podkatalog za vsako neposredno podmapo in odstranili izvirni katalog. Te operacije ni mogoče razveljaviti.</translation>
     </message>
@@ -7887,7 +7894,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     </message>
     <message>
         <location line="+29"/>
-        <location line="+156"/>
+        <location line="+157"/>
         <source>No devices</source>
         <translation>Ni naprav</translation>
     </message>
@@ -7895,7 +7902,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+115"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+116"/>
         <source>Update</source>
         <translation>Posodobi</translation>
     </message>
@@ -7910,7 +7917,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Uredi</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+14"/>
         <source>Open folder</source>
         <translation>Odpri mapo</translation>
     </message>
@@ -7935,12 +7942,17 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation type="vanished">Razdeli katalog po podimeniku</translation>
     </message>
     <message>
-        <location line="-54"/>
+        <location line="-63"/>
         <source>Search</source>
         <translation>Iskanje</translation>
     </message>
     <message>
-        <location line="+71"/>
+        <location line="+31"/>
+        <source>Duplicate</source>
+        <translation>Podvoji</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>Split catalog by subfolder</source>
         <translation>Razdeli katalog po podmapi</translation>
     </message>
@@ -8454,7 +8466,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4041"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4079"/>
         <source>Exact Phrase</source>
         <translation>Natančna fraza</translation>
     </message>

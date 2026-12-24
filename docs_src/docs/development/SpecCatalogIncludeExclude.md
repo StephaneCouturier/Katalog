@@ -121,6 +121,28 @@ The `Devices_widget_EditCatalogFields` widget (File Type, Metadata, Checksum, Hi
 
 ---
 
+## Requirements
+
+IDs are permanent: never renumbered or reused. Approved by the maintainer on
+2026-12-24.
+
+| ID | Requirement | Status |
+|----|-------------|--------|
+| CIE-F1 | Deleting a catalog deletes its exclusions. | [Implemented] |
+| CIE-F2 | A new catalog starts with only the exclusions chosen when it is created. Leftovers of an earlier deleted catalog with the same ID, already present in existing collections, are cleared at creation. | [Implemented] |
+
+**Known limit.** Leftovers already in an existing collection are cleared on the
+Create page only: a catalog made by a split or an import could still pick them up.
+
+### Manual test charter
+
+Run in File and Memory modes.
+
+- **CIE-F1** — Add an exclusion to the most recently created catalog, then delete that catalog. Its rows are gone from `catalog_filter` (Memory mode: from `catalog_filter.csv`), also after reopening the collection.
+- **CIE-F2** — In a collection that still holds exclusions of a deleted catalog with the highest ID, create a catalog with one exclusion of its own. The edit form lists only that one, also after reopening the collection, and the folders of the old exclusions are cataloged.
+
+---
+
 ## Migration Notes
 
 - New `catalog_filter` table introduced in the current dev version (2.10, unreleased) — can be created directly in the 2.10 migration, no additional migration step needed.

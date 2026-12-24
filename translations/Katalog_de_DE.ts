@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5086"/>
+        <location line="+5130"/>
         <source>Search</source>
         <translation>Suche</translation>
     </message>
     <message>
-        <location line="-5206"/>
+        <location line="-5250"/>
         <source>Stopped</source>
         <translation>Gestoppt</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3514"/>
+        <location line="+3520"/>
         <source>Evaluated</source>
         <translation>Ausgewertet</translation>
     </message>
     <message>
-        <location line="-3632"/>
+        <location line="-3638"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,13 +45,14 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2384"/>
+        <location line="+2390"/>
         <location line="+687"/>
         <location line="+26"/>
         <location line="+20"/>
         <location line="+380"/>
         <location line="+33"/>
-        <location line="+596"/>
+        <location line="+78"/>
+        <location line="+556"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -67,8 +68,8 @@
         <translation>In Bearbeitung</translation>
     </message>
     <message>
-        <location line="-5087"/>
-        <location line="+4174"/>
+        <location line="-5131"/>
+        <location line="+4218"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -78,7 +79,7 @@
         <translation>Abgeschlossen</translation>
     </message>
     <message>
-        <location line="-4756"/>
+        <location line="-4797"/>
         <source>Empty database path provided</source>
         <translation>Leerer Datenbankpfad angegeben</translation>
     </message>
@@ -118,7 +119,7 @@
         <translation>Lokale Festplatte</translation>
     </message>
     <message>
-        <location line="+151"/>
+        <location line="+154"/>
         <source>No device selected</source>
         <translation>Kein Gerät ausgewählt</translation>
     </message>
@@ -174,12 +175,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3005"/>
+        <location line="+3043"/>
         <source>Size</source>
         <translation>Größe</translation>
     </message>
     <message>
-        <location line="-3004"/>
+        <location line="-3042"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
@@ -256,7 +257,12 @@
 (Auswahlbereich links und Auswahlliste)</translation>
     </message>
     <message>
-        <location line="+3125"/>
+        <location line="+1318"/>
+        <source>Failed to duplicate device.</source>
+        <translation>Duplizieren des Geräts fehlgeschlagen.</translation>
+    </message>
+    <message>
+        <location line="+1845"/>
         <source>Catalog Archive</source>
         <translation>Katalogarchiv</translation>
     </message>
@@ -270,7 +276,7 @@
         <translation type="vanished">Das Quellverzeichnis existiert nicht.</translation>
     </message>
     <message>
-        <location line="-3114"/>
+        <location line="-3152"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -283,12 +289,13 @@ Wählen Sie einen anderen Namen und versuchen Sie es erneut.</translation>
     <message>
         <location line="-20"/>
         <location line="+1190"/>
-        <location line="+607"/>
+        <location line="+111"/>
+        <location line="+534"/>
         <source>A device operation is already running.</source>
         <translation>Eine Geräteoperation läuft bereits.</translation>
     </message>
     <message>
-        <location line="-1713"/>
+        <location line="-1751"/>
         <location line="+712"/>
         <source>Create</source>
         <translation>Erstellen</translation>
@@ -371,7 +378,7 @@ Wählen Sie einen anderen Namen und versuchen Sie es erneut.</translation>
         <translation>Prüfsummen werden überprüft: %1 / %2</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+68"/>
         <source>Failed to unassign device.</source>
         <translation>Aufheben der Gerätezuweisung fehlgeschlagen.</translation>
     </message>
@@ -457,7 +464,7 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>ja</translation>
     </message>
     <message>
-        <location line="-451"/>
+        <location line="-489"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME-Überprüfung fehlgeschlagen:&lt;br/&gt;%1</translation>
     </message>
@@ -468,7 +475,7 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>MIME-Typen überprüfen</translation>
     </message>
     <message>
-        <location line="+361"/>
+        <location line="+399"/>
         <location line="+1"/>
         <location line="+21"/>
         <location line="+1"/>
@@ -549,24 +556,24 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>Abgebrochen</translation>
     </message>
     <message>
-        <location line="-4110"/>
-        <location line="+3996"/>
+        <location line="-4148"/>
+        <location line="+4034"/>
         <source>Results Backup</source>
         <translation>Ergebnissicherung</translation>
     </message>
     <message>
-        <location line="-3996"/>
-        <location line="+3995"/>
+        <location line="-4034"/>
+        <location line="+4033"/>
         <source>Results Archive</source>
         <translation>Ergebnisarchiv</translation>
     </message>
     <message>
-        <location line="-3120"/>
+        <location line="-3158"/>
         <source>The source folder does not exist.</source>
         <translation>Der Quellordner existiert nicht.</translation>
     </message>
     <message>
-        <location line="+1578"/>
+        <location line="+1616"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Unterordner einbeziehen: %1 → %2</translation>
     </message>
@@ -7377,7 +7384,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
 <context>
     <name>PageDeviceEditForm</name>
     <message>
-        <location filename="../qt_quick/PageDeviceEditForm.qml" line="+117"/>
+        <location filename="../qt_quick/PageDeviceEditForm.qml" line="+122"/>
         <source>Provide a name for this device.</source>
         <translation>Geben Sie einen Namen für dieses Gerät an.</translation>
     </message>
@@ -7397,28 +7404,28 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Ein anderer Speicher verwendet diese ID bereits.</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+23"/>
         <source>Device</source>
         <translation>Gerät</translation>
     </message>
     <message>
         <location line="+4"/>
-        <location line="+264"/>
+        <location line="+361"/>
         <source>Type</source>
         <translation>Typ</translation>
     </message>
     <message>
-        <location line="-261"/>
+        <location line="-300"/>
         <source>Name</source>
         <translation>Name</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+8"/>
         <source>Parent device</source>
         <translation>Übergeordnetes Gerät</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+21"/>
         <source>Comment</source>
         <translation>Kommentar</translation>
     </message>
@@ -7427,7 +7434,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation type="vanished">Speicherort</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+47"/>
         <source>Path</source>
         <translation>Pfad</translation>
     </message>
@@ -7437,7 +7444,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Quellpfad</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+13"/>
         <location line="+135"/>
         <source>Select the path</source>
         <translation>Wählen Sie den Pfad</translation>
@@ -7568,7 +7575,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Entfernen</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+23"/>
         <source>Storage details</source>
         <translation>Speicherdetails</translation>
     </message>
@@ -7578,7 +7585,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Speicher-ID</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+13"/>
         <source>Label</source>
         <translation>Bezeichnung</translation>
     </message>
@@ -7638,12 +7645,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Kommentar 3</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-349"/>
         <source>Picture</source>
         <translation>Bild</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+17"/>
         <source>Reload pictures</source>
         <translation>Bilder neu laden</translation>
     </message>
@@ -7651,7 +7658,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
 <context>
     <name>PageDevicesView</name>
     <message>
-        <location filename="../qt_quick/PageDevicesView.qml" line="+217"/>
+        <location filename="../qt_quick/PageDevicesView.qml" line="+224"/>
         <location line="+40"/>
         <source>Split Catalog</source>
         <translation>Katalog aufteilen</translation>
@@ -7815,7 +7822,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Kataloge</translation>
     </message>
     <message>
-        <location line="-494"/>
+        <location line="-501"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME-Überprüfung fehlgeschlagen:&lt;br/&gt;%1</translation>
     </message>
@@ -7830,7 +7837,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>MIME-Überprüfung abgeschlossen.&lt;br/&gt;%1 Unstimmigkeit(en) zwischen Dateierweiterungen und tatsächlichem Inhalt gefunden.&lt;br/&gt;&lt;br/&gt;Bericht gespeichert in:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+37"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
         <translation>&lt;b&gt;%1&lt;/b&gt; nach Unterordner in Unterkataloge aufteilen?&lt;br/&gt;&lt;br/&gt;Dadurch wird pro direktem Unterordner ein Unterkatalog erstellt und der ursprüngliche Katalog entfernt. Dieser Vorgang kann nicht rückgängig gemacht werden.</translation>
     </message>
@@ -7886,7 +7893,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     </message>
     <message>
         <location line="+29"/>
-        <location line="+156"/>
+        <location line="+157"/>
         <source>No devices</source>
         <translation>Keine Geräte</translation>
     </message>
@@ -7894,7 +7901,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+115"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+116"/>
         <source>Update</source>
         <translation>Aktualisieren</translation>
     </message>
@@ -7909,7 +7916,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Bearbeiten</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+14"/>
         <source>Open folder</source>
         <translation>Ordner öffnen</translation>
     </message>
@@ -7934,12 +7941,17 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation type="vanished">Katalog nach Unterverzeichnis aufteilen</translation>
     </message>
     <message>
-        <location line="-54"/>
+        <location line="-63"/>
         <source>Search</source>
         <translation>Suche</translation>
     </message>
     <message>
-        <location line="+71"/>
+        <location line="+31"/>
+        <source>Duplicate</source>
+        <translation>Duplizieren</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>Split catalog by subfolder</source>
         <translation>Katalog nach Unterordner aufteilen</translation>
     </message>
@@ -8453,7 +8465,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4041"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4079"/>
         <source>Exact Phrase</source>
         <translation>Exakte Wortfolge</translation>
     </message>

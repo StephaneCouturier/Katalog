@@ -2952,6 +2952,221 @@ bool Collection::executeSplitByFileType(Device *activeDevice)
     qDeleteAll(newCatalogs);
     return true;
 }
+//----------------------------------------------------------------------
+int Collection::duplicateDevice(int deviceId)
+{
+    Device source;
+    source.ID = deviceId;
+    source.loadDevice(m_connectionName);
+
+    const bool isCatalog = (source.type == "Catalog");
+    if ((!isCatalog && source.type != "Storage") || source.groupID != 0)
+        return 0;   // DDU-F3
+
+    const bool isMemory = (databaseMode == "Memory");
+
+    // First free "<name> (2)", "<name> (3)"… among all devices (DDU-F5)
+    Device copy;
+    copy.setConnectionName(m_connectionName);
+    int suffix = 2;
+    do {
+        copy.name = QString("%1 (%2)").arg(source.name).arg(suffix++);
+    } while (copy.verifyDeviceNameExists());
+
+    const QString indexPath   = folder + "/" + copy.name + ".idx";
+    const QString foldersPath = folder + "/" + copy.name + ".folders.idx";
+    const QString detailPath  = isCatalog ? catalogFilterFilePath : storageFilePath;
+
+    if (isMemory) {
+        // The save methods report no error, so refuse up front what cannot be written
+        for (const QString &path : {deviceFilePath, detailPath}) {
+            const QFileInfo info(path);
+            if (info.exists() && !info.isWritable()) {
+                qWarning() << "WARNING: Collection::duplicateDevice - file not writable:" << path;
+                return 0;
+            }
+        }
+
+        if (isCatalog) {
+            if (!QFileInfo(source.catalog->filePath).isReadable()) {
+                qWarning() << "WARNING: Collection::duplicateDevice - index file not readable:" << source.catalog->filePath;
+                return 0;
+            }
+            // Never overwrite a file that belongs to no device
+            if (QFileInfo::exists(indexPath) || QFileInfo::exists(foldersPath)) {
+                qWarning() << "WARNING: Collection::duplicateDevice - file already exists:" << indexPath;
+                return 0;
+            }
+
+            // Load the original's content (DDU-C2). The folders are always read
+            // again: once the file list is loaded, the folder table may hold only
+            // the folders that contain files, and the empty ones would be lost.
+            const QDateTime filesLoaded = source.catalog->dateLoaded;
+            source.catalog->dateLoaded = QDateTime();
+            source.catalog->loadFoldersToTable();
+            if (source.catalog->dateLoaded.isNull())
+                source.catalog->dateLoaded = filesLoaded;
+            QMutex mutex;
+            bool stopRequested = false;
+            source.catalog->loadCatalogFileListToTable(mutex, stopRequested);
+        }
+    }
+
+    QSqlDatabase db = QSqlDatabase::database(m_connectionName);
+
+    // Copies the rows of one table whose keyColumn is keyValue. Every column is
+    // taken as it is, except those in newValues; skipColumn is left to the database.
+    auto copyRows = [&db](const QString &table, const QString &keyColumn, int keyValue,
+                          const QVariantMap &newValues, const QString &skipColumn = QString()) {
+        const QSqlRecord record = db.record(table);
+        QStringList targets, sources;
+        QVariantList bound;
+        for (int i = 0; i < record.count(); ++i) {
+            const QString column = record.fieldName(i);
+            if (column == skipColumn)
+                continue;
+            targets << column;
+            if (newValues.contains(column)) {
+                sources << "?";
+                bound << newValues.value(column);
+            } else {
+                sources << column;
+            }
+        }
+        if (targets.isEmpty())
+            return false;
+
+        QSqlQuery query(db);
+        query.prepare(QString("INSERT INTO %1 (%2) SELECT %3 FROM %1 WHERE %4 = ?")
+                          .arg(table, targets.join(", "), sources.join(", "), keyColumn));
+        for (const QVariant &value : std::as_const(bound))
+            query.addBindValue(value);
+        query.addBindValue(keyValue);
+        if (!query.exec()) {
+            qWarning() << "WARNING: Collection::duplicateDevice -" << table << ":" << query.lastError().text();
+            return false;
+        }
+        return true;
+    };
+
+    // Deleting a catalog leaves its exclusions behind, and its ID may be reused
+    auto deleteRows = [&db](const QString &table, const QString &keyColumn, int keyValue) {
+        QSqlQuery query(db);
+        query.prepare(QString("DELETE FROM %1 WHERE %2 = ?").arg(table, keyColumn));
+        query.addBindValue(keyValue);
+        return query.exec();
+    };
+
+    // A saved file holds at least a header and one line per row
+    auto fileIsComplete = [&db](const QString &path, const QString &table) {
+        QSqlQuery query(db);
+        return query.exec("SELECT COUNT(*) FROM " + table) && query.next()
+               && Catalog().countFileLines(path) > query.value(0).toInt();
+    };
+
+    auto copyCatalogContent = [&]() {
+        Catalog newCatalog;
+        newCatalog.setConnectionName(m_connectionName);
+        newCatalog.generateID();
+        const int sourceId = source.externalID;
+        const int newId    = newCatalog.ID;
+        copy.externalID = newId;
+
+        if (!copyRows("device", "device_id", source.ID,
+                      {{"device_id", copy.ID}, {"device_name", copy.name}, {"device_external_id", newId}})
+            || !copyRows("catalog", "catalog_id", sourceId,
+                         {{"catalog_id", newId},
+                          {"catalog_file_path", isMemory ? indexPath : source.catalog->filePath},
+                          {"catalog_app_version", source.catalog->appVersion}})
+            || !deleteRows("file", "file_catalog_id", newId)
+            || !copyRows("file", "file_catalog_id", sourceId,
+                         {{"file_catalog_id", newId}, {"file_catalog", copy.name}})   // DDU-C3
+            || !deleteRows("folder", "folder_catalog_id", newId)
+            || !copyRows("folder", "folder_catalog_id", sourceId, {{"folder_catalog_id", newId}})
+            || !deleteRows("catalog_filter", "filter_catalog_id", newId)
+            || !copyRows("catalog_filter", "filter_catalog_id", sourceId,
+                         {{"filter_catalog_id", newId}}, "filter_id"))
+            return false;
+
+        if (!isMemory)
+            return true;
+
+        newCatalog.loadCatalog();
+        newCatalog.name = copy.name;
+        if (!newCatalog.saveCatalogToFile(databaseMode, folder)
+            || !newCatalog.saveFoldersToFile(databaseMode, folder))
+            return false;
+
+        QSqlQuery count(db);
+        count.prepare("SELECT (SELECT COUNT(*) FROM file WHERE file_catalog_id = ?),"
+                      "       (SELECT COUNT(*) FROM folder WHERE folder_catalog_id = ?)");
+        count.addBindValue(newId);
+        count.addBindValue(newId);
+        if (!count.exec() || !count.next()
+            || newCatalog.countFileLines(indexPath) <= count.value(0).toInt()
+            || newCatalog.countFileLines(foldersPath) < count.value(1).toInt())
+            return false;
+
+        // Memory mode reads the update date from the index file (DDU-F6)
+        QFile indexFile(indexPath);
+        return indexFile.open(QIODevice::Append)
+               && indexFile.setFileTime(QFileInfo(source.catalog->filePath).lastModified(),
+                                        QFileDevice::FileModificationTime);
+    };
+
+    auto copyStorage = [&]() {
+        Storage newStorage;
+        newStorage.setConnectionName(m_connectionName);
+        newStorage.generateID();   // also the next free user Storage ID (DDU-F9)
+        copy.externalID = newStorage.ID;
+
+        return copyRows("device", "device_id", source.ID,
+                        {{"device_id", copy.ID}, {"device_name", copy.name},
+                         {"device_external_id", newStorage.ID},
+                         {"device_total_file_size", 0}, {"device_total_file_count", 0}})
+               && copyRows("storage", "storage_id", source.externalID,
+                           {{"storage_id", newStorage.ID}, {"storage_user_id", newStorage.userID}});
+    };
+
+    auto saveFiles = [&]() {
+        saveDeviceTableToFile();
+        if (isCatalog)
+            saveCatalogFilterTableToFile();
+        else
+            saveStorageTableToFile();
+    };
+
+    if (!db.transaction()) {
+        qWarning() << "WARNING: Collection::duplicateDevice - transaction:" << db.lastError().text();
+        return 0;
+    }
+
+    copy.ID = Device::generateNextDeviceID(m_connectionName);
+    bool done = isCatalog ? copyCatalogContent() : copyStorage();
+    if (done && isMemory) {
+        saveFiles();
+        done = fileIsComplete(deviceFilePath, "device")
+               && fileIsComplete(detailPath, isCatalog ? "catalog_filter" : "storage");
+    }
+    if (done && !db.commit()) {
+        qWarning() << "WARNING: Collection::duplicateDevice - commit:" << db.lastError().text();
+        done = false;
+    }
+    if (done)
+        return copy.ID;
+
+    // Leave nothing of the copy: neither rows nor files (DDU-F16). The index
+    // files did not exist before, so these are the ones written above.
+    db.rollback();
+    if (isMemory) {
+        if (isCatalog) {
+            QFile::remove(indexPath);
+            QFile::remove(foldersPath);
+        }
+        saveFiles();
+    }
+    return 0;
+}
 //--------------------------------------------------------------------------
 Device* Collection::resolvePhysicalDevice(Device *activeDevice, Device &buffer)
 {

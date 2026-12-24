@@ -448,6 +448,8 @@ public slots:
     Q_INVOKABLE QVariantMap  verifyDeviceChecksums(int deviceId);
     // MIME verification of one catalog (SpecMimeVerification.md MIV-F1..F5)
     Q_INVOKABLE void         verifyMimeTypes(int deviceId);
+    // Duplicate a physical Catalog or Storage; ends with duplicateCompleted (SpecDeviceDuplicate.md)
+    Q_INVOKABLE void         duplicateDevice(int deviceId, const QString &deviceName);
     Q_INVOKABLE QString      unassignDevice(int deviceId, int parentId);
     Q_INVOKABLE QString      assignCatalogToDevice(int catalogDeviceId, int virtualDeviceId);
     Q_INVOKABLE void         launchFilelight(int deviceId);
@@ -694,6 +696,8 @@ signals:
     void storageUserIdDuplicate();
     void checksumVerificationCompleted(QVariantMap result);
     void splitCompleted(bool success, const QString &error);
+    // error is empty when the copy succeeded (SpecDeviceDuplicate.md)
+    void duplicateCompleted(const QString &error);
     // mismatchCount < 0 means the verification failed with errorMessage
     void mimeVerificationFinished(int mismatchCount, const QString &reportPath, const QString &errorMessage);
 

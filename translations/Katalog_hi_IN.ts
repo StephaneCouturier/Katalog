@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5086"/>
+        <location line="+5130"/>
         <source>Search</source>
         <translation>खोज</translation>
     </message>
     <message>
-        <location line="-5206"/>
+        <location line="-5250"/>
         <source>Stopped</source>
         <translation>रोका गया</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3514"/>
+        <location line="+3520"/>
         <source>Evaluated</source>
         <translation>मूल्यांकन किया गया</translation>
     </message>
     <message>
-        <location line="-3632"/>
+        <location line="-3638"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,13 +45,14 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2384"/>
+        <location line="+2390"/>
         <location line="+687"/>
         <location line="+26"/>
         <location line="+20"/>
         <location line="+380"/>
         <location line="+33"/>
-        <location line="+596"/>
+        <location line="+78"/>
+        <location line="+556"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -67,8 +68,8 @@
         <translation>प्रगति में</translation>
     </message>
     <message>
-        <location line="-5087"/>
-        <location line="+4174"/>
+        <location line="-5131"/>
+        <location line="+4218"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -78,7 +79,7 @@
         <translation>पूर्ण हुआ</translation>
     </message>
     <message>
-        <location line="-4756"/>
+        <location line="-4797"/>
         <source>Empty database path provided</source>
         <translation>रिक्त डेटाबेस पथ प्रदान किया गया</translation>
     </message>
@@ -118,7 +119,7 @@
         <translation>स्थानीय डिस्क</translation>
     </message>
     <message>
-        <location line="+151"/>
+        <location line="+154"/>
         <source>No device selected</source>
         <translation>कोई उपकरण चयनित नहीं</translation>
     </message>
@@ -174,12 +175,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3005"/>
+        <location line="+3043"/>
         <source>Size</source>
         <translation>आकार</translation>
     </message>
     <message>
-        <location line="-3004"/>
+        <location line="-3042"/>
         <source>Date</source>
         <translation>दिनांक</translation>
     </message>
@@ -256,7 +257,12 @@
 (बाईं ओर चयन पैनल और ड्रॉपडाउन सूची)</translation>
     </message>
     <message>
-        <location line="+3125"/>
+        <location line="+1318"/>
+        <source>Failed to duplicate device.</source>
+        <translation>उपकरण को डुप्लिकेट करने में विफल।</translation>
+    </message>
+    <message>
+        <location line="+1845"/>
         <source>Catalog Archive</source>
         <translation>कैटलॉग आर्काइव</translation>
     </message>
@@ -270,7 +276,7 @@
         <translation type="vanished">स्रोत डायरेक्टरी मौजूद नहीं है।</translation>
     </message>
     <message>
-        <location line="-3114"/>
+        <location line="-3152"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -283,12 +289,13 @@ Choose a different name and try again.</source>
     <message>
         <location line="-20"/>
         <location line="+1190"/>
-        <location line="+607"/>
+        <location line="+111"/>
+        <location line="+534"/>
         <source>A device operation is already running.</source>
         <translation>एक उपकरण ऑपरेशन पहले से ही चल रहा है।</translation>
     </message>
     <message>
-        <location line="-1713"/>
+        <location line="-1751"/>
         <location line="+712"/>
         <source>Create</source>
         <translation>बनाएं</translation>
@@ -371,7 +378,7 @@ Choose a different name and try again.</source>
         <translation>चेकसम की पुष्टि की जा रही है: %1 / %2</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+68"/>
         <source>Failed to unassign device.</source>
         <translation>उपकरण की असाइनमेंट हटाने में विफल।</translation>
     </message>
@@ -457,7 +464,7 @@ Choose a different name.</source>
         <translation>हाँ</translation>
     </message>
     <message>
-        <location line="-451"/>
+        <location line="-489"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME सत्यापन विफल:&lt;br/&gt;%1</translation>
     </message>
@@ -468,7 +475,7 @@ Choose a different name.</source>
         <translation>MIME प्रकारों को सत्यापित करें</translation>
     </message>
     <message>
-        <location line="+361"/>
+        <location line="+399"/>
         <location line="+1"/>
         <location line="+21"/>
         <location line="+1"/>
@@ -549,24 +556,24 @@ Choose a different name.</source>
         <translation>रद्द किया गया</translation>
     </message>
     <message>
-        <location line="-4110"/>
-        <location line="+3996"/>
+        <location line="-4148"/>
+        <location line="+4034"/>
         <source>Results Backup</source>
         <translation>परिणाम बैकअप</translation>
     </message>
     <message>
-        <location line="-3996"/>
-        <location line="+3995"/>
+        <location line="-4034"/>
+        <location line="+4033"/>
         <source>Results Archive</source>
         <translation>परिणाम आर्काइव</translation>
     </message>
     <message>
-        <location line="-3120"/>
+        <location line="-3158"/>
         <source>The source folder does not exist.</source>
         <translation>स्रोत फ़ोल्डर मौजूद नहीं है।</translation>
     </message>
     <message>
-        <location line="+1578"/>
+        <location line="+1616"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>उप-फ़ोल्डर शामिल करें: %1 → %2</translation>
     </message>
@@ -7376,7 +7383,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageDeviceEditForm</name>
     <message>
-        <location filename="../qt_quick/PageDeviceEditForm.qml" line="+117"/>
+        <location filename="../qt_quick/PageDeviceEditForm.qml" line="+122"/>
         <source>Provide a name for this device.</source>
         <translation>इस उपकरण के लिए एक नाम दें।</translation>
     </message>
@@ -7396,28 +7403,28 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>एक अन्य स्टोरेज पहले से ही इस ID का उपयोग कर रहा है।</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+23"/>
         <source>Device</source>
         <translation>उपकरण</translation>
     </message>
     <message>
         <location line="+4"/>
-        <location line="+264"/>
+        <location line="+361"/>
         <source>Type</source>
         <translation>प्रकार</translation>
     </message>
     <message>
-        <location line="-261"/>
+        <location line="-300"/>
         <source>Name</source>
         <translation>नाम</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+8"/>
         <source>Parent device</source>
         <translation>मूल उपकरण</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+21"/>
         <source>Comment</source>
         <translation>टिप्पणी</translation>
     </message>
@@ -7426,7 +7433,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">स्थान</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+47"/>
         <source>Path</source>
         <translation>पथ</translation>
     </message>
@@ -7436,7 +7443,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>स्रोत पथ</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+13"/>
         <location line="+135"/>
         <source>Select the path</source>
         <translation>पथ चुनें</translation>
@@ -7567,7 +7574,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>हटाएँ</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+23"/>
         <source>Storage details</source>
         <translation>स्टोरेज विवरण</translation>
     </message>
@@ -7577,7 +7584,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>स्टोरेज ID</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+13"/>
         <source>Label</source>
         <translation>लेबल</translation>
     </message>
@@ -7637,12 +7644,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>टिप्पणी 3</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-349"/>
         <source>Picture</source>
         <translation>चित्र</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+17"/>
         <source>Reload pictures</source>
         <translation>चित्र पुनः लोड करें</translation>
     </message>
@@ -7650,7 +7657,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageDevicesView</name>
     <message>
-        <location filename="../qt_quick/PageDevicesView.qml" line="+217"/>
+        <location filename="../qt_quick/PageDevicesView.qml" line="+224"/>
         <location line="+40"/>
         <source>Split Catalog</source>
         <translation>कैटलॉग विभाजित करें</translation>
@@ -7814,7 +7821,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>कैटलॉग</translation>
     </message>
     <message>
-        <location line="-494"/>
+        <location line="-501"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME सत्यापन विफल:&lt;br/&gt;%1</translation>
     </message>
@@ -7829,7 +7836,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>MIME सत्यापन पूर्ण हुआ।&lt;br/&gt;फ़ाइल एक्सटेंशन और वास्तविक सामग्री के बीच %1 बेमेल मिले।&lt;br/&gt;&lt;br/&gt;रिपोर्ट यहाँ सहेजी गई:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+37"/>
         <source>Split &lt;b&gt;%1&lt;/b&gt; into sub-catalogs by subfolder?&lt;br/&gt;&lt;br/&gt;This will create one sub-catalog per immediate subfolder and remove the original catalog. This operation cannot be undone.</source>
         <translation>&lt;b&gt;%1&lt;/b&gt; को उप-फ़ोल्डर के अनुसार उप-कैटलॉग में विभाजित करें?&lt;br/&gt;&lt;br/&gt;इससे प्रत्येक तत्काल उप-फ़ोल्डर के लिए एक उप-कैटलॉग बनेगा और मूल कैटलॉग हट जाएगा। इस ऑपरेशन को पूर्ववत नहीं किया जा सकता।</translation>
     </message>
@@ -7885,7 +7892,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+29"/>
-        <location line="+156"/>
+        <location line="+157"/>
         <source>No devices</source>
         <translation>कोई उपकरण नहीं</translation>
     </message>
@@ -7893,7 +7900,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+115"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+116"/>
         <source>Update</source>
         <translation>अपडेट</translation>
     </message>
@@ -7908,7 +7915,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>संपादन</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+14"/>
         <source>Open folder</source>
         <translation>फ़ोल्डर खोलें</translation>
     </message>
@@ -7933,12 +7940,17 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">उप-निर्देशिका द्वारा कैटलॉग विभाजित करें</translation>
     </message>
     <message>
-        <location line="-54"/>
+        <location line="-63"/>
         <source>Search</source>
         <translation>खोज</translation>
     </message>
     <message>
-        <location line="+71"/>
+        <location line="+31"/>
+        <source>Duplicate</source>
+        <translation>डुप्लिकेट करें</translation>
+    </message>
+    <message>
+        <location line="+49"/>
         <source>Split catalog by subfolder</source>
         <translation>उप-फ़ोल्डर द्वारा कैटलॉग विभाजित करें</translation>
     </message>
@@ -8452,7 +8464,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4041"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4079"/>
         <source>Exact Phrase</source>
         <translation>सटीक वाक्य</translation>
     </message>

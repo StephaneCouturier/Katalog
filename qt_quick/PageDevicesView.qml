@@ -198,6 +198,13 @@ Item {
                 mimeResultDialog.open()
             }
         }
+        // SpecDeviceDuplicate DDU-F16; the list itself refreshes on deviceListChanged
+        function onDuplicateCompleted(error) {
+            if (error.length > 0) {
+                operationResultLabel.text = error
+                operationResultDialog.open()
+            }
+        }
         function onSplitCompleted(success, error) {
             root.refreshDevices()
             if (!success && error.length > 0) {
@@ -789,6 +796,7 @@ Item {
                 }
 
                 onVerifyMimeRequested: (id) => appManager1.verifyMimeTypes(id)
+                onDuplicateRequested: (id, name) => appManager1.duplicateDevice(id, name)
 
                 onUnassignRequested: (id, pid, name) => {
                     root.operationDeviceName = name
@@ -1181,6 +1189,7 @@ Item {
             verifyConfirmDialog.open()
         }
         onVerifyMimeRequested: (id) => appManager1.verifyMimeTypes(id)
+        onDuplicateRequested: (id, name) => appManager1.duplicateDevice(id, name)
         onUnassignRequested: (id, pid, name) => {
             root.operationDeviceName = name
             unassignDialog.deviceId = id

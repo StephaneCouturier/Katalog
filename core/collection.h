@@ -208,6 +208,18 @@ public:
     bool executeSplitBySubDirectory(Device *activeDevice);
     bool executeSplitByFileType(Device *activeDevice);
 
+    /**
+     * @brief Duplicate one Catalog with its content, or one Storage without its
+     *        catalogs (SpecDeviceDuplicate.md).
+     *
+     * Only for devices of the Physical group. Nothing is scanned, and the totals
+     * of the devices above are left as they are (DDU-F14, DDU-F17). Memory mode
+     * also writes the copy's index files and saves the collection files.
+     * @return The new device ID, or 0 on failure, in which case nothing of the
+     *         copy remains (DDU-F16).
+     */
+    int duplicateDevice(int deviceId);
+
     enum CollectionFolderStatus {
         VALID_EMPTY,           // Empty folder - can create new collection
         VALID_MEMORY_MODE,     // Contains Memory mode files (CSV)

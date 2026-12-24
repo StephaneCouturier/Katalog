@@ -484,6 +484,9 @@ QString AppManager::startDatabase()
     if (migErr.type() != QSqlError::NoError)
         qWarning() << "startDatabase: migrations failed (non-fatal):" << migErr.text();
 
+    // Before the device list, whose cards look their pictures up in this folder.
+    collection->loadImageFolderPath();
+    emit imageFolderPathChanged();
     collection->insertPhysicalStorageGroup();
     initializeDeviceListModel();
     selectedDevice->loadDevice(conn);
@@ -1283,6 +1286,9 @@ bool AppManager::reconnectToDatabase()
     lastDatabaseError.clear();
     collection->setConnectionName(conn);
     collection->loadImageFolderPath();
+    // The Settings field writes its text back when it loses focus: left on the
+    // previous collection's folder, it would overwrite this collection's one.
+    emit imageFolderPathChanged();
     collection->insertPhysicalStorageGroup();
 
     // Opening a different collection: reset the selection to the default root
@@ -2632,7 +2638,11 @@ QString AppManager::createCatalog(const QString &name, const QString &path,
     newDevice->catalog->appVersion       = currentVersion;
     newDevice->catalog->insertCatalog();
 
-    // Per-catalog exclude folders
+    // Per-catalog exclude folders. Collections made before exclusions were deleted
+    // with their catalog may hold leftovers under this ID: clear them first.
+    const QStringList leftovers = newDevice->catalog->getExcludeFolders();
+    for (const QString &folder : leftovers)
+        newDevice->catalog->removeExcludeFolder(folder);
     for (const QString &folder : perCatalogExcludes)
         newDevice->catalog->addExcludeFolder(folder);
     collection->saveCatalogFilterTableToFile();
@@ -2739,6 +2749,7 @@ void AppManager::onCatalogCreationError(const QString &error)
 {
     if (m_creatingDevice) {
         m_creatingDevice->deleteDevice(false);
+        collection->saveCatalogFilterTableToFile();
         m_creatingDevice = nullptr;
     }
     m_catalogIsCreating = false;
@@ -2771,6 +2782,7 @@ void AppManager::onCatalogCreationCancelled()
                                    ? m_creatingDevice->catalog->ID : -1);
     if (!keptCatalog && m_creatingDevice) {
         const Device::DeleteOperationResult r = m_creatingDevice->deleteDevice(false);
+        collection->saveCatalogFilterTableToFile();
         qWarning() << "STOPTRACE deleteDevice result=" << int(r.result)
                    << "needsConfirmation=" << r.needsConfirmation
                    << "error=" << r.errorMessage;
@@ -2882,6 +2894,7 @@ QString AppManager::deleteDevice(int deviceId)
 
     // Persist to files (links using the device were deleted with it, BKP-F44)
     collection->saveDeviceTableToFile();
+    collection->saveCatalogFilterTableToFile();
     collection->saveStorageTableToFile();
     collection->saveMappingTableToFile();
     emit backupMappingsChanged();
@@ -3262,6 +3275,7 @@ void AppManager::removeQueuedOperation(int index)
         dev.ID = op.deviceId;
         dev.loadDevice(m_connectionName);
         dev.deleteDevice(false);
+        collection->saveCatalogFilterTableToFile();
         emit deviceListChanged();
         refreshDeviceList();
     }
@@ -3713,6 +3727,7 @@ QString AppManager::splitCatalogBySubDirectory(int deviceId)
         return tr("Split failed: no catalogs were created.");
 
     collection->saveDeviceTableToFile();
+    collection->saveCatalogFilterTableToFile();   // the original is deleted
     emit deviceListChanged();
     refreshDeviceList();
     return QString();
@@ -3729,6 +3744,7 @@ void AppManager::splitCatalogByFileType(int deviceId, bool verifyFirst)
             emit splitCompleted(false, tr("Split failed: no catalogs were created."));
         } else {
             collection->saveDeviceTableToFile();
+            collection->saveCatalogFilterTableToFile();   // the original is deleted
             emit deviceListChanged();
             refreshDeviceList();
             emit splitCompleted(true, QString());
@@ -3877,6 +3893,44 @@ QVariantMap AppManager::verifyDeviceChecksums(int deviceId)
     result["mismatchedFiles"] = mm;
     result["missingFiles"]    = ms;
     return result;
+}
+//----------------------------------------------------------------------
+void AppManager::duplicateDevice(int deviceId, const QString &deviceName)
+{
+    // One operation at a time (DDU-F11)
+    if (exportIsBlocked() || m_exploreLoadIsRunning
+        || (m_deviceUpdateManager && m_deviceUpdateManager->operationRunning())) {
+        emit duplicateCompleted(tr("A device operation is already running."));
+        return;
+    }
+
+    // Claimed at once, so that nothing else starts before the copy does
+    m_deviceUpdateIsRunning  = true;
+    m_deviceUpdateStatusText = StatusBarMessageBuilder()
+                                   .setStatus(tr("In Progress"))
+                                   .setCatalogName(deviceName)
+                                   .build();
+    setBusyCursor(true);
+    emit deviceUpdateStateChanged();
+    emit deviceUpdateStatusChanged();
+
+    // Deferred so the busy state paints before the copy blocks this thread (DDU-F15)
+    QTimer::singleShot(kStartDeferralMs, this, [this, deviceId]() {
+        const bool copied = collection->duplicateDevice(deviceId) > 0;
+
+        m_deviceUpdateIsRunning = false;
+        m_deviceUpdateStatusText.clear();
+        setBusyCursor(false);
+        emit deviceUpdateStateChanged();
+        emit deviceUpdateStatusChanged();
+        if (copied)
+            refreshDeviceList();
+        emit duplicateCompleted(copied ? QString() : tr("Failed to duplicate device."));
+
+        // An update requested meanwhile was queued: start it now
+        if (!m_pendingDeviceUpdates.isEmpty())
+            scheduleNextOperation();
+    });
 }
 //----------------------------------------------------------------------
 QString AppManager::unassignDevice(int deviceId, int parentId)

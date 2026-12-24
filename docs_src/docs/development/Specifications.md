@@ -32,6 +32,7 @@ specification and the code disagree, the specification is what was agreed.
 | [SpecDBSecurity](SpecDBSecurity.md) | DATABASE SECURITY — ENCRYPTED FILE COLLECTIONS AND HOSTED PASSWORD STORAGE | Draft | — | — |
 | [SpecDeviceActiveStatus](SpecDeviceActiveStatus.md) | DEVICE Active Status | Approved | — | — |
 | [SpecDeviceComment](SpecDeviceComment.md) | DEVICE Comment | Approved | complete | — |
+| [SpecDeviceDuplicate](SpecDeviceDuplicate.md) | DEVICE Duplicate | Approved | complete | — |
 | [SpecDeviceStorageRoot](SpecDeviceStorageRoot.md) | DEVICE Storage Root | Approved | partial | — |
 | [SpecDevicesPage](SpecDevicesPage.md) | DEVICES PAGE — CARDS AND TABLE DISPLAY | Approved | planned | — |
 | [SpecDevicesSplit](SpecDevicesSplit.md) | DEVICES: Split a Catalog | — | — | — |
