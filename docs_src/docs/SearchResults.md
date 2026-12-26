@@ -10,7 +10,7 @@ This page describes the **Results** page, which opens to the right of the [Searc
 * the [list of results](#results-list), sorted and navigated with the mouse or the keyboard,
 * the [filters](#filters) that narrow the list without searching again,
 * the [context menu](#file-context-menu) of a file,
-* the [actions on all results](#batch-process): export, copy, move, checksums, metadata, trash and delete.
+* the [actions on all results](#batch-process): export, copy, move, open with an application, checksums, metadata, trash and delete.
 
 ![Results page: summary line, list of files found, filters at the bottom](/img/searchresults_01_overview.png)
 
@@ -107,6 +107,7 @@ The list next to *Export* chooses an action, and the button beside it (*Run proc
 | *Export to Catalog* | Saves the results as a new catalog, under a virtual device *Search Results* (see [Devices](Devices)). |
 | *Copy files* | Copies the files found to a folder of your choice, see [below](#copy-files). Not available when the results list folders only. |
 | *Move files* | Moves the files found to a folder of your choice, see [below](#move-files). Not available when the results list folders only. |
+| *Open with* | Opens all the files found in one application of your choice, see [below](#open-with). Not available when the results list folders only. |
 | *Verify Checksums* | Calculates the checksums of all results and compares them with the saved ones, after confirmation. A report gives the number of files matched, mismatched, newly calculated and in error. |
 | *Extract Metadata* | Reads the metadata of all results and saves it, after confirmation. A report gives the number of files updated, skipped and in error. |
 | *Move to Trash* | Moves all results to the trash, after confirmation. Not available when the results list folders only. |
@@ -133,6 +134,33 @@ Copies all the files found into one folder, from every device that is connected:
 ### Move files {#move-files}
 Same as *Copy files*, but the files are **moved**: each file leaves its source once copied. Katalog creates a *Results Archive* link.<br/>
 The catalogs the files came from still list them until you update those catalogs.
+
+### Open with {#open-with}
+Opens all the files found at once in one application, for example to convert `.wav` files with SoundConverter or to rename files with KRename.
+
+| *Application* | How |
+|---------------|-----|
+| **Choose the program** | Folder button (*Select the path*). |
+| **Type its command** | For example `krename`, followed by options if needed. |
+| **Use it again** | Applications already started are in the list, the last one used first. The bin button (*Remove*) takes one off the list. |
+
+* **Several files:** the application must accept several files at once.
+* **Files not available** (device not connected, file moved or deleted) are left out, and their number is shown.
+* **Update the catalogs afterwards** if the application renamed, converted or moved files: Katalog does not follow what it does.
+* **The list of applications** is kept in the [settings file](Settings#app-information).
+
+#### Flatpak version {#open-with-flatpak}
+*Open with* is hidden until you allow Katalog to start other applications:
+1. **Run this command** in a terminal:
+   ```
+   flatpak override --user --talk-name=org.freedesktop.Flatpak io.github.stephanecouturier.Katalog
+   ```
+2. **Restart Katalog.** *Open with* is now in the list of actions.
+3. **Type the command** of the application: there is no folder button in this version.
+
+:::note
+This permission lets Katalog start **any program** on your computer.
+:::
 
 ## Development
 * See the backlog of [Search development](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=search).

@@ -10,7 +10,7 @@ Tato stránka popisuje stránku **Výsledky**, která se otevře vpravo od strá
 * [seznam výsledků](#results-list), řazený a procházený myší nebo klávesnicí,
 * [filtry](#filters), které zúží seznam bez nového vyhledávání,
 * [místní nabídka](#file-context-menu) souboru,
-* [akce se všemi výsledky](#batch-process): export, kopírování, přesun, kontrolní součty, metadata, koš a smazání.
+* [akce se všemi výsledky](#batch-process): export, kopírování, přesun, otevření v aplikaci, kontrolní součty, metadata, koš a smazání.
 
 ![Stránka Výsledky: řádek shrnutí, seznam nalezených souborů, filtry dole](/img/searchresults_01_overview.png)
 
@@ -107,6 +107,7 @@ Seznam vedle *Exportovat* volí akci a tlačítko vedle něj (*Spusťte proces u
 | *Exportovat do katalogu* | Uloží výsledky jako nový katalog pod virtuální zařízení *Výsledky vyhledávání* (viz [Zařízení](Devices)). |
 | *Kopírovat soubory* | Zkopíruje nalezené soubory do zvolené složky, viz [níže](#copy-files). Není dostupné, když výsledky obsahují jen složky. |
 | *Přesunout soubory* | Přesune nalezené soubory do zvolené složky, viz [níže](#move-files). Není dostupné, když výsledky obsahují jen složky. |
+| *Otevřít pomocí* | Otevře všechny nalezené soubory ve zvolené aplikaci, viz [níže](#open-with). Není dostupné, když výsledky obsahují jen složky. |
 | *Ověřit kontrolní součty* | Po potvrzení vypočítá kontrolní součty všech výsledků a porovná je s uloženými. Zpráva uvede počet souborů shodných, neshodných, nově vypočítaných a s chybou. |
 | *Extrahovat metadata* | Po potvrzení přečte metadata všech výsledků a uloží je. Zpráva uvede počet souborů aktualizovaných, přeskočených a s chybou. |
 | *Přesunout do koše* | Po potvrzení přesune všechny výsledky do koše. Není dostupné, když výsledky obsahují jen složky. |
@@ -133,6 +134,33 @@ Zkopíruje všechny nalezené soubory do jedné složky, ze všech připojených
 ### Přesunout soubory {#move-files}
 Stejné jako *Kopírovat soubory*, ale soubory se **přesouvají**: každý soubor opustí zdroj, jakmile je zkopírován. Katalog vytvoří odkaz *Archiv výsledků*.<br/>
 Katalogy, ze kterých soubory pocházejí, je stále uvádějí, dokud je neaktualizujete.
+
+### Otevřít pomocí {#open-with}
+Otevře všechny nalezené soubory najednou v jedné aplikaci, například pro převod souborů `.wav` v aplikaci SoundConverter nebo přejmenování souborů v aplikaci KRename.
+
+| *Aplikace* | Jak |
+|------------|-----|
+| **Vybrat program** | Tlačítko složky (*Vyberte cestu*). |
+| **Zadat jeho příkaz** | Například `krename`, v případě potřeby s volbami. |
+| **Použít znovu** | Již spuštěné aplikace jsou v seznamu, naposledy použitá jako první. Tlačítko koše (*Odebrat*) aplikaci ze seznamu odebere. |
+
+* **Více souborů:** aplikace musí umět přijmout více souborů najednou.
+* **Nedostupné soubory** (zařízení není připojené, soubor byl přesunut nebo smazán) se vynechají a zobrazí se jejich počet.
+* **Poté aktualizujte katalogy**, pokud aplikace soubory přejmenovala, převedla nebo přesunula: Katalog nesleduje, co aplikace dělá.
+* **Seznam aplikací** je uložen v [souboru s nastavením](Settings#app-information).
+
+#### Verze Flatpak {#open-with-flatpak}
+Akce *Otevřít pomocí* je skrytá, dokud Katalogu nepovolíte spouštět jiné aplikace:
+1. **Spusťte tento příkaz** v terminálu:
+   ```
+   flatpak override --user --talk-name=org.freedesktop.Flatpak io.github.stephanecouturier.Katalog
+   ```
+2. **Restartujte Katalog.** *Otevřít pomocí* je nyní v seznamu akcí.
+3. **Zadejte příkaz** aplikace: tato verze nemá tlačítko složky.
+
+:::note
+Toto oprávnění umožňuje Katalogu spustit **jakýkoli program** ve vašem počítači.
+:::
 
 ## Vývoj
 * Viz backlog [vývoje Vyhledávání](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=search).

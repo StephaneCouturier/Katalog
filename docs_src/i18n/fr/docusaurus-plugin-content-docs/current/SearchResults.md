@@ -10,7 +10,7 @@ Cette page décrit la page **Résultats**, qui s'ouvre à droite de la page [Che
 * la [liste des résultats](#results-list), triée et parcourue avec la souris ou le clavier,
 * les [filtres](#filters) qui réduisent la liste sans relancer la recherche,
 * le [menu contextuel](#file-context-menu) d'un fichier,
-* les [actions sur tous les résultats](#batch-process) : export, copie, déplacement, sommes de contrôle, métadonnées, corbeille et suppression.
+* les [actions sur tous les résultats](#batch-process) : export, copie, déplacement, ouverture dans une application, sommes de contrôle, métadonnées, corbeille et suppression.
 
 ![Page Résultats : ligne de résumé, liste des fichiers trouvés, filtres en bas](/img/searchresults_01_overview.png)
 
@@ -107,6 +107,7 @@ La liste à côté de *Exporter* permet de choisir une action, et le bouton vois
 | *Exporter vers le catalogue* | Enregistre les résultats comme nouveau catalogue, sous un périphérique virtuel *Résultats de recherche* (voir [Périphériques](Devices)). |
 | *Copier les fichiers* | Copie les fichiers trouvés dans un dossier de votre choix, voir [ci-dessous](#copy-files). Non disponible lorsque les résultats ne listent que des dossiers. |
 | *Déplacer les fichiers* | Déplace les fichiers trouvés dans un dossier de votre choix, voir [ci-dessous](#move-files). Non disponible lorsque les résultats ne listent que des dossiers. |
+| *Ouvrir avec* | Ouvre tous les fichiers trouvés dans une application de votre choix, voir [ci-dessous](#open-with). Non disponible lorsque les résultats ne listent que des dossiers. |
 | *Vérifier les sommes de contrôle* | Calcule les sommes de contrôle de tous les résultats et les compare à celles enregistrées, après confirmation. Un rapport donne le nombre de fichiers concordants, non concordants, nouvellement calculés et en erreur. |
 | *Extraire les métadonnées* | Lit les métadonnées de tous les résultats et les enregistre, après confirmation. Un rapport donne le nombre de fichiers mis à jour, ignorés et en erreur. |
 | *Déplacer dans la corbeille* | Déplace tous les résultats dans la corbeille, après confirmation. Non disponible lorsque les résultats ne listent que des dossiers. |
@@ -133,6 +134,33 @@ Copie tous les fichiers trouvés dans un dossier, depuis chaque périphérique c
 ### Déplacer les fichiers {#move-files}
 Comme *Copier les fichiers*, mais les fichiers sont **déplacés** : chaque fichier quitte sa source une fois copié. Katalog crée un lien *Archive de résultats*.<br/>
 Les catalogues d'où viennent les fichiers les listent encore tant que vous ne les mettez pas à jour.
+
+### Ouvrir avec {#open-with}
+Ouvre tous les fichiers trouvés en une seule fois dans une application, par exemple pour convertir des fichiers `.wav` avec SoundConverter ou renommer des fichiers avec KRename.
+
+| *Application* | Comment |
+|---------------|---------|
+| **Choisir le programme** | Bouton dossier (*Sélectionner l'emplacement*). |
+| **Saisir sa commande** | Par exemple `krename`, suivi d'options si besoin. |
+| **La réutiliser** | Les applications déjà démarrées sont dans la liste, la dernière utilisée en premier. Le bouton corbeille (*Supprimer*) en retire une de la liste. |
+
+* **Plusieurs fichiers :** l'application doit accepter plusieurs fichiers à la fois.
+* **Les fichiers non disponibles** (périphérique non connecté, fichier déplacé ou supprimé) sont ignorés, et leur nombre est affiché.
+* **Mettez à jour les catalogues ensuite** si l'application a renommé, converti ou déplacé des fichiers : Katalog ne suit pas ce qu'elle fait.
+* **La liste des applications** est conservée dans le [fichier de paramètres](Settings#app-information).
+
+#### Version Flatpak {#open-with-flatpak}
+*Ouvrir avec* est masqué tant que vous n'autorisez pas Katalog à démarrer d'autres applications :
+1. **Exécutez cette commande** dans un terminal :
+   ```
+   flatpak override --user --talk-name=org.freedesktop.Flatpak io.github.stephanecouturier.Katalog
+   ```
+2. **Redémarrez Katalog.** *Ouvrir avec* est maintenant dans la liste des actions.
+3. **Saisissez la commande** de l'application : cette version n'a pas de bouton dossier.
+
+:::note
+Cette autorisation permet à Katalog de démarrer **n'importe quel programme** sur votre ordinateur.
+:::
 
 ## Développement
 * Voir le backlog du [développement de la Recherche](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=search).
