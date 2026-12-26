@@ -4,15 +4,15 @@
 <context>
     <name>AppManager</name>
     <message>
-        <location filename="../qt_quick/appmanager.cpp" line="+176"/>
+        <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5195"/>
+        <location line="+5329"/>
         <source>Search</source>
         <translation>Chercher</translation>
     </message>
     <message>
-        <location line="-5315"/>
+        <location line="-5449"/>
         <source>Stopped</source>
         <translation>Arrêté</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3585"/>
+        <location line="+3719"/>
         <source>Evaluated</source>
         <translation>Évalué</translation>
     </message>
     <message>
-        <location line="-3703"/>
+        <location line="-3837"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,8 +45,8 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2462"/>
-        <location line="+678"/>
+        <location line="+2587"/>
+        <location line="+687"/>
         <location line="+26"/>
         <location line="+20"/>
         <location line="+382"/>
@@ -68,8 +68,8 @@
         <translation>En cours</translation>
     </message>
     <message>
-        <location line="-5196"/>
-        <location line="+4283"/>
+        <location line="-5330"/>
+        <location line="+4417"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Terminé</translation>
     </message>
     <message>
-        <location line="-4794"/>
+        <location line="-4927"/>
         <source>Empty database path provided</source>
         <translation>L&apos;emplacement de la base de données fourni est vide</translation>
     </message>
@@ -119,7 +119,7 @@
         <translation>Disque local</translation>
     </message>
     <message>
-        <location line="+154"/>
+        <location line="+156"/>
         <source>No device selected</source>
         <translation>Aucun périphérique sélectionné</translation>
     </message>
@@ -139,7 +139,7 @@
         <translation type="vanished">Copie de résultats</translation>
     </message>
     <message>
-        <location line="+301"/>
+        <location line="+423"/>
         <source>Case sensitive</source>
         <translation>Sensible à la casse</translation>
     </message>
@@ -175,12 +175,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3040"/>
+        <location line="+3049"/>
         <source>Size</source>
         <translation>Taille</translation>
     </message>
     <message>
-        <location line="-3039"/>
+        <location line="-3048"/>
         <source>Date</source>
         <translation>Date</translation>
     </message>
@@ -257,7 +257,7 @@
 (Panneau de sélection à gauche et liste déroulante)</translation>
     </message>
     <message>
-        <location line="+1315"/>
+        <location line="+1324"/>
         <source>Failed to duplicate device.</source>
         <translation>Échec de la duplication du périphérique.</translation>
     </message>
@@ -276,7 +276,7 @@
         <translation type="vanished">Le répertoire source n&apos;existe pas.</translation>
     </message>
     <message>
-        <location line="-3149"/>
+        <location line="-3158"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -288,20 +288,20 @@ Choisissez un autre nom et réessayez.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1187"/>
+        <location line="+1196"/>
         <location line="+111"/>
         <location line="+534"/>
         <source>A device operation is already running.</source>
         <translation>Une opération de périphérique est déjà en cours.</translation>
     </message>
     <message>
-        <location line="-1744"/>
-        <location line="+703"/>
+        <location line="-1753"/>
+        <location line="+712"/>
         <source>Create</source>
         <translation>Créer</translation>
     </message>
     <message>
-        <location line="-582"/>
+        <location line="-591"/>
         <source>Catalog creation was stopped.</source>
         <translation>La création du catalogue a été arrêtée.</translation>
     </message>
@@ -327,7 +327,7 @@ Choisissez un autre nom et réessayez.</translation>
         <translation>Virtuel</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+37"/>
         <source>Storage</source>
         <translation>Stockage</translation>
     </message>
@@ -556,24 +556,24 @@ Choisissez un autre nom.</translation>
         <translation>Annulé</translation>
     </message>
     <message>
-        <location line="-4145"/>
-        <location line="+4031"/>
+        <location line="-4276"/>
+        <location line="+4162"/>
         <source>Results Backup</source>
         <translation>Sauvegarde de résultats</translation>
     </message>
     <message>
-        <location line="-4031"/>
-        <location line="+4030"/>
+        <location line="-4162"/>
+        <location line="+4161"/>
         <source>Results Archive</source>
         <translation>Archive de résultats</translation>
     </message>
     <message>
-        <location line="-3155"/>
+        <location line="-3164"/>
         <source>The source folder does not exist.</source>
         <translation>Le dossier source n&apos;existe pas.</translation>
     </message>
     <message>
-        <location line="+1613"/>
+        <location line="+1622"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Inclure les sous-dossiers : %1 → %2</translation>
     </message>
@@ -1106,7 +1106,7 @@ Choisissez un autre nom.</translation>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+158"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+159"/>
         <source>Select a Storage</source>
         <translation>Sélectionner un stockage</translation>
     </message>
@@ -8477,7 +8477,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4076"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4085"/>
         <source>Exact Phrase</source>
         <translation>Phrase exacte</translation>
     </message>
@@ -8703,7 +8703,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
 <context>
     <name>PageSearchResultsForm</name>
     <message>
-        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+252"/>
+        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+253"/>
         <source>%1 duplicate(s) found</source>
         <translation>%1 doublon(s) trouvé(s)</translation>
     </message>
@@ -8754,7 +8754,13 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     </message>
     <message>
         <location line="+1"/>
-        <location line="+944"/>
+        <location line="+1035"/>
+        <source>Open with</source>
+        <translation>Ouvrir avec</translation>
+    </message>
+    <message>
+        <location line="-1034"/>
+        <location line="+949"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
         <translation>Vérifier les sommes de contrôle</translation>
@@ -8787,14 +8793,55 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Inclure les metadonnées</translation>
     </message>
     <message>
-        <location line="-998"/>
-        <location line="+635"/>
+        <location line="+17"/>
+        <location line="+76"/>
+        <source>Select the path</source>
+        <translation>Sélectionner l'emplacement</translation>
+    </message>
+    <message>
+        <location line="-43"/>
+        <source>Too many files to open at once: %1</source>
+        <translation>Trop de fichiers à ouvrir en une seule fois : %1</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The application could not be started: %1</source>
+        <translation>L&apos;application n&apos;a pas pu être démarrée : %1</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>Application</source>
+        <translation>Application</translation>
+    </message>
+    <message>
+        <location line="+23"/>
+        <source>Remove</source>
+        <translation>Supprimer</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>None of these files is available.</source>
+        <translation>Aucun de ces fichiers n&apos;est disponible.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>%1 file(s) not available will be left out.</source>
+        <translation>%1 fichier(s) non disponible(s) seront ignorés.</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location line="-1129"/>
+        <location line="+640"/>
         <location line="+305"/>
         <source>Move to Trash</source>
         <translation>Déplacer dans la corbeille</translation>
     </message>
     <message>
-        <location line="-1090"/>
+        <location line="-1096"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Le périphérique n&apos;est pas actif. Il est peut-être déconnecté, ou son emplacement a peut-être changé.</translation>
@@ -8805,33 +8852,33 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Dossier introuvable.</translation>
     </message>
     <message>
-        <location line="+134"/>
+        <location line="+135"/>
         <source>Extract Metadata</source>
         <translation>Extraire les métadonnées</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+771"/>
+        <location line="+776"/>
         <source>Delete</source>
         <translation>Supprimer</translation>
     </message>
     <message>
-        <location line="-716"/>
+        <location line="-719"/>
         <source>Run process on all results</source>
         <translation>Exécuter le processus sur tous les résultats</translation>
     </message>
     <message>
-        <location line="-181"/>
+        <location line="-184"/>
         <source>Exported to: %1</source>
         <translation>Exporté vers : %1</translation>
     </message>
     <message>
-        <location line="+191"/>
+        <location line="+194"/>
         <source>Export failed — no results or write error</source>
         <translation>Échec de l&apos;export — aucun résultat ou erreur d&apos;écriture</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+13"/>
         <source>Results exported to catalog: %1</source>
         <translation>Résultats exportés vers le catalogue : %1</translation>
     </message>
@@ -8911,8 +8958,8 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation type="vanished">Calculer la somme de contrôle (SHA-256)</translation>
     </message>
     <message>
-        <location line="-674"/>
-        <location line="+728"/>
+        <location line="-680"/>
+        <location line="+734"/>
         <location line="+47"/>
         <source>File not found or could not be read</source>
         <translation>Fichier introuvable ou illisible</translation>
@@ -9004,11 +9051,12 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <message>
         <location line="+5"/>
         <location line="+56"/>
+        <location line="+353"/>
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location line="-45"/>
+        <location line="-398"/>
         <source>Checksum saved to database</source>
         <translation>Somme de contrôle enregistrée dans la base de données</translation>
     </message>

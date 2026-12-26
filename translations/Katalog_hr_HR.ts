@@ -4,15 +4,15 @@
 <context>
     <name>AppManager</name>
     <message>
-        <location filename="../qt_quick/appmanager.cpp" line="+176"/>
+        <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5195"/>
+        <location line="+5329"/>
         <source>Search</source>
         <translation>Pretraži</translation>
     </message>
     <message>
-        <location line="-5315"/>
+        <location line="-5449"/>
         <source>Stopped</source>
         <translation>Zaustavljeno</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3585"/>
+        <location line="+3719"/>
         <source>Evaluated</source>
         <translation>Ocijenjeno</translation>
     </message>
     <message>
-        <location line="-3703"/>
+        <location line="-3837"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,8 +45,8 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2462"/>
-        <location line="+678"/>
+        <location line="+2587"/>
+        <location line="+687"/>
         <location line="+26"/>
         <location line="+20"/>
         <location line="+382"/>
@@ -68,8 +68,8 @@
         <translation>U tijeku</translation>
     </message>
     <message>
-        <location line="-5196"/>
-        <location line="+4283"/>
+        <location line="-5330"/>
+        <location line="+4417"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Završeno</translation>
     </message>
     <message>
-        <location line="-4794"/>
+        <location line="-4927"/>
         <source>Empty database path provided</source>
         <translation>Navedena prazna putanja baze podataka</translation>
     </message>
@@ -119,7 +119,7 @@
         <translation>Lokalni disk</translation>
     </message>
     <message>
-        <location line="+154"/>
+        <location line="+156"/>
         <source>No device selected</source>
         <translation>Nije odabran uređaj</translation>
     </message>
@@ -139,7 +139,7 @@
         <translation type="vanished">Kopija rezultata</translation>
     </message>
     <message>
-        <location line="+301"/>
+        <location line="+423"/>
         <source>Case sensitive</source>
         <translation>Razlikuj velika i mala slova</translation>
     </message>
@@ -175,12 +175,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3040"/>
+        <location line="+3049"/>
         <source>Size</source>
         <translation>Veličina</translation>
     </message>
     <message>
-        <location line="-3039"/>
+        <location line="-3048"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
@@ -257,7 +257,7 @@
 (Ploča za odabir lijevo i padajući popis)</translation>
     </message>
     <message>
-        <location line="+1315"/>
+        <location line="+1324"/>
         <source>Failed to duplicate device.</source>
         <translation>Dupliciranje uređaja nije uspjelo.</translation>
     </message>
@@ -276,7 +276,7 @@
         <translation type="vanished">Izvorni direktorij ne postoji.</translation>
     </message>
     <message>
-        <location line="-3149"/>
+        <location line="-3158"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -288,20 +288,20 @@ Odaberite drugi naziv i pokušajte ponovno.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1187"/>
+        <location line="+1196"/>
         <location line="+111"/>
         <location line="+534"/>
         <source>A device operation is already running.</source>
         <translation>Operacija uređaja se već izvršava.</translation>
     </message>
     <message>
-        <location line="-1744"/>
-        <location line="+703"/>
+        <location line="-1753"/>
+        <location line="+712"/>
         <source>Create</source>
         <translation>Stvori</translation>
     </message>
     <message>
-        <location line="-582"/>
+        <location line="-591"/>
         <source>Catalog creation was stopped.</source>
         <translation>Stvaranje kataloga je zaustavljeno.</translation>
     </message>
@@ -327,7 +327,7 @@ Odaberite drugi naziv i pokušajte ponovno.</translation>
         <translation>Virtualan</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+37"/>
         <source>Storage</source>
         <translation>Pohranište</translation>
     </message>
@@ -556,24 +556,24 @@ Odaberite drugi naziv.</translation>
         <translation>Otkazano</translation>
     </message>
     <message>
-        <location line="-4145"/>
-        <location line="+4031"/>
+        <location line="-4276"/>
+        <location line="+4162"/>
         <source>Results Backup</source>
         <translation>Sigurnosna kopija rezultata</translation>
     </message>
     <message>
-        <location line="-4031"/>
-        <location line="+4030"/>
+        <location line="-4162"/>
+        <location line="+4161"/>
         <source>Results Archive</source>
         <translation>Arhiva rezultata</translation>
     </message>
     <message>
-        <location line="-3155"/>
+        <location line="-3164"/>
         <source>The source folder does not exist.</source>
         <translation>Izvorna mapa ne postoji.</translation>
     </message>
     <message>
-        <location line="+1613"/>
+        <location line="+1622"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Uključi podmape: %1 → %2</translation>
     </message>
@@ -1106,7 +1106,7 @@ Odaberite drugi naziv.</translation>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+158"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+159"/>
         <source>Select a Storage</source>
         <translation>Odaberite pohranu</translation>
     </message>
@@ -8476,7 +8476,7 @@ Provjerite je li izvorna mapa (%1) ispravna ili je li uređaj montiran u izvornu
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4076"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4085"/>
         <source>Exact Phrase</source>
         <translation>Točna fraza</translation>
     </message>
@@ -8702,7 +8702,7 @@ Provjerite je li izvorna mapa (%1) ispravna ili je li uređaj montiran u izvornu
 <context>
     <name>PageSearchResultsForm</name>
     <message>
-        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+252"/>
+        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+253"/>
         <source>%1 duplicate(s) found</source>
         <translation>Pronađeno %1 duplikat(a)</translation>
     </message>
@@ -8753,7 +8753,13 @@ Provjerite je li izvorna mapa (%1) ispravna ili je li uređaj montiran u izvornu
     </message>
     <message>
         <location line="+1"/>
-        <location line="+944"/>
+        <location line="+1035"/>
+        <source>Open with</source>
+        <translation>Otvori pomoću</translation>
+    </message>
+    <message>
+        <location line="-1034"/>
+        <location line="+949"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
         <translation>Provjeri kontrolne zbroje</translation>
@@ -8786,14 +8792,55 @@ Provjerite je li izvorna mapa (%1) ispravna ili je li uređaj montiran u izvornu
         <translation>Uključi metapodatke</translation>
     </message>
     <message>
-        <location line="-998"/>
-        <location line="+635"/>
+        <location line="+17"/>
+        <location line="+76"/>
+        <source>Select the path</source>
+        <translation>Odaberi putanju</translation>
+    </message>
+    <message>
+        <location line="-43"/>
+        <source>Too many files to open at once: %1</source>
+        <translation>Previše datoteka za istovremeno otvaranje: %1</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The application could not be started: %1</source>
+        <translation>Aplikaciju nije bilo moguće pokrenuti: %1</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>Application</source>
+        <translation>Aplikacija</translation>
+    </message>
+    <message>
+        <location line="+23"/>
+        <source>Remove</source>
+        <translation>Ukloni</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>None of these files is available.</source>
+        <translation>Nijedna od ovih datoteka nije dostupna.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>%1 file(s) not available will be left out.</source>
+        <translation>Nedostupne datoteke bit će izostavljene: %1</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>OK</source>
+        <translation>U redu</translation>
+    </message>
+    <message>
+        <location line="-1129"/>
+        <location line="+640"/>
         <location line="+305"/>
         <source>Move to Trash</source>
         <translation>Premjesti u smeće</translation>
     </message>
     <message>
-        <location line="-1090"/>
+        <location line="-1096"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Uređaj nije aktivan. Možda je odspojen ili je njegova putanja promijenjena.</translation>
@@ -8804,33 +8851,33 @@ Provjerite je li izvorna mapa (%1) ispravna ili je li uređaj montiran u izvornu
         <translation>Mapa nije pronađena.</translation>
     </message>
     <message>
-        <location line="+134"/>
+        <location line="+135"/>
         <source>Extract Metadata</source>
         <translation>Izdvoji metapodatke</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+771"/>
+        <location line="+776"/>
         <source>Delete</source>
         <translation>Obriši</translation>
     </message>
     <message>
-        <location line="-716"/>
+        <location line="-719"/>
         <source>Run process on all results</source>
         <translation>Pokreni proces na svim rezultatima</translation>
     </message>
     <message>
-        <location line="-181"/>
+        <location line="-184"/>
         <source>Exported to: %1</source>
         <translation>Izvezeno u: %1</translation>
     </message>
     <message>
-        <location line="+191"/>
+        <location line="+194"/>
         <source>Export failed — no results or write error</source>
         <translation>Izvoz nije uspio — nema rezultata ili pogreška pri pisanju</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+13"/>
         <source>Results exported to catalog: %1</source>
         <translation>Rezultati izvezeni u katalog: %1</translation>
     </message>
@@ -8910,8 +8957,8 @@ Provjerite je li izvorna mapa (%1) ispravna ili je li uređaj montiran u izvornu
         <translation type="vanished">Izračunaj kontrolni zbroj (SHA-256)</translation>
     </message>
     <message>
-        <location line="-674"/>
-        <location line="+728"/>
+        <location line="-680"/>
+        <location line="+734"/>
         <location line="+47"/>
         <source>File not found or could not be read</source>
         <translation>Datoteka nije pronađena ili se ne može pročitati</translation>
@@ -9003,11 +9050,12 @@ Provjerite je li izvorna mapa (%1) ispravna ili je li uređaj montiran u izvornu
     <message>
         <location line="+5"/>
         <location line="+56"/>
+        <location line="+353"/>
         <source>Cancel</source>
         <translation>Odustani</translation>
     </message>
     <message>
-        <location line="-45"/>
+        <location line="-398"/>
         <source>Checksum saved to database</source>
         <translation>Kontrolni zbroj spremljen u bazu podataka</translation>
     </message>

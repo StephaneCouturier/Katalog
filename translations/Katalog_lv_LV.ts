@@ -4,15 +4,15 @@
 <context>
     <name>AppManager</name>
     <message>
-        <location filename="../qt_quick/appmanager.cpp" line="+176"/>
+        <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5195"/>
+        <location line="+5329"/>
         <source>Search</source>
         <translation>Meklēt</translation>
     </message>
     <message>
-        <location line="-5315"/>
+        <location line="-5449"/>
         <source>Stopped</source>
         <translation>Apstādināts</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3585"/>
+        <location line="+3719"/>
         <source>Evaluated</source>
         <translation>Novērtēts</translation>
     </message>
     <message>
-        <location line="-3703"/>
+        <location line="-3837"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,8 +45,8 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2462"/>
-        <location line="+678"/>
+        <location line="+2587"/>
+        <location line="+687"/>
         <location line="+26"/>
         <location line="+20"/>
         <location line="+382"/>
@@ -68,8 +68,8 @@
         <translation>Procesā</translation>
     </message>
     <message>
-        <location line="-5196"/>
-        <location line="+4283"/>
+        <location line="-5330"/>
+        <location line="+4417"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Pabeigts</translation>
     </message>
     <message>
-        <location line="-4794"/>
+        <location line="-4927"/>
         <source>Empty database path provided</source>
         <translation>Norādīts tukšs datubāzes ceļš</translation>
     </message>
@@ -119,7 +119,7 @@
         <translation>Lokālais disks</translation>
     </message>
     <message>
-        <location line="+154"/>
+        <location line="+156"/>
         <source>No device selected</source>
         <translation>Nav atlasīta ierīce</translation>
     </message>
@@ -139,7 +139,7 @@
         <translation type="vanished">Rezultātu kopija</translation>
     </message>
     <message>
-        <location line="+301"/>
+        <location line="+423"/>
         <source>Case sensitive</source>
         <translation>Reģistrjutīgs</translation>
     </message>
@@ -175,12 +175,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3040"/>
+        <location line="+3049"/>
         <source>Size</source>
         <translation>Izmērs</translation>
     </message>
     <message>
-        <location line="-3039"/>
+        <location line="-3048"/>
         <source>Date</source>
         <translation>Datums</translation>
     </message>
@@ -257,7 +257,7 @@
 (Atlases panelis pa kreisi un nolaižamais saraksts)</translation>
     </message>
     <message>
-        <location line="+1315"/>
+        <location line="+1324"/>
         <source>Failed to duplicate device.</source>
         <translation>Neizdevās dublēt ierīci.</translation>
     </message>
@@ -276,7 +276,7 @@
         <translation type="vanished">Avota direktorija nepastāv.</translation>
     </message>
     <message>
-        <location line="-3149"/>
+        <location line="-3158"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -288,20 +288,20 @@ Izvēlieties citu nosaukumu un mēģiniet vēlreiz.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1187"/>
+        <location line="+1196"/>
         <location line="+111"/>
         <location line="+534"/>
         <source>A device operation is already running.</source>
         <translation>Ierīces darbība jau darbojas.</translation>
     </message>
     <message>
-        <location line="-1744"/>
-        <location line="+703"/>
+        <location line="-1753"/>
+        <location line="+712"/>
         <source>Create</source>
         <translation>Izveidot</translation>
     </message>
     <message>
-        <location line="-582"/>
+        <location line="-591"/>
         <source>Catalog creation was stopped.</source>
         <translation>Kataloga izveide tika apturēta.</translation>
     </message>
@@ -327,7 +327,7 @@ Izvēlieties citu nosaukumu un mēģiniet vēlreiz.</translation>
         <translation>Virtuāls</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+37"/>
         <source>Storage</source>
         <translation>Krātuve</translation>
     </message>
@@ -556,24 +556,24 @@ Izvēlieties citu nosaukumu.</translation>
         <translation>Atcelts</translation>
     </message>
     <message>
-        <location line="-4145"/>
-        <location line="+4031"/>
+        <location line="-4276"/>
+        <location line="+4162"/>
         <source>Results Backup</source>
         <translation>Rezultātu dublējumkopija</translation>
     </message>
     <message>
-        <location line="-4031"/>
-        <location line="+4030"/>
+        <location line="-4162"/>
+        <location line="+4161"/>
         <source>Results Archive</source>
         <translation>Rezultātu arhīvs</translation>
     </message>
     <message>
-        <location line="-3155"/>
+        <location line="-3164"/>
         <source>The source folder does not exist.</source>
         <translation>Avota mape nepastāv.</translation>
     </message>
     <message>
-        <location line="+1613"/>
+        <location line="+1622"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Iekļaut apakšmapes: %1 → %2</translation>
     </message>
@@ -1106,7 +1106,7 @@ Izvēlieties citu nosaukumu.</translation>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+158"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+159"/>
         <source>Select a Storage</source>
         <translation>Atlasiet krātuvi</translation>
     </message>
@@ -8476,7 +8476,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4076"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4085"/>
         <source>Exact Phrase</source>
         <translation>Precīza frāze</translation>
     </message>
@@ -8702,7 +8702,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
 <context>
     <name>PageSearchResultsForm</name>
     <message>
-        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+252"/>
+        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+253"/>
         <source>%1 duplicate(s) found</source>
         <translation>Atrasti %1 dublikāti</translation>
     </message>
@@ -8753,7 +8753,13 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     </message>
     <message>
         <location line="+1"/>
-        <location line="+944"/>
+        <location line="+1035"/>
+        <source>Open with</source>
+        <translation>Atvērt ar</translation>
+    </message>
+    <message>
+        <location line="-1034"/>
+        <location line="+949"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
         <translation>Pārbaudīt kontrolsummas</translation>
@@ -8786,14 +8792,55 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Iekļaut metadatus</translation>
     </message>
     <message>
-        <location line="-998"/>
-        <location line="+635"/>
+        <location line="+17"/>
+        <location line="+76"/>
+        <source>Select the path</source>
+        <translation>Izvēlēties ceļu</translation>
+    </message>
+    <message>
+        <location line="-43"/>
+        <source>Too many files to open at once: %1</source>
+        <translation>Pārāk daudz failu, lai tos atvērtu vienlaikus: %1</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The application could not be started: %1</source>
+        <translation>Lietotni nevarēja palaist: %1</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>Application</source>
+        <translation>Lietotne</translation>
+    </message>
+    <message>
+        <location line="+23"/>
+        <source>Remove</source>
+        <translation>Noņemt</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>None of these files is available.</source>
+        <translation>Neviens no šiem failiem nav pieejams.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>%1 file(s) not available will be left out.</source>
+        <translation>Nepieejamie faili tiks izlaisti: %1</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>OK</source>
+        <translation>Labi</translation>
+    </message>
+    <message>
+        <location line="-1129"/>
+        <location line="+640"/>
         <location line="+305"/>
         <source>Move to Trash</source>
         <translation>Pārvietot uz miskasti</translation>
     </message>
     <message>
-        <location line="-1090"/>
+        <location line="-1096"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Ierīce nav aktīva. Tā, iespējams, ir atvienota, vai arī ir mainījies tās ceļš.</translation>
@@ -8804,33 +8851,33 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Mape nav atrasta.</translation>
     </message>
     <message>
-        <location line="+134"/>
+        <location line="+135"/>
         <source>Extract Metadata</source>
         <translation>Izvilkt metadatus</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+771"/>
+        <location line="+776"/>
         <source>Delete</source>
         <translation>Dzēst</translation>
     </message>
     <message>
-        <location line="-716"/>
+        <location line="-719"/>
         <source>Run process on all results</source>
         <translation>Palaist procesu visiem rezultātiem</translation>
     </message>
     <message>
-        <location line="-181"/>
+        <location line="-184"/>
         <source>Exported to: %1</source>
         <translation>Eksportēts uz: %1</translation>
     </message>
     <message>
-        <location line="+191"/>
+        <location line="+194"/>
         <source>Export failed — no results or write error</source>
         <translation>Eksports neizdevās — nav rezultātu vai rakstīšanas kļūda</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+13"/>
         <source>Results exported to catalog: %1</source>
         <translation>Rezultāti eksportēti uz katalogu: %1</translation>
     </message>
@@ -8910,8 +8957,8 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation type="vanished">Aprēķināt kontrolsummu (SHA-256)</translation>
     </message>
     <message>
-        <location line="-674"/>
-        <location line="+728"/>
+        <location line="-680"/>
+        <location line="+734"/>
         <location line="+47"/>
         <source>File not found or could not be read</source>
         <translation>Fails nav atrasts vai to nevarēja nolasīt</translation>
@@ -9003,11 +9050,12 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     <message>
         <location line="+5"/>
         <location line="+56"/>
+        <location line="+353"/>
         <source>Cancel</source>
         <translation>Atcelt</translation>
     </message>
     <message>
-        <location line="-45"/>
+        <location line="-398"/>
         <source>Checksum saved to database</source>
         <translation>Kontrolsumma saglabāta datu bāzē</translation>
     </message>

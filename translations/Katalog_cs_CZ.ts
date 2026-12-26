@@ -4,15 +4,15 @@
 <context>
     <name>AppManager</name>
     <message>
-        <location filename="../qt_quick/appmanager.cpp" line="+176"/>
+        <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5195"/>
+        <location line="+5329"/>
         <source>Search</source>
         <translation>Vyhledávání</translation>
     </message>
     <message>
-        <location line="-5315"/>
+        <location line="-5449"/>
         <source>Stopped</source>
         <translation>Zastaveno</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3585"/>
+        <location line="+3719"/>
         <source>Evaluated</source>
         <translation>Vyhodnoceno</translation>
     </message>
     <message>
-        <location line="-3703"/>
+        <location line="-3837"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,8 +45,8 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2462"/>
-        <location line="+678"/>
+        <location line="+2587"/>
+        <location line="+687"/>
         <location line="+26"/>
         <location line="+20"/>
         <location line="+382"/>
@@ -68,8 +68,8 @@
         <translation>Probíhá</translation>
     </message>
     <message>
-        <location line="-5196"/>
-        <location line="+4283"/>
+        <location line="-5330"/>
+        <location line="+4417"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Dokončeno</translation>
     </message>
     <message>
-        <location line="-4794"/>
+        <location line="-4927"/>
         <source>Empty database path provided</source>
         <translation>Byla zadána prázdná cesta k databázi</translation>
     </message>
@@ -119,7 +119,7 @@
         <translation>Lokální disk</translation>
     </message>
     <message>
-        <location line="+154"/>
+        <location line="+156"/>
         <source>No device selected</source>
         <translation>Není vybráno žádné zařízení</translation>
     </message>
@@ -139,7 +139,7 @@
         <translation type="vanished">Kopie výsledků</translation>
     </message>
     <message>
-        <location line="+301"/>
+        <location line="+423"/>
         <source>Case sensitive</source>
         <translation>Rozlišovat velikost písmen</translation>
     </message>
@@ -175,12 +175,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3040"/>
+        <location line="+3049"/>
         <source>Size</source>
         <translation>Velikost</translation>
     </message>
     <message>
-        <location line="-3039"/>
+        <location line="-3048"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
@@ -257,7 +257,7 @@
 (Panel výběru vlevo a rozevírací seznam)</translation>
     </message>
     <message>
-        <location line="+1315"/>
+        <location line="+1324"/>
         <source>Failed to duplicate device.</source>
         <translation>Duplikování zařízení se nezdařilo.</translation>
     </message>
@@ -276,7 +276,7 @@
         <translation type="vanished">Zdrojový adresář neexistuje.</translation>
     </message>
     <message>
-        <location line="-3149"/>
+        <location line="-3158"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -288,20 +288,20 @@ Zvolte jiný název a zkuste to znovu.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1187"/>
+        <location line="+1196"/>
         <location line="+111"/>
         <location line="+534"/>
         <source>A device operation is already running.</source>
         <translation>Operace zařízení již běží.</translation>
     </message>
     <message>
-        <location line="-1744"/>
-        <location line="+703"/>
+        <location line="-1753"/>
+        <location line="+712"/>
         <source>Create</source>
         <translation>Vytvořit</translation>
     </message>
     <message>
-        <location line="-582"/>
+        <location line="-591"/>
         <source>Catalog creation was stopped.</source>
         <translation>Vytváření katalogu bylo zastaveno.</translation>
     </message>
@@ -327,7 +327,7 @@ Zvolte jiný název a zkuste to znovu.</translation>
         <translation>Virtuální</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+37"/>
         <source>Storage</source>
         <translation>Úložiště</translation>
     </message>
@@ -556,24 +556,24 @@ Zvolte jiný název.</translation>
         <translation>Zrušeno</translation>
     </message>
     <message>
-        <location line="-4145"/>
-        <location line="+4031"/>
+        <location line="-4276"/>
+        <location line="+4162"/>
         <source>Results Backup</source>
         <translation>Záloha výsledků</translation>
     </message>
     <message>
-        <location line="-4031"/>
-        <location line="+4030"/>
+        <location line="-4162"/>
+        <location line="+4161"/>
         <source>Results Archive</source>
         <translation>Archiv výsledků</translation>
     </message>
     <message>
-        <location line="-3155"/>
+        <location line="-3164"/>
         <source>The source folder does not exist.</source>
         <translation>Zdrojová složka neexistuje.</translation>
     </message>
     <message>
-        <location line="+1613"/>
+        <location line="+1622"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Zahrnout podsložky: %1 → %2</translation>
     </message>
@@ -1106,7 +1106,7 @@ Zvolte jiný název.</translation>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+158"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+159"/>
         <source>Select a Storage</source>
         <translation>Vyberte úložiště</translation>
     </message>
@@ -8476,7 +8476,7 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4076"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4085"/>
         <source>Exact Phrase</source>
         <translation>Přesná fráze</translation>
     </message>
@@ -8702,7 +8702,7 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
 <context>
     <name>PageSearchResultsForm</name>
     <message>
-        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+252"/>
+        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+253"/>
         <source>%1 duplicate(s) found</source>
         <translation>Nalezeno %1 duplicit</translation>
     </message>
@@ -8753,7 +8753,13 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
     </message>
     <message>
         <location line="+1"/>
-        <location line="+944"/>
+        <location line="+1035"/>
+        <source>Open with</source>
+        <translation>Otevřít pomocí</translation>
+    </message>
+    <message>
+        <location line="-1034"/>
+        <location line="+949"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
         <translation>Ověřit kontrolní součty</translation>
@@ -8786,14 +8792,55 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
         <translation>Zahrnout metadata</translation>
     </message>
     <message>
-        <location line="-998"/>
-        <location line="+635"/>
+        <location line="+17"/>
+        <location line="+76"/>
+        <source>Select the path</source>
+        <translation>Vyberte cestu</translation>
+    </message>
+    <message>
+        <location line="-43"/>
+        <source>Too many files to open at once: %1</source>
+        <translation>Příliš mnoho souborů k otevření najednou: %1</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The application could not be started: %1</source>
+        <translation>Aplikaci se nepodařilo spustit: %1</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>Application</source>
+        <translation>Aplikace</translation>
+    </message>
+    <message>
+        <location line="+23"/>
+        <source>Remove</source>
+        <translation>Odebrat</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>None of these files is available.</source>
+        <translation>Žádný z těchto souborů není k dispozici.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>%1 file(s) not available will be left out.</source>
+        <translation>Nedostupné soubory budou vynechány: %1</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location line="-1129"/>
+        <location line="+640"/>
         <location line="+305"/>
         <source>Move to Trash</source>
         <translation>Přesunout do koše</translation>
     </message>
     <message>
-        <location line="-1090"/>
+        <location line="-1096"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Zařízení není aktivní. Může být odpojeno nebo se změnila jeho cesta.</translation>
@@ -8804,33 +8851,33 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
         <translation>Složka nebyla nalezena.</translation>
     </message>
     <message>
-        <location line="+134"/>
+        <location line="+135"/>
         <source>Extract Metadata</source>
         <translation>Extrahovat metadata</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+771"/>
+        <location line="+776"/>
         <source>Delete</source>
         <translation>Smazat</translation>
     </message>
     <message>
-        <location line="-716"/>
+        <location line="-719"/>
         <source>Run process on all results</source>
         <translation>Spusťte proces u všech výsledků</translation>
     </message>
     <message>
-        <location line="-181"/>
+        <location line="-184"/>
         <source>Exported to: %1</source>
         <translation>Exportováno do: %1</translation>
     </message>
     <message>
-        <location line="+191"/>
+        <location line="+194"/>
         <source>Export failed — no results or write error</source>
         <translation>Export selhal — žádné výsledky nebo chyba zápisu</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+13"/>
         <source>Results exported to catalog: %1</source>
         <translation>Výsledky exportovány do katalogu: %1</translation>
     </message>
@@ -8910,8 +8957,8 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
         <translation type="vanished">Vypočítat kontrolní součet (SHA-256)</translation>
     </message>
     <message>
-        <location line="-674"/>
-        <location line="+728"/>
+        <location line="-680"/>
+        <location line="+734"/>
         <location line="+47"/>
         <source>File not found or could not be read</source>
         <translation>Soubor nebyl nalezen nebo jej nelze přečíst</translation>
@@ -9003,11 +9050,12 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
     <message>
         <location line="+5"/>
         <location line="+56"/>
+        <location line="+353"/>
         <source>Cancel</source>
         <translation>Zrušit</translation>
     </message>
     <message>
-        <location line="-45"/>
+        <location line="-398"/>
         <source>Checksum saved to database</source>
         <translation>Kontrolní součet uložen do databáze</translation>
     </message>

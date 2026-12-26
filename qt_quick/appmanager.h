@@ -584,6 +584,19 @@ public slots:
     Q_INVOKABLE int          batchDeleteSearchResults();
     Q_INVOKABLE QVariantMap  batchVerifyChecksums();
     Q_INVOKABLE QVariantMap  batchGetMetadata();
+    // "Open with": all file results in one application chosen by the user (SRS-F21, SRS-F22).
+    // False only in the Flatpak version without the permission to start host applications (SRS-C9).
+    Q_INVOKABLE bool         canOpenWithApplication() const;
+    // A Flatpak file picker returns a sandbox path: there, only a command can be given.
+    Q_INVOKABLE bool         canPickApplicationFile() const;
+    // Applications already used, most recent first.
+    Q_INVOKABLE QStringList  openWithApplications() const;
+    Q_INVOKABLE void         removeOpenWithApplication(const QString &command);
+    // { total, available }: results as distinct files, and those that can be reached now.
+    Q_INVOKABLE QVariantMap  openWithFileCounts() const;
+    // `command` is a program file or a command line. Returns "" when started, else
+    // "no-files", "too-many" or "not-started" (codes, worded by the page).
+    Q_INVOKABLE QString      openSearchResultsWith(const QString &command);
 
     // Single-file operations from context menu
     Q_INVOKABLE bool    moveFileToTrash(const QString &fullPath);

@@ -788,6 +788,7 @@ Item {
         // buttons inside this same button box, so they sort after every
         // role-carrying button and would always land right of Cancel.
         footer: Controls.DialogButtonBox {
+            background: null   // no grey strip, as in Kirigami's own dialogs
             Controls.Button {
                 text: qsTr("Delete")
                 icon.name: "edit-delete"
@@ -876,6 +877,7 @@ Item {
         // buttons inside this same button box, so they sort after every
         // role-carrying button and would always land right of Cancel.
         footer: Controls.DialogButtonBox {
+            background: null   // no grey strip, as in Kirigami's own dialogs
             Controls.Button {
                 text: qsTr("Update Checksum")
                 icon.name: "document-save"

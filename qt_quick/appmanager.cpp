@@ -29,6 +29,11 @@
 #include <QSysInfo>
 #include <QLocale>
 #include <kcoreaddons_version.h>
+#include <QProcess>
+#include <QProcessEnvironment>
+#ifdef Q_OS_UNIX
+#include <unistd.h>
+#endif
 
 namespace {
 
@@ -54,6 +59,81 @@ static bool isResultsLinkType(const QString &type)
 static bool isArchiveLinkType(const QString &type)
 {
     return type == QLatin1String("Archive") || type == kResultsArchiveType;
+}
+
+// Settings key of the applications used by "Open with" (SRS-F22)
+const QString kOpenWithApplicationsKey = QStringLiteral("Search/OpenWithApplications");
+
+bool isFlatpak()
+{
+    return qEnvironmentVariableIsSet("FLATPAK_ID") || QFile::exists(QStringLiteral("/.flatpak-info"));
+}
+
+// Whether the user granted this Flatpak the right to start host applications (SRS-C9).
+bool flatpakCanStartHostApplications()
+{
+    QFile info(QStringLiteral("/.flatpak-info"));
+    if (!info.open(QIODevice::ReadOnly | QIODevice::Text))
+        return false;
+    bool inSessionBusPolicy = false;
+    const QStringList lines = QString::fromUtf8(info.readAll()).split(QLatin1Char('\n'));
+    for (const QString &line : lines) {
+        if (line.startsWith(QLatin1Char('[')))
+            inSessionBusPolicy = line.trimmed() == QLatin1String("[Session Bus Policy]");
+        else if (inSessionBusPolicy && (line.trimmed() == QLatin1String("org.freedesktop.Flatpak=talk")
+                                        || line.trimmed() == QLatin1String("org.freedesktop.Flatpak=own")))
+            return true;
+    }
+    return false;
+}
+
+// Environment for a started application. The AppImage launcher points several variables
+// at its bundled libraries and plugins; another application must not load those (SRS-C9).
+QProcessEnvironment externalApplicationEnvironment()
+{
+    QProcessEnvironment env = QProcessEnvironment::systemEnvironment();
+    const QString appDir = env.value(QStringLiteral("APPDIR"));
+    if (appDir.isEmpty() || !env.contains(QStringLiteral("APPIMAGE")))
+        return env;
+    const QStringList pathVariables{"PATH", "LD_LIBRARY_PATH", "QT_PLUGIN_PATH",
+                                    "QML2_IMPORT_PATH", "QML_IMPORT_PATH", "XDG_DATA_DIRS"};
+    for (const QString &name : pathVariables) {
+        QStringList kept;
+        const QStringList entries = env.value(name).split(QLatin1Char(':'), Qt::SkipEmptyParts);
+        for (const QString &entry : entries) {
+            if (entry != appDir && !entry.startsWith(appDir + QLatin1Char('/')))
+                kept << entry;
+        }
+        if (kept.isEmpty())
+            env.remove(name);
+        else
+            env.insert(name, kept.join(QLatin1Char(':')));
+    }
+    if (env.value(QStringLiteral("QT_QPA_PLATFORMTHEME")) == QLatin1String("xdgdesktopportal"))
+        env.remove(QStringLiteral("QT_QPA_PLATFORMTHEME"));
+    return env;
+}
+
+// Whether the system accepts a command line of this size, so a list is never cut (SRS-C9).
+bool commandLineFits(const QString &program, const QStringList &arguments, const QProcessEnvironment &env)
+{
+#ifdef Q_OS_WIN
+    Q_UNUSED(env)
+    qint64 size = program.size() + 3;
+    for (const QString &argument : arguments)
+        size += argument.size() + 3;              // quotes and separator
+    return size < 32000;                          // CreateProcess allows 32767 characters
+#else
+    const qint64 perItem = 1 + qint64(sizeof(char *));
+    qint64 size = 2 * program.toLocal8Bit().size() + 2 * perItem;
+    for (const QString &argument : arguments)
+        size += argument.toLocal8Bit().size() + perItem;
+    const QStringList variables = env.toStringList();
+    for (const QString &variable : variables)
+        size += variable.toLocal8Bit().size() + perItem;
+    const long limit = sysconf(_SC_ARG_MAX);
+    return size < (limit > 0 ? qint64(limit) : 131072) - 4096;
+#endif
 }
 
 // Render a stored search phrase or exclude string for a single-line display.
@@ -1886,6 +1966,128 @@ int AppManager::batchDeleteSearchResults()
             ++count;
     }
     return count;
+}
+//----------------------------------------------------------------------
+bool AppManager::canOpenWithApplication() const
+{
+    return !isFlatpak() || flatpakCanStartHostApplications();
+}
+//----------------------------------------------------------------------
+bool AppManager::canPickApplicationFile() const
+{
+    return !isFlatpak();
+}
+//----------------------------------------------------------------------
+QStringList AppManager::openWithApplications() const
+{
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    return settings.value(kOpenWithApplicationsKey).toStringList();
+}
+//----------------------------------------------------------------------
+void AppManager::removeOpenWithApplication(const QString &command)
+{
+    QStringList applications = openWithApplications();
+    applications.removeAll(command);
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    if (applications.isEmpty())
+        settings.remove(kOpenWithApplicationsKey);
+    else
+        settings.setValue(kOpenWithApplicationsKey, applications);
+}
+//----------------------------------------------------------------------
+// The file results as distinct full paths; empty for folders-only results (SRS-F21).
+static QStringList searchResultFilePaths(const Search *search)
+{
+    QStringList paths;
+    if (!search || (search->searchOnFolderCriteria && search->showFoldersOnly))
+        return paths;
+    for (int i = 0; i < search->fileNames.size(); ++i)
+        paths << search->filePaths.value(i) + "/" + search->fileNames.value(i);
+    paths.removeDuplicates();   // the same file can be listed by two catalogs
+    return paths;
+}
+//----------------------------------------------------------------------
+QVariantMap AppManager::openWithFileCounts() const
+{
+    const QStringList paths = searchResultFilePaths(searchObject);
+    int available = 0;
+    for (const QString &path : paths) {
+        if (QFileInfo(path).isFile())
+            ++available;
+    }
+    return { { "total", int(paths.size()) }, { "available", available } };
+}
+//----------------------------------------------------------------------
+QString AppManager::openSearchResultsWith(const QString &command)
+{
+    const QString entry = command.trimmed();
+    if (entry.isEmpty() || !canOpenWithApplication())
+        return QStringLiteral("not-started");
+
+    QStringList files;
+    const QStringList paths = searchResultFilePaths(searchObject);
+    for (const QString &path : paths) {
+        if (QFileInfo(path).isFile())
+            files << path;
+    }
+    if (files.isEmpty())
+        return QStringLiteral("no-files");
+
+    // A program file is taken whole, as its path may hold spaces; anything else is a
+    // command with optional arguments. No shell is involved (SRS-C9).
+    QString program;
+    QStringList arguments;
+    if (QFileInfo::exists(entry)) {
+        program = entry;
+    } else {
+        arguments = QProcess::splitCommand(entry);
+        if (arguments.isEmpty())
+            return QStringLiteral("not-started");
+        program = arguments.takeFirst();
+    }
+
+#ifdef Q_OS_MACOS
+    // An application bundle is a folder: macOS starts it through "open".
+    if (program.endsWith(QLatin1String(".app"))) {
+        if (!QFileInfo::exists(program))
+            return QStringLiteral("not-started");
+        arguments = QStringList{QStringLiteral("-a"), program};
+        program = QStringLiteral("/usr/bin/open");
+    }
+#endif
+
+    if (isFlatpak()) {
+        // flatpak-spawn starts even when the host has no such program: check first.
+        QProcess check;
+        check.start(QStringLiteral("flatpak-spawn"),
+                    {"--host", "sh", "-c", "command -v \"$1\"", "sh", program});
+        if (!check.waitForFinished(5000) || check.exitStatus() != QProcess::NormalExit
+            || check.exitCode() != 0)
+            return QStringLiteral("not-started");
+        arguments.prepend(program);
+        arguments.prepend(QStringLiteral("--host"));
+        program = QStringLiteral("flatpak-spawn");
+    }
+
+    arguments += files;
+    const QProcessEnvironment env = externalApplicationEnvironment();
+    if (!commandLineFits(program, arguments, env))
+        return QStringLiteral("too-many");
+
+    QProcess process;
+    process.setProgram(program);
+    process.setArguments(arguments);
+    process.setProcessEnvironment(env);
+    if (!process.startDetached())
+        return QStringLiteral("not-started");
+
+    // Remember it, most recent first (SRS-F22)
+    QStringList applications = openWithApplications();
+    applications.removeAll(entry);
+    applications.prepend(entry);
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    settings.setValue(kOpenWithApplicationsKey, applications);
+    return QString();
 }
 //----------------------------------------------------------------------
 QVariantMap AppManager::batchVerifyChecksums()

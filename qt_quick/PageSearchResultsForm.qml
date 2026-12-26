@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls as Controls
+import QtQuick.Dialogs as Dialogs
 import QtQuick.Controls   // required for ScrollBar attached property (namespace alias prevents it)
 import org.kde.kirigami as Kirigami
 
@@ -297,11 +298,12 @@ ColumnLayout {
                     { text: qsTr("Export to Catalog"), value: "catalog",          iconName: "media-optical"    },
                     { text: qsTr("Copy files"),        value: "copy-files",       iconName: "edit-copy"        },
                     { text: qsTr("Move files"),        value: "move-files",       iconName: "archive-extract"  },
+                    { text: qsTr("Open with"),         value: "open-with",        iconName: "system-run"       },
                     { text: qsTr("Verify Checksums"),  value: "verify-checksums", iconName: "dialog-ok-apply"  },
                     { text: qsTr("Extract Metadata"),  value: "get-metadata",     iconName: "video-mp4"        },
                     { text: qsTr("Move to Trash"),     value: "trash",            iconName: "user-trash"       },
                     { text: qsTr("Delete"),            value: "delete",           iconName: "edit-delete"      }
-                ]
+                ].filter(m => m.value !== "open-with" || appManager1.canOpenWithApplication())   // SRS-C9
                 delegate: Controls.ItemDelegate {
                     width:  ListView.view ? ListView.view.width : batchActionCombo.width  // fills the list, which may be wider than the box
                     height: modelData.value === "---" ? 9 : implicitHeight
@@ -310,11 +312,13 @@ ColumnLayout {
                     highlighted: batchActionCombo.highlightedIndex === index
                     // Permanent deletion is greyed unless enabled in Settings.
                     // "trash" is deliberately not gated: it is recoverable.
-                    // Copy files and Move files are greyed out in folders-only results (SRS-F12, SRS-F18).
+                    // Copy files, Move files and Open with are greyed out in folders-only results
+                    // (SRS-F12, SRS-F18, SRS-F21).
                     // Move files is not gated by deletion: every file is moved, none lost.
                     enabled: modelData.value !== "---"
                              && (modelData.value !== "delete" || appManager1.allowFileDeletion)
                              && ((modelData.value !== "copy-files" && modelData.value !== "move-files"
+                                  && modelData.value !== "open-with"
                                   && modelData.value !== "trash" && modelData.value !== "delete")
                                  || !pageSearchResults_column.foldersOnly)   // SRS-F12, SRS-F20
                     background: Rectangle {
@@ -372,6 +376,9 @@ ColumnLayout {
                     } else if (action === "move-files") {
                         if (!pageSearchResults_column.foldersOnly)
                             applicationWindow().startMoveFiles()
+                    } else if (action === "open-with") {
+                        if (!pageSearchResults_column.foldersOnly)
+                            openWithDialog.open()
                     } else if (action === "catalog") {
                         let name = appManager1.exportSearchResultsAsCatalog()
                         if (name)
@@ -1014,6 +1021,7 @@ ColumnLayout {
         // buttons inside this same button box, so they sort after every
         // role-carrying button and would always land right of Cancel.
         footer: Controls.DialogButtonBox {
+            background: null   // no grey strip, as in Kirigami's own dialogs
             Controls.Button {
                 text: qsTr("Update Checksum")
                 icon.name: "document-save"
@@ -1070,6 +1078,7 @@ ColumnLayout {
         // buttons inside this same button box, so they sort after every
         // role-carrying button and would always land right of Cancel.
         footer: Controls.DialogButtonBox {
+            background: null   // no grey strip, as in Kirigami's own dialogs
             Controls.Button {
                 text: qsTr("Delete")
                 icon.name: "edit-delete"
@@ -1306,6 +1315,141 @@ ColumnLayout {
                 Layout.fillWidth: true
                 text: batchResultDialog.resultText
                 wrapMode: Text.WordWrap
+            }
+        }
+    }
+
+    // ── Open with: all file results in one chosen application (SRS-F21, SRS-F22) ──
+    Component {   // a fresh dialog per open (openFreshDialog)
+        id: openWithFileDialogComponent
+        Dialogs.FileDialog {
+            title: qsTr("Select the path")
+            fileMode: Dialogs.FileDialog.OpenFile
+            onAccepted: openWithCombo.editText = appManager1.pathFromFileUrl(selectedFile.toString())
+        }
+    }
+
+    Kirigami.Dialog {
+        id: openWithDialog
+        property int total: -1        // -1 until the files are counted
+        property int available: 0
+        readonly property string command: openWithCombo.editText.trim()
+
+        title: qsTr("Open with")
+        padding: Kirigami.Units.largeSpacing
+        preferredWidth: Kirigami.Units.gridUnit * 28
+
+        function loadApplications() {
+            openWithCombo.model = appManager1.openWithApplications()
+            openWithCombo.currentIndex = openWithCombo.count > 0 ? 0 : -1
+            openWithCombo.editText = openWithCombo.count > 0 ? openWithCombo.textAt(0) : ""
+        }
+        function run() {
+            if (!openWithOkButton.enabled)
+                return
+            const result = appManager1.openSearchResultsWith(command)
+            if (result === "") {
+                close()
+            } else if (result === "no-files") {
+                available = 0
+            } else {
+                openWithMessage.text = result === "too-many"
+                    ? qsTr("Too many files to open at once: %1").arg(available)
+                    : qsTr("The application could not be started: %1").arg(command)
+                openWithMessage.visible = true
+            }
+        }
+
+        onAboutToShow: {
+            total = -1
+            available = 0
+            openWithMessage.visible = false
+            loadApplications()
+        }
+        // Counted once the dialog is on screen: a slow drive must not delay it.
+        onOpened: {
+            const counts = appManager1.openWithFileCounts()
+            available = counts.available
+            total = counts.total
+            openWithCombo.forceActiveFocus()
+        }
+
+        // Buttons placed by role (SpecValidationRules D1/D2). The box sits in a layout
+        // because a dialog closes itself on accept when the box is its direct footer,
+        // and a failed start must keep this one open.
+        footer: ColumnLayout {
+            Controls.DialogButtonBox {
+                Layout.fillWidth: true
+                background: null   // no grey strip, as in Kirigami's own dialogs
+                Controls.Button {
+                    id: openWithOkButton
+                    text: qsTr("OK")
+                    icon.name: "dialog-ok"
+                    enabled: openWithDialog.available > 0 && openWithDialog.command !== ""
+                    Controls.DialogButtonBox.buttonRole: Controls.DialogButtonBox.AcceptRole
+                }
+                Controls.Button {
+                    text: qsTr("Cancel")
+                    icon.name: "dialog-cancel"
+                    Controls.DialogButtonBox.buttonRole: Controls.DialogButtonBox.RejectRole
+                }
+                onAccepted: openWithDialog.run()
+                onRejected: openWithDialog.close()
+            }
+        }
+
+        contentItem: ColumnLayout {
+            spacing: Kirigami.Units.largeSpacing
+
+            Kirigami.InlineMessage {
+                id: openWithMessage
+                Layout.fillWidth: true
+                type: Kirigami.MessageType.Warning
+                showCloseButton: true
+                visible: false
+            }
+            RowLayout {
+                Layout.fillWidth: true
+                Controls.Label { text: qsTr("Application") }
+                ComboBoxFitted {
+                    id: openWithCombo
+                    editable: true
+                    Layout.minimumWidth: Kirigami.Units.gridUnit * 6
+                    Layout.preferredWidth: Kirigami.Units.gridUnit * 18   // room for a program path
+                    Layout.maximumWidth: Infinity
+                    onEditTextChanged: openWithMessage.visible = false
+                    onAccepted: openWithDialog.run()
+                }
+                IconButton {
+                    icon.name: "folder-open"
+                    text: qsTr("Select the path")
+                    visible: appManager1.canPickApplicationFile()
+                    onClicked: {
+                        // The folder of the program already given, if it is a path (P2)
+                        const isPath = /^(\/|[A-Za-z]:[\/\\])/.test(openWithDialog.command)
+                                       && appManager1.pathExists(openWithDialog.command)
+                        applicationWindow().openFreshDialog(openWithFileDialogComponent,
+                            isPath ? openWithDialog.command.replace(/[\/\\][^\/\\]*$/, "") : "")
+                    }
+                }
+                IconButton {
+                    icon.name: "edit-delete"
+                    text: qsTr("Remove")
+                    enabled: openWithCombo.find(openWithDialog.command) >= 0
+                    onClicked: {
+                        appManager1.removeOpenWithApplication(openWithDialog.command)
+                        openWithDialog.loadApplications()
+                    }
+                }
+            }
+            Controls.Label {
+                Layout.fillWidth: true
+                visible: openWithDialog.total >= 0 && openWithDialog.available < openWithDialog.total
+                wrapMode: Text.WordWrap
+                text: openWithDialog.available === 0
+                      ? qsTr("None of these files is available.")
+                      : qsTr("%1 file(s) not available will be left out.")
+                            .arg(openWithDialog.total - openWithDialog.available)
             }
         }
     }

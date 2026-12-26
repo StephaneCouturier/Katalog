@@ -284,6 +284,7 @@ ColumnLayout {
         // of a position hard-coded for KDE (SpecValidationRules D1/D2). BKP-F19
         // is unchanged: Cancel still starts nothing, Continue still runs the list.
         footer: Controls.DialogButtonBox {
+            background: null   // no grey strip, as in Kirigami's own dialogs
             Controls.Button {
                 text: qsTr("Continue")
                 icon.name: "media-playback-start"

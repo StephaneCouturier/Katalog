@@ -486,6 +486,7 @@ ColumnLayout {
         // Roles rather than source order, so Cancel follows the platform instead
         // of a position hard-coded for KDE (SpecValidationRules D1/D2).
         footer: Controls.DialogButtonBox {
+            background: null   // no grey strip, as in Kirigami's own dialogs
             Controls.Button {
                 text: qsTr("Keep Last 10")
                 icon.name: "edit-delete"
