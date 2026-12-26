@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Výběr
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Shrnutí
 
@@ -13,6 +13,7 @@ Výběr zařízení určuje **rozsah** ostatních obrazovek:
 * [Zařízení](Devices): s volbou *Filtrovat z výběru* se zobrazí pouze vybrané zařízení a jeho podřízená zařízení,
 * [Vytvořit](Create): vybrané úložiště se nabídne pro nový katalog,
 * [Záloha](BackUp): záložní odkazy se filtrují podle vybraného zařízení,
+* [Prozkoumat](Explore#opening): dokud je stránka otevřená, zobrazuje vybraný katalog nebo jediný katalog vybraného úložiště,
 * [Statistika](Statistics): grafy zobrazují vybrané zařízení.
 
 ## Vybrané zařízení {#selected-device}
@@ -44,6 +45,10 @@ Když jsou zobrazeny informace o zařízení, druhý řádek pod názvem uvádí
 * u **Katalogu**: počet souborů a jejich celkovou velikost,
 * u **Úložného** nebo **Virtuálního** zařízení: počet souborů a celkovou velikost jeho katalogů, poté využité místo.
 
+Lze zobrazit také **obrázky úložišť**, a to volbou *Zobrazit obrázky úložišť na kartách Výběru* v [Nastavení](Settings#behavior) (ve výchozím stavu vypnuto):
+* **Kde**: vpravo na kartě úložiště, které má [obrázek](DevicesEdit#picture). Katalogy a virtuální zařízení žádný nezobrazují.
+* **Kliknutím** na obrázek ho otevřete v plné velikosti. Výběr se nezmění.
+
 <div className="screenshot-side-end" />
 
 ## Filtr a tlačítka stromu {#filter}
@@ -59,7 +64,7 @@ Nad kartami:
 | Ovládací prvek | Použití |
 |----------------|---------|
 | Pole *Název...* | Filtruje karty **podle názvu zařízení**: zobrazí se pouze zařízení, jejichž název obsahuje zadaný text, bez ohledu na velikost písmen. Filtruje zařízení, nikoli soubory. Tlačítko s křížkem pole vymaže. `Ctrl+F` umístí kurzor do tohoto pole. |
-| *Zobrazit informace o zařízení* | Zobrazí nebo skryje druhý řádek karet. |
+| *Zobrazit informace o zařízení* | Zobrazí nebo skryje druhý řádek karet a obrázky úložišť. |
 | *Sbalit o jednu úroveň* | Skryje nejhlubší aktuálně zobrazenou úroveň zařízení. |
 | *Rozbalit o jednu úroveň* | Zobrazí o jednu úroveň zařízení více. |
 

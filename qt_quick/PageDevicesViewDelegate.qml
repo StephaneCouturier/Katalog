@@ -73,6 +73,40 @@ Kirigami.AbstractCard {
     leftPadding:   Kirigami.Units.largeSpacing
     rightPadding:  Kirigami.Units.largeSpacing
 
+    // The detail line. A function, so the Gallery cards show the same details
+    // from the one definition (DVP-F37).
+    function detailText(d) {
+        var parts = []
+        if (d.type !== "Virtual") parts.push(d.type)
+        // A catalog states its figures even when both are zero:
+        // an empty catalog is a fact worth reading, and hiding
+        // them made it look like one whose contents are unknown
+        // (DVP-F10). formatDataSizeDelta(), because the other
+        // formatter returns an empty string at zero and would
+        // blank the size here (DVP-C9); above zero the two are
+        // the same call. Catalogs only - Storage and Virtual
+        // cards keep their current behaviour.
+        if (d.type === "Catalog" || d.fileCount > 0)
+            parts.push(Number(d.fileCount).toLocaleString(Qt.locale(), "f", 0) + " " + qsTr("files")
+                       + "  " + appManager1.formatDataSizeDelta(d.totalFileSize))
+        // A device that reports space states all three, in the
+        // order the user reads them (DVP-F16). Shown only when
+        // there is space to report: three zeros would claim a
+        // measurement that was never taken, which is why this is
+        // not the empty-catalog rule of DVP-F10. Each value goes
+        // through the zero-rendering formatter, so a full disk's
+        // free space reads as zero rather than as a blank after
+        // its label (DVP-C13).
+        if ((d.type === "Storage" || d.type === "Virtual") && d.totalSpace > 0) {
+            parts.push(qsTr("used")  + ": " + appManager1.formatDataSizeDelta(d.usedSpace))
+            parts.push(qsTr("free")  + ": " + appManager1.formatDataSizeDelta(d.freeSpace))
+            parts.push(qsTr("total") + ": " + appManager1.formatDataSizeDelta(d.totalSpace))
+        }
+        if (d.dateUpdated && d.dateUpdated.length > 0)
+            parts.push(d.dateUpdated)
+        return parts.join("  ·  ")
+    }
+
     // Lets the Devices page open this same menu for a table row, so the table
     // and the cards can never offer different actions (SpecDevicesPage DVP-F6).
     // anchorItem null: opens at the pointer; otherwise under that item (the
@@ -315,38 +349,7 @@ Kirigami.AbstractCard {
                     // end stays readable on a narrow card (CDT-F1 / DVP-F18).
                     wrapMode: Text.Wrap
                     font.pointSize: appManager1.textPointSize
-                    text: {
-                        var d = card.modelData
-                        var parts = []
-                        if (d.type !== "Virtual") parts.push(d.type)
-                        // A catalog states its figures even when both are zero:
-                        // an empty catalog is a fact worth reading, and hiding
-                        // them made it look like one whose contents are unknown
-                        // (DVP-F10). formatDataSizeDelta(), because the other
-                        // formatter returns an empty string at zero and would
-                        // blank the size here (DVP-C9); above zero the two are
-                        // the same call. Catalogs only - Storage and Virtual
-                        // cards keep their current behaviour.
-                        if (d.type === "Catalog" || d.fileCount > 0)
-                            parts.push(Number(d.fileCount).toLocaleString(Qt.locale(), "f", 0) + " " + qsTr("files")
-                                       + "  " + appManager1.formatDataSizeDelta(d.totalFileSize))
-                        // A device that reports space states all three, in the
-                        // order the user reads them (DVP-F16). Shown only when
-                        // there is space to report: three zeros would claim a
-                        // measurement that was never taken, which is why this is
-                        // not the empty-catalog rule of DVP-F10. Each value goes
-                        // through the zero-rendering formatter, so a full disk's
-                        // free space reads as zero rather than as a blank after
-                        // its label (DVP-C13).
-                        if ((d.type === "Storage" || d.type === "Virtual") && d.totalSpace > 0) {
-                            parts.push(qsTr("used")  + ": " + appManager1.formatDataSizeDelta(d.usedSpace))
-                            parts.push(qsTr("free")  + ": " + appManager1.formatDataSizeDelta(d.freeSpace))
-                            parts.push(qsTr("total") + ": " + appManager1.formatDataSizeDelta(d.totalSpace))
-                        }
-                        if (d.dateUpdated && d.dateUpdated.length > 0)
-                            parts.push(d.dateUpdated)
-                        return parts.join("  ·  ")
-                    }
+                    text: card.detailText(card.modelData)
                     visible: text.length > 0
                 }
             }
@@ -365,6 +368,7 @@ Kirigami.AbstractCard {
                 Layout.alignment: Qt.AlignVCenter
                 fillMode: Image.PreserveAspectFit
                 asynchronous: true
+                autoTransform: true   // shown as taken: applies the photo's rotation (DVP-F37)
                 // Decoded at thumbnail size, not at the photo's full size.
                 sourceSize.width:  thumbSize * 2
                 sourceSize.height: thumbSize * 2

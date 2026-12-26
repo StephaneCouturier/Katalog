@@ -50,16 +50,20 @@ RowLayout {
     // reminder above them keep the size they have.
     property real iconSize: Kirigami.Units.iconSizes.small
 
+    // The type's icon name, also read by the Gallery card, which draws it large
+    // in place of a missing picture (SpecDevicesPage DVP-F38).
+    // "All" has no device of its own, so it borrows the generic folder icon
+    // K3 already uses for the all-devices entry elsewhere (SEL-F5).
+    readonly property string iconSource: deviceType === "All"     ? "folder"
+                                       : deviceType === "Virtual" ? "drive-multidisk"
+                                       : deviceType === "Storage" ? "drive-harddisk"
+                                       : deviceIsActive ? "media-optical-blu-ray" : "media-optical"
+
     spacing: Kirigami.Units.smallSpacing
 
     Kirigami.Icon {
         visible: identity.showIcon
-        // "All" has no device of its own, so it borrows the generic folder icon
-        // K3 already uses for the all-devices entry elsewhere (SEL-F5).
-        source: identity.deviceType === "All"     ? "folder"
-              : identity.deviceType === "Virtual" ? "drive-multidisk"
-              : identity.deviceType === "Storage" ? "drive-harddisk"
-              : identity.deviceIsActive ? "media-optical-blu-ray" : "media-optical"
+        source: identity.iconSource
         implicitWidth:  identity.iconSize
         implicitHeight: identity.iconSize
     }

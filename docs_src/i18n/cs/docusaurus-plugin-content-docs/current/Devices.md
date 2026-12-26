@@ -7,7 +7,7 @@ version: "3.1"
 ## Shrnutí
 Tato stránka popisuje stránku **Zařízení**, kde se zobrazují a spravují zařízení sbírky:
 * [model zařízení](#model): katalogy, úložiště, virtuální zařízení a skupiny,
-* [zobrazení](#views): všechna zařízení, úložiště nebo katalogy, jako karty nebo tabulka,
+* [zobrazení](#views): všechna zařízení, úložiště nebo katalogy, jako tabulka, karty nebo galerie,
 * [akce stránky](#page-actions): aktualizace všech aktivních katalogů, snímek, nová skupina nebo úložiště,
 * [místní nabídka](#context-menu) zařízení: aktualizace, prozkoumání, úprava, kontrolní součty, rozdělení, přiřazení, smazání.
 
@@ -25,7 +25,7 @@ Tato stránka popisuje stránku **Zařízení**, kde se zobrazují a spravují z
     * **Fyzická skupina** je jediná a vyhrazená pro fyzická zařízení (počítač, disk, telefon…) a jejich katalogy,
     * každá jiná je **Virtuální skupina**, ke které se přiřazují existující katalogy, například všechny katalogy fotografií do skupiny *Photos*.
 
-Každé zařízení může mít **komentář**: volnou poznámku zobrazenou vedle jeho názvu.
+Každé zařízení může mít **komentář**: volnou poznámku zobrazenou u jeho názvu.
 
 ### Hierarchie
 
@@ -45,12 +45,13 @@ Lišta v horní části stránky volí, co se zobrazuje a jak.
 | *Všechna zařízení* | Celý strom: Fyzická skupina s úložišti a katalogy a Virtuální skupiny s přiřazenými zařízeními. |
 | *Úložiště* | Pouze úložná zařízení. |
 | *Katalogy* | Pouze katalogy. |
-| *Karty* | Každé zařízení je karta s názvem, komentářem, údaji a nabídkou akcí. |
 | *Tabulka* | Každé zařízení je řádek, s jedním sloupcem pro každou hodnotu. |
+| *Karty* | Každé zařízení je karta s názvem, komentářem, údaji a nabídkou akcí. |
+| *Galerie* | Každé zařízení je karta s velkým obrázkem nahoře a údaji pod ním. Viz [Galerie](#gallery). |
 | *Celá tabulka* | V tabulce zobrazí všechny sloupce, včetně interních ID a méně používaných údajů. |
 | *Filtrovat z výběru* | Zobrazí pouze zařízení vybrané na stránce [Výběr](Selection) a zařízení pod ním. |
 
-Volby se ukládají pro každou sbírku.
+Volby se ukládají pro každou sbírku. Výchozí zobrazení je *Karty*.
 
 ![Stránka Zařízení: seznam úložišť jako tabulka s lištou součtů](/img/devices_02_table.png)
 
@@ -61,8 +62,19 @@ Se zobrazením *Úložiště* nebo *Katalogy* ukazuje lišta pod tlačítky sou�
 
 ### Karty
 Karta ukazuje ikonu a název zařízení, jeho komentář a řádek s typem, počtem souborů a velikostí, u úložiště využitým, volným a celkovým místem a datem poslední aktualizace.<br/>
+Úložiště, které má [obrázek](DevicesEdit#picture), ho také ukazuje, zmenšený, vpravo na kartě: kliknutím ho otevřete v plné velikosti.<br/>
 Ve zobrazení *Všechna zařízení* jsou karty odsazené podle stromu a šipka vpravo na kartě sbalí nebo rozbalí zařízení pod ní.<br/>
 Tlačítko nabídky vpravo na kartě, kliknutí pravým tlačítkem nebo dlouhý stisk otevře [místní nabídku](#context-menu).
+
+### Galerie {#gallery}
+Galerie je mřížka stejně širokých karet s tolika sloupci, kolik se jich vejde do okna.
+* **Obrázek**: zobrazí se velký v horní části karty. Kliknutím ho otevřete v plné velikosti.
+* **Bez obrázku**: katalogy, virtuální zařízení a úložiště bez obrázku místo něj zobrazují velkou ikonu svého typu.
+* **Text**: název, komentář a stejné údaje jako v zobrazení *Karty* jsou pod obrázkem.
+* **Akce**: tlačítko nabídky na kartě, kliknutí pravým tlačítkem nebo dlouhý stisk otevře stejnou [místní nabídku](#context-menu) jako v zobrazení *Karty*.
+* **Pořadí**: v zobrazení *Všechna zařízení* karty dodržují pořadí stromu, bez odsazení. Zobrazí se všechna zařízení, i ta sbalená v zobrazení *Karty* nebo *Tabulka*.
+
+Přidání obrázku k úložnému zařízení popisuje stránka [Úprava zařízení](DevicesEdit#picture).
 
 ### Tabulka
 * **Kliknutím na nadpis sloupce** seřadíte podle tohoto sloupce; dalším kliknutím pořadí obrátíte. Čísla, velikosti a data se řadí podle hodnoty.

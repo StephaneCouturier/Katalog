@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5130"/>
+        <location line="+5195"/>
         <source>Search</source>
         <translation>Пошук</translation>
     </message>
     <message>
-        <location line="-5250"/>
+        <location line="-5315"/>
         <source>Stopped</source>
         <translation>Зупинено</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3520"/>
+        <location line="+3585"/>
         <source>Evaluated</source>
         <translation>Оцінено</translation>
     </message>
     <message>
-        <location line="-3638"/>
+        <location line="-3703"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,11 +45,11 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2390"/>
-        <location line="+687"/>
+        <location line="+2462"/>
+        <location line="+678"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+380"/>
+        <location line="+382"/>
         <location line="+33"/>
         <location line="+78"/>
         <location line="+556"/>
@@ -68,8 +68,8 @@
         <translation>Виконується</translation>
     </message>
     <message>
-        <location line="-5131"/>
-        <location line="+4218"/>
+        <location line="-5196"/>
+        <location line="+4283"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Завершено</translation>
     </message>
     <message>
-        <location line="-4797"/>
+        <location line="-4794"/>
         <source>Empty database path provided</source>
         <translation>Вказано порожній шлях до бази даних</translation>
     </message>
@@ -175,12 +175,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3043"/>
+        <location line="+3040"/>
         <source>Size</source>
         <translation>Розмір</translation>
     </message>
     <message>
-        <location line="-3042"/>
+        <location line="-3039"/>
         <source>Date</source>
         <translation>Дата</translation>
     </message>
@@ -257,7 +257,7 @@
 (Панель вибору ліворуч і розкривний список)</translation>
     </message>
     <message>
-        <location line="+1318"/>
+        <location line="+1315"/>
         <source>Failed to duplicate device.</source>
         <translation>Не вдалося продублювати пристрій.</translation>
     </message>
@@ -276,7 +276,7 @@
         <translation type="vanished">Вихідний каталог не існує.</translation>
     </message>
     <message>
-        <location line="-3152"/>
+        <location line="-3149"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -288,20 +288,20 @@ Choose a different name and try again.</source>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1190"/>
+        <location line="+1187"/>
         <location line="+111"/>
         <location line="+534"/>
         <source>A device operation is already running.</source>
         <translation>Операція пристрою вже виконується.</translation>
     </message>
     <message>
-        <location line="-1751"/>
-        <location line="+712"/>
+        <location line="-1744"/>
+        <location line="+703"/>
         <source>Create</source>
         <translation>Створити</translation>
     </message>
     <message>
-        <location line="-593"/>
+        <location line="-582"/>
         <source>Catalog creation was stopped.</source>
         <translation>Створення каталогу зупинено.</translation>
     </message>
@@ -317,12 +317,12 @@ Choose a different name and try again.</source>
         <translation>Видалення скасовано.</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+25"/>
         <source>Deletion failed</source>
         <translation>Видалення не вдалося</translation>
     </message>
     <message>
-        <location line="+160"/>
+        <location line="+147"/>
         <source>Virtual</source>
         <translation>Віртуальний</translation>
     </message>
@@ -337,7 +337,7 @@ Choose a different name and try again.</source>
         <translation>Помилка: %1</translation>
     </message>
     <message>
-        <location line="+238"/>
+        <location line="+239"/>
         <location line="+46"/>
         <source>Update</source>
         <translation>Оновити</translation>
@@ -359,7 +359,7 @@ Choose a different name and try again.</source>
     </message>
     <message>
         <location line="+58"/>
-        <location line="+16"/>
+        <location line="+17"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Розділення не вдалося: каталоги не були створені.</translation>
     </message>
@@ -368,7 +368,7 @@ Choose a different name and try again.</source>
         <translation type="vanished">Перевірка типів MIME для %1…</translation>
     </message>
     <message>
-        <location line="+112"/>
+        <location line="+113"/>
         <source>Device has no catalog.</source>
         <translation>Пристрій не має каталогу.</translation>
     </message>
@@ -556,24 +556,24 @@ Choose a different name.</source>
         <translation>Скасовано</translation>
     </message>
     <message>
-        <location line="-4148"/>
-        <location line="+4034"/>
+        <location line="-4145"/>
+        <location line="+4031"/>
         <source>Results Backup</source>
         <translation>Резервна копія результатів</translation>
     </message>
     <message>
-        <location line="-4034"/>
-        <location line="+4033"/>
+        <location line="-4031"/>
+        <location line="+4030"/>
         <source>Results Archive</source>
         <translation>Архів результатів</translation>
     </message>
     <message>
-        <location line="-3158"/>
+        <location line="-3155"/>
         <source>The source folder does not exist.</source>
         <translation>Вихідна тека не існує.</translation>
     </message>
     <message>
-        <location line="+1616"/>
+        <location line="+1613"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Включати підтеки: %1 → %2</translation>
     </message>
@@ -816,7 +816,7 @@ Choose a different name.</source>
         <translation>Каталог</translation>
     </message>
     <message>
-        <location line="+1522"/>
+        <location line="+1531"/>
         <source>root</source>
         <translation>корінь</translation>
     </message>
@@ -867,7 +867,7 @@ Choose a different name.</source>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1629"/>
+        <location filename="../core/collectionimporter.cpp" line="+1657"/>
         <source>Name</source>
         <translation>Назва</translation>
     </message>
@@ -885,12 +885,12 @@ Choose a different name.</source>
 <context>
     <name>DeviceListModel</name>
     <message>
-        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+86"/>
+        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+92"/>
         <source>files</source>
         <translation>файли</translation>
     </message>
     <message>
-        <location line="+147"/>
+        <location line="+163"/>
         <source>Collection</source>
         <translation>Збірка</translation>
     </message>
@@ -6380,7 +6380,7 @@ to the trash?</source>
     </message>
     <message>
         <location line="+58"/>
-        <location filename="../core/collectionimporter.cpp" line="-767"/>
+        <location filename="../core/collectionimporter.cpp" line="-783"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Жодна вихідна збірка не відкрита.</translation>
@@ -6441,22 +6441,22 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Операція з каталогом не вдалася через виняток</translation>
     </message>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <location filename="../core/collectionimporter.cpp" line="-828"/>
         <source>Path does not exist: %1</source>
         <translation>Шлях не існує: %1</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+260"/>
         <source>Source catalog id %1 not found</source>
         <translation>ID вихідного каталогу %1 не знайдено</translation>
     </message>
     <message>
-        <location line="+64"/>
+        <location line="+68"/>
         <source>Source device id %1 not found</source>
         <translation>ID вихідного пристрою %1 не знайдено</translation>
     </message>
     <message>
-        <location line="+457"/>
+        <location line="+461"/>
         <source>Failed to begin transaction</source>
         <translation>Не вдалося розпочати транзакцію</translation>
     </message>
@@ -6476,7 +6476,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Не вдалося розпочати транзакцію для оновлення</translation>
     </message>
     <message>
-        <location line="+170"/>
+        <location line="+186"/>
         <source>Failed to commit update transaction</source>
         <translation>Не вдалося підтвердити транзакцію оновлення</translation>
     </message>
@@ -7410,7 +7410,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+4"/>
-        <location line="+361"/>
+        <location line="+362"/>
         <source>Type</source>
         <translation>Тип</translation>
     </message>
@@ -7658,7 +7658,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageDevicesView</name>
     <message>
-        <location filename="../qt_quick/PageDevicesView.qml" line="+224"/>
+        <location filename="../qt_quick/PageDevicesView.qml" line="+235"/>
         <location line="+40"/>
         <source>Split Catalog</source>
         <translation>Розділити каталог</translation>
@@ -7784,6 +7784,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Так</translation>
     </message>
     <message>
+        <location line="+548"/>
+        <source>Actions</source>
+        <translation>Дії</translation>
+    </message>
+    <message>
         <source>Device tree</source>
         <translation type="vanished">Дерево пристроїв</translation>
     </message>
@@ -7796,33 +7801,33 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Список каталогів</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="-333"/>
         <source>Filter from Selection</source>
         <translation>Фільтрувати з вибору</translation>
     </message>
     <message>
-        <location line="-47"/>
+        <location line="-44"/>
         <source>Cards</source>
         <translation>Картки</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-12"/>
         <source>Table</source>
         <translation>Таблиця</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+39"/>
         <source>Full Table</source>
         <translation>Повна таблиця</translation>
     </message>
     <message>
-        <location line="-47"/>
-        <location line="+101"/>
+        <location line="-56"/>
+        <location line="+110"/>
         <source>Catalogs</source>
         <translation>Каталоги</translation>
     </message>
     <message>
-        <location line="-501"/>
+        <location line="-510"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME перевірка не вдалася:&lt;br/&gt;%1</translation>
     </message>
@@ -7862,7 +7867,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Сховище</translation>
     </message>
     <message>
-        <location line="+120"/>
+        <location line="+53"/>
+        <source>Gallery</source>
+        <translation>Галерея</translation>
+    </message>
+    <message>
+        <location line="+76"/>
         <source>Total File Size</source>
         <translation>Загальний розмір файлів</translation>
     </message>
@@ -7893,7 +7903,8 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+29"/>
-        <location line="+157"/>
+        <location line="+248"/>
+        <location line="+83"/>
         <source>No devices</source>
         <translation>Немає пристроїв</translation>
     </message>
@@ -7901,7 +7912,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+116"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+150"/>
         <source>Update</source>
         <translation>Оновити</translation>
     </message>
@@ -8001,7 +8012,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Видалити</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="-176"/>
         <source>files</source>
         <translation>файли</translation>
     </message>
@@ -8021,7 +8032,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>всього</translation>
     </message>
     <message>
-        <location line="+52"/>
+        <location line="+297"/>
         <source>Expand</source>
         <translation>Розгорнути</translation>
     </message>
@@ -8465,7 +8476,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4079"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4076"/>
         <source>Exact Phrase</source>
         <translation>Точна фраза</translation>
     </message>
@@ -9112,7 +9123,7 @@ Errors: %3</source>
 <context>
     <name>PageSelectionDelegate</name>
     <message>
-        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+66"/>
+        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+69"/>
         <source>Search</source>
         <translation>Пошук</translation>
     </message>
@@ -9194,12 +9205,12 @@ Errors: %3</source>
     <message>
         <location line="+6"/>
         <location line="+1"/>
-        <location line="+595"/>
+        <location line="+613"/>
         <source>(none)</source>
         <translation>(немає)</translation>
     </message>
     <message>
-        <location line="-585"/>
+        <location line="-603"/>
         <location line="+6"/>
         <location line="+6"/>
         <source>Edit</source>
@@ -9477,7 +9488,7 @@ Errors: %3</source>
         <translation>Програма</translation>
     </message>
     <message>
-        <location line="+610"/>
+        <location line="+628"/>
         <source>App information</source>
         <translation>Інформація про застосунок</translation>
     </message>
@@ -9497,7 +9508,7 @@ Errors: %3</source>
         <translation>Перевіряти нову версію під час запуску</translation>
     </message>
     <message>
-        <location line="-64"/>
+        <location line="-82"/>
         <source>Behavior</source>
         <translation>Поведінка</translation>
     </message>
@@ -9533,11 +9544,16 @@ Errors: %3</source>
     </message>
     <message>
         <location line="+8"/>
+        <source>Show storage pictures on Selection cards</source>
+        <translation>Показувати зображення сховищ на картках Вибору</translation>
+    </message>
+    <message>
+        <location line="+18"/>
         <source>Authorize actions that delete files (no recovery)</source>
         <translation>Дозволити дії, що видаляють файли (без відновлення)</translation>
     </message>
     <message>
-        <location line="-113"/>
+        <location line="-131"/>
         <source>Theme</source>
         <translation>Тема</translation>
     </message>
@@ -9587,7 +9603,7 @@ Errors: %3</source>
         <translation>Мова</translation>
     </message>
     <message>
-        <location line="+266"/>
+        <location line="+284"/>
         <source>Settings file</source>
         <translation>Файл параметрів</translation>
     </message>

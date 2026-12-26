@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Explorer
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Résumé
 Cette page décrit la page **Explorer**, qui montre le contenu d'**un catalogue** sous forme d'arborescence de dossiers et de liste de fichiers, **même lorsque son périphérique n'est pas connecté** :
@@ -19,7 +19,10 @@ Un catalogue s'ouvre dans Explorer avec *Explorer*, dans le menu contextuel d'un
 * sur la page [Périphériques](Devices),
 * depuis un résultat de recherche, avec *Explorer le dossier* (voir [Résultats de recherche](SearchResults#file-context-menu)) : Explorer s'ouvre directement sur le dossier du fichier.
 
-Tant que la page Explorer est ouverte, **cliquer sur un catalogue** dans la page [Sélection](Selection) l'ouvre aussi dans Explorer.
+Tant que la page Explorer est ouverte, cliquer sur une carte de la page [Sélection](Selection) peut changer le catalogue affiché :
+* **Catalogue** : il s'ouvre dans Explorer.
+* **Stockage avec un seul catalogue** : ce catalogue s'ouvre ; le stockage reste sélectionné.
+* **Tout autre périphérique** (stockage avec plusieurs catalogues ou aucun, périphérique virtuel) : Explorer conserve ce qu'il affiche.
 
 En mode *Mémoire*, les fichiers d'un catalogue sont d'abord chargés en mémoire. Pour un grand catalogue, cela peut prendre un moment : la progression s'affiche dans le panneau d'activité en bas de la fenêtre, et *Stop* annule le chargement (Explorer continue alors d'afficher le catalogue précédent). Ouvrir un autre catalogue pendant un chargement le remplace. Un catalogue déjà chargé s'ouvre immédiatement.
 

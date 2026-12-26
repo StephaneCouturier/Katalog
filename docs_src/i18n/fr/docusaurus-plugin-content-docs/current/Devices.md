@@ -7,7 +7,7 @@ version: "3.1"
 ## Résumé
 Cette page décrit la page **Périphériques**, où les périphériques de la collection sont listés et gérés :
 * le [modèle des périphériques](#model) : catalogues, stockages, périphériques virtuels et groupes,
-* les [vues](#views) : tous les périphériques, stockages ou catalogues, en cartes ou en tableau,
+* les [vues](#views) : tous les périphériques, stockages ou catalogues, en tableau, en cartes ou en galerie,
 * les [actions de la page](#page-actions) : mettre à jour tous les catalogues actifs, instantané, nouveau groupe ou stockage,
 * le [menu contextuel](#context-menu) d'un périphérique : actualiser, explorer, éditer, sommes de contrôle, diviser, attribuer, supprimer.
 
@@ -25,7 +25,7 @@ La modification d'un périphérique (nom, emplacement, options du catalogue, dé
     * le **Groupe physique** est unique et réservé aux périphériques physiques (ordinateur, disque, téléphone…) et à leurs catalogues,
     * tout autre groupe est un **Groupe virtuel**, auquel des catalogues existants sont attribués, par exemple tous les catalogues de photos dans un groupe *Photos*.
 
-Tout périphérique peut avoir un **commentaire** : une note libre, affichée à côté de son nom.
+Tout périphérique peut avoir un **commentaire** : une note libre, affichée avec son nom.
 
 ### Hiérarchie
 
@@ -45,12 +45,13 @@ La barre en haut de la page choisit ce qui est listé et comment.
 | *Tous les périphériques* | Toute l'arborescence : le Groupe physique avec ses stockages et catalogues, et les Groupes virtuels avec leurs périphériques attribués. |
 | *Stockage* | Uniquement les périphériques de stockage. |
 | *Catalogues* | Uniquement les catalogues. |
-| *Cartes* | Chaque périphérique est une carte, avec son nom, son commentaire, ses chiffres et un menu d'actions. |
 | *Tableau* | Chaque périphérique est une ligne, avec une colonne par valeur. |
+| *Cartes* | Chaque périphérique est une carte, avec son nom, son commentaire, ses chiffres et un menu d'actions. |
+| *Galerie* | Chaque périphérique est une carte avec une grande image en haut et ses détails en dessous. Voir [Galerie](#gallery). |
 | *Tableau complet* | Dans le tableau, affiche toutes les colonnes, y compris les identifiants internes et les détails moins utilisés. |
 | *Filtrer depuis la sélection* | Liste uniquement le périphérique sélectionné sur la page [Sélection](Selection) et les périphériques situés en dessous de lui. |
 
-Les choix sont conservés pour chaque collection.
+Les choix sont conservés pour chaque collection. *Cartes* est l'affichage par défaut.
 
 ![Page Périphériques : liste des stockages en tableau, avec la barre des totaux](/img/devices_02_table.png)
 
@@ -61,8 +62,19 @@ Avec *Stockage* ou *Catalogues*, une barre sous les boutons donne les totaux des
 
 ### Cartes
 Une carte montre l'icône et le nom du périphérique, son commentaire, et une ligne avec son type, son nombre de fichiers et sa taille, l'espace utilisé, libre et total pour un stockage, et la date de sa dernière mise à jour.<br/>
+Un stockage qui a une [image](DevicesEdit#picture) l'affiche aussi, en petit, à droite de la carte : cliquez dessus pour l'ouvrir en taille réelle.<br/>
 Dans *Tous les périphériques*, les cartes sont en retrait pour montrer l'arborescence, et la flèche à droite d'une carte replie ou déplie les périphériques situés en dessous.<br/>
 Le bouton de menu à droite d'une carte, un clic droit ou un appui long ouvre le [menu contextuel](#context-menu).
+
+### Galerie {#gallery}
+La galerie est une grille de cartes de même largeur, avec autant de colonnes que la fenêtre peut en contenir.
+* **Image** : affichée en grand en haut de la carte. Cliquez dessus pour l'ouvrir en taille réelle.
+* **Sans image** : les catalogues, les périphériques virtuels et les stockages sans image affichent à la place une grande icône de leur type.
+* **Texte** : le nom, le commentaire et les mêmes détails que dans *Cartes* sont sous l'image.
+* **Actions** : le bouton de menu d'une carte, un clic droit ou un appui long ouvre le même [menu contextuel](#context-menu) que dans *Cartes*.
+* **Ordre** : dans *Tous les périphériques*, les cartes suivent l'ordre de l'arborescence, sans retrait. Tous les périphériques sont affichés, y compris ceux repliés dans *Cartes* ou *Tableau*.
+
+Pour ajouter une image à un périphérique de stockage, voir [Modifier un périphérique](DevicesEdit#picture).
 
 ### Tableau
 * **Cliquez sur le titre d'une colonne** pour trier selon cette colonne ; cliquez à nouveau pour inverser l'ordre. Les nombres, tailles et dates sont triés selon leur valeur.

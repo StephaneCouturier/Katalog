@@ -643,8 +643,8 @@ Kirigami.ApplicationWindow {
         openFeaturePage = pageExplore
     }
 
-    // A catalog card tapped on Selection while Explore is open opens there
-    // too; one already on show is not reloaded (EXP-F27).
+    // A catalog card, or a storage card with a single catalog, tapped on
+    // Selection while Explore is open opens there too; one already on show is not reloaded (EXP-F27).
     // The open is held back so the newly selected card is painted first: the
     // load blocks the window (OPQ-F11 delay). A later tap replaces a pending one.
     function followSelectionInExplore(deviceId) {

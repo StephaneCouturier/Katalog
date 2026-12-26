@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5130"/>
+        <location line="+5195"/>
         <source>Search</source>
         <translation>Keresés</translation>
     </message>
     <message>
-        <location line="-5250"/>
+        <location line="-5315"/>
         <source>Stopped</source>
         <translation>Leállítva</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3520"/>
+        <location line="+3585"/>
         <source>Evaluated</source>
         <translation>Kiértékelve</translation>
     </message>
     <message>
-        <location line="-3638"/>
+        <location line="-3703"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,11 +45,11 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2390"/>
-        <location line="+687"/>
+        <location line="+2462"/>
+        <location line="+678"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+380"/>
+        <location line="+382"/>
         <location line="+33"/>
         <location line="+78"/>
         <location line="+556"/>
@@ -68,8 +68,8 @@
         <translation>Folyamatban</translation>
     </message>
     <message>
-        <location line="-5131"/>
-        <location line="+4218"/>
+        <location line="-5196"/>
+        <location line="+4283"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Befejezve</translation>
     </message>
     <message>
-        <location line="-4797"/>
+        <location line="-4794"/>
         <source>Empty database path provided</source>
         <translation>Üres adatbázis-útvonal lett megadva</translation>
     </message>
@@ -175,12 +175,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3043"/>
+        <location line="+3040"/>
         <source>Size</source>
         <translation>Méret</translation>
     </message>
     <message>
-        <location line="-3042"/>
+        <location line="-3039"/>
         <source>Date</source>
         <translation>Dátum</translation>
     </message>
@@ -257,7 +257,7 @@
 (Kiválasztó panel a bal oldalon és legördülő lista)</translation>
     </message>
     <message>
-        <location line="+1318"/>
+        <location line="+1315"/>
         <source>Failed to duplicate device.</source>
         <translation>Nem sikerült megkettőzni az eszközt.</translation>
     </message>
@@ -276,7 +276,7 @@
         <translation type="vanished">A forráskönyvtár nem létezik.</translation>
     </message>
     <message>
-        <location line="-3152"/>
+        <location line="-3149"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -288,20 +288,20 @@ Válasszon másik nevet, és próbálja újra.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1190"/>
+        <location line="+1187"/>
         <location line="+111"/>
         <location line="+534"/>
         <source>A device operation is already running.</source>
         <translation>Egy eszközművelet már fut.</translation>
     </message>
     <message>
-        <location line="-1751"/>
-        <location line="+712"/>
+        <location line="-1744"/>
+        <location line="+703"/>
         <source>Create</source>
         <translation>Létrehozás</translation>
     </message>
     <message>
-        <location line="-593"/>
+        <location line="-582"/>
         <source>Catalog creation was stopped.</source>
         <translation>A katalógus létrehozása leállt.</translation>
     </message>
@@ -317,12 +317,12 @@ Válasszon másik nevet, és próbálja újra.</translation>
         <translation>Törlés megszakítva.</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+25"/>
         <source>Deletion failed</source>
         <translation>Törlés sikertelen</translation>
     </message>
     <message>
-        <location line="+160"/>
+        <location line="+147"/>
         <source>Virtual</source>
         <translation>Virtuális</translation>
     </message>
@@ -337,7 +337,7 @@ Válasszon másik nevet, és próbálja újra.</translation>
         <translation>Hiba: %1</translation>
     </message>
     <message>
-        <location line="+238"/>
+        <location line="+239"/>
         <location line="+46"/>
         <source>Update</source>
         <translation>Frissítés</translation>
@@ -359,7 +359,7 @@ Válasszon másik nevet, és próbálja újra.</translation>
     </message>
     <message>
         <location line="+58"/>
-        <location line="+16"/>
+        <location line="+17"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>A felosztás sikertelen: nem jöttek létre katalógusok.</translation>
     </message>
@@ -368,7 +368,7 @@ Válasszon másik nevet, és próbálja újra.</translation>
         <translation type="vanished">MIME-típusok ellenőrzése ehhez: %1…</translation>
     </message>
     <message>
-        <location line="+112"/>
+        <location line="+113"/>
         <source>Device has no catalog.</source>
         <translation>Az eszköznek nincs katalógusa.</translation>
     </message>
@@ -556,24 +556,24 @@ Válasszon másik nevet.</translation>
         <translation>Megszakítva</translation>
     </message>
     <message>
-        <location line="-4148"/>
-        <location line="+4034"/>
+        <location line="-4145"/>
+        <location line="+4031"/>
         <source>Results Backup</source>
         <translation>Eredmények biztonsági mentése</translation>
     </message>
     <message>
-        <location line="-4034"/>
-        <location line="+4033"/>
+        <location line="-4031"/>
+        <location line="+4030"/>
         <source>Results Archive</source>
         <translation>Eredmények archívuma</translation>
     </message>
     <message>
-        <location line="-3158"/>
+        <location line="-3155"/>
         <source>The source folder does not exist.</source>
         <translation>A forrásmappa nem létezik.</translation>
     </message>
     <message>
-        <location line="+1616"/>
+        <location line="+1613"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Almappák belefoglalása: %1 → %2</translation>
     </message>
@@ -816,7 +816,7 @@ Válasszon másik nevet.</translation>
         <translation>Katalógus</translation>
     </message>
     <message>
-        <location line="+1522"/>
+        <location line="+1531"/>
         <source>root</source>
         <translation>gyökér</translation>
     </message>
@@ -867,7 +867,7 @@ Válasszon másik nevet.</translation>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1629"/>
+        <location filename="../core/collectionimporter.cpp" line="+1657"/>
         <source>Name</source>
         <translation>Név</translation>
     </message>
@@ -885,12 +885,12 @@ Válasszon másik nevet.</translation>
 <context>
     <name>DeviceListModel</name>
     <message>
-        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+86"/>
+        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+92"/>
         <source>files</source>
         <translation>fájlok</translation>
     </message>
     <message>
-        <location line="+147"/>
+        <location line="+163"/>
         <source>Collection</source>
         <translation>Gyűjtemény</translation>
     </message>
@@ -6379,7 +6379,7 @@ lomtárba helyezése?</translation>
     </message>
     <message>
         <location line="+58"/>
-        <location filename="../core/collectionimporter.cpp" line="-767"/>
+        <location filename="../core/collectionimporter.cpp" line="-783"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Nincs nyitva forrásgyűjtemény.</translation>
@@ -6440,22 +6440,22 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Katalógusművelet kivétellel sikertelen</translation>
     </message>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <location filename="../core/collectionimporter.cpp" line="-828"/>
         <source>Path does not exist: %1</source>
         <translation>Az útvonal nem létezik: %1</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+260"/>
         <source>Source catalog id %1 not found</source>
         <translation>A(z) %1 forráskatalógus-azonosító nem található</translation>
     </message>
     <message>
-        <location line="+64"/>
+        <location line="+68"/>
         <source>Source device id %1 not found</source>
         <translation>A(z) %1 forráseszköz-azonosító nem található</translation>
     </message>
     <message>
-        <location line="+457"/>
+        <location line="+461"/>
         <source>Failed to begin transaction</source>
         <translation>Nem sikerült elindítani a tranzakciót</translation>
     </message>
@@ -6475,7 +6475,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Nem sikerült elindítani a frissítési tranzakciót</translation>
     </message>
     <message>
-        <location line="+170"/>
+        <location line="+186"/>
         <source>Failed to commit update transaction</source>
         <translation>Nem sikerült véglegesíteni a frissítési tranzakciót</translation>
     </message>
@@ -7409,7 +7409,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
     </message>
     <message>
         <location line="+4"/>
-        <location line="+361"/>
+        <location line="+362"/>
         <source>Type</source>
         <translation>Típus</translation>
     </message>
@@ -7657,7 +7657,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
 <context>
     <name>PageDevicesView</name>
     <message>
-        <location filename="../qt_quick/PageDevicesView.qml" line="+224"/>
+        <location filename="../qt_quick/PageDevicesView.qml" line="+235"/>
         <location line="+40"/>
         <source>Split Catalog</source>
         <translation>Katalógus felosztása</translation>
@@ -7783,6 +7783,11 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Igen</translation>
     </message>
     <message>
+        <location line="+548"/>
+        <source>Actions</source>
+        <translation>Műveletek</translation>
+    </message>
+    <message>
         <source>Device tree</source>
         <translation type="vanished">Eszköz fa</translation>
     </message>
@@ -7795,33 +7800,33 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation type="vanished">Katalógus lista</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="-333"/>
         <source>Filter from Selection</source>
         <translation>Szűrés a kiválasztásból</translation>
     </message>
     <message>
-        <location line="-47"/>
+        <location line="-44"/>
         <source>Cards</source>
         <translation>Kártyák</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-12"/>
         <source>Table</source>
         <translation>Táblázat</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+39"/>
         <source>Full Table</source>
         <translation>Teljes táblázat</translation>
     </message>
     <message>
-        <location line="-47"/>
-        <location line="+101"/>
+        <location line="-56"/>
+        <location line="+110"/>
         <source>Catalogs</source>
         <translation>Katalógusok</translation>
     </message>
     <message>
-        <location line="-501"/>
+        <location line="-510"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME ellenőrzés sikertelen:&lt;br/&gt;%1</translation>
     </message>
@@ -7861,7 +7866,12 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Tároló</translation>
     </message>
     <message>
-        <location line="+120"/>
+        <location line="+53"/>
+        <source>Gallery</source>
+        <translation>Galéria</translation>
+    </message>
+    <message>
+        <location line="+76"/>
         <source>Total File Size</source>
         <translation>Összes fájlméret</translation>
     </message>
@@ -7892,7 +7902,8 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
     </message>
     <message>
         <location line="+29"/>
-        <location line="+157"/>
+        <location line="+248"/>
+        <location line="+83"/>
         <source>No devices</source>
         <translation>Nincs eszköz</translation>
     </message>
@@ -7900,7 +7911,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+116"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+150"/>
         <source>Update</source>
         <translation>Frissítés</translation>
     </message>
@@ -8000,7 +8011,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Törlés</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="-176"/>
         <source>files</source>
         <translation>fájlok</translation>
     </message>
@@ -8020,7 +8031,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>összesen</translation>
     </message>
     <message>
-        <location line="+52"/>
+        <location line="+297"/>
         <source>Expand</source>
         <translation>Kibontás</translation>
     </message>
@@ -8464,7 +8475,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4079"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4076"/>
         <source>Exact Phrase</source>
         <translation>Pontos kifejezés</translation>
     </message>
@@ -9111,7 +9122,7 @@ Hibák: %3</translation>
 <context>
     <name>PageSelectionDelegate</name>
     <message>
-        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+66"/>
+        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+69"/>
         <source>Search</source>
         <translation>Keresés</translation>
     </message>
@@ -9193,12 +9204,12 @@ Hibák: %3</translation>
     <message>
         <location line="+6"/>
         <location line="+1"/>
-        <location line="+595"/>
+        <location line="+613"/>
         <source>(none)</source>
         <translation>(nincs)</translation>
     </message>
     <message>
-        <location line="-585"/>
+        <location line="-603"/>
         <location line="+6"/>
         <location line="+6"/>
         <source>Edit</source>
@@ -9476,7 +9487,7 @@ Hibák: %3</translation>
         <translation>Alkalmazás</translation>
     </message>
     <message>
-        <location line="+610"/>
+        <location line="+628"/>
         <source>App information</source>
         <translation>Alkalmazásinformációk</translation>
     </message>
@@ -9496,7 +9507,7 @@ Hibák: %3</translation>
         <translation>Új verzió keresése indításkor</translation>
     </message>
     <message>
-        <location line="-64"/>
+        <location line="-82"/>
         <source>Behavior</source>
         <translation>Viselkedés</translation>
     </message>
@@ -9532,11 +9543,16 @@ Hibák: %3</translation>
     </message>
     <message>
         <location line="+8"/>
+        <source>Show storage pictures on Selection cards</source>
+        <translation>Tárolók képeinek megjelenítése a Kiválasztás kártyáin</translation>
+    </message>
+    <message>
+        <location line="+18"/>
         <source>Authorize actions that delete files (no recovery)</source>
         <translation>Fájlokat törlő műveletek engedélyezése (nem visszaállítható)</translation>
     </message>
     <message>
-        <location line="-113"/>
+        <location line="-131"/>
         <source>Theme</source>
         <translation>Téma</translation>
     </message>
@@ -9586,7 +9602,7 @@ Hibák: %3</translation>
         <translation>Nyelv</translation>
     </message>
     <message>
-        <location line="+266"/>
+        <location line="+284"/>
         <source>Settings file</source>
         <translation>Beállításfájl</translation>
     </message>

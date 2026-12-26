@@ -594,6 +594,59 @@ void AppManager::setShowDeviceInfo(bool value)
     emit showDeviceInfoChanged();
 }
 //----------------------------------------------------------------------
+bool AppManager::getSelectionIconOpensPicture() const
+{
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    // Off by default: nothing on the card tells that its icon can be clicked.
+    return settings.value("Settings/SelectionIconOpensPicture", false).toBool();
+}
+//----------------------------------------------------------------------
+void AppManager::setSelectionIconOpensPicture(bool value)
+{
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    settings.setValue("Settings/SelectionIconOpensPicture", value);
+    settings.sync();
+    emit selectionIconOpensPictureChanged();
+}
+//----------------------------------------------------------------------
+bool AppManager::getSelectionShowPictures() const
+{
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    // Off by default: the picture takes width from the device details.
+    return settings.value("Settings/SelectionShowPictures", false).toBool();
+}
+//----------------------------------------------------------------------
+void AppManager::setSelectionShowPictures(bool value)
+{
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    settings.setValue("Settings/SelectionShowPictures", value);
+    settings.sync();
+    emit selectionShowPicturesChanged();
+}
+//----------------------------------------------------------------------
+// The chosen picture, else <user Storage ID>.jpg (STI-C8), as the edit form
+// shows it. Only a file that exists is returned, so a card without one keeps
+// its layout (DVP-C29). No images folder set: no picture.
+static QString existingStoragePicture(const Storage &storage, const QString &imageFolder)
+{
+    if (imageFolder.isEmpty())
+        return QString();
+    const QString fileName = !storage.picturePath.isEmpty()
+        ? storage.picturePath
+        : QString::number(storage.userID) + QStringLiteral(".jpg");
+    const QString full = QDir(imageFolder).filePath(fileName);
+    return QFileInfo(full).isFile() ? full : QString();
+}
+//----------------------------------------------------------------------
+QString AppManager::storagePictureFile(int storageId) const
+{
+    Storage storage;
+    storage.ID = storageId;
+    storage.setConnectionName(m_connectionName);
+    storage.loadStorage(m_connectionName);
+    return existingStoragePicture(storage, collection->imageFolderPath);
+}
+//----------------------------------------------------------------------
 bool AppManager::getRefreshDeviceStatusOnActivation() const
 {
     QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
@@ -724,6 +777,21 @@ void AppManager::setDeviceFilterFromSelection(bool value)
     settings.setValue("Devices/FilterFromSelection", value);
     settings.sync();
     emit deviceFilterFromSelectionChanged();
+}
+//----------------------------------------------------------------------
+bool AppManager::getDeviceDisplayAsGallery() const
+{
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    // K3's own key, false when absent: older collections open as before (DVP-C31).
+    return settings.value("Devices/DisplayAsGallery", false).toBool();
+}
+//----------------------------------------------------------------------
+void AppManager::setDeviceDisplayAsGallery(bool value)
+{
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    settings.setValue("Devices/DisplayAsGallery", value);
+    settings.sync();
+    emit deviceDisplayAsGalleryChanged();
 }
 //----------------------------------------------------------------------
 bool AppManager::getDeviceDisplayAsTable() const
@@ -2994,20 +3062,7 @@ QVariantList AppManager::getDeviceList(const QString &viewFilter, int scopeDevic
             storage.setConnectionName(conn);
             storage.loadStorage(conn);
 
-            // The card thumbnail (DVP-F34): the chosen picture, else
-            // <user Storage ID>.jpg (STI-C8), as the edit form shows it. Only a
-            // file that exists is passed on, so a card without one keeps its
-            // layout (DVP-C29). No images folder set: no picture.
-            QString picture;
-            if (!collection->imageFolderPath.isEmpty()) {
-                const QString fileName = !storage.picturePath.isEmpty()
-                    ? storage.picturePath
-                    : QString::number(storage.userID) + QStringLiteral(".jpg");
-                const QString full = QDir(collection->imageFolderPath).filePath(fileName);
-                if (QFileInfo(full).isFile())
-                    picture = full;
-            }
-            item[QStringLiteral("storagePictureFile")] = picture;
+            item[QStringLiteral("storagePictureFile")] = existingStoragePicture(storage, collection->imageFolderPath);
 
             if (wantStorageDetail) {
                 // The number the user wrote on the disk; device_external_id stays the

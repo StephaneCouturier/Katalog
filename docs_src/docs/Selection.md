@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Selection
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Summary
 
@@ -13,6 +13,7 @@ Selecting a device sets the **scope** of the other screens:
 * [Devices](Devices): with *Filter from Selection*, only the selected device and its sub-devices are listed,
 * [Create](Create): the selected storage is proposed for the new catalog,
 * [Backup](BackUp): the backup links are filtered on the selected device,
+* [Explore](Explore#opening): while it is open, it shows the selected catalog, or the only catalog of the selected storage,
 * [Statistics](Statistics): the charts show the selected device.
 
 ## Selected device {#selected-device}
@@ -44,6 +45,10 @@ When the device info is shown, a second line under the name gives:
 * for a **Catalog**: its number of files and their total size,
 * for a **Storage** or **Virtual** device: the number of files and total size of its catalogs, then the used space.
 
+**Storage pictures** can also be shown, with the option *Show storage pictures on Selection cards* of the [Settings](Settings#behavior) (off by default):
+* **Where**: at the right of the card of a storage that has a [picture](DevicesEdit#picture). Catalogs and virtual devices show none.
+* **Click** the picture to open it full size. The selection does not change.
+
 <div className="screenshot-side-end" />
 
 ## Filter and tree buttons {#filter}
@@ -59,7 +64,7 @@ Above the cards:
 | Control | Use |
 |---------|-----|
 | *Name...* field | Filters the cards **by device name**: only the devices whose name contains the typed text are listed, whatever the case. It filters devices, not files. The cross button clears it. `Ctrl+F` puts the cursor in this field. |
-| *Show device info* | Shows or hides the second line of the cards. |
+| *Show device info* | Shows or hides the second line of the cards, and the storage pictures. |
 | *Collapse one level* | Hides the deepest level of devices currently shown. |
 | *Expand one level* | Shows one more level of devices. |
 

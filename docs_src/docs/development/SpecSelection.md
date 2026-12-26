@@ -47,9 +47,10 @@ display of the current selection at the top of the Selection page; and the
 display of each history entry's device scope; and the **icon size** of the
 Selection cards together with the alignment that depends on it (`SEL-F7`,
 `SEL-C8`), added 2026-09-12; and the **content of the Selection card's second
-line** (`SEL-F8`, `SEL-C10`).
+line** (`SEL-F8`, `SEL-C10`); and the optional **storage picture** on Storage
+cards (`SEL-F9` to `SEL-F11`, `SEL-C12` to `SEL-C14`), added 2026-12-26 (#836).
 
-*Pointer, not a requirement:* selecting a **Catalog** card while the Explore page is open also opens that catalog in Explore. That effect is governed by `EXP-F27` and `EXP-C21` in `SpecExplore.md` (approved 2026-10-13), not by any row here; it does not change which device is selected or how (`SEL-F1`–`SEL-F6`, `SEL-C7`).
+*Pointer, not a requirement:* selecting a **Catalog** card, or the card of a **Storage** holding a single Catalog, while the Explore page is open also opens that catalog in Explore. That effect is governed by `EXP-F27` and `EXP-C21` in `SpecExplore.md` (approved 2026-10-13, amended 2026-12-26), not by any row here; it does not change which device is selected or how (`SEL-F1`–`SEL-F6`, `SEL-C7`).
 
 *Pointer, not a requirement:* the **surface** of the `SEL-F5` reminder row — transparent when idle, tinted on hover — is governed by `THM-F10` and `THM-C13` in `SpecTheme.md`, not by any row here; `SEL-F5`, `SEL-F6` and `SEL-C7` are unchanged by it.
 
@@ -75,6 +76,7 @@ Goals in real use, independent of how they are built.
 | SEL-O2 | A user who re-runs a search from history gets the results the original run produced, because the device it was run against comes back with it. | [Planned] |
 | SEL-O3 | A user reading the search history can tell which device each past search covered before choosing one. | [Planned] |
 | SEL-O4 | A user acting on a device through its context menu has the action applied to the device pointed at, not to a different one. | [Planned] |
+| SEL-O5 | A user whose storage holds a single catalog (typically a USB key) can navigate it as one object, not two. How is **not decided**: see *Open, not authorised*. Recorded 2026-12-26 from feedback on #836. | [Backlog] |
 
 ## Functional requirements — *what the system does*
 
@@ -90,6 +92,9 @@ Observable behaviour that can be triggered and watched.
 | SEL-F6 | Clicking the `SEL-F5` reminder scrolls the device list so the selected card is visible. It is a navigation affordance only — see `SEL-C7`. | [Planned] |
 | SEL-F7 | The Selection cards draw their device icon at the size set by the **bigger icon size** preference (`THM-F7`, `SpecTheme.md`), the same two-state rule the Devices cards follow: the medium token when the option is set, the small-medium token when it is not. One setting therefore drives both pages. The user requested this on 2026-09-12. **With the option off the Selection icon becomes larger than it was** — small-medium (22) where it was small (16): that growth is part of the request, not a side effect, because a third size reserved for this page would defeat a shared preference and would break `DVP-C20`, which requires the two cards to match. | [Planned] |
 | SEL-F8 | The second line of a **Storage** or **Virtual** Selection card states the file count, the total file size and the **used space** — and **not** the total space, which is removed. At the default card size the previous four figures wrapped onto a second line often enough to be the normal case, and the total was the value the user chose to drop on 2026-09-12. A **Catalog** card's second line is unchanged. | [Planned] |
+| SEL-F9 | With the option `Show storage pictures on Selection cards` on (Settings, *Application* tab, *Behavior*; **off by default**), the card of a **Storage** that has a picture (`DVP-F34`, `STI-C8`) shows it at the right of the text, as taken (`DVP-F37`). Catalog cards, Virtual cards and Storage cards without a picture are unchanged. Approved by the user on 2026-12-26 (#836). | [Implemented] |
+| SEL-F10 | The `SEL-F9` picture is part of the device info: it is hidden when *Show device info* is off on the Selection page. Approved by the user on 2026-12-26 (#836). | [Implemented] |
+| SEL-F11 | Clicking the `SEL-F9` picture opens the file in the system image viewer and does **not** change the selection. Approved by the user on 2026-12-26 (#836). | [Implemented] |
 
 ## Constructional requirements — *how it is built / limits / MUST-NOTs*
 
@@ -108,6 +113,9 @@ Boundaries and implementation constraints, not user-visible behaviour.
 | SEL-C9 | `SEL-F7` and `SEL-C8` add **no** new user-visible string, and MUST NOT change what the Selection card says, which device is selected, or any behaviour of `SEL-F1` to `SEL-F6`. They change two sizes and one margin. | [Planned] |
 | SEL-C10 | The file-count text of the Selection card MUST be **translatable**. It is built today from a raw, untranslated literal (`qt_quick/adapters/devicelistmodel.cpp:81`), so the word ships in English in all 30 languages — a defect, not a wording choice. The fix MUST reuse the **existing** source string `files`, the one K3 already uses on the Devices card and the Backup form and which is already translated, with the count substituted separately. A combined `%1 files` source string MUST NOT be introduced: it would be new wording, costing 30 translation slots for text that already exists. | [Planned] |
 | SEL-C11 | The space figure left by `SEL-F8` stays **unlabelled**, as the other figures on that line are. Labelling it was considered and **not** authorised: labels cost the width `SEL-F8` exists to recover. This is recorded because a single bare figure is less self-explanatory than the pair it replaces — see *Open, not authorised* below. The Devices card's labelled figures (`DVP-F16`) are **not** the model here: `DVP-C20` names the second line's information as a permitted difference between the two cards, so the two lines differing is by design. | [Planned] |
+| SEL-C12 | The `SEL-F9` picture has the thumbnail width of the Devices cards and MUST NOT make the card higher: only the card's text sets its height. The text is narrower beside a picture, so it may wrap sooner. Approved by the user on 2026-12-26 (#836). | [Implemented] |
+| SEL-C13 | The option is stored application-wide in the settings file, key `Settings/SelectionShowPictures` (boolean). A missing key means off, so existing users see no change. Approved by the user on 2026-12-26 (#836). | [Implemented] |
+| SEL-C14 | `SEL-F9` to `SEL-F11` add exactly **one** user-visible string, the option label `Show storage pictures on Selection cards`, translated in all languages in the same job. No `core/` change, no schema change, no new file; K3 only. Approved by the user on 2026-12-26 (#836). | [Implemented] |
 
 ---
 
@@ -119,6 +127,9 @@ Boundaries and implementation constraints, not user-visible behaviour.
 | Item | Detail |
 |------|--------|
 | The bare space figure of `SEL-F8` | With two figures a reader could infer *used of total*; with one, used and free are indistinguishable without a label. Removing the total was what the user asked for, and labelling the survivor would spend the width the removal recovered, so neither relabelling nor restoring the total is authorised. If the ambiguity proves to matter in use, the options — a short lowercase label reusing the existing `used`, or a tooltip — need the user's decision first. |
+| 1 catalog = 1 storage (`SEL-O5`) | To decide: (1) hide the catalog card, at the cost of its actions, its active icon and a selected catalog becoming invisible, or start such storages collapsed; (2) derive the relation by counting, or use the existing `catalog.catalog_is_full_device` field, which K3 does not let the user set (new catalogs get false) and whose checkbox K2 hides. |
+| Device icon opening the picture (#836) | **Not released.** Clicking the device icon on a Selection card to open the storage picture was tried. The code remains behind the key `Settings/SelectionIconOpensPicture` (default `false`) and its Settings checkbox is commented out, because nothing on the card shows that the icon can be clicked. Releasing it needs the user's decision. |
+| Picture icon on the cards, picture on hover (#836) | **Rejected** by the user on 2026-12-26: a picture or camera icon clutters the cards without giving information, and hover does not suit mobile use. |
 
 ## Manual test charter
 
@@ -142,5 +153,13 @@ For each row: set up the stated condition, run the operation, confirm the result
 - **SEL-C10** — Switch the interface to French and read a Selection card: the word for files is translated, not the English `files`. Run `ninja translations_lupdate`: **no** new untranslated string appears — the existing `files` is reused, now also in the device-list model context.
 - **SEL-C10 (count)** — Confirm the count is still locale-formatted, with the thousands separator of the active language, and that it is not glued to the word.
 - **SEL-C4** — Run `ninja translations_lupdate`. No new untranslated string appears for the Selection page or the search history list.
+- **SEL-O5** — [Backlog]: test to be written once the behaviour is decided.
+- **SEL-F9** — With the option off, Selection cards show no picture. Turn it on: a Storage with a picture shows it at the right of the text, upright for a rotated photo (EXIF). A Storage without a picture, a Catalog and a Virtual card are unchanged.
+- **SEL-F10** — With the option on, turn *Show device info* off on the Selection page: the pictures disappear with the details. Turn it on: they return.
+- **SEL-F11** — Click the picture of a card that is not selected: the file opens in the system image viewer and the selection does not move. Click elsewhere on the card: it is selected.
+- **SEL-C12** — On a Storage whose details fit on one line beside the picture, turn the option on and off: the card height does not change. In a narrow panel the text may wrap, and only that makes the card higher.
+- **SEL-C13** — Start with a settings file without the key: the option is off. Turn it on, restart and open another collection: it is still on.
+- **SEL-C14** — `ninja translations_lupdate` adds one string for this option, translated in every language. The `core/` diff for this change is empty.
+- **Device icon (not released)** — Without the key `Settings/SelectionIconOpensPicture`, Settings shows no option for it, and clicking a device icon selects the card.
 - **SEL-F3 / EXP-F27** — With Explore open, right-click another Catalog card and choose Explore: the highlight moves, and the catalog opens in Explore once. Run the `EXP-F27` charter in `SpecExplore.md` for the selection-follow behaviour.
 - **SEL-C6** — Open the same collection in K2. Its Selection panel still shows the three labelled Virtual / Storage / Catalog rows and its history table still shows a raw ID column. Both are expected and are not defects of these rows.

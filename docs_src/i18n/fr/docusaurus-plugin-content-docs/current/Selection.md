@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Sélection
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Résumé
 
@@ -13,6 +13,7 @@ Sélectionner un périphérique définit la **portée** des autres écrans :
 * [Périphériques](Devices) : avec *Filtrer depuis la sélection*, seuls le périphérique sélectionné et ses sous-périphériques sont listés,
 * [Créer](Create) : le stockage sélectionné est proposé pour le nouveau catalogue,
 * [Sauvegarde](BackUp) : les liens de sauvegarde sont filtrés sur le périphérique sélectionné,
+* [Explorer](Explore#opening) : tant que la page est ouverte, elle montre le catalogue sélectionné, ou l'unique catalogue du stockage sélectionné,
 * [Statistiques](Statistics) : les graphiques montrent le périphérique sélectionné.
 
 ## Périphérique sélectionné {#selected-device}
@@ -44,6 +45,10 @@ Lorsque les infos des périphériques sont affichées, une seconde ligne sous le
 * pour un **Catalogue** : son nombre de fichiers et leur taille totale,
 * pour un périphérique de **Stockage** ou **Virtuel** : le nombre de fichiers et la taille totale de ses catalogues, puis l'espace utilisé.
 
+Les **images des stockages** peuvent aussi être affichées, avec l'option *Afficher les images des périphériques de stockage sur les cartes de la Sélection* des [Paramètres](Settings#behavior) (désactivée par défaut) :
+* **Où** : à droite de la carte d'un stockage qui a une [image](DevicesEdit#picture). Les catalogues et les périphériques virtuels n'en affichent pas.
+* **Cliquez** sur l'image pour l'ouvrir en taille réelle. La sélection ne change pas.
+
 <div className="screenshot-side-end" />
 
 ## Filtre et boutons de l'arborescence {#filter}
@@ -59,7 +64,7 @@ Au-dessus des cartes :
 | Contrôle | Utilisation |
 |----------|-------------|
 | Champ *Nom...* | Filtre les cartes **par nom de périphérique** : seuls les périphériques dont le nom contient le texte saisi sont listés, sans tenir compte de la casse. Il filtre les périphériques, pas les fichiers. Le bouton en forme de croix l'efface. `Ctrl+F` place le curseur dans ce champ. |
-| *Afficher les infos du périphérique* | Affiche ou masque la seconde ligne des cartes. |
+| *Afficher les infos du périphérique* | Affiche ou masque la seconde ligne des cartes, ainsi que les images des stockages. |
 | *Réduire d'un niveau* | Masque le niveau de périphériques le plus profond actuellement affiché. |
 | *Développer d'un niveau* | Affiche un niveau de périphériques supplémentaire. |
 

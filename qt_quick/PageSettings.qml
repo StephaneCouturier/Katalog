@@ -965,6 +965,24 @@ ScrollablePageFitted {
                     Component.onCompleted: contentItem.wrapMode = Text.WordWrap  // PGL-F16
                 }
                 Controls.CheckBox {
+                    text: qsTr("Show storage pictures on Selection cards")
+                    checked: appManager1.selectionShowPictures
+                    onToggled: appManager1.selectionShowPictures = checked
+                    Layout.fillWidth: true
+                    Layout.preferredWidth: pageSettingsRoot.fitWidth(implicitWidth)
+                    Component.onCompleted: contentItem.wrapMode = Text.WordWrap  // PGL-F16
+                }
+                // Hidden for the release: nothing on the card tells that its icon can be
+                // clicked. The code behind it stays, off by default (#836).
+                // Controls.CheckBox {
+                //     text: "Open the storage picture by clicking the device icon on Selection cards"
+                //     checked: appManager1.selectionIconOpensPicture
+                //     onToggled: appManager1.selectionIconOpensPicture = checked
+                //     Layout.fillWidth: true
+                //     Layout.preferredWidth: pageSettingsRoot.fitWidth(implicitWidth)
+                //     Component.onCompleted: contentItem.wrapMode = Text.WordWrap  // PGL-F16
+                // }
+                Controls.CheckBox {
                     text: qsTr("Authorize actions that delete files (no recovery)")
                     checked: appManager1.allowFileDeletion
                     onToggled: appManager1.allowFileDeletion = checked

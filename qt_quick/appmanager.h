@@ -108,12 +108,15 @@ class AppManager : public QObject
     Q_PROPERTY(bool showDeviceInfo READ getShowDeviceInfo WRITE setShowDeviceInfo NOTIFY showDeviceInfoChanged)
     Q_PROPERTY(QVariantList operationQueue READ getOperationQueue NOTIFY operationQueueChanged)
     Q_PROPERTY(int operationQueueWaitingCount READ getOperationQueueWaitingCount NOTIFY operationQueueChanged)
+    Q_PROPERTY(bool selectionIconOpensPicture READ getSelectionIconOpensPicture WRITE setSelectionIconOpensPicture NOTIFY selectionIconOpensPictureChanged)
+    Q_PROPERTY(bool selectionShowPictures READ getSelectionShowPictures WRITE setSelectionShowPictures NOTIFY selectionShowPicturesChanged)
     Q_PROPERTY(bool refreshDeviceStatusOnActivation READ getRefreshDeviceStatusOnActivation WRITE setRefreshDeviceStatusOnActivation NOTIFY refreshDeviceStatusOnActivationChanged)
     Q_PROPERTY(bool showSelectionPage READ getShowSelectionPage WRITE setShowSelectionPage NOTIFY showSelectionPageChanged)
     Q_PROPERTY(bool deviceFilterFromSelection READ getDeviceFilterFromSelection WRITE setDeviceFilterFromSelection NOTIFY deviceFilterFromSelectionChanged)
     // Devices page display mode and its Full Table option (SpecDevicesPage
     // DVP-F4). DisplayFullDeviceTable is the key K2 already writes, so a
     // collection carries one shared value between the two versions.
+    Q_PROPERTY(bool deviceDisplayAsGallery READ getDeviceDisplayAsGallery WRITE setDeviceDisplayAsGallery NOTIFY deviceDisplayAsGalleryChanged)
     Q_PROPERTY(bool deviceDisplayAsTable READ getDeviceDisplayAsTable WRITE setDeviceDisplayAsTable NOTIFY deviceDisplayAsTableChanged)
     Q_PROPERTY(bool deviceDisplayFullTable READ getDeviceDisplayFullTable WRITE setDeviceDisplayFullTable NOTIFY deviceDisplayFullTableChanged)
     // Which of the three Devices views is shown (SpecDevicesPage DVP-F7).
@@ -248,6 +251,13 @@ public slots:
     Q_INVOKABLE bool canCollapseDevices() const;
     bool getShowDeviceInfo() const;
     void setShowDeviceInfo(bool value);
+    bool getSelectionIconOpensPicture() const;
+    void setSelectionIconOpensPicture(bool value);
+    bool getSelectionShowPictures() const;
+    void setSelectionShowPictures(bool value);
+    // Full path of a storage's picture, empty when there is none (DVP-F34).
+    // storageId is the internal key, the device's external ID.
+    Q_INVOKABLE QString storagePictureFile(int storageId) const;
     bool getRefreshDeviceStatusOnActivation() const;
     void setRefreshDeviceStatusOnActivation(bool value);
     bool getAllowFileDeletion() const;
@@ -267,6 +277,8 @@ public slots:
     void setShowSelectionPage(bool value);
     bool getDeviceFilterFromSelection() const;
     void setDeviceFilterFromSelection(bool value);
+    bool getDeviceDisplayAsGallery() const;
+    void setDeviceDisplayAsGallery(bool value);
     bool getDeviceDisplayAsTable() const;
     void setDeviceDisplayAsTable(bool value);
     bool getDeviceDisplayFullTable() const;
@@ -639,6 +651,8 @@ signals:
     void deviceExpandLevelChanged();
     void showDeviceInfoChanged();
     void operationQueueChanged();
+    void selectionIconOpensPictureChanged();
+    void selectionShowPicturesChanged();
     void refreshDeviceStatusOnActivationChanged();
     void allowFileDeletionChanged();
     void themeIdChanged();
@@ -646,6 +660,7 @@ signals:
     void showSelectionPageChanged();
     void searchKeepsSelectionChanged();
     void deviceFilterFromSelectionChanged();
+    void deviceDisplayAsGalleryChanged();
     void deviceDisplayAsTableChanged();
     void deviceDisplayFullTableChanged();
     void deviceDisplayContentsChanged();

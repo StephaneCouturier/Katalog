@@ -43,6 +43,10 @@ QVariant DeviceListModel::data(const QModelIndex &index, int role) const
         return device.isCollapsed;
     case GroupIdRole:
         return device.groupId;
+    case ExternalIdRole:
+        return device.externalId;
+    case SingleCatalogIdRole:
+        return device.singleCatalogId;
     default:
         return QVariant();
     }
@@ -60,6 +64,8 @@ QHash<int, QByteArray> DeviceListModel::roleNames() const
     roles[HasChildrenRole] = "hasChildren";
     roles[IsCollapsedRole] = "isCollapsed";
     roles[GroupIdRole] = "groupId";
+    roles[ExternalIdRole] = "externalId";
+    roles[SingleCatalogIdRole] = "singleCatalogId";
     return roles;
 }
 
@@ -195,6 +201,7 @@ void DeviceListModel::loadDevicesFromDatabase()
         dev.name           = node.name;
         dev.type           = node.type;
         dev.groupId        = node.groupId;
+        dev.externalId     = node.externalId;
         dev.totalFileSize  = node.totalFileSize;
         dev.totalFileCount = node.totalFileCount;
         dev.totalSpace     = node.totalSpace;
@@ -211,6 +218,21 @@ void DeviceListModel::loadDevicesFromDatabase()
         for (DeviceItem &dev : childrenOf[parentId]) {
             dev.level       = level;
             dev.hasChildren = childrenOf.contains(dev.id) && !childrenOf[dev.id].isEmpty();
+
+            // Counted here, on every child, so a collapsed card or the name
+            // filter does not change the answer (EXP-F27).
+            if (dev.type == QLatin1String("Storage")) {
+                int catalogCount = 0;
+                const QList<DeviceItem> children = childrenOf.value(dev.id);
+                for (const DeviceItem &child : children) {
+                    if (child.type == QLatin1String("Catalog")) {
+                        ++catalogCount;
+                        dev.singleCatalogId = child.id;
+                    }
+                }
+                if (catalogCount != 1)
+                    dev.singleCatalogId = 0;
+            }
 
             bool explicitlyCollapsed = m_collapsedIds.contains(dev.id);
             bool explicitlyExpanded  = m_expandedIds.contains(dev.id);

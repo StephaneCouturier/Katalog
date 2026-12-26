@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Prozkoumat
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Shrnutí
 Tato stránka popisuje stránku **Prozkoumat**, která zobrazuje obsah **jednoho katalogu** jako strom složek a seznam souborů, **i když jeho zařízení není připojeno**:
@@ -19,7 +19,10 @@ Katalog se na stránce Prozkoumat otevře volbou *Prozkoumat* v místní nabídc
 * na stránce [Zařízení](Devices),
 * z výsledku vyhledávání volbou *Prozkoumat složku* (viz [Výsledky vyhledávání](SearchResults#file-context-menu)): Prozkoumat se otevře přímo ve složce souboru.
 
-Dokud je stránka Prozkoumat otevřená, **kliknutím na katalog** na stránce [Výběr](Selection) se katalog otevře také v ní.
+Dokud je stránka Prozkoumat otevřená, kliknutí na kartu na stránce [Výběr](Selection) může změnit zobrazený katalog:
+* **Katalog**: otevře se na stránce Prozkoumat.
+* **Úložiště s jediným katalogem**: otevře se tento katalog; vybrané zůstane úložiště.
+* **Jakékoli jiné zařízení** (úložiště s více katalogy nebo bez katalogu, virtuální zařízení): Prozkoumat dál ukazuje totéž.
 
 V režimu *Paměť* se soubory katalogu nejprve načtou do paměti. U velkého katalogu to může chvíli trvat: průběh se zobrazuje v panelu aktivity v dolní části okna a *Zastavit* načítání zruší (Prozkoumat pak dál zobrazuje předchozí katalog). Otevření jiného katalogu během načítání ho nahradí. Již načtený katalog se otevře okamžitě.
 

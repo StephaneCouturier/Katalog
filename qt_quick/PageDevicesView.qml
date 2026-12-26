@@ -84,6 +84,16 @@ Item {
     readonly property bool tableAvailable: true
     property bool displayAsTable: appManager1.deviceDisplayAsTable
     readonly property bool tableMode: tableAvailable && displayAsTable
+    // Gallery: a grid of cards with a large picture (DVP-F36). Table wins if
+    // both stored values are true (DVP-C31).
+    property bool displayAsGallery: appManager1.deviceDisplayAsGallery
+    readonly property bool galleryMode: displayAsGallery && !tableMode
+    function setDisplayMode(mode) {
+        displayAsTable   = mode === "Table"
+        displayAsGallery = mode === "Gallery"
+        appManager1.deviceDisplayAsTable   = displayAsTable
+        appManager1.deviceDisplayAsGallery = displayAsGallery
+    }
     property int  tableSortColumn: -1
     property bool tableSortAscending: true
 
@@ -175,6 +185,7 @@ Item {
         // rather than leave the previous one's showing (DVP-F4).
         function onDatabaseModeChanged() {
             root.displayAsTable = appManager1.deviceDisplayAsTable
+            root.displayAsGallery = appManager1.deviceDisplayAsGallery
         }
         function onSelectedDeviceChanged() {
             if (root.filterFromSelection) root.requestRefresh()
@@ -599,28 +610,37 @@ Item {
                         visible: root.tableAvailable
                     },
                     Kirigami.Action {
-                        text: qsTr("Cards")
-                        icon.name: "view-list-icons"
-                        visible: root.tableAvailable
-                        checkable: true
-                        checked: !root.displayAsTable
-                        onTriggered: {
-                            root.displayAsTable = false
-                            appManager1.deviceDisplayAsTable = false
-                            checked = Qt.binding(() => !root.displayAsTable)
-                        }
-                    },
-                    Kirigami.Action {
                         text: qsTr("Table")
                         icon.name: "view-list-details"
                         visible: root.tableAvailable
                         checkable: true
                         checked: root.displayAsTable
                         onTriggered: {
-                            root.displayAsTable = true
-                            appManager1.deviceDisplayAsTable = true
+                            root.setDisplayMode("Table")
                             root.refreshTable()
                             checked = Qt.binding(() => root.displayAsTable)
+                        }
+                    },
+                    Kirigami.Action {
+                        text: qsTr("Cards")
+                        icon.name: "view-list-icons"
+                        visible: root.tableAvailable
+                        checkable: true
+                        checked: !root.tableMode && !root.galleryMode
+                        onTriggered: {
+                            root.setDisplayMode("Cards")
+                            checked = Qt.binding(() => !root.tableMode && !root.galleryMode)
+                        }
+                    },
+                    Kirigami.Action {
+                        text: qsTr("Gallery")
+                        icon.name: "view-preview"
+                        visible: root.tableAvailable
+                        checkable: true
+                        checked: root.galleryMode
+                        onTriggered: {
+                            root.setDisplayMode("Gallery")
+                            checked = Qt.binding(() => root.galleryMode)
                         }
                     },
                     // K2's own Full Table string (mainwindow.ui:5591), reused
@@ -747,7 +767,7 @@ Item {
             id: deviceList
             Layout.fillWidth: true
             Layout.fillHeight: true
-            visible: !root.tableMode
+            visible: !root.tableMode && !root.galleryMode
             clip: true
             model: root.visibleCards
             topMargin: Kirigami.Units.smallSpacing
@@ -837,6 +857,180 @@ Item {
                 onFilelightRequested: (id) => {
                     appManager1.launchFilelight(id)
                 }
+            }
+        }
+
+        // ── Gallery display (DVP-F36 to DVP-F40) ───────────────────────────
+        // A list of rows of cards. A CardsGridView gives every cell one fixed
+        // height, which would cut wrapped text (CDT-F1); a CardsLayout creates
+        // every card at once, which froze the page for seconds on a large
+        // collection. Here only the visible rows exist, each as tall as its text.
+        ListView {
+            id: galleryView
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            visible: root.galleryMode
+            clip: true
+            leftMargin:   Kirigami.Units.largeSpacing
+            rightMargin:  Kirigami.Units.largeSpacing
+            topMargin:    Kirigami.Units.largeSpacing
+            bottomMargin: Kirigami.Units.largeSpacing
+            spacing: Kirigami.Units.largeSpacing
+            Controls.ScrollBar.vertical: Controls.ScrollBar { id: galleryScrollBar }
+
+            readonly property real rowWidth: Math.max(0, width - leftMargin - rightMargin
+                                                         - galleryScrollBar.width)
+            // Explicit, so that a last row or a short list keeps the same card
+            // width instead of stretching.
+            readonly property real cardWidth:
+                Math.floor((rowWidth - spacing * (galleryColumns.columns - 1)) / galleryColumns.columns)
+
+            // Holds no card: Kirigami decides here how many columns fit, so the
+            // page has no width threshold of its own (PGL-C11, DVP-C32).
+            Kirigami.CardsLayout {
+                id: galleryColumns
+                parent: galleryView
+                width: galleryView.rowWidth
+                maximumColumns: 0   // as many as fit
+                maximumColumnWidth: Kirigami.Units.gridUnit * 16
+            }
+
+            // Every device in list order, never collapsed (DVP-F40). Empty in
+            // the other modes, so they pay nothing for it.
+            model: {
+                var rows = []
+                if (root.galleryMode)
+                    for (var i = 0; i < root.devices.length; i += galleryColumns.columns)
+                        rows.push(root.devices.slice(i, i + galleryColumns.columns))
+                return rows
+            }
+
+            delegate: RowLayout {
+                id: galleryRow
+                required property var modelData
+                spacing: galleryView.spacing
+
+                Repeater {
+                    model: galleryRow.modelData
+
+                    delegate: Kirigami.AbstractCard {
+                        id: galleryCard
+                        required property var modelData
+                        readonly property string pictureFile: modelData.storagePictureFile ?? ""
+                        readonly property bool hasPicture: pictureFile.length > 0
+                                                           && galleryPicture.status !== Image.Error
+
+                        Layout.minimumWidth:   galleryView.cardWidth
+                        Layout.preferredWidth: galleryView.cardWidth
+                        Layout.maximumWidth:   galleryView.cardWidth
+                        Layout.fillHeight: true   // same height across a row
+
+                        // The cards' own menu, through the instance the table
+                        // already borrows (DVP-F39).
+                        function openMenu() {
+                            tableRowMenu.modelData = modelData
+                            tableRowMenu.popup(null)
+                        }
+                        TapHandler {
+                            acceptedButtons: Qt.RightButton
+                            onTapped: galleryCard.openMenu()
+                        }
+                        TapHandler { onLongPressed: galleryCard.openMenu() }
+
+                        contentItem: Item {
+                            implicitHeight: galleryColumn.implicitHeight
+
+                            ColumnLayout {
+                                id: galleryColumn
+                                anchors { left: parent.left; right: parent.right; top: parent.top }
+                                spacing: Kirigami.Units.smallSpacing
+
+                                Item {
+                                    Layout.fillWidth: true
+                                    Layout.preferredHeight: width * 3 / 4
+
+                                    Image {
+                                        id: galleryPicture
+                                        anchors.fill: parent
+                                        visible: galleryCard.hasPicture
+                                        fillMode: Image.PreserveAspectFit
+                                        asynchronous: true
+                                        autoTransform: true   // shown as taken: applies the photo's rotation (DVP-F37)
+                                        // Decoded near display size, not at the photo's full size.
+                                        sourceSize.width:  galleryColumns.maximumColumnWidth * 2
+                                        sourceSize.height: galleryColumns.maximumColumnWidth * 2
+                                        source: galleryCard.pictureFile.length > 0
+                                                ? appManager1.pathToFileUrl(galleryCard.pictureFile) : ""
+
+                                        HoverHandler { cursorShape: Qt.PointingHandCursor }
+                                        TapHandler {
+                                            acceptedButtons: Qt.LeftButton
+                                            onTapped: Qt.openUrlExternally(galleryPicture.source)
+                                        }
+                                    }
+                                    Kirigami.Icon {
+                                        anchors.centerIn: parent
+                                        visible: !galleryCard.hasPicture
+                                        width:  Kirigami.Units.iconSizes.enormous
+                                        height: width
+                                        source: galleryIdentity.iconSource
+                                    }
+                                }
+
+                                Kirigami.Separator { Layout.fillWidth: true }
+
+                                RowLayout {
+                                    Layout.fillWidth: true
+                                    spacing: Kirigami.Units.smallSpacing
+                                    DeviceIdentity {
+                                        id: galleryIdentity
+                                        Layout.fillWidth: true
+                                        // Beside a picture only: without one the
+                                        // large icon above already says the type.
+                                        showIcon:       galleryCard.hasPicture
+                                        iconSize:       root.rowIconSize
+                                        nameWraps:      true
+                                        deviceType:     galleryCard.modelData.type
+                                        deviceName:     galleryCard.modelData.name
+                                        deviceIsActive: galleryCard.modelData.active
+                                    }
+                                    IconButton {
+                                        flat: true
+                                        Layout.alignment: Qt.AlignTop
+                                        icon.name: "application-menu"
+                                        onClicked: galleryCard.openMenu()
+                                        Controls.ToolTip.text: qsTr("Actions")
+                                        Controls.ToolTip.visible: hovered
+                                    }
+                                }
+                                Controls.Label {
+                                    Layout.fillWidth: true
+                                    visible: text.length > 0
+                                    text: galleryCard.modelData.comment ?? ""
+                                    wrapMode: Text.Wrap
+                                    opacity: 0.7
+                                    font.pointSize: appManager1.textPointSize
+                                }
+                                Controls.Label {
+                                    Layout.fillWidth: true
+                                    visible: text.length > 0
+                                    text: tableRowMenu.detailText(galleryCard.modelData)
+                                    wrapMode: Text.Wrap
+                                    font.pointSize: appManager1.textPointSize
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            Kirigami.PlaceholderMessage {
+                parent: galleryView
+                anchors.centerIn: parent
+                visible: root.galleryMode && root.devices.length === 0
+                         && !appManager1.deviceUpdateIsRunning
+                text: qsTr("No devices")
+                icon.name: "drive-multidisk"
             }
         }
 

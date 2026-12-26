@@ -34,9 +34,12 @@ Kirigami.AbstractCard {
     TapHandler {
         onTapped: {
             appManager1.selectDeviceById(model.deviceId)
-            // With Explore open, a catalog card opens there too (EXP-F27)
+            // With Explore open, a catalog card opens there too, and so does
+            // the only catalog of a storage; the storage stays selected (EXP-F27)
             if (model.type === "Catalog")
                 root.followSelectionInExplore(model.deviceId)
+            else if (model.singleCatalogId > 0)
+                root.followSelectionInExplore(model.singleCatalogId)
         }
     }
 
@@ -134,7 +137,7 @@ Kirigami.AbstractCard {
             }
             rowSpacing: Kirigami.Units.smallSpacing
             columnSpacing: Kirigami.Units.smallSpacing
-            columns: root.wideScreen ? 4 : 2
+            columns: root.wideScreen ? 4 : 3
 
             ColumnLayout {
                 Layout.fillWidth: true
@@ -143,6 +146,7 @@ Kirigami.AbstractCard {
                 // the selected-device reminder above the list cannot drift apart
                 // (SpecSelection.md SEL-C1).
                 DeviceIdentity {
+                    id: deviceIdentity
                     Layout.fillWidth: true
                     deviceType:     model.type
                     deviceName:     model.name
@@ -176,6 +180,40 @@ Kirigami.AbstractCard {
                 }
             }
 
+            // The storage picture, as on the Devices cards, when the option of
+            // Settings > Behavior is on (#836). Part of the device
+            // info, so hidden with it by the panel's "Show device info" box.
+            Image {
+                id: storagePicture
+                readonly property real thumbSize: Kirigami.Units.iconSizes.huge
+                // Naming the images folder makes this follow a change of it.
+                readonly property string file: appManager1.selectionShowPictures
+                                               && appManager1.showDeviceInfo
+                                               && model.type === "Storage"
+                                               && appManager1.imageFolderPath.length > 0
+                                               ? appManager1.storagePictureFile(model.externalId) : ""
+                visible: file.length > 0 && status !== Image.Error
+                Layout.preferredWidth:  thumbSize
+                // Takes the height the text gives the card and never adds to it.
+                Layout.preferredHeight: 0
+                Layout.fillHeight: true
+                fillMode: Image.PreserveAspectFit
+                asynchronous: true
+                autoTransform: true   // shown as taken: applies the photo's rotation (DVP-F37)
+                sourceSize.width:  thumbSize * 2
+                sourceSize.height: thumbSize * 2
+                source: file.length > 0 ? appManager1.pathToFileUrl(file) : ""
+
+                // A MouseArea, not a TapHandler: it keeps the click to itself,
+                // so opening the picture does not also select the card.
+                MouseArea {
+                    anchors.fill: parent
+                    cursorShape: Qt.PointingHandCursor
+                    onClicked: Qt.openUrlExternally(storagePicture.source)
+                    onPressAndHold: contextMenu.popup()
+                }
+            }
+
             // One button, always in the layout, rather than two that come and
             // go. A Catalog can never hold children, so its slot was simply
             // absent and its card came out shorter than a Storage or Virtual
@@ -199,6 +237,26 @@ Kirigami.AbstractCard {
                         appManager1.collapseDevice(model.deviceId)
                 }
             }
+        }
+        // The device icon opens the picture. Its option is commented out in
+        // PageSettings.qml, so this stays off (#836). The file is looked up only on hover or
+        // press, so the list costs nothing more to draw. Without a picture the
+        // press is left to the card, which selects the device as usual.
+        MouseArea {
+            width:  card.deviceIconSize
+            height: deviceIdentity.height
+            enabled: appManager1.selectionIconOpensPicture && model.type === "Storage"
+            hoverEnabled: true
+            property string file: ""
+            function lookUp() { file = appManager1.storagePictureFile(model.externalId) }
+            cursorShape: file.length > 0 ? Qt.PointingHandCursor : Qt.ArrowCursor
+            onEntered: lookUp()
+            onPressed: (mouse) => {
+                lookUp()
+                mouse.accepted = file.length > 0
+            }
+            onClicked: Qt.openUrlExternally(appManager1.pathToFileUrl(file))
+            onPressAndHold: contextMenu.popup()
         }
         Rectangle {
             anchors.fill: parent

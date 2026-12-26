@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Paramètres
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Résumé
 Cette page décrit toutes les fonctionnalités de l'écran **Paramètres** et comment les utiliser. L'écran a deux onglets :
@@ -51,6 +51,7 @@ Rend tout le texte de Katalog plus petit ou plus grand, de 80 % à 120 %, avec l
 |--------|-------------|
 | *Le tri des fichiers est sensible à la casse* | Lorsque cette option est activée, le tri respecte la casse des lettres, ce qui donne cet ordre : AA, AB, AC, Aa, Ab, Ac. |
 | *Actualiser le statut des périphériques au retour dans l’application* | Lorsque cette option est activée, le statut des périphériques (disponible ou non) est vérifié à nouveau chaque fois que la fenêtre de Katalog devient active : un disque branché ou retiré entre-temps est ainsi affiché correctement. Désactivée par défaut. |
+| *Afficher les images des périphériques de stockage sur les cartes de la Sélection* | Lorsque cette option est activée, les cartes de la page [Sélection](Selection#device-cards) montrent l'image des périphériques de stockage qui en ont une. Désactivée par défaut. |
 | *Autoriser les actions qui suppriment des fichiers (sans récupération)* | Lorsque cette option est activée, des fichiers peuvent être **supprimés définitivement** depuis les résultats de [recherche](Search) et l'écran [Explorer](Explore). Désactivée par défaut : ces actions sont alors grisées. *Déplacer dans la corbeille*, qui peut être annulé, est toujours disponible. |
 
 ### Informations sur l'application {#app-information}

@@ -319,6 +319,7 @@ ColumnLayout {
                 height: below ? belowWidth / ratio : besideHeight
                 fillMode: Image.PreserveAspectFit
                 verticalAlignment: Image.AlignTop
+                autoTransform: true   // shown as taken: applies the photo's rotation (DVP-F37)
 
                 HoverHandler { cursorShape: Qt.PointingHandCursor }
                 TapHandler {

@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Explore
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Summary
 This page describes the **Explore** page, which shows the content of **one catalog** as a folder tree and a file list, **even when its device is not connected**:
@@ -19,7 +19,10 @@ A catalog is opened in Explore with *Explore*, in the context menu of a catalog:
 * on the [Devices](Devices) page,
 * from a search result, with *Explore folder* (see [Search results](SearchResults#file-context-menu)): Explore opens directly on the folder of the file.
 
-While the Explore page is open, **clicking a catalog** on the [Selection](Selection) page opens it in Explore as well.
+While the Explore page is open, clicking a card on the [Selection](Selection) page can change the catalog shown:
+* **Catalog**: opens it in Explore.
+* **Storage with a single catalog**: opens that catalog; the storage stays selected.
+* **Any other device** (storage with several catalogs or none, virtual device): Explore keeps what it shows.
 
 In *Memory* mode, a catalog's files are first loaded into memory. For a large catalog this can take a while: the progress is shown in the activity panel at the bottom of the window, and *Stop* cancels the load (Explore then keeps showing the previous catalog). Opening another catalog during a load replaces it. A catalog already loaded opens at once.
 

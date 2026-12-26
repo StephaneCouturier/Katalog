@@ -7,7 +7,7 @@ version: "3.1"
 ## Summary
 This page describes the **Devices** page, where the devices of the collection are listed and managed:
 * the [device model](#model): catalogs, storage, virtual devices and groups,
-* the [views](#views): all devices, storage or catalogs, as cards or as a table,
+* the [views](#views): all devices, storage or catalogs, as a table, cards or a gallery,
 * the [actions of the page](#page-actions): update all active catalogs, snapshot, new group or storage,
 * the [context menu](#context-menu) of a device: update, explore, edit, checksums, split, assign, delete.
 
@@ -25,7 +25,7 @@ Editing a device (name, path, catalog options, storage details) is described on 
     * the **Physical Group** is unique and reserved for the physical devices (computer, disk, phone…) and their catalogs,
     * any other is a **Virtual Group**, to which existing catalogs are assigned, for example all the photo catalogs in a *Photos* group.
 
-Any device can have a **comment**: a free note, shown next to its name.
+Any device can have a **comment**: a free note, shown with its name.
 
 ### Hierarchy
 
@@ -45,12 +45,13 @@ The bar at the top of the page chooses what is listed and how.
 | *All devices* | The whole tree: Physical Group with its storage and catalogs, and the Virtual Groups with their assigned devices. |
 | *Storage* | Storage devices only. |
 | *Catalogs* | Catalogs only. |
-| *Cards* | Each device is a card, with its name, comment, figures and a menu of actions. |
 | *Table* | Each device is a row, with one column per value. |
+| *Cards* | Each device is a card, with its name, comment, figures and a menu of actions. |
+| *Gallery* | Each device is a card with a large picture on top and its details below. See [Gallery](#gallery). |
 | *Full Table* | In the table, shows all the columns, including internal IDs and the less used details. |
 | *Filter from Selection* | Lists only the device selected on the [Selection](Selection) page and the devices below it. |
 
-The choices are kept for each collection.
+The choices are kept for each collection. *Cards* is the default display.
 
 ![Devices page: Storage list as a table, with the totals bar](/img/devices_02_table.png)
 
@@ -61,8 +62,19 @@ With *Storage* or *Catalogs*, a bar below the buttons gives the totals of the li
 
 ### Cards
 A card shows the device icon and name, its comment, and a line with its type, number of files and size, used, free and total space for storage, and the date of its last update.<br/>
+A storage with a [picture](DevicesEdit#picture) also shows it, small, at the right of the card: click it to open it full size.<br/>
 In *All devices*, the cards are indented to show the tree, and the arrow on the right of a card folds or unfolds the devices below it.<br/>
 The menu button on the right of a card, a right-click, or a press and hold opens the [context menu](#context-menu).
+
+### Gallery {#gallery}
+The gallery is a grid of cards of equal width, with as many columns as fit in the window.
+* **Picture**: shown large at the top of the card. Click it to open it full size.
+* **No picture**: catalogs, virtual devices and storage without a picture show a large icon of their type instead.
+* **Text**: the name, the comment and the same details as in *Cards* are below the picture.
+* **Actions**: the menu button of a card, a right-click, or a press and hold opens the same [context menu](#context-menu) as in *Cards*.
+* **Order**: in *All devices*, the cards follow the order of the tree, without indentation. All devices are shown, including those folded in *Cards* or *Table*.
+
+To add a picture to a storage device, see [Edit device](DevicesEdit#picture).
 
 ### Table
 * **Click a column title** to sort by that column; click again to reverse the order. Numbers, sizes and dates sort by their value.

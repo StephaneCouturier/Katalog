@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+176"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5130"/>
+        <location line="+5195"/>
         <source>Search</source>
         <translation>搜索</translation>
     </message>
     <message>
-        <location line="-5250"/>
+        <location line="-5315"/>
         <source>Stopped</source>
         <translation>已停止</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+96"/>
-        <location line="+3520"/>
+        <location line="+3585"/>
         <source>Evaluated</source>
         <translation>已评估</translation>
     </message>
     <message>
-        <location line="-3638"/>
+        <location line="-3703"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+95"/>
@@ -45,11 +45,11 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+81"/>
-        <location line="+2390"/>
-        <location line="+687"/>
+        <location line="+2462"/>
+        <location line="+678"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+380"/>
+        <location line="+382"/>
         <location line="+33"/>
         <location line="+78"/>
         <location line="+556"/>
@@ -68,8 +68,8 @@
         <translation>进行中</translation>
     </message>
     <message>
-        <location line="-5131"/>
-        <location line="+4218"/>
+        <location line="-5196"/>
+        <location line="+4283"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>已完成</translation>
     </message>
     <message>
-        <location line="-4797"/>
+        <location line="-4794"/>
         <source>Empty database path provided</source>
         <translation>提供的数据库路径为空</translation>
     </message>
@@ -175,12 +175,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3043"/>
+        <location line="+3040"/>
         <source>Size</source>
         <translation>大小</translation>
     </message>
     <message>
-        <location line="-3042"/>
+        <location line="-3039"/>
         <source>Date</source>
         <translation>日期</translation>
     </message>
@@ -257,7 +257,7 @@
 （左侧选择面板和下拉列表）</translation>
     </message>
     <message>
-        <location line="+1318"/>
+        <location line="+1315"/>
         <source>Failed to duplicate device.</source>
         <translation>无法创建设备副本。</translation>
     </message>
@@ -276,7 +276,7 @@
         <translation type="vanished">源目录不存在。</translation>
     </message>
     <message>
-        <location line="-3152"/>
+        <location line="-3149"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -288,20 +288,20 @@ Choose a different name and try again.</source>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1190"/>
+        <location line="+1187"/>
         <location line="+111"/>
         <location line="+534"/>
         <source>A device operation is already running.</source>
         <translation>设备操作已在运行。</translation>
     </message>
     <message>
-        <location line="-1751"/>
-        <location line="+712"/>
+        <location line="-1744"/>
+        <location line="+703"/>
         <source>Create</source>
         <translation>创建</translation>
     </message>
     <message>
-        <location line="-593"/>
+        <location line="-582"/>
         <source>Catalog creation was stopped.</source>
         <translation>目录创建已停止。</translation>
     </message>
@@ -317,12 +317,12 @@ Choose a different name and try again.</source>
         <translation>已取消删除。</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+25"/>
         <source>Deletion failed</source>
         <translation>删除失败</translation>
     </message>
     <message>
-        <location line="+160"/>
+        <location line="+147"/>
         <source>Virtual</source>
         <translation>虚拟</translation>
     </message>
@@ -337,7 +337,7 @@ Choose a different name and try again.</source>
         <translation>错误：%1</translation>
     </message>
     <message>
-        <location line="+238"/>
+        <location line="+239"/>
         <location line="+46"/>
         <source>Update</source>
         <translation>更新</translation>
@@ -359,7 +359,7 @@ Choose a different name and try again.</source>
     </message>
     <message>
         <location line="+58"/>
-        <location line="+16"/>
+        <location line="+17"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>拆分失败：未创建任何目录。</translation>
     </message>
@@ -368,7 +368,7 @@ Choose a different name and try again.</source>
         <translation type="vanished">正在验证 %1 的 MIME 类型…</translation>
     </message>
     <message>
-        <location line="+112"/>
+        <location line="+113"/>
         <source>Device has no catalog.</source>
         <translation>设备没有目录。</translation>
     </message>
@@ -556,24 +556,24 @@ Choose a different name.</source>
         <translation>已取消</translation>
     </message>
     <message>
-        <location line="-4148"/>
-        <location line="+4034"/>
+        <location line="-4145"/>
+        <location line="+4031"/>
         <source>Results Backup</source>
         <translation>结果备份</translation>
     </message>
     <message>
-        <location line="-4034"/>
-        <location line="+4033"/>
+        <location line="-4031"/>
+        <location line="+4030"/>
         <source>Results Archive</source>
         <translation>结果存档</translation>
     </message>
     <message>
-        <location line="-3158"/>
+        <location line="-3155"/>
         <source>The source folder does not exist.</source>
         <translation>源文件夹不存在。</translation>
     </message>
     <message>
-        <location line="+1616"/>
+        <location line="+1613"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>包含子文件夹: %1 → %2</translation>
     </message>
@@ -816,7 +816,7 @@ Choose a different name.</source>
         <translation>目录</translation>
     </message>
     <message>
-        <location line="+1522"/>
+        <location line="+1531"/>
         <source>root</source>
         <translation>根</translation>
     </message>
@@ -867,7 +867,7 @@ Choose a different name.</source>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1629"/>
+        <location filename="../core/collectionimporter.cpp" line="+1657"/>
         <source>Name</source>
         <translation>名称</translation>
     </message>
@@ -885,12 +885,12 @@ Choose a different name.</source>
 <context>
     <name>DeviceListModel</name>
     <message>
-        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+86"/>
+        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+92"/>
         <source>files</source>
         <translation>文件</translation>
     </message>
     <message>
-        <location line="+147"/>
+        <location line="+163"/>
         <source>Collection</source>
         <translation>集合</translation>
     </message>
@@ -6380,7 +6380,7 @@ to the trash?</source>
     </message>
     <message>
         <location line="+58"/>
-        <location filename="../core/collectionimporter.cpp" line="-767"/>
+        <location filename="../core/collectionimporter.cpp" line="-783"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>没有打开源集合集。</translation>
@@ -6441,22 +6441,22 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>目录操作因异常而失败</translation>
     </message>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-817"/>
+        <location filename="../core/collectionimporter.cpp" line="-828"/>
         <source>Path does not exist: %1</source>
         <translation>路径不存在：%1</translation>
     </message>
     <message>
-        <location line="+257"/>
+        <location line="+260"/>
         <source>Source catalog id %1 not found</source>
         <translation>未找到源目录ID %1</translation>
     </message>
     <message>
-        <location line="+64"/>
+        <location line="+68"/>
         <source>Source device id %1 not found</source>
         <translation>未找到源设备ID %1</translation>
     </message>
     <message>
-        <location line="+457"/>
+        <location line="+461"/>
         <source>Failed to begin transaction</source>
         <translation>无法开始事务</translation>
     </message>
@@ -6476,7 +6476,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>无法开始更新事务</translation>
     </message>
     <message>
-        <location line="+170"/>
+        <location line="+186"/>
         <source>Failed to commit update transaction</source>
         <translation>无法提交更新事务</translation>
     </message>
@@ -7410,7 +7410,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+4"/>
-        <location line="+361"/>
+        <location line="+362"/>
         <source>Type</source>
         <translation>类型</translation>
     </message>
@@ -7658,7 +7658,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageDevicesView</name>
     <message>
-        <location filename="../qt_quick/PageDevicesView.qml" line="+224"/>
+        <location filename="../qt_quick/PageDevicesView.qml" line="+235"/>
         <location line="+40"/>
         <source>Split Catalog</source>
         <translation>拆分目录</translation>
@@ -7784,6 +7784,11 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>是</translation>
     </message>
     <message>
+        <location line="+548"/>
+        <source>Actions</source>
+        <translation>操作</translation>
+    </message>
+    <message>
         <source>Device tree</source>
         <translation type="vanished">设备树</translation>
     </message>
@@ -7796,33 +7801,33 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">目录列表</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="-333"/>
         <source>Filter from Selection</source>
         <translation>从所选项筛选</translation>
     </message>
     <message>
-        <location line="-47"/>
+        <location line="-44"/>
         <source>Cards</source>
         <translation>卡片</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-12"/>
         <source>Table</source>
         <translation>表格</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+39"/>
         <source>Full Table</source>
         <translation>完整表格</translation>
     </message>
     <message>
-        <location line="-47"/>
-        <location line="+101"/>
+        <location line="-56"/>
+        <location line="+110"/>
         <source>Catalogs</source>
         <translation>目录</translation>
     </message>
     <message>
-        <location line="-501"/>
+        <location line="-510"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME验证失败：&lt;br/&gt;%1</translation>
     </message>
@@ -7862,7 +7867,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>存储</translation>
     </message>
     <message>
-        <location line="+120"/>
+        <location line="+53"/>
+        <source>Gallery</source>
+        <translation>图库</translation>
+    </message>
+    <message>
+        <location line="+76"/>
         <source>Total File Size</source>
         <translation>总文件大小</translation>
     </message>
@@ -7893,7 +7903,8 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+29"/>
-        <location line="+157"/>
+        <location line="+248"/>
+        <location line="+83"/>
         <source>No devices</source>
         <translation>无设备</translation>
     </message>
@@ -7901,7 +7912,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+116"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+150"/>
         <source>Update</source>
         <translation>更新</translation>
     </message>
@@ -8001,7 +8012,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>删除</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="-176"/>
         <source>files</source>
         <translation>文件</translation>
     </message>
@@ -8021,7 +8032,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>总计</translation>
     </message>
     <message>
-        <location line="+52"/>
+        <location line="+297"/>
         <source>Expand</source>
         <translation>展开</translation>
     </message>
@@ -8465,7 +8476,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4079"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4076"/>
         <source>Exact Phrase</source>
         <translation>精确短语</translation>
     </message>
@@ -9112,7 +9123,7 @@ Errors: %3</source>
 <context>
     <name>PageSelectionDelegate</name>
     <message>
-        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+66"/>
+        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+69"/>
         <source>Search</source>
         <translation>搜索</translation>
     </message>
@@ -9194,12 +9205,12 @@ Errors: %3</source>
     <message>
         <location line="+6"/>
         <location line="+1"/>
-        <location line="+595"/>
+        <location line="+613"/>
         <source>(none)</source>
         <translation>(无)</translation>
     </message>
     <message>
-        <location line="-585"/>
+        <location line="-603"/>
         <location line="+6"/>
         <location line="+6"/>
         <source>Edit</source>
@@ -9477,7 +9488,7 @@ Errors: %3</source>
         <translation>应用程序</translation>
     </message>
     <message>
-        <location line="+610"/>
+        <location line="+628"/>
         <source>App information</source>
         <translation>应用信息</translation>
     </message>
@@ -9497,7 +9508,7 @@ Errors: %3</source>
         <translation>启动时检查新版本</translation>
     </message>
     <message>
-        <location line="-64"/>
+        <location line="-82"/>
         <source>Behavior</source>
         <translation>行为</translation>
     </message>
@@ -9533,11 +9544,16 @@ Errors: %3</source>
     </message>
     <message>
         <location line="+8"/>
+        <source>Show storage pictures on Selection cards</source>
+        <translation>在“选择”卡片上显示存储设备图片</translation>
+    </message>
+    <message>
+        <location line="+18"/>
         <source>Authorize actions that delete files (no recovery)</source>
         <translation>允许删除文件的操作（无法恢复）</translation>
     </message>
     <message>
-        <location line="-113"/>
+        <location line="-131"/>
         <source>Theme</source>
         <translation>主题</translation>
     </message>
@@ -9587,7 +9603,7 @@ Errors: %3</source>
         <translation>语言</translation>
     </message>
     <message>
-        <location line="+266"/>
+        <location line="+284"/>
         <source>Settings file</source>
         <translation>设置文件</translation>
     </message>

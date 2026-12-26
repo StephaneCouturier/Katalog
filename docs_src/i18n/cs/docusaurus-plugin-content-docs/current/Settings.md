@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Nastavení
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Shrnutí
 Tato stránka popisuje všechny funkce obrazovky **Nastavení** a jak je používat. Obrazovka má dvě karty:
@@ -51,6 +51,7 @@ Zmenší nebo zvětší veškerý text Katalogu, od 80 % do 120 %, posuvníkem n
 |---------|-------|
 | *Třídění souborů rozlišuje malá a velká písmena* | Je-li zapnuto, třídění rozlišuje velikost písmen a dává toto pořadí: AA, AB, AC, Aa, Ab, Ac. |
 | *Obnovit stav zařízení při návratu do aplikace* | Je-li zapnuto, stav zařízení (dostupné nebo ne) se znovu zkontroluje pokaždé, když se okno Katalogu stane aktivním, takže disk mezitím připojený nebo odpojený se zobrazí správně. Ve výchozím stavu vypnuto. |
+| *Zobrazit obrázky úložišť na kartách Výběru* | Je-li zapnuto, karty na stránce [Výběr](Selection#device-cards) ukazují obrázek úložných zařízení, která ho mají. Ve výchozím stavu vypnuto. |
 | *Povolit akce, které mažou soubory (bez možnosti obnovení)* | Je-li zapnuto, lze soubory **trvale smazat** z výsledků [vyhledávání](Search) a z obrazovky [Prozkoumat](Explore). Ve výchozím stavu vypnuto: tyto akce jsou pak zašedlé. *Přesunout do koše*, které lze vrátit zpět, je vždy dostupné. |
 
 ### Informace o aplikaci {#app-information}

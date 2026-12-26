@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Settings
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Summary
 This page describes all the features of the **Settings** screen and how to use them. The screen has two tabs:
@@ -51,6 +51,7 @@ Makes all the text of Katalog smaller or larger, from 80% to 120%, with the slid
 |--------|-------------|
 | *File sorting is Case Sensitive* | When enabled, sorting respects letter case, giving this order: AA, AB, AC, Aa, Ab, Ac. |
 | *Refresh device status when returning to the application* | When enabled, the status of devices (available or not) is checked again each time the Katalog window becomes active, so a drive connected or removed meanwhile is shown correctly. Disabled by default. |
+| *Show storage pictures on Selection cards* | When enabled, the cards of the [Selection](Selection#device-cards) page show the picture of the storage devices that have one. Disabled by default. |
 | *Authorize actions that delete files (no recovery)* | When enabled, files can be **permanently deleted** from the [Search](Search) results and the [Explore](Explore) screen. Disabled by default: these actions are then greyed out. *Move to Trash*, which can be undone, is always available. |
 
 ### App information {#app-information}
