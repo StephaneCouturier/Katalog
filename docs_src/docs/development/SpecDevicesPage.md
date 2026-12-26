@@ -69,7 +69,8 @@ the **Gallery display** (`DVP-F36` to `DVP-F40`, `DVP-C31` to `DVP-C35`), added
 **Out of scope (non-goals):** the Device tree's **card** rendering, which is
 unchanged — `DVP-F11` adds a Table rendering and `DVP-F36` a Gallery rendering
 beside it, neither replaces it;
-persisting which rows are expanded; the device editor; the device
+persisting which rows are expanded; the device editor, apart from its *Parent
+device* list (`DVP-F42`); the device
 context menu's contents, apart from its Search entry (`DVP-F35`); which devices the list contains once the checkbox is
 set — the filtering behaviour itself, and the rest of the filter bar, stay
 outside these rows even though the checkbox's default and persistence are now
@@ -162,7 +163,7 @@ Observable behaviour that can be triggered and watched.
 | DVP-F39 | In the Gallery display, clicking a picture opens the file in the system image viewer, as in `DVP-F34`; the type icon of `DVP-F38` opens nothing. The context menu and the Actions button are the same as on the Cards display: same entries, conditions and confirmations. Approved by the user on 2026-12-26 (#836). | [Planned] |
 | DVP-F40 | In the All devices view, Gallery cards follow the **tree order**, with **no indentation and no expand / collapse**. Every device of the list is shown, including those under a branch collapsed in the Cards or Table display. Approved by the user on 2026-12-26 (#836). | [Planned] |
 | DVP-F41 | *Add Storage* in the Devices page toolbar creates the storage **under the device selected on the Selection page** when that device is a Virtual device of the Physical Group; otherwise **directly under the Physical Group** (device 1). It never creates a storage at the root of the tree. K2 reference: `on_Devices_pushButton_AddStorage_clicked` (`qt_widgets/mainwindow_tab_device_ui.cpp`). Approved by the user on 2026-12-26. | [Implemented] |
-| DVP-F42 | In the device editor, the *Parent device* list always shows **every valid parent of the same group**, and the device's **current parent is always selected**, whatever is collapsed on the Selection page. Valid parents are unchanged: never the device itself, never a Catalog; a Storage can only go under a Virtual device; a Physical Group catalog only under a Storage. K2 reference: `loadParentsList` (`qt_widgets/mainwindow_tab_device_pr.cpp:423`). Approved by the user on 2026-12-26. | [Backlog] |
+| DVP-F42 | In the device editor, the *Parent device* list always shows **every valid parent of the same group**, and the device's **current parent is always selected**, whatever is collapsed on the Selection page. Valid parents are unchanged: never the device itself, never a Catalog; a Storage can only go under a Virtual device; a Physical Group catalog only under a Storage. K2 reference: `loadParentsList` (`qt_widgets/mainwindow_tab_device_pr.cpp:423`). Approved by the user on 2026-12-26. | [Implemented] |
 
 ### Table mode columns {#table-mode-columns}
 

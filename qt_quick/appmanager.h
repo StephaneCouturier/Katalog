@@ -82,6 +82,8 @@ class AppManager : public QObject
 {
     Q_OBJECT
     Q_PROPERTY(DeviceListModel* deviceListModel READ getDeviceListModel NOTIFY deviceListModelChanged)
+    // Every device, never collapsed: the device editor's parent picker (DVP-F42)
+    Q_PROPERTY(DeviceListModel* parentDeviceModel READ getParentDeviceModel CONSTANT)
     Q_PROPERTY(qreal systemTextPointSize READ getSystemTextPointSize CONSTANT)
     // Current text size (system size × setting). QML reads this rather than
     // Kirigami.Theme.defaultFont, which on Windows/macOS is a startup snapshot
@@ -239,6 +241,7 @@ public slots:
     void setSearchObject(SearchSync *search);
 
     DeviceListModel* getDeviceListModel() const { return deviceListModel; }
+    DeviceListModel* getParentDeviceModel() const { return m_parentDeviceModel; }
     QSortFilterProxyModel* getDeviceFilterModel() const { return m_deviceFilterModel; }
 
     Q_INVOKABLE void setDeviceFilter(const QString &text);
@@ -771,6 +774,7 @@ private:
     void    setExportStatus(const QString &text);
     void    finishExport(const QString &status, const QString &reason = QString());
     DeviceListModel        *m_importSourceDeviceModel = nullptr;
+    DeviceListModel        *m_parentDeviceModel = nullptr;
     QFont                   m_systemFont;   // OS font captured at startup: base of the text-size setting (TYP-F1)
 
     void setupDeviceUpdateManager();

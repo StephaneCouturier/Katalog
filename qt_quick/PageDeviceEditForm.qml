@@ -354,6 +354,9 @@ ColumnLayout {
         Controls.Label { text: qsTr("Parent device"); opacity: root.deviceId === 1 ? 0.35 : 0.7 }
         DeviceTreeComboBox {
             id: edit_storageComboBox
+            // The full tree: the default model hides what is collapsed on the
+            // Selection page (DVP-F42).
+            sourceModel: appManager1.parentDeviceModel
             // Only a Physical-group catalog must be under a Storage. A Virtual-group
             // catalog is parented to a Virtual device, so storageOnly must stay off
             // there or the Virtual parent gets rejected and cleared to root on save.
