@@ -58,6 +58,7 @@ editable Tags combo box.
 | CBX-F5 | The open list opens below the combo box, or above it when there is more room above. When it cannot show every entry, it scrolls. It never shows an entry cut off at the window edge without a way to scroll to it. | [Planned] |
 | CBX-F6 | The open list stays inside the application window; it is never a separate native popup window. | [Planned] |
 | CBX-F7 | An editable combo box (the Tags page tag field) follows F1–F5; a long typed or selected value elides and never widens the page. | [Planned] |
+| CBX-F8 | A device tree combo box always lists every device that can be chosen in it, and its preselected device is always the right one, whatever is collapsed on the Selection page. Which devices can be chosen on each page is unchanged. Approved by the user on 2026-12-26. | [Implemented] |
 
 ## Constructional requirements — *how it is built / limits / MUST-NOTs*
 
@@ -82,6 +83,7 @@ Run with the interface in French, on Linux and on Windows.
 - **CBX-F3 / F4**: every open list is at least as wide as its combo box and shows its longest entry in full, up to the window width.
 - **CBX-F5 / F6**: a combo box near the bottom of the window opens its list upward or scrolls; no entry is cut off, and the list never leaves the window.
 - **CBX-F7**: on the Tags page, enter or select a long tag: it elides and the page does not widen.
+- **CBX-F8**: collapse the tree on the Selection page, then open Create (Storage), Search (Duplicates, Differences) and the Backup link form (Source / Target catalog): each device list is complete and the right device is preselected.
 - **All rows**: repeat on Settings, Create, Device Edit, Backup mapping, Statistics and Tags, at full and at minimum window width.
 - **CBX-C1**: `git diff` shows no `qsTr` / `tr` string change.
 - **CBX-C2**: set the text size to 0.8, then 1.2: the combo boxes and their lists resize.
@@ -94,4 +96,4 @@ Run with the interface in French, on Linux and on Windows.
 - The painting of list rows (surface colour, platform style) of the custom-list
   combo boxes: that is the separate sweep noted under "Other lists that inherit
   the platform style" in `SpecTheme.md` (CBX-C3).
-- The entries a combo box offers, their order and their wording (CBX-C1).
+- The entries a combo box offers, their order and their wording (CBX-C1), except the completeness of device tree lists (CBX-F8).

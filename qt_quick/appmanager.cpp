@@ -81,7 +81,7 @@ AppManager::AppManager(QObject *parent) : QObject(parent)
     m_systemFont = QGuiApplication::font();
     m_importSourceDeviceModel = new DeviceListModel(this);
     m_importSourceDeviceModel->setIncludeCollectionRoot(true);
-    m_parentDeviceModel = new DeviceListModel(this);
+    m_allDevicesModel = new DeviceListModel(this);
 }
 //----------------------------------------------------------------------
 void AppManager::initiateApp()
@@ -511,7 +511,7 @@ void AppManager::initializeDeviceListModel()
     m_lastMountSignature = collection->mountSignature();
     deviceListModel = new DeviceListModel(this);
     deviceListModel->loadFromConnection(m_connectionName);
-    m_parentDeviceModel->loadFromConnection(m_connectionName);
+    m_allDevicesModel->loadFromConnection(m_connectionName);
     m_deviceExpandLevel = -1; // reset to fully expanded on new connection
 
     if (!m_deviceFilterModel) {
@@ -1314,7 +1314,7 @@ void AppManager::reloadDeviceListModel()
         return;
     deviceListModel->refreshData();
     // Before the signals, so the editor opened next finds a new device's parent
-    m_parentDeviceModel->loadFromConnection(m_connectionName);
+    m_allDevicesModel->loadFromConnection(m_connectionName);
     emit deviceListRefreshed();
     emit deviceListModelChanged();
     emit deviceListChanged();

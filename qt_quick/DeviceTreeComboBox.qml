@@ -31,8 +31,9 @@ Controls.Button {
     // Hide a single device (e.g. the one being edited) so it can't be its own parent.
     property int    excludeDeviceId:    -1
 
-    // Source model — defaults to the shared device list
-    property var sourceModel: appManager1.deviceListModel
+    // Source model — defaults to every device. Not deviceListModel, which hides
+    // what is collapsed on the Selection page (CBX-F8).
+    property var sourceModel: appManager1.allDevicesModel
 
     // ── Helpers ───────────────────────────────────────────────────────────
     // DeviceListModel roles: TypeRole=257, NameRole=258, DeviceIdRole=261
