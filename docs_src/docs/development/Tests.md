@@ -12,7 +12,7 @@ A test plan is named after the specification it verifies, with `Spec` replaced b
 
 | Page | Subject | Specification | Cases |
 |------|---------|---------------|-------|
-| [TestBackup](TestBackup.md) | TEST Backup | [SpecBackup](SpecBackup.md) | 13 |
+| [TestBackup](TestBackup.md) | TEST Backup | [SpecBackup](SpecBackup.md) | 14 |
 | [TestStorageIdentity](TestStorageIdentity.md) | TEST Storage Identity | [SpecStorageIdentity](SpecStorageIdentity.md) | 22 |
 
 ---

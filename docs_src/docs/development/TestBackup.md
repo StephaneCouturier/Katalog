@@ -42,6 +42,12 @@ Conventions common to all test plans are in [Tests](Tests.md).
 | BKP-T12 | BKP-F22, BKP-F48 | **After a clean run, sequence still going.** With a link as in BKP-T11, not yet run, start *Run listed links* with a longer link after it. When the first one ends, duplicate it while the second runs. At the end of the sequence, both links and their two catalogs are still there. |
 | BKP-T13 | BKP-F22 | In File mode and in Memory mode: duplicate a flat link, close and reopen the collection. The duplicate is there and still flat (check as in BKP-T8). |
 
+## Part C — Export a Results link to CSV
+
+| ID | Verifies | Test |
+|----|----------|------|
+| BKP-T14 | BKP-F26, BKP-F36 | On a Results Backup and a Results Archive with files left to copy or move, choose *Export to CSV*. The file opens from the link in the summary line and lists the same files as the link's preview, with their full source folders. Nothing is copied or moved, and the results catalog keeps its files. |
+
 ---
 
 ## Results
@@ -58,4 +64,4 @@ The other cases have not been run.
 
 ## Coverage
 
-This plan covers file safety and Duplicate on Results links (issue #840) only. The other `BKP` requirements have no case here yet; their manual checks are in the test charter of [SpecBackup](SpecBackup.md).
+This plan covers file safety and Duplicate and Export to CSV on Results links (issue #840) only. The other `BKP` requirements have no case here yet; their manual checks are in the test charter of [SpecBackup](SpecBackup.md).

@@ -801,7 +801,7 @@ ColumnLayout {
 
                         Controls.Menu {
                             id: moreMenu
-                            // Results links only offer Duplicate and Delete for now (BKP-F32, BKP-F41)
+                            // Results links only offer Duplicate, Export to CSV and Delete for now (BKP-F32, BKP-F41)
                             readonly property bool resultsCopy: modelData.mappingType === "ResultsCopy"
                                                          || modelData.mappingType === "ResultsArchive"
                             Controls.MenuItem {
@@ -847,7 +847,6 @@ ColumnLayout {
                             }
                             Controls.MenuItem {
                                 text: qsTr("Export to CSV")
-                                enabled: !moreMenu.resultsCopy
                                 icon.name: "document-export"
                                 // This link's preview, computed then exported (BKP-F26)
                                 onTriggered: appManager1.exportBackupLinkToCsv(modelData.mappingId)
