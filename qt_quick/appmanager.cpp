@@ -3135,10 +3135,19 @@ int AppManager::addDeviceVirtual(int parentId)
 //----------------------------------------------------------------------
 int AppManager::addDeviceStorage(int parentId)
 {
-    const QString conn = m_connectionName;
-    Device parent;
-    parent.ID = parentId;
-    parent.loadDevice(conn);
+    // No parent given (Devices toolbar): use the selected device when it is a
+    // Virtual device of the Physical group, else the Physical Group itself.
+    // A storage is never created at the root (DVP-F41).
+    if (parentId <= 0) {
+        parentId = 1;
+        if (selectedDevice && selectedDevice->ID > 0) {
+            Device selected;
+            selected.ID = selectedDevice->ID;
+            selected.loadDevice(m_connectionName);
+            if (selected.type == QLatin1String("Virtual") && selected.groupID == 0)
+                parentId = selected.ID;
+        }
+    }
 
     Device *newDevice = new Device();
     newDevice->generateDeviceID();
