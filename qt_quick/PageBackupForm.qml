@@ -801,7 +801,7 @@ ColumnLayout {
 
                         Controls.Menu {
                             id: moreMenu
-                            // A Results Copy only offers Delete for now (BKP-F32, BKP-F41)
+                            // Results links only offer Duplicate and Delete for now (BKP-F32, BKP-F41)
                             readonly property bool resultsCopy: modelData.mappingType === "ResultsCopy"
                                                          || modelData.mappingType === "ResultsArchive"
                             Controls.MenuItem {
@@ -812,7 +812,6 @@ ColumnLayout {
                             }
                             Controls.MenuItem {
                                 text: qsTr("Duplicate")
-                                enabled: !moreMenu.resultsCopy
                                 icon.name: "edit-copy"
                                 onTriggered: {
                                     // SpecBackup.md BKP-F22: creates the copy and

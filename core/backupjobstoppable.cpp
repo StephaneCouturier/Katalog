@@ -188,7 +188,17 @@ bool BackupJobStoppable::copyFileChunked(const QString &source, const QString &t
     // Flush Qt's write buffer to the kernel BEFORE setting timestamps.
     // Without this, close() would flush buffered data after setFileTime(), letting
     // the kernel overwrite mtime with the current time — making setFileTime a no-op.
-    dst.flush();
+    // The last buffered bytes are only written here: a full target shows up now. The copy
+    // counts only when complete, as a move then removes the source (BKP-F6, BKP-F46).
+    const bool flushed = dst.flush();
+    if (!flushed || dst.size() != bytesWrittenForFile || src.size() != bytesWrittenForFile) {
+        qWarning() << "BackupJobStoppable::copyFileChunked - incomplete copy:" << target
+                   << "source" << src.size() << "written" << bytesWrittenForFile
+                   << "target" << dst.size();
+        dst.close();
+        QFile::remove(target);
+        return false;
+    }
 
     // Preserve source file timestamps (dst must still be open for setFileTime to use its fd).
     // FileBirthTime is a best-effort: silently ignored on filesystems that don't support it.

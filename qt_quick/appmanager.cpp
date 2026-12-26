@@ -5610,8 +5610,15 @@ QString AppManager::duplicateBackupMapping(int mappingId)
     if (!manager.createMapping(newName, source.mappingType,
                                source.sourceDeviceId, source.targetDeviceId,
                                source.strictCopy, conflictModeToString(source.conflictMode),
-                               source.sourceDrive, source.includeEmptyDirs))
+                               source.sourceDrive, source.includeEmptyDirs,
+                               source.flat))
         return tr("Failed to create link.");
+
+    // The two links share their catalogs: the original is no longer deleted when done,
+    // whether its first run is still to come or its deletion awaits the end of a
+    // sequence (BKP-F48)
+    m_resultsAutoDeleteIds.remove(mappingId);
+    m_resultsLinksToDelete.removeAll(mappingId);
 
     collection->saveMappingTableToFile();
     emit backupMappingsChanged();
