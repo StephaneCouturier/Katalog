@@ -2,7 +2,7 @@
 version: "3.0"
 ---
 # Statistika
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Shrnutí
 Tato stránka popisuje stránku **Statistika**: graf vývoje zařízení v čase, pro zařízení vybrané na stránce [Výběr](Selection).
@@ -29,7 +29,7 @@ Velikosti se zobrazují v jednotce odpovídající hodnotám (KiB, MiB, GiB nebo
 |---------|--------|
 | *Zdroj* | *všechny záznamy*, *pouze aktualizace* nebo *pouze snímky*. Snímky dávají pravidelné body pro celou sbírku; aktualizace přidávají bod při každé aktualizaci zařízení. |
 | *Data* | *Celková velikost souboru* nebo *Počet souborů*. |
-| *Od data* | Zobrazí pouze záznamy od tohoto data. *Vyberte datum* otevře dialog s rychlými volbami (*Před 1 dnem*, *Před 1 týdnem*, *Před 1 měsícem*, *Před 1 rokem*); *Vymazat* znovu zobrazí všechny záznamy. |
+| *Od data* | Zobrazí pouze záznamy od tohoto data. Zadejte datum (rok-měsíc-den, např. `2026-01-31`) a stiskněte **Enter**, nebo použijte *Vyberte datum*, které otevře dialog s rychlými volbami (*Před 1 dnem*, *Před 1 týdnem*, *Před 1 měsícem*, *Před 1 rokem*); *Vymazat* znovu zobrazí všechny záznamy. |
 | *Zobrazte každou hodnotu* | Označí každý záznam bodem na čarách. |
 
 Možnosti se ukládají pro sbírku.

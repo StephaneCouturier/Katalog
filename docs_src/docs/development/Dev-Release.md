@@ -56,17 +56,16 @@ This issue is a check list to help preparing and publishing the Release
 Functional updates
 - [ ] Version number, date (Katalog 3 and Katalog 2 CMakeLists.txt)
 - [ ] No pre-release marker left: search `beta` / `alpha` case-insensitively in version strings and every user-visible text (translated or not), e.g. dialog titles
-- [ ] Database schema version, if the schema changed (see [SpecVersions](SpecVersions))
-- [ ] Clean Application Output: no debug messages, errors, and warnings
+- [ ] Clean Application Output: no debug messages, errors, and warnings, when running the Debug version from the console with the Fusion style (`QT_QUICK_CONTROLS_STYLE=Fusion`, the style used on Windows, macOS and the AppImage). Known and accepted: Kirigami's `StackView has detected conflicting anchors`
 - [ ] macOS yml if using new KF6 libraries
 
 Language & documentation
-- [ ] Language updates: no unfinished translation left, `.qm` files copied to `translations/`
-- [ ] Comments, code style, and structure.
+- [ ] Language check: `lupdate` finds no new text, no unfinished translation left (except `en_US`), `python3 translations/scripts/check_translations.py --summary` reports 0, `.qm` files up to date in `translations/`, and a quick look at the new features in French
+- [ ] Code: no new compiler warning, no leftover debug or commented-out code in the files changed since the last release (see [Code Practices](Dev-CodePractice))
 - [ ] Documentation: English, French and Czech pages, version badges, `npm run build` without error, copy to /docs
-- [ ] Documentation review page `Dev-DocReview-<version>.md` up to date and reviewed, and its *New screenshots* done (`grep -la screenshot-placeholder docs_src/static/img/*.png` lists none) (see [Documentation](Dev-Documentation#release-review))
+- [ ] Documentation review page `Dev-DocUpdates-<version>.md` up to date and reviewed, and its *New screenshots* done (`grep -la screenshot-placeholder docs_src/static/img/*.png` lists none) (see [Documentation](Dev-Documentation#release-review))
 - [ ] Flatpak metainfo (`packaging/linux/io.github.stephanecouturier.katalog.appdata.xml`): new `<release>` entry with its notes, screenshot URLs still valid on `katalog_master`
-- [ ] Release notes: changes affecting existing users (settings file, compatibility of collections with older versions — see [SpecVersions](SpecVersions))
+- [ ] Release notes draft complete (see [Release notes](#release-notes))
 
 Packaging
 - [ ] Linux AppImage locally
@@ -159,10 +158,27 @@ Benefits:
 
 Default version per OS is set.
 
-### Release notes
-- on Github
-- on SourceForge
-- on Facebook
+### Release notes {#release-notes}
+Written as a draft release on GitHub during the development, then reused for SourceForge and Facebook.
+
+**Title:** `vx.xx - ` and the 2 to 4 main changes, separated by commas.
+
+**Sections**, always in this order:
+
+| Section | Content |
+|---|---|
+| ✨ Main improvements | One line per feature: `- **#123** AREA: description`. If useful, 1 or 2 lines of explanation and a link to the documentation. Bug fixes are summarised in one line. |
+| ⚠️ Technical changes | Always: the advice to backup the collections. |
+| | **Database updates**, if the schema changed: what the new fields are for, and what happens if an older version opens the collection (see [SpecVersions](SpecVersions)). |
+| | Any other change or action needed from existing users: settings, permissions, slow first run. |
+| 📦 Distribution Formats | Windows, Linux, macOS, Flathub; new, changed or discontinued formats. |
+| 📋 Release details | Links: issues of the milestone, code changelog (previous version...this version), download, documentation. |
+
+**Links to the documentation:** always write the final address, `https://stephanecouturier.github.io/Katalog/docs/...`, even when the page is not published yet: it works once the documentation is published with the release. Never use a `localhost` address.
+
+**Before publishing:**
+- The documentation links open the right page
+- Version numbers updated in the milestone and changelog links
 
 ### Close issues & close Milestone
 

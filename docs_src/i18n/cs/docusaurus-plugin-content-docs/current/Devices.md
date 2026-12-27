@@ -53,28 +53,10 @@ Lišta v horní části stránky volí, co se zobrazuje a jak.
 
 Volby se ukládají pro každou sbírku. Výchozí zobrazení je *Karty*.
 
-![Stránka Zařízení: seznam úložišť jako tabulka s lištou součtů](/img/devices_02_table.png)
-
 ### Součty
 Se zobrazením *Úložiště* nebo *Katalogy* ukazuje lišta pod tlačítky součty zobrazených zařízení:
 * *Katalogy*: počet katalogů, *Celková velikost souboru*, *Celkový počet souborů*,
 * *Úložiště*: počet zařízení, *Celkové místo*, místo *Použitý* a *Volný*.
-
-### Karty
-Karta ukazuje ikonu a název zařízení, jeho komentář a řádek s typem, počtem souborů a velikostí, u úložiště využitým, volným a celkovým místem a datem poslední aktualizace.<br/>
-Úložiště, které má [obrázek](DevicesEdit#picture), ho také ukazuje, zmenšený, vpravo na kartě: kliknutím ho otevřete v plné velikosti.<br/>
-Ve zobrazení *Všechna zařízení* jsou karty odsazené podle stromu a šipka vpravo na kartě sbalí nebo rozbalí zařízení pod ní.<br/>
-Tlačítko nabídky vpravo na kartě, kliknutí pravým tlačítkem nebo dlouhý stisk otevře [místní nabídku](#context-menu).
-
-### Galerie {#gallery}
-Galerie je mřížka stejně širokých karet s tolika sloupci, kolik se jich vejde do okna.
-* **Obrázek**: zobrazí se velký v horní části karty. Kliknutím ho otevřete v plné velikosti.
-* **Bez obrázku**: katalogy, virtuální zařízení a úložiště bez obrázku místo něj zobrazují velkou ikonu svého typu.
-* **Text**: název, komentář a stejné údaje jako v zobrazení *Karty* jsou pod obrázkem.
-* **Akce**: tlačítko nabídky na kartě, kliknutí pravým tlačítkem nebo dlouhý stisk otevře stejnou [místní nabídku](#context-menu) jako v zobrazení *Karty*.
-* **Pořadí**: v zobrazení *Všechna zařízení* karty dodržují pořadí stromu, bez odsazení. Zobrazí se všechna zařízení, i ta sbalená v zobrazení *Karty* nebo *Tabulka*.
-
-Přidání obrázku k úložnému zařízení popisuje stránka [Úprava zařízení](DevicesEdit#picture).
 
 ### Tabulka
 * **Kliknutím na nadpis sloupce** seřadíte podle tohoto sloupce; dalším kliknutím pořadí obrátíte. Čísla, velikosti a data se řadí podle hodnoty.
@@ -92,6 +74,28 @@ Hlavní sloupce:
 | *Katalogy* | *Název*, *Počet souborů*, *Celková velikost*, *Datum aktualizováno*, *Cesta*, *Typ souboru*, *Skrytý*, *Metadata*, *Kontrolní součet*, *Rodičovské úložiště*. |
 
 *Celá tabulka* přidává podle zobrazení: *Typ zařízení*, *Aktivní*, ID, *Typ*, *Značka*, *Model*, *Sériové číslo*, *Datum výroby*, *Komentář 1* až *Komentář 3*, *Verze aplikace* a v režimu Paměť *Datum načtení* a *Cesta k souboru*.
+
+![Stránka Zařízení: seznam úložišť jako tabulka s lištou součtů](/img/devices_02_table.png)
+
+### Karty
+Karta ukazuje ikonu a název zařízení, jeho komentář a řádek s typem, počtem souborů a velikostí, u úložiště využitým, volným a celkovým místem a datem poslední aktualizace.<br/>
+Úložiště, které má [obrázek](DevicesEdit#picture), ho také ukazuje, zmenšený, vpravo na kartě: kliknutím ho otevřete v plné velikosti.<br/>
+Ve zobrazení *Všechna zařízení* jsou karty odsazené podle stromu a šipka vpravo na kartě sbalí nebo rozbalí zařízení pod ní.<br/>
+Tlačítko nabídky vpravo na kartě, kliknutí pravým tlačítkem nebo dlouhý stisk otevře [místní nabídku](#context-menu).
+
+![Stránka Zařízení: úložná zařízení jako karty se zmenšenými obrázky](/img/devices_03_cards.png)
+
+### Galerie {#gallery}
+Galerie je mřížka stejně širokých karet s tolika sloupci, kolik se jich vejde do okna.
+* **Obrázek**: zobrazí se velký v horní části karty. Kliknutím ho otevřete v plné velikosti.
+* **Bez obrázku**: katalogy, virtuální zařízení a úložiště bez obrázku místo něj zobrazují velkou ikonu svého typu.
+* **Text**: název, komentář a stejné údaje jako v zobrazení *Karty* jsou pod obrázkem.
+* **Akce**: tlačítko nabídky na kartě, kliknutí pravým tlačítkem nebo dlouhý stisk otevře stejnou [místní nabídku](#context-menu) jako v zobrazení *Karty*.
+* **Pořadí**: v zobrazení *Všechna zařízení* karty dodržují pořadí stromu, bez odsazení. Zobrazí se všechna zařízení, i ta sbalená v zobrazení *Karty* nebo *Tabulka*.
+
+![Stránka Zařízení: úložná zařízení v galerii s obrázky](/img/devices_04_gallery.png)
+
+Přidání obrázku k úložnému zařízení popisuje stránka [Úprava zařízení](DevicesEdit#picture).
 
 ## Akce stránky {#page-actions}
 
@@ -114,9 +118,11 @@ Nabídka začíná názvem zařízení. Její položky závisí na typu zaříze
 
 | Položka | Pro | Akce |
 |---------|-----|------|
+| *Vyhledávání* | Všechna | Vybere zařízení a otevře stránku [Vyhledávání](Search). |
 | *Aktualizovat* | Úložiště, Virtuální, dostupný Katalog | Znovu načte soubory ze zařízení a aktualizuje katalog. U úložného nebo virtuálního zařízení aktualizuje všechny katalogy pod ním. |
 | *Prozkoumat* | Katalog | Otevře katalog na stránce [Prozkoumat](Explore). |
 | *Upravit* | Všechna | Otevře zařízení v [Úpravě zařízení](DevicesEdit). |
+| *Duplikovat* | Katalog nebo úložiště ve Fyzické skupině | Vytvoří kopii s názvem `<název> (2)` bez nového načítání zařízení. Katalog se zkopíruje i se svými soubory; úložné zařízení se zkopíruje bez svých katalogů a dostane nové ID úložiště. |
 | *Otevřít složku* | Zařízení s cestou | Otevře cestu ve správci souborů. |
 | *Filelight* | Dostupné Úložiště a Katalog | Otevře [Filelight](https://apps.kde.org/filelight/) na cestě, aby bylo vidět, co zabírá místo. Vyžaduje nainstalovaný Filelight. |
 | *Ověřit kontrolní součty* | Katalog | Po potvrzení znovu vypočítá kontrolní součty všech souborů a porovná je s uloženými. Zpráva uvede celkový počet souborů a počet ověřených, neshodných a chybějících. |

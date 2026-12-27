@@ -2,7 +2,7 @@
 version: "3.0"
 ---
 # Statistics
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Summary
 This page describes the **Statistics** page: a chart of how a device has grown over time, for the device selected on the [Selection](Selection) page.
@@ -29,7 +29,7 @@ Sizes are shown in the unit that fits the values (KiB, MiB, GiB or TiB).
 |--------|--------|
 | *Source* | *all records*, *updates only* or *snapshots only*. Snapshots give regular points for the whole collection; updates add a point each time the device was updated. |
 | *Data* | *Total File Size* or *Number of Files*. |
-| *From date* | Shows only the records from this date. *Select a date* opens a dialog with quick choices (*1 day ago*, *1 week ago*, *1 month ago*, *1 year ago*); *Clear* shows all the records again. |
+| *From date* | Shows only the records from this date. Type a date (year-month-day, e.g. `2026-01-31`) and press **Enter**, or use *Select a date*, which opens a dialog with quick choices (*1 day ago*, *1 week ago*, *1 month ago*, *1 year ago*); *Clear* shows all the records again. |
 | *Display each value* | Marks each record with a point on the lines. |
 
 The options are kept for the collection.

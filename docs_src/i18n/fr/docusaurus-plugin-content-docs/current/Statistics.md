@@ -2,7 +2,7 @@
 version: "3.0"
 ---
 # Statistiques
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Résumé
 Cette page décrit la page **Statistiques** : un graphique de l'évolution d'un périphérique dans le temps, pour le périphérique sélectionné sur la page [Sélection](Selection).
@@ -29,7 +29,7 @@ Les tailles sont affichées dans l'unité adaptée aux valeurs (KiB, MiB, GiB ou
 |--------|-------|
 | *Source* | *tous les enregistrements*, *mises à jour uniquement* ou *instantanés uniquement*. Les instantanés donnent des points réguliers pour toute la collection ; les mises à jour ajoutent un point à chaque mise à jour du périphérique. |
 | *Données* | *Taille Totale des Fichiers* ou *Nombre de Fichiers*. |
-| *À partir du* | N'affiche que les relevés à partir de cette date. *Sélectionner une date* ouvre une boîte de dialogue avec des choix rapides (*Il y a 1 jour*, *Il y a 1 semaine*, *Il y a 1 mois*, *Il y a 1 an*) ; *Effacer* affiche à nouveau tous les relevés. |
+| *À partir du* | N'affiche que les relevés à partir de cette date. Saisissez une date (année-mois-jour, ex. `2026-01-31`) et appuyez sur **Entrée**, ou utilisez *Sélectionner une date*, qui ouvre une boîte de dialogue avec des choix rapides (*Il y a 1 jour*, *Il y a 1 semaine*, *Il y a 1 mois*, *Il y a 1 an*) ; *Effacer* affiche à nouveau tous les relevés. |
 | *Afficher chaque valeur* | Marque chaque relevé d'un point sur les courbes. |
 
 Les options sont conservées pour la collection.

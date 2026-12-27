@@ -159,8 +159,6 @@ Item {
     function createChildAndEdit(parentId, kind) {
         var newId = (kind === "Storage") ? appManager1.addDeviceStorage(parentId)
                                          : appManager1.addDeviceVirtual(parentId)
-        console.log("createChildAndEdit: kind=" + kind + " parentId=" + parentId
-                    + " newId=" + newId)
         if (newId > 0)
             root.editDeviceRequested(newId)
         else

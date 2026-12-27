@@ -96,7 +96,7 @@ Keep it short. List:
 ## Release review page (on request)
 
 When asked to prepare the review page for a release:
-- Write `docs_src/docs/development/Dev-DocReview-<version>.md` (English only, the
+- Write `docs_src/docs/development/Dev-DocUpdates-<version>.md` (English only, the
   Development page header: `id`/`title`/`description`, `#` title, Version badge
   only, no Status badge). This is the one development page you may write.
 - Source: `git diff v<previous release>..HEAD` on `docs_src/docs/`, feature pages

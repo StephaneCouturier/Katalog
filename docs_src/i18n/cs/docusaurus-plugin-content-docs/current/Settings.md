@@ -15,54 +15,6 @@ Tato stránka popisuje všechny funkce obrazovky **Nastavení** a jak je použí
 
 *Nastavení* se otevírá z postranního panelu, nad ostatními stránkami, na kartě *Sbírka*. *Otevřít... > Hostovaná databáze...* v postranním panelu zobrazí také formulář pro hostované připojení. *Zavřít* (nebo `Esc`) se vrátí k ostatním stránkám (viz [Rozhraní](Interface)).
 
-## Aplikace {#application}
-
-![Karta Aplikace: verze, jazyk, téma, velikost textu, obnovení velikosti okna a možnosti chování](/img/settings_05_application.png)
-
-### Rozhraní {#interface}
-
-#### Jazyk {#language}
-Jazyk rozhraní. Při prvním spuštění Katalog použije jazyk systému, pokud je k dispozici, jinak angličtinu (US).
-
-#### Téma {#theme}
-| Téma | Popis |
-|------|-------|
-| *Téma plochy* | Řídí se barvami plochy. |
-| *Téma plochy (šedé)* | Řídí se barvami plochy, s šedými plochami a zvýrazněním. |
-| *Barvy Katalogu* | Vlastní modré barvy Katalogu. |
-
-S každým tématem se Katalog řídí **světlým nebo tmavým režimem** systému, v Linuxu (KDE Plasma i jiná prostředí), Windows a macOS, a mění se s ním bez restartu. Mimo KDE Plasma používá Katalog světlé a tmavé barvy Breeze místo vlastního barevného schématu prostředí.
-
-:::note
-V některých linuxových prostředích (například Linux Mint s Cinnamonem) se tmavý režim při spuštění Katalogu nerozpozná: okno se otevře světlé a pak se řídí další změnou světlého nebo tmavého režimu.
-:::
-
-#### Velikost textu {#text-size}
-Zmenší nebo zvětší veškerý text Katalogu, od 80 % do 120 %, posuvníkem nebo jeho dvěma tlačítky. Velikost vychází z velikosti písma nastavené v systému, takže se řídí i změnou systémového písma. Název sbírky v horní části postranního panelu a nadpisy stránek si ponechávají systémovou velikost.
-
-#### Velikost ikon {#icon-size}
-*Použijte větší velikost ikony*: zobrazí v seznamech větší ikony.
-
-#### Velikost okna {#window-size}
-*Obnovit velikost okna*: vrátí okno na výchozí velikost **1280×800** (nebo na velikost obrazovky, je-li menší). Maximalizované okno se nejprve obnoví. Poloha okna se nemění. Stejnou velikost má okno při úplně prvním spuštění Katalogu.
-
-#### Chování {#behavior}
-| Možnost | Popis |
-|---------|-------|
-| *Třídění souborů rozlišuje malá a velká písmena* | Je-li zapnuto, třídění rozlišuje velikost písmen a dává toto pořadí: AA, AB, AC, Aa, Ab, Ac. |
-| *Obnovit stav zařízení při návratu do aplikace* | Je-li zapnuto, stav zařízení (dostupné nebo ne) se znovu zkontroluje pokaždé, když se okno Katalogu stane aktivním, takže disk mezitím připojený nebo odpojený se zobrazí správně. Ve výchozím stavu vypnuto. |
-| *Zobrazit obrázky úložišť na kartách Výběru* | Je-li zapnuto, karty na stránce [Výběr](Selection#device-cards) ukazují obrázek úložných zařízení, která ho mají. Ve výchozím stavu vypnuto. |
-| *Povolit akce, které mažou soubory (bez možnosti obnovení)* | Je-li zapnuto, lze soubory **trvale smazat** z výsledků [vyhledávání](Search) a z obrazovky [Prozkoumat](Explore). Ve výchozím stavu vypnuto: tyto akce jsou pak zašedlé. *Přesunout do koše*, které lze vrátit zpět, je vždy dostupné. |
-
-### Informace o aplikaci {#app-information}
-
-#### Verze
-* Verze a datum vydání Katalogu a *Poznámky k vydání*, kde si lze přečíst, co se změnilo.
-* *Zkontrolovat novou verzi při spuštění*: je-li zapnuto, Katalog při spuštění zkontroluje, zda je k dispozici novější verze. Verze Flatpak nekontroluje: její aktualizace oznamuje Flathub a vaše centrum softwaru.
-
-#### Soubor s nastavením
-Cesta k souboru, ve kterém Katalog uchovává svá nastavení a poslední volby. *Otevřít* ho otevře v přidružené aplikaci.
-
 ## Sbírka a databáze {#collection-database}
 
 ![Stránka Nastavení, karta Sbírka: sekce Sbírka a databáze, ukázková sbírka v režimu Soubor](/img/settings_01_overview.png)
@@ -193,6 +145,54 @@ Zdrojová sbírka musí mít stejnou verzi databáze jako otevřená sbírka. Po
 
 **Import z VVV**<br/>
 [VVV (Virtual Volumes View)](https://www.fsoft.it/VVV/) je jiná katalogizační aplikace. S volbou *VVV / Hodnoty oddělené tabulátory* vyberte soubor exportovaný z VVV a klikněte na *Import*: jeho katalogy se přidají pod novou virtuální skupinu.
+
+## Aplikace {#application}
+
+![Karta Aplikace: verze, jazyk, téma, velikost textu, obnovení velikosti okna a možnosti chování](/img/settings_05_application.png)
+
+### Rozhraní {#interface}
+
+#### Jazyk {#language}
+Jazyk rozhraní. Při prvním spuštění Katalog použije jazyk systému, pokud je k dispozici, jinak angličtinu (US).
+
+#### Téma {#theme}
+| Téma | Popis |
+|------|-------|
+| *Téma plochy* | Řídí se barvami plochy. |
+| *Téma plochy (šedé)* | Řídí se barvami plochy, s šedými plochami a zvýrazněním. |
+| *Barvy Katalogu* | Vlastní modré barvy Katalogu. |
+
+S každým tématem se Katalog řídí **světlým nebo tmavým režimem** systému, v Linuxu (KDE Plasma i jiná prostředí), Windows a macOS, a mění se s ním bez restartu. Mimo KDE Plasma používá Katalog světlé a tmavé barvy Breeze místo vlastního barevného schématu prostředí.
+
+:::note
+V některých linuxových prostředích (například Linux Mint s Cinnamonem) se tmavý režim při spuštění Katalogu nerozpozná: okno se otevře světlé a pak se řídí další změnou světlého nebo tmavého režimu.
+:::
+
+#### Velikost textu {#text-size}
+Zmenší nebo zvětší veškerý text Katalogu, od 80 % do 120 %, posuvníkem nebo jeho dvěma tlačítky. Velikost vychází z velikosti písma nastavené v systému, takže se řídí i změnou systémového písma. Název sbírky v horní části postranního panelu a nadpisy stránek si ponechávají systémovou velikost.
+
+#### Velikost ikon {#icon-size}
+*Použijte větší velikost ikony*: zobrazí v seznamech větší ikony.
+
+#### Velikost okna {#window-size}
+*Obnovit velikost okna*: vrátí okno na výchozí velikost **1280×800** (nebo na velikost obrazovky, je-li menší). Maximalizované okno se nejprve obnoví. Poloha okna se nemění. Stejnou velikost má okno při úplně prvním spuštění Katalogu.
+
+#### Chování {#behavior}
+| Možnost | Popis |
+|---------|-------|
+| *Třídění souborů rozlišuje malá a velká písmena* | Je-li zapnuto, třídění rozlišuje velikost písmen a dává toto pořadí: AA, AB, AC, Aa, Ab, Ac. |
+| *Obnovit stav zařízení při návratu do aplikace* | Je-li zapnuto, stav zařízení (dostupné nebo ne) se znovu zkontroluje pokaždé, když se okno Katalogu stane aktivním, takže disk mezitím připojený nebo odpojený se zobrazí správně. Ve výchozím stavu vypnuto. |
+| *Zobrazit obrázky úložišť na kartách Výběru* | Je-li zapnuto, karty na stránce [Výběr](Selection#device-cards) ukazují obrázek úložných zařízení, která ho mají. Ve výchozím stavu vypnuto. |
+| *Povolit akce, které mažou soubory (bez možnosti obnovení)* | Je-li zapnuto, lze soubory **trvale smazat** z výsledků [vyhledávání](Search) a z obrazovky [Prozkoumat](Explore). Ve výchozím stavu vypnuto: tyto akce jsou pak zašedlé. *Přesunout do koše*, které lze vrátit zpět, je vždy dostupné. |
+
+### Informace o aplikaci {#app-information}
+
+#### Verze
+* Verze a datum vydání Katalogu a *Poznámky k vydání*, kde si lze přečíst, co se změnilo.
+* *Zkontrolovat novou verzi při spuštění*: je-li zapnuto, Katalog při spuštění zkontroluje, zda je k dispozici novější verze. Verze Flatpak nekontroluje: její aktualizace oznamuje Flathub a vaše centrum softwaru.
+
+#### Soubor s nastavením
+Cesta k souboru, ve kterém Katalog uchovává svá nastavení a poslední volby. *Otevřít* ho otevře v přidružené aplikaci.
 
 ## Vývoj
 * Viz backlog [vývoje Nastavení](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=settings).

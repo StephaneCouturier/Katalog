@@ -53,28 +53,10 @@ La barre en haut de la page choisit ce qui est listé et comment.
 
 Les choix sont conservés pour chaque collection. *Cartes* est l'affichage par défaut.
 
-![Page Périphériques : liste des stockages en tableau, avec la barre des totaux](/img/devices_02_table.png)
-
 ### Totaux
 Avec *Stockage* ou *Catalogues*, une barre sous les boutons donne les totaux des périphériques listés :
 * *Catalogues* : nombre de catalogues, *Taille Totale des Fichiers*, *Nombre Total de Fichiers*,
 * *Stockage* : nombre de périphériques, *Espace Total*, espace *Utilisé* et *Libre*.
-
-### Cartes
-Une carte montre l'icône et le nom du périphérique, son commentaire, et une ligne avec son type, son nombre de fichiers et sa taille, l'espace utilisé, libre et total pour un stockage, et la date de sa dernière mise à jour.<br/>
-Un stockage qui a une [image](DevicesEdit#picture) l'affiche aussi, en petit, à droite de la carte : cliquez dessus pour l'ouvrir en taille réelle.<br/>
-Dans *Tous les périphériques*, les cartes sont en retrait pour montrer l'arborescence, et la flèche à droite d'une carte replie ou déplie les périphériques situés en dessous.<br/>
-Le bouton de menu à droite d'une carte, un clic droit ou un appui long ouvre le [menu contextuel](#context-menu).
-
-### Galerie {#gallery}
-La galerie est une grille de cartes de même largeur, avec autant de colonnes que la fenêtre peut en contenir.
-* **Image** : affichée en grand en haut de la carte. Cliquez dessus pour l'ouvrir en taille réelle.
-* **Sans image** : les catalogues, les périphériques virtuels et les stockages sans image affichent à la place une grande icône de leur type.
-* **Texte** : le nom, le commentaire et les mêmes détails que dans *Cartes* sont sous l'image.
-* **Actions** : le bouton de menu d'une carte, un clic droit ou un appui long ouvre le même [menu contextuel](#context-menu) que dans *Cartes*.
-* **Ordre** : dans *Tous les périphériques*, les cartes suivent l'ordre de l'arborescence, sans retrait. Tous les périphériques sont affichés, y compris ceux repliés dans *Cartes* ou *Tableau*.
-
-Pour ajouter une image à un périphérique de stockage, voir [Modifier un périphérique](DevicesEdit#picture).
 
 ### Tableau
 * **Cliquez sur le titre d'une colonne** pour trier selon cette colonne ; cliquez à nouveau pour inverser l'ordre. Les nombres, tailles et dates sont triés selon leur valeur.
@@ -92,6 +74,28 @@ Colonnes principales :
 | *Catalogues* | *Nom*, *Nombre de fichiers*, *Taille Totale*, *Date de mise à jour*, *Emplacement*, *Type de Fichier*, *Caché*, *Métadonnées*, *Somme de contrôle*, *Stockage parent*. |
 
 *Tableau complet* ajoute, selon la vue : *Type de périphérique*, *Actif*, les identifiants, *Type*, *Marque*, *Modèle*, *Numéro de Série*, *Date de Fabrication*, *Commentaire 1* à *Commentaire 3*, *Version de l'application*, et en mode Mémoire *Date de chargement* et *Emplacement du fichier*.
+
+![Page Périphériques : liste des stockages en tableau, avec la barre des totaux](/img/devices_02_table.png)
+
+### Cartes
+Une carte montre l'icône et le nom du périphérique, son commentaire, et une ligne avec son type, son nombre de fichiers et sa taille, l'espace utilisé, libre et total pour un stockage, et la date de sa dernière mise à jour.<br/>
+Un stockage qui a une [image](DevicesEdit#picture) l'affiche aussi, en petit, à droite de la carte : cliquez dessus pour l'ouvrir en taille réelle.<br/>
+Dans *Tous les périphériques*, les cartes sont en retrait pour montrer l'arborescence, et la flèche à droite d'une carte replie ou déplie les périphériques situés en dessous.<br/>
+Le bouton de menu à droite d'une carte, un clic droit ou un appui long ouvre le [menu contextuel](#context-menu).
+
+![Page Périphériques : périphériques de stockage en cartes, avec leurs petites images](/img/devices_03_cards.png)
+
+### Galerie {#gallery}
+La galerie est une grille de cartes de même largeur, avec autant de colonnes que la fenêtre peut en contenir.
+* **Image** : affichée en grand en haut de la carte. Cliquez dessus pour l'ouvrir en taille réelle.
+* **Sans image** : les catalogues, les périphériques virtuels et les stockages sans image affichent à la place une grande icône de leur type.
+* **Texte** : le nom, le commentaire et les mêmes détails que dans *Cartes* sont sous l'image.
+* **Actions** : le bouton de menu d'une carte, un clic droit ou un appui long ouvre le même [menu contextuel](#context-menu) que dans *Cartes*.
+* **Ordre** : dans *Tous les périphériques*, les cartes suivent l'ordre de l'arborescence, sans retrait. Tous les périphériques sont affichés, y compris ceux repliés dans *Cartes* ou *Tableau*.
+
+![Page Périphériques : périphériques de stockage en galerie, avec leurs images](/img/devices_04_gallery.png)
+
+Pour ajouter une image à un périphérique de stockage, voir [Modifier un périphérique](DevicesEdit#picture).
 
 ## Actions de la page {#page-actions}
 
@@ -114,9 +118,11 @@ Le menu commence par le nom du périphérique. Ses éléments dépendent du type
 
 | Élément | Pour | Action |
 |---------|------|--------|
+| *Chercher* | Tous | Sélectionne le périphérique et ouvre la page [Chercher](Search). |
 | *Actualiser* | Stockage, Virtuel, Catalogue disponible | Relit les fichiers depuis le périphérique et met à jour le catalogue. Sur un périphérique de stockage ou virtuel, met à jour tous les catalogues situés en dessous. |
 | *Explorer* | Catalogue | Ouvre le catalogue dans la page [Explorer](Explore). |
 | *Modifier* | Tous | Ouvre le périphérique dans [Modifier un périphérique](DevicesEdit). |
+| *Dupliquer* | Catalogue ou stockage dans le Groupe physique | Crée une copie nommée `<nom> (2)`, sans relire le périphérique. Un catalogue est copié avec ses fichiers ; un périphérique de stockage est copié sans ses catalogues et reçoit un nouvel ID de stockage. |
 | *Ouvrir le dossier* | Périphériques ayant un emplacement | Ouvre l'emplacement dans le gestionnaire de fichiers. |
 | *Filelight* | Stockage et Catalogue disponibles | Ouvre [Filelight](https://apps.kde.org/filelight/) sur l'emplacement, pour voir ce qui occupe l'espace. Nécessite que Filelight soit installé. |
 | *Vérifier les sommes de contrôle* | Catalogue | Calcule à nouveau les sommes de contrôle de tous les fichiers et les compare à celles enregistrées, après confirmation. Un rapport donne le nombre total de fichiers, et ceux vérifiés, non concordants et manquants. |

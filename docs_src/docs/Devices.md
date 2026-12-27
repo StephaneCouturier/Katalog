@@ -53,28 +53,10 @@ The bar at the top of the page chooses what is listed and how.
 
 The choices are kept for each collection. *Cards* is the default display.
 
-![Devices page: Storage list as a table, with the totals bar](/img/devices_02_table.png)
-
 ### Totals
 With *Storage* or *Catalogs*, a bar below the buttons gives the totals of the listed devices:
 * *Catalogs*: number of catalogs, *Total File Size*, *Total Number of Files*,
 * *Storage*: number of devices, *Total Space*, *Used* and *Free* space.
-
-### Cards
-A card shows the device icon and name, its comment, and a line with its type, number of files and size, used, free and total space for storage, and the date of its last update.<br/>
-A storage with a [picture](DevicesEdit#picture) also shows it, small, at the right of the card: click it to open it full size.<br/>
-In *All devices*, the cards are indented to show the tree, and the arrow on the right of a card folds or unfolds the devices below it.<br/>
-The menu button on the right of a card, a right-click, or a press and hold opens the [context menu](#context-menu).
-
-### Gallery {#gallery}
-The gallery is a grid of cards of equal width, with as many columns as fit in the window.
-* **Picture**: shown large at the top of the card. Click it to open it full size.
-* **No picture**: catalogs, virtual devices and storage without a picture show a large icon of their type instead.
-* **Text**: the name, the comment and the same details as in *Cards* are below the picture.
-* **Actions**: the menu button of a card, a right-click, or a press and hold opens the same [context menu](#context-menu) as in *Cards*.
-* **Order**: in *All devices*, the cards follow the order of the tree, without indentation. All devices are shown, including those folded in *Cards* or *Table*.
-
-To add a picture to a storage device, see [Edit device](DevicesEdit#picture).
 
 ### Table
 * **Click a column title** to sort by that column; click again to reverse the order. Numbers, sizes and dates sort by their value.
@@ -92,6 +74,28 @@ Main columns:
 | *Catalogs* | *Name*, *Number of files*, *Total Size*, *Date updated*, *Path*, *File Type*, *Hidden*, *Metadata*, *Checksum*, *Parent storage*. |
 
 *Full Table* adds, depending on the view: *Device Type*, *Active*, the IDs, *Type*, *Brand*, *Model*, *Serial Number*, *Build Date*, *Comment 1* to *Comment 3*, *App Version*, and in Memory mode *Date Loaded* and *File Path*.
+
+![Devices page: Storage list as a table, with the totals bar](/img/devices_02_table.png)
+
+### Cards
+A card shows the device icon and name, its comment, and a line with its type, number of files and size, used, free and total space for storage, and the date of its last update.<br/>
+A storage with a [picture](DevicesEdit#picture) also shows it, small, at the right of the card: click it to open it full size.<br/>
+In *All devices*, the cards are indented to show the tree, and the arrow on the right of a card folds or unfolds the devices below it.<br/>
+The menu button on the right of a card, a right-click, or a press and hold opens the [context menu](#context-menu).
+
+![Devices page: storage devices as cards, with their small pictures](/img/devices_03_cards.png)
+
+### Gallery {#gallery}
+The gallery is a grid of cards of equal width, with as many columns as fit in the window.
+* **Picture**: shown large at the top of the card. Click it to open it full size.
+* **No picture**: catalogs, virtual devices and storage without a picture show a large icon of their type instead.
+* **Text**: the name, the comment and the same details as in *Cards* are below the picture.
+* **Actions**: the menu button of a card, a right-click, or a press and hold opens the same [context menu](#context-menu) as in *Cards*.
+* **Order**: in *All devices*, the cards follow the order of the tree, without indentation. All devices are shown, including those folded in *Cards* or *Table*.
+
+![Devices page: storage devices as a gallery, with their pictures](/img/devices_04_gallery.png)
+
+To add a picture to a storage device, see [Edit device](DevicesEdit#picture).
 
 ## Actions of the page {#page-actions}
 
@@ -114,9 +118,11 @@ The menu starts with the device name. Its items depend on the type of device:
 
 | Item | For | Action |
 |------|-----|--------|
+| *Search* | All | Selects the device and opens the [Search](Search) page. |
 | *Update* | Storage, Virtual, available Catalog | Reads the files again from the device and updates the catalog. On a storage or virtual device, updates all the catalogs below it. |
 | *Explore* | Catalog | Opens the catalog in the [Explore](Explore) page. |
 | *Edit* | All | Opens the device in [Edit device](DevicesEdit). |
+| *Duplicate* | Catalog or Storage in the Physical Group | Creates a copy named `<name> (2)`, without scanning. A catalog is copied with its files; a storage device is copied without its catalogs and gets a new Storage ID. |
 | *Open folder* | Devices with a path | Opens the path in the file manager. |
 | *Filelight* | Available Storage and Catalog | Opens [Filelight](https://apps.kde.org/filelight/) on the path, to see what takes the space. Needs Filelight to be installed. |
 | *Verify Checksums* | Catalog | Calculates the checksums of all the files again and compares them with the saved ones, after confirmation. A report gives the total, verified, mismatched and missing files. |

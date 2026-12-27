@@ -135,6 +135,13 @@ Short description of the screen + main screenshot.
 
 **Screenshot files:** current (K3) screenshots are at the root of `static/img/`; the Katalog 2 screenshots are in `static/img/k2/` and are used only by the Katalog 2 copies.
 
+**Taking screenshots:** the same settings for all, so that they are aligned:
+- window at its default size (1280 × 800): *Settings > Application > Reset window size*
+- full window captured with its title bar and shadow (image of 1410 × 958 pixels), except deliberate crops
+- English interface, *Desktop Theme* in light mode, default text size
+- KDE style: start a version built from source with `QT_QUICK_CONTROLS_STYLE=org.kde.desktop`
+- a demo collection, never a personal one
+
 **Screenshots:** always include descriptive alt text — it helps translators understand what the screenshot shows without seeing it, and makes missing images self-describing.
 
 **Explicit anchors:** add `{#anchor-id}` to any heading that is cross-linked (from within the same page or from another page). This decouples the link target from the heading text — the heading can be reworded freely without breaking links. Not needed on headings that are never referenced directly.
@@ -162,12 +169,12 @@ documentation sections that changed since the previous release, each with a
 link and a short summary. It lets the maintainer, or users willing to help,
 review only what changed instead of whole pages.
 
-- One page per release: `development/Dev-DocReview-<version>.md`, English only,
+- One page per release: `development/Dev-DocUpdates-<version>.md`, English only,
   built from `git diff v<previous>..HEAD` on `docs_src/docs/` (feature pages only).
 - New sections are marked **NEW**; wording-only changes are grouped at the end.
 - The `documentation` agent prepares it on request.
 
-Current: [Documentation update 3.1](Dev-DocReview-3.1).
+Current: [Documentation update 3.1](Dev-DocUpdates-3.1).
 
 ## Docusaurus rendering
 

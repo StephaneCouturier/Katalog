@@ -114,8 +114,6 @@ void DeviceListModel::refreshData()
 {
     emit refreshStarted();
 
-    int oldCount = m_devices.count();
-
     beginResetModel();
 
     // Clear existing data
@@ -135,7 +133,6 @@ void DeviceListModel::refreshData()
         qWarning() << "DeviceListModel refresh failed:" << m_lastError;
     } else {
         emit refreshCompleted(newCount);
-        qDebug() << "DeviceListModel refresh completed. Devices:" << oldCount << "->" << newCount;
     }
 }
 

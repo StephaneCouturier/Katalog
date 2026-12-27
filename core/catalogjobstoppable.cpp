@@ -121,8 +121,6 @@ void CatalogJobStoppable::processCatalog()
             // stopped during metadata or checksum scanning. Completion writes the
             // device statistics and, in Memory mode, the .idx files — skipping it
             // would discard a catalog that is already committed to the database.
-            qWarning() << "STOPTRACE after create: shouldContinue=" << shouldContinue()
-                       << "catalogCommitted=" << m_catalogCommitted;
             if (shouldContinue() || m_catalogCommitted) {
                 completeCatalogCreation();
             }
@@ -184,8 +182,7 @@ void CatalogJobStoppable::createCatalogWithProgress()
     }
 
     // Initialize database transaction for efficiency
-    const bool traceBegan = Database::beginTransaction(m_connectionName);
-    qWarning() << "STOPTRACE begin transaction ok=" << traceBegan << "catalogID=" << catalog->ID;
+    Database::beginTransaction(m_connectionName);
 
     // Save catalog to database first
     catalog->insertCatalog();
@@ -196,19 +193,14 @@ void CatalogJobStoppable::createCatalogWithProgress()
 
     if (!shouldContinue()) {
 
-        qWarning() << "STOPTRACE stopped during indexing, cleaning up catalogID=" << catalog->ID;
-
         // Rollback file insertions
-        const bool traceRolledBack = Database::rollbackTransaction(m_connectionName);
-        qWarning() << "STOPTRACE rollback ok=" << traceRolledBack;
+        Database::rollbackTransaction(m_connectionName);
 
         // ALSO delete any committed files for this catalog
         QSqlQuery cleanupQuery(QSqlDatabase::database(m_connectionName));
         cleanupQuery.prepare("DELETE FROM file WHERE file_catalog_id = :catalog_id");
         cleanupQuery.bindValue(":catalog_id", catalog->ID);
-        if (cleanupQuery.exec()) {
-            qWarning() << "STOPTRACE deleted file rows=" << cleanupQuery.numRowsAffected();
-        } else {
+        if (!cleanupQuery.exec()) {
             qWarning() << "WARNING: Failed to cleanup files:" << cleanupQuery.lastError().text();
         }
 
@@ -216,10 +208,8 @@ void CatalogJobStoppable::createCatalogWithProgress()
         QSqlQuery cleanupFoldersQuery(QSqlDatabase::database(m_connectionName));
         cleanupFoldersQuery.prepare("DELETE FROM folder WHERE folder_catalog_id = :catalog_id");
         cleanupFoldersQuery.bindValue(":catalog_id", catalog->ID);
-        if (cleanupFoldersQuery.exec())
-            qWarning() << "STOPTRACE deleted folder rows=" << cleanupFoldersQuery.numRowsAffected();
-        else
-            qWarning() << "STOPTRACE failed to delete folders:" << cleanupFoldersQuery.lastError().text();
+        if (!cleanupFoldersQuery.exec())
+            qWarning() << "WARNING: Failed to delete folders:" << cleanupFoldersQuery.lastError().text();
 
         return; // Exit without completing
     }

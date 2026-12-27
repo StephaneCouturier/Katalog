@@ -1,5 +1,5 @@
 ---
-id: Dev-DocReview-3.1
+id: Dev-DocUpdates-3.1
 title: Documentation update 3.1
 description: "User documentation sections changed since 3.0, to review before or after the 3.1 release"
 ---
@@ -34,16 +34,19 @@ English pages are listed; the French and Czech pages follow the same changes.
 - [Gallery](../Devices#gallery) **NEW** — third display, with large pictures: cards without a picture, actions, order.
 - [Views](../Devices#views) — *Gallery* added; *Cards* is the default display.
 - [Cards](../Devices#cards) — small picture at the right of a storage card, click to open it full size.
-- [Context menu](../Devices#context-menu) — catalogs made by Katalog can only be deleted, not unassigned; deleting a device also deletes its Backup links, and the confirmation gives their number.
+- [Context menu](../Devices#context-menu) — *Duplicate* **NEW** (copy a catalog or a storage device); *Search* added to the table; catalogs made by Katalog can only be deleted, not unassigned; deleting a device also deletes its Backup links, and the confirmation gives their number.
 
 ## Settings
-- [Summary](../Settings#summary) — *Collection* is now the first tab, and the page opens on it.
+- [Summary](../Settings#summary) — *Collection* is now the first tab, and the page opens on it. The sections of the page follow the same order.
 - [Behavior](../Settings#behavior) — new option *Show storage pictures on Selection cards*.
 
 ## Explore
 - [Opening a catalog](../Explore#opening) — what a click on a Selection card does while Explore is open: catalog, storage with a single catalog, other devices.
 - [File list](../Explore#file-list) **NEW** — *Calculate Checksum (MD5)* on a file: shown, can be copied, not saved.
 - [Folder tree](../Explore#folder-tree) — wording only ("directory" became "folder").
+
+## Statistics
+- [Options](../Statistics#options) — *From date* can be typed.
 
 ## Wording only
 "Directory" and "sub-folder" became "folder" and "subfolder". No behaviour change.
@@ -54,11 +57,16 @@ English pages are listed; the French and Czech pages follow the same changes.
 - [Tutorial — First start](../tutorial#first-start)
 
 ## New screenshots
-Grey placeholder images, or outdated screenshots, still in the pages. Save the real screenshot under the same name in `docs_src/static/img/`.
+All done, none is missing.
 
-| File | Page | What to show |
-|------|------|--------------|
-| `searchresults_04_copy_files.png` | [Search results — Copy files](../SearchResults#copy-files) | The Copy files dialog: number of results, target folder, *Folders* and the delete option |
-| `backup_02_link_form.png` (outdated) | [Backup — Creating or editing a link](../BackUp#link-form) | The *Add Link* form with its new layout: Definition, then Options |
-| `devices_02_table.png` | [Devices](../Devices) | Storage list as a table, with the totals bar |
-| `devices_03_context_menu.png` | [Devices — Context menu](../Devices#context-menu) | Context menu of a catalog card |
+| File | Page |
+|------|------|
+| `settings_01_overview.png` | [Settings — Collection & Database](../Settings#collection-database) |
+| `settings_04_import.png` | [Settings — Collection Import & Synchronization](../Settings#import-update) |
+| `settings_05_application.png` | [Settings — Application](../Settings#application) |
+| `searchresults_04_copy_files.png` | [Search results — Copy files](../SearchResults#copy-files) |
+| `backup_02_link_form.png` | [Backup — Creating or editing a link](../BackUp#link-form) |
+| `devices_02_table.png` | [Devices — Views](../Devices#views) |
+| `devices_03_cards.png` | [Devices — Views](../Devices#views) |
+| `devices_03_context_menu.png` | [Devices — Context menu](../Devices#context-menu) |
+| `devices_04_gallery.png` | [Devices — Gallery](../Devices#gallery) |

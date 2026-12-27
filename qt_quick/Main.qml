@@ -1358,19 +1358,21 @@ Kirigami.ApplicationWindow {
         property string latestVersion: ""
         property string releaseNotesUrl: ""
 
-        Controls.Label {
-            width: parent.width
-            wrapMode: Text.WordWrap
-            textFormat: Text.RichText
-            linkColor: root.titleColor
-            text: qsTr("This is version: v%1 <br/><br/>A new version is available: <b>v%2</b> <br/> Find the list of new features in the <a href='%3'>Release Notes</a><br/><br/>Do you want to download it?")
-                      .arg(newVersionDialog.currentVersion)
-                      .arg(newVersionDialog.latestVersion)
-                      .arg(newVersionDialog.releaseNotesUrl)
-            onLinkActivated: (link) => Qt.openUrlExternally(link)
+        contentItem: ColumnLayout {
+            Controls.Label {
+                Layout.fillWidth: true
+                wrapMode: Text.WordWrap
+                textFormat: Text.RichText
+                linkColor: root.titleColor
+                text: qsTr("This is version: v%1 <br/><br/>A new version is available: <b>v%2</b> <br/> Find the list of new features in the <a href='%3'>Release Notes</a><br/><br/>Do you want to download it?")
+                          .arg(newVersionDialog.currentVersion)
+                          .arg(newVersionDialog.latestVersion)
+                          .arg(newVersionDialog.releaseNotesUrl)
+                onLinkActivated: (link) => Qt.openUrlExternally(link)
 
-            HoverHandler {
-                cursorShape: parent.hoveredLink ? Qt.PointingHandCursor : Qt.ArrowCursor
+                HoverHandler {
+                    cursorShape: parent.hoveredLink ? Qt.PointingHandCursor : Qt.ArrowCursor
+                }
             }
         }
 
@@ -2431,12 +2433,10 @@ Kirigami.ApplicationWindow {
             id: pageDevicesView
             cardScale: root.cardScale
             onEditDeviceRequested: (deviceId) => {
-                console.log("Main: onEditDeviceRequested deviceId=" + deviceId)
                 pageDeviceEdit.fromDevicesPage = true
                 pageDeviceEdit_form.deviceId = deviceId
                 pageDeviceEdit_form.loadDevice()
                 root.showPage(pageDeviceEdit)
-                console.log("Main: showPage(pageDeviceEdit) done")
             }
             onExploreDeviceRequested: (deviceId) => {
                 appManager1.setLastPage("Explore")

@@ -47,12 +47,12 @@ Devices page toolbar.
 
 ---
 
-## Statistics — type the "From date"
+## Statistics — calendar for the "From date"
 
 **Found:** 2026-12-27 (Statistics page).
 K2's start date can be typed (`on_Statistics_lineEdit_GraphicStartDate_returnPressed`,
-`qt_widgets/mainwindow_tab_statistics.cpp:82`) or picked on a calendar. In K3 the field is read-only.
-**Decided:** [Planned] for 3.1: a date typed as `yyyy-MM-dd` applies on Enter or on leaving the field;
+`qt_widgets/mainwindow_tab_statistics.cpp:82`) or picked on a calendar. In K3 3.0 the field was read-only.
+**Ported in 3.1:** a date typed as `yyyy-MM-dd` applies on Enter or on leaving the field;
 an emptied field shows all the records, as *Clear* does; an invalid date is not applied and the
 previously applied date is put back.
 **Remaining gap:** K2's calendar to pick any date is not ported.

@@ -1208,8 +1208,6 @@ bool AppManager::canCollapseDevices() const
 //----------------------------------------------------------------------
 void AppManager::selectSQLiteDatabase()
 {
-    qDebug() << "AppManager::selectSQLiteDatabase() called";
-
     // Get current directory or use a default
     QString currentDir = QFileInfo(collection->databaseFilePath).absolutePath();
     if (currentDir.isEmpty() || !QDir(currentDir).exists()) {
@@ -1262,7 +1260,6 @@ void AppManager::setDatabaseFilePath(const QString &path)
     settings.sync();
 
     if (reconnectToDatabase()) {
-        qDebug() << "Successfully connected to new database:" << path;
         saveToRecentCollections("File", path, QFileInfo(path).fileName());
         emit databaseConnectionChanged(true, tr("Opened: %1").arg(QFileInfo(path).fileName()));
     } else {
@@ -1345,8 +1342,6 @@ QString AppManager::getNewCollectionDefaultPath() const
 //----------------------------------------------------------------------
 void AppManager::refreshAllUI()
 {
-    qDebug() << "AppManager::refreshAllUI() - Starting comprehensive UI refresh";
-
     // Re-validate the selected device against the (possibly new) connection FIRST,
     // before refreshDeviceList() emits deviceListRefreshed. Pickers that react to
     // that signal (e.g. the Create page Storage picker, whose default is derived
@@ -1360,7 +1355,6 @@ void AppManager::refreshAllUI()
         if (selectedDevice->name.isEmpty()) {
             selectedDevice->ID = 1; // Physical Group
             selectedDevice->loadDevice(m_connectionName);
-            qDebug() << "Previous selected device not found, reset to Physical Group";
         }
     }
 
@@ -1379,13 +1373,11 @@ void AppManager::refreshAllUI()
     emit selectedDeviceChanged(selectedDevice ? selectedDevice->ID : 0);
     emit tagsChanged();
     emit uiRefreshCompleted();
-    qDebug() << "AppManager::refreshAllUI() - Completed";
 }
 
 void AppManager::refreshDeviceList()
 {
     if (deviceListModel) {
-        qDebug() << "Refreshing device list model";
         // Recompute device active states from the filesystem before reloading the list,
         // so the Selection page reflects what is actually mounted now (not stale values
         // carried over when switching/opening a collection). Mirrors K2's device refresh.
@@ -1413,7 +1405,6 @@ void AppManager::reloadDeviceListModel()
 void AppManager::refreshSearchResults()
 {
     if (searchObject) {
-        qDebug() << "Clearing search results";
         searchObject->resetSearchResults();
         emit searchResultsRefreshed();
     }
@@ -1422,7 +1413,6 @@ void AppManager::refreshSearchResults()
 void AppManager::refreshStatistics()
 {
     // Add any statistics refresh logic here if needed
-    qDebug() << "Statistics refresh (placeholder)";
     emit statisticsRefreshed();
 }
 
@@ -2995,11 +2985,6 @@ QString AppManager::createCatalog(const QString &name, const QString &path,
 //----------------------------------------------------------------------
 void AppManager::stopCatalogCreation()
 {
-    qWarning() << "STOPTRACE AppManager::stopCatalogCreation manager="
-               << (m_deviceUpdateManager != nullptr)
-               << "operationRunning="
-               << (m_deviceUpdateManager && m_deviceUpdateManager->operationRunning())
-               << "catalogIsCreating=" << m_catalogIsCreating;
     if (m_deviceUpdateManager && m_deviceUpdateManager->operationRunning())
         m_deviceUpdateManager->requestHardStop();
 }
@@ -3069,18 +3054,9 @@ void AppManager::onCatalogCreationCancelled()
                                       ? m_deviceUpdateManager->lastScanIncompleteMessage()
                                       : QString();
 
-    qWarning() << "STOPTRACE AppManager::onCatalogCreationCancelled keptCatalog=" << keptCatalog
-               << "creatingDevice=" << (m_creatingDevice != nullptr)
-               << "deviceID=" << (m_creatingDevice ? m_creatingDevice->ID : -1)
-               << "type=" << (m_creatingDevice ? m_creatingDevice->type : QStringLiteral("<none>"))
-               << "catalogID=" << (m_creatingDevice && m_creatingDevice->catalog
-                                   ? m_creatingDevice->catalog->ID : -1);
     if (!keptCatalog && m_creatingDevice) {
-        const Device::DeleteOperationResult r = m_creatingDevice->deleteDevice(false);
+        m_creatingDevice->deleteDevice(false);
         collection->saveCatalogFilterTableToFile();
-        qWarning() << "STOPTRACE deleteDevice result=" << int(r.result)
-                   << "needsConfirmation=" << r.needsConfirmation
-                   << "error=" << r.errorMessage;
     }
     m_creatingDevice = nullptr;
 

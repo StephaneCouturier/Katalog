@@ -15,54 +15,6 @@ Cette page décrit toutes les fonctionnalités de l'écran **Paramètres** et co
 
 *Paramètres* s'ouvre depuis le panneau latéral, par-dessus les autres pages, sur l'onglet *Collection*. *Ouvrir... > Base de données hébergée...* dans le panneau latéral affiche aussi le formulaire de connexion hébergée. *Fermer* (ou `Échap`) revient aux autres pages (voir [Interface](Interface)).
 
-## Application {#application}
-
-![Onglet Application : version, langue, thème, taille du texte, réinitialisation de la taille de la fenêtre et options de comportement](/img/settings_05_application.png)
-
-### Interface {#interface}
-
-#### Langue {#language}
-La langue de l'interface. Au premier démarrage, Katalog utilise la langue du système lorsqu'elle est disponible, et l'anglais (US) sinon.
-
-#### Thème {#theme}
-| Thème | Description |
-|-------|-------------|
-| *Thème du bureau* | Suit les couleurs du bureau. |
-| *Thème du bureau (gris)* | Suit les couleurs du bureau, avec des surfaces et des surbrillances grises. |
-| *Couleurs de Katalog* | Les couleurs bleues propres à Katalog. |
-
-Avec chaque thème, Katalog suit le **mode clair ou sombre** du système, sous Linux (KDE Plasma et autres bureaux), Windows et macOS, et change avec lui sans redémarrage. En dehors de KDE Plasma, Katalog utilise les couleurs claires et sombres de Breeze plutôt que le jeu de couleurs propre au bureau.
-
-:::note
-Sur certains bureaux Linux (par exemple Linux Mint avec Cinnamon), le mode sombre n'est pas détecté au démarrage de Katalog : la fenêtre s'ouvre en clair, puis suit le prochain changement de mode clair ou sombre.
-:::
-
-#### Taille du texte {#text-size}
-Rend tout le texte de Katalog plus petit ou plus grand, de 80 % à 120 %, avec le curseur ou ses deux boutons. La taille part de la taille de police définie dans le système, et suit donc aussi un changement de la police du système. Le nom de la collection en haut du panneau latéral et les titres des pages gardent la taille du système.
-
-#### Taille des icônes {#icon-size}
-*Utiliser une taille d'icône plus grande* : affiche des icônes plus grandes dans les listes.
-
-#### Taille de la fenêtre {#window-size}
-*Réinitialiser la taille de la fenêtre* : remet la fenêtre à sa taille par défaut, **1280×800** (ou la taille de l'écran, s'il est plus petit). Une fenêtre agrandie est d'abord restaurée. La position de la fenêtre n'est pas modifiée. C'est aussi la taille de la fenêtre au tout premier démarrage de Katalog.
-
-#### Comportement {#behavior}
-| Option | Description |
-|--------|-------------|
-| *Le tri des fichiers est sensible à la casse* | Lorsque cette option est activée, le tri respecte la casse des lettres, ce qui donne cet ordre : AA, AB, AC, Aa, Ab, Ac. |
-| *Actualiser le statut des périphériques au retour dans l’application* | Lorsque cette option est activée, le statut des périphériques (disponible ou non) est vérifié à nouveau chaque fois que la fenêtre de Katalog devient active : un disque branché ou retiré entre-temps est ainsi affiché correctement. Désactivée par défaut. |
-| *Afficher les images des périphériques de stockage sur les cartes de la Sélection* | Lorsque cette option est activée, les cartes de la page [Sélection](Selection#device-cards) montrent l'image des périphériques de stockage qui en ont une. Désactivée par défaut. |
-| *Autoriser les actions qui suppriment des fichiers (sans récupération)* | Lorsque cette option est activée, des fichiers peuvent être **supprimés définitivement** depuis les résultats de [recherche](Search) et l'écran [Explorer](Explore). Désactivée par défaut : ces actions sont alors grisées. *Déplacer dans la corbeille*, qui peut être annulé, est toujours disponible. |
-
-### Informations sur l'application {#app-information}
-
-#### Version
-* La version et la date de publication de Katalog, et *Notes de Version* pour lire ce qui a changé.
-* *Vérifier les nouvelles versions au démarrage* : lorsque cette option est activée, Katalog vérifie au démarrage si une version plus récente est disponible. La version Flatpak ne vérifie pas : Flathub et votre logithèque annoncent ses mises à jour.
-
-#### Fichier de paramètres
-L'emplacement du fichier dans lequel Katalog conserve ses paramètres et ses derniers choix. *Ouvrir* l'ouvre dans l'application associée.
-
 ## Collection et base de données {#collection-database}
 
 ![Page Paramètres, onglet Collection : section Collection et base de données, collection de démonstration en mode Fichier](/img/settings_01_overview.png)
@@ -193,6 +145,54 @@ La collection source doit avoir la même version de base de données que la coll
 
 **Import depuis VVV**<br/>
 [VVV (Virtual Volumes View)](https://www.fsoft.it/VVV/) est une autre application de catalogage. Avec *VVV / Valeurs séparées par des tabulations*, sélectionnez un fichier exporté depuis VVV, puis cliquez sur *Importer* : ses catalogues sont ajoutés sous un nouveau groupe virtuel.
+
+## Application {#application}
+
+![Onglet Application : version, langue, thème, taille du texte, réinitialisation de la taille de la fenêtre et options de comportement](/img/settings_05_application.png)
+
+### Interface {#interface}
+
+#### Langue {#language}
+La langue de l'interface. Au premier démarrage, Katalog utilise la langue du système lorsqu'elle est disponible, et l'anglais (US) sinon.
+
+#### Thème {#theme}
+| Thème | Description |
+|-------|-------------|
+| *Thème du bureau* | Suit les couleurs du bureau. |
+| *Thème du bureau (gris)* | Suit les couleurs du bureau, avec des surfaces et des surbrillances grises. |
+| *Couleurs de Katalog* | Les couleurs bleues propres à Katalog. |
+
+Avec chaque thème, Katalog suit le **mode clair ou sombre** du système, sous Linux (KDE Plasma et autres bureaux), Windows et macOS, et change avec lui sans redémarrage. En dehors de KDE Plasma, Katalog utilise les couleurs claires et sombres de Breeze plutôt que le jeu de couleurs propre au bureau.
+
+:::note
+Sur certains bureaux Linux (par exemple Linux Mint avec Cinnamon), le mode sombre n'est pas détecté au démarrage de Katalog : la fenêtre s'ouvre en clair, puis suit le prochain changement de mode clair ou sombre.
+:::
+
+#### Taille du texte {#text-size}
+Rend tout le texte de Katalog plus petit ou plus grand, de 80 % à 120 %, avec le curseur ou ses deux boutons. La taille part de la taille de police définie dans le système, et suit donc aussi un changement de la police du système. Le nom de la collection en haut du panneau latéral et les titres des pages gardent la taille du système.
+
+#### Taille des icônes {#icon-size}
+*Utiliser une taille d'icône plus grande* : affiche des icônes plus grandes dans les listes.
+
+#### Taille de la fenêtre {#window-size}
+*Réinitialiser la taille de la fenêtre* : remet la fenêtre à sa taille par défaut, **1280×800** (ou la taille de l'écran, s'il est plus petit). Une fenêtre agrandie est d'abord restaurée. La position de la fenêtre n'est pas modifiée. C'est aussi la taille de la fenêtre au tout premier démarrage de Katalog.
+
+#### Comportement {#behavior}
+| Option | Description |
+|--------|-------------|
+| *Le tri des fichiers est sensible à la casse* | Lorsque cette option est activée, le tri respecte la casse des lettres, ce qui donne cet ordre : AA, AB, AC, Aa, Ab, Ac. |
+| *Actualiser le statut des périphériques au retour dans l’application* | Lorsque cette option est activée, le statut des périphériques (disponible ou non) est vérifié à nouveau chaque fois que la fenêtre de Katalog devient active : un disque branché ou retiré entre-temps est ainsi affiché correctement. Désactivée par défaut. |
+| *Afficher les images des périphériques de stockage sur les cartes de la Sélection* | Lorsque cette option est activée, les cartes de la page [Sélection](Selection#device-cards) montrent l'image des périphériques de stockage qui en ont une. Désactivée par défaut. |
+| *Autoriser les actions qui suppriment des fichiers (sans récupération)* | Lorsque cette option est activée, des fichiers peuvent être **supprimés définitivement** depuis les résultats de [recherche](Search) et l'écran [Explorer](Explore). Désactivée par défaut : ces actions sont alors grisées. *Déplacer dans la corbeille*, qui peut être annulé, est toujours disponible. |
+
+### Informations sur l'application {#app-information}
+
+#### Version
+* La version et la date de publication de Katalog, et *Notes de Version* pour lire ce qui a changé.
+* *Vérifier les nouvelles versions au démarrage* : lorsque cette option est activée, Katalog vérifie au démarrage si une version plus récente est disponible. La version Flatpak ne vérifie pas : Flathub et votre logithèque annoncent ses mises à jour.
+
+#### Fichier de paramètres
+L'emplacement du fichier dans lequel Katalog conserve ses paramètres et ses derniers choix. *Ouvrir* l'ouvre dans l'application associée.
 
 ## Développement
 * Voir le backlog du [développement des Paramètres](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=settings).
