@@ -677,7 +677,7 @@ ColumnLayout {
                                 if (root.isArchiveType(modelData.mappingType)) {
                                     if (modelData.sourceFileCount === 0)
                                         return qsTr("Nothing to move")
-                                    return modelData.sourceFileCount + " " + qsTr("files")
+                                    return modelData.sourceSizeStr + " · " + modelData.sourceFileCount + " " + qsTr("files")
                                 }
                                 var sizeSign  = modelData.sizeDiff       > 0 ? "+" : (modelData.sizeDiff       < 0 ? "−" : "")
                                 var filesSign = modelData.fileCountDiff   > 0 ? "+" : (modelData.fileCountDiff   < 0 ? "−" : "")
