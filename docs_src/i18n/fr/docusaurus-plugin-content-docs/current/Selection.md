@@ -4,7 +4,7 @@ version: "3.1"
 # Sélection
 ![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
-## Résumé
+## Résumé {#summary}
 
 Cette page décrit la page **Sélection** : la liste de tous les périphériques de la collection, présentée sous forme d'arborescence de cartes. C'est la première page de la fenêtre, et les autres écrans s'ouvrent à côté d'elle (voir [Interface](Interface#pages)).
 

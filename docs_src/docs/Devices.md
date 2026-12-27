@@ -77,7 +77,7 @@ Main columns:
 
 ![Devices page: Storage list as a table, with the totals bar](/img/devices_02_table.png)
 
-### Cards
+### Cards {#cards}
 A card shows the device icon and name, its comment, and a line with its type, number of files and size, used, free and total space for storage, and the date of its last update.<br/>
 A storage with a [picture](DevicesEdit#picture) also shows it, small, at the right of the card: click it to open it full size.<br/>
 In *All devices*, the cards are indented to show the tree, and the arrow on the right of a card folds or unfolds the devices below it.<br/>

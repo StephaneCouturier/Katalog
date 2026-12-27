@@ -4,7 +4,7 @@ version: "3.1"
 # Výběr
 ![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
-## Shrnutí
+## Shrnutí {#summary}
 
 Tato stránka popisuje stránku **Výběr**: seznam všech zařízení sbírky zobrazený jako strom karet. Je to první stránka okna a ostatní obrazovky se otevírají vedle ní (viz [Rozhraní](Interface#pages)).
 

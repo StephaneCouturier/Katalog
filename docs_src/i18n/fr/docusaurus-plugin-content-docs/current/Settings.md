@@ -4,7 +4,7 @@ version: "3.1"
 # Paramètres
 ![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
-## Résumé
+## Résumé {#summary}
 Cette page décrit toutes les fonctionnalités de l'écran **Paramètres** et comment les utiliser. L'écran a deux onglets :
 * *Collection* :
   * [Collection et base de données](#collection-database) : la collection ouverte, son mode de données, l'[export vers un autre mode de données](#export), la version de la base de données et le contrôle qualité, et le dossier d'images,

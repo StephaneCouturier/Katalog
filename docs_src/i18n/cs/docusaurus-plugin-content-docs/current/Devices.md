@@ -77,7 +77,7 @@ Hlavní sloupce:
 
 ![Stránka Zařízení: seznam úložišť jako tabulka s lištou součtů](/img/devices_02_table.png)
 
-### Karty
+### Karty {#cards}
 Karta ukazuje ikonu a název zařízení, jeho komentář a řádek s typem, počtem souborů a velikostí, u úložiště využitým, volným a celkovým místem a datem poslední aktualizace.<br/>
 Úložiště, které má [obrázek](DevicesEdit#picture), ho také ukazuje, zmenšený, vpravo na kartě: kliknutím ho otevřete v plné velikosti.<br/>
 Ve zobrazení *Všechna zařízení* jsou karty odsazené podle stromu a šipka vpravo na kartě sbalí nebo rozbalí zařízení pod ní.<br/>

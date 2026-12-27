@@ -26,7 +26,7 @@
 <p><b>All features available in Katalog 2.12</b> have been ported in Katalog 3 with many improvements.</p>
 </li>
 <li class="">
-<p><strong>Katalog 2</strong> has been maintained (bugs &amp; light feature changes) to version 2.13, keeping full db compatiblity with Katalog 3.0.</p>
+<p><strong>Katalog 2</strong> has been maintained (bugs &amp; light feature changes) to version 2.13, keeping full db compatibility with Katalog 3.0.</p>
 </li>
 <li class="">
 <p>Older versions of Katalog (2.12 and before) should not be used on collections opened with 2.13 or 3.0.</p>

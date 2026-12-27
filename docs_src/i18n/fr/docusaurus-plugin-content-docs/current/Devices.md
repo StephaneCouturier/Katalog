@@ -77,7 +77,7 @@ Colonnes principales :
 
 ![Page Périphériques : liste des stockages en tableau, avec la barre des totaux](/img/devices_02_table.png)
 
-### Cartes
+### Cartes {#cards}
 Une carte montre l'icône et le nom du périphérique, son commentaire, et une ligne avec son type, son nombre de fichiers et sa taille, l'espace utilisé, libre et total pour un stockage, et la date de sa dernière mise à jour.<br/>
 Un stockage qui a une [image](DevicesEdit#picture) l'affiche aussi, en petit, à droite de la carte : cliquez dessus pour l'ouvrir en taille réelle.<br/>
 Dans *Tous les périphériques*, les cartes sont en retrait pour montrer l'arborescence, et la flèche à droite d'une carte replie ou déplie les périphériques situés en dessous.<br/>

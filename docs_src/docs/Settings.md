@@ -4,7 +4,7 @@ version: "3.1"
 # Settings
 ![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
-## Summary
+## Summary {#summary}
 This page describes all the features of the **Settings** screen and how to use them. The screen has two tabs:
 * *Collection*:
   * [Collection & Database](#collection-database): the open collection, its data mode, the [export to another data mode](#export), the database version and quality check, and the images folder,

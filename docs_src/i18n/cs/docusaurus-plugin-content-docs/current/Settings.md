@@ -4,7 +4,7 @@ version: "3.1"
 # Nastavení
 ![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
-## Shrnutí
+## Shrnutí {#summary}
 Tato stránka popisuje všechny funkce obrazovky **Nastavení** a jak je používat. Obrazovka má dvě karty:
 * *Sbírka*:
   * [Sbírka a databáze](#collection-database): otevřená sbírka, její datový režim, [export do jiného datového režimu](#export), verze databáze a kontrola kvality a složka obrázků,

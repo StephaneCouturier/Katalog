@@ -4,7 +4,7 @@ version: "3.1"
 # Selection
 ![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
-## Summary
+## Summary {#summary}
 
 This page describes the **Selection** page: the list of all devices of the collection, shown as a tree of cards. It is the first page of the window, and the other screens open next to it (see [Interface](Interface#pages)).
 
