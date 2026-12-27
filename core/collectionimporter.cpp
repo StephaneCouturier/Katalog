@@ -631,7 +631,10 @@ void CollectionImporter::insertFileData(int srcCatalogId, int newCatalogId,
             ins.bindValue(":size",          srcQ.value(2));
             ins.bindValue(":date",          srcQ.value(3));
             ins.bindValue(":catalog",       catalogName);   // the imported device's name (STI-F15)
-            ins.bindValue(":full_path",     srcQ.value(5));
+            // 3.0 saved search-results files with their folder as full path (SRS-C11)
+            ins.bindValue(":full_path",     srcQ.value(5) == srcQ.value(1)
+                                            ? QVariant(srcQ.value(1).toString() + "/" + srcQ.value(0).toString())
+                                            : srcQ.value(5));
             ins.bindValue(":ext",           srcQ.value(6));
             ins.bindValue(":type",          srcQ.value(7));
             ins.bindValue(":mime",          srcQ.value(8));

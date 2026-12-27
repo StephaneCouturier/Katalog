@@ -78,9 +78,9 @@ Item {
     function loadEntries() {
         exploreTableView.selectedRow = -1
         // A search-results catalog opens with no folder selected (it has no path,
-        // SRS-C10): empty the list, or the previous catalog's files would stay
+        // SRS-C10): list its top-level folders (EXP-F36), which hold no file directly
         if (currentFolderPath === "") {
-            appManager1.loadExploreEntries("", false, false)
+            appManager1.loadExploreEntries("", showFolders, showSubFolders)
             root.folderFileCount = 0
             root.folderTotalSize = 0
             return
@@ -829,6 +829,9 @@ Item {
     }
 
     onCurrentFolderPathChanged: loadEntries()
+    // From one search-results catalog to another the folder path stays empty, so
+    // the line above does not run
+    onCatalogIdChanged: if (currentFolderPath === "") loadEntries()
 
     // ── Checksum result dialog ────────────────────────────────────────────
     Kirigami.Dialog {

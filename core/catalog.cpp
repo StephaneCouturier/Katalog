@@ -33,6 +33,7 @@
 #include "database.h"
 #include "filetypemapping.h"
 #include "filemetadata.h"
+#include <algorithm>
 #include <QCoreApplication>
 #include <QDir>
 #include <QSqlError>
@@ -2067,11 +2068,23 @@ QList<Catalog::ExploreFileEntry> Catalog::getExploreEntries(
     QSqlDatabase db = QSqlDatabase::database(connectionName);
     if (!db.isOpen()) return result;
 
+    // The path of an entry below the open folder. An empty folderPath is the root
+    // of a search-results catalog, which has no path of its own (EXP-F36).
+    const QString folderPrefix = folderPath + QLatin1Char('/');
+    auto relativeName = [&](const QString &path) -> QString {
+        if (path.startsWith(folderPrefix))
+            return path.mid(folderPrefix.size());
+        return folderPath.isEmpty() ? path : QString();   // "C:/..." at the root
+    };
+    auto isListed = [&](const QString &name) {
+        return !name.isEmpty() && (showSubFolders || !name.contains(QLatin1Char('/')));
+    };
+
     QString sql;
 
     if (showFolders) {
         sql = QLatin1String(R"(
-            SELECT REPLACE(folder_path, :folderPath || '/', '') AS name,
+            SELECT folder_path AS name,
                    NULL AS file_size,
                    '' AS file_date_updated,
                    folder_path AS file_folder_path,
@@ -2087,14 +2100,13 @@ QList<Catalog::ExploreFileEntry> Catalog::getExploreEntries(
                    NULL AS checksum_sha256, NULL AS checksum_extraction_date
             FROM folder
             WHERE folder_catalog_id = :catalogId
-            AND folder_path LIKE :folderPath || '/%'
         )");
 
-        if (!showSubFolders) {
-            sql += QLatin1String(R"(
-            AND REPLACE(folder_path, :folderPath || '/', '') NOT LIKE '%/%'
-            )");
-        }
+        // Only narrows the rows read: isListed() decides
+        if (!folderPath.isEmpty())
+            sql += QLatin1String(" AND folder_path LIKE :below ");
+        if (!folderPath.isEmpty() && !showSubFolders)
+            sql += QLatin1String(" AND folder_path NOT LIKE :deeper ");
 
         sql += QLatin1String(R"(
             UNION
@@ -2123,6 +2135,11 @@ QList<Catalog::ExploreFileEntry> Catalog::getExploreEntries(
     q.prepare(sql);
     q.bindValue(":catalogId",  catalogId);
     q.bindValue(":folderPath", folderPath);
+    if (showFolders && !folderPath.isEmpty()) {
+        q.bindValue(":below", folderPrefix + "%");
+        if (!showSubFolders)
+            q.bindValue(":deeper", folderPrefix + "%/%");
+    }
 
     if (!q.exec()) {
         qWarning() << "Catalog::getExploreEntries failed:" << q.lastError().text();
@@ -2151,6 +2168,15 @@ QList<Catalog::ExploreFileEntry> Catalog::getExploreEntries(
         e.audioTitle           = q.value(17).toString();
         e.checksumSha256       = q.value(18).toString();
         e.checksumExtractionDate = q.value(19).toString();
+        if (e.entryType == QLatin1String("folder")) {
+            e.name = relativeName(e.fullPath);
+            if (!isListed(e.name))
+                continue;
+        } else if (e.fullPath == e.folderPath) {
+            // Search-results catalog saved without the file name and not repaired
+            // by the 3.1 migration: the name and folder are right (SRS-C11)
+            e.fullPath = e.folderPath + QLatin1Char('/') + e.name;
+        }
         result.append(e);
     }
 
@@ -2170,49 +2196,78 @@ QList<Catalog::ExploreFileEntry> Catalog::getExploreEntries(
             }
         }
 
-        if (!folderRowByPath.isEmpty()) {
-            // Range comparison rather than LIKE, so idx_file_catalog_folder is
-            // used on every backend (EXP-C7): SQLite only turns a prefix LIKE
-            // into a range scan under particular collation settings, and MariaDB
-            // differs again. '0' is the next character after '/'.
-            const QString lowerBound = folderPath + QLatin1Char('/');
-            const QString upperBound = folderPath + QLatin1Char('0');
+        // Range comparison rather than LIKE, so idx_file_catalog_folder is
+        // used on every backend (EXP-C7): SQLite only turns a prefix LIKE
+        // into a range scan under particular collation settings, and MariaDB
+        // differs again. '0' is the next character after '/'.
+        QString aggSql = QLatin1String(
+            "SELECT file_folder_path, SUM(file_size) FROM file "
+            "WHERE file_catalog_id = :catalogId ");
+        if (!folderPath.isEmpty())
+            aggSql += QLatin1String("AND file_folder_path >= :lowerBound AND file_folder_path < :upperBound ");
+        aggSql += QLatin1String("GROUP BY file_folder_path");
 
-            QSqlQuery agg(db);
-            agg.prepare(QLatin1String(
-                "SELECT file_folder_path, SUM(file_size) FROM file "
-                "WHERE file_catalog_id = :catalogId "
-                "AND file_folder_path >= :lowerBound AND file_folder_path < :upperBound "
-                "GROUP BY file_folder_path"));
-            agg.bindValue(":catalogId",  catalogId);
-            agg.bindValue(":lowerBound", lowerBound);
-            agg.bindValue(":upperBound", upperBound);
+        QSqlQuery agg(db);
+        agg.prepare(aggSql);
+        agg.bindValue(":catalogId",  catalogId);
+        if (!folderPath.isEmpty()) {
+            agg.bindValue(":lowerBound", folderPrefix);
+            agg.bindValue(":upperBound", folderPath + QLatin1Char('0'));
+        }
 
-            if (!agg.exec()) {
-                qWarning() << "Catalog::getExploreEntries folder size aggregate failed:"
-                           << agg.lastError().text();
-            } else {
-                while (agg.next()) {
-                    const QString groupPath = agg.value(0).toString();
-                    const qint64  groupSize = agg.value(1).toLongLong();
+        bool foldersAdded = false;
+        if (!agg.exec()) {
+            qWarning() << "Catalog::getExploreEntries folder size aggregate failed:"
+                       << agg.lastError().text();
+        } else {
+            while (agg.next()) {
+                const QString groupPath = agg.value(0).toString();
+                const qint64  groupSize = agg.value(1).toLongLong();
 
-                    // Walk up from the group's folder to the open folder, adding
-                    // into every listed ancestor. With "and all sub-folders" on
-                    // several listed rows legitimately contain the same files, so
-                    // the column overlaps by design and does not partition
-                    // (EXP-F12).
-                    QString walker = groupPath;
-                    while (walker.size() > folderPath.size()) {
-                        const auto it = folderRowByPath.constFind(walker);
-                        if (it != folderRowByPath.constEnd())
-                            result[it.value()].size += groupSize;
-                        const int cut = walker.lastIndexOf(QLatin1Char('/'));
-                        if (cut < 0)
-                            break;
-                        walker.truncate(cut);
+                // Walk up from the group's folder to the open folder, adding
+                // into every listed ancestor. With "and all sub-folders" on
+                // several listed rows legitimately contain the same files, so
+                // the column overlaps by design and does not partition
+                // (EXP-F12).
+                QString walker = groupPath;
+                while (walker.size() > folderPath.size()) {
+                    auto it = folderRowByPath.constFind(walker);
+                    if (it == folderRowByPath.constEnd()) {
+                        // A search-results catalog stores only the folders that
+                        // hold a result: add the ones above them, which the
+                        // tree shows too (EXP-F36)
+                        const QString name = relativeName(walker);
+                        if (isListed(name)) {
+                            ExploreFileEntry e;
+                            e.name       = name;
+                            e.folderPath = walker;
+                            e.fullPath   = walker;
+                            e.entryType  = QStringLiteral("folder");
+                            it = folderRowByPath.insert(walker, result.size());
+                            result.append(e);
+                            foldersAdded = true;
+                        }
                     }
+                    if (it != folderRowByPath.constEnd())
+                        result[it.value()].size += groupSize;
+                    const int cut = walker.lastIndexOf(QLatin1Char('/'));
+                    if (cut < 0)
+                        break;
+                    walker.truncate(cut);
                 }
             }
+        }
+
+        // Same order as the query's: folders by path, then the files as they came
+        if (foldersAdded) {
+            std::stable_sort(result.begin(), result.end(),
+                             [](const ExploreFileEntry &a, const ExploreFileEntry &b) {
+                const bool aFolder = a.entryType == QLatin1String("folder");
+                const bool bFolder = b.entryType == QLatin1String("folder");
+                if (aFolder != bFolder)
+                    return aFolder;
+                return aFolder && a.folderPath < b.folderPath;
+            });
         }
     }
 

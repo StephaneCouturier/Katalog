@@ -397,6 +397,10 @@ for the flat choice of results links (`SpecBackup.md` `BKP-F38`, `BKP-C21`).
   from the path, `EXPORT` meaning `SearchResults`. An `EXPORT` path is imported as empty.
 - **Empty path.** `SearchResults` catalogs have an empty device path; the placeholder
   `EXPORT` is no longer stored. Empty is normal with `SearchResults`, an error with `Folder`.
+- **File path repair** (`SRS-C11`). `runMigration_3_1` sets `file_full_path` =
+  `file_folder_path` + `/` + `file_name` for the files of `SearchResults` catalogs whose
+  `file_full_path` equals `file_folder_path` (3.0 saved it without the file name). Harmless
+  to repeat; no schema change.
 - **Collections already stamped 3.1 by a development build** get no carry-over code. Memory
   collections need nothing. File and Hosted collections need one manual step, either:
   - set the stored schema version back to `3.0` in the `parameter` table, so that the 3.1

@@ -1365,7 +1365,7 @@ void Search::saveResultsToCatalog(int catalogId, const QString &connectionName)
         fileQ.bindValue(":file_size",                fileSizes.value(i));
         fileQ.bindValue(":file_date_updated",        fileDateTimes.value(i));
         fileQ.bindValue(":file_catalog",             fileCatalogs.value(i));
-        fileQ.bindValue(":file_full_path",           filePaths.value(i));
+        fileQ.bindValue(":file_full_path",           filePaths.value(i) + "/" + fileNames.value(i));   // SRS-C11
         fileQ.bindValue(":file_extension",           sv(fileExtensions));
         fileQ.bindValue(":file_type",                sv(fileTypes));
         fileQ.bindValue(":mime_type",                sv(mimeTypes));

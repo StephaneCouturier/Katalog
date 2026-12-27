@@ -1443,6 +1443,19 @@ QSqlError Database::runMigration_3_1(const QString &connectionName)
         qWarning() << "WARNING: Failed to empty the EXPORT paths:" << err.text();
         return err;
     }
+    // 3.0 saved the files of search-results catalogs with their folder as full
+    // path, without the file name (SRS-C11). MariaDB reads || as OR: CONCAT there.
+    const QString fullPath = getDatabaseType(connectionName) == DatabaseType::MySQL
+        ? QStringLiteral("CONCAT(file_folder_path, '/', file_name)")
+        : QStringLiteral("file_folder_path || '/' || file_name");
+    err = executeSql(connectionName,
+        "UPDATE file SET file_full_path = " + fullPath + " "
+        "WHERE file_full_path = file_folder_path AND file_catalog_id IN "
+        "(SELECT catalog_id FROM catalog WHERE catalog_source_type = 'SearchResults')");
+    if (err.type() != QSqlError::NoError) {
+        qWarning() << "WARNING: Failed to repair the search-results file paths:" << err.text();
+        return err;
+    }
     return QSqlError();
 }
 //----------------------------------------------------------------------

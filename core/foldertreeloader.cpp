@@ -124,7 +124,9 @@ QList<FolderNode*> FolderTreeLoader::loadExploreTree(const QString &connectionNa
             newNode->name = parts.at(i);
 
             // Compute full path
-            QString fullPath = catalogSourcePathRoot + "/" + tempPath;
+            // Search-results catalog on Windows: no root, and "C:/..." has no leading slash (EXP-F36)
+            QString fullPath = (catalogSourcePathRoot.isEmpty() && !relativePath.startsWith('/'))
+                               ? tempPath : catalogSourcePathRoot + "/" + tempPath;
             fullPath.truncate(fullPath.length() - 1); // remove trailing /
             newNode->fullPath = fullPath;
 
