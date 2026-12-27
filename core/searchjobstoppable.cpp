@@ -280,8 +280,8 @@ void SearchJobStoppable::searchFiles(Device *selectedDevice)
         }
     }
 
-    // Process DIFFERENCES
-    if (shouldContinue() && searchOnFileCriteria && searchOnDifferences &&
+    // Process DIFFERENCES (independent of the file attributes criteria, SDF-F1)
+    if (shouldContinue() && searchOnDifferences &&
         (differencesOnName || differencesOnSize || differencesOnDate || differencesOnChecksum)) {
         processDifferences(m_connectionName);
     }

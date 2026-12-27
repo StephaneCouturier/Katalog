@@ -51,6 +51,7 @@ specification and the code disagree, the specification is what was agreed.
 | [SpecOperationQueue](SpecOperationQueue.md) | OPERATION Queue | Specified | — | — |
 | [SpecProgressReport](SpecProgressReport.md) | Progress Reporting | — | — | — |
 | [SpecQualityCheck](SpecQualityCheck.md) | QUALITY Check | Draft | planned (phase 1) | — |
+| [SpecSearchDifferences](SpecSearchDifferences.md) | SEARCH DIFFERENCES | Draft | backlog | — |
 | [SpecSearchDuplicates](SpecSearchDuplicates.md) | SEARCH DUPLICATES | Draft | planned | — |
 | [SpecSearchList](SpecSearchList.md) | SEARCH List as Input | Approved | — | — |
 | [SpecSearchResults](SpecSearchResults.md) | SEARCH RESULTS | Approved | planned | — |

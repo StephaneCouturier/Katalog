@@ -360,6 +360,16 @@ void AppManager::executeSearch()
     else
         searchObject->selectedDeviceIDList.append(0);
 
+    // Give the search the two devices chosen in "Between" and "And": it reads
+    // these objects, not the IDs, which only serve the history. K2 does this in
+    // saveSearchCriteria (mainwindow_tab_search_pr.cpp:273-283) (SDF-F1).
+    // The type is cleared because these objects are reused: with no device chosen
+    // (ID 0) nothing is loaded, and the previous search's device would remain.
+    searchObject->diffDevice1->ID = searchObject->differencesDeviceID1;
+    searchObject->diffDevice2->ID = searchObject->differencesDeviceID2;
+    searchObject->diffDevice1->type.clear();
+    searchObject->diffDevice2->type.clear();
+
     // Save criteria to history table before search (mirrors SearchManager::startSearchJobStoppable)
     searchObject->saveSearchHistoryToTable(m_connectionName);
 
