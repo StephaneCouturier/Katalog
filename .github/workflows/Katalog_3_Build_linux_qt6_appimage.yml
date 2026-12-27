@@ -185,7 +185,10 @@ jobs:
         # It is protocol-definition files + CMake config only — very fast to build.
         # Always use latest HEAD — this repo only ever holds stable XML/cmake files.
         echo "=== Building plasma-wayland-protocols ==="
+        # KDE's GitHub mirror first: invent.kde.org can refuse GitHub runners (403).
         git clone --depth=1 \
+          https://github.com/KDE/plasma-wayland-protocols.git pwp-src \
+          || git clone --depth=1 \
           https://invent.kde.org/libraries/plasma-wayland-protocols.git pwp-src
         cmake -B build-pwp pwp-src \
           -GNinja \
