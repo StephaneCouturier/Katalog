@@ -43,6 +43,8 @@ const QString Catalog::METADATA_MEDIA_BASIC = "MediaBasic";
 const QString Catalog::METADATA_MEDIA_EXTENDED = "MediaExtended";
 const QString Catalog::METADATA_FULL = "FullExtended";
 const QString Catalog::CHECKSUM_NONE = "None";
+const QString Catalog::SOURCE_FOLDER = "Folder";
+const QString Catalog::SOURCE_SEARCH_RESULTS = "SearchResults";
 const QString Catalog::CHECKSUM_SHA256 = "SHA256";
 
 QString Catalog::metadataLevelDisplayName(const QString &internalValue)
@@ -278,7 +280,8 @@ void Catalog::insertCatalog()
                                                         catalog_include_metadata,
                                                         catalog_include_checksum,
                                                         catalog_app_version,
-                                                        catalog_include_sub_dir
+                                                        catalog_include_sub_dir,
+                                                        catalog_source_type
                                                         )
                                         VALUES(         :catalog_id,
                                                         :catalog_file_path,
@@ -291,7 +294,8 @@ void Catalog::insertCatalog()
                                                         :catalog_include_metadata,
                                                         :catalog_include_checksum,
                                                         :catalog_app_version,
-                                                        :catalog_include_sub_dir )
+                                                        :catalog_include_sub_dir,
+                                                        :catalog_source_type )
                                     )");
 
     insertCatalogQuery.prepare(insertCatalogQuerySQL);
@@ -307,6 +311,7 @@ void Catalog::insertCatalog()
     insertCatalogQuery.bindValue(":catalog_include_checksum", includeChecksum);
     insertCatalogQuery.bindValue(":catalog_app_version", appVersion);
     insertCatalogQuery.bindValue(":catalog_include_sub_dir", includeSubDir);
+    insertCatalogQuery.bindValue(":catalog_source_type", sourceType);
     insertCatalogQuery.exec();
 }
 
@@ -358,7 +363,8 @@ void Catalog::saveCatalog()
             catalog_include_checksum  =:catalog_include_checksum,
             catalog_include_symblinks =:catalog_include_symblinks,
             catalog_app_version       =:catalog_app_version,
-            catalog_include_sub_dir   =:catalog_include_sub_dir
+            catalog_include_sub_dir   =:catalog_include_sub_dir,
+            catalog_source_type       =:catalog_source_type
         WHERE catalog_id=:catalog_id
     )");
     query.prepare(querySQL);
@@ -370,6 +376,7 @@ void Catalog::saveCatalog()
     query.bindValue(":catalog_include_symblinks", includeSymblinks);
     query.bindValue(":catalog_app_version", appVersion);
     query.bindValue(":catalog_include_sub_dir", includeSubDir);
+    query.bindValue(":catalog_source_type", sourceType);
     query.exec();
 }
 
@@ -428,6 +435,8 @@ bool Catalog::updateCatalogFileHeaders(QString databaseMode)
         fullFileText.append("<catalogIncludeChecksum>" + QVariant(includeChecksum).toString() +"\n");  // ADD THIS LINE
         fullFileText.append("<catalogAppVersion>" + QVariant(appVersion).toString() +"\n");
         fullFileText.append("<catalogID>" + QVariant(ID).toString() +"\n");
+        // After the 13 headers 3.0 reads by position, so it ignores this one (SRS-C10)
+        fullFileText.append("<catalogSourceType>" + sourceType +"\n");
 
         // Copy existing file data (non-header lines)
         while(!textStream.atEnd())
@@ -478,7 +487,8 @@ void Catalog::loadCatalog()
                                 catalog_include_metadata     ,
                                 catalog_include_checksum     ,
                                 catalog_app_version          ,
-                                catalog_include_sub_dir
+                                catalog_include_sub_dir      ,
+                                catalog_source_type
                             FROM catalog
                             WHERE catalog_id=:catalog_id
                         )");
@@ -503,6 +513,7 @@ void Catalog::loadCatalog()
         includeChecksum    = query.value(12).toString();
         appVersion         = query.value(13).toString();
         includeSubDir      = query.value(14).isNull() ? true : query.value(14).toBool();
+        sourceType         = query.value(15).toString();
     }
 }
 
@@ -1278,6 +1289,8 @@ bool Catalog::saveCatalogToFile(QString databaseMode, QString collectionFolder)
 
 
         // Prepare the catalog file data, adding headers at the beginning (same as original)
+        // Last: 3.0 reads the 13 headers before it by position (SRS-C10)
+        fileList.prepend("<catalogSourceType>"      + sourceType);
         fileList.prepend("<catalogID>"              + QString::number(ID));
         fileList.prepend("<catalogAppVersion>"      + appVersion);
         fileList.prepend("<catalogIncludeChecksum>" + QVariant(includeChecksum).toString());
@@ -1585,6 +1598,8 @@ QList<Catalog*> Catalog::executeSplitBySubDirectory(const QString &databaseMode,
         c->setConnectionName(m_connectionName);
         c->name             = newName;
         c->sourcePath       = newSourcePath;
+        // A part with its own folder path is no longer the search results
+        c->sourceType       = (newSourcePath == sourcePath) ? sourceType : SOURCE_FOLDER;
         c->includeSubDir    = newIncludeSubDir;
         c->includeHidden    = includeHidden;
         c->includeSymblinks = includeSymblinks;
@@ -1747,6 +1762,7 @@ QList<Catalog*> Catalog::executeSplitByFileType(const QString &databaseMode,
         c->setConnectionName(m_connectionName);
         c->name             = newName;
         c->sourcePath       = sourcePath;   // same root for all file-type catalogs
+        c->sourceType       = sourceType;
         c->includeSubDir    = includeSubDir;
         c->includeHidden    = includeHidden;
         c->includeSymblinks = includeSymblinks;

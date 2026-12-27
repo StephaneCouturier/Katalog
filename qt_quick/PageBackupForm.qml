@@ -560,7 +560,7 @@ ColumnLayout {
                         // never widens the card.
                         Controls.Label {
                             visible: modelData.sourcePath !== ""
-                                     // Results links: the source is the placeholder EXPORT.
+                                     // Results links: the source has no path of its own.
                                      && modelData.mappingType !== "ResultsCopy"
                                      && modelData.mappingType !== "ResultsArchive"
                             text:    modelData.sourcePath

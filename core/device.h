@@ -203,6 +203,7 @@ public:
             bool    isActive       = false;
             QString dateUpdated;
             QString comment;
+            QString catalogSourceType;     // Catalog::SOURCE_*; empty for other types (SRS-C10)
         };
         static QList<DeviceTreeNode> loadDeviceTree(const QString &connectionName,
                                                     int scopeDeviceId = 0);

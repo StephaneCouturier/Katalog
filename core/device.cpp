@@ -1135,6 +1135,13 @@ QList<Device::DeviceTreeNode> Device::loadDeviceTree(const QString &connectionNa
         recursiveSortPath = "p.sort_path || '/' || SUBSTR('0000000000' || CAST(COALESCE(c.device_order,0) AS CHAR), -10) || '|' || LOWER(c.device_name)";
     }
 
+    // An import source is not migrated: before 3.1 it lacks the column and the
+    // path tells (SRS-C10)
+    const QString sourceTypeColumn = db.record("catalog").contains("catalog_source_type")
+        ? QStringLiteral("catalog_source_type")
+        : QStringLiteral("CASE WHEN device_type = 'Catalog' AND device_path = 'EXPORT' "
+                         "THEN 'SearchResults' ELSE 'Folder' END");
+
     QString sql = QLatin1String(R"(
         WITH RECURSIVE device_tree AS (
             SELECT  device_id,
@@ -1189,8 +1196,10 @@ QList<Device::DeviceTreeNode> Device::loadDeviceTree(const QString &connectionNa
                 device_group_id,
                 level,
                 device_external_id,
-                device_comment
+                device_comment,
+                )") + sourceTypeColumn + QLatin1String(R"(
         FROM device_tree
+        LEFT JOIN catalog ON device_type = 'Catalog' AND catalog_id = device_external_id
         ORDER BY sort_path
     )");
 
@@ -1221,6 +1230,7 @@ QList<Device::DeviceTreeNode> Device::loadDeviceTree(const QString &connectionNa
         node.level          = query.value(12).toInt();
         node.externalId     = query.value(13).toInt();
         node.comment        = query.value(14).toString();
+        node.catalogSourceType = query.value(15).toString();
         result.append(node);
     }
 

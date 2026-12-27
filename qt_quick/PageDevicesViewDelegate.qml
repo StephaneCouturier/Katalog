@@ -179,7 +179,7 @@ Kirigami.AbstractCard {
         Controls.MenuItem {
             text: qsTr("Open folder")
             icon.name: "document-open-folder"
-            visible: card.devPath.length > 0 && card.devPath !== "EXPORT"
+            visible: card.devPath.length > 0 && !(modelData.searchResults ?? false)
             onTriggered: appManager1.openDeviceFolder(card.devId)
         }
 

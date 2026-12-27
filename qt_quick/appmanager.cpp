@@ -50,7 +50,7 @@ const QString kResultsCopyType = QStringLiteral("ResultsCopy");
 // Stored type of a Results Archive link, not translated (BKP-F46)
 const QString kResultsArchiveType = QStringLiteral("ResultsArchive");
 // A link whose source is a search-results catalog: Results Backup or Results Archive.
-// Its source path is "EXPORT", files keep their full hierarchy (BKP-F33..F36, F46).
+// Its source path is empty, files keep their full hierarchy (BKP-F33..F36, F46).
 static bool isResultsLinkType(const QString &type)
 {
     return type == kResultsCopyType || type == kResultsArchiveType;
@@ -1609,6 +1609,10 @@ bool AppManager::probeDeviceActive(int deviceId)
     device.catalog->setConnectionName(m_connectionName);
     device.setConnectionName(m_connectionName);
     device.loadDevice(m_connectionName);
+    // Search results: as in probeExploreDeviceActive (DAS-F14)
+    if (device.type == QLatin1String("Catalog")
+        && device.catalog->sourceType == Catalog::SOURCE_SEARCH_RESULTS)
+        return true;
     return device.active;
 }
 //----------------------------------------------------------------------
@@ -1656,6 +1660,12 @@ int AppManager::searchRowDeviceId(int row) const
 bool AppManager::probeExploreDeviceActive()
 {
     if (!exploreDevice || exploreDevice->ID <= 0)
+        return true;
+
+    // Search results have no path to probe and may span several devices: the
+    // caller's test of the file or folder itself decides (DAS-F14)
+    if (exploreDevice->type == QLatin1String("Catalog")
+        && exploreDevice->catalog->sourceType == Catalog::SOURCE_SEARCH_RESULTS)
         return true;
 
     // Already loaded, so re-probe in place rather than reloading the whole row.
@@ -1826,7 +1836,7 @@ int AppManager::createSearchResultsCatalog(const QString &timestamp, QString *ca
     newDevice->name     = catalogName;
     newDevice->groupID  = 1;
     newDevice->parentID = holderId;
-    newDevice->path     = "EXPORT";
+    newDevice->path     = QStringLiteral("");   // several folders: the source type tells (SRS-C10)
     newDevice->totalFileCount = searchObject->filesFoundNumber;
     newDevice->totalFileSize  = searchObject->filesFoundTotalSize;
 
@@ -1838,7 +1848,8 @@ int AppManager::createSearchResultsCatalog(const QString &timestamp, QString *ca
     newDevice->catalog->fileType = searchObject->searchOnType
                                    ? searchObject->selectedFileType : "All";
     newDevice->insertDevice();
-    newDevice->catalog->sourcePath   = "EXPORT";
+    newDevice->catalog->sourcePath   = newDevice->path;
+    newDevice->catalog->sourceType   = Catalog::SOURCE_SEARCH_RESULTS;   // SRS-C10
     newDevice->catalog->appVersion   = currentVersion;
     newDevice->catalog->insertCatalog();
 
@@ -3266,7 +3277,11 @@ QVariantList AppManager::getDeviceList(const QString &viewFilter, int scopeDevic
         item[QStringLiteral("groupId")]       = n.groupId;
         item[QStringLiteral("externalId")]    = n.externalId;
         item[QStringLiteral("comment")]       = n.comment;
-        item[QStringLiteral("generated")]     = (n.path == QLatin1String("EXPORT"))
+        const bool isSearchResults = (n.catalogSourceType == Catalog::SOURCE_SEARCH_RESULTS);
+        item[QStringLiteral("searchResults")] = isSearchResults;
+        if (isSearchResults)   // no path of its own: display text only (SRS-C10)
+            item[QStringLiteral("path")]      = tr("Search Results");
+        item[QStringLiteral("generated")]     = isSearchResults
             || (searchResultsHolderId > 0 && n.parentId == searchResultsHolderId);
         // Used space is not stored; K2 derives it the same way
         // (mainwindow_tab_device_pr.cpp:1519).
@@ -4371,6 +4386,9 @@ QVariantMap AppManager::getDeviceDetails(int deviceId) const
         r["includeMetadata"] = dev.catalog->includeMetadata;
         r["includeChecksum"] = dev.catalog->includeChecksum;
         r["isFullDevice"]    = dev.catalog->isFullDevice;
+        r["searchResults"]   = (dev.catalog->sourceType == Catalog::SOURCE_SEARCH_RESULTS);
+        // Shown in place of the path these catalogs do not have, never saved (SRS-C10)
+        r["searchResultsText"] = tr("Search Results");
         r["excludeFolders"]  = dev.catalog->getExcludeFolders();
     } else if (dev.type == "Storage") {
         // The user's number (STI-F10); device_external_id is the internal key and
@@ -4859,7 +4877,7 @@ QVariantList AppManager::getExploreFolders()
     const QString conn = m_connectionName;
     const QString catalogPath = exploreDevice->path;
     int pos = catalogPath.lastIndexOf(QLatin1Char('/'));
-    // A path with no separator (the "EXPORT" of a search-results catalog) gets an
+    // A path with no separator (the empty one of a search-results catalog) gets an
     // empty, non-null root, as K2 ExploreTreeModel: a null QString binds as SQL
     // NULL and REPLACE(folder_path, NULL, '') returns NULL, emptying the tree
     const QString pathRoot = (pos >= 0) ? catalogPath.left(pos) : QStringLiteral("");
@@ -6000,7 +6018,7 @@ void AppManager::executeBackupJob(int mappingId)
         return;
     }
 
-    // A Results Copy source spans several devices and its path is "EXPORT": its
+    // A Results Copy source spans several devices and its path is empty: its
     // availability is checked file by file during the run instead (BKP-F35)
     const bool isResultsCopy = isResultsLinkType(mapping.mappingType);
 
@@ -6306,7 +6324,7 @@ QVariantMap AppManager::replicateDirectories(int mappingId)
     }
     sourceDevice.updateActiveState(m_connectionName);
     targetDevice.updateActiveState(m_connectionName);
-    // Results link: the folders come from the results catalog, whose path is "EXPORT";
+    // Results link: the folders come from the results catalog, whose path is empty;
     // its sources need not be connected (BKP-F11)
     const bool isResults = isResultsLinkType(mapping.mappingType);
     if (!sourceDevice.active && !isResults) {
@@ -6421,7 +6439,7 @@ void AppManager::prepareCatalogsForMapping(int mappingId)
     m_catalogUpdateForBackupRunning    = true;
     emit catalogUpdateForBackupRunningChanged();
 
-    // A Results Copy source is the results catalog (path "EXPORT"): never rescanned,
+    // A Results Copy source is the results catalog (empty path): never rescanned,
     // only the target is refreshed (BKP-F36)
     if (isResultsLinkType(mapping.mappingType))
         m_backupCatalogUpdatePhase = BackupCatalogUpdatePhase::UpdatingTarget;

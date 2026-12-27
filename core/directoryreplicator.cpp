@@ -64,7 +64,9 @@ ReplicationResult DirectoryReplicator::replicate(
         return result;
     }
 
-    if (sourcePath.isEmpty() || targetPath.isEmpty()) {
+    // With the full hierarchy the source path is not used: a search-results
+    // catalog has none (SRS-C10)
+    if ((sourcePath.isEmpty() && !fullHierarchy) || targetPath.isEmpty()) {
         qWarning() << "DirectoryReplicator::replicate - empty source or target path";
         return result;
     }

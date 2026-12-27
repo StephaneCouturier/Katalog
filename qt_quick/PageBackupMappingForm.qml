@@ -175,7 +175,7 @@ ScrollablePageFitted {
                 readonly property string path: sourceCombo.selectedDeviceId > 0
                     ? (appManager1.getDeviceDetails(sourceCombo.selectedDeviceId).path ?? "") : ""
                 text: path
-                visible: path !== "" && !root.resultsLink   // EXPORT, not a folder
+                visible: path !== "" && !root.resultsLink   // no path of its own
                 opacity: 0.7
                 elide: Text.ElideMiddle
                 Layout.preferredWidth: Kirigami.Units.gridUnit * 24

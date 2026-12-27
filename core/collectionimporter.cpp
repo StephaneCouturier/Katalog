@@ -48,6 +48,17 @@
 static const QString SOURCE_CONN = "importSourceConnection";
 
 //----------------------------------------------------------------------
+namespace {
+// Before 3.1 a search-results catalog had the placeholder path EXPORT; now the
+// path is empty and the source type tells (SRS-C10)
+QVariant withoutPlaceholder(const QString &deviceType, const QVariant &path)
+{
+    if (deviceType == QLatin1String("Catalog") && path.toString() == QLatin1String("EXPORT"))
+        return QStringLiteral("");
+    return path;
+}
+}
+
 CollectionImporter::CollectionImporter(Collection *targetCollection, QObject *parent)
     : QObject(parent)
     , m_target(targetCollection)
@@ -360,15 +371,21 @@ int CollectionImporter::remapAndInsertCatalog(int srcCatalogId, const QString &c
     // The source collection is not migrated: an older one may lack this column
     const QString subDirColumn = QSqlDatabase::database(m_sourceConnectionName).record("catalog")
                                      .contains("catalog_include_sub_dir") ? "catalog_include_sub_dir" : "NULL";
+    // Without the source type (before 3.1), the path tells (SRS-C10)
+    const QString sourceTypeColumn = QSqlDatabase::database(m_sourceConnectionName).record("catalog")
+                                         .contains("catalog_source_type") ? "catalog_source_type"
+        : "CASE WHEN catalog_id IN (SELECT device_external_id FROM device "
+          "WHERE device_type = 'Catalog' AND device_path = 'EXPORT') "
+          "THEN 'SearchResults' ELSE 'Folder' END";
     QSqlQuery srcQ(QSqlDatabase::database(m_sourceConnectionName));
     srcQ.prepare(QString(R"(
         SELECT catalog_id, catalog_file_path, catalog_date_updated,
                catalog_include_hidden, catalog_file_type,
                catalog_include_symblinks, catalog_is_full_device,
                catalog_date_loaded, catalog_include_metadata, catalog_include_checksum,
-               catalog_app_version, %1
+               catalog_app_version, %1, %2
         FROM catalog WHERE catalog_id = :id
-    )").arg(subDirColumn));
+    )").arg(subDirColumn, sourceTypeColumn));
     srcQ.bindValue(":id", srcCatalogId);
     srcQ.exec();
     if (!srcQ.next()) {
@@ -393,13 +410,13 @@ int CollectionImporter::remapAndInsertCatalog(int srcCatalogId, const QString &c
             catalog_include_hidden, catalog_file_type,
             catalog_include_symblinks, catalog_is_full_device,
             catalog_date_loaded, catalog_include_metadata, catalog_include_checksum,
-            catalog_app_version, catalog_include_sub_dir)
+            catalog_app_version, catalog_include_sub_dir, catalog_source_type)
         VALUES (
             :catalog_id, :catalog_file_path, :catalog_date_updated,
             :catalog_include_hidden, :catalog_file_type,
             :catalog_include_symblinks, :catalog_is_full_device,
             :catalog_date_loaded, :catalog_include_metadata, :catalog_include_checksum,
-            :catalog_app_version, :catalog_include_sub_dir)
+            :catalog_app_version, :catalog_include_sub_dir, :catalog_source_type)
     )"));
     ins.bindValue(":catalog_id",                    newCatalogId);
     ins.bindValue(":catalog_file_path",              newFilePath);
@@ -413,6 +430,7 @@ int CollectionImporter::remapAndInsertCatalog(int srcCatalogId, const QString &c
     ins.bindValue(":catalog_include_checksum",       srcQ.value(9));
     ins.bindValue(":catalog_app_version",            srcQ.value(10));
     ins.bindValue(":catalog_include_sub_dir",        srcQ.value(11));
+    ins.bindValue(":catalog_source_type",            srcQ.value(12));
 
     if (!ins.exec()) {
         m_lastError = ins.lastError().text();
@@ -495,7 +513,7 @@ int CollectionImporter::remapAndInsertDevice(int srcDeviceId, int newParentId)
     ins.bindValue(":device_name",            deviceName);
     ins.bindValue(":device_type",            deviceType);
     ins.bindValue(":device_external_id",     newExternalId);
-    ins.bindValue(":device_path",            srcQ.value(4));
+    ins.bindValue(":device_path",            withoutPlaceholder(deviceType, srcQ.value(4)));
     ins.bindValue(":device_total_file_size", srcQ.value(5));
     ins.bindValue(":device_total_file_count",srcQ.value(6));
     ins.bindValue(":device_total_space",     srcQ.value(7));
@@ -691,7 +709,7 @@ void CollectionImporter::insertFileData(int srcCatalogId, int newCatalogId,
                    catalog_include_hidden, catalog_file_type,
                    catalog_include_symblinks, catalog_is_full_device,
                    catalog_include_metadata, catalog_include_checksum, catalog_app_version,
-                   catalog_include_sub_dir
+                   catalog_include_sub_dir, catalog_source_type
             FROM catalog WHERE catalog_id = :id
         )"));
         catQ.bindValue(":id", newCatalogId);
@@ -714,6 +732,7 @@ void CollectionImporter::insertFileData(int srcCatalogId, int newCatalogId,
         saveCat.appVersion       = catQ.value(9).toString();
         // Not set means included, as in Catalog::loadCatalog()
         saveCat.includeSubDir    = catQ.value(10).isNull() || catQ.value(10).toBool();
+        saveCat.sourceType       = catQ.value(11).toString();
 
         if (!saveCat.saveCatalogToFile(m_target->databaseMode, m_target->folder))
             qWarning() << "WARNING: insertFileData: failed to write .idx for catalog" << newCatalogId;
@@ -1125,7 +1144,7 @@ bool CollectionImporter::updateDeviceFromExternalCollection(int targetDeviceId)
             )"));
             upd.bindValue(":name",   srcDevQ.value(0));
             upd.bindValue(":type",   srcDevQ.value(1));
-            upd.bindValue(":path",   srcDevQ.value(2));
+            upd.bindValue(":path",   withoutPlaceholder(deviceType, srcDevQ.value(2)));
             upd.bindValue(":tfs",    srcDevQ.value(3));
             upd.bindValue(":tfc",    srcDevQ.value(4));
             upd.bindValue(":ts",     srcDevQ.value(5));

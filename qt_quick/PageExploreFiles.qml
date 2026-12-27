@@ -76,8 +76,15 @@ Item {
     signal folderNavigated(string folderPath)
 
     function loadEntries() {
-        if (currentFolderPath === "") return
         exploreTableView.selectedRow = -1
+        // A search-results catalog opens with no folder selected (it has no path,
+        // SRS-C10): empty the list, or the previous catalog's files would stay
+        if (currentFolderPath === "") {
+            appManager1.loadExploreEntries("", false, false)
+            root.folderFileCount = 0
+            root.folderTotalSize = 0
+            return
+        }
         appManager1.loadExploreEntries(currentFolderPath, showFolders, showSubFolders)
         var stats = appManager1.getExploreFolderStats(currentFolderPath)
         root.folderFileCount = stats.fileCount

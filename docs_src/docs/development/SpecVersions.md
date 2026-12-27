@@ -367,6 +367,7 @@ for the flat choice of results links (`SpecBackup.md` `BKP-F38`, `BKP-C21`).
 | Change | Table / column | Note |
 |---|---|---|
 | Added [Planned] | `device_mapping.mapping_target_structure`, text, default `Mirror` (`Mirror` = full hierarchy, `SameFolder` = flat) | Added by `Database::runMigration_3_1` (gated `< 3.1`, skipped when the column exists, stamps 3.1); in `getSQLCreateTableDeviceMapping`. Default = full hierarchy, so existing links are unchanged with no data rewrite; read only by `ResultsCopy` / `ResultsArchive` links (`BKP-C21`) |
+| Added [Planned] | `catalog.catalog_source_type`, text, default `Folder` (`Folder` or `SearchResults`) | What a catalog is made from; stored, never shown (`SpecSearchResults.md` `SRS-C10`). Added by `Database::runMigration_3_1` (column skipped when it exists), which then sets `SearchResults` for catalogs whose device path is `EXPORT`, then empties that path (harmless to repeat); in `getSQLCreateTableCatalog` |
 
 - **Replaces `mapping_flat`** (INTEGER 0/1), which only 3.1 development builds created
   (decided by the user 2026-12-27, issue #840). Collections already stamped 3.1 by such a
@@ -383,6 +384,42 @@ for the flat choice of results links (`SpecBackup.md` `BKP-F38`, `BKP-C21`).
   mapping file writes it without the new field, so **flat links revert to full
   hierarchy** (same pattern as risk 4 below). Accepted by the user 2026-12-22, with a
   release note.
+
+**Catalog source type** (`catalog_source_type`, decided by the user 2026-12-27):
+
+- **Memory mode:** one more `.idx` header line, `<catalogSourceType>`, after `<catalogID>`.
+  3.0 reads the 13 headers before it by position and ignores it; it drops the line if it
+  rewrites the file. Line absent → `EXPORT` in the `<catalogSourcePath>` header means
+  `SearchResults`, any other path `Folder`. When the device file is loaded, a Catalog path
+  `EXPORT` becomes empty.
+- **CSV export** writes this line, and the `<catalogIncludeSubDir>` line it was leaving out.
+- **Collection import** keeps the value; a source collection without the column derives it
+  from the path, `EXPORT` meaning `SearchResults`. An `EXPORT` path is imported as empty.
+- **Empty path.** `SearchResults` catalogs have an empty device path; the placeholder
+  `EXPORT` is no longer stored. Empty is normal with `SearchResults`, an error with `Folder`.
+- **Collections already stamped 3.1 by a development build** get no carry-over code. Memory
+  collections need nothing. File and Hosted collections need one manual step, either:
+  - set the stored schema version back to `3.0` in the `parameter` table, so that the 3.1
+    migration runs again at the next opening; or
+  - run the SQL:
+
+    ```sql
+    ALTER TABLE catalog ADD COLUMN catalog_source_type TEXT DEFAULT 'Folder';
+    UPDATE catalog SET catalog_source_type = 'SearchResults'
+     WHERE catalog_id IN (SELECT device_external_id FROM device
+                           WHERE device_type = 'Catalog' AND device_path = 'EXPORT');
+    UPDATE device SET device_path = '' WHERE device_type = 'Catalog' AND device_path = 'EXPORT';
+    ```
+
+    The last line must stay last: the one before it finds the catalogs by that path.
+
+- **Accepted limit:** a results catalog created by 3.0 or K2 in a File or Hosted collection
+  already at 3.1 is stored as `Folder` with the path `EXPORT`, so 3.1 does not recognise it as
+  search results.
+- **Accepted costs when 3.0 opens a 3.1 collection:** 3.0 recognises these catalogs by the path
+  `EXPORT`, so it offers *Unassign* instead of *Delete* for them. In Memory mode, if 3.0 rewrites
+  such a catalog's `.idx`, the type line is lost and 3.1 no longer recognises the catalog as
+  search results.
 
 ### Facts (verified by code reading, 2026-09-27)
 

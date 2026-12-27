@@ -15,6 +15,7 @@ ColumnLayout {
     // but a Virtual-group catalog (e.g. a search-results export) sits under a Virtual.
     property int    _groupId:   -1
     property string originalPath: ""
+    property bool   searchResults: false   // catalog made from search results (SRS-C10)
     property bool   _originalIsFullDevice: false
     // Excludes are written to the database the moment one is added or removed,
     // so they never reach checkCatalogOptionChanges like the other options do.
@@ -52,6 +53,7 @@ ColumnLayout {
         deviceType    = d.type
         _groupId      = d.groupId
         originalPath  = d.path
+        searchResults = d.searchResults ?? false
 
         edit_lineEdit_Name.text = d.name
         edit_lineEdit_Comment.text = d.comment
@@ -63,7 +65,7 @@ ColumnLayout {
         edit_storageComboBox.selectById(d.parentId)
 
         if (d.type !== "Virtual")
-            edit_lineEdit_Path.text = d.path
+            edit_lineEdit_Path.text = searchResults ? d.searchResultsText : d.path
 
         if (d.type === "Catalog") {
             _originalIsFullDevice = d.isFullDevice
@@ -123,7 +125,9 @@ ColumnLayout {
             return
         }
 
-        var path     = (deviceType !== "Virtual") ? appManager1.normalizeSourcePath(edit_lineEdit_Path.text) : ""
+        // The text shown for a search-results catalog is not a path: keep the stored one
+        var path     = searchResults ? originalPath
+                     : (deviceType !== "Virtual") ? appManager1.normalizeSourcePath(edit_lineEdit_Path.text) : ""
         var parentId = edit_storageComboBox.selectedDeviceId
 
         var err = appManager1.saveDeviceBasicFields(deviceId, name, parentId, path,
@@ -428,8 +432,8 @@ ColumnLayout {
             Layout.fillWidth: true
             Layout.rightMargin: storagePicture.reservedWidth
             visible: root.deviceType !== "Virtual"
-            // The path identifies a search-results catalog: never editable (SRS-F23)
-            enabled: root.deviceType !== "Catalog" || root.originalPath !== "EXPORT"
+            // A search-results catalog has no folder of its own: never editable (SRS-F23)
+            enabled: !root.searchResults
             Controls.TextField {
                 id: edit_lineEdit_Path
                 Layout.fillWidth: true

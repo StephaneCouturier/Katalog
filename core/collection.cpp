@@ -639,7 +639,12 @@ void Collection::loadDeviceFileToTable()
                     if(fieldList.size() > 3){ // Prevent issues with old files
                         insertQuery.bindValue(":device_type", fieldList[3]);
                         insertQuery.bindValue(":device_external_id", fieldList[4].toInt());
-                        insertQuery.bindValue(":device_path", readField(fieldList[5]));
+                        // Before 3.1 a search-results catalog had the placeholder EXPORT;
+                        // its type is read from its .idx file (SRS-C10)
+                        const QString devicePath = readField(fieldList[5]);
+                        const bool isPlaceholder = fieldList[3] == QLatin1String("Catalog")
+                                                   && devicePath == QLatin1String("EXPORT");
+                        insertQuery.bindValue(":device_path", isPlaceholder ? QStringLiteral("") : devicePath);
                         insertQuery.bindValue(":device_total_file_size", fieldList[6].toLongLong());
                         insertQuery.bindValue(":device_total_file_count", fieldList[7].toLongLong());
                         insertQuery.bindValue(":device_total_space", fieldList[8].toLongLong());
@@ -699,12 +704,18 @@ void Collection::loadCatalogFilesToTable()
             //Prepare a textsteam for the file
             QTextStream textStreamCatalogs(&catalogFile);
 
-            //Read the first 13 lines and put values in a stringlist
+            //Read the header lines and put values in a stringlist, by position
+            //except the source type, found by its tag (absent before 3.1, SRS-C10)
             QStringList catalogValues;
+            QString sourceType;
             QString line;
             QString value;
-            for (int i=0; i<13; i++) {
+            for (int i=0; i<14; i++) {
                 line = textStreamCatalogs.readLine();
+                if (line.startsWith(QLatin1String("<catalogSourceType>"))) {
+                    sourceType = line.mid(line.indexOf('>') + 1);
+                    continue;
+                }
                 if (line !="" and QVariant(line.at(0)).toString()=="<"){
                     value = line.right(line.size() - line.indexOf(">") - 1);
                     if (value =="") catalogValues << "";
@@ -744,6 +755,11 @@ void Collection::loadCatalogFilesToTable()
                     newCatalog.includeChecksum = Catalog::CHECKSUM_NONE;
                 }
                 newCatalog.appVersion       = catalogValues[11]; //catalog_app_version
+                // Written by 3.0 or older, or rewritten by it: the path tells
+                if (sourceType.isEmpty())
+                    sourceType = (newCatalog.sourcePath == QLatin1String("EXPORT"))
+                                     ? Catalog::SOURCE_SEARCH_RESULTS : Catalog::SOURCE_FOLDER;
+                newCatalog.sourceType       = sourceType; //catalog_source_type
                 newCatalog.insertCatalog();
             }
             catalogFile.close();
@@ -2491,7 +2507,8 @@ bool Collection::exportAllCatalogFiles(const QString &outputFolder,
         QString catalogMetaQuerySQL = QLatin1String(R"(
             SELECT catalog_include_hidden, catalog_file_type,
                    catalog_include_symblinks, catalog_is_full_device,
-                   catalog_include_metadata, catalog_include_checksum, catalog_app_version
+                   catalog_include_metadata, catalog_include_checksum, catalog_app_version,
+                   catalog_include_sub_dir, catalog_source_type
             FROM catalog
             WHERE catalog_id = :catalog_id
         )");
@@ -2510,6 +2527,9 @@ bool Collection::exportAllCatalogFiles(const QString &outputFolder,
         QString includeMetadata = catalogMetaQuery.value(4).toString();
         QString includeChecksum = catalogMetaQuery.value(5).toString();
         QString appVersion = catalogMetaQuery.value(6).toString();
+        // Not set means included, as in Catalog::loadCatalog()
+        const bool includeSubDir = catalogMetaQuery.value(7).isNull() || catalogMetaQuery.value(7).toBool();
+        const QString sourceType = catalogMetaQuery.value(8).toString();
 
         // Create the idx file
         QString idxFilePath = outputFolder + "/" + deviceName + ".idx";
@@ -2530,11 +2550,13 @@ bool Collection::exportAllCatalogFiles(const QString &outputFolder,
         idxStream << "<catalogFileType>" << fileType << "\n";
         idxStream << "<catalogStorage>" << "\n";   // slot kept for the file format, never read
         idxStream << "<catalogIncludeSymblinks>" << includeSymblinks << "\n";
+        idxStream << "<catalogIncludeSubDir>" << QVariant(includeSubDir).toString() << "\n";
         idxStream << "<catalogIsFullDevice>" << isFullDevice << "\n";
         idxStream << "<catalogIncludeMetadata>" << includeMetadata << "\n";
         idxStream << "<catalogIncludeChecksum>" << includeChecksum << "\n";
         idxStream << "<catalogAppVersion>" << appVersion << "\n";
         idxStream << "<catalogID>" << QString::number(catalogId) << "\n";
+        idxStream << "<catalogSourceType>" << sourceType << "\n";
 
         // Get all files for this catalog
         QSqlQuery fileQuery(QSqlDatabase::database(m_connectionName));

@@ -54,7 +54,7 @@ Conventions common to all test plans are in [Tests](Tests.md).
 |----|----------|------|
 | BKP-T15 | BKP-F24 | Edit a flat Results Backup and save without changing anything, then preview it: nothing is left to copy, and its card is unchanged. |
 | BKP-T16 | BKP-F24 | In the form of a Results link, the types are only Results Backup and Results Archive, the source list has only Search Results catalogs, and the target list has every catalog except those. A Catalog link offers the two Catalog types, and neither its source nor its target list has a Search Results catalog. |
-| BKP-T20 | BKP-F24, BKP-F38 | The form of a Results link shows Folders and On conflict, with the link's current values, and not Include empty, Strict copy, Source mode or the `EXPORT` path. Change Folders, save, and open Edit again: the new choice is kept. The form of a Catalog link shows Include empty, Strict copy and Source mode as before. |
+| BKP-T20 | BKP-F24, BKP-F38 | The form of a Results link shows Folders and On conflict, with the link's current values, and not Include empty, Strict copy, Source mode or the source path. Change Folders, save, and open Edit again: the new choice is kept. The form of a Catalog link shows Include empty, Strict copy and Source mode as before. |
 | BKP-T21 | BKP-C21 | Open a collection last used with 3.0, in File mode and in Memory mode. Its links are all there and run as before. |
 | BKP-T17 | BKP-F24, BKP-F48 | With a link as in BKP-T11, not yet run: edit it, save, then run it. The link and its two catalogs are still there. |
 | BKP-T18 | SRS-F23 | Edit a Search Results catalog on the Devices page: the source path and its folder button are greyed out. The name can still be changed. |

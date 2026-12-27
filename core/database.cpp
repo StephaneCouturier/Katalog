@@ -95,6 +95,7 @@ QString Database::getSQLCreateTableCatalog(DatabaseType databaseType)
                     catalog_include_checksum      TEXT,
                     catalog_app_version           TEXT,
                     catalog_include_sub_dir       TEXT,
+                    catalog_source_type           TEXT DEFAULT 'Folder',
                     PRIMARY KEY(catalog_id))
     )").arg(catalogIdType);
 }
@@ -1414,6 +1415,33 @@ QSqlError Database::runMigration_3_1(const QString &connectionName)
             qWarning() << "WARNING: Failed to add mapping_target_structure column:" << err.text();
             return err;
         }
+    }
+
+    // What a catalog is made from (SpecSearchResults.md SRS-C10)
+    if (!getTableColumns(connectionName, "catalog").contains("catalog_source_type")) {
+        QSqlError err = executeSql(connectionName,
+            "ALTER TABLE catalog ADD COLUMN catalog_source_type TEXT DEFAULT 'Folder'");
+        if (err.type() != QSqlError::NoError) {
+            qWarning() << "WARNING: Failed to add catalog_source_type column:" << err.text();
+            return err;
+        }
+    }
+    // Outside the test above: the 3.0 step can rebuild the catalog table from its
+    // current definition, so the column may already be there, not yet filled.
+    QSqlError err = executeSql(connectionName,
+        "UPDATE catalog SET catalog_source_type = 'SearchResults' "
+        "WHERE catalog_id IN (SELECT device_external_id FROM device "
+        "WHERE device_type = 'Catalog' AND device_path = 'EXPORT')");
+    if (err.type() != QSqlError::NoError) {
+        qWarning() << "WARNING: Failed to fill catalog_source_type:" << err.text();
+        return err;
+    }
+    // Then the placeholder goes: a search-results catalog has no path of its own
+    err = executeSql(connectionName,
+        "UPDATE device SET device_path = '' WHERE device_type = 'Catalog' AND device_path = 'EXPORT'");
+    if (err.type() != QSqlError::NoError) {
+        qWarning() << "WARNING: Failed to empty the EXPORT paths:" << err.text();
+        return err;
     }
     return QSqlError();
 }

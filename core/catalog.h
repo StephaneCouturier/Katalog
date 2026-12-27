@@ -73,6 +73,7 @@ public:
         QString includeMetadata;
         QString includeChecksum;
         QString appVersion;
+        QString sourceType = SOURCE_FOLDER; // what the catalog is made from (SRS-C10)
 
         //Temporary
         QStringList excludedFolders;
@@ -169,6 +170,9 @@ public:
 
     //Checksum
     static const QString CHECKSUM_NONE;
+    // Values of catalog_source_type (SRS-C10): stored, never shown
+    static const QString SOURCE_FOLDER;
+    static const QString SOURCE_SEARCH_RESULTS;
     static const QString CHECKSUM_SHA256;
     QString getFileChecksum(const QString &fileName, const QString &folderPath) const;
     static QString getFileMetadataJson(int catalogId, const QString &fileName, const QString &folderPath, const QString &connectionName);

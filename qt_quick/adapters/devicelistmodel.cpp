@@ -210,8 +210,7 @@ void DeviceListModel::loadDevicesFromDatabase()
         dev.totalSpace     = node.totalSpace;
         dev.freeSpace      = node.freeSpace;
         dev.isActive       = node.isActive;
-        dev.isSearchResults = node.type == QLatin1String("Catalog")
-                              && node.path == QLatin1String("EXPORT");
+        dev.isSearchResults = node.catalogSourceType == Catalog::SOURCE_SEARCH_RESULTS;
         childrenOf[node.parentId].append(dev);
     }
 

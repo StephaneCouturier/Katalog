@@ -22,7 +22,7 @@ public:
         GroupIdRole,
         ExternalIdRole,
         SingleCatalogIdRole, // Storage: its only catalog's device ID, else 0 (EXP-F27)
-        SearchResultsRole    // Catalog made from search results: its path is "EXPORT" (BKP-F24)
+        SearchResultsRole    // Catalog made from search results: its source type says so (BKP-F24, SRS-C10)
     };
 
     explicit DeviceListModel(QObject *parent = nullptr);
