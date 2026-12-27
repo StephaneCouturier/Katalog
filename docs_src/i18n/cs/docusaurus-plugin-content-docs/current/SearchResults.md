@@ -119,10 +119,11 @@ Zkopíruje všechny nalezené soubory do jedné složky, ze všech připojených
 2. **Zkontrolujte volby** (níže) a potvrďte *OK*.
 3. **Kopírování se spustí** na stránce [Záloha](BackUp#results-copy).
 
-| Volba | Zaškrtnuto (výchozí) | Nezaškrtnuto |
-|-------|----------------------|--------------|
-| *Zachovat strukturu složek* | Celá cesta zachována: `/media/USB/a.jpg` → `<složka>/media/USB/a.jpg` | Všechny soubory přímo ve složce; obsazený název dostane datum: `a_20240512-143000.jpg` |
-| *Po dokončení smazat odkaz a jeho dva katalogy* | Po zkopírování všech souborů se odkaz a jeho katalogy smažou. Soubory zůstanou. | Odkaz zůstane na stránce Záloha. |
+| Volba | Popis |
+|-------|-------|
+| *Složky*: *Přesně zrcadlit strukturu složek (výchozí)* | Celá cesta zachována: `/media/USB/a.jpg` → `<složka>/media/USB/a.jpg` |
+| *Složky*: *Všechny soubory ve stejné cílové složce* | Všechny soubory přímo ve složce; obsazený název dostane datum: `a_20240512-143000.jpg` |
+| *Po dokončení smazat odkaz a jeho dva katalogy* (ve výchozím stavu zaškrtnuto) | Po zkopírování všech souborů se odkaz a jeho katalogy smažou. Soubory zůstanou. Nezaškrtnuto: odkaz zůstane na stránce Záloha. |
 
 ![Dialog Kopírovat soubory: počet výsledků, cílová složka a dvě volby](/img/searchresults_04_copy_files.png)
 

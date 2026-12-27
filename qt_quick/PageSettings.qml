@@ -34,7 +34,7 @@ ScrollablePageFitted {
     }
 
     Component.onCompleted: {
-        settingsTabBar.currentIndex = showHostedForm ? 1 : 0   // SET-F4 / SET-F5
+        settingsTabBar.currentIndex = 0   // always Collection (SET-F4 / SET-F5)
         hostField.text         = appManager1.getHostName()
         dbNameField.text       = appManager1.getDatabaseName()
         portField.value        = appManager1.getDatabasePort()
@@ -362,15 +362,14 @@ ScrollablePageFitted {
         }
     }
 
-    // Two tabs: Application first, Collection second (SET-F1). The drawer
-    // Settings entry and the startup restore open Application (SET-F4);
-    // Open... > Hosted Database... opens Collection (SET-F5). Not persisted (SET-C3).
+    // Two tabs: Collection first, Application second (SET-F1). The page always
+    // opens on Collection (SET-F4 / SET-F5). Not persisted (SET-C3).
     header: Controls.TabBar {
         id: settingsTabBar
         // Equal shares of the full width on every style: Breeze sizes tab
         // buttons to their text, Fusion already shares the width.
-        Controls.TabButton { text: qsTr("Application"); width: settingsTabBar.width / settingsTabBar.count }
         Controls.TabButton { text: qsTr("Collection");  width: settingsTabBar.width / settingsTabBar.count }
+        Controls.TabButton { text: qsTr("Application"); width: settingsTabBar.width / settingsTabBar.count }
     }
 
     // Label/field rows are laid out by Kirigami.FormLayout (PGL-F15/F17): the
@@ -387,7 +386,7 @@ ScrollablePageFitted {
         // Collection tab (SET-F3). Its FormLayouts are twinned so all sections
         // share one label column (PGL-C13).
         ColumnLayout {
-            visible: settingsTabBar.currentIndex === 1
+            visible: settingsTabBar.currentIndex === 0
             Layout.fillWidth: true
             spacing: Kirigami.Units.smallSpacing
 
@@ -732,7 +731,7 @@ ScrollablePageFitted {
         // Its FormLayouts are twinned so both sections share one label column
         // (PGL-C13).
         ColumnLayout {
-            visible: settingsTabBar.currentIndex === 0
+            visible: settingsTabBar.currentIndex === 1
             Layout.fillWidth: true
             spacing: Kirigami.Units.smallSpacing
 

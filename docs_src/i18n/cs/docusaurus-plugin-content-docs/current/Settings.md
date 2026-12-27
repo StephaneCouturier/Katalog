@@ -6,14 +6,14 @@ version: "3.1"
 
 ## Shrnutí
 Tato stránka popisuje všechny funkce obrazovky **Nastavení** a jak je používat. Obrazovka má dvě karty:
-* *Aplikace*:
-  * [Rozhraní](#interface): jazyk, téma, velikost textu, velikost ikon, velikost okna a možnosti chování,
-  * [Informace o aplikaci](#app-information): verze a soubor s nastavením,
 * *Sbírka*:
   * [Sbírka a databáze](#collection-database): otevřená sbírka, její datový režim, [export do jiného datového režimu](#export), verze databáze a kontrola kvality a složka obrázků,
-  * [Import a synchronizace sbírky](#import-update): import zařízení z jiné sbírky nebo aktualizace dříve importovaných zařízení.
+  * [Import a synchronizace sbírky](#import-update): import zařízení z jiné sbírky nebo aktualizace dříve importovaných zařízení,
+* *Aplikace*:
+  * [Rozhraní](#interface): jazyk, téma, velikost textu, velikost ikon, velikost okna a možnosti chování,
+  * [Informace o aplikaci](#app-information): verze a soubor s nastavením.
 
-*Nastavení* se otevírá z postranního panelu, nad ostatními stránkami, na kartě *Aplikace*. *Otevřít... > Hostovaná databáze...* v postranním panelu je otevře na kartě *Sbírka* s formulářem pro hostované připojení. *Zavřít* (nebo `Esc`) se vrátí k ostatním stránkám (viz [Rozhraní](Interface)).
+*Nastavení* se otevírá z postranního panelu, nad ostatními stránkami, na kartě *Sbírka*. *Otevřít... > Hostovaná databáze...* v postranním panelu zobrazí také formulář pro hostované připojení. *Zavřít* (nebo `Esc`) se vrátí k ostatním stránkám (viz [Rozhraní](Interface)).
 
 ## Aplikace {#application}
 

@@ -119,10 +119,11 @@ Copie tous les fichiers trouvés dans un dossier, depuis chaque périphérique c
 2. **Vérifiez les options** (ci-dessous), puis *OK*.
 3. **La copie démarre** sur la page [Sauvegarde](BackUp#results-copy).
 
-| Option | Cochée (par défaut) | Décochée |
-|--------|---------------------|----------|
-| *Conserver la structure des dossiers* | Chemin complet conservé : `/media/USB/a.jpg` → `<dossier>/media/USB/a.jpg` | Tous les fichiers dans le dossier lui-même ; un nom déjà pris reçoit la date : `a_20240512-143000.jpg` |
-| *Supprimer le lien et ses deux catalogues une fois terminé* | Une fois tous les fichiers copiés, le lien et ses catalogues sont supprimés. Les fichiers sont conservés. | Le lien reste sur la page Sauvegarde. |
+| Option | Description |
+|--------|-------------|
+| *Dossiers* : *Reproduire exactement la structure des dossiers (par défaut)* | Chemin complet conservé : `/media/USB/a.jpg` → `<dossier>/media/USB/a.jpg` |
+| *Dossiers* : *Tous les fichiers dans le même dossier cible* | Tous les fichiers dans le dossier lui-même ; un nom déjà pris reçoit la date : `a_20240512-143000.jpg` |
+| *Supprimer le lien et ses deux catalogues une fois terminé* (coché par défaut) | Une fois tous les fichiers copiés, le lien et ses catalogues sont supprimés. Les fichiers sont conservés. Décoché, le lien reste sur la page Sauvegarde. |
 
 ![Fenêtre Copier les fichiers : nombre de résultats, dossier cible et les deux options](/img/searchresults_04_copy_files.png)
 

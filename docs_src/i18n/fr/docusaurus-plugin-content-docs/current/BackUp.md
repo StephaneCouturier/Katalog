@@ -27,8 +27,8 @@ Katalog compare les deux catalogues pour trouver les fichiers de la source **abs
 |------|-------------|---------------|
 | **Sauvegarde de catalogue** | Le [formulaire de lien](#link-form) | **Copie** les fichiers manquants dans la cible, dans les mêmes dossiers que dans la source. La source n'est jamais modifiée. |
 | **Archive de catalogue** | Le [formulaire de lien](#link-form) | **Déplace** les fichiers vers la cible, pour libérer la source. |
-| **Sauvegarde de résultats** | *Copier les fichiers* dans les [Résultats de recherche](SearchResults#copy-files) | **Copie** les fichiers trouvés par une recherche dans un dossier. |
-| **Archive de résultats** | *Déplacer les fichiers* dans les [Résultats de recherche](SearchResults#move-files) | **Déplace** les fichiers trouvés par une recherche dans un dossier. |
+| **Sauvegarde de résultats** | *Copier les fichiers* dans les [Résultats de recherche](SearchResults#copy-files), ou le [formulaire de lien](#link-form) | **Copie** les fichiers trouvés par une recherche dans un dossier. |
+| **Archive de résultats** | *Déplacer les fichiers* dans les [Résultats de recherche](SearchResults#move-files), ou le [formulaire de lien](#link-form) | **Déplace** les fichiers trouvés par une recherche dans un dossier. |
 
 Pour tous les types :
 * un fichier déjà présent dans la cible n'est jamais écrasé (voir [conflits](#conflicts)),
@@ -37,9 +37,11 @@ Pour tous les types :
 
 ### Liens de résultats {#results-copy}
 * **Créés et lancés** par *Copier les fichiers* ou *Déplacer les fichiers*, avec les options choisies à ce moment-là.
+* **Créés depuis le formulaire** : la source est un catalogue créé par *Exporter vers le catalogue* dans les [Résultats de recherche](SearchResults#batch-process). Rien ne démarre tant que vous ne lancez pas le lien.
+* **Suppression une fois terminé :** modifier ou dupliquer un lien annule sa suppression automatique.
 * **Fichiers de plusieurs périphériques :** seule la cible doit être connectée. Un fichier illisible est ignoré et signalé comme *Erreur*.
 * **Reprise :** relancez le lien pour terminer une copie ou un déplacement interrompu.
-* **Fichiers renommés** (lorsque la structure des dossiers n'est pas conservée) : signalés comme *Copié & Renommé* ou *Déplacé & Renommé*.
+* **Fichiers renommés** (avec *Tous les fichiers dans le même dossier cible*) : signalés comme *Copié & Renommé* ou *Déplacé & Renommé*.
 * **Après un déplacement**, les catalogues listent encore les fichiers déplacés tant qu'ils ne sont pas mis à jour.
 
 ### Conflits {#conflicts}
@@ -98,14 +100,15 @@ Lorsqu'il n'y a encore aucun lien, la page l'indique et *Ajouter* crée le premi
 
 | Champ | Description |
 |-------|-------------|
-| *Catalogue source* | Le catalogue dont les fichiers sont sauvegardés. Son emplacement est affiché sous la sélection. |
+| *Type* | L'un des quatre [types de lien](#type). Lors d'une modification, un lien de catalogue reste un lien de catalogue, et un lien de résultats reste un lien de résultats. |
+| *Catalogue source* | Le catalogue dont les fichiers sont copiés ou déplacés. Pour un lien de résultats, seuls les catalogues créés à partir de résultats de recherche sont proposés ; pour un lien de catalogue, tous les autres. Son emplacement est affiché sous la sélection, sauf pour les résultats de recherche. |
 | *Catalogue cible* | Le catalogue où ils sont écrits. Son emplacement est affiché sous la sélection. |
 | *Nom* | Nom du lien. Le bouton à côté (*Générer le nom automatiquement*) crée `<source> -> <cible>`. |
-| *Type* | *Sauvegarde de catalogue* (copie) ou *Archive de catalogue* (déplacement), voir [ci-dessus](#type). |
-| *Dossiers* | *Inclure les vides* (coché par défaut) : les dossiers qui ne contiennent rien, ni fichier ni sous-dossier, sont aussi recréés sur la cible. Décoché, seuls les dossiers qui contiennent quelque chose sont créés. Cela ne supprime jamais un dossier déjà présent sur la cible. |
-| *Copie stricte* | *Reproduire exactement la structure des dossiers (par défaut)* : chaque fichier est copié à sa propre place, même si le même fichier se trouve déjà ailleurs dans la cible. Décoché, un fichier est ignoré lorsqu'un fichier de même nom et de même taille se trouve déjà n'importe où dans la cible : pas de doublons. Toujours désactivé pour une archive. |
+| *Dossiers* (liens de catalogue) | *Inclure les vides* (coché par défaut) : les dossiers qui ne contiennent rien, ni fichier ni sous-dossier, sont aussi recréés sur la cible. Décoché, seuls les dossiers qui contiennent quelque chose sont créés. Cela ne supprime jamais un dossier déjà présent sur la cible. |
+| *Dossiers* (liens de résultats) | *Reproduire exactement la structure des dossiers (par défaut)* ou *Tous les fichiers dans le même dossier cible*, voir [Copier les fichiers](SearchResults#copy-files). |
+| *Copie stricte* (liens de catalogue) | *Conserver plusieurs occurrences du même fichier (nom & taille)* : chaque fichier est copié à sa propre place, même si le même fichier se trouve déjà ailleurs dans la cible. Décoché, un fichier est ignoré lorsqu'un fichier de même nom et de même taille se trouve déjà n'importe où dans la cible : pas de doublons. Toujours désactivé pour une archive. |
 | *En cas de conflit* | Voir [conflits](#conflicts). |
-| *Mode source* | Voir [mode source](#source-mode). |
+| *Mode source* (liens de catalogue) | Voir [mode source](#source-mode). |
 
 *Enregistrer* crée ou met à jour le lien ; *Annuler* ferme le formulaire. Un message en haut du formulaire indique ce qui manque.
 
@@ -140,8 +143,8 @@ Lorsqu'il n'y a encore aucun lien, la page l'indique et *Ajouter* crée le premi
 |--------|-------------|
 | *Modifier* | Ouvre le lien dans le [formulaire](#link-form). |
 | *Dupliquer* | Crée un nouveau lien avec les mêmes paramètres, pour l'adapter. |
-| *Répliquer les dossiers* | Crée la structure de dossiers de la source sur la cible, sans les fichiers. Le résultat donne les dossiers créés, ceux qui existaient déjà, et les erreurs. |
-| *Inverser (échanger source et cible)* | Échange la source et la cible, par exemple pour une restauration. Lorsque le nom contient une flèche, ses deux moitiés sont aussi échangées. |
+| *Répliquer les dossiers* | Crée la structure de dossiers de la source sur la cible, sans les fichiers. Le résultat donne les dossiers créés, ceux qui existaient déjà, et les erreurs. Pour un lien de résultats, chaque dossier des résultats est créé avec son chemin complet, quelle que soit son option *Dossiers*, et seule la cible doit être connectée. |
+| *Inverser (échanger source et cible)* | Échange la source et la cible, par exemple pour une restauration. Lorsque le nom contient une flèche, ses deux moitiés sont aussi échangées. Non disponible pour les liens de résultats. |
 | *Exporter en CSV* | Calcule l'aperçu de ce lien, puis enregistre sa liste de fichiers dans un fichier CSV dans le dossier de la collection (le dossier personnel en mode *Hébergé*), et affiche l'emplacement du fichier ; un clic dessus ouvre le fichier. |
 | *Supprimer* | Supprime le lien, après confirmation. Aucun fichier n'est touché, ni sur la source ni sur la cible. |
 

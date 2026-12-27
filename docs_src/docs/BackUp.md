@@ -27,8 +27,8 @@ Katalog compares the two catalogs to find the files of the source **missing from
 |------|--------------|--------------|
 | **Catalog Backup** | The [link form](#link-form) | **Copies** the files missing from the target, in the same folders as in the source. The source is never changed. |
 | **Catalog Archive** | The [link form](#link-form) | **Moves** the files to the target, to free the source. |
-| **Results Backup** | *Copy files* on [Search results](SearchResults#copy-files) | **Copies** the files found by a search into one folder. |
-| **Results Archive** | *Move files* on [Search results](SearchResults#move-files) | **Moves** the files found by a search into one folder. |
+| **Results Backup** | *Copy files* on [Search results](SearchResults#copy-files), or the [link form](#link-form) | **Copies** the files found by a search into one folder. |
+| **Results Archive** | *Move files* on [Search results](SearchResults#move-files), or the [link form](#link-form) | **Moves** the files found by a search into one folder. |
 
 For every type:
 * a file already in the target is never overwritten (see [conflicts](#conflicts)),
@@ -37,9 +37,11 @@ For every type:
 
 ### Results links {#results-copy}
 * **Created and started** by *Copy files* or *Move files*, with the options chosen there.
+* **Created from the form**: the source is a catalog made by *Export to Catalog* on [Search results](SearchResults#batch-process). Nothing starts until you run the link.
+* **Delete when done:** editing or duplicating a link cancels its automatic deletion.
 * **Files from several devices:** only the target must be connected. A file that cannot be read is skipped and reported as *Error*.
 * **Resume:** run the link again to finish an interrupted copy or move.
-* **Renamed files** (when the folder structure is not kept): reported as *Copied & Renamed* or *Moved & Renamed*.
+* **Renamed files** (with *All files in the same target folder*): reported as *Copied & Renamed* or *Moved & Renamed*.
 * **After a move**, the catalogs still list the moved files until they are updated.
 
 ### Conflicts {#conflicts}
@@ -98,14 +100,15 @@ When there is no link yet, the page says so and *Add* creates the first one.
 
 | Field | Description |
 |-------|-------------|
-| *Source catalog* | The catalog whose files are backed up. Its path is shown below the selection. |
+| *Type* | One of the four [link types](#type). When editing, a catalog link stays a catalog link, and a results link stays a results link. |
+| *Source catalog* | The catalog whose files are copied or moved. For a results link, only the catalogs made from search results are offered; for a catalog link, all the others. Its path is shown below the selection, except for search results. |
 | *Target catalog* | The catalog where they are written. Its path is shown below the selection. |
 | *Name* | Name of the link. The button beside it (*Auto-generate name*) makes `<source> -> <target>`. |
-| *Type* | *Catalog Backup* (copy) or *Catalog Archive* (move), see [above](#type). |
-| *Folders* | *Include empty* (ticked by default): folders that hold nothing, no file and no subfolder, are recreated on the target too. Unticked, only folders that hold something are created. It never removes a folder already on the target. |
-| *Strict copy* | *Mirror folder structure exactly (default)*: every file is copied to its own place, even if the same file is already somewhere else in the target. Unticked, a file is skipped when a file with the same name and size is already anywhere in the target: no duplicates. Always off for an archive. |
+| *Folders* (catalog links) | *Include empty* (ticked by default): folders that hold nothing, no file and no subfolder, are recreated on the target too. Unticked, only folders that hold something are created. It never removes a folder already on the target. |
+| *Folders* (results links) | *Mirror folder structure exactly (default)* or *All files in the same target folder*, see [Copy files](SearchResults#copy-files). |
+| *Strict copy* (catalog links) | *Keep multiple occurrences of the same file (name & size)*: every file is copied to its own place, even if the same file is already somewhere else in the target. Unticked, a file is skipped when a file with the same name and size is already anywhere in the target: no duplicates. Always off for an archive. |
 | *On conflict* | See [conflicts](#conflicts). |
-| *Source mode* | See [source mode](#source-mode). |
+| *Source mode* (catalog links) | See [source mode](#source-mode). |
 
 *Save* creates or updates the link; *Cancel* closes the form. A message at the top of the form says what is missing.
 
@@ -140,8 +143,8 @@ When there is no link yet, the page says so and *Add* creates the first one.
 |--------|-------------|
 | *Edit* | Opens the link in the [form](#link-form). |
 | *Duplicate* | Creates a new link with the same settings, to adapt it. |
-| *Replicate folders* | Creates the folder structure of the source on the target, without the files. The result gives the folders created, already existing, and errors. |
-| *Invert (swap source and target)* | Swaps the source and the target, for example to restore. When the name contains an arrow, its two halves are swapped too. |
+| *Replicate folders* | Creates the folder structure of the source on the target, without the files. The result gives the folders created, already existing, and errors. For a results link, each folder of the results is created with its full path, whatever its *Folders* option, and only the target must be connected. |
+| *Invert (swap source and target)* | Swaps the source and the target, for example to restore. When the name contains an arrow, its two halves are swapped too. Not available for results links. |
 | *Export to CSV* | Computes the preview of this link, then saves its list of files in a CSV file in the collection folder (the home folder in *Hosted* mode), and shows the file path; clicking it opens the file. |
 | *Delete* | Deletes the link, after confirmation. No file is touched, on the source or the target. |
 

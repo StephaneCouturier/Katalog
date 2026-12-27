@@ -27,8 +27,8 @@ Katalog porovná oba katalogy, najde soubory zdroje, které **v cíli chybí**, 
 |-----|--------------|---------|
 | **Záloha katalogu** | [Formulář odkazu](#link-form) | **Zkopíruje** soubory, které v cíli chybějí, do stejných složek jako ve zdroji. Zdroj se nikdy nemění. |
 | **Archiv katalogu** | [Formulář odkazu](#link-form) | **Přesune** soubory do cíle, aby se uvolnil zdroj. |
-| **Záloha výsledků** | *Kopírovat soubory* ve [Výsledcích vyhledávání](SearchResults#copy-files) | **Zkopíruje** soubory nalezené vyhledáváním do jedné složky. |
-| **Archiv výsledků** | *Přesunout soubory* ve [Výsledcích vyhledávání](SearchResults#move-files) | **Přesune** soubory nalezené vyhledáváním do jedné složky. |
+| **Záloha výsledků** | *Kopírovat soubory* ve [Výsledcích vyhledávání](SearchResults#copy-files) nebo [formulář odkazu](#link-form) | **Zkopíruje** soubory nalezené vyhledáváním do jedné složky. |
+| **Archiv výsledků** | *Přesunout soubory* ve [Výsledcích vyhledávání](SearchResults#move-files) nebo [formulář odkazu](#link-form) | **Přesune** soubory nalezené vyhledáváním do jedné složky. |
 
 Pro všechny typy:
 * soubor, který už v cíli je, se nikdy nepřepíše (viz [konflikty](#conflicts)),
@@ -37,9 +37,11 @@ Pro všechny typy:
 
 ### Odkazy výsledků {#results-copy}
 * **Vytvoří a spustí je** *Kopírovat soubory* nebo *Přesunout soubory*, s volbami zvolenými tam.
+* **Vytvořené ve formuláři**: zdrojem je katalog vytvořený pomocí *Exportovat do katalogu* ve [Výsledcích vyhledávání](SearchResults#batch-process). Nic se nespustí, dokud odkaz nespustíte.
+* **Smazání po dokončení:** úprava nebo duplikování odkazu zruší jeho automatické smazání.
 * **Soubory z několika zařízení:** připojený musí být jen cíl. Soubor, který nelze přečíst, se přeskočí a uvede jako *Chyba*.
 * **Pokračování:** spusťte odkaz znovu a dokončete přerušené kopírování nebo přesun.
-* **Přejmenované soubory** (když se struktura složek nezachovává): uvedeny jako *Zkopírováno & Přejmenováno* nebo *Přesunuto & Přejmenováno*.
+* **Přejmenované soubory** (s volbou *Všechny soubory ve stejné cílové složce*): uvedeny jako *Zkopírováno & Přejmenováno* nebo *Přesunuto & Přejmenováno*.
 * **Po přesunu** katalogy stále uvádějí přesunuté soubory, dokud se neaktualizují.
 
 ### Konflikty {#conflicts}
@@ -98,14 +100,15 @@ Když ještě žádný odkaz neexistuje, stránka to oznámí a *Přidat* vytvo�
 
 | Pole | Popis |
 |------|-------|
-| *Zdrojový katalog* | Katalog, jehož soubory se zálohují. Pod výběrem se zobrazí jeho cesta. |
+| *Typ* | Jeden ze čtyř [typů odkazů](#type). Při úpravě zůstává odkaz katalogu odkazem katalogu a odkaz výsledků odkazem výsledků. |
+| *Zdrojový katalog* | Katalog, jehož soubory se kopírují nebo přesouvají. U odkazu výsledků se nabízejí jen katalogy vytvořené z výsledků vyhledávání, u odkazu katalogu všechny ostatní. Pod výběrem se zobrazí jeho cesta, kromě výsledků vyhledávání. |
 | *Cílový katalog* | Katalog, do kterého se zapisují. Pod výběrem se zobrazí jeho cesta. |
 | *Název* | Název odkazu. Tlačítko vedle (*Automaticky vygenerovat název*) vytvoří `<zdroj> -> <cíl>`. |
-| *Typ* | *Záloha katalogu* (kopírování) nebo *Archiv katalogu* (přesun), viz [výše](#type). |
-| *Složky* | *Zahrnout prázdné* (ve výchozím stavu zaškrtnuto): složky, které nic neobsahují, žádný soubor ani podsložku, se v cíli také vytvoří. Nezaškrtnuto: vytvoří se pouze složky, které něco obsahují. Nikdy neodstraní složku, která již v cíli je. |
-| *Přesné kopírování* | *Přesně zrcadlit strukturu složek (výchozí)*: každý soubor se zkopíruje na své vlastní místo, i když stejný soubor už je jinde v cíli. Nezaškrtnuto: soubor se přeskočí, když soubor se stejným názvem a velikostí už je kdekoli v cíli: žádné duplicity. U archivu vždy vypnuto. |
+| *Složky* (odkazy katalogu) | *Zahrnout prázdné* (ve výchozím stavu zaškrtnuto): složky, které nic neobsahují, žádný soubor ani podsložku, se v cíli také vytvoří. Nezaškrtnuto: vytvoří se pouze složky, které něco obsahují. Nikdy neodstraní složku, která již v cíli je. |
+| *Složky* (odkazy výsledků) | *Přesně zrcadlit strukturu složek (výchozí)* nebo *Všechny soubory ve stejné cílové složce*, viz [Kopírovat soubory](SearchResults#copy-files). |
+| *Přesné kopírování* (odkazy katalogu) | *Zachovat více výskytů stejného souboru (název & velikost)*: každý soubor se zkopíruje na své vlastní místo, i když stejný soubor už je jinde v cíli. Nezaškrtnuto: soubor se přeskočí, když soubor se stejným názvem a velikostí už je kdekoli v cíli: žádné duplicity. U archivu vždy vypnuto. |
 | *Při konfliktu* | Viz [konflikty](#conflicts). |
-| *Zdrojový režim* | Viz [zdrojový režim](#source-mode). |
+| *Zdrojový režim* (odkazy katalogu) | Viz [zdrojový režim](#source-mode). |
 
 *Uložit* vytvoří nebo aktualizuje odkaz; *Zrušit* zavře formulář. Zpráva v horní části formuláře uvede, co chybí.
 
@@ -140,8 +143,8 @@ Když ještě žádný odkaz neexistuje, stránka to oznámí a *Přidat* vytvo�
 |------|-------|
 | *Upravit* | Otevře odkaz ve [formuláři](#link-form). |
 | *Duplikovat* | Vytvoří nový odkaz se stejným nastavením k úpravě. |
-| *Replikovat složky* | Vytvoří v cíli strukturu složek zdroje, bez souborů. Výsledek uvede vytvořené složky, již existující složky a chyby. |
-| *Invertovat (prohodit zdroj a cíl)* | Prohodí zdroj a cíl, například pro obnovu. Když název obsahuje šipku, prohodí se i jeho dvě poloviny. |
+| *Replikovat složky* | Vytvoří v cíli strukturu složek zdroje, bez souborů. Výsledek uvede vytvořené složky, již existující složky a chyby. U odkazu výsledků se každá složka výsledků vytvoří s celou cestou, bez ohledu na jeho volbu *Složky*, a připojený musí být jen cíl. |
+| *Invertovat (prohodit zdroj a cíl)* | Prohodí zdroj a cíl, například pro obnovu. Když název obsahuje šipku, prohodí se i jeho dvě poloviny. Není dostupné pro odkazy výsledků. |
 | *Exportovat do CSV* | Vypočítá náhled tohoto odkazu, pak uloží jeho seznam souborů do souboru CSV ve složce sbírky (v režimu *Hostováno* do domovské složky) a ukáže cestu k souboru; kliknutím na ni se soubor otevře. |
 | *Smazat* | Po potvrzení smaže odkaz. Žádného souboru ve zdroji ani v cíli se to nedotkne. |
 

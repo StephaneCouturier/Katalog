@@ -119,10 +119,11 @@ Copies all the files found into one folder, from every device that is connected:
 2. **Check the options** (below), then *OK*.
 3. **The copy starts** on the [Backup](BackUp#results-copy) page.
 
-| Option | Ticked (default) | Unticked |
-|--------|------------------|----------|
-| *Keep folder structure* | Full path kept: `/media/USB/a.jpg` → `<folder>/media/USB/a.jpg` | All files in the folder itself; a name already taken gets the date: `a_20240512-143000.jpg` |
-| *Delete the link and its two catalogs when done* | Once all files are copied, the link and its catalogs are deleted. Files are kept. | The link stays on the Backup page. |
+| Option | Description |
+|--------|-------------|
+| *Folders*: *Mirror folder structure exactly (default)* | Full path kept: `/media/USB/a.jpg` → `<folder>/media/USB/a.jpg` |
+| *Folders*: *All files in the same target folder* | All files in the folder itself; a name already taken gets the date: `a_20240512-143000.jpg` |
+| *Delete the link and its two catalogs when done* (ticked by default) | Once all files are copied, the link and its catalogs are deleted. Files are kept. Unticked, the link stays on the Backup page. |
 
 ![Copy files dialog: number of results, target folder and the two options](/img/searchresults_04_copy_files.png)
 

@@ -6,14 +6,14 @@ version: "3.1"
 
 ## Résumé
 Cette page décrit toutes les fonctionnalités de l'écran **Paramètres** et comment les utiliser. L'écran a deux onglets :
-* *Application* :
-  * [Interface](#interface) : langue, thème, taille du texte, taille des icônes, taille de la fenêtre et options de comportement,
-  * [Informations sur l'application](#app-information) : version et fichier de paramètres,
 * *Collection* :
   * [Collection et base de données](#collection-database) : la collection ouverte, son mode de données, l'[export vers un autre mode de données](#export), la version de la base de données et le contrôle qualité, et le dossier d'images,
-  * [Importation et synchronisation de la collection](#import-update) : importer des périphériques depuis une autre collection, ou mettre à jour ceux importés précédemment.
+  * [Importation et synchronisation de la collection](#import-update) : importer des périphériques depuis une autre collection, ou mettre à jour ceux importés précédemment,
+* *Application* :
+  * [Interface](#interface) : langue, thème, taille du texte, taille des icônes, taille de la fenêtre et options de comportement,
+  * [Informations sur l'application](#app-information) : version et fichier de paramètres.
 
-*Paramètres* s'ouvre depuis le panneau latéral, par-dessus les autres pages, sur l'onglet *Application*. *Ouvrir... > Base de données hébergée...* dans le panneau latéral l'ouvre sur l'onglet *Collection*, avec le formulaire de connexion hébergée. *Fermer* (ou `Échap`) revient aux autres pages (voir [Interface](Interface)).
+*Paramètres* s'ouvre depuis le panneau latéral, par-dessus les autres pages, sur l'onglet *Collection*. *Ouvrir... > Base de données hébergée...* dans le panneau latéral affiche aussi le formulaire de connexion hébergée. *Fermer* (ou `Échap`) revient aux autres pages (voir [Interface](Interface)).
 
 ## Application {#application}
 

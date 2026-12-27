@@ -167,7 +167,7 @@ review only what changed instead of whole pages.
 - New sections are marked **NEW**; wording-only changes are grouped at the end.
 - The `documentation` agent prepares it on request.
 
-Current: [Documentation review 3.1](Dev-DocReview-3.1).
+Current: [Documentation update 3.1](Dev-DocReview-3.1).
 
 ## Docusaurus rendering
 

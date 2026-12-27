@@ -1,10 +1,10 @@
 ---
 id: Dev-DocReview-3.1
-title: Documentation review 3.1
+title: Documentation update 3.1
 description: "User documentation sections changed since 3.0, to review before or after the 3.1 release"
 ---
 
-# Documentation review 3.1
+# Documentation update 3.1
 ![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 The user documentation sections that changed since release 3.0, with a short summary of each change. Open a section, read it, and report anything wrong or unclear.
@@ -12,21 +12,36 @@ The user documentation sections that changed since release 3.0, with a short sum
 English pages are listed; the French and Czech pages follow the same changes.
 
 ## Search results
-- [Copy files](../SearchResults#copy-files) **NEW** — copy all results to a chosen folder; options dialog (keep folder structure, delete the link when done); naming rule when the folders are not kept.
+- [Copy files](../SearchResults#copy-files) **NEW** — copy all results to a chosen folder; options dialog (*Folders*: mirror the structure or all files in the same folder; delete the link when done); naming rule for the second choice.
 - [Move files](../SearchResults#move-files) **NEW** — the same, but moves the files; the original catalogs are not updated.
-- [Actions on all results](../SearchResults#batch-process) — two new rows (Copy files, Move files); Move to Trash and Delete not available for folders-only results.
+- [Open with](../SearchResults#open-with) **NEW** — open all the files found in one application; list of applications already used; [Flatpak version](../SearchResults#open-with-flatpak): the permission to give first.
+- [Actions on all results](../SearchResults#batch-process) — three new rows (Copy files, Move files, Open with); Move to Trash and Delete not available for folders-only results.
 - [Context menu](../SearchResults#file-context-menu) — Move to Trash and Delete file disabled for folders.
 
 ## Backup
 - [Link types](../BackUp#type) **NEW** — one table for the four link types: Catalog Backup and Catalog Archive (renamed from Backup and Archive), and the new Results Backup and Results Archive.
-- [Results links](../BackUp#results-copy) **NEW** — what is specific to the links made by Copy files and Move files: several devices, resume, delete when done, renamed files.
-- [Creating or editing a link](../BackUp#link-form) — type filter and type names.
-- [Space on the target](../BackUp#space), [More actions](../BackUp#more-actions) — small updates for results links.
+- [Results links](../BackUp#results-copy) **NEW** — what is specific to these links: made by Copy files, Move files or the link form, several devices, resume, delete when done, renamed files.
+- [Creating or editing a link](../BackUp#link-form) — new order of the fields; the four types; which catalogs are offered as source; *Folders* for results links; new text of *Strict copy*.
+- [More actions](../BackUp#more-actions) — *Replicate folders* on results links; *Invert* not available for them.
+- [Space on the target](../BackUp#space) — small update for results links.
+
+## Selection
+- [Device cards](../Selection#device-cards) **NEW** — storage pictures on the cards, off by default; click a picture to open it full size.
+- [Filter and tree buttons](../Selection#filter) — *Show device info* also shows or hides the pictures.
+- [Summary](../Selection#summary) — while Explore is open, it follows the selected device.
 
 ## Devices
+- [Gallery](../Devices#gallery) **NEW** — third display, with large pictures: cards without a picture, actions, order.
+- [Views](../Devices#views) — *Gallery* added; *Cards* is the default display.
+- [Cards](../Devices#cards) — small picture at the right of a storage card, click to open it full size.
 - [Context menu](../Devices#context-menu) — catalogs made by Katalog can only be deleted, not unassigned; deleting a device also deletes its Backup links, and the confirmation gives their number.
 
+## Settings
+- [Summary](../Settings#summary) — *Collection* is now the first tab, and the page opens on it.
+- [Behavior](../Settings#behavior) — new option *Show storage pictures on Selection cards*.
+
 ## Explore
+- [Opening a catalog](../Explore#opening) — what a click on a Selection card does while Explore is open: catalog, storage with a single catalog, other devices.
 - [File list](../Explore#file-list) **NEW** — *Calculate Checksum (MD5)* on a file: shown, can be copied, not saved.
 - [Folder tree](../Explore#folder-tree) — wording only ("directory" became "folder").
 
@@ -39,10 +54,11 @@ English pages are listed; the French and Czech pages follow the same changes.
 - [Tutorial — First start](../tutorial#first-start)
 
 ## New screenshots
-Grey placeholder images still in the pages. Save the real screenshot under the same name in `docs_src/static/img/`.
+Grey placeholder images, or outdated screenshots, still in the pages. Save the real screenshot under the same name in `docs_src/static/img/`.
 
 | File | Page | What to show |
 |------|------|--------------|
-| `searchresults_04_copy_files.png` | [Search results — Copy files](../SearchResults#copy-files) | The Copy files dialog: number of results, target folder, the two options |
+| `searchresults_04_copy_files.png` | [Search results — Copy files](../SearchResults#copy-files) | The Copy files dialog: number of results, target folder, *Folders* and the delete option |
+| `backup_02_link_form.png` (outdated) | [Backup — Creating or editing a link](../BackUp#link-form) | The *Add Link* form with its new layout: Definition, then Options |
 | `devices_02_table.png` | [Devices](../Devices) | Storage list as a table, with the totals bar |
 | `devices_03_context_menu.png` | [Devices — Context menu](../Devices#context-menu) | Context menu of a catalog card |

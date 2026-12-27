@@ -6,14 +6,14 @@ version: "3.1"
 
 ## Summary
 This page describes all the features of the **Settings** screen and how to use them. The screen has two tabs:
-* *Application*:
-  * [Interface](#interface): language, theme, text size, icon size, window size and behavior options,
-  * [App information](#app-information): version and settings file,
 * *Collection*:
   * [Collection & Database](#collection-database): the open collection, its data mode, the [export to another data mode](#export), the database version and quality check, and the images folder,
-  * [Collection Import & Synchronization](#import-update): import devices from another collection, or update previously imported ones.
+  * [Collection Import & Synchronization](#import-update): import devices from another collection, or update previously imported ones,
+* *Application*:
+  * [Interface](#interface): language, theme, text size, icon size, window size and behavior options,
+  * [App information](#app-information): version and settings file.
 
-*Settings* opens from the drawer, over the other pages, on the *Application* tab. *Open... > Hosted Database...* in the drawer opens it on the *Collection* tab, with the hosted connection form. *Close* (or `Esc`) goes back to the other pages (see [Interface](Interface)).
+*Settings* opens from the drawer, over the other pages, on the *Collection* tab. *Open... > Hosted Database...* in the drawer also shows the hosted connection form. *Close* (or `Esc`) goes back to the other pages (see [Interface](Interface)).
 
 ## Application {#application}
 
