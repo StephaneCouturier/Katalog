@@ -73,8 +73,10 @@ public:
             map["searchOnType"]             = searchOnType;
             //Date
             map["searchOnDate"]             = searchOnDate;
-            map["selectedDateMin"]          = selectedDateMin;
-            map["selectedDateMax"]          = selectedDateMax;
+            // Emit as text in the form's input mask format (not raw QDateTime, which QML
+            // stringifies differently). A missing date is left out: the form uses its default.
+            if (selectedDateMin.isValid()) { map["selectedDateMin"] = selectedDateMin.toString("yyyy/MM/dd HH:mm:ss"); }
+            if (selectedDateMax.isValid()) { map["selectedDateMax"] = selectedDateMax.toString("yyyy/MM/dd HH:mm:ss"); }
         //File metadata
             map["searchOnFileMetadata"]     = searchOnFileMetadata;
             map["searchOnMetadataText"]     = searchOnMetadataText;
