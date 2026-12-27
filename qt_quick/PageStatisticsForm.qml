@@ -32,6 +32,29 @@ ColumnLayout {
         root.startDateText    = appManager1.getStatisticsSetting("graphStartDate")
     }
 
+    // Applies a start date typed as yyyy-MM-dd; empty shows all the records.
+    // An invalid date is not applied: the previous one is put back.
+    function applyTypedStartDate(typed) {
+        var text = typed.trim()
+        if (text !== "") {
+            var m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(text)
+            // Date rolls an impossible day over to the next month: compare back
+            var d = m ? new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3])) : null
+            if (!d || d.getFullYear() !== Number(m[1])
+                   || d.getMonth() !== Number(m[2]) - 1 || d.getDate() !== Number(m[3])) {
+                startDateField.text = root.startDateText
+                return
+            }
+            text = m[1] + "-" + m[2].padStart(2, "0") + "-" + m[3].padStart(2, "0")
+        }
+        startDateField.text = text
+        if (text === root.startDateText)
+            return
+        root.startDateText = text
+        appManager1.setStatisticsSetting("graphStartDate", text)
+        root.refresh()
+    }
+
     function refresh() {
         var data = appManager1.getStatisticsData(root.selectedSource, root.selectedDataType, root.startDateText)
         updateChart(data)
@@ -194,8 +217,10 @@ ColumnLayout {
             Controls.TextField {
                 id: startDateField
                 placeholderText: "yyyy-MM-dd"
-                readOnly: true
                 implicitWidth: 100
+                // Enter or leaving the field. No validator: Qt would then not emit
+                // this signal for an invalid date, which must be put back.
+                onEditingFinished: root.applyTypedStartDate(text)
             }
             IconButton {
                 icon.name: "view-calendar"
