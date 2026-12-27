@@ -1,12 +1,12 @@
 name: Katalog 3 - Build macOS
-#v3.0.beta2 run1
+#v3.1 run1
 on:
   workflow_dispatch:
     inputs:
       version_tag:
         description: 'Version tag'
         required: false
-        default: 'v3.0-macos'
+        default: 'v3.1-macos'
 
   # push:
   #   branches: [ main, katalog_master, katalog_development ]

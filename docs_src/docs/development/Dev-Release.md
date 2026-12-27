@@ -64,7 +64,7 @@ Language & documentation
 - [ ] Code: no new compiler warning, no leftover debug or commented-out code in the files changed since the last release (see [Code Practices](Dev-CodePractice))
 - [ ] Documentation: English, French and Czech pages, version badges, `npm run build` without error, copy to /docs
 - [ ] Documentation review page `Dev-DocUpdates-<version>.md` up to date and reviewed, and its *New screenshots* done (`grep -la screenshot-placeholder docs_src/static/img/*.png` lists none) (see [Documentation](Dev-Documentation#release-review))
-- [ ] Flatpak metainfo (`packaging/linux/io.github.stephanecouturier.katalog.appdata.xml`): new `<release>` entry with its notes, screenshot URLs still valid on `katalog_master`
+- [ ] Flatpak metainfo (`packaging/linux/io.github.stephanecouturier.katalog.appdata.xml`): new `<release>` entry with **one sentence** naming the main new features (no list, no advice: these belong to the release notes), same date as in `qt_quick/CMakeLists.txt`, screenshot URLs still valid on `katalog_master`
 - [ ] Release notes draft complete (see [Release notes](#release-notes))
 
 Packaging
