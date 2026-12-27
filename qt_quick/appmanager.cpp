@@ -6296,7 +6296,10 @@ QVariantMap AppManager::replicateDirectories(int mappingId)
     }
     sourceDevice.updateActiveState(m_connectionName);
     targetDevice.updateActiveState(m_connectionName);
-    if (!sourceDevice.active) {
+    // Results link: the folders come from the results catalog, whose path is "EXPORT";
+    // its sources need not be connected (BKP-F11)
+    const bool isResults = isResultsLinkType(mapping.mappingType);
+    if (!sourceDevice.active && !isResults) {
         result[QStringLiteral("error")] = tr("Source not available: %1").arg(sourceDevice.name);
         return result;
     }
@@ -6307,12 +6310,13 @@ QVariantMap AppManager::replicateDirectories(int mappingId)
 
     DirectoryReplicator replicator(m_connectionName);
     ReplicationResult repResult;
-    if (mapping.sourceDrive) {
+    if (mapping.sourceDrive && !isResults) {
         repResult = replicator.replicateFromDrive(sourceDevice.path, targetDevice.path, mapping.includeEmptyDirs);
     } else {
         if (collection->databaseMode == QLatin1String("Memory"))
             sourceDevice.catalog->loadFoldersToTable();
-        repResult = replicator.replicate({sourceDevice.externalID}, sourceDevice.path, targetDevice.path, mapping.includeEmptyDirs);
+        repResult = replicator.replicate({sourceDevice.externalID}, sourceDevice.path, targetDevice.path,
+                                         mapping.includeEmptyDirs || isResults, false, isResults);
     }
 
     result[QStringLiteral("error")]   = QString();

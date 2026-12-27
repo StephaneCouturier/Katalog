@@ -68,6 +68,13 @@ Conventions common to all test plans are in [Tests](Tests.md).
 | BKP-T23 | BKP-F23 | In the form for a new link, choose a source, a target and a Catalog type, then switch to a Results type, and back. Each time, the source is cleared and On conflict returns to that type's default: Skip for Results, Rename oldest for Catalog. |
 | BKP-T24 | BKP-F23 | Create a Catalog Backup from the form, as before this change. It has the chosen options and runs normally. |
 
+## Part F — Replicate folders on a Results link
+
+| ID | Verifies | Test |
+|----|----------|------|
+| BKP-T25 | BKP-F11, BKP-C1 | On a Results link that never ran, choose *Replicate folders*, once with each Folders option. The target gets every folder of the results, each with its full path, and no file. Existing files and folders of the target are unchanged. Repeat with the source drive unplugged, and in Memory mode: same result. |
+| BKP-T26 | BKP-F11 | *Replicate folders* on a Catalog link still creates the folders relative to the source catalog, as before. |
+
 ---
 
 ## Results
@@ -80,9 +87,10 @@ Conventions common to all test plans are in [Tests](Tests.md).
 | BKP-T2 | 2026-12-26 | **PASS** after the fix (`copyFileChunked()` now checks the copy is complete): source kept, no partial file, 1 error reported. |
 | BKP-T3 | 2026-12-26 | **PASS** after the fix: 1 error reported, no partial file. |
 | BKP-T16, T20, T23 | 2026-12-27 | **PARTIAL PASS.** Real form run alone with made-up devices, no display: types, source clearing, options shown, defaults and values sent on save are right. The device lists and saving to a collection were not tested. |
+| BKP-T25, T26 | 2026-12-27 | **PARTIAL PASS.** Folder creation run alone on throwaway folders: full paths for a Results link (a Windows `C:` becomes `C`), relative paths for a Catalog link, an existing file kept, a second run creates nothing. The menu action and Memory mode were not tested. |
 
 The other cases have not been run.
 
 ## Coverage
 
-This plan covers file safety and Duplicate, Export to CSV, Edit and creation of Results links (issue #840) only. The other `BKP` requirements have no case here yet; their manual checks are in the test charter of [SpecBackup](SpecBackup.md).
+This plan covers file safety and Duplicate, Export to CSV, Edit, creation and Replicate folders of Results links (issue #840) only. The other `BKP` requirements have no case here yet; their manual checks are in the test charter of [SpecBackup](SpecBackup.md).

@@ -801,7 +801,7 @@ ColumnLayout {
 
                         Controls.Menu {
                             id: moreMenu
-                            // Results links do not offer Replicate folders or Invert (BKP-F32, BKP-F41)
+                            // Results links do not offer Invert: no folder to copy back to (BKP-F32)
                             readonly property bool resultsCopy: modelData.mappingType === "ResultsCopy"
                                                          || modelData.mappingType === "ResultsArchive"
                             Controls.MenuItem {
@@ -825,7 +825,6 @@ ColumnLayout {
                             }
                             Controls.MenuItem {
                                 text: qsTr("Replicate folders")
-                                enabled: !moreMenu.resultsCopy
                                 icon.name: "folder-sync"
                                 onTriggered: {
                                     var r = appManager1.replicateDirectories(modelData.mappingId)

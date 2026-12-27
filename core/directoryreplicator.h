@@ -67,6 +67,9 @@ public:
      *                          catalog index - no file and no subdirectory - are not
      *                          created (SpecBackup.md BKP-F17)
      * @param dryRun            If true, compute what would happen without creating anything
+     * @param fullHierarchy     If true (Results links, SpecBackup.md BKP-F11), sourcePath is
+     *                          not stripped: each folder keeps its whole path under the
+     *                          target, by the rule of fullHierarchyFolder() (BKP-F33)
      * @return ReplicationResult with created, skipped, and error lists
      */
     ReplicationResult replicate(
@@ -74,7 +77,8 @@ public:
         const QString &sourcePath,
         const QString &targetPath,
         bool includeEmptyDirs = true,
-        bool dryRun = false
+        bool dryRun = false,
+        bool fullHierarchy = false
     );
 
     /**

@@ -31,6 +31,7 @@
 */
 
 #include "directoryreplicator.h"
+#include "backupjob.h"
 
 #include <QSqlQuery>
 #include <QSqlDatabase>
@@ -53,7 +54,8 @@ ReplicationResult DirectoryReplicator::replicate(
     const QString &sourcePath,
     const QString &targetPath,
     bool includeEmptyDirs,
-    bool dryRun)
+    bool dryRun,
+    bool fullHierarchy)
 {
     ReplicationResult result;
 
@@ -71,7 +73,13 @@ ReplicationResult DirectoryReplicator::replicate(
     QStringList absoluteFolders = loadSourceFolders(catalogIds);
     if (!includeEmptyDirs)
         absoluteFolders = removeEmptyFolders(catalogIds, absoluteFolders);
-    QStringList relativePaths = toRelativePaths(absoluteFolders, sourcePath);
+    QStringList relativePaths;
+    if (fullHierarchy) {
+        for (const QString &folder : absoluteFolders)
+            relativePaths.append(fullHierarchyFolder(folder));
+    } else {
+        relativePaths = toRelativePaths(absoluteFolders, sourcePath);
+    }
 
 
     // Sort so parent directories are created before children
