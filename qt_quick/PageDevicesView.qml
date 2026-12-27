@@ -254,13 +254,7 @@ Item {
             onAccepted: {
                 var id = splitSubDirConfirmDialog.deviceId
                 splitSubDirConfirmDialog.close()
-                var err = appManager1.splitCatalogBySubDirectory(id)
-                if (err.length > 0) {
-                    operationResultLabel.text = err
-                    operationResultDialog.open()
-                } else {
-                    root.refreshDevices()
-                }
+                appManager1.splitCatalogBySubDirectory(id)   // result: onSplitCompleted
             }
             onRejected: splitSubDirConfirmDialog.close()
         }

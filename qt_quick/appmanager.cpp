@@ -3985,23 +3985,49 @@ QVariantMap AppManager::recordDevicesSnapshot()
     return result;
 }
 //----------------------------------------------------------------------
-QString AppManager::splitCatalogBySubDirectory(int deviceId)
+void AppManager::startSplit(std::function<bool()> split)
 {
-    Device dev;
-    dev.ID = deviceId;
-    dev.loadDevice(m_connectionName);
+    // Claimed at once, so that no update starts before the split does. Left alone
+    // when another operation already holds it.
+    const bool claimed = !m_deviceUpdateIsRunning;
+    m_deviceUpdateIsRunning = true;
+    setBusyCursor(true);
 
-    if (collection->databaseMode == "Memory")
-        dev.catalog->loadFoldersToTable();
+    // Deferred so the dialog closes and the window repaints before the split
+    // blocks this thread (SpecDevicesSplit.md, Progress)
+    QTimer::singleShot(kStartDeferralMs, this, [this, split, claimed]() {
+        const bool done = split();
+        if (done) {
+            collection->saveDeviceTableToFile();
+            collection->saveCatalogFilterTableToFile();   // the original is deleted
+            emit deviceListChanged();
+            refreshDeviceList();
+        }
+        if (claimed)
+            m_deviceUpdateIsRunning = false;
 
-    if (!collection->executeSplitBySubDirectory(&dev))
-        return tr("Split failed: no catalogs were created.");
+        // The page lists the new catalogs on this signal: the cursor is released after it
+        emit splitCompleted(done, done ? QString() : tr("Split failed: no catalogs were created."));
+        setBusyCursor(false);
 
-    collection->saveDeviceTableToFile();
-    collection->saveCatalogFilterTableToFile();   // the original is deleted
-    emit deviceListChanged();
-    refreshDeviceList();
-    return QString();
+        // An update requested meanwhile was queued: start it now
+        if (claimed && !m_pendingDeviceUpdates.isEmpty())
+            scheduleNextOperation();
+    });
+}
+//----------------------------------------------------------------------
+void AppManager::splitCatalogBySubDirectory(int deviceId)
+{
+    startSplit([this, deviceId]() {
+        Device dev;
+        dev.ID = deviceId;
+        dev.loadDevice(m_connectionName);
+
+        if (collection->databaseMode == "Memory")
+            dev.catalog->loadFoldersToTable();
+
+        return collection->executeSplitBySubDirectory(&dev);
+    });
 }
 //----------------------------------------------------------------------
 void AppManager::splitCatalogByFileType(int deviceId, bool verifyFirst)
@@ -4011,16 +4037,11 @@ void AppManager::splitCatalogByFileType(int deviceId, bool verifyFirst)
     dev->loadDevice(m_connectionName);
 
     auto performSplit = [this, dev]() {
-        if (!collection->executeSplitByFileType(dev)) {
-            emit splitCompleted(false, tr("Split failed: no catalogs were created."));
-        } else {
-            collection->saveDeviceTableToFile();
-            collection->saveCatalogFilterTableToFile();   // the original is deleted
-            emit deviceListChanged();
-            refreshDeviceList();
-            emit splitCompleted(true, QString());
-        }
-        delete dev;
+        startSplit([this, dev]() {
+            const bool done = collection->executeSplitByFileType(dev);
+            delete dev;
+            return done;
+        });
     };
 
     if (!verifyFirst) {

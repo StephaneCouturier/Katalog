@@ -458,7 +458,7 @@ public slots:
     Q_INVOKABLE void         stopDeviceUpdate();
     Q_INVOKABLE void         gentleStopDeviceUpdate();
     Q_INVOKABLE QVariantMap  recordDevicesSnapshot();
-    Q_INVOKABLE QString      splitCatalogBySubDirectory(int deviceId);
+    Q_INVOKABLE void         splitCatalogBySubDirectory(int deviceId);   // result: splitCompleted
     Q_INVOKABLE void         splitCatalogByFileType(int deviceId, bool verifyFirst);
     Q_INVOKABLE QVariantMap  verifyDeviceChecksums(int deviceId);
     // MIME verification of one catalog (SpecMimeVerification.md MIV-F1..F5)
@@ -784,6 +784,8 @@ private:
     // the .idx after), then calls onDone(mismatchCount, reportPath, error)
     void    runMimeVerification(Device *dev,
                                 std::function<void(int, const QString &, const QString &)> onDone);
+    // Runs split after a repaint, under the busy cursor; emits splitCompleted
+    void    startSplit(std::function<bool()> split);
     void    setExportStatus(const QString &text);
     void    finishExport(const QString &status, const QString &reason = QString());
     DeviceListModel        *m_importSourceDeviceModel = nullptr;

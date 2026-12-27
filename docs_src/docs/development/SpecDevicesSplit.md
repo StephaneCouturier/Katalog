@@ -167,7 +167,11 @@ If the original catalog was attached directly to a physical (Storage or Drive) d
 
 ### Progress
 
-For large catalogs the split may take a few seconds. A progress indicator should be shown in the status bar.
+In K3, the busy cursor is shown from the start of the split until the new catalogs are listed, or until the failure message is shown. The confirmation dialog closes and the window repaints before the work starts. This applies to both modes. Approved 2026-12-27 (#859). **[Implemented]**
+
+The window may not respond during the split. A progress bar is out of scope. No new user-visible text and no change in `core/`.
+
+**Manual test:** split a large catalog by subfolder, then another by file type: the dialog disappears at once, the busy cursor shows until the new catalogs are listed, then the normal cursor returns. It also returns when the split fails.
 
 ---
 
