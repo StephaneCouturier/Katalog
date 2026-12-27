@@ -1107,7 +1107,7 @@ Válasszon másik nevet.</translation>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+174"/>
         <source>Select a Storage</source>
         <translation>Válasszon tárolót</translation>
     </message>
@@ -6912,7 +6912,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+27"/>
         <source>Add Link</source>
         <translation>Hivatkozás hozzáadása</translation>
     </message>
@@ -6922,7 +6922,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Hivatkozás szerkesztése</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+68"/>
         <source>Save</source>
         <translation>Mentés</translation>
     </message>
@@ -6932,7 +6932,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Mégse</translation>
     </message>
     <message>
-        <location line="+102"/>
+        <location line="+36"/>
         <source>Name</source>
         <translation>Név</translation>
     </message>
@@ -6959,7 +6959,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation type="vanished">Archívum</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location line="+27"/>
         <source>Source</source>
         <translation>Forrás</translation>
     </message>
@@ -6984,12 +6984,12 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Beállítások</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-105"/>
         <source>e.g. Docs -&gt; NAS_Docs</source>
         <translation>pl. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+22"/>
         <source>Results Backup</source>
         <translation>Eredmények biztonsági mentése</translation>
     </message>
@@ -6999,7 +6999,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Eredmények archívuma</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="-3"/>
         <source>Catalog Backup</source>
         <translation>Katalógus biztonsági mentése</translation>
     </message>
@@ -7009,7 +7009,7 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>Katalógus archívuma</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+88"/>
         <source>Folders</source>
         <translation>Mappák</translation>
     </message>
@@ -7029,7 +7029,12 @@ Ellenőrizze, hogy a forrásmappa (%1) helyes-e, vagy hogy az eszköz a forrásm
         <translation>A mappaszerkezet pontos tükrözése (alapértelmezett)</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-126"/>
+        <source>Definition</source>
+        <translation>Meghatározás</translation>
+    </message>
+    <message>
+        <location line="+141"/>
         <source>Keep multiple occurrences of the same file (name &amp; size)</source>
         <translation>Ugyanazon fájl több előfordulásának megtartása (név &amp; méret)</translation>
     </message>

@@ -1107,7 +1107,7 @@ Choose a different name.</source>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+174"/>
         <source>Select a Storage</source>
         <translation>एक स्टोरेज चुनें</translation>
     </message>
@@ -6912,7 +6912,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+27"/>
         <source>Add Link</source>
         <translation>लिंक जोड़ें</translation>
     </message>
@@ -6922,7 +6922,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>लिंक संपादित करें</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+68"/>
         <source>Save</source>
         <translation>सेव करें</translation>
     </message>
@@ -6932,7 +6932,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>रद्द करें</translation>
     </message>
     <message>
-        <location line="+102"/>
+        <location line="+36"/>
         <source>Name</source>
         <translation>नाम</translation>
     </message>
@@ -6959,7 +6959,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">आर्काइव</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location line="+27"/>
         <source>Source</source>
         <translation>स्रोत</translation>
     </message>
@@ -6984,12 +6984,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>विकल्प</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-105"/>
         <source>e.g. Docs -&gt; NAS_Docs</source>
         <translation>उदा. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+22"/>
         <source>Results Backup</source>
         <translation>परिणाम बैकअप</translation>
     </message>
@@ -6999,7 +6999,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>परिणाम आर्काइव</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="-3"/>
         <source>Catalog Backup</source>
         <translation>कैटलॉग बैकअप</translation>
     </message>
@@ -7009,7 +7009,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>कैटलॉग आर्काइव</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+88"/>
         <source>Folders</source>
         <translation>फ़ोल्डर</translation>
     </message>
@@ -7029,7 +7029,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>फ़ोल्डर संरचना की सटीक नकल करें (डिफ़ॉल्ट)</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-126"/>
+        <source>Definition</source>
+        <translation>परिभाषा</translation>
+    </message>
+    <message>
+        <location line="+141"/>
         <source>Keep multiple occurrences of the same file (name &amp; size)</source>
         <translation>एक ही फ़ाइल की कई प्रतियाँ बनाए रखें (नाम &amp; आकार)</translation>
     </message>

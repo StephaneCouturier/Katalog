@@ -1107,7 +1107,7 @@ Valitse toinen nimi.</translation>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+174"/>
         <source>Select a Storage</source>
         <translation>Valitse tallennustila</translation>
     </message>
@@ -6913,7 +6913,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+27"/>
         <source>Add Link</source>
         <translation>Lisää linkki</translation>
     </message>
@@ -6923,7 +6923,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Muokkaa linkkiä</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+68"/>
         <source>Save</source>
         <translation>Tallenna</translation>
     </message>
@@ -6933,7 +6933,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Peruuta</translation>
     </message>
     <message>
-        <location line="+102"/>
+        <location line="+36"/>
         <source>Name</source>
         <translation>Nimi</translation>
     </message>
@@ -6960,7 +6960,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation type="vanished">Arkisto</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location line="+27"/>
         <source>Source</source>
         <translation>Lähde</translation>
     </message>
@@ -6985,12 +6985,12 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Asetukset</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-105"/>
         <source>e.g. Docs -&gt; NAS_Docs</source>
         <translation>esim. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+22"/>
         <source>Results Backup</source>
         <translation>Tulosten varmuuskopio</translation>
     </message>
@@ -7000,7 +7000,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Tulosten arkisto</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="-3"/>
         <source>Catalog Backup</source>
         <translation>Luettelon varmuuskopio</translation>
     </message>
@@ -7010,7 +7010,7 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Luettelon arkisto</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+88"/>
         <source>Folders</source>
         <translation>Kansiot</translation>
     </message>
@@ -7030,7 +7030,12 @@ Tarkista, että lähdekansio (%1) on oikea tai että laite on liitetty lähdekan
         <translation>Peilaa kansiorakenne tarkasti (oletus)</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-126"/>
+        <source>Definition</source>
+        <translation>Määritys</translation>
+    </message>
+    <message>
+        <location line="+141"/>
         <source>Keep multiple occurrences of the same file (name &amp; size)</source>
         <translation>Säilytä saman tiedoston useat esiintymät (nimi &amp; koko)</translation>
     </message>

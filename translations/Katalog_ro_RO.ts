@@ -1107,7 +1107,7 @@ Alegeți alt nume.</translation>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+174"/>
         <source>Select a Storage</source>
         <translation>Selectați un spațiu de stocare</translation>
     </message>
@@ -6913,7 +6913,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+27"/>
         <source>Add Link</source>
         <translation>Adaugă legătură</translation>
     </message>
@@ -6923,7 +6923,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Editează legătura</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+68"/>
         <source>Save</source>
         <translation>Salvați</translation>
     </message>
@@ -6933,7 +6933,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Anulare</translation>
     </message>
     <message>
-        <location line="+102"/>
+        <location line="+36"/>
         <source>Name</source>
         <translation>Nume</translation>
     </message>
@@ -6960,7 +6960,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation type="vanished">Arhivă</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location line="+27"/>
         <source>Source</source>
         <translation>Sursă</translation>
     </message>
@@ -6985,12 +6985,12 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Opțiuni</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-105"/>
         <source>e.g. Docs -&gt; NAS_Docs</source>
         <translation>ex. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+22"/>
         <source>Results Backup</source>
         <translation>Copie de rezervă a rezultatelor</translation>
     </message>
@@ -7000,7 +7000,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Arhivă a rezultatelor</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="-3"/>
         <source>Catalog Backup</source>
         <translation>Copie de rezervă a catalogului</translation>
     </message>
@@ -7010,7 +7010,7 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Arhivă a catalogului</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+88"/>
         <source>Folders</source>
         <translation>Dosare</translation>
     </message>
@@ -7030,7 +7030,12 @@ Verificați dacă dosarul sursă (%1) este corect sau dacă dispozitivul este mo
         <translation>Reflectă exact structura dosarelor (implicit)</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-126"/>
+        <source>Definition</source>
+        <translation>Definiție</translation>
+    </message>
+    <message>
+        <location line="+141"/>
         <source>Keep multiple occurrences of the same file (name &amp; size)</source>
         <translation>Păstrează mai multe apariții ale aceluiași fișier (nume &amp; dimensiune)</translation>
     </message>

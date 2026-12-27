@@ -1107,7 +1107,7 @@ Choose a different name.</source>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+174"/>
         <source>Select a Storage</source>
         <translation>选择存储</translation>
     </message>
@@ -6913,7 +6913,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+27"/>
         <source>Add Link</source>
         <translation>添加链接</translation>
     </message>
@@ -6923,7 +6923,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>编辑链接</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+68"/>
         <source>Save</source>
         <translation>保存</translation>
     </message>
@@ -6933,7 +6933,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>取消</translation>
     </message>
     <message>
-        <location line="+102"/>
+        <location line="+36"/>
         <source>Name</source>
         <translation>名称</translation>
     </message>
@@ -6960,7 +6960,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">存档</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location line="+27"/>
         <source>Source</source>
         <translation>源</translation>
     </message>
@@ -6985,12 +6985,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>选项</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-105"/>
         <source>e.g. Docs -&gt; NAS_Docs</source>
         <translation>例如 Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+22"/>
         <source>Results Backup</source>
         <translation>结果备份</translation>
     </message>
@@ -7000,7 +7000,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>结果存档</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="-3"/>
         <source>Catalog Backup</source>
         <translation>目录备份</translation>
     </message>
@@ -7010,7 +7010,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>目录存档</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+88"/>
         <source>Folders</source>
         <translation>文件夹</translation>
     </message>
@@ -7030,7 +7030,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>精确镜像文件夹结构（默认）</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-126"/>
+        <source>Definition</source>
+        <translation>定义</translation>
+    </message>
+    <message>
+        <location line="+141"/>
         <source>Keep multiple occurrences of the same file (name &amp; size)</source>
         <translation>保留同一文件的多个副本（名称 &amp; 大小）</translation>
     </message>

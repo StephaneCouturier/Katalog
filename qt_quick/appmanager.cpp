@@ -5570,7 +5570,7 @@ QVariantMap AppManager::getBackupTotals(const QString &filterType, int deviceId,
 //----------------------------------------------------------------------
 QString AppManager::createBackupMapping(const QString &name, const QString &type,
     int sourceId, int targetId, bool strictCopy,
-    const QString &conflictMode, bool sourceDrive, bool includeEmptyDirs)
+    const QString &conflictMode, bool sourceDrive, bool includeEmptyDirs, bool flat)
 {
     if (name.trimmed().isEmpty())
         return tr("Provide a link name.");
@@ -5582,7 +5582,7 @@ QString AppManager::createBackupMapping(const QString &name, const QString &type
         return tr("Select a different source or target (a device shall not be mapped to itself).");
 
     BackupMappingManager manager(m_connectionName);
-    if (!manager.createMapping(name.trimmed(), type, sourceId, targetId, strictCopy, conflictMode, sourceDrive, includeEmptyDirs))
+    if (!manager.createMapping(name.trimmed(), type, sourceId, targetId, strictCopy, conflictMode, sourceDrive, includeEmptyDirs, flat))
         return tr("Failed to create link.");
 
     collection->saveMappingTableToFile();

@@ -24,7 +24,7 @@ Controls.Button {
     property bool   catalogOnly:        false
     // Show only the catalogs made from search results (source of a Results link, BKP-F24)
     property bool   searchResultsOnly:  false
-    // Hide those same catalogs (target of a Results link, BKP-F24)
+    // Hide those same catalogs (target of any link, source of a Catalog link, BKP-F23)
     property bool   hideSearchResults:  false
     property bool   hideCatalogs:       false
     property bool   hideStorages:       false
@@ -91,6 +91,17 @@ Controls.Button {
     }
 
     function selectById(id) { _applyDevice(id) }
+
+    // True when the selected device is a catalog made from search results.
+    // DeviceListModel roles: DeviceIdRole=261, SearchResultsRole=268
+    function selectionIsSearchResults() {
+        for (var i = 0; i < sourceModel.rowCount(); i++) {
+            var idx = sourceModel.index(i, 0)
+            if (sourceModel.data(idx, 261) === selectedDeviceId)
+                return sourceModel.data(idx, 268) === true
+        }
+        return false
+    }
 
     // When true, the selection tracks the app-selected device (default — used by
     // pickers on Create/Search/etc.). The parent picker in the device editor sets

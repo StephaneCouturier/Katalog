@@ -1107,7 +1107,7 @@ Choisissez un autre nom.</translation>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+174"/>
         <source>Select a Storage</source>
         <translation>Sélectionner un stockage</translation>
     </message>
@@ -6914,7 +6914,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+27"/>
         <source>Add Link</source>
         <translation>Ajouter un lien</translation>
     </message>
@@ -6924,7 +6924,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Modifier le lien</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+68"/>
         <source>Save</source>
         <translation>Enregistrer</translation>
     </message>
@@ -6934,7 +6934,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Annuler</translation>
     </message>
     <message>
-        <location line="+102"/>
+        <location line="+36"/>
         <source>Name</source>
         <translation>Nom</translation>
     </message>
@@ -6961,7 +6961,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation type="vanished">Archive</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location line="+27"/>
         <source>Source</source>
         <translation>Source</translation>
     </message>
@@ -6986,12 +6986,12 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Options</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-105"/>
         <source>e.g. Docs -&gt; NAS_Docs</source>
         <translation>ex. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+22"/>
         <source>Results Backup</source>
         <translation>Sauvegarde de résultats</translation>
     </message>
@@ -7001,7 +7001,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Archive de résultats</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="-3"/>
         <source>Catalog Backup</source>
         <translation>Sauvegarde de catalogue</translation>
     </message>
@@ -7011,7 +7011,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Archive de catalogue</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+88"/>
         <source>Folders</source>
         <translation>Dossiers</translation>
     </message>
@@ -7031,7 +7031,12 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Reproduire exactement la structure des dossiers (par défaut)</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-126"/>
+        <source>Definition</source>
+        <translation>Définition</translation>
+    </message>
+    <message>
+        <location line="+141"/>
         <source>Keep multiple occurrences of the same file (name &amp; size)</source>
         <translation>Conserver plusieurs occurrences du même fichier (nom &amp; taille)</translation>
     </message>

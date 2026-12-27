@@ -1107,7 +1107,7 @@ Choose a different name.</source>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+174"/>
         <source>Select a Storage</source>
         <translation>ストレージを選択</translation>
     </message>
@@ -6912,7 +6912,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+27"/>
         <source>Add Link</source>
         <translation>リンクを追加</translation>
     </message>
@@ -6922,7 +6922,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>リンクを編集</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+68"/>
         <source>Save</source>
         <translation>保存</translation>
     </message>
@@ -6932,7 +6932,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location line="+102"/>
+        <location line="+36"/>
         <source>Name</source>
         <translation>名前</translation>
     </message>
@@ -6959,7 +6959,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">アーカイブ</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location line="+27"/>
         <source>Source</source>
         <translation>ソース</translation>
     </message>
@@ -6984,12 +6984,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>オプション</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-105"/>
         <source>e.g. Docs -&gt; NAS_Docs</source>
         <translation>例: Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+22"/>
         <source>Results Backup</source>
         <translation>結果のバックアップ</translation>
     </message>
@@ -6999,7 +6999,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>結果のアーカイブ</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="-3"/>
         <source>Catalog Backup</source>
         <translation>カタログのバックアップ</translation>
     </message>
@@ -7009,7 +7009,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>カタログのアーカイブ</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+88"/>
         <source>Folders</source>
         <translation>フォルダ</translation>
     </message>
@@ -7029,7 +7029,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>フォルダー構造を正確にミラーリング（デフォルト）</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-126"/>
+        <source>Definition</source>
+        <translation>定義</translation>
+    </message>
+    <message>
+        <location line="+141"/>
         <source>Keep multiple occurrences of the same file (name &amp; size)</source>
         <translation>同じファイル（名前 &amp; サイズ）を複数保持</translation>
     </message>

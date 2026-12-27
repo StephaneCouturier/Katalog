@@ -53,12 +53,20 @@ Conventions common to all test plans are in [Tests](Tests.md).
 | ID | Verifies | Test |
 |----|----------|------|
 | BKP-T15 | BKP-F24 | Edit a flat Results Backup and save without changing anything, then preview it: nothing is left to copy, and its card is unchanged. |
-| BKP-T16 | BKP-F24 | In the form of a Results link, the types are only Results Backup and Results Archive, the source list has only Search Results catalogs, and the target list has every catalog except those. A Catalog link still offers the two Catalog types and all catalogs. |
+| BKP-T16 | BKP-F24 | In the form of a Results link, the types are only Results Backup and Results Archive, the source list has only Search Results catalogs, and the target list has every catalog except those. A Catalog link offers the two Catalog types, and neither its source nor its target list has a Search Results catalog. |
 | BKP-T20 | BKP-F24, BKP-F38 | The form of a Results link shows Folders and On conflict, with the link's current values, and not Include empty, Strict copy, Source mode or the `EXPORT` path. Change Folders, save, and open Edit again: the new choice is kept. The form of a Catalog link shows Include empty, Strict copy and Source mode as before. |
 | BKP-T21 | BKP-C21 | Open a collection last used with 3.0, in File mode and in Memory mode. Its links are all there and run as before. |
 | BKP-T17 | BKP-F24, BKP-F48 | With a link as in BKP-T11, not yet run: edit it, save, then run it. The link and its two catalogs are still there. |
 | BKP-T18 | SRS-F23 | Edit a Search Results catalog on the Devices page: the source path and its folder button are greyed out. The name can still be changed. |
 | BKP-T19 | BKP-C23, BKP-F48 | With a link as in BKP-T11, not yet run: on the Devices page, move its target catalog out of *Search Results* to another virtual device, then run the link. The link and its results catalog are deleted; the moved catalog is still there. |
+
+## Part E — Create a Results link from the form
+
+| ID | Verifies | Test |
+|----|----------|------|
+| BKP-T22 | BKP-F23 | Create a Results Backup from the form, with a catalog made by *Export to Catalog* as source and one of your own catalogs as target. The link is listed and nothing runs. Press Run: the files are copied, and the link and both catalogs are still there. |
+| BKP-T23 | BKP-F23 | In the form for a new link, choose a source, a target and a Catalog type, then switch to a Results type, and back. Each time, the source is cleared and On conflict returns to that type's default: Skip for Results, Rename oldest for Catalog. |
+| BKP-T24 | BKP-F23 | Create a Catalog Backup from the form, as before this change. It has the chosen options and runs normally. |
 
 ---
 
@@ -71,9 +79,10 @@ Conventions common to all test plans are in [Tests](Tests.md).
 | BKP-T1 | 2026-12-26 | **PASS.** After the fix, copy job run alone on Linux, one file: same checksum at the target, source gone. |
 | BKP-T2 | 2026-12-26 | **PASS** after the fix (`copyFileChunked()` now checks the copy is complete): source kept, no partial file, 1 error reported. |
 | BKP-T3 | 2026-12-26 | **PASS** after the fix: 1 error reported, no partial file. |
+| BKP-T16, T20, T23 | 2026-12-27 | **PARTIAL PASS.** Real form run alone with made-up devices, no display: types, source clearing, options shown, defaults and values sent on save are right. The device lists and saving to a collection were not tested. |
 
 The other cases have not been run.
 
 ## Coverage
 
-This plan covers file safety and Duplicate, Export to CSV and Edit on Results links (issue #840) only. The other `BKP` requirements have no case here yet; their manual checks are in the test charter of [SpecBackup](SpecBackup.md).
+This plan covers file safety and Duplicate, Export to CSV, Edit and creation of Results links (issue #840) only. The other `BKP` requirements have no case here yet; their manual checks are in the test charter of [SpecBackup](SpecBackup.md).

@@ -11,10 +11,18 @@ ScrollablePageFitted {
     property int editMappingId: -1
     // Initial values used to pre-fill the form when editing (set via showLayer props).
     property var mappingData: null
-    // Editing a Results Backup or Results Archive link
-    readonly property bool resultsLink: mappingData !== null
-                                        && (mappingData.mappingType === "ResultsCopy"
-                                            || mappingData.mappingType === "ResultsArchive")
+    function isResultsType(t) { return t === "ResultsCopy" || t === "ResultsArchive" }
+    // The type chosen in the form is Results Backup or Results Archive
+    readonly property bool resultsLink: isResultsType(typeCombo.currentValue)
+
+    // Creating: another kind of type drops a source or target that no longer fits, and
+    // sets the default conflict mode of that kind (BKP-F23, BKP-F42)
+    onResultsLinkChanged: {
+        if (editMappingId >= 0) return
+        if (sourceCombo.selectionIsSearchResults() !== resultsLink) sourceCombo.selectById(0)
+        if (targetCombo.selectionIsSearchResults())                 targetCombo.selectById(0)
+        conflictModeCombo.currentIndex = conflictModeCombo.indexOfValue(resultsLink ? "Skip" : "RenameOldest")
+    }
 
     title: editMappingId < 0 ? qsTr("Add Link") : qsTr("Edit Link")
 
@@ -43,7 +51,11 @@ ScrollablePageFitted {
     }
 
     function save() {
-        var strict = (typeCombo.currentValue !== "Archive") && strictCopyCheck.checked
+        // Options hidden for a Results link have fixed values (BKP-F42)
+        var strict = resultsLink || (typeCombo.currentValue !== "Archive" && strictCopyCheck.checked)
+        var sourceDrive = !resultsLink && sourceDriveCheck.checked
+        var includeEmpty = !resultsLink && includeEmptyDirsCheck.checked
+        var sameFolder = resultsLink && structureCombo.currentIndex === 1
         var err = editMappingId < 0
             ? appManager1.createBackupMapping(
                 nameField.text.trim(),
@@ -52,8 +64,9 @@ ScrollablePageFitted {
                 targetCombo.selectedDeviceId,
                 strict,
                 conflictModeCombo.currentValue,
-                sourceDriveCheck.checked,
-                includeEmptyDirsCheck.checked)
+                sourceDrive,
+                includeEmpty,
+                sameFolder)
             : appManager1.updateBackupMapping(
                 editMappingId,
                 nameField.text.trim(),
@@ -62,9 +75,9 @@ ScrollablePageFitted {
                 targetCombo.selectedDeviceId,
                 strict,
                 conflictModeCombo.currentValue,
-                sourceDriveCheck.checked,
-                includeEmptyDirsCheck.checked,
-                root.resultsLink && structureCombo.currentIndex === 1)
+                sourceDrive,
+                includeEmpty,
+                sameFolder)
         if (err) {
             errorMessage.text    = err
             errorMessage.visible = true
@@ -111,14 +124,36 @@ ScrollablePageFitted {
             columnSpacing: Kirigami.Units.largeSpacing
             rowSpacing: Kirigami.Units.smallSpacing
 
-            // Source
+            // Definition
             RowLayout {
                 Layout.columnSpan: 2
                 Layout.fillWidth: true
                 Layout.topMargin: Kirigami.Units.smallSpacing
                 spacing: Kirigami.Units.largeSpacing
-                Controls.Label { text: qsTr("Source"); color: applicationWindow().titleColor }
+                Controls.Label { text: qsTr("Definition"); color: applicationWindow().titleColor }
                 Kirigami.Separator { Layout.fillWidth: true; Layout.alignment: Qt.AlignVCenter }
+            }
+
+            // Type
+            Controls.Label { text: qsTr("Type"); opacity: 0.7 }
+            ComboBoxFitted {
+                id: typeCombo
+                textRole:  "text"
+                valueRole: "value"
+                // All types when creating; an edited link stays a Catalog or a Results
+                // link (BKP-F23, BKP-F24, BKP-F45)
+                model: [
+                    { value: "Backup",         text: qsTr("Catalog Backup")  },
+                    { value: "Archive",        text: qsTr("Catalog Archive") },
+                    { value: "ResultsCopy",    text: qsTr("Results Backup")  },
+                    { value: "ResultsArchive", text: qsTr("Results Archive") }
+                ].filter(t => root.editMappingId < 0 || !root.mappingData
+                              || root.isResultsType(t.value) === root.isResultsType(root.mappingData.mappingType))
+                onCurrentValueChanged: {
+                    // Archive mode disables strict copy
+                    strictCopyCheck.enabled = (currentValue !== "Archive")
+                    if (currentValue === "Archive") strictCopyCheck.checked = false
+                }
             }
 
             Controls.Label { text: qsTr("Source catalog"); opacity: 0.7 }
@@ -127,7 +162,10 @@ ScrollablePageFitted {
                 Layout.preferredWidth: Kirigami.Units.gridUnit * 24
                 Layout.maximumWidth: Kirigami.Units.gridUnit * 24  // set width, shrinks only to fit (CBX-C7)
                 catalogOnly: true
-                searchResultsOnly: root.resultsLink   // BKP-F24
+                // Search Results catalogs for a Results link, all others for a Catalog link
+                // (BKP-F23, BKP-F24)
+                searchResultsOnly: root.resultsLink
+                hideSearchResults: !root.resultsLink
             }
 
             // Path of the selected catalog, display only (BKP-F30)
@@ -144,23 +182,13 @@ ScrollablePageFitted {
                 Layout.maximumWidth: Kirigami.Units.gridUnit * 24
             }
 
-            // Target
-            RowLayout {
-                Layout.columnSpan: 2
-                Layout.fillWidth: true
-                Layout.topMargin: Kirigami.Units.largeSpacing + Kirigami.Units.smallSpacing
-                spacing: Kirigami.Units.largeSpacing
-                Controls.Label { text: qsTr("Target"); color: applicationWindow().titleColor }
-                Kirigami.Separator { Layout.fillWidth: true; Layout.alignment: Qt.AlignVCenter }
-            }
-
             Controls.Label { text: qsTr("Target catalog"); opacity: 0.7 }
             DeviceTreeComboBox {
                 id: targetCombo
                 Layout.preferredWidth: Kirigami.Units.gridUnit * 24
                 Layout.maximumWidth: Kirigami.Units.gridUnit * 24  // set width, shrinks only to fit (CBX-C7)
                 catalogOnly: true
-                hideSearchResults: root.resultsLink   // BKP-F24
+                hideSearchResults: true   // no folder to copy into (BKP-F23, BKP-F24)
             }
 
             // Path of the selected catalog, display only (BKP-F30)
@@ -177,17 +205,7 @@ ScrollablePageFitted {
                 Layout.maximumWidth: Kirigami.Units.gridUnit * 24
             }
 
-            // Options
-            RowLayout {
-                Layout.columnSpan: 2
-                Layout.fillWidth: true
-                Layout.topMargin: Kirigami.Units.largeSpacing + Kirigami.Units.smallSpacing
-                spacing: Kirigami.Units.largeSpacing
-                Controls.Label { text: qsTr("Options"); color: applicationWindow().titleColor }
-                Kirigami.Separator { Layout.fillWidth: true; Layout.alignment: Qt.AlignVCenter }
-            }
-
-            // Name + auto-generate
+            // Name + auto-generate, from the two catalogs above
             Controls.Label { text: qsTr("Name"); opacity: 0.7 }
             RowLayout {
                 // Field + button end level with the combo boxes above (gridUnit*24)
@@ -206,25 +224,14 @@ ScrollablePageFitted {
                 }
             }
 
-            // Type
-            Controls.Label { text: qsTr("Type"); opacity: 0.7 }
-            ComboBoxFitted {
-                id: typeCombo
-                textRole:  "text"
-                valueRole: "value"
-                // A Results link stays one, and so does a Catalog link (BKP-F24, BKP-F45)
-                model: root.resultsLink ? [
-                    { value: "ResultsCopy",    text: qsTr("Results Backup")  },
-                    { value: "ResultsArchive", text: qsTr("Results Archive") }
-                ] : [
-                    { value: "Backup",  text: qsTr("Catalog Backup")  },
-                    { value: "Archive", text: qsTr("Catalog Archive") }
-                ]
-                onCurrentValueChanged: {
-                    // Archive mode disables strict copy
-                    strictCopyCheck.enabled = (currentValue !== "Archive")
-                    if (currentValue === "Archive") strictCopyCheck.checked = false
-                }
+            // Options
+            RowLayout {
+                Layout.columnSpan: 2
+                Layout.fillWidth: true
+                Layout.topMargin: Kirigami.Units.largeSpacing + Kirigami.Units.smallSpacing
+                spacing: Kirigami.Units.largeSpacing
+                Controls.Label { text: qsTr("Options"); color: applicationWindow().titleColor }
+                Kirigami.Separator { Layout.fillWidth: true; Layout.alignment: Qt.AlignVCenter }
             }
 
             Controls.Label { text: qsTr("Folders"); opacity: 0.7 }

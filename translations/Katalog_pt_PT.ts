@@ -1107,7 +1107,7 @@ Escolha um nome diferente.</translation>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+174"/>
         <source>Select a Storage</source>
         <translation>Selecionar um armazenamento</translation>
     </message>
@@ -6913,7 +6913,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+27"/>
         <source>Add Link</source>
         <translation>Adicionar ligação</translation>
     </message>
@@ -6923,7 +6923,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Editar ligação</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+68"/>
         <source>Save</source>
         <translation>Guardar</translation>
     </message>
@@ -6933,7 +6933,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location line="+102"/>
+        <location line="+36"/>
         <source>Name</source>
         <translation>Nome</translation>
     </message>
@@ -6960,7 +6960,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation type="vanished">Arquivo</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location line="+27"/>
         <source>Source</source>
         <translation>Origem</translation>
     </message>
@@ -6985,12 +6985,12 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Opções</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-105"/>
         <source>e.g. Docs -&gt; NAS_Docs</source>
         <translation>ex. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+22"/>
         <source>Results Backup</source>
         <translation>Cópia de segurança de resultados</translation>
     </message>
@@ -7000,7 +7000,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Arquivo de resultados</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="-3"/>
         <source>Catalog Backup</source>
         <translation>Cópia de segurança de catálogo</translation>
     </message>
@@ -7010,7 +7010,7 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Arquivo de catálogo</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+88"/>
         <source>Folders</source>
         <translation>Pastas</translation>
     </message>
@@ -7030,7 +7030,12 @@ Verifique se a pasta de origem (%1) está correta, ou se o dispositivo está mon
         <translation>Espelhar exatamente a estrutura de pastas (predefinição)</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-126"/>
+        <source>Definition</source>
+        <translation>Definição</translation>
+    </message>
+    <message>
+        <location line="+141"/>
         <source>Keep multiple occurrences of the same file (name &amp; size)</source>
         <translation>Manter várias ocorrências do mesmo ficheiro (nome &amp; tamanho)</translation>
     </message>

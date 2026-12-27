@@ -1107,7 +1107,7 @@ Välj ett annat namn.</translation>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+174"/>
         <source>Select a Storage</source>
         <translation>Välj en lagring</translation>
     </message>
@@ -6913,7 +6913,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+27"/>
         <source>Add Link</source>
         <translation>Lägg till länk</translation>
     </message>
@@ -6923,7 +6923,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Redigera länk</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+68"/>
         <source>Save</source>
         <translation>Spara</translation>
     </message>
@@ -6933,7 +6933,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Avbryt</translation>
     </message>
     <message>
-        <location line="+102"/>
+        <location line="+36"/>
         <source>Name</source>
         <translation>Namn</translation>
     </message>
@@ -6960,7 +6960,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation type="vanished">Arkiv</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location line="+27"/>
         <source>Source</source>
         <translation>Källa</translation>
     </message>
@@ -6985,12 +6985,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Alternativ</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-105"/>
         <source>e.g. Docs -&gt; NAS_Docs</source>
         <translation>t.ex. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+22"/>
         <source>Results Backup</source>
         <translation>Resultatsäkerhetskopia</translation>
     </message>
@@ -7000,7 +7000,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Resultatarkiv</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="-3"/>
         <source>Catalog Backup</source>
         <translation>Katalogsäkerhetskopia</translation>
     </message>
@@ -7010,7 +7010,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Katalogarkiv</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+88"/>
         <source>Folders</source>
         <translation>Mappar</translation>
     </message>
@@ -7030,7 +7030,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Spegla mappstrukturen exakt (standard)</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-126"/>
+        <source>Definition</source>
+        <translation>Definition</translation>
+    </message>
+    <message>
+        <location line="+141"/>
         <source>Keep multiple occurrences of the same file (name &amp; size)</source>
         <translation>Behåll flera förekomster av samma fil (namn &amp; storlek)</translation>
     </message>

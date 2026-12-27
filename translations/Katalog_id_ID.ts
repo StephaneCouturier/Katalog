@@ -1107,7 +1107,7 @@ Pilih nama lain.</translation>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+174"/>
         <source>Select a Storage</source>
         <translation>Pilih penyimpanan</translation>
     </message>
@@ -6913,7 +6913,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+27"/>
         <source>Add Link</source>
         <translation>Tambah tautan</translation>
     </message>
@@ -6923,7 +6923,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
         <translation>Edit tautan</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+68"/>
         <source>Save</source>
         <translation>Simpan</translation>
     </message>
@@ -6933,7 +6933,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
         <translation>Batal</translation>
     </message>
     <message>
-        <location line="+102"/>
+        <location line="+36"/>
         <source>Name</source>
         <translation>Nama</translation>
     </message>
@@ -6960,7 +6960,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
         <translation type="vanished">Arsip</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location line="+27"/>
         <source>Source</source>
         <translation>Sumber</translation>
     </message>
@@ -6985,12 +6985,12 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
         <translation>Opsi</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-105"/>
         <source>e.g. Docs -&gt; NAS_Docs</source>
         <translation>mis. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+22"/>
         <source>Results Backup</source>
         <translation>Backup Hasil</translation>
     </message>
@@ -7000,7 +7000,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
         <translation>Arsip Hasil</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="-3"/>
         <source>Catalog Backup</source>
         <translation>Backup Katalog</translation>
     </message>
@@ -7010,7 +7010,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
         <translation>Arsip Katalog</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+88"/>
         <source>Folders</source>
         <translation>Folder</translation>
     </message>
@@ -7030,7 +7030,12 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
         <translation>Cerminkan struktur folder secara persis (default)</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-126"/>
+        <source>Definition</source>
+        <translation>Definisi</translation>
+    </message>
+    <message>
+        <location line="+141"/>
         <source>Keep multiple occurrences of the same file (name &amp; size)</source>
         <translation>Pertahankan beberapa kemunculan file yang sama (nama &amp; ukuran)</translation>
     </message>

@@ -1107,7 +1107,7 @@ Choose a different name.</source>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+174"/>
         <source>Select a Storage</source>
         <translation>Изберете устройство за съхранение</translation>
     </message>
@@ -6913,7 +6913,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+27"/>
         <source>Add Link</source>
         <translation>Добавяне на връзка</translation>
     </message>
@@ -6923,7 +6923,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Редактиране на връзката</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+68"/>
         <source>Save</source>
         <translation>Запази</translation>
     </message>
@@ -6933,7 +6933,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Отказ</translation>
     </message>
     <message>
-        <location line="+102"/>
+        <location line="+36"/>
         <source>Name</source>
         <translation>Име</translation>
     </message>
@@ -6960,7 +6960,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Архив</translation>
     </message>
     <message>
-        <location line="-90"/>
+        <location line="+27"/>
         <source>Source</source>
         <translation>Източник</translation>
     </message>
@@ -6985,12 +6985,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Опции</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="-105"/>
         <source>e.g. Docs -&gt; NAS_Docs</source>
         <translation>напр. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+22"/>
         <source>Results Backup</source>
         <translation>Резервно копие на резултати</translation>
     </message>
@@ -7000,7 +7000,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Архив на резултати</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="-3"/>
         <source>Catalog Backup</source>
         <translation>Резервно копие на каталог</translation>
     </message>
@@ -7010,7 +7010,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Архив на каталог</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+88"/>
         <source>Folders</source>
         <translation>Папки</translation>
     </message>
@@ -7030,7 +7030,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Точно огледално копиране на структурата на папките (по подразбиране)</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-126"/>
+        <source>Definition</source>
+        <translation>Определение</translation>
+    </message>
+    <message>
+        <location line="+141"/>
         <source>Keep multiple occurrences of the same file (name &amp; size)</source>
         <translation>Запазване на множество екземпляри на един и същ файл (име &amp; размер)</translation>
     </message>
