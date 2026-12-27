@@ -65,6 +65,11 @@
     <name>Stéphane Couturier</name>
   </developer>
   <releases>
+    <release version="3.1" date="2026-12-27">
+      <description>
+        <p>Copy or move all search results in one batch, open them with another application, picture gallery for devices, improved translations</p>
+      </description>
+    </release>
     <release version="3.0" date="2026-10-15">
       <description>
         <p>Katalog 3: new interface built with Qt Quick and Kirigami, adapted to all screen sizes</p>
