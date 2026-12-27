@@ -33,6 +33,7 @@
 #include "database.h"
 #include "device.h"
 #include "catalog.h"
+#include "backupjob.h"
 #include <QMutex>
 #include <QStorageInfo>
 #include <QSet>
@@ -1355,7 +1356,7 @@ void Collection::loadMappingFileToTable()
                                             mapping_source_mode,
                                             mapping_source_collection,
                                             mapping_include_empty_dirs,
-                                            mapping_flat
+                                            mapping_target_structure
                                         )
                                         VALUES(
                                             :mapping_id,
@@ -1370,7 +1371,7 @@ void Collection::loadMappingFileToTable()
                                             :mapping_source_mode,
                                             :mapping_source_collection,
                                             :mapping_include_empty_dirs,
-                                            :mapping_flat
+                                            :mapping_target_structure
                                         )
                                         )");
                 insertQuery.prepare(insertQuerySQL);
@@ -1397,10 +1398,10 @@ void Collection::loadMappingFileToTable()
                 // they default to 1 (SpecBackup.md BKP-F17).
                 insertQuery.bindValue(":mapping_include_empty_dirs",
                     fieldList.size() > 11 ? fieldList[11].toInt() : 1);
-                // field[12] = flat (Results links, SpecBackup.md BKP-C21) — absent in files
-                // written before 3.1: full hierarchy (0)
-                insertQuery.bindValue(":mapping_flat",
-                    fieldList.size() > 12 ? fieldList[12].toInt() : 0);
+                // field[12] = target_structure (Results links, SpecBackup.md BKP-C21) — absent
+                // in files written before 3.1, or unknown: Mirror
+                insertQuery.bindValue(":mapping_target_structure",
+                    targetStructureToString(targetStructureIsFlat(fieldList.value(12))));
                 insertQuery.exec();
             }
         }
@@ -1941,7 +1942,7 @@ void Collection::saveMappingTableToFile()
             << "source_mode"               << "\t"
             << "source_collection"         << "\t"
             << "include_empty_dirs"        << "\t"
-            << "flat"                      << "\t"
+            << "target_structure"          << "\t"
             << '\n';
 
         //Get data
@@ -1960,7 +1961,7 @@ void Collection::saveMappingTableToFile()
                                         mapping_source_mode,
                                         mapping_source_collection,
                                         mapping_include_empty_dirs,
-                                        COALESCE(mapping_flat, 0)
+                                        COALESCE(mapping_target_structure, 'Mirror')
                                     FROM device_mapping
                                 )");
         query.prepare(querySQL);

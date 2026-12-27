@@ -5533,6 +5533,7 @@ QVariantList AppManager::getBackupMappings(const QString &filterType, int device
         map[QStringLiteral("conflictMode")]        = conflictModeToString(m.conflictMode);
         map[QStringLiteral("sourceDrive")]         = m.sourceDrive;
         map[QStringLiteral("includeEmptyDirs")]    = m.includeEmptyDirs;
+        map[QStringLiteral("flat")]                = m.flat;
         map[QStringLiteral("lastBackupDate")]      = m.lastBackupDate;
         map[QStringLiteral("lastBackupSize")]      = m.lastBackupSize;
         map[QStringLiteral("lastBackupSizeStr")]   = QLocale().formattedDataSize(m.lastBackupSize);
@@ -5627,7 +5628,7 @@ QString AppManager::duplicateBackupMapping(int mappingId)
 //----------------------------------------------------------------------
 QString AppManager::updateBackupMapping(int mappingId, const QString &name, const QString &type,
     int sourceId, int targetId, bool strictCopy,
-    const QString &conflictMode, bool sourceDrive, bool includeEmptyDirs)
+    const QString &conflictMode, bool sourceDrive, bool includeEmptyDirs, bool flat)
 {
     if (name.trimmed().isEmpty())
         return tr("Provide a link name.");
@@ -5639,8 +5640,12 @@ QString AppManager::updateBackupMapping(int mappingId, const QString &name, cons
         return tr("Select a different source or target (a device shall not be mapped to itself).");
 
     BackupMappingManager manager(m_connectionName);
-    if (!manager.updateMapping(mappingId, name.trimmed(), type, sourceId, targetId, strictCopy, conflictMode, sourceDrive, includeEmptyDirs))
+    if (!manager.updateMapping(mappingId, name.trimmed(), type, sourceId, targetId, strictCopy, conflictMode, sourceDrive, includeEmptyDirs, flat))
         return tr("Failed to update link.");
+
+    // An edited link is no longer deleted when done (BKP-F24, BKP-F48)
+    m_resultsAutoDeleteIds.remove(mappingId);
+    m_resultsLinksToDelete.removeAll(mappingId);
 
     collection->saveMappingTableToFile();
     emit backupMappingsChanged();
@@ -5926,7 +5931,7 @@ void AppManager::startNextListedBackup()
 //----------------------------------------------------------------------
 void AppManager::deleteFinishedResultsLinks()
 {
-    // Delete when done (BKP-F48): no dialog; deleting the two catalogs deletes the link
+    // Delete when done (BKP-F48): no dialog; the link goes with its generated catalogs (BKP-C23)
     const QList<int> ids = m_resultsLinksToDelete;
     m_resultsLinksToDelete.clear();
     for (int id : ids) {
@@ -5942,11 +5947,25 @@ QString AppManager::deleteResultsLink(int mappingId)
     const MappingInfo m = manager.getMappingById(mappingId);
     if (m.mappingId < 0 || !isResultsLinkType(m.mappingType))
         return tr("Link not found.");
-    // Deleting a device deletes the links that use it (BKP-F44)
-    QString err = deleteDevice(m.targetDeviceId);
-    if (err.isEmpty())
-        err = deleteDevice(m.sourceDeviceId);
-    return err;
+    // Only a catalog directly under the Search Results device, found by its ID, is
+    // deleted with the link; any other one is kept (BKP-C23). No holder: none is.
+    const int holderId = collection->getHolderDeviceId(
+        QString::fromLatin1(Collection::SEARCH_RESULTS_DEVICE_PARAMETER));
+    for (int deviceId : { m.targetDeviceId, m.sourceDeviceId }) {
+        Device dev;
+        dev.ID = deviceId;
+        dev.loadDevice(m_connectionName);
+        if (holderId <= 0 || dev.type != QLatin1String("Catalog") || dev.parentID != holderId)
+            continue;
+        const QString err = deleteDevice(deviceId);
+        if (!err.isEmpty())
+            return err;
+    }
+    // Deleting a device deletes the links that use it (BKP-F44); with both kept, the
+    // link is still there
+    if (manager.getMappingById(mappingId).mappingId >= 0 && !deleteBackupMapping(mappingId))
+        return tr("Deletion failed");
+    return QString();
 }
 //----------------------------------------------------------------------
 void AppManager::executeBackupJob(int mappingId)

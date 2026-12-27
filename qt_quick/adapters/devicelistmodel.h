@@ -21,7 +21,8 @@ public:
         IsCollapsedRole,
         GroupIdRole,
         ExternalIdRole,
-        SingleCatalogIdRole // Storage: its only catalog's device ID, else 0 (EXP-F27)
+        SingleCatalogIdRole, // Storage: its only catalog's device ID, else 0 (EXP-F27)
+        SearchResultsRole    // Catalog made from search results: its path is "EXPORT" (BKP-F24)
     };
 
     explicit DeviceListModel(QObject *parent = nullptr);
@@ -53,6 +54,7 @@ private:
         int groupId = 0;
         int externalId = 0;
         int singleCatalogId = 0;
+        bool isSearchResults = false;
         QString type;
         QString name;
         QString description;

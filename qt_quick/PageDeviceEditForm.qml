@@ -428,6 +428,8 @@ ColumnLayout {
             Layout.fillWidth: true
             Layout.rightMargin: storagePicture.reservedWidth
             visible: root.deviceType !== "Virtual"
+            // The path identifies a search-results catalog: never editable (SRS-F23)
+            enabled: root.deviceType !== "Catalog" || root.originalPath !== "EXPORT"
             Controls.TextField {
                 id: edit_lineEdit_Path
                 Layout.fillWidth: true

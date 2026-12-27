@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5329"/>
+        <location line="+5341"/>
         <source>Search</source>
         <translation>Chercher</translation>
     </message>
     <message>
-        <location line="-5449"/>
+        <location line="-5461"/>
         <source>Stopped</source>
         <translation>Arrêté</translation>
     </message>
@@ -63,23 +63,23 @@
         <location line="+37"/>
         <location line="+9"/>
         <location line="+31"/>
-        <location line="+389"/>
+        <location line="+401"/>
         <source>In Progress</source>
         <translation>En cours</translation>
     </message>
     <message>
-        <location line="-5330"/>
+        <location line="-5342"/>
         <location line="+4417"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
         <location line="+47"/>
-        <location line="+801"/>
+        <location line="+827"/>
         <source>Completed</source>
         <translation>Terminé</translation>
     </message>
     <message>
-        <location line="-4927"/>
+        <location line="-4953"/>
         <source>Empty database path provided</source>
         <translation>L&apos;emplacement de la base de données fourni est vide</translation>
     </message>
@@ -262,7 +262,7 @@
         <translation>Échec de la duplication du périphérique.</translation>
     </message>
     <message>
-        <location line="+1845"/>
+        <location line="+1871"/>
         <source>Catalog Archive</source>
         <translation>Archive de catalogue</translation>
     </message>
@@ -276,7 +276,7 @@
         <translation type="vanished">Le répertoire source n&apos;existe pas.</translation>
     </message>
     <message>
-        <location line="-3158"/>
+        <location line="-3184"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -318,11 +318,12 @@ Choisissez un autre nom et réessayez.</translation>
     </message>
     <message>
         <location line="+25"/>
+        <location line="+2787"/>
         <source>Deletion failed</source>
         <translation>La suppression a échoué</translation>
     </message>
     <message>
-        <location line="+147"/>
+        <location line="-2640"/>
         <source>Virtual</source>
         <translation>Virtuel</translation>
     </message>
@@ -528,13 +529,13 @@ Choisissez un autre nom.</translation>
         <location line="+4"/>
         <location line="+30"/>
         <location line="+32"/>
-        <location line="+806"/>
+        <location line="+832"/>
         <location line="+8"/>
         <source>Error</source>
         <translation>Erreur</translation>
     </message>
     <message>
-        <location line="-979"/>
+        <location line="-1005"/>
         <location line="+17"/>
         <location line="+29"/>
         <location line="+10"/>
@@ -550,25 +551,25 @@ Choisissez un autre nom.</translation>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+743"/>
+        <location line="+769"/>
         <location line="+111"/>
         <source>Cancelled</source>
         <translation>Annulé</translation>
     </message>
     <message>
-        <location line="-4276"/>
-        <location line="+4162"/>
+        <location line="-4302"/>
+        <location line="+4188"/>
         <source>Results Backup</source>
         <translation>Sauvegarde de résultats</translation>
     </message>
     <message>
-        <location line="-4162"/>
-        <location line="+4161"/>
+        <location line="-4188"/>
+        <location line="+4187"/>
         <source>Results Archive</source>
         <translation>Archive de résultats</translation>
     </message>
     <message>
-        <location line="-3164"/>
+        <location line="-3190"/>
         <source>The source folder does not exist.</source>
         <translation>Le dossier source n&apos;existe pas.</translation>
     </message>
@@ -613,59 +614,59 @@ Choisissez un autre nom.</translation>
         <translation>Ce n’est pas un périphérique de stockage.</translation>
     </message>
     <message>
-        <location line="+171"/>
-        <location line="+51"/>
+        <location line="+172"/>
+        <location line="+58"/>
         <source>Provide a link name.</source>
         <translation>Indiquez un nom de lien.</translation>
     </message>
     <message>
-        <location line="-49"/>
-        <location line="+51"/>
+        <location line="-56"/>
+        <location line="+58"/>
         <source>Select a source catalog first.</source>
         <translation>Sélectionnez d&apos;abord un catalogue source.</translation>
     </message>
     <message>
-        <location line="-49"/>
-        <location line="+51"/>
+        <location line="-56"/>
+        <location line="+58"/>
         <source>Select a target catalog first.</source>
         <translation>Sélectionnez d&apos;abord un catalogue cible.</translation>
     </message>
     <message>
-        <location line="-49"/>
-        <location line="+51"/>
+        <location line="-56"/>
+        <location line="+58"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
         <translation>Sélectionnez une source ou une cible différente (un périphérique ne doit pas être mappé sur lui-même).</translation>
     </message>
     <message>
-        <location line="-47"/>
+        <location line="-54"/>
         <location line="+14"/>
-        <location line="+15"/>
+        <location line="+16"/>
         <source>Failed to create link.</source>
         <translation>Échec de la création du lien.</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+28"/>
         <source>Failed to update link.</source>
         <translation>Échec de la mise à jour du lien.</translation>
     </message>
     <message>
-        <location line="+109"/>
+        <location line="+113"/>
         <location line="+2"/>
         <location line="+190"/>
-        <location line="+319"/>
+        <location line="+333"/>
         <source>Link not found.</source>
         <translation>Lien introuvable.</translation>
     </message>
     <message>
-        <location line="-496"/>
+        <location line="-510"/>
         <location line="+2"/>
-        <location line="+201"/>
+        <location line="+215"/>
         <location line="+305"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>La source et la cible doivent être des périphériques de type Catalogue.</translation>
     </message>
     <message>
-        <location line="-464"/>
+        <location line="-478"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>Déplacer</translation>
@@ -679,7 +680,7 @@ Choisissez un autre nom.</translation>
     <message>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+313"/>
+        <location line="+327"/>
         <source>Conflict</source>
         <translation>Conflit</translation>
     </message>
@@ -849,7 +850,7 @@ Choisissez un autre nom.</translation>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2892"/>
+        <location filename="../core/collection.cpp" line="+2893"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation>Ce dossier contient des fichiers de collection en mode Mémoire, mais vous êtes actuellement en mode Fichier.&lt;br/&gt;Passez en mode Mémoire ou sélectionnez un autre dossier.</translation>
     </message>
@@ -885,12 +886,12 @@ Choisissez un autre nom.</translation>
 <context>
     <name>DeviceListModel</name>
     <message>
-        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+92"/>
+        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+95"/>
         <source>files</source>
         <translation>fichiers</translation>
     </message>
     <message>
-        <location line="+163"/>
+        <location line="+165"/>
         <source>Collection</source>
         <translation>Collection</translation>
     </message>
@@ -1106,7 +1107,7 @@ Choisissez un autre nom.</translation>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+159"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
         <source>Select a Storage</source>
         <translation>Sélectionner un stockage</translation>
     </message>
@@ -1579,7 +1580,22 @@ Cela peut signifier que la source est vide ou que le périphérique n&apos;est p
 Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</translation>
     </message>
     <message>
-        <location line="-864"/>
+        <location line="+998"/>
+        <source>Folders</source>
+        <translation>Dossiers</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Mirror folder structure exactly (default)</source>
+        <translation>Reproduire exactement la structure des dossiers (par défaut)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All files in the same target folder</source>
+        <translation>Tous les fichiers dans le même dossier cible</translation>
+    </message>
+    <message>
+        <location line="-1866"/>
         <location line="+1101"/>
         <location line="+51"/>
         <source>Search</source>
@@ -1812,12 +1828,11 @@ Voulez-vous quand même l&apos;enregistrer (le catalogue serait vide) ?</transla
         <translation>Copier les %1 résultat(s) vers %2 ?</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Keep folder structure</source>
-        <translation>Conserver la structure des dossiers</translation>
+        <translation type="vanished">Conserver la structure des dossiers</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+13"/>
         <source>Delete the link and its two catalogs when done</source>
         <translation>Supprimer le lien et ses deux catalogues une fois terminé</translation>
     </message>
@@ -6596,12 +6611,12 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     </message>
     <message>
         <location line="+1"/>
-        <location line="+679"/>
+        <location line="+678"/>
         <source>Errors: %1</source>
         <translation>Erreurs : %1</translation>
     </message>
     <message>
-        <location line="-651"/>
+        <location line="-650"/>
         <source>Exported to: %1</source>
         <translation>Exporté vers : %1</translation>
     </message>
@@ -6635,18 +6650,18 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     </message>
     <message>
         <location line="+6"/>
-        <location line="+266"/>
+        <location line="+267"/>
         <source>Source</source>
         <translation>Source</translation>
     </message>
     <message>
-        <location line="-265"/>
-        <location line="+340"/>
+        <location line="-266"/>
+        <location line="+341"/>
         <source>Target</source>
         <translation>Cible</translation>
     </message>
     <message>
-        <location line="-319"/>
+        <location line="-320"/>
         <location line="+19"/>
         <source>Run listed links</source>
         <translation>Lancer les liens listés</translation>
@@ -6669,7 +6684,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation type="vanished">Supprimer ce lien et ses deux catalogues ? Aucun fichier n&apos;est supprimé.</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+16"/>
         <source>Continue</source>
         <translation>Continuer</translation>
     </message>
@@ -6792,37 +6807,37 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Reprendre</translation>
     </message>
     <message>
-        <location line="+54"/>
+        <location line="+52"/>
         <source>Replicate folders</source>
         <translation>Répliquer les dossiers</translation>
     </message>
     <message>
-        <location line="-535"/>
+        <location line="-533"/>
         <location line="+487"/>
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location line="-560"/>
-        <location line="+266"/>
+        <location line="-561"/>
+        <location line="+267"/>
         <source>Catalog Backup</source>
         <translation>Sauvegarde de catalogue</translation>
     </message>
     <message>
-        <location line="-265"/>
-        <location line="+263"/>
+        <location line="-266"/>
+        <location line="+264"/>
         <source>Catalog Archive</source>
         <translation>Archive de catalogue</translation>
     </message>
     <message>
-        <location line="-262"/>
-        <location line="+264"/>
+        <location line="-263"/>
+        <location line="+265"/>
         <source>Results Backup</source>
         <translation>Sauvegarde de résultats</translation>
     </message>
     <message>
-        <location line="-263"/>
-        <location line="+262"/>
+        <location line="-264"/>
+        <location line="+263"/>
         <source>Results Archive</source>
         <translation>Archive de résultats</translation>
     </message>
@@ -6847,7 +6862,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Modifier</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+5"/>
         <source>Duplicate</source>
         <translation>Dupliquer</translation>
     </message>
@@ -6856,7 +6871,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation type="vanished">Répliquer les répertoires</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+19"/>
         <source>Replicate</source>
         <translation>Répliquer</translation>
     </message>
@@ -6881,7 +6896,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Exporter en CSV</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+7"/>
         <source>Delete</source>
         <translation>Supprimer</translation>
     </message>
@@ -6899,7 +6914,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+15"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
         <source>Add Link</source>
         <translation>Ajouter un lien</translation>
     </message>
@@ -6909,7 +6924,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Modifier le lien</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+63"/>
         <source>Save</source>
         <translation>Enregistrer</translation>
     </message>
@@ -6919,7 +6934,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Annuler</translation>
     </message>
     <message>
-        <location line="+100"/>
+        <location line="+102"/>
         <source>Name</source>
         <translation>Nom</translation>
     </message>
@@ -6946,7 +6961,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation type="vanished">Archive</translation>
     </message>
     <message>
-        <location line="-88"/>
+        <location line="-90"/>
         <source>Source</source>
         <translation>Source</translation>
     </message>
@@ -6956,7 +6971,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Catalogue source</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+29"/>
         <source>Target</source>
         <translation>Cible</translation>
     </message>
@@ -6966,7 +6981,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Catalogue cible</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+29"/>
         <source>Options</source>
         <translation>Options</translation>
     </message>
@@ -6976,7 +6991,17 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>ex. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+19"/>
+        <source>Results Backup</source>
+        <translation>Sauvegarde de résultats</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Results Archive</source>
+        <translation>Archive de résultats</translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Catalog Backup</source>
         <translation>Sauvegarde de catalogue</translation>
     </message>
@@ -6991,14 +7016,24 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Dossiers</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
+        <source>All files in the same target folder</source>
+        <translation>Tous les fichiers dans le même dossier cible</translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>Strict copy</source>
         <translation>Copie stricte</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-11"/>
         <source>Mirror folder structure exactly (default)</source>
         <translation>Reproduire exactement la structure des dossiers (par défaut)</translation>
+    </message>
+    <message>
+        <location line="+15"/>
+        <source>Keep multiple occurrences of the same file (name &amp; size)</source>
+        <translation>Conserver plusieurs occurrences du même fichier (nom &amp; taille)</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7021,7 +7056,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Mode source</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>Scan source drive directly (requires connected source)</source>
         <translation>Analyser directement le disque source (nécessite une source connectée)</translation>
     </message>
@@ -7030,7 +7065,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation type="vanished">Dossiers</translation>
     </message>
     <message>
-        <location line="-25"/>
+        <location line="-27"/>
         <source>Include empty</source>
         <translation>Inclure les vides</translation>
     </message>
@@ -7411,12 +7446,12 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     </message>
     <message>
         <location line="+4"/>
-        <location line="+362"/>
+        <location line="+364"/>
         <source>Type</source>
         <translation>Type</translation>
     </message>
     <message>
-        <location line="-300"/>
+        <location line="-302"/>
         <source>Name</source>
         <translation>Nom</translation>
     </message>
@@ -7445,7 +7480,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Emplacement source</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+15"/>
         <location line="+135"/>
         <source>Select the path</source>
         <translation>Sélectionner l&apos;emplacement</translation>
@@ -7646,7 +7681,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Commentaire 3</translation>
     </message>
     <message>
-        <location line="-349"/>
+        <location line="-351"/>
         <source>Picture</source>
         <translation>Image</translation>
     </message>
@@ -8123,12 +8158,12 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Vérifier la somme de contrôle</translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+131"/>
         <source>Checksum</source>
         <translation>Somme de contrôle</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-188"/>
         <source>Copy folder name</source>
         <translation>Copier le nom du dossier</translation>
     </message>
@@ -8206,18 +8241,18 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Supprimer le fichier</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+12"/>
         <source>Delete</source>
         <translation>Supprimer</translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+88"/>
+        <location line="+89"/>
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location line="-81"/>
+        <location line="-82"/>
         <source>File deleted</source>
         <translation>Fichier supprimé</translation>
     </message>
@@ -8265,7 +8300,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Somme de contrôle non concordante</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+12"/>
         <source>Update Checksum</source>
         <translation>Mettre à jour la somme de contrôle</translation>
     </message>
@@ -8341,13 +8376,13 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     <name>PageSearchForm</name>
     <message>
         <location filename="../qt_quick/PageSearchForm.qml" line="+368"/>
-        <location line="+594"/>
+        <location line="+595"/>
         <location line="+18"/>
         <source>Select a date</source>
         <translation>Sélectionner une date</translation>
     </message>
     <message>
-        <location line="-607"/>
+        <location line="-608"/>
         <source>Now</source>
         <translation>Maintenant</translation>
     </message>
@@ -8402,7 +8437,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Historique de recherche</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+7"/>
         <source>Keep Last 10</source>
         <translation>Conserver les 10 derniers</translation>
     </message>
@@ -8477,7 +8512,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4085"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4111"/>
         <source>Exact Phrase</source>
         <translation>Phrase exacte</translation>
     </message>
@@ -8754,19 +8789,19 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     </message>
     <message>
         <location line="+1"/>
-        <location line="+1035"/>
+        <location line="+1037"/>
         <source>Open with</source>
         <translation>Ouvrir avec</translation>
     </message>
     <message>
-        <location line="-1034"/>
-        <location line="+949"/>
+        <location line="-1036"/>
+        <location line="+951"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
         <translation>Vérifier les sommes de contrôle</translation>
     </message>
     <message>
-        <location line="-432"/>
+        <location line="-434"/>
         <location line="+53"/>
         <source>Calculate Checksum</source>
         <translation>Calculer la somme de contrôle</translation>
@@ -8782,7 +8817,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Somme de contrôle</translation>
     </message>
     <message>
-        <location line="+200"/>
+        <location line="+202"/>
         <source>Catalogs with results</source>
         <translation>Catalogues avec résultats</translation>
     </message>
@@ -8794,12 +8829,12 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     </message>
     <message>
         <location line="+17"/>
-        <location line="+76"/>
+        <location line="+99"/>
         <source>Select the path</source>
-        <translation>Sélectionner l'emplacement</translation>
+        <translation>Sélectionner l&apos;emplacement</translation>
     </message>
     <message>
-        <location line="-43"/>
+        <location line="-68"/>
         <source>Too many files to open at once: %1</source>
         <translation>Trop de fichiers à ouvrir en une seule fois : %1</translation>
     </message>
@@ -8809,12 +8844,12 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>L&apos;application n&apos;a pas pu être démarrée : %1</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+55"/>
         <source>Application</source>
         <translation>Application</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Remove</source>
         <translation>Supprimer</translation>
     </message>
@@ -8829,19 +8864,19 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>%1 fichier(s) non disponible(s) seront ignorés.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-65"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location line="-1129"/>
+        <location line="-1082"/>
         <location line="+640"/>
-        <location line="+305"/>
+        <location line="+307"/>
         <source>Move to Trash</source>
         <translation>Déplacer dans la corbeille</translation>
     </message>
     <message>
-        <location line="-1096"/>
+        <location line="-1098"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Le périphérique n&apos;est pas actif. Il est peut-être déconnecté, ou son emplacement a peut-être changé.</translation>
@@ -8858,12 +8893,12 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
     </message>
     <message>
         <location line="+2"/>
-        <location line="+776"/>
+        <location line="+778"/>
         <source>Delete</source>
         <translation>Supprimer</translation>
     </message>
     <message>
-        <location line="-719"/>
+        <location line="-721"/>
         <source>Run process on all results</source>
         <translation>Exécuter le processus sur tous les résultats</translation>
     </message>
@@ -9044,19 +9079,19 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Somme de contrôle non concordante</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+12"/>
         <source>Update Checksum</source>
         <translation>Mettre à jour la somme de contrôle</translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+56"/>
-        <location line="+353"/>
+        <location line="+57"/>
+        <location line="+304"/>
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location line="-398"/>
+        <location line="-350"/>
         <source>Checksum saved to database</source>
         <translation>Somme de contrôle enregistrée dans la base de données</translation>
     </message>
@@ -9081,7 +9116,7 @@ Vérifiez que le dossier source (%1) est correct, ou que le périphérique est m
         <translation>Supprimer le fichier</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+23"/>
         <source>File deleted</source>
         <translation>Fichier supprimé</translation>
     </message>

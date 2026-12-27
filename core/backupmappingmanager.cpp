@@ -74,7 +74,7 @@ QString BackupMappingManager::buildSelectFromJoin()
             COALESCE(dm.mapping_conflict_mode, 'RenameOldest') AS mapping_conflict_mode,
             COALESCE(dm.mapping_source_mode, 'Catalog') AS mapping_source_mode,
             COALESCE(dm.mapping_include_empty_dirs, 1) AS mapping_include_empty_dirs,
-            COALESCE(dm.mapping_flat, 0) AS mapping_flat,
+            COALESCE(dm.mapping_target_structure, 'Mirror') AS mapping_target_structure,
             dm.mapping_backup_last_date AS backup_last_date,
             COALESCE(dm.mapping_backup_last_size, 0) AS backup_last_size
         FROM device_mapping dm
@@ -210,7 +210,7 @@ MappingInfo BackupMappingManager::parseMappingFromQuery(const QSqlQuery& query)
     info.conflictMode              = conflictModeFromString(query.value("mapping_conflict_mode").toString());
     info.sourceDrive               = query.value("mapping_source_mode").toString() == QLatin1String("Drive");
     info.includeEmptyDirs          = query.value("mapping_include_empty_dirs").toInt() != 0;
-    info.flat                      = query.value("mapping_flat").toInt() != 0;
+    info.flat                      = targetStructureIsFlat(query.value("mapping_target_structure").toString());
     info.lastBackupDate            = query.value("backup_last_date").toString();
     info.lastBackupSize            = query.value("backup_last_size").toLongLong();
 
@@ -366,11 +366,11 @@ bool BackupMappingManager::createMapping(
         INSERT INTO device_mapping
         (mapping_name, mapping_type, mapping_device_source_id, mapping_device_target_id,
          mapping_strict_copy, mapping_conflict_mode, mapping_source_mode,
-         mapping_include_empty_dirs, mapping_flat)
+         mapping_include_empty_dirs, mapping_target_structure)
         VALUES (:name, :type, :sourceId, :targetId, :strictCopy, :conflictMode, :sourceMode,
-                :includeEmptyDirs, :flat)
+                :includeEmptyDirs, :targetStructure)
     )"));
-    query.bindValue(":flat",         flat ? 1 : 0);
+    query.bindValue(":targetStructure", targetStructureToString(flat));
     query.bindValue(":name",         name);
     query.bindValue(":type",         type);
     query.bindValue(":sourceId",     sourceId);
@@ -391,7 +391,7 @@ bool BackupMappingManager::updateMapping(
     const QString &name, const QString &type,
     int sourceId, int targetId,
     bool strictCopy, const QString &conflictMode,
-    bool sourceDrive, bool includeEmptyDirs)
+    bool sourceDrive, bool includeEmptyDirs, bool flat)
 {
     QSqlQuery query(QSqlDatabase::database(m_connectionName));
     query.prepare(QLatin1String(R"(
@@ -403,7 +403,8 @@ bool BackupMappingManager::updateMapping(
             mapping_strict_copy      = :strictCopy,
             mapping_conflict_mode    = :conflictMode,
             mapping_source_mode      = :sourceMode,
-            mapping_include_empty_dirs = :includeEmptyDirs
+            mapping_include_empty_dirs = :includeEmptyDirs,
+            mapping_target_structure = :targetStructure
         WHERE mapping_id = :mappingId
     )"));
     query.bindValue(":name",         name);
@@ -414,6 +415,7 @@ bool BackupMappingManager::updateMapping(
     query.bindValue(":conflictMode", conflictMode);
     query.bindValue(":sourceMode",   sourceDrive ? QStringLiteral("Drive") : QStringLiteral("Catalog"));
     query.bindValue(":includeEmptyDirs", includeEmptyDirs ? 1 : 0);
+    query.bindValue(":targetStructure", targetStructureToString(flat));
     query.bindValue(":mappingId",    mappingId);
     if (!query.exec()) {
         qWarning() << "BackupMappingManager::updateMapping error:" << query.lastError();

@@ -63,11 +63,11 @@ struct MappingInfo {
     int targetFileCount;
     bool sourceActive;
     bool targetActive;
-    bool strictCopy;                  // true (default) = mirror folder structure exactly; false = dedup (skip if name+size exists anywhere in target)
+    bool strictCopy;                  // true (default) = keep every occurrence of a file, compared at its own place; false = dedup (skip if name+size exists anywhere in target)
     ConflictMode conflictMode;        // how to handle files that exist in target but differ
     bool sourceDrive;                 // false (default) = 'Catalog' mode (use index); true = 'Drive' mode (full filesystem walk, requires connected source)
     bool includeEmptyDirs;            // true (default) = replicate directories that hold no entry at all; false = create only directories that hold something (SpecBackup.md BKP-F17)
-    bool flat;                        // Results links only: false (default) = full hierarchy (BKP-F33); true = flat (BKP-F38, BKP-C21)
+    bool flat;                        // Results links only: false (default) = full hierarchy (BKP-F33); true = flat (BKP-F38); stored as mapping_target_structure (BKP-C21)
 
     MappingInfo()
         : sourceSize(0)
@@ -184,7 +184,8 @@ public:
                        const QString &name, const QString &type,
                        int sourceId, int targetId,
                        bool strictCopy, const QString &conflictMode,
-                       bool sourceDrive, bool includeEmptyDirs);
+                       bool sourceDrive, bool includeEmptyDirs,
+                       bool flat = false);
     bool deleteMapping(int mappingId);
     bool invertMapping(int mappingId);
     // Record the result of a completed backup/archive run (date + bytes transferred).

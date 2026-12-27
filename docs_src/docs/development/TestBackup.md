@@ -35,8 +35,8 @@ Conventions common to all test plans are in [Tests](Tests.md).
 
 | ID | Verifies | Test |
 |----|----------|------|
-| BKP-T8 | BKP-F22 | *Copy files* with both boxes unticked. Duplicate the link, then preview the duplicate: nothing is left to copy. *(If the flat choice were lost, every file would be listed again.)* |
-| BKP-T9 | BKP-F22 | *Copy files* with the folder structure kept and the delete-when-done box unticked. Duplicate the link, then preview the duplicate: nothing is left to copy. |
+| BKP-T8 | BKP-F22 | *Copy files* with `All files in the same target folder` and the delete-when-done box unticked. Duplicate the link, then preview the duplicate: nothing is left to copy. *(If the Folders choice were lost, every file would be listed again.)* |
+| BKP-T9 | BKP-F22 | *Copy files* with `Mirror folder structure exactly (default)` and the delete-when-done box unticked. Duplicate the link, then preview the duplicate: nothing is left to copy. |
 | BKP-T10 | BKP-F22 | Duplicate a link that has already run. The name is the original's plus a date and time, the last run is `never`, and the original is unchanged. Nothing starts by itself. |
 | BKP-T11 | BKP-F22, BKP-F48 | **Before the first run.** Have a Results link with the delete-when-done box ticked whose first run could not start (target drive unplugged before the run). Duplicate it, plug the drive back in and run the original. Both links and their two catalogs are still there. |
 | BKP-T12 | BKP-F22, BKP-F48 | **After a clean run, sequence still going.** With a link as in BKP-T11, not yet run, start *Run listed links* with a longer link after it. When the first one ends, duplicate it while the second runs. At the end of the sequence, both links and their two catalogs are still there. |
@@ -47,6 +47,18 @@ Conventions common to all test plans are in [Tests](Tests.md).
 | ID | Verifies | Test |
 |----|----------|------|
 | BKP-T14 | BKP-F26, BKP-F36 | On a Results Backup and a Results Archive with files left to copy or move, choose *Export to CSV*. The file opens from the link in the summary line and lists the same files as the link's preview, with their full source folders. Nothing is copied or moved, and the results catalog keeps its files. |
+
+## Part D — Edit a Results link
+
+| ID | Verifies | Test |
+|----|----------|------|
+| BKP-T15 | BKP-F24 | Edit a flat Results Backup and save without changing anything, then preview it: nothing is left to copy, and its card is unchanged. |
+| BKP-T16 | BKP-F24 | In the form of a Results link, the types are only Results Backup and Results Archive, the source list has only Search Results catalogs, and the target list has every catalog except those. A Catalog link still offers the two Catalog types and all catalogs. |
+| BKP-T20 | BKP-F24, BKP-F38 | The form of a Results link shows Folders and On conflict, with the link's current values, and not Include empty, Strict copy, Source mode or the `EXPORT` path. Change Folders, save, and open Edit again: the new choice is kept. The form of a Catalog link shows Include empty, Strict copy and Source mode as before. |
+| BKP-T21 | BKP-C21 | Open a collection last used with 3.0, in File mode and in Memory mode. Its links are all there and run as before. |
+| BKP-T17 | BKP-F24, BKP-F48 | With a link as in BKP-T11, not yet run: edit it, save, then run it. The link and its two catalogs are still there. |
+| BKP-T18 | SRS-F23 | Edit a Search Results catalog on the Devices page: the source path and its folder button are greyed out. The name can still be changed. |
+| BKP-T19 | BKP-C23, BKP-F48 | With a link as in BKP-T11, not yet run: on the Devices page, move its target catalog out of *Search Results* to another virtual device, then run the link. The link and its results catalog are deleted; the moved catalog is still there. |
 
 ---
 
@@ -64,4 +76,4 @@ The other cases have not been run.
 
 ## Coverage
 
-This plan covers file safety and Duplicate and Export to CSV on Results links (issue #840) only. The other `BKP` requirements have no case here yet; their manual checks are in the test charter of [SpecBackup](SpecBackup.md).
+This plan covers file safety and Duplicate, Export to CSV and Edit on Results links (issue #840) only. The other `BKP` requirements have no case here yet; their manual checks are in the test charter of [SpecBackup](SpecBackup.md).

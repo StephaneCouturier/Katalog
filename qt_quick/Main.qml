@@ -2909,7 +2909,7 @@ Kirigami.ApplicationWindow {
     }
 
     // Options of Copy files / Move files, after the folder pick (SRS-F19): folder layout
-    // (BKP-F33 / BKP-F38) and delete when done (BKP-F48). Both ticked each time.
+    // (BKP-F33 / BKP-F38) and delete when done (BKP-F48). Both back to default each time.
     Kirigami.Dialog {
         id: resultsOptionsDialog
         property string targetFolder: ""
@@ -2917,7 +2917,7 @@ Kirigami.ApplicationWindow {
         function openFor(folder, isMove) {
             targetFolder = folder
             move = isMove
-            keepStructureBox.checked = true
+            resultsStructureCombo.currentIndex = 0
             deleteWhenDoneBox.checked = true
             open()
         }
@@ -2927,7 +2927,7 @@ Kirigami.ApplicationWindow {
         standardButtons: Kirigami.Dialog.Ok | Kirigami.Dialog.Cancel
         onAccepted: {
             var mappingId = appManager1.createResultsCopyLink(targetFolder, move,
-                                                              !keepStructureBox.checked,
+                                                              resultsStructureCombo.currentIndex === 1,
                                                               deleteWhenDoneBox.checked)
             if (mappingId >= 0)
                 root.showBackupAndRun(mappingId)
@@ -2942,11 +2942,11 @@ Kirigami.ApplicationWindow {
                       .arg(newSearch1.properties.filesFoundNumber ?? 0)
                       .arg(resultsOptionsDialog.targetFolder)
             }
-            Controls.CheckBox {
-                id: keepStructureBox
-                Layout.fillWidth: true
-                text: qsTr("Keep folder structure")
-                checked: true
+            Controls.Label { text: qsTr("Folders"); opacity: 0.7 }
+            ComboBoxFitted {
+                id: resultsStructureCombo
+                model: [ qsTr("Mirror folder structure exactly (default)"),
+                         qsTr("All files in the same target folder") ]
             }
             Controls.CheckBox {
                 id: deleteWhenDoneBox

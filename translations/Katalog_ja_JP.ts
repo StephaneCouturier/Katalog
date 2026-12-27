@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5329"/>
+        <location line="+5341"/>
         <source>Search</source>
         <translation>検索</translation>
     </message>
     <message>
-        <location line="-5449"/>
+        <location line="-5461"/>
         <source>Stopped</source>
         <translation>停止</translation>
     </message>
@@ -63,23 +63,23 @@
         <location line="+37"/>
         <location line="+9"/>
         <location line="+31"/>
-        <location line="+389"/>
+        <location line="+401"/>
         <source>In Progress</source>
         <translation>進行中</translation>
     </message>
     <message>
-        <location line="-5330"/>
+        <location line="-5342"/>
         <location line="+4417"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
         <location line="+47"/>
-        <location line="+801"/>
+        <location line="+827"/>
         <source>Completed</source>
         <translation>完了</translation>
     </message>
     <message>
-        <location line="-4927"/>
+        <location line="-4953"/>
         <source>Empty database path provided</source>
         <translation>空のデータベースパスが指定されました</translation>
     </message>
@@ -262,7 +262,7 @@
         <translation>デバイスを複製できませんでした。</translation>
     </message>
     <message>
-        <location line="+1845"/>
+        <location line="+1871"/>
         <source>Catalog Archive</source>
         <translation>カタログのアーカイブ</translation>
     </message>
@@ -276,7 +276,7 @@
         <translation type="vanished">ソースディレクトリが存在しません。</translation>
     </message>
     <message>
-        <location line="-3158"/>
+        <location line="-3184"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -318,11 +318,12 @@ Choose a different name and try again.</source>
     </message>
     <message>
         <location line="+25"/>
+        <location line="+2787"/>
         <source>Deletion failed</source>
         <translation>削除に失敗しました</translation>
     </message>
     <message>
-        <location line="+147"/>
+        <location line="-2640"/>
         <source>Virtual</source>
         <translation>仮想</translation>
     </message>
@@ -528,13 +529,13 @@ Choose a different name.</source>
         <location line="+4"/>
         <location line="+30"/>
         <location line="+32"/>
-        <location line="+806"/>
+        <location line="+832"/>
         <location line="+8"/>
         <source>Error</source>
         <translation>エラー</translation>
     </message>
     <message>
-        <location line="-979"/>
+        <location line="-1005"/>
         <location line="+17"/>
         <location line="+29"/>
         <location line="+10"/>
@@ -550,25 +551,25 @@ Choose a different name.</source>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+743"/>
+        <location line="+769"/>
         <location line="+111"/>
         <source>Cancelled</source>
         <translation>キャンセル済み</translation>
     </message>
     <message>
-        <location line="-4276"/>
-        <location line="+4162"/>
+        <location line="-4302"/>
+        <location line="+4188"/>
         <source>Results Backup</source>
         <translation>結果のバックアップ</translation>
     </message>
     <message>
-        <location line="-4162"/>
-        <location line="+4161"/>
+        <location line="-4188"/>
+        <location line="+4187"/>
         <source>Results Archive</source>
         <translation>結果のアーカイブ</translation>
     </message>
     <message>
-        <location line="-3164"/>
+        <location line="-3190"/>
         <source>The source folder does not exist.</source>
         <translation>ソースフォルダが存在しません。</translation>
     </message>
@@ -613,59 +614,59 @@ Choose a different name.</source>
         <translation>ストレージデバイスではありません。</translation>
     </message>
     <message>
-        <location line="+171"/>
-        <location line="+51"/>
+        <location line="+172"/>
+        <location line="+58"/>
         <source>Provide a link name.</source>
         <translation>リンク名を入力してください。</translation>
     </message>
     <message>
-        <location line="-49"/>
-        <location line="+51"/>
+        <location line="-56"/>
+        <location line="+58"/>
         <source>Select a source catalog first.</source>
         <translation>最初にソースカタログを選択してください。</translation>
     </message>
     <message>
-        <location line="-49"/>
-        <location line="+51"/>
+        <location line="-56"/>
+        <location line="+58"/>
         <source>Select a target catalog first.</source>
         <translation>最初にターゲットカタログを選択してください。</translation>
     </message>
     <message>
-        <location line="-49"/>
-        <location line="+51"/>
+        <location line="-56"/>
+        <location line="+58"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
         <translation>別のソースまたはターゲットを選択してください（デバイスは自分自身にマッピングできません）。</translation>
     </message>
     <message>
-        <location line="-47"/>
+        <location line="-54"/>
         <location line="+14"/>
-        <location line="+15"/>
+        <location line="+16"/>
         <source>Failed to create link.</source>
         <translation>リンクを作成できませんでした。</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+28"/>
         <source>Failed to update link.</source>
         <translation>リンクを更新できませんでした。</translation>
     </message>
     <message>
-        <location line="+109"/>
+        <location line="+113"/>
         <location line="+2"/>
         <location line="+190"/>
-        <location line="+319"/>
+        <location line="+333"/>
         <source>Link not found.</source>
         <translation>リンクが見つかりません。</translation>
     </message>
     <message>
-        <location line="-496"/>
+        <location line="-510"/>
         <location line="+2"/>
-        <location line="+201"/>
+        <location line="+215"/>
         <location line="+305"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>ソースとターゲットはどちらもカタログデバイスである必要があります。</translation>
     </message>
     <message>
-        <location line="-464"/>
+        <location line="-478"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>移動</translation>
@@ -679,7 +680,7 @@ Choose a different name.</source>
     <message>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+313"/>
+        <location line="+327"/>
         <source>Conflict</source>
         <translation>競合</translation>
     </message>
@@ -849,7 +850,7 @@ Choose a different name.</source>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2892"/>
+        <location filename="../core/collection.cpp" line="+2893"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation>このフォルダにはメモリモードのコレクションファイルが含まれていますが、現在ファイルモードです。&lt;br/&gt;メモリモードに切り替えるか、別のフォルダを選択してください。</translation>
     </message>
@@ -885,12 +886,12 @@ Choose a different name.</source>
 <context>
     <name>DeviceListModel</name>
     <message>
-        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+92"/>
+        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+95"/>
         <source>files</source>
         <translation>ファイル</translation>
     </message>
     <message>
-        <location line="+163"/>
+        <location line="+165"/>
         <source>Collection</source>
         <translation>コレクション</translation>
     </message>
@@ -1106,7 +1107,7 @@ Choose a different name.</source>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+159"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
         <source>Select a Storage</source>
         <translation>ストレージを選択</translation>
     </message>
@@ -1579,7 +1580,22 @@ Do you want to save it anyway (the catalog would be empty)?</source>
 それでも保存しますか（カタログは空になります）？</translation>
     </message>
     <message>
-        <location line="-864"/>
+        <location line="+998"/>
+        <source>Folders</source>
+        <translation>フォルダ</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Mirror folder structure exactly (default)</source>
+        <translation>フォルダー構造を正確にミラーリング（デフォルト）</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All files in the same target folder</source>
+        <translation>すべてのファイルを同じターゲットフォルダに配置</translation>
+    </message>
+    <message>
+        <location line="-1866"/>
         <location line="+1101"/>
         <location line="+51"/>
         <source>Search</source>
@@ -1812,12 +1828,11 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>%1 件の結果すべてを %2 にコピーしますか？</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Keep folder structure</source>
-        <translation>フォルダー構造を保持</translation>
+        <translation type="vanished">フォルダー構造を保持</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+13"/>
         <source>Delete the link and its two catalogs when done</source>
         <translation>完了時にリンクとその2つのカタログを削除</translation>
     </message>
@@ -6594,12 +6609,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location line="+679"/>
+        <location line="+678"/>
         <source>Errors: %1</source>
         <translation>エラー: %1</translation>
     </message>
     <message>
-        <location line="-651"/>
+        <location line="-650"/>
         <source>Exported to: %1</source>
         <translation>エクスポート先: %1</translation>
     </message>
@@ -6633,18 +6648,18 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+6"/>
-        <location line="+266"/>
+        <location line="+267"/>
         <source>Source</source>
         <translation>ソース</translation>
     </message>
     <message>
-        <location line="-265"/>
-        <location line="+340"/>
+        <location line="-266"/>
+        <location line="+341"/>
         <source>Target</source>
         <translation>ターゲット</translation>
     </message>
     <message>
-        <location line="-319"/>
+        <location line="-320"/>
         <location line="+19"/>
         <source>Run listed links</source>
         <translation>リストのリンクを実行</translation>
@@ -6667,7 +6682,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">このリンクとその2つのカタログを削除しますか？ファイルは削除されません。</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+16"/>
         <source>Continue</source>
         <translation>続行</translation>
     </message>
@@ -6790,37 +6805,37 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>再開</translation>
     </message>
     <message>
-        <location line="+54"/>
+        <location line="+52"/>
         <source>Replicate folders</source>
         <translation>フォルダを複製</translation>
     </message>
     <message>
-        <location line="-535"/>
+        <location line="-533"/>
         <location line="+487"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location line="-560"/>
-        <location line="+266"/>
+        <location line="-561"/>
+        <location line="+267"/>
         <source>Catalog Backup</source>
         <translation>カタログのバックアップ</translation>
     </message>
     <message>
-        <location line="-265"/>
-        <location line="+263"/>
+        <location line="-266"/>
+        <location line="+264"/>
         <source>Catalog Archive</source>
         <translation>カタログのアーカイブ</translation>
     </message>
     <message>
-        <location line="-262"/>
-        <location line="+264"/>
+        <location line="-263"/>
+        <location line="+265"/>
         <source>Results Backup</source>
         <translation>結果のバックアップ</translation>
     </message>
     <message>
-        <location line="-263"/>
-        <location line="+262"/>
+        <location line="-264"/>
+        <location line="+263"/>
         <source>Results Archive</source>
         <translation>結果のアーカイブ</translation>
     </message>
@@ -6845,7 +6860,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>編集</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+5"/>
         <source>Duplicate</source>
         <translation>複製</translation>
     </message>
@@ -6854,7 +6869,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">ディレクトリを複製</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+19"/>
         <source>Replicate</source>
         <translation>複製</translation>
     </message>
@@ -6879,7 +6894,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>CSV にエクスポート</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+7"/>
         <source>Delete</source>
         <translation>削除</translation>
     </message>
@@ -6897,7 +6912,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+15"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
         <source>Add Link</source>
         <translation>リンクを追加</translation>
     </message>
@@ -6907,7 +6922,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>リンクを編集</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+63"/>
         <source>Save</source>
         <translation>保存</translation>
     </message>
@@ -6917,7 +6932,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location line="+100"/>
+        <location line="+102"/>
         <source>Name</source>
         <translation>名前</translation>
     </message>
@@ -6944,7 +6959,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">アーカイブ</translation>
     </message>
     <message>
-        <location line="-88"/>
+        <location line="-90"/>
         <source>Source</source>
         <translation>ソース</translation>
     </message>
@@ -6954,7 +6969,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>ソースカタログ</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+29"/>
         <source>Target</source>
         <translation>ターゲット</translation>
     </message>
@@ -6964,7 +6979,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>ターゲットカタログ</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+29"/>
         <source>Options</source>
         <translation>オプション</translation>
     </message>
@@ -6974,7 +6989,17 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>例: Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+19"/>
+        <source>Results Backup</source>
+        <translation>結果のバックアップ</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Results Archive</source>
+        <translation>結果のアーカイブ</translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Catalog Backup</source>
         <translation>カタログのバックアップ</translation>
     </message>
@@ -6989,14 +7014,24 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>フォルダ</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
+        <source>All files in the same target folder</source>
+        <translation>すべてのファイルを同じターゲットフォルダに配置</translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>Strict copy</source>
         <translation>厳密なコピー</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-11"/>
         <source>Mirror folder structure exactly (default)</source>
         <translation>フォルダー構造を正確にミラーリング（デフォルト）</translation>
+    </message>
+    <message>
+        <location line="+15"/>
+        <source>Keep multiple occurrences of the same file (name &amp; size)</source>
+        <translation>同じファイル（名前 &amp; サイズ）を複数保持</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7019,7 +7054,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>ソースモード</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>Scan source drive directly (requires connected source)</source>
         <translation>ソースドライブを直接スキャン（接続されたソースが必要）</translation>
     </message>
@@ -7028,7 +7063,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">ディレクトリ</translation>
     </message>
     <message>
-        <location line="-25"/>
+        <location line="-27"/>
         <source>Include empty</source>
         <translation>空のものを含める</translation>
     </message>
@@ -7409,12 +7444,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+4"/>
-        <location line="+362"/>
+        <location line="+364"/>
         <source>Type</source>
         <translation>タイプ</translation>
     </message>
     <message>
-        <location line="-300"/>
+        <location line="-302"/>
         <source>Name</source>
         <translation>名前</translation>
     </message>
@@ -7443,7 +7478,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>ソースパス</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+15"/>
         <location line="+135"/>
         <source>Select the path</source>
         <translation>パスを選択</translation>
@@ -7644,7 +7679,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>コメント 3</translation>
     </message>
     <message>
-        <location line="-349"/>
+        <location line="-351"/>
         <source>Picture</source>
         <translation>画像</translation>
     </message>
@@ -8121,12 +8156,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>チェックサムを検証</translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+131"/>
         <source>Checksum</source>
         <translation>チェックサム</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-188"/>
         <source>Copy folder name</source>
         <translation>フォルダ名をコピー</translation>
     </message>
@@ -8204,18 +8239,18 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>ファイルを削除</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+12"/>
         <source>Delete</source>
         <translation>削除</translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+88"/>
+        <location line="+89"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location line="-81"/>
+        <location line="-82"/>
         <source>File deleted</source>
         <translation>ファイルを削除しました</translation>
     </message>
@@ -8263,7 +8298,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>チェックサムの不一致</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+12"/>
         <source>Update Checksum</source>
         <translation>チェックサムを更新</translation>
     </message>
@@ -8339,13 +8374,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <name>PageSearchForm</name>
     <message>
         <location filename="../qt_quick/PageSearchForm.qml" line="+368"/>
-        <location line="+594"/>
+        <location line="+595"/>
         <location line="+18"/>
         <source>Select a date</source>
         <translation>日付を選択</translation>
     </message>
     <message>
-        <location line="-607"/>
+        <location line="-608"/>
         <source>Now</source>
         <translation>今</translation>
     </message>
@@ -8400,7 +8435,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>検索履歴</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+7"/>
         <source>Keep Last 10</source>
         <translation>最新の10件を保持</translation>
     </message>
@@ -8475,7 +8510,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4085"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4111"/>
         <source>Exact Phrase</source>
         <translation>完全一致</translation>
     </message>
@@ -8752,19 +8787,19 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location line="+1035"/>
+        <location line="+1037"/>
         <source>Open with</source>
         <translation>アプリケーションで開く</translation>
     </message>
     <message>
-        <location line="-1034"/>
-        <location line="+949"/>
+        <location line="-1036"/>
+        <location line="+951"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
         <translation>チェックサムを検証</translation>
     </message>
     <message>
-        <location line="-432"/>
+        <location line="-434"/>
         <location line="+53"/>
         <source>Calculate Checksum</source>
         <translation>チェックサムを計算</translation>
@@ -8780,7 +8815,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>チェックサム</translation>
     </message>
     <message>
-        <location line="+200"/>
+        <location line="+202"/>
         <source>Catalogs with results</source>
         <translation>結果を含むカタログ</translation>
     </message>
@@ -8792,12 +8827,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+17"/>
-        <location line="+76"/>
+        <location line="+99"/>
         <source>Select the path</source>
         <translation>パスを選択</translation>
     </message>
     <message>
-        <location line="-43"/>
+        <location line="-68"/>
         <source>Too many files to open at once: %1</source>
         <translation>一度に開くにはファイルが多すぎます: %1</translation>
     </message>
@@ -8807,12 +8842,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>アプリケーションを起動できませんでした: %1</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+55"/>
         <source>Application</source>
         <translation>アプリケーション</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Remove</source>
         <translation>削除</translation>
     </message>
@@ -8827,19 +8862,19 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>利用できない %1 個のファイルは除外されます。</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-65"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location line="-1129"/>
+        <location line="-1082"/>
         <location line="+640"/>
-        <location line="+305"/>
+        <location line="+307"/>
         <source>Move to Trash</source>
         <translation>ゴミ箱に移動</translation>
     </message>
     <message>
-        <location line="-1096"/>
+        <location line="-1098"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>デバイスがアクティブではありません。接続が解除されているか、パスが変更された可能性があります。</translation>
@@ -8856,12 +8891,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+2"/>
-        <location line="+776"/>
+        <location line="+778"/>
         <source>Delete</source>
         <translation>削除</translation>
     </message>
     <message>
-        <location line="-719"/>
+        <location line="-721"/>
         <source>Run process on all results</source>
         <translation>すべての結果でプロセスを実行</translation>
     </message>
@@ -9042,19 +9077,19 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>チェックサムの不一致</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+12"/>
         <source>Update Checksum</source>
         <translation>チェックサムを更新</translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+56"/>
-        <location line="+353"/>
+        <location line="+57"/>
+        <location line="+304"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location line="-398"/>
+        <location line="-350"/>
         <source>Checksum saved to database</source>
         <translation>チェックサムをデータベースに保存しました</translation>
     </message>
@@ -9079,7 +9114,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>ファイルを削除</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+23"/>
         <source>File deleted</source>
         <translation>ファイルを削除しました</translation>
     </message>

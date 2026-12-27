@@ -56,6 +56,18 @@ enum class ConflictMode {
     // RenameAlways= 3,  ///< (backlog) Always rename target + copy source, regardless of date.
 };
 
+/// Stored value of device_mapping.mapping_target_structure (SpecBackup.md BKP-C21)
+inline QString targetStructureToString(bool flat)
+{
+    return flat ? QStringLiteral("SameFolder") : QStringLiteral("Mirror");
+}
+
+/// True (flat) only for "SameFolder"; anything else, absent included, is Mirror
+inline bool targetStructureIsFlat(const QString &s)
+{
+    return s == QLatin1String("SameFolder");
+}
+
 inline QString conflictModeToString(ConflictMode mode)
 {
     switch (mode) {

@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5329"/>
+        <location line="+5341"/>
         <source>Search</source>
         <translation>Iskanje</translation>
     </message>
     <message>
-        <location line="-5449"/>
+        <location line="-5461"/>
         <source>Stopped</source>
         <translation>Ustavljeno</translation>
     </message>
@@ -63,23 +63,23 @@
         <location line="+37"/>
         <location line="+9"/>
         <location line="+31"/>
-        <location line="+389"/>
+        <location line="+401"/>
         <source>In Progress</source>
         <translation>V teku</translation>
     </message>
     <message>
-        <location line="-5330"/>
+        <location line="-5342"/>
         <location line="+4417"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
         <location line="+47"/>
-        <location line="+801"/>
+        <location line="+827"/>
         <source>Completed</source>
         <translation>Končano</translation>
     </message>
     <message>
-        <location line="-4927"/>
+        <location line="-4953"/>
         <source>Empty database path provided</source>
         <translation>Podana prazna pot do zbirke podatkov</translation>
     </message>
@@ -262,7 +262,7 @@
         <translation>Podvojitev naprave ni uspela.</translation>
     </message>
     <message>
-        <location line="+1845"/>
+        <location line="+1871"/>
         <source>Catalog Archive</source>
         <translation>Arhiv kataloga</translation>
     </message>
@@ -276,7 +276,7 @@
         <translation type="vanished">Izvorna mapa ne obstaja.</translation>
     </message>
     <message>
-        <location line="-3158"/>
+        <location line="-3184"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -318,11 +318,12 @@ Izberite drugo ime in poskusite znova.</translation>
     </message>
     <message>
         <location line="+25"/>
+        <location line="+2787"/>
         <source>Deletion failed</source>
         <translation>Brisanje neuspešno</translation>
     </message>
     <message>
-        <location line="+147"/>
+        <location line="-2640"/>
         <source>Virtual</source>
         <translation>Navidezno</translation>
     </message>
@@ -528,13 +529,13 @@ Izberite drugo ime.</translation>
         <location line="+4"/>
         <location line="+30"/>
         <location line="+32"/>
-        <location line="+806"/>
+        <location line="+832"/>
         <location line="+8"/>
         <source>Error</source>
         <translation>Napaka</translation>
     </message>
     <message>
-        <location line="-979"/>
+        <location line="-1005"/>
         <location line="+17"/>
         <location line="+29"/>
         <location line="+10"/>
@@ -550,25 +551,25 @@ Izberite drugo ime.</translation>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+743"/>
+        <location line="+769"/>
         <location line="+111"/>
         <source>Cancelled</source>
         <translation>Preklicano</translation>
     </message>
     <message>
-        <location line="-4276"/>
-        <location line="+4162"/>
+        <location line="-4302"/>
+        <location line="+4188"/>
         <source>Results Backup</source>
         <translation>Varnostna kopija rezultatov</translation>
     </message>
     <message>
-        <location line="-4162"/>
-        <location line="+4161"/>
+        <location line="-4188"/>
+        <location line="+4187"/>
         <source>Results Archive</source>
         <translation>Arhiv rezultatov</translation>
     </message>
     <message>
-        <location line="-3164"/>
+        <location line="-3190"/>
         <source>The source folder does not exist.</source>
         <translation>Izvorna mapa ne obstaja.</translation>
     </message>
@@ -613,59 +614,59 @@ Izberite drugo ime.</translation>
         <translation>Ni naprava za shranjevanje.</translation>
     </message>
     <message>
-        <location line="+171"/>
-        <location line="+51"/>
+        <location line="+172"/>
+        <location line="+58"/>
         <source>Provide a link name.</source>
         <translation>Navedite ime povezave.</translation>
     </message>
     <message>
-        <location line="-49"/>
-        <location line="+51"/>
+        <location line="-56"/>
+        <location line="+58"/>
         <source>Select a source catalog first.</source>
         <translation>Najprej izberite izvorni katalog.</translation>
     </message>
     <message>
-        <location line="-49"/>
-        <location line="+51"/>
+        <location line="-56"/>
+        <location line="+58"/>
         <source>Select a target catalog first.</source>
         <translation>Najprej izberite ciljni katalog.</translation>
     </message>
     <message>
-        <location line="-49"/>
-        <location line="+51"/>
+        <location line="-56"/>
+        <location line="+58"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
         <translation>Izberi drug vir ali cilj (naprava se ne sme preslikati sama nase).</translation>
     </message>
     <message>
-        <location line="-47"/>
+        <location line="-54"/>
         <location line="+14"/>
-        <location line="+15"/>
+        <location line="+16"/>
         <source>Failed to create link.</source>
         <translation>Ustvarjanje povezave ni uspelo.</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+28"/>
         <source>Failed to update link.</source>
         <translation>Povezave ni bilo mogoče posodobiti.</translation>
     </message>
     <message>
-        <location line="+109"/>
+        <location line="+113"/>
         <location line="+2"/>
         <location line="+190"/>
-        <location line="+319"/>
+        <location line="+333"/>
         <source>Link not found.</source>
         <translation>Povezava ni najdena.</translation>
     </message>
     <message>
-        <location line="-496"/>
+        <location line="-510"/>
         <location line="+2"/>
-        <location line="+201"/>
+        <location line="+215"/>
         <location line="+305"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation>Vir in cilj morata biti katalogski napravi.</translation>
     </message>
     <message>
-        <location line="-464"/>
+        <location line="-478"/>
         <location line="+7"/>
         <source>Move</source>
         <translation>Premakni</translation>
@@ -679,7 +680,7 @@ Izberite drugo ime.</translation>
     <message>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+313"/>
+        <location line="+327"/>
         <source>Conflict</source>
         <translation>Konflikt</translation>
     </message>
@@ -849,7 +850,7 @@ Izberite drugo ime.</translation>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2892"/>
+        <location filename="../core/collection.cpp" line="+2893"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation>Ta mapa vsebuje datoteke zbirke v načinu pomnilnika, vendar ste trenutno v načinu datoteke.&lt;br/&gt;Preklopite v način pomnilnika ali izberite drugo mapo.</translation>
     </message>
@@ -885,12 +886,12 @@ Izberite drugo ime.</translation>
 <context>
     <name>DeviceListModel</name>
     <message>
-        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+92"/>
+        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+95"/>
         <source>files</source>
         <translation>datoteke</translation>
     </message>
     <message>
-        <location line="+163"/>
+        <location line="+165"/>
         <source>Collection</source>
         <translation>Zbirka</translation>
     </message>
@@ -1106,7 +1107,7 @@ Izberite drugo ime.</translation>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+159"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
         <source>Select a Storage</source>
         <translation>Izberite napravo za shranjevanje</translation>
     </message>
@@ -1579,7 +1580,22 @@ To lahko pomeni, da je vir prazen ali pa naprava ni priklopljena v to mapo.
 Ali ga vseeno želite shraniti (katalog bi bil prazen)?</translation>
     </message>
     <message>
-        <location line="-864"/>
+        <location line="+998"/>
+        <source>Folders</source>
+        <translation>Mape</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Mirror folder structure exactly (default)</source>
+        <translation>Natančno zrcali strukturo map (privzeto)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All files in the same target folder</source>
+        <translation>Vse datoteke v isti ciljni mapi</translation>
+    </message>
+    <message>
+        <location line="-1866"/>
         <location line="+1101"/>
         <location line="+51"/>
         <source>Search</source>
@@ -1812,12 +1828,11 @@ Ali ga vseeno želite shraniti (katalog bi bil prazen)?</translation>
         <translation>Kopiram vseh %1 rezultatov v %2?</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Keep folder structure</source>
-        <translation>Ohrani strukturo map</translation>
+        <translation type="vanished">Ohrani strukturo map</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+13"/>
         <source>Delete the link and its two catalogs when done</source>
         <translation>Po končanju izbriši povezavo in njena dva kataloga</translation>
     </message>
@@ -6596,12 +6611,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     </message>
     <message>
         <location line="+1"/>
-        <location line="+679"/>
+        <location line="+678"/>
         <source>Errors: %1</source>
         <translation>Napake: %1</translation>
     </message>
     <message>
-        <location line="-651"/>
+        <location line="-650"/>
         <source>Exported to: %1</source>
         <translation>Izvoženo v: %1</translation>
     </message>
@@ -6635,18 +6650,18 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     </message>
     <message>
         <location line="+6"/>
-        <location line="+266"/>
+        <location line="+267"/>
         <source>Source</source>
         <translation>Vir</translation>
     </message>
     <message>
-        <location line="-265"/>
-        <location line="+340"/>
+        <location line="-266"/>
+        <location line="+341"/>
         <source>Target</source>
         <translation>Cilj</translation>
     </message>
     <message>
-        <location line="-319"/>
+        <location line="-320"/>
         <location line="+19"/>
         <source>Run listed links</source>
         <translation>Zaženi navedene povezave</translation>
@@ -6669,7 +6684,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation type="vanished">Izbrišem to povezavo in njena dva kataloga? Nobena datoteka ni izbrisana.</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+16"/>
         <source>Continue</source>
         <translation>Nadaljuj</translation>
     </message>
@@ -6792,37 +6807,37 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Nadaljuj</translation>
     </message>
     <message>
-        <location line="+54"/>
+        <location line="+52"/>
         <source>Replicate folders</source>
         <translation>Repliciraj mape</translation>
     </message>
     <message>
-        <location line="-535"/>
+        <location line="-533"/>
         <location line="+487"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
     </message>
     <message>
-        <location line="-560"/>
-        <location line="+266"/>
+        <location line="-561"/>
+        <location line="+267"/>
         <source>Catalog Backup</source>
         <translation>Varnostna kopija kataloga</translation>
     </message>
     <message>
-        <location line="-265"/>
-        <location line="+263"/>
+        <location line="-266"/>
+        <location line="+264"/>
         <source>Catalog Archive</source>
         <translation>Arhiv kataloga</translation>
     </message>
     <message>
-        <location line="-262"/>
-        <location line="+264"/>
+        <location line="-263"/>
+        <location line="+265"/>
         <source>Results Backup</source>
         <translation>Varnostna kopija rezultatov</translation>
     </message>
     <message>
-        <location line="-263"/>
-        <location line="+262"/>
+        <location line="-264"/>
+        <location line="+263"/>
         <source>Results Archive</source>
         <translation>Arhiv rezultatov</translation>
     </message>
@@ -6847,7 +6862,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Uredi</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+5"/>
         <source>Duplicate</source>
         <translation>Podvoji</translation>
     </message>
@@ -6856,7 +6871,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation type="vanished">Repliciraj mape</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+19"/>
         <source>Replicate</source>
         <translation>Repliciraj</translation>
     </message>
@@ -6881,7 +6896,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Izvozi v CSV</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+7"/>
         <source>Delete</source>
         <translation>Izbriši</translation>
     </message>
@@ -6899,7 +6914,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+15"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
         <source>Add Link</source>
         <translation>Dodaj povezavo</translation>
     </message>
@@ -6909,7 +6924,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Uredi povezavo</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+63"/>
         <source>Save</source>
         <translation>Shrani</translation>
     </message>
@@ -6919,7 +6934,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Prekliči</translation>
     </message>
     <message>
-        <location line="+100"/>
+        <location line="+102"/>
         <source>Name</source>
         <translation>Ime</translation>
     </message>
@@ -6946,7 +6961,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation type="vanished">Arhiv</translation>
     </message>
     <message>
-        <location line="-88"/>
+        <location line="-90"/>
         <source>Source</source>
         <translation>Vir</translation>
     </message>
@@ -6956,7 +6971,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Izvorni katalog</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+29"/>
         <source>Target</source>
         <translation>Cilj</translation>
     </message>
@@ -6966,7 +6981,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Ciljni katalog</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+29"/>
         <source>Options</source>
         <translation>Možnosti</translation>
     </message>
@@ -6976,7 +6991,17 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>npr. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+19"/>
+        <source>Results Backup</source>
+        <translation>Varnostna kopija rezultatov</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Results Archive</source>
+        <translation>Arhiv rezultatov</translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Catalog Backup</source>
         <translation>Varnostna kopija kataloga</translation>
     </message>
@@ -6991,14 +7016,24 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Mape</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
+        <source>All files in the same target folder</source>
+        <translation>Vse datoteke v isti ciljni mapi</translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>Strict copy</source>
         <translation>Strogo kopiranje</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-11"/>
         <source>Mirror folder structure exactly (default)</source>
         <translation>Natančno zrcali strukturo map (privzeto)</translation>
+    </message>
+    <message>
+        <location line="+15"/>
+        <source>Keep multiple occurrences of the same file (name &amp; size)</source>
+        <translation>Ohrani več pojavitev iste datoteke (ime &amp; velikost)</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7021,7 +7056,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Izvorni način</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>Scan source drive directly (requires connected source)</source>
         <translation>Neposredno preglej izvorni pogon (zahteva povezan vir)</translation>
     </message>
@@ -7030,7 +7065,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation type="vanished">Imeniki</translation>
     </message>
     <message>
-        <location line="-25"/>
+        <location line="-27"/>
         <source>Include empty</source>
         <translation>Vključi prazne</translation>
     </message>
@@ -7411,12 +7446,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     </message>
     <message>
         <location line="+4"/>
-        <location line="+362"/>
+        <location line="+364"/>
         <source>Type</source>
         <translation>Tip</translation>
     </message>
     <message>
-        <location line="-300"/>
+        <location line="-302"/>
         <source>Name</source>
         <translation>Ime</translation>
     </message>
@@ -7445,7 +7480,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Izvorna pot</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+15"/>
         <location line="+135"/>
         <source>Select the path</source>
         <translation>Izberi pot</translation>
@@ -7646,7 +7681,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Komentar 3</translation>
     </message>
     <message>
-        <location line="-349"/>
+        <location line="-351"/>
         <source>Picture</source>
         <translation>Slika</translation>
     </message>
@@ -8123,12 +8158,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Preveri nadzorno vsoto</translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+131"/>
         <source>Checksum</source>
         <translation>Nadzorna vsota</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-188"/>
         <source>Copy folder name</source>
         <translation>Kopiraj ime mape</translation>
     </message>
@@ -8206,18 +8241,18 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Izbriši datoteko</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+12"/>
         <source>Delete</source>
         <translation>Izbriši</translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+88"/>
+        <location line="+89"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
     </message>
     <message>
-        <location line="-81"/>
+        <location line="-82"/>
         <source>File deleted</source>
         <translation>Datoteka izbrisana</translation>
     </message>
@@ -8265,7 +8300,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Neujemanje nadzorne vsote</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+12"/>
         <source>Update Checksum</source>
         <translation>Posodobi nadzorno vsoto</translation>
     </message>
@@ -8341,13 +8376,13 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     <name>PageSearchForm</name>
     <message>
         <location filename="../qt_quick/PageSearchForm.qml" line="+368"/>
-        <location line="+594"/>
+        <location line="+595"/>
         <location line="+18"/>
         <source>Select a date</source>
         <translation>Izberite datum</translation>
     </message>
     <message>
-        <location line="-607"/>
+        <location line="-608"/>
         <source>Now</source>
         <translation>Zdaj</translation>
     </message>
@@ -8402,7 +8437,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Zgodovina iskanja</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+7"/>
         <source>Keep Last 10</source>
         <translation>Obdrži zadnjih 10</translation>
     </message>
@@ -8477,7 +8512,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4085"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4111"/>
         <source>Exact Phrase</source>
         <translation>Natančna fraza</translation>
     </message>
@@ -8754,19 +8789,19 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     </message>
     <message>
         <location line="+1"/>
-        <location line="+1035"/>
+        <location line="+1037"/>
         <source>Open with</source>
         <translation>Odpri s programom</translation>
     </message>
     <message>
-        <location line="-1034"/>
-        <location line="+949"/>
+        <location line="-1036"/>
+        <location line="+951"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
         <translation>Preveri nadzorne vsote</translation>
     </message>
     <message>
-        <location line="-432"/>
+        <location line="-434"/>
         <location line="+53"/>
         <source>Calculate Checksum</source>
         <translation>Izračunaj nadzorno vsoto</translation>
@@ -8782,7 +8817,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Nadzorna vsota</translation>
     </message>
     <message>
-        <location line="+200"/>
+        <location line="+202"/>
         <source>Catalogs with results</source>
         <translation>Katalogi z rezultati</translation>
     </message>
@@ -8794,12 +8829,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     </message>
     <message>
         <location line="+17"/>
-        <location line="+76"/>
+        <location line="+99"/>
         <source>Select the path</source>
         <translation>Izberi pot</translation>
     </message>
     <message>
-        <location line="-43"/>
+        <location line="-68"/>
         <source>Too many files to open at once: %1</source>
         <translation>Preveč datotek za hkratno odpiranje: %1</translation>
     </message>
@@ -8809,12 +8844,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Programa ni bilo mogoče zagnati: %1</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+55"/>
         <source>Application</source>
         <translation>Program</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Remove</source>
         <translation>Odstrani</translation>
     </message>
@@ -8829,19 +8864,19 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Datoteke, ki niso na voljo, bodo izpuščene: %1</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-65"/>
         <source>OK</source>
         <translation>V redu</translation>
     </message>
     <message>
-        <location line="-1129"/>
+        <location line="-1082"/>
         <location line="+640"/>
-        <location line="+305"/>
+        <location line="+307"/>
         <source>Move to Trash</source>
         <translation>Premakni v smeti</translation>
     </message>
     <message>
-        <location line="-1096"/>
+        <location line="-1098"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Naprava ni aktivna. Morda je odklopljena ali pa se je spremenila njena pot.</translation>
@@ -8858,12 +8893,12 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
     </message>
     <message>
         <location line="+2"/>
-        <location line="+776"/>
+        <location line="+778"/>
         <source>Delete</source>
         <translation>Izbriši</translation>
     </message>
     <message>
-        <location line="-719"/>
+        <location line="-721"/>
         <source>Run process on all results</source>
         <translation>Zaženi proces na vseh rezultatih</translation>
     </message>
@@ -9044,19 +9079,19 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Neujemanje nadzorne vsote</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+12"/>
         <source>Update Checksum</source>
         <translation>Posodobi nadzorno vsoto</translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+56"/>
-        <location line="+353"/>
+        <location line="+57"/>
+        <location line="+304"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
     </message>
     <message>
-        <location line="-398"/>
+        <location line="-350"/>
         <source>Checksum saved to database</source>
         <translation>Nadzorna vsota shranjena v zbirko podatkov</translation>
     </message>
@@ -9081,7 +9116,7 @@ Preverite, ali je izvorna mapa (%1) pravilna ali ali je naprava priklopljena v i
         <translation>Izbriši datoteko</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+23"/>
         <source>File deleted</source>
         <translation>Datoteka izbrisana</translation>
     </message>

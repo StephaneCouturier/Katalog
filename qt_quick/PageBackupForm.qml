@@ -801,12 +801,11 @@ ColumnLayout {
 
                         Controls.Menu {
                             id: moreMenu
-                            // Results links only offer Duplicate, Export to CSV and Delete for now (BKP-F32, BKP-F41)
+                            // Results links do not offer Replicate folders or Invert (BKP-F32, BKP-F41)
                             readonly property bool resultsCopy: modelData.mappingType === "ResultsCopy"
                                                          || modelData.mappingType === "ResultsArchive"
                             Controls.MenuItem {
                                 text: qsTr("Edit")
-                                enabled: !moreMenu.resultsCopy
                                 icon.name: "document-edit"
                                 onTriggered: root.requestEditMapping(modelData)
                             }

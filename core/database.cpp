@@ -400,7 +400,7 @@ QString Database::getSQLCreateTableBackupMapping(DatabaseType databaseType)
                     mapping_source_mode                   TEXT DEFAULT 'Catalog',
                     mapping_include_empty_dirs            INTEGER DEFAULT 1,
                     mapping_source_collection             TEXT,
-                    mapping_flat                          INTEGER DEFAULT 0)
+                    mapping_target_structure              TEXT DEFAULT 'Mirror')
             )").arg(autoIncrementSyntax, largeNumeric);
 }
 
@@ -1404,13 +1404,14 @@ QSqlError Database::runMigration_3_1(const QString &connectionName)
     // every step below must be harmless to repeat.
 
     // Results Backup / Results Archive folder layout (SpecBackup.md BKP-F38, BKP-C21):
-    // 0 = full hierarchy (BKP-F33), 1 = flat. Default 0 keeps every existing link as it was.
+    // Mirror = full hierarchy (BKP-F33), SameFolder = flat. Default Mirror keeps every
+    // existing link as it was.
     QStringList mappingColumns = getTableColumns(connectionName, "device_mapping");
-    if (!mappingColumns.contains("mapping_flat")) {
+    if (!mappingColumns.contains("mapping_target_structure")) {
         QSqlError err = executeSql(connectionName,
-            "ALTER TABLE device_mapping ADD COLUMN mapping_flat INTEGER DEFAULT 0");
+            "ALTER TABLE device_mapping ADD COLUMN mapping_target_structure TEXT DEFAULT 'Mirror'");
         if (err.type() != QSqlError::NoError) {
-            qWarning() << "WARNING: Failed to add mapping_flat column:" << err.text();
+            qWarning() << "WARNING: Failed to add mapping_target_structure column:" << err.text();
             return err;
         }
     }

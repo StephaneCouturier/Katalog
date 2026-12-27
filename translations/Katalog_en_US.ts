@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+110"/>
         <location line="+14"/>
-        <location line="+5329"/>
+        <location line="+5341"/>
         <source>Search</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-5449"/>
+        <location line="-5461"/>
         <source>Stopped</source>
         <translation type="unfinished"></translation>
     </message>
@@ -63,23 +63,23 @@
         <location line="+37"/>
         <location line="+9"/>
         <location line="+31"/>
-        <location line="+389"/>
+        <location line="+401"/>
         <source>In Progress</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-5330"/>
+        <location line="-5342"/>
         <location line="+4417"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
         <location line="+47"/>
-        <location line="+801"/>
+        <location line="+827"/>
         <source>Completed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-4927"/>
+        <location line="-4953"/>
         <source>Empty database path provided</source>
         <translation type="unfinished"></translation>
     </message>
@@ -132,12 +132,12 @@
     </message>
     <message>
         <location line="+4"/>
-        <location line="+4161"/>
+        <location line="+4187"/>
         <source>Results Archive</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-3742"/>
+        <location line="-3768"/>
         <source>Case sensitive</source>
         <translation type="unfinished"></translation>
     </message>
@@ -293,11 +293,12 @@ Choose a different name and try again.</source>
     </message>
     <message>
         <location line="+25"/>
+        <location line="+2787"/>
         <source>Deletion failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+147"/>
+        <location line="-2640"/>
         <source>Virtual</source>
         <translation type="unfinished"></translation>
     </message>
@@ -427,7 +428,7 @@ Choose a different name.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1522"/>
+        <location line="+1548"/>
         <source>Catalog Archive</source>
         <translation type="unfinished"></translation>
     </message>
@@ -437,7 +438,7 @@ Choose a different name.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-1544"/>
+        <location line="-1570"/>
         <location line="+1"/>
         <location line="+21"/>
         <location line="+1"/>
@@ -505,13 +506,13 @@ Choose a different name.</source>
         <location line="+4"/>
         <location line="+30"/>
         <location line="+32"/>
-        <location line="+806"/>
+        <location line="+832"/>
         <location line="+8"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-979"/>
+        <location line="-1005"/>
         <location line="+17"/>
         <location line="+29"/>
         <location line="+10"/>
@@ -527,19 +528,19 @@ Choose a different name.</source>
         <location line="+26"/>
         <location line="+17"/>
         <location line="+50"/>
-        <location line="+743"/>
+        <location line="+769"/>
         <location line="+111"/>
         <source>Cancelled</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-4276"/>
-        <location line="+4162"/>
+        <location line="-4302"/>
+        <location line="+4188"/>
         <source>Results Backup</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-3165"/>
+        <location line="-3191"/>
         <source>The source folder does not exist.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -584,59 +585,59 @@ Choose a different name.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+171"/>
-        <location line="+51"/>
+        <location line="+172"/>
+        <location line="+58"/>
         <source>Provide a link name.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-49"/>
-        <location line="+51"/>
+        <location line="-56"/>
+        <location line="+58"/>
         <source>Select a source catalog first.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-49"/>
-        <location line="+51"/>
+        <location line="-56"/>
+        <location line="+58"/>
         <source>Select a target catalog first.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-49"/>
-        <location line="+51"/>
+        <location line="-56"/>
+        <location line="+58"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-47"/>
+        <location line="-54"/>
         <location line="+14"/>
-        <location line="+15"/>
+        <location line="+16"/>
         <source>Failed to create link.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+28"/>
         <source>Failed to update link.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+109"/>
+        <location line="+113"/>
         <location line="+2"/>
         <location line="+190"/>
-        <location line="+319"/>
+        <location line="+333"/>
         <source>Link not found.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-496"/>
+        <location line="-510"/>
         <location line="+2"/>
-        <location line="+201"/>
+        <location line="+215"/>
         <location line="+305"/>
         <source>Both source and target must be Catalog devices.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-464"/>
+        <location line="-478"/>
         <location line="+7"/>
         <source>Move</source>
         <translation type="unfinished"></translation>
@@ -650,7 +651,7 @@ Choose a different name.</source>
     <message>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+313"/>
+        <location line="+327"/>
         <source>Conflict</source>
         <translation type="unfinished"></translation>
     </message>
@@ -812,7 +813,7 @@ Choose a different name.</source>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2892"/>
+        <location filename="../core/collection.cpp" line="+2893"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -848,12 +849,12 @@ Choose a different name.</source>
 <context>
     <name>DeviceListModel</name>
     <message>
-        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+92"/>
+        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+95"/>
         <source>files</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+163"/>
+        <location line="+165"/>
         <source>Collection</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1069,7 +1070,7 @@ Choose a different name.</source>
 <context>
     <name>DeviceTreeComboBox</name>
     <message>
-        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+159"/>
+        <location filename="../qt_quick/DeviceTreeComboBox.qml" line="+163"/>
         <source>Select a Storage</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1525,7 +1526,22 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-864"/>
+        <location line="+998"/>
+        <source>Folders</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Mirror folder structure exactly (default)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All files in the same target folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-1866"/>
         <location line="+1101"/>
         <location line="+51"/>
         <source>Search</source>
@@ -1729,12 +1745,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+7"/>
-        <source>Keep folder structure</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+6"/>
+        <location line="+13"/>
         <source>Delete the link and its two catalogs when done</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6248,12 +6259,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location line="+679"/>
+        <location line="+678"/>
         <source>Errors: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-651"/>
+        <location line="-650"/>
         <source>Exported to: %1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6270,29 +6281,29 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="-17"/>
-        <location line="+262"/>
+        <location line="+263"/>
         <source>Results Archive</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-250"/>
+        <location line="-251"/>
         <source>Filter</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+266"/>
+        <location line="+267"/>
         <source>Source</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-265"/>
-        <location line="+340"/>
+        <location line="-266"/>
+        <location line="+341"/>
         <source>Target</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-319"/>
+        <location line="-320"/>
         <location line="+19"/>
         <source>Run listed links</source>
         <translation type="unfinished"></translation>
@@ -6303,7 +6314,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+16"/>
         <source>Continue</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6426,31 +6437,31 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+54"/>
+        <location line="+52"/>
         <source>Replicate folders</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-535"/>
+        <location line="-533"/>
         <location line="+487"/>
         <source>Cancel</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-560"/>
-        <location line="+266"/>
+        <location line="-561"/>
+        <location line="+267"/>
         <source>Catalog Backup</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-265"/>
-        <location line="+263"/>
+        <location line="-266"/>
+        <location line="+264"/>
         <source>Catalog Archive</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-262"/>
-        <location line="+264"/>
+        <location line="-263"/>
+        <location line="+265"/>
         <source>Results Backup</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6475,12 +6486,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+5"/>
         <source>Duplicate</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+19"/>
         <source>Replicate</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6505,7 +6516,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+7"/>
         <source>Delete</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6523,7 +6534,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageBackupMappingForm</name>
     <message>
-        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+15"/>
+        <location filename="../qt_quick/PageBackupMappingForm.qml" line="+19"/>
         <source>Add Link</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6533,7 +6544,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+63"/>
         <source>Save</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6543,7 +6554,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+100"/>
+        <location line="+102"/>
         <source>Name</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6558,7 +6569,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-88"/>
+        <location line="-90"/>
         <source>Source</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6568,7 +6579,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+29"/>
         <source>Target</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6578,7 +6589,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+29"/>
         <source>Options</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6588,7 +6599,17 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+19"/>
+        <source>Results Backup</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Results Archive</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Catalog Backup</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6603,13 +6624,23 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
+        <source>All files in the same target folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>Strict copy</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-11"/>
         <source>Mirror folder structure exactly (default)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+15"/>
+        <source>Keep multiple occurrences of the same file (name &amp; size)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -6633,12 +6664,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>Scan source drive directly (requires connected source)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-25"/>
+        <location line="-27"/>
         <source>Include empty</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6990,12 +7021,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+4"/>
-        <location line="+362"/>
+        <location line="+364"/>
         <source>Type</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-300"/>
+        <location line="-302"/>
         <source>Name</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7020,7 +7051,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+15"/>
         <location line="+135"/>
         <source>Select the path</source>
         <translation type="unfinished"></translation>
@@ -7201,7 +7232,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-349"/>
+        <location line="-351"/>
         <source>Picture</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7653,12 +7684,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+131"/>
         <source>Checksum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-188"/>
         <source>Copy folder name</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7725,18 +7756,18 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+12"/>
         <source>Delete</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+88"/>
+        <location line="+89"/>
         <source>Cancel</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-81"/>
+        <location line="-82"/>
         <source>File deleted</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7778,7 +7809,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+12"/>
         <source>Update Checksum</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7850,13 +7881,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <name>PageSearchForm</name>
     <message>
         <location filename="../qt_quick/PageSearchForm.qml" line="+368"/>
-        <location line="+594"/>
+        <location line="+595"/>
         <location line="+18"/>
         <source>Select a date</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-607"/>
+        <location line="-608"/>
         <source>Now</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7911,7 +7942,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+7"/>
         <source>Keep Last 10</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7986,7 +8017,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4085"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4111"/>
         <source>Exact Phrase</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8253,13 +8284,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+4"/>
-        <location line="+949"/>
+        <location line="+951"/>
         <location line="+56"/>
         <source>Verify Checksums</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-432"/>
+        <location line="-434"/>
         <location line="+53"/>
         <source>Calculate Checksum</source>
         <translation type="unfinished"></translation>
@@ -8275,7 +8306,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+200"/>
+        <location line="+202"/>
         <source>Catalogs with results</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8286,14 +8317,14 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-1003"/>
+        <location line="-1005"/>
         <location line="+640"/>
-        <location line="+305"/>
+        <location line="+307"/>
         <source>Move to Trash</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-1096"/>
+        <location line="-1098"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation type="unfinished"></translation>
@@ -8305,12 +8336,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+2"/>
-        <location line="+776"/>
+        <location line="+778"/>
         <source>Delete</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-719"/>
+        <location line="-721"/>
         <source>Run process on all results</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8424,12 +8455,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location line="+1035"/>
+        <location line="+1037"/>
         <source>Open with</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-440"/>
+        <location line="-442"/>
         <source>Copy Checksum</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8480,19 +8511,19 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+12"/>
         <source>Update Checksum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+56"/>
-        <location line="+353"/>
+        <location line="+57"/>
+        <location line="+304"/>
         <source>Cancel</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-398"/>
+        <location line="-350"/>
         <source>Checksum saved to database</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8517,7 +8548,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+23"/>
         <source>File deleted</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8560,12 +8591,12 @@ Errors: %3</source>
     </message>
     <message>
         <location line="+28"/>
-        <location line="+76"/>
+        <location line="+99"/>
         <source>Select the path</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-43"/>
+        <location line="-68"/>
         <source>Too many files to open at once: %1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8575,12 +8606,12 @@ Errors: %3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+55"/>
         <source>Application</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Remove</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8595,12 +8626,12 @@ Errors: %3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-65"/>
         <source>OK</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-183"/>
+        <location line="-134"/>
         <source>Delete Files</source>
         <translation type="unfinished"></translation>
     </message>

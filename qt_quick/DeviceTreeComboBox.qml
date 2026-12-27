@@ -22,6 +22,10 @@ Controls.Button {
     property string selectedDeviceType: ""
     property bool   storageOnly:        false
     property bool   catalogOnly:        false
+    // Show only the catalogs made from search results (source of a Results link, BKP-F24)
+    property bool   searchResultsOnly:  false
+    // Hide those same catalogs (target of a Results link, BKP-F24)
+    property bool   hideSearchResults:  false
     property bool   hideCatalogs:       false
     property bool   hideStorages:       false
     // Restrict selectable parents to a single device group (0=Physical, 1=Virtual);
@@ -250,8 +254,11 @@ Controls.Button {
                     required property int    level
                     required property string type
                     required property int    groupId
+                    required property bool   isSearchResults
 
                     visible:     !(control.hideCatalogs && type === "Catalog")
+                                 && (!control.searchResultsOnly || isSearchResults)
+                                 && !(control.hideSearchResults && isSearchResults)
                                  && !(control.hideStorages && type === "Storage")
                                  && (control.groupFilter < 0 || groupId === control.groupFilter)
                                  && deviceId !== control.excludeDeviceId

@@ -366,10 +366,13 @@ for the flat choice of results links (`SpecBackup.md` `BKP-F38`, `BKP-C21`).
 
 | Change | Table / column | Note |
 |---|---|---|
-| Added | `device_mapping.mapping_flat INTEGER DEFAULT 0` (0 = full hierarchy, 1 = flat) | Added by `Database::runMigration_3_1` (gated `< 3.1`, skipped when the column exists, stamps 3.1); in `getSQLCreateTableDeviceMapping`. Default = full hierarchy, so existing links are unchanged with no data rewrite; read only by `ResultsCopy` / `ResultsArchive` links (`BKP-C21`) |
+| Added [Planned] | `device_mapping.mapping_target_structure`, text, default `Mirror` (`Mirror` = full hierarchy, `SameFolder` = flat) | Added by `Database::runMigration_3_1` (gated `< 3.1`, skipped when the column exists, stamps 3.1); in `getSQLCreateTableDeviceMapping`. Default = full hierarchy, so existing links are unchanged with no data rewrite; read only by `ResultsCopy` / `ResultsArchive` links (`BKP-C21`) |
 
-- **Memory mode:** `device_mapping.csv` gains field 12 `flat` after `include_empty_dirs`;
-  absent (files written by 3.0 or older) → 0, full hierarchy.
+- **Replaces `mapping_flat`** (INTEGER 0/1), which only 3.1 development builds created
+  (decided by the user 2026-12-27, issue #840). Collections already stamped 3.1 by such a
+  build get no carry-over code: they need a manual step.
+- **Memory mode:** `device_mapping.csv` gains field 12, the text value, after
+  `include_empty_dirs`; absent (files written by 3.0 or older) or unknown → `Mirror`.
 - **New collections** (`Collection` load of an empty folder) are stamped 3.1.
 - **Collection import** keeps the flat choice; a source collection older than 3.1
   (no column) gives full hierarchy, through a fallback query.

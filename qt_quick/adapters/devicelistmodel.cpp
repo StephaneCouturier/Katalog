@@ -47,6 +47,8 @@ QVariant DeviceListModel::data(const QModelIndex &index, int role) const
         return device.externalId;
     case SingleCatalogIdRole:
         return device.singleCatalogId;
+    case SearchResultsRole:
+        return device.isSearchResults;
     default:
         return QVariant();
     }
@@ -66,6 +68,7 @@ QHash<int, QByteArray> DeviceListModel::roleNames() const
     roles[GroupIdRole] = "groupId";
     roles[ExternalIdRole] = "externalId";
     roles[SingleCatalogIdRole] = "singleCatalogId";
+    roles[SearchResultsRole] = "isSearchResults";
     return roles;
 }
 
@@ -207,6 +210,8 @@ void DeviceListModel::loadDevicesFromDatabase()
         dev.totalSpace     = node.totalSpace;
         dev.freeSpace      = node.freeSpace;
         dev.isActive       = node.isActive;
+        dev.isSearchResults = node.type == QLatin1String("Catalog")
+                              && node.path == QLatin1String("EXPORT");
         childrenOf[node.parentId].append(dev);
     }
 

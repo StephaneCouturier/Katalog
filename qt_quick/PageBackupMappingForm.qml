@@ -11,6 +11,10 @@ ScrollablePageFitted {
     property int editMappingId: -1
     // Initial values used to pre-fill the form when editing (set via showLayer props).
     property var mappingData: null
+    // Editing a Results Backup or Results Archive link
+    readonly property bool resultsLink: mappingData !== null
+                                        && (mappingData.mappingType === "ResultsCopy"
+                                            || mappingData.mappingType === "ResultsArchive")
 
     title: editMappingId < 0 ? qsTr("Add Link") : qsTr("Edit Link")
 
@@ -26,6 +30,7 @@ ScrollablePageFitted {
             if (ci >= 0) conflictModeCombo.currentIndex = ci
             sourceDriveCheck.checked = mappingData.sourceDrive
             includeEmptyDirsCheck.checked = mappingData.includeEmptyDirs
+            structureCombo.currentIndex = mappingData.flat ? 1 : 0
         }
     }
 
@@ -58,7 +63,8 @@ ScrollablePageFitted {
                 strict,
                 conflictModeCombo.currentValue,
                 sourceDriveCheck.checked,
-                includeEmptyDirsCheck.checked)
+                includeEmptyDirsCheck.checked,
+                root.resultsLink && structureCombo.currentIndex === 1)
         if (err) {
             errorMessage.text    = err
             errorMessage.visible = true
@@ -121,6 +127,7 @@ ScrollablePageFitted {
                 Layout.preferredWidth: Kirigami.Units.gridUnit * 24
                 Layout.maximumWidth: Kirigami.Units.gridUnit * 24  // set width, shrinks only to fit (CBX-C7)
                 catalogOnly: true
+                searchResultsOnly: root.resultsLink   // BKP-F24
             }
 
             // Path of the selected catalog, display only (BKP-F30)
@@ -130,7 +137,7 @@ ScrollablePageFitted {
                 readonly property string path: sourceCombo.selectedDeviceId > 0
                     ? (appManager1.getDeviceDetails(sourceCombo.selectedDeviceId).path ?? "") : ""
                 text: path
-                visible: path !== ""
+                visible: path !== "" && !root.resultsLink   // EXPORT, not a folder
                 opacity: 0.7
                 elide: Text.ElideMiddle
                 Layout.preferredWidth: Kirigami.Units.gridUnit * 24
@@ -153,6 +160,7 @@ ScrollablePageFitted {
                 Layout.preferredWidth: Kirigami.Units.gridUnit * 24
                 Layout.maximumWidth: Kirigami.Units.gridUnit * 24  // set width, shrinks only to fit (CBX-C7)
                 catalogOnly: true
+                hideSearchResults: root.resultsLink   // BKP-F24
             }
 
             // Path of the selected catalog, display only (BKP-F30)
@@ -204,8 +212,12 @@ ScrollablePageFitted {
                 id: typeCombo
                 textRole:  "text"
                 valueRole: "value"
-                model: [
-                    { value: "Backup",  text: qsTr("Catalog Backup")  },   // BKP-F45
+                // A Results link stays one, and so does a Catalog link (BKP-F24, BKP-F45)
+                model: root.resultsLink ? [
+                    { value: "ResultsCopy",    text: qsTr("Results Backup")  },
+                    { value: "ResultsArchive", text: qsTr("Results Archive") }
+                ] : [
+                    { value: "Backup",  text: qsTr("Catalog Backup")  },
                     { value: "Archive", text: qsTr("Catalog Archive") }
                 ]
                 onCurrentValueChanged: {
@@ -216,16 +228,26 @@ ScrollablePageFitted {
             }
 
             Controls.Label { text: qsTr("Folders"); opacity: 0.7 }
+            // Results links: where the files go in the target (BKP-F38)
+            ComboBoxFitted {
+                id: structureCombo
+                visible: root.resultsLink
+                model: [ qsTr("Mirror folder structure exactly (default)"),
+                         qsTr("All files in the same target folder") ]
+            }
+            // Catalog links only, as Strict copy and Source mode below (BKP-F24)
             Controls.CheckBox {
                 id: includeEmptyDirsCheck
+                visible: !root.resultsLink
                 text: qsTr("Include empty")
                 checked: true
             }
 
-            Controls.Label { text: qsTr("Strict copy"); opacity: 0.7 }
+            Controls.Label { text: qsTr("Strict copy"); opacity: 0.7; visible: !root.resultsLink }
             Controls.CheckBox {
                 id: strictCopyCheck
-                text: qsTr("Mirror folder structure exactly (default)")
+                visible: !root.resultsLink
+                text: qsTr("Keep multiple occurrences of the same file (name & size)")
                 checked: true
             }
 
@@ -240,9 +262,10 @@ ScrollablePageFitted {
                 ]
             }
 
-            Controls.Label { text: qsTr("Source mode"); opacity: 0.7 }
+            Controls.Label { text: qsTr("Source mode"); opacity: 0.7; visible: !root.resultsLink }
             Controls.CheckBox {
                 id: sourceDriveCheck
+                visible: !root.resultsLink
                 text: qsTr("Scan source drive directly (requires connected source)")
             }
         }
