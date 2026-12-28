@@ -62,18 +62,18 @@ Functional updates
 Language & documentation
 - [ ] Language check: `lupdate` finds no new text, no unfinished translation left (except `en_US`), `python3 translations/scripts/check_translations.py --summary` reports 0, `.qm` files up to date in `translations/`, and a quick look at the new features in French
 - [ ] Code: no new compiler warning, no leftover debug or commented-out code in the files changed since the last release (see [Code Practices](Dev-CodePractice))
-- [ ] Documentation: English, French and Czech pages, version badges, `npm run build` without error, copy to /docs
+- [ ] Documentation: English, French and Czech pages, version badges, links of the `Dev-DocUpdates` page written with `/docs/` (see [Documentation](Dev-Documentation#links)), `npm run build` without error, copy to /docs
 - [ ] Documentation review page `Dev-DocUpdates-<version>.md` up to date and reviewed, and its *New screenshots* done (`grep -la screenshot-placeholder docs_src/static/img/*.png` lists none) (see [Documentation](Dev-Documentation#release-review))
 - [ ] Flatpak metainfo (`packaging/linux/io.github.stephanecouturier.katalog.appdata.xml`): new `<release>` entry with **one sentence** naming the main new features (no list, no advice: these belong to the release notes), same date as in `qt_quick/CMakeLists.txt`, screenshot URLs still valid on `katalog_master`
 - [ ] Release notes draft complete (see [Release notes](#release-notes))
 
 Packaging
 - [ ] Linux AppImage locally
-- [ ] Windows Portable
+- [ ] Windows Portable (see [Building the packages](#building-the-packages))
 - [ ] Windows AdvancedInstaller
 - [ ] Merge and push katalog_development to katalog_master (see [Merge to katalog_master](#merge-to-katalog_master))
-- [ ] Linux AppImages with GitHub Actions
-- [ ] macOS versions with GitHub Actions
+- [ ] Linux AppImages with GitHub Actions (or keep the tested `katalog_development` build, see [Building the packages](#building-the-packages))
+- [ ] macOS versions with GitHub Actions (same)
 
 Publishing
 - [ ] Load packages to SourceForge
@@ -84,6 +84,21 @@ Publishing
 - [ ] Release publish (Facebook)
 - [ ] Close GitHub issues and milestone
 - [ ] Inform users who submitted bugs or ideas
+
+### Building the packages {#building-the-packages}
+- **Windows, source:** before building, update the source and check that `git log -1` shows the
+  same commit as `katalog_development` on GitHub. An outdated source brings back bugs that are
+  already fixed (seen in 3.1: folder paths starting with `/C:/`).
+- **Windows, package content:** `org/kde/kirigami/styles/Fusion/Theme.qml` is the copy from
+  `packaging/Theme.qml` (see [SpecK3Deployment](SpecK3Deployment)), and `imageformats` contains
+  `qwebp.dll`, needed for `.webp` storage pictures.
+- **GitHub builds, no need to build twice:** the merge is a fast-forward, so a package built from
+  `katalog_development` can be released if nothing that goes into the application changed between
+  its commit and `katalog_master`. The commit is shown on the page of the run.
+- **GitHub builds, duration:** the first Linux build on a branch compiles KF6 (about 16 minutes
+  instead of 3). `katalog_master` cannot use the cache made on `katalog_development`.
+- **GitHub builds, download error (403) from `invent.kde.org`:** the KDE server refuses the
+  request; use the mirror on `https://github.com/KDE/` first, as done for `plasma-wayland-protocols`.
 
 ### Merge to katalog_master {#merge-to-katalog_master}
 `katalog_master` only receives releases, so the merge is a fast-forward: master moves to the
@@ -176,9 +191,11 @@ Written as a draft release on GitHub during the development, then reused for Sou
 
 **Links to the documentation:** always write the final address, `https://stephanecouturier.github.io/Katalog/docs/...`, even when the page is not published yet: it works once the documentation is published with the release. Never use a `localhost` address.
 
+**Facebook version:** the same text as GitHub, word for word, with the same sections, order and icons. Only what Facebook cannot show changes: no `###` or `**`, links written in full. Title: `🚀 Release x.xx - ` and the main changes, as decided by the maintainer. A line of tags at the end: `#Katalog #OpenSource #Linux #Windows #macOS #KDE`.
+
 **Before publishing:**
-- The documentation links open the right page
-- Version numbers updated in the milestone and changelog links
+- The documentation links open the right page. On the `Dev-DocUpdates` page, opened from its full address, also click a few links
+- Version numbers updated in the milestone and changelog links (the changelog link works once the `vx.xx` tag exists)
 
 ### Close issues & close Milestone
 

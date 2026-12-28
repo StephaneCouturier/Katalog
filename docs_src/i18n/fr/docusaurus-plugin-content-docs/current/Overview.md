@@ -57,7 +57,7 @@ La fenêtre affiche la page **[Sélection](Selection)** à gauche : l'arborescen
 - **[Modes de données](Settings#database-memory-mode)** : conserver la collection dans un dossier de fichiers, dans une base de données SQLite, ou dans une base de données hébergée.
 
 ### Katalog 2
-Katalog 2 reste disponible, avec sa [documentation](Katalog2), y compris la [ligne de commande](k2/CommandLines) (Linux).
+Katalog 2 reste disponible.
 
 ---
 ## Support multi-plateformes {#multi-platform-support}

@@ -57,7 +57,7 @@ The window shows the **[Selection](Selection)** page on the left: the tree of al
 - **[Data modes](Settings#database-memory-mode)**: keep the collection in a folder of files, in a SQLite database, or in a hosted database.
 
 ### Katalog 2
-Katalog 2 remains available, with its [documentation](Katalog2), including the [command line](k2/CommandLines) (Linux).
+Katalog 2 remains available.
 
 ---
 ## Multi-Platform Support

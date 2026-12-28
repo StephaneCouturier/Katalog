@@ -57,7 +57,7 @@ Okno zobrazuje vlevo stránku **[Výběr](Selection)**: strom všech zařízení
 - **[Datové režimy](Settings#database-memory-mode)**: uchovávejte sbírku ve složce souborů, v databázi SQLite nebo v hostované databázi.
 
 ### Katalog 2
-Katalog 2 zůstává k dispozici, s vlastní [dokumentací](Katalog2), včetně [příkazového řádku](k2/CommandLines) (Linux).
+Katalog 2 zůstává k dispozici.
 
 ---
 ## Podpora více platforem {#multi-platform-support}

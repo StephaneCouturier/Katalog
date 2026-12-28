@@ -26,8 +26,7 @@ Commands, run from `docs_src/`:
 ## Specification and test pages
 
 `Spec*.md` and `Test*.md` live in **`docs_src/docs/development/`**, not in the
-docs root, which is reserved for user-facing feature pages and the
-`k2/` copies. The `Dev-*` pages are in `development/` too.
+docs root, which is reserved for user-facing feature pages. The `Dev-*` pages are in `development/` too.
 
 **They are not listed in the sidebar.** The sidebar carries two index pages —
 `development/Specifications` and `development/Tests` — and each lists every page
@@ -85,8 +84,6 @@ version: "2.10"
 
 * Badge labels (`Version-2.10`, etc.) are always in **English** across all languages.
 
-* Katalog 2 pages are kept as copies in `docs/k2/` (and the same folder under each translation), stamped `2.13`, with `displayed_sidebar: tutorialSidebar` in the front matter and an info box pointing to the current documentation.
-
 * **Development and Specification pages** use a different header: a front matter block with `id`, `title` and `description`, then the `#` title, then a **Status** badge and a **Version** badge. They are English only.
 
 * Front matter values containing a colon (`:`) must be in double quotes, e.g. `description: "Requirements for X: what it does"`. An unquoted colon stops the documentation build with a YAML error.
@@ -120,8 +117,9 @@ Short description of the screen + main screenshot.
 
 | Element | Syntax | Example |
 |---------|--------|---------|
-| Cross-page link | `[Label](PageID)` | `[Storage](../DevicesStorage)` |
-| Deep link (anchor) | `[Label](PageID#anchor-id)` | `[duplicates](../Search#duplicates-on)` |
+| Cross-page link | `[Label](PageID)` | `[Storage](DevicesStorage)` |
+| Link from a `Dev-DocUpdates` page to a user page (see [Links](#links)) | `[Label](/docs/PageID#anchor-id)` | `[Gallery](/docs/Devices#gallery)` |
+| Deep link (anchor) | `[Label](PageID#anchor-id)` | `[duplicates](Search#duplicates-on)` |
 | Custom anchor on heading | `{#anchor-name}` after heading | `## Duplicates {#duplicates-on}` |
 | Screenshot | `![Alt text describing the screenshot](/img/filename.png)` | `![BackUp links list](/img/k2/screen_backup_01.png)` |
 | Narrow screenshot, text beside it | `<div className="screenshot-side">`, blank line, the screenshot, blank line, `</div>`; then `<div className="screenshot-side-end" />` where the text continues below the picture | drawer in `Interface.md`. Below 600 px wide the picture stacks above the text. To line a paragraph up with a lower part of the picture, put `<div className="screenshot-side-gap" style={{height: '10rem'}} />` before it (height measured on a render; hidden on narrow screens) |
@@ -162,6 +160,19 @@ Some ideas of developments for this screen:
 ```
 
 ---
+## Links in the Dev-DocUpdates pages {#links}
+
+The `Dev-DocUpdates-<version>` page is opened directly from the release notes. Its links to
+the user pages start with `/docs/`: `[Gallery](/docs/Devices#gallery)`.
+- With `../Devices#gallery`, the link is broken when the page is opened directly, and
+  `npm run build` does not report it.
+- With `../Devices.md#gallery`, `npm run build` fails for French and Czech.
+
+Before each release, this command, run from `docs_src/`, must return nothing:
+```
+grep -n '](\.\./' docs/development/Dev-DocUpdates-*.md
+```
+
 ## Release reviews {#release-review}
 
 Before (or just after) each release, a **review page** lists the user
