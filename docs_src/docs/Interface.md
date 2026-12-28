@@ -1,9 +1,9 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 
 # Interface
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Summary
 This page describes the parts of the Katalog window that are shared by all screens: the drawer, the way pages open side by side, the keyboard shortcuts, the activity panel, the appearance options and the *About* page.

@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Command Lines
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Summary
 This page describes available command line features and options that can be run from the console.

@@ -1,8 +1,8 @@
 ---
-version: "2.13"
+version: "3.1"
 ---
 # Périphériques : Catalogues
-![2.13](https://img.shields.io/badge/Version-2.13-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Résumé
 Cette page décrit toutes les fonctionnalités de la vue **Liste des catalogues** de l'écran [Périphériques](Devices).

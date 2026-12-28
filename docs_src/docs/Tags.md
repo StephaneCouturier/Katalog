@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Tags
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Summary
 This page describes the **Tags** page, where **tags are assigned to folders**: for example *Holidays* on the folders of holiday photos, wherever they are.<br/>

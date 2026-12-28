@@ -62,7 +62,7 @@ Functional updates
 Language & documentation
 - [ ] Language check: `lupdate` finds no new text, no unfinished translation left (except `en_US`), `python3 translations/scripts/check_translations.py --summary` reports 0, `.qm` files up to date in `translations/`, and a quick look at the new features in French
 - [ ] Code: no new compiler warning, no leftover debug or commented-out code in the files changed since the last release (see [Code Practices](Dev-CodePractice))
-- [ ] Documentation: English, French and Czech pages, version badges, links of the `Dev-DocUpdates` page written with `/docs/` (see [Documentation](Dev-Documentation#links)), `npm run build` without error, copy to /docs
+- [ ] Documentation: English, French and Czech pages, version badge of **all** the user pages set to the release version, links of the `Dev-DocUpdates` page written with `/docs/` (see [Documentation](Dev-Documentation#links)), `npm run build` without error, copy to /docs
 - [ ] Documentation review page `Dev-DocUpdates-<version>.md` up to date and reviewed, and its *New screenshots* done (`grep -la screenshot-placeholder docs_src/static/img/*.png` lists none) (see [Documentation](Dev-Documentation#release-review))
 - [ ] Flatpak metainfo (`packaging/linux/io.github.stephanecouturier.katalog.appdata.xml`): new `<release>` entry with **one sentence** naming the main new features (no list, no advice: these belong to the release notes), same date as in `qt_quick/CMakeLists.txt`, screenshot URLs still valid on `katalog_master`
 - [ ] Release notes draft complete (see [Release notes](#release-notes))

@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Vytvořit
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Shrnutí
 Tato stránka popisuje stránku **Vytvořit**, kde se vytváří nový **katalog**: rejstřík souborů jedné složky, uložený v sbírce, aby v něm bylo možné vyhledávat a procházet ho, i když je zařízení odpojené.

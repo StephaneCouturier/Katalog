@@ -1,8 +1,8 @@
 ---
-version: "2.13"
+version: "3.1"
 ---
 # Devices: Storage
-![2.13](https://img.shields.io/badge/Version-2.13-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Summary
 This page describes all the features of the **Storage list** view of the [Devices](Devices) screen and how to use them.

@@ -1,9 +1,9 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 
 # Interface
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Résumé
 Cette page décrit les éléments de la fenêtre de Katalog communs à tous les écrans : le panneau latéral, l'ouverture des pages côte à côte, les raccourcis clavier, le panneau d'activité, les options d'apparence et la page *À propos*.

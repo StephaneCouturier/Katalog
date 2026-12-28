@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Vyhledávání
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Shrnutí
 Tato stránka popisuje stránku **Vyhledávání**: kritéria vyhledávání, spuštění vyhledávání a historii vyhledávání.

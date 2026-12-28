@@ -1,10 +1,10 @@
 ---
 sidebar_position: 1
-version: "3.0"
+version: "3.1"
 ---
 
 # Tutoriel
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 Découvrons **Katalog en moins de 5 minutes** : créer une collection, cataloguer un dossier et y faire une recherche.
 

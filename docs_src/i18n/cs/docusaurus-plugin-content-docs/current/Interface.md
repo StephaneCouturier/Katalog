@@ -1,9 +1,9 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 
 # Rozhraní
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Shrnutí
 Tato stránka popisuje části okna Katalogu, které jsou společné všem obrazovkám: postranní panel, otevírání stránek vedle sebe, klávesové zkratky, panel činnosti, možnosti vzhledu a stránku *O aplikaci*.

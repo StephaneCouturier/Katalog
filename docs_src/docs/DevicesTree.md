@@ -1,8 +1,8 @@
 ---
-version: "2.12"
+version: "3.1"
 ---
 # Devices: Device Tree
-![2.12](https://img.shields.io/badge/Version-2.12-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Summary
 This page describes all the features of the **Device Tree** view of the [Devices](Devices) screen and how to use them.

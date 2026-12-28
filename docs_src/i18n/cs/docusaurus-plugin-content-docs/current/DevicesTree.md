@@ -1,8 +1,8 @@
 ---
-version: "2.12"
+version: "3.1"
 ---
 # Strom zařízení
-![2.12](https://img.shields.io/badge/Version-2.12-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Souhrn
 Tato stránka popisuje všechny funkce zobrazení **Strom zařízení** na obrazovce [Zařízení](Devices).

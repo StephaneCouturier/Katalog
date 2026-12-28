@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Aperçu général
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Indexation de fichiers & Gestionnaire de périphériques de stockage
 Katalog est un <b>gestionnaire de catalogues de fichiers</b> qui vous aide à organiser et à retrouver vos fichiers.<br/>

@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Přehled
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Indexace souborů a správa úložných zařízení
 Katalog je <b>správce katalogů souborů</b>, který pomáhá organizovat a hledat soubory.<br/>

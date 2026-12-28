@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Create
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Summary
 This page describes the **Create** page, where a new **catalog** is created: an index of the files of one folder, kept in the collection so that it can be searched and explored even when the device is disconnected.

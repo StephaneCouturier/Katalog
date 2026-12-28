@@ -1,8 +1,8 @@
 ---
-version: "3.0"
+version: "3.1"
 ---
 # Overview
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Files indexing & Storage devices manager
 Katalog is a <b>file catalog manager</b> that helps you organize and find files.<br/>

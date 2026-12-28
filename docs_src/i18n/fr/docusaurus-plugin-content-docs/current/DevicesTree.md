@@ -1,8 +1,8 @@
 ---
-version: "2.12"
+version: "3.1"
 ---
 # Arborescence des périphériques
-![2.12](https://img.shields.io/badge/Version-2.12-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Résumé
 Cette page décrit toutes les fonctionnalités de la vue **Arborescence des périphériques** de l'écran [Périphériques](Devices).

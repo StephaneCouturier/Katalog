@@ -80,7 +80,7 @@ version: "2.10"
 
 ![2.10](https://img.shields.io/badge/Version-2.10-blue)
 
-* Workflow rule: when updating a translated page to match an English change, update both the `version` frontmatter field and the `Version` badge to the current release version.
+* Workflow rule: at each release, all the user pages (English, French, Czech) show the release version, changed or not: it tells the reader that the page is up to date with the latest features. Update both the `version` frontmatter field and the `Version` badge.
 
 * Badge labels (`Version-2.10`, etc.) are always in **English** across all languages.
 

@@ -1,8 +1,8 @@
 ---
-version: "2.13"
+version: "3.1"
 ---
 # Zařízení: Úložiště
-![2.13](https://img.shields.io/badge/Version-2.13-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 ## Souhrn
 Tato stránka popisuje všechny funkce zobrazení **Seznam úložiště** na obrazovce [Zařízení](Devices).

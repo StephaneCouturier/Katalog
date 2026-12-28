@@ -1,10 +1,10 @@
 ---
 sidebar_position: 1
-version: "3.0"
+version: "3.1"
 ---
 
 # Tutoriál
-![3.0](https://img.shields.io/badge/Version-3.0-blue)
+![3.1](https://img.shields.io/badge/Version-3.1-blue)
 
 Pojďme objevit **Katalog za méně než 5 minut**: vytvořit sbírku, katalogizovat složku a vyhledávat v ní.
 
