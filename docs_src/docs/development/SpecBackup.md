@@ -1,7 +1,5 @@
 # BACKUP
 
-![Status](https://img.shields.io/badge/Status-Draft-orange) ![Implementation](https://img.shields.io/badge/Implementation-complete-green)
-
 ## Context
 
 Backup copies the files of a **source** Catalog device onto a **target** Catalog

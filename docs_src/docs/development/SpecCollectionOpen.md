@@ -6,8 +6,6 @@ description: Requirements for choosing, creating and opening a collection databa
 
 # COLLECTION OPEN — FIRST RUN AND NEW DATABASE
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-complete-brightgreen) ![Verification](https://img.shields.io/badge/Retest-pending-orange)
-
 ## Context
 
 Before Katalog can do anything it needs a collection: a database file in **File**
@@ -51,8 +49,7 @@ cover importing or updating across collections — that is `SpecCollection.md`.
 > code is written and builds. This project's status vocabulary has no separate
 > *verified* value, so `[Implemented]` means built, not retested. The maintainer
 > had not yet re-run the manual test charter when this page was written — the
-> charter at the foot of this page is the instrument for that, and the *Retest*
-> shield above stays orange until it has been walked through.
+> charter at the foot of this page is the instrument for that.
 
 ---
 

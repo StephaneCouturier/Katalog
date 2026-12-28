@@ -1,7 +1,5 @@
 # DEVICE Active Status
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/K3-3.0-blue) ![K2](https://img.shields.io/badge/K2-core%20fix%20only-lightgrey)
-
 ## Context
 
 A device is **active** when the drive or folder it points at is currently

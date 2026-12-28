@@ -6,8 +6,6 @@ description: Decision to stop K2 support, and the log of database and major UI d
 
 # K2 DIVERGENCE — WHAT K2 WOULD NEED TO ALIGN BACK WITH K3
 
-![Status](https://img.shields.io/badge/Status-Reference-lightgrey) ![K2](https://img.shields.io/badge/K2-not%20supported-lightgrey) ![K3](https://img.shields.io/badge/K3-3.1-blue)
-
 ## Decision
 
 **K2 support stops (decided by the maintainer 2026-12-22).** From now on, K3 is the only

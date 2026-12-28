@@ -1,7 +1,5 @@
 # OPERATION Queue
 
-![Status](https://img.shields.io/badge/Status-Specified-blue) ![Implementation](https://img.shields.io/badge/K3-in%20progress-orange) ![K2](https://img.shields.io/badge/K2-no%20change-lightgrey)
-
 ## Context
 
 Catalog creation and device updates are **long-running and strictly sequential** —

@@ -1,7 +1,5 @@
 # DEVICES: Split a Catalog
 
-![Draft](https://img.shields.io/badge/Status-Draft-orange) ![Implemented](https://img.shields.io/badge/Implementation-complete-brightgreen)
-
 ## Context
 
 A catalog is a flat snapshot of an entire directory tree. As collections grow, a single large catalog may mix unrelated content (photos, videos, documents, code) or span a very deep directory hierarchy. Users sometimes want finer-grained catalogs — one per content type or one per top-level subdirectory — to improve browsing, filtering, and virtual-device organisation.
@@ -36,7 +34,7 @@ Both entries are only shown when the selected device is of type `Catalog`; they 
 
 ---
 
-## Mode A — Split per Sub Directory ![Implemented](https://img.shields.io/badge/status-implemented-brightgreen)
+## Mode A — Split per Sub Directory
 
 ### Definition
 
@@ -72,7 +70,7 @@ This catalog is created with `includeSubDir = false` so that a subsequent update
 
 ---
 
-## Mode B — Split per File Type ![Implemented](https://img.shields.io/badge/status-implemented-brightgreen)
+## Mode B — Split per File Type
 
 ### Definition
 

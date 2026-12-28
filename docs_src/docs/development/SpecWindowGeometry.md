@@ -2,12 +2,9 @@
 id: SpecWindowGeometry
 title: Window Geometry — Size and Position of the K3 Window
 description: Requirements for restoring the K3 window size and position at start, and for resetting the window to its default size from Settings.
-version: "2.13"
 ---
 
 # WINDOW GEOMETRY — SIZE AND POSITION OF THE K3 WINDOW
-
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Version](https://img.shields.io/badge/Version-2.13-blue) ![Implementation](https://img.shields.io/badge/Implementation-partial-yellow) ![Issue](https://img.shields.io/badge/Issue-%23805-blue) ![K2](https://img.shields.io/badge/K2-no%20change-lightgrey) ![K3](https://img.shields.io/badge/K3-3.0-blue)
 
 ## Context
 

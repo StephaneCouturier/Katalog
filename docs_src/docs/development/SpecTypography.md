@@ -2,12 +2,9 @@
 id: SpecTypography
 title: Typography — Text Size Derived from the System Font
 description: Requirements for K3 text sizes following the operating system font setting through a single base size, and for the user-facing text-size setting that multiplies it.
-version: "2.13"
 ---
 
 # TYPOGRAPHY — TEXT SIZE DERIVED FROM THE SYSTEM FONT
-
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Version](https://img.shields.io/badge/Version-2.13-blue) ![Implementation](https://img.shields.io/badge/Implementation-partial-yellow)
 
 ## Context
 

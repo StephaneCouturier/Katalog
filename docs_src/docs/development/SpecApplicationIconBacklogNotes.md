@@ -6,8 +6,6 @@ description: Evidence, measurements and upstream defect analysis behind SpecAppl
 
 # APPLICATION ICON — RESEARCH NOTES
 
-![Status](https://img.shields.io/badge/Status-Reference-lightgrey)
-
 Reference material for `SpecApplicationIcon.md`. **Nothing here is a
 requirement.** These are the measurements that justified `ICO-C1`, kept out of
 the requirement tables so the tables stay testable statements. If any of this

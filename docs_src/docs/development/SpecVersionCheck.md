@@ -6,8 +6,6 @@ description: "Requirements for telling the user at startup that a newer Katalog 
 
 # VERSION CHECK — NEW VERSION AVAILABLE
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-complete-brightgreen) ![K3](https://img.shields.io/badge/K3-3.0-blue) ![K2](https://img.shields.io/badge/K2-existing-lightgrey)
-
 ## Context
 
 K2 checks at startup whether a newer release is published on GitHub and, if so,

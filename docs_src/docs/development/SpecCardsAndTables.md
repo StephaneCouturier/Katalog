@@ -2,12 +2,9 @@
 id: SpecCardsAndTables
 title: Cards, Tables and Trees — Shared Display Conventions
 description: The app-wide K3 rules that tables are the desktop rendering and cards the phone and tablet rendering, that a card wraps its text rather than hiding it, and that a tree's disclosure control is the same wherever a tree appears
-version: "2.13"
 ---
 
 # CARDS, TABLES AND TREES — SHARED DISPLAY CONVENTIONS
-
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Version](https://img.shields.io/badge/Version-2.13-blue) ![Implementation](https://img.shields.io/badge/Implementation-planned-lightgrey)
 
 ## Context
 

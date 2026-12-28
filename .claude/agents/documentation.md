@@ -50,10 +50,11 @@ demand**, once a feature is complete enough, rather than at every change.
 Follow `docs_src/docs/development/Dev-Documentation.md`. In short:
 
 - Feature pages: a frontmatter block with only `version`, then `# Title`, then
-  the Version badge (the `id`/`title`/`description` + Status header is for
-  Development and Specification pages only).
+  the Version badge and no other label. Development, Specification and Test
+  pages have an `id`/`title`/`description` header and no label at all.
 - **Version:** set the `version` frontmatter and the Version badge to the current
-  development version, **3.1**, on every page you change, in all three languages.
+  development version, **3.1**, on every page you change, in all three languages. At each release, **all** the
+  user pages are set to the release version, changed or not.
 - **End-user wording only:** no code, method, variable, file or requirement IDs
   (no `BKP-F38`). Explain what the user sees and does, and why it matters to them.
 - Keep the explicit `{#anchor}` ids on headings, identical in all three

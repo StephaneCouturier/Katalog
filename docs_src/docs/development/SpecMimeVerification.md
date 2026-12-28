@@ -6,8 +6,6 @@ description: Requirements for the K3 standalone "Verify MIME types" action on a 
 
 # MIME VERIFICATION — VERIFY MIME TYPES ON A CATALOG
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-planned-lightgrey)
-
 ## Context
 
 At indexing, a file's type is guessed from its extension. K2 offers *Verify MIME types*

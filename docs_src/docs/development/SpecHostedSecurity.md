@@ -6,8 +6,6 @@ description: Which database servers a Hosted collection may use, in K2 and K3
 
 # HOSTED SECURITY — ONLY LOCAL OR PRIVATE-NETWORK SERVERS
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-K2%20complete%2C%20K3%20planned-lightgrey) ![Verification](https://img.shields.io/badge/Retest-pending-orange)
-
 ## Context
 
 K2 restricts which database server a Hosted collection may use. When the Hosted

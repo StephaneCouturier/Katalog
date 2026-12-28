@@ -1,7 +1,5 @@
 # DEVICE Comment
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-complete-brightgreen) ![K3](https://img.shields.io/badge/K3-3.0-blue) ![K2](https://img.shields.io/badge/K2-core%20only-lightgrey)
-
 ## Context
 
 A device carried no free-text note. A user who keeps several similar

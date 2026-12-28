@@ -5,7 +5,6 @@ description: "How to build Katalog 2 and Katalog 3 from source: libraries, cmake
 ---
 
 # Build from source
-![2.13](https://img.shields.io/badge/Version-2.13%20%2F%203.0-blue)
 
 ## **Summary**
 This page provides guidance to build Katalog from source.

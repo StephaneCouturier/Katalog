@@ -28,7 +28,7 @@ by far the most common — any harder.
 ## Scenarios
 
 ### S1 — OR list: find files matching any of N terms
-![implemented](https://img.shields.io/badge/K2-2.12-brightgreen) ![implemented](https://img.shields.io/badge/K3-2.12-brightgreen)
+*Implemented.*
 
 **Need:** A list search is equivalent to running one search per term with the same criteria, then combining all results. User wants to locate files whose name or path matches at least one item in the list.
 
@@ -62,7 +62,7 @@ Results — a file appears if it matches **any** of the three terms:
 ---
 
 ### S2 — AND list: file name must contain all N terms
-![not implemented](https://img.shields.io/badge/status-not%20implemented-lightgrey)
+*Not implemented.*
 
 **Need:** User wants to narrow results to files whose name/path contains every term simultaneously. Currently partially achievable with *All Words* when terms are space-separated within a single string, but not for *Exact Phrase* or *Regex* per-term.
 
@@ -94,7 +94,7 @@ Not matched:
 ---
 
 ### S3 — Exact filename list (lookup mode)
-![not implemented](https://img.shields.io/badge/status-not%20implemented-lightgrey)
+*Not implemented.*
 
 **Need:** User has a manifest of specific filenames (from a colleague, a backup log, or a delivery list) and wants to find every item across all catalogs in one operation. The list may be large (dozens of filenames); the matching mode is always *Exact Phrase*.
 
@@ -126,7 +126,7 @@ photo_passport_john.jpg→ (not found)
 ---
 
 ### S4 — Multiple exclude terms
-![specified](https://img.shields.io/badge/K3-3.0%20specified-blue)
+*Specified for K3.*
 
 **Need:** The *exclude* field has the same single-string limitation. Users want to exclude several unrelated patterns in one search.
 
@@ -154,7 +154,8 @@ Results: files containing `photo` anywhere, but **none** of the three excluded p
 
 ---
 
-### S5 — Per-term AND/OR flag ![not implemented](https://img.shields.io/badge/status-not%20implemented-lightgrey)
+### S5 — Per-term AND/OR flag
+*Not implemented.*
 
 **Need:** Advanced users want mixed logic — some terms required, others optional — within a single search.
 
@@ -186,7 +187,7 @@ Not matched:
 ---
 
 ### S6 — Clipboard import
-![implemented](https://img.shields.io/badge/K2-2.12-brightgreen) ![implemented](https://img.shields.io/badge/K3-2.12-brightgreen)
+*Implemented.*
 
 **Need:** User copies a column from a spreadsheet, a selection from a text editor, or output from a file manager and pastes it into the search form. Each line becomes one search term.
 
@@ -213,7 +214,7 @@ Clicks *Paste list* (or simply pastes into the textarea) → the three terms fil
 ---
 
 ### S7 — Load list from file
-![not implemented](https://img.shields.io/badge/status-not%20implemented-lightgrey)
+*Not implemented.*
 
 **Need:** User maintains a text file of search terms that they reuse across sessions (licensed asset list, backup manifest, project file inventory).
 
@@ -272,8 +273,6 @@ The full design is specified below.
 ---
 
 ## K3 UI Specification — Term rows
-
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/K3-3.0-blue) ![K2](https://img.shields.io/badge/K2-no%20change-lightgrey)
 
 > **Approved for implementation.** All three `core/` changes (SRL-C3, SRL-C4,
 > SRL-C5) and design points P1–P10 were approved by the user.
@@ -456,8 +455,6 @@ one, so it is rejected. Revisit under S5 if per-term control is ever added.
 | Command line | `core/commandline.cpp:754` prints `Search text: "<phrase>"` on one line when listing history. It applies the same rule as the summary: terms quoted individually, joined with `", "`, so the output stays one line per entry |
 
 ### Memory mode — blocking defect
-
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Approval](https://img.shields.io/badge/Approval-granted-brightgreen)
 
 The "no history migration" claim holds only for File/Hosted mode. In **Memory
 mode** search history is persisted as an **unescaped, tab-separated,
@@ -673,7 +670,7 @@ For each row: set up the stated condition, run the operation, confirm the result
 
 ## Approximate match (fuzzy search)
 
-![Status](https://img.shields.io/badge/Status-Draft-orange) ![Approval](https://img.shields.io/badge/Approval-pending-lightgrey)
+*Draft: approval pending.*
 
 ### Need
 

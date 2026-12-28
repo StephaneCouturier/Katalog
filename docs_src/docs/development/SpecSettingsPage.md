@@ -6,8 +6,6 @@ description: Layout of the K3 Settings page in two tabs, Application and Collect
 
 # SETTINGS PAGE — APPLICATION AND COLLECTION TABS
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-planned-lightgrey) ![Verification](https://img.shields.io/badge/Retest-pending-orange)
-
 ## Context
 
 The K3 Settings page holds two parts of similar size, one after the other: the

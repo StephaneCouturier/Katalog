@@ -6,8 +6,6 @@ description: K3 export of the open collection to a SQLite file or to a Memory-mo
 
 # COLLECTION EXPORT — CONVERT A COLLECTION TO ANOTHER MODE
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-planned-lightgrey) ![K2](https://img.shields.io/badge/K2-no%20change-lightgrey)
-
 ## Context
 
 K2 can export the open collection to another storage mode from its Settings tab:

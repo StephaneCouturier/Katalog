@@ -268,9 +268,10 @@ Any change that affects users or future developers must be documented:
 
 All documentation pages must follow the design guidelines in `docs_src/docs/development/Dev-Documentation.md`. Key rules:
 
-- Every page starts with a YAML frontmatter block (`id`, `title`, `description`), then `# Title`, then Status + Version shields (shields.io)
+- **User pages** start with a YAML frontmatter block (`version`), then `# Title`, then the Version shield (shields.io) and no other label
+- **Development, Specification and Test pages** start with a YAML frontmatter block (`id`, `title`, `description`), then `# Title`, and have **no label** (no status, approval, implementation or version): approval and implementation are given for each requirement. Only `Dev-DocUpdates-<version>` shows its version
 - **Feature pages are for end-users**: no code, no method names, no variable names, no source filenames
 - **When updating or creating a feature page, provide translations for all languages: French (`i18n/fr/`) and Czech (`i18n/cs/`)**
-- Update the `Version` badge to the current release version whenever a translated page is updated
+- At each release, set the `Version` badge and the `version` field of **all** user pages (English, French, Czech) to the release version, changed or not
 - Development and Specification pages are **English only** — do not create FR/CS translations for them
 - Published site: https://stephanecouturier.github.io/Katalog/

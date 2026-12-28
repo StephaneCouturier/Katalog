@@ -6,8 +6,6 @@ description: Collected known issues and edge cases to address in future developm
 
 # Backlog Notes
 
-![Development](https://img.shields.io/badge/Status-Development-blue)
-
 This page collects known issues and edge cases that were identified during development or testing but deferred for later resolution.
 
 ---

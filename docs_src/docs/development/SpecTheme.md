@@ -2,12 +2,9 @@
 id: SpecTheme
 title: Theme, colour derivation and icon size
 description: How K3 derives its surface, row and highlight colours from the desktop colour scheme, what the Theme setting is allowed to change, and the shared bigger-icon-size preference.
-version: "2.13"
 ---
 
 # Theme, colour derivation and icon size
-
-![Status](https://img.shields.io/badge/Status-Draft-orange) ![Version](https://img.shields.io/badge/Version-2.13-blue) ![Implementation](https://img.shields.io/badge/Implementation-partial-yellow)
 
 ## Context
 

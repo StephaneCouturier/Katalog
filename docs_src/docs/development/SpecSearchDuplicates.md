@@ -2,12 +2,9 @@
 id: SpecSearchDuplicates
 title: Search Duplicates
 description: Requirements for the Duplicates option of the Search — exact duplicates (current) and similar-name duplicates (planned)
-version: "3.1"
 ---
 
 # SEARCH DUPLICATES
-
-![Status](https://img.shields.io/badge/Status-Draft-orange) ![Version](https://img.shields.io/badge/Version-3.1-blue) ![Implementation](https://img.shields.io/badge/Implementation-planned-lightgrey)
 
 ## Context
 

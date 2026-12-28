@@ -2,12 +2,9 @@
 id: SpecSearchResultsFilters
 title: Search Results — Quick Filter and Catalogs Filter
 description: Requirements for the K3 Search results footer bar — a file-name quick filter and a catalogs-with-results filter that narrow what is displayed without re-running the search
-version: "2.13"
 ---
 
 # SEARCH RESULTS — QUICK FILTER AND CATALOGS FILTER
-
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Version](https://img.shields.io/badge/Version-2.13-blue) ![Implementation](https://img.shields.io/badge/Implementation-planned-lightgrey)
 
 ## Context
 

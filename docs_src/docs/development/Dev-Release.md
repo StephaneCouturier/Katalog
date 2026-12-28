@@ -5,7 +5,6 @@ description: "Steps to prepare, package and publish a Katalog release"
 ---
 
 # Release Process
-![Approved](https://img.shields.io/badge/Status-Approved-brightgreen) ![2.13](https://img.shields.io/badge/Version-2.13%20%2F%203.0-blue)
 
 This page describes the steps to Release Katalog.
 This includes:

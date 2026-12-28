@@ -6,8 +6,6 @@ description: K3 only. Encrypting a File-mode collection with a password, and the
 
 # DATABASE SECURITY — ENCRYPTED FILE COLLECTIONS AND HOSTED PASSWORD STORAGE
 
-![Status](https://img.shields.io/badge/Status-Draft-orange) ![Implementation](https://img.shields.io/badge/Implementation-not%20started-lightgrey) ![Scope](https://img.shields.io/badge/Scope-K3%20only-blue)
-
 ## Context
 
 This page covers two features that share the same goal (protecting the

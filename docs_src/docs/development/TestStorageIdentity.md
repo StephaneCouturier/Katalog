@@ -1,10 +1,4 @@
----
-version: "2.13"
----
-
 # TEST Storage Identity
-
-![Status](https://img.shields.io/badge/Status-Ready%20to%20run-blue) ![Spec](https://img.shields.io/badge/Spec-SpecStorageIdentity-lightgrey) ![K2](https://img.shields.io/badge/K2-2.13-blue) ![K3](https://img.shields.io/badge/K3-3.0-blue)
 
 Test plan for [SpecStorageIdentity](SpecStorageIdentity.md).
 Conventions common to all test plans are in [Tests](Tests.md).

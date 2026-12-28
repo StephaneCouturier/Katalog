@@ -6,8 +6,6 @@ description: "Requirements for K3 keyboard shortcuts: Esc goes back one step; Ct
 
 # KEYBOARD SHORTCUTS
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/K3-implemented-brightgreen) ![K2](https://img.shields.io/badge/K2-no%20change-lightgrey)
-
 ## Context
 
 Beta-tester feedback on K3 3.0 beta: there is no quick way to go back one step.

@@ -6,8 +6,6 @@ description: Specification for duplicating a Catalog or a Storage device in Kata
 
 # DEVICE Duplicate
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-complete-brightgreen) ![K3](https://img.shields.io/badge/K3-3.1-blue)
-
 ## Context
 
 Requested by the maintainer on 2026-12-24 (#844), to help with testing and

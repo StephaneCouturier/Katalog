@@ -2,12 +2,9 @@
 id: SpecComboBoxes
 title: Combo Boxes — Width and Drop-Down List
 description: Requirements for K3 combo boxes to take the width of their widest entry without pushing the page past its edge, and for their open lists to show every entry in full, inside the application window.
-version: "2.13"
 ---
 
 # COMBO BOXES — WIDTH AND DROP-DOWN LIST
-
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Version](https://img.shields.io/badge/Version-2.13-blue) ![Implementation](https://img.shields.io/badge/Implementation-planned-orange)
 
 ## Context
 

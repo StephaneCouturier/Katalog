@@ -2,12 +2,9 @@
 id: SpecSearchResults
 title: Search Results
 description: Requirements for the K3 Search results page — its columns in file mode and in folders-only mode, its context menu, its CSV export and its Copy files batch action
-version: "2.13"
 ---
 
 # SEARCH RESULTS
-
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Version](https://img.shields.io/badge/Version-2.13-blue) ![Implementation](https://img.shields.io/badge/Implementation-planned-lightgrey)
 
 ## Context
 

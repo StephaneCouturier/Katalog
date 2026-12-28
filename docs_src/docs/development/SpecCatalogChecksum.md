@@ -18,21 +18,18 @@ This document specifies the implementation of features using **File checksums**.
 
 ### Available Algorithms & features
 
-![Available](https://img.shields.io/badge/Status-Available-green) ![2.9](https://img.shields.io/badge/Version-2.9-green) ![664](https://img.shields.io/badge/github-664-blue?logo=github)
+GitHub: #664
 
 Katalog has currently 1 single algorithms **SHA-256** selected for balance (secure, fast, widely supported, 256-bit/32 bytes).
 
 
 ### Roadmap
 
-![Planned](https://img.shields.io/badge/Status-Planned-orange) ![3.1](https://img.shields.io/badge/Version-3.1-blue) ![824](https://img.shields.io/badge/github-824-blue?logo=github)
 **#824 (minor) SEARCH/EXPLORE: individual MD5 calculation** — K3 only. Calculate and show the MD5 of a single file from the file context menu; not stored. Specified below in [#824 - Individual MD5 calculation](#824---individual-md5-calculation).
 
-![Backlog](https://img.shields.io/badge/Status-Backlog-lightgrey) ![825](https://img.shields.io/badge/github-825-blue?logo=github)
-**#825 (major) Collection MD5 calculation** — calculate and store MD5 for catalog files, like SHA-256 today. Storage: Strategy A (dedicated columns), see [Increment 2 - Decision](#decision-strategy-a-retained-2026-10-25).
+**#825 (major) Collection MD5 calculation** `[Backlog]` — calculate and store MD5 for catalog files, like SHA-256 today. Storage: Strategy A (dedicated columns), see [Increment 2 - Decision](#decision-strategy-a-retained-2026-10-25).
 
-![Backlog](https://img.shields.io/badge/Status-Backlog-lightgrey) ![826](https://img.shields.io/badge/github-826-blue?logo=github)
-**#826 (major) Compare checksums to an external source** — compare stored checksums to an external MD5 or SHA-256 source. Relies on the Strategy A column names to know the algorithm.
+**#826 (major) Compare checksums to an external source** `[Backlog]` — compare stored checksums to an external MD5 or SHA-256 source. Relies on the Strategy A column names to know the algorithm.
 
 
 ## **Architecture & Feature steps**
@@ -69,8 +66,6 @@ To consider Indexing and Checksum work, within incremental update design<br/>
     
 ---
 ## **#824 - Individual MD5 calculation**
-
-![Planned](https://img.shields.io/badge/Status-Planned-orange) ![3.1](https://img.shields.io/badge/Version-3.1-blue) ![824](https://img.shields.io/badge/github-824-blue?logo=github)
 
 Approved 2026-10-25. K3 only (no K2 change).
 

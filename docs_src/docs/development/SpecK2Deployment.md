@@ -6,8 +6,6 @@ description: Requirements for the platform theme the packaged Katalog 2 Linux Ap
 
 # K2 DEPLOYMENT — STARTUP OF THE LINUX APPIMAGE ON ANY DESKTOP
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-mostly%20complete-green) ![K2](https://img.shields.io/badge/K2-2.13-blue)
-
 ## Context
 
 The published K2 Qt6 Linux AppImage

@@ -2,12 +2,9 @@
 id: SpecSearchDifferences
 title: Search Differences
 description: Requirements for the Differences option of the Search
-version: "3.1"
 ---
 
 # SEARCH DIFFERENCES
-
-![Status](https://img.shields.io/badge/Status-Draft-orange) ![Version](https://img.shields.io/badge/Version-3.1-blue) ![Implementation](https://img.shields.io/badge/Implementation-backlog-lightgrey)
 
 ## Context
 

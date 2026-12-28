@@ -6,8 +6,6 @@ description: Requirements for the visibility of the Explore directory tree and f
 
 # EXPLORE — DIRECTORY TREE
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-complete-brightgreen)
-
 ## Context
 
 The Explore screen shows a catalog's directory hierarchy in its left panel and

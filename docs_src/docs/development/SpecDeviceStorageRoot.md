@@ -1,10 +1,4 @@
----
-version: "2.13"
----
-
 # DEVICE Storage Root
-
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-partial-orange) ![K3](https://img.shields.io/badge/K3-3.0-blue) ![K2](https://img.shields.io/badge/K2-2.13-blue)
 
 ## Context
 

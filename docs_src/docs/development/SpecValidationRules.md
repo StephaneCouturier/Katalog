@@ -2,12 +2,9 @@
 id: SpecValidationRules
 title: Form Validation Rules — Feedback Channel, Dialog Button Order and Input Normalization
 description: The app-wide K3 rules for validating data-entry forms, for choosing the channel that reports feedback to the user, for where the confirming and dismissing buttons sit in a modal dialog, and for the silent normalization applied to a value the user picks or types
-version: "2.13"
 ---
 
 # Form Validation Rules
-
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Version](https://img.shields.io/badge/Version-2.13-blue) ![Implementation](https://img.shields.io/badge/Implementation-partial-yellow)
 
 ## Introduction
 

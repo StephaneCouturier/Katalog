@@ -6,8 +6,6 @@ description: Requirements for how the K3 global drawer names the collection that
 
 # COLLECTION IDENTITY — NAMING COLLECTIONS IN THE K3 DRAWER
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-planned-lightgrey) ![2.13](https://img.shields.io/badge/Version-2.13-blue)
-
 ## Context
 
 K3 can switch collection without restarting: the user opens another collection

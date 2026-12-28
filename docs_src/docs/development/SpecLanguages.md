@@ -2,12 +2,9 @@
 id: SpecLanguages
 title: Languages — interface language selection
 description: Requirements for how Katalog chooses the interface language on a new install, how a stored language is honoured, and why no behaviour may depend on the position of a language in the supported list.
-version: "3.1"
 ---
 
 # LANGUAGES — INTERFACE LANGUAGE SELECTION
-
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Version](https://img.shields.io/badge/Version-3.1-blue) ![Implementation](https://img.shields.io/badge/Implementation-mostly%20complete-green) ![Verification](https://img.shields.io/badge/Retest-pending-orange)
 
 ## Context
 
@@ -66,8 +63,7 @@ rather than assumed:
 > What has **not** happened is that nobody has yet opened either version's
 > Settings page and looked at the language control, and the macOS report itself
 > was never confirmed — diagnostics were deliberately not requested. The charter
-> at the foot of this page is the instrument for that, and the *Retest* shield
-> above stays orange until it has been walked through.
+> at the foot of this page is the instrument for that.
 
 ---
 

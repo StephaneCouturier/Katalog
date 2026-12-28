@@ -84,7 +84,7 @@ version: "2.10"
 
 * Badge labels (`Version-2.10`, etc.) are always in **English** across all languages.
 
-* **Development and Specification pages** use a different header: a front matter block with `id`, `title` and `description`, then the `#` title, then a **Status** badge and a **Version** badge. They are English only.
+* **Development, Specification and Test pages** have a front matter block with `id`, `title` and `description`, then the `#` title, and **no label** (no status, implementation or version badge, no `version` field): the processes do not depend on a version, and approval and implementation are given for each requirement. Only `Dev-DocUpdates-<version>` shows its version. They are English only.
 
 * Front matter values containing a colon (`:`) must be in double quotes, e.g. `description: "Requirements for X: what it does"`. An unquoted colon stops the documentation build with a YAML error.
 

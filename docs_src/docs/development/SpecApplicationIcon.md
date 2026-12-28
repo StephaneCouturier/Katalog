@@ -6,8 +6,6 @@ description: Requirements for the window icon, the installed desktop entry, and 
 
 # APPLICATION ICON AND DESKTOP INTEGRATION
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Part 1](https://img.shields.io/badge/Part%201%20defect%20fix-implemented-brightgreen) ![Part 2](https://img.shields.io/badge/Part%202%20packaging-implemented-brightgreen) ![Part 3](https://img.shields.io/badge/Part%203%20macOS%20bundle%20icon-planned-yellow) ![K2](https://img.shields.io/badge/K2-2.13-blue) ![K3](https://img.shields.io/badge/K3-3.0-blue)
-
 ## Context
 
 On Plasma Wayland the Katalog titlebar icon renders with a black rim and stray

@@ -2,12 +2,9 @@
 id: SpecPageLayout
 title: Page Layout — Scrollbar Margin and Section Titles
 description: Requirements for K3 scrollable pages to keep their content clear of the vertical scrollbar, with a margin read from the running style, through one shared page component, how section titles are drawn on K3 form pages, and how K3 pages stay usable as the window narrows to phone size.
-version: "2.13"
 ---
 
 # PAGE LAYOUT — SCROLLBAR MARGIN AND SECTION TITLES
-
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Version](https://img.shields.io/badge/Version-2.13-blue) ![Implementation](https://img.shields.io/badge/Implementation-planned-orange)
 
 ## Context
 

@@ -1,10 +1,4 @@
----
-version: "2.13"
----
-
 # K3 PARITY GAPS — K2 FEATURES NOT YET IN K3
-
-![Status](https://img.shields.io/badge/Status-Reference-lightgrey) ![Issue](https://img.shields.io/badge/Issue-%23803-blue) ![K2](https://img.shields.io/badge/K2-no%20change-lightgrey) ![K3](https://img.shields.io/badge/K3-gap-orange)
 
 ## Context
 

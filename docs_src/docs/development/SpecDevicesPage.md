@@ -6,8 +6,6 @@ description: Requirements for how the K3 Devices page renders the Storage list a
 
 # DEVICES PAGE — CARDS AND TABLE DISPLAY
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-planned-lightgrey) ![2.13](https://img.shields.io/badge/Version-2.13-blue)
-
 ## Context
 
 K2 has always displayed devices as a table. `Devices_treeView_DeviceList` is fed by

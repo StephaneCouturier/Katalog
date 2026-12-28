@@ -1,10 +1,4 @@
----
-version: "3.1"
----
-
 # TEST Backup
-
-![Status](https://img.shields.io/badge/Status-Ready%20to%20run-blue) ![Spec](https://img.shields.io/badge/Spec-SpecBackup-lightgrey) ![K3](https://img.shields.io/badge/K3-3.1-blue)
 
 Test plan for [SpecBackup](SpecBackup.md).
 Conventions common to all test plans are in [Tests](Tests.md).

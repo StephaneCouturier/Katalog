@@ -1,7 +1,3 @@
----
-version: "2.13"
----
-
 # Test Plans
 
 Test plans live beside the specifications in `docs_src/docs/development/`. This

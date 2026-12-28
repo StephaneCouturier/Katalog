@@ -28,5 +28,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/StephaneCouturier/Katalog.git
-        tag: v3.0
-        commit: 0ed8881f067649e2945d6d52cc74079fb92d0b8e
+        tag: v3.1
+        commit: ff6c90cc30e5a058faf0245ff796d7791e2b2437

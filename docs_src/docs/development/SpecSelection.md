@@ -6,8 +6,6 @@ description: Requirements for which device is selected on the Selection page, ho
 
 # SELECTION — SELECTED DEVICE
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-planned-lightgrey)
-
 ## Context
 
 The Selection page carries the collection's device tree and holds the one device

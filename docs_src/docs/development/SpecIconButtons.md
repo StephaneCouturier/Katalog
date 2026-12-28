@@ -2,12 +2,9 @@
 id: SpecIconButtons
 title: Icon Buttons — Tooltips on Icon-Only Buttons
 description: Requirements for K3 icon-only buttons to name their action in a tooltip, reusing existing K3 or K2 wording, with the tree expand / collapse chevrons as the one exception.
-version: "2.13"
 ---
 
 # ICON BUTTONS — TOOLTIPS ON ICON-ONLY BUTTONS
-
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Version](https://img.shields.io/badge/Version-2.13-blue) ![Implementation](https://img.shields.io/badge/Implementation-complete-brightgreen)
 
 ## Context
 

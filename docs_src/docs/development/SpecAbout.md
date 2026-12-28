@@ -6,8 +6,6 @@ description: Requirements for the About page action that copies version and envi
 
 # ABOUT — VERSION AND SYSTEM INFORMATION
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/K3-planned-blue) ![K2](https://img.shields.io/badge/K2-no%20change-lightgrey)
-
 ## Context
 
 A user filing a bug report needs the version and environment facts a maintainer

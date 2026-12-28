@@ -6,8 +6,6 @@ description: Requirements for what a packaged Katalog 3 Linux build must contain
 
 # K3 DEPLOYMENT — QML MODULES AND PLATFORM INTEGRATION IN PACKAGED BUILDS
 
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Implementation](https://img.shields.io/badge/Implementation-mostly%20complete-green) ![K3](https://img.shields.io/badge/K3-3.0-blue)
-
 ## Context
 
 K3 3.0 beta1 is distributed as a portable Linux AppImage. Five testers

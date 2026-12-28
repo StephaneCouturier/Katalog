@@ -2,12 +2,9 @@
 id: SpecCommandLine
 title: Command Line — Running Katalog Actions from a Terminal
 description: Requirements for the command-line actions (list, update, search) shared by K2 and K3, the settings file a command-line run uses, the reported version, and the K3 wiring needed before the 3.0 release.
-version: "2.13"
 ---
 
 # COMMAND LINE — RUNNING KATALOG ACTIONS FROM A TERMINAL
-
-![Status](https://img.shields.io/badge/Status-Approved-brightgreen) ![Version](https://img.shields.io/badge/Version-2.13-blue) ![Implementation](https://img.shields.io/badge/Implementation-K2%20%2B%20K3-brightgreen) ![K2](https://img.shields.io/badge/K2-minimal%20fix-lightgrey) ![K3](https://img.shields.io/badge/K3-3.0-blue)
 
 > **Approved 2026-10-11.** The maintainer approved this requirement area and
 > answered all open questions the same day (see the decisions below).
