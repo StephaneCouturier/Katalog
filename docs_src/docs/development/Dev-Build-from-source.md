@@ -254,18 +254,12 @@ collection left open in Katalog 2.
 ## **Maintenance & other tools**
 ### Translations
 
-Not part of building from source: compiling the catalogues is already done for you.
-`qt_widgets/CMakeLists.txt` declares `add_dependencies(Katalog Katalog_lrelease)`, so the
-`.qm` files are rebuilt whenever Katalog 2 is built. Katalog 3 does not compile them: it
-bundles the `.qm` files already in `translations/` (`qt_quick/translations.qrc`), so a
-Katalog 3 only build uses whatever was last copied there with `translations_copy` below. The commands below are for **changing**
-translatable strings, not for producing a working binary.
+Not part of building from source: Katalog bundles the compiled `.qm` files already in
+`translations/`. The commands below are for **changing** translatable strings, not for
+producing a working binary.
 
-They must be run from a **Katalog 2 build directory**. The targets come from
-`qt6_add_translations()`, which is tied to an executable target and is therefore declared
-inside `qt_widgets/CMakeLists.txt` — so a Katalog 3 only build (`BUILD_QT_WIDGETS=OFF`)
-has no `translations_*` targets at all. The `.ts` files themselves are shared: they live
-in `translations/` and cover both variants, including the K3 `.qml` sources.
+They run from any build directory. The targets and the list of scanned source files are
+in `translations/CMakeLists.txt`.
 
 #### Update .ts files
 After adding or changing a `tr()` / `qsTr()` string, rescan the sources:
@@ -274,15 +268,14 @@ cmake --build . --target translations_lupdate
 ```
 
 #### Compile .qm files
-Done automatically by a normal build; run it explicitly only to refresh the `.qm` files
-without building the program:
+Compiles the `.qm` files into the build directory only:
 ```
 cmake --build . --target translations_lrelease
 ```
 
 #### Copy .qm files to source
-Copies the compiled `.qm` files from the build directory back into `translations/` in the
-source tree, so they can be committed:
+Compiles the `.qm` files if needed, then copies them into `translations/` in the source
+tree, so they can be committed. Rebuild Katalog afterwards to embed them:
 ```
 cmake --build . --target translations_copy
 ```

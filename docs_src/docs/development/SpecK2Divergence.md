@@ -19,6 +19,12 @@ it. No user is known to have a reason to stay on K2.
 have to be closed are logged on this page. The log is kept at least until the next
 release (3.1); the maintainer may stop it then.
 
+## Constructional requirements
+
+| ID | Requirement | Status |
+|----|-------------|--------|
+| K2R-C1 | Katalog 2 is fully removed from the repository: code, build option, packaging, translation dependency and `core/` code used only by it. Opening 2.12 collections MUST keep working, and no Katalog 3 translation may be lost. Approved by the user 2026-12-29, for 3.2. | [Backlog] |
+
 ## What is logged
 
 Only what would block or confuse a K2 user of a collection that K3 has used:

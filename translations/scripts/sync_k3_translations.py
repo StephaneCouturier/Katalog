@@ -18,8 +18,8 @@ Workflow
 1. Run this script (from any directory):
        python3 translations/scripts/sync_k3_translations.py
 
-2. Compile .qm files (in K2 build directory):
-       ninja translations_lrelease   # or just: ninja
+2. Compile the .qm files and copy them to translations/ (any build directory):
+       ninja translations_copy
 
 3. Rebuild K3 to embed the updated .qm files:
        ninja   (in qt_quick build directory)
@@ -262,7 +262,7 @@ def main():
           "use fill_k3_translations.py.")
     print()
     print("Next steps:")
-    print("  1. ninja translations_lrelease   (in K2 build directory)")
+    print("  1. ninja translations_copy   (in any build directory)")
     print("  2. ninja                         (in K3/qt_quick build directory)")
 
 

@@ -43,8 +43,8 @@ separate spec.
   translations (K2 included). Never reword casually; if asked to reword, warn that
   it discards N existing translations, and do it deliberately/in batches.
 - **Never delete a source string** or a `.ts`/`.qm` file without explicit approval.
-- Do not touch `core/`. All work is in `qt_quick/`, `qt_widgets/CMakeLists.txt`
-  (scan list only), and `translations/` (incl. the tooling in `translations/scripts/`).
+- Do not touch `core/`. All work is in `qt_quick/`, and `translations/`
+  (scan list in `translations/CMakeLists.txt`; incl. the tooling in `translations/scripts/`).
 
 ## What to translate vs leave as-is
 
@@ -176,15 +176,14 @@ the `check_translations.py` summary line.
    translations/Katalog_en_US.ts`. **Exact match → wrap `qsTr()`.** No match →
    add to the "set aside / new" report (don't wrap unless clearly K3-only body text).
 3. **Scan list:** any `qt_quick/*.qml` containing `qsTr()` MUST be listed in
-   `K3_QML_FILES` in `qt_widgets/CMakeLists.txt`, or its strings are never
+   `K3_QML_FILES` in `translations/CMakeLists.txt`, or its strings are never
    captured. Verify and add missing files.
 
 ### B. Pipeline — make wrapped strings render translated
 Wrapping is necessary but NOT sufficient. Tools live at `/usr/lib64/qt6/bin/`
 when the CMake build is unavailable.
 1. **lupdate** (collect; adds new sources as `unfinished`). Pass the **full K2 + K3
-   source set** from `qt_widgets/CMakeLists.txt` (`MAIN_SOURCES`, `MAIN_HEADERS`,
-   `UI_FILES`, `K3_QML_FILES`, `CORE_TR_SOURCES`, `TS_FILES`) — scanning only K3
+   source set** from `translations/CMakeLists.txt` (`K2_TR_SOURCES`, `K3_QML_FILES`, `CORE_TR_SOURCES`, `TS_FILES`) — scanning only K3
    marks every K2 string obsolete, and **omitting `CORE_TR_SOURCES` marks every
    core progress/status string (`StatusBarMessageBuilder`, `*ProgressManager`)
    obsolete**. Options: `-extensions cpp,h,ui,qml -locations relative`.

@@ -22,9 +22,8 @@ Two modes:
         <translation type="unfinished"></translation> inside the relevant K3
         context with a finished <translation>…</translation>.
 
-Then compile & embed (K2 build dir, then K3 build dir):
-       ninja translations_lrelease
-       ninja translations_copy        # if your flow copies .qm to source
+Then compile & embed (any build dir, then K3 build dir):
+       ninja translations_copy        # compiles, and copies the .qm to translations/
        ninja                          # qt_quick build dir
 
 Safety:
