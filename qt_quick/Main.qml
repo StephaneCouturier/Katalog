@@ -1812,6 +1812,76 @@ Kirigami.ApplicationWindow {
     Controls.Dialog {
         id: devUpdateReportDialog
         property var report: ({})
+
+        // Every report is built from the blocks below, always in the same order:
+        // catalog figures at the top, storage at the bottom (as K2 reportAllUpdates).
+        function catalogFigures(r) {
+            // A creation report (OPQ-F16) has no "(added:" columns for the catalog, as K2
+            var msg = "<tr><td>" + qsTr("Number of files: ") + "</td><td align='right'><b>" + Number(r.fileCount || 0).toLocaleString(Qt.locale(), "f", 0) + "</b></td>"
+            if (!r.created)
+                msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + Number(r.filesAdded || 0).toLocaleString(Qt.locale(), "f", 0) + "</b>)</td>"
+            msg += "</tr>"
+            msg += "<tr><td>" + qsTr("Total file size: ") + "</td><td align='right'><b>" + appManager1.formatDataSize(r.totalSize || 0) + "</b></td>"
+            if (!r.created)
+                msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.sizeAdded || 0) + "</b>)</td>"
+            msg += "</tr></table>"
+            return msg
+        }
+        function catalogsUpdated(r) {
+            return "<br/>" + qsTr("Catalogs updated:") + " <b>" + (r.catalogsUpdated || 0) + "</b> (" + (r.catalogsSkipped || 0) + " " + qsTr("skipped") + ")<br/>"
+        }
+        function storageHeader(name, path) {
+            return "<br/><table>"
+                 + "<tr><td>" + qsTr("Storage updated: ") + "</td><td align='center'><b>" + (name || "") + "</b></td></tr>"
+                 + "<tr><td>" + qsTr("Path: ")            + "</td><td><b>" + (path || "") + "</b></td></tr>"
+                 + "</table>"
+        }
+        function spaceRow(label, size, added) {
+            return "<tr><td>" + label + "</td><td align='right'><b>" + appManager1.formatDataSize(size || 0) + "</b></td>"
+                 + "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(added || 0) + "</b>)</td></tr>"
+        }
+        function storageFigures(r, title) {
+            return "<br/><table>" + (title ? "<tr><td>" + title + "</td></tr>" : "")
+                 + spaceRow(qsTr("Used Space: "),  r.storageUsed,  r.storageUsedAdded)
+                 + spaceRow(qsTr("Free Space: "),  r.storageFree,  r.storageFreeAdded)
+                 + spaceRow(qsTr("Total Space: "), r.storageTotal, r.storageTotalAdded)
+                 + "</table>"
+        }
+        function reportText(r) {
+            if (!r || !r.deviceType) return ""
+            var msg = ""
+
+            if (r.deviceType === "Catalog") {
+                msg += "<table>"
+                msg += "<tr><td>" + (r.created ? qsTr("Catalog created: ") : qsTr("Catalog updated: "))
+                     + "</td><td align='center'><b>" + r.deviceName + "</b></td></tr>"
+                msg += "<tr><td>" + qsTr("Path: ") + "</td><td><b>" + r.devicePath + "</b></td></tr>"
+                msg += "</table><br/><table>" + catalogFigures(r)
+                if (r.storageUpdated)
+                    msg += storageHeader(r.storageName, r.storagePath) + storageFigures(r)
+
+            } else if (r.deviceType === "Storage") {
+                // Combined result of the storage's catalogs, then the storage (OPQ-F21)
+                msg += "<table>" + catalogFigures(r) + catalogsUpdated(r)
+                msg += storageHeader(r.deviceName, r.devicePath) + storageFigures(r)
+
+            } else if (r.deviceType === "Virtual") {
+                msg += "<table>"
+                msg += "<tr><td>" + qsTr("Virtual device updated: ") + "</td><td align='center'><b>" + r.deviceName + "</b></td></tr>"
+                msg += "</table><br/><table>" + catalogFigures(r) + catalogsUpdated(r)
+                if (r.storageUpdated)
+                    msg += storageFigures(r, qsTr("Storage"))
+
+            } else if (r.deviceType === "list") {
+                msg += "<table><br/>"
+                msg += qsTr("Selected active catalogs are updated.") + "&nbsp;<br/>"
+                msg += catalogFigures(r) + catalogsUpdated(r)
+                if (r.storageUpdated)
+                    msg += storageFigures(r)
+            }
+            return msg
+        }
+
         title: "Katalog"
         modal: true
         anchors.centerIn: parent
@@ -1821,98 +1891,7 @@ Kirigami.ApplicationWindow {
                 Layout.fillWidth: true
                 wrapMode: Text.WordWrap
                 textFormat: Text.RichText
-                text: {
-                    var r = devUpdateReportDialog.report
-                    if (!r || !r.deviceType) return ""
-                    var msg = ""
-
-                    if (r.deviceType === "Catalog") {
-                        // A creation report (OPQ-F16) has no "(added:" columns for the catalog, as K2
-                        msg += "<table>"
-                        msg += "<tr><td>" + (r.created ? qsTr("Catalog created: ") : qsTr("Catalog updated: "))
-                             + "</td><td align='center'><b>" + r.deviceName + "</b></td></tr>"
-                        msg += "<tr><td>" + qsTr("Path: ")            + "</td><td><b>" + r.devicePath + "</b></td></tr>"
-                        msg += "</table><br/><table>"
-                        msg += "<tr><td>" + qsTr("Number of files: ") + "</td><td align='right'><b>" + Number(r.fileCount || 0).toLocaleString(Qt.locale(), "f", 0) + "</b></td>"
-                        if (!r.created)
-                            msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + Number(r.filesAdded || 0).toLocaleString(Qt.locale(), "f", 0) + "</b>)</td>"
-                        msg += "</tr>"
-                        msg += "<tr><td>" + qsTr("Total file size: ") + "</td><td align='right'><b>" + appManager1.formatDataSize(r.totalSize || 0) + "</b></td>"
-                        if (!r.created)
-                            msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.sizeAdded || 0) + "</b>)</td>"
-                        msg += "</tr>"
-                        msg += "</table>"
-                        if (r.storageUpdated) {
-                            msg += "<br/><table>"
-                            msg += "<tr><td>" + qsTr("Storage updated: ") + "</td><td align='center'><b>" + (r.storageName || "") + "</b></td></tr>"
-                            msg += "<tr><td>" + qsTr("Path: ")            + "</td><td><b>" + (r.storagePath || "") + "</b></td></tr>"
-                            msg += "</table><br/><table>"
-                            msg += "<tr><td>" + qsTr("Used Space: ")  + "</td><td align='right'><b>" + appManager1.formatDataSize(r.storageUsed  || 0) + "</b></td>"
-                            msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.storageUsedAdded  || 0) + "</b>)</td></tr>"
-                            msg += "<tr><td>" + qsTr("Free Space: ")  + "</td><td align='right'><b>" + appManager1.formatDataSize(r.storageFree  || 0) + "</b></td>"
-                            msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.storageFreeAdded  || 0) + "</b>)</td></tr>"
-                            msg += "<tr><td>" + qsTr("Total Space: ") + "</td><td align='right'><b>" + appManager1.formatDataSize(r.storageTotal || 0) + "</b></td>"
-                            msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.storageTotalAdded || 0) + "</b>)</td></tr>"
-                            msg += "</table>"
-                        }
-
-                    } else if (r.deviceType === "Storage") {
-                        msg += "<table>"
-                        msg += "<tr><td>" + qsTr("Storage updated: ") + "</td><td align='center'><b>" + r.deviceName + "</b></td></tr>"
-                        msg += "<tr><td>" + qsTr("Path: ")            + "</td><td><b>" + r.devicePath + "</b></td></tr>"
-                        msg += "</table><br/><table>"
-                        msg += "<tr><td>" + qsTr("Used Space: ")  + "</td><td align='right'><b>" + appManager1.formatDataSize(r.storageUsed  || 0) + "</b></td>"
-                        msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.storageUsedAdded  || 0) + "</b>)</td></tr>"
-                        msg += "<tr><td>" + qsTr("Free Space: ")  + "</td><td align='right'><b>" + appManager1.formatDataSize(r.storageFree  || 0) + "</b></td>"
-                        msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.storageFreeAdded  || 0) + "</b>)</td></tr>"
-                        msg += "<tr><td>" + qsTr("Total Space: ") + "</td><td align='right'><b>" + appManager1.formatDataSize(r.storageTotal || 0) + "</b></td>"
-                        msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.storageTotalAdded || 0) + "</b>)</td></tr>"
-                        msg += "</table>"
-
-                    } else if (r.deviceType === "Virtual") {
-                        msg += "<table>"
-                        msg += "<tr><td>" + qsTr("Virtual device updated: ") + "</td><td align='center'><b>" + r.deviceName + "</b></td></tr>"
-                        msg += "</table><br/><table>"
-                        msg += "<tr><td>" + qsTr("Number of files: ") + "</td><td align='right'><b>" + Number(r.fileCount || 0).toLocaleString(Qt.locale(), "f", 0) + "</b></td>"
-                        msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + Number(r.filesAdded || 0).toLocaleString(Qt.locale(), "f", 0) + "</b>)</td></tr>"
-                        msg += "<tr><td>" + qsTr("Total file size: ") + "</td><td align='right'><b>" + appManager1.formatDataSize(r.totalSize || 0) + "</b></td>"
-                        msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.sizeAdded || 0) + "</b>)</td></tr>"
-                        msg += "</table><br/>"
-                        msg += qsTr("Catalogs updated:") + " <b>" + (r.catalogsUpdated || 0) + "</b> (" + (r.catalogsSkipped || 0) + " " + qsTr("skipped") + ")<br/>"
-                        if (r.storageUpdated) {
-                            msg += "<br/><table>"
-                            msg += "<tr><td>" + qsTr("Storage") + "</td></tr>"
-                            msg += "<tr><td>" + qsTr("Used Space: ")  + "</td><td align='right'><b>" + appManager1.formatDataSize(r.storageUsed  || 0) + "</b></td>"
-                            msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.storageUsedAdded  || 0) + "</b>)</td></tr>"
-                            msg += "<tr><td>" + qsTr("Free Space: ")  + "</td><td align='right'><b>" + appManager1.formatDataSize(r.storageFree  || 0) + "</b></td>"
-                            msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.storageFreeAdded  || 0) + "</b>)</td></tr>"
-                            msg += "<tr><td>" + qsTr("Total Space: ") + "</td><td align='right'><b>" + appManager1.formatDataSize(r.storageTotal || 0) + "</b></td>"
-                            msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.storageTotalAdded || 0) + "</b>)</td></tr>"
-                            msg += "</table>"
-                        }
-
-                    } else if (r.deviceType === "list") {
-                        msg += "<table><br/>"
-                        msg += qsTr("Selected active catalogs are updated.") + "&nbsp;<br/>"
-                        msg += "<tr><td>" + qsTr("Number of files: ") + "</td><td align='right'><b>" + Number(r.fileCount || 0).toLocaleString(Qt.locale(), "f", 0) + "</b></td>"
-                        msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + Number(r.filesAdded || 0).toLocaleString(Qt.locale(), "f", 0) + "</b>)</td></tr>"
-                        msg += "<tr><td>" + qsTr("Total file size: ") + "</td><td align='right'><b>" + appManager1.formatDataSize(r.totalSize || 0) + "</b></td>"
-                        msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.sizeAdded || 0) + "</b>)</td></tr>"
-                        msg += "</table><br/>"
-                        msg += qsTr("Catalogs updated:") + " <b>" + (r.catalogsUpdated || 0) + "</b> (" + (r.catalogsSkipped || 0) + " " + qsTr("skipped") + ")<br/>"
-                        if (r.storageUpdated) {
-                            msg += "<br/><table>"
-                            msg += "<tr><td>" + qsTr("Used Space: ")  + "</td><td align='right'><b>" + appManager1.formatDataSize(r.storageUsed  || 0) + "</b></td>"
-                            msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.storageUsedAdded  || 0) + "</b>)</td></tr>"
-                            msg += "<tr><td>" + qsTr("Free Space: ")  + "</td><td align='right'><b>" + appManager1.formatDataSize(r.storageFree  || 0) + "</b></td>"
-                            msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.storageFreeAdded  || 0) + "</b>)</td></tr>"
-                            msg += "<tr><td>" + qsTr("Total Space: ") + "</td><td align='right'><b>" + appManager1.formatDataSize(r.storageTotal || 0) + "</b></td>"
-                            msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.storageTotalAdded || 0) + "</b>)</td></tr>"
-                            msg += "</table>"
-                        }
-                    }
-                    return msg
-                }
+                text: devUpdateReportDialog.reportText(devUpdateReportDialog.report)
             }
         }
         footer: Controls.DialogButtonBox {

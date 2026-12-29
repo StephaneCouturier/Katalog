@@ -3748,6 +3748,15 @@ QVariantMap AppManager::buildUpdateReport(int deviceId, const QList<qint64> &res
             r[QStringLiteral("storageTotalAdded")] = results[13];
         }
     } else if (dev.type == QStringLiteral("Storage")) {
+        // Combined result of the storage's catalogs (OPQ-F21)
+        if (results.size() > 6) {
+            r[QStringLiteral("fileCount")]       = results[1];
+            r[QStringLiteral("filesAdded")]      = results[2];
+            r[QStringLiteral("totalSize")]       = results[3];
+            r[QStringLiteral("sizeAdded")]       = results[4];
+            r[QStringLiteral("catalogsUpdated")] = results[5];
+            r[QStringLiteral("catalogsSkipped")] = results[6];
+        }
         bool storageUpdated = (results.size() > 7 && results[7] == 1);
         r[QStringLiteral("storageUpdated")] = storageUpdated;
         if (results.size() > 13) {

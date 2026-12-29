@@ -24,7 +24,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 >   - **Spec reference required:** the body cites the requirement it comes from (e.g. `Spec: SpecBackup.md BKP-F41`), however light the preparation. If no row exists yet, add a `[Backlog]` row to the relevant `Spec*.md` first (through the `specifications` agent), then create the issue.
 >   - Type: `Feature`, `Bug` or `Task`. Labels (one): `1_Major_feature`, `2_Minor_feature`, `3_Code_improvement`, `4_Bug`, `5_Documentation`.
 >   - **Major or Minor:** Major = the user can do something they could not do at all before (a new capability, its own "New: …" headline in the release notes; often a new page or top-level action). Minor = it changes or extends something that exists (a new option, an extra action, a wider scope, a better display; a sub-bullet under an existing feature).
->   - Milestone: the next one after the release in progress (propose it; e.g. `3.2` while 3.1 is in progress). Project: `Katalog` (project 7). No assignee.
+>   - Milestone: the next one after the release in progress (propose it), or the version in development when no release is in progress (`3.2` since 3.1 was released). Project: `Katalog` (project 7). No assignee.
 
 > **CRITICAL — Specifications gate:**
 > - Before implementing any feature-scope change, new request, or non-trivial bug fix, obtain a verdict from the `specifications` agent (`.claude/agents/specifications.md`).
@@ -68,14 +68,20 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 > - **Decisions requiring a choice** (Yes/No, destructive confirmation) → modal `Controls.Dialog` / `Kirigami.PromptDialog`.
 
 > **CRITICAL — Version context:**
-> - Last **released** version: **2.12** (schema 2.12 is shipped — its migrations are frozen, do NOT edit them in place)
-> - **K3 3.0 beta1 is released** — portable builds only (Linux, Windows, macOS), published on SourceForge only. It is in users' hands: K3 behaviour changes now have real testers, and bug reports arrive from **Windows and macOS**, not only from the Linux/KDE development machine. When diagnosing a K3 report, consider platform-specific behaviour (window manager, QSettings backend, icon theme, Qt Quick Controls style) before assuming a logic bug.
-> - beta1 writes its own settings file `katalog3_prerelease_settings.ini` (see `AppManager::initiateApp`). Testers already have one on disk, so a change to what K3 persists must stay readable for an existing beta1 file — state the impact on beta testers up front.
-> - Current **development** version: **K2 2.13 / K3 3.0** (branch `katalog_development`). Latest published: **K3 3.0 beta4** (2026-10-13), a pre-release on SourceForge. **K2 2.13 is not released**: only a pre-release K2 2.13 build accompanied beta2 (2026-09-21).
-> - **Schema version is now 3.0** (switched 2026-10-14, release preparation). "2.13" was only the working stamp of the betas. Every collection older than 3.0 — including beta databases stamped 2.13 — runs the full **2.12 → 3.0** migration once and is stamped 3.0; new collections are created at 3.0 (`SpecVersions.md` "Schema number at release: 3.0").
-> - `DatabaseManager::runMigrations` calls `Database::runMigration_3_0` only when `schemaVersion < 3.0`. Its steps stay harmless to repeat (beta databases may already have some of them). A step added there now would **not** reach databases already stamped 3.0 — any further schema change needs a new versioned migration, decided with the user first.
+> - Last **released** version: **Katalog 3.1** (2026-12-28, tag `v3.1`, branch `katalog_master`), on Linux (AppImage), Windows and macOS (SourceForge). Before it: 3.0 (2026-10-15) and 2.12 (2026-06-04).
+> - Next version, in **development**: **3.2** (branch `katalog_development`). New issues, requirements and release notes target 3.2.
+> - 3.1 is in users' hands, and bug reports arrive from **Linux, Windows and macOS**. When diagnosing a report, consider platform-specific behaviour (window manager, QSettings backend, icon theme, Qt Quick Controls style, file paths) before assuming a logic bug.
+> - Released builds store their settings in `katalog_settings.ini`; pre-release builds use `katalog3_prerelease_settings.ini` (`core/collection.cpp`). A change to what Katalog persists must stay readable for existing 3.0 and 3.1 users: state the impact on them up front.
+> - **Schema version is 3.1**, and it is **frozen**: every migration up to and including `Database::runMigration_3_1` has shipped. Do NOT edit them in place: a step added there would never reach collections already stamped 3.1. Any further schema change needs a **new versioned migration**, decided with the user first.
+> - `DatabaseManager::runMigrations` runs each migration only when the stored schema is older: a 2.12 collection runs 2.12 → 3.0, then 3.0 → 3.1, in the same open. New collections are created at 3.1. Details: `SpecVersions.md`.
+> - **3.0 has no guard against newer collections:** it opens a 3.1 collection silently (the release notes say not to do it).
 >
-> **Steps in `runMigration_3_0` (the 2.12 → 3.0 migration):**
+> **Steps in `runMigration_3_1` (the 3.0 → 3.1 migration, frozen):**
+> - Adds `device_mapping.mapping_target_structure` (`Mirror` by default, or `SameFolder`) when missing.
+> - Adds `catalog.catalog_source_type` (`Folder` by default) when missing, sets it to `SearchResults` for the catalogs whose device path was `EXPORT`, then empties that path.
+> - Repairs `file.file_full_path` of search-results catalogs (3.0 saved the folder without the file name).
+>
+> **Steps in `runMigration_3_0` (the 2.12 → 3.0 migration, frozen):**
 > - Resets `device.device_order` to 0 (never populated before; harmless to repeat only while no feature stores a non-zero order).
 > - Adds `device_mapping.mapping_source_collection`, `device.device_comment`, `storage.storage_user_id` (back-filled from `storage_id`), `device_mapping.mapping_include_empty_dirs` when missing.
 > - Drops the v1.22 tables `statistics_catalog`, `statistics_storage`, `virtual_storage`, `virtual_storage_catalog`, `device_catalog` if they exist (never created or used since 2.0).
@@ -198,7 +204,7 @@ The two-layer separation is enforced for future **QtQuick compatibility**. The g
 | `Main.qml` | Application window, GlobalDrawer, page stack, dialogs |
 | `PageSelection*.qml` | Device selection page and card delegate |
 | `PageSearch*.qml` | Search form and results pages |
-| `PageDevices*.qml` | Devices page (placeholder) |
+| `PageDevices*.qml` | Devices page: cards, table and gallery |
 | `PageSettings.qml` | Settings page: current connection status + hosted DB config |
 | `version.h.in` | CMake-generated version header |
 
@@ -210,9 +216,8 @@ cmake ../.. -GNinja -DCMAKE_BUILD_TYPE=Debug -DBUILD_QT_QUICK=ON
 ninja
 ```
 
-**K3 current state (alpha 1):**
-- Working: Open Collection (Memory/File/SQLite/Hosted), device selection, search, about, alpha warning
-- Placeholder pages: Devices, Explore, Create, Statistics, Tags
+**K3 current state (3.1):**
+- All pages are implemented: Selection, Search and results, Explore, Create, Devices, Backup, Statistics, Tags, Settings
 - `AppManager` carries too much orchestration logic (reconnect, settings management) that should eventually move to a core `DatabaseManager` — acceptable for now
 
 **K3 / K2 key differences:**
