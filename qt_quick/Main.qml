@@ -1815,71 +1815,77 @@ Kirigami.ApplicationWindow {
 
         // Every report is built from the blocks below, always in the same order:
         // catalog figures at the top, storage at the bottom (as K2 reportAllUpdates).
+        // They are rows of one single table, so all the figures line up. The empty
+        // last column takes the extra width of a long path.
+        readonly property string emptyRow: "<tr><td colspan='5'>&nbsp;</td></tr>"
+        function textRow(text) {
+            return "<tr><td colspan='5'>" + text + "</td></tr>"
+        }
+        function headerRow(label, value) {
+            return "<tr><td style='white-space:nowrap'>" + label + "</td><td colspan='4'><b>" + (value || "") + "</b></td></tr>"
+        }
+        function figureRow(label, value, added) {
+            var cell = "<td style='white-space:nowrap'"
+            var msg = "<tr>" + cell + ">" + label + "</td>" + cell + " align='right'><b>" + value + "</b></td>"
+            if (added === undefined)
+                msg += "<td></td><td></td>"
+            else
+                msg += cell + ">&nbsp;&nbsp;" + qsTr("(added: ") + "</td>" + cell + " align='right'><b>" + added + "</b>)</td>"
+            return msg + "<td width='100%'></td></tr>"
+        }
         function catalogFigures(r) {
             // A creation report (OPQ-F16) has no "(added:" columns for the catalog, as K2
-            var msg = "<tr><td>" + qsTr("Number of files: ") + "</td><td align='right'><b>" + Number(r.fileCount || 0).toLocaleString(Qt.locale(), "f", 0) + "</b></td>"
-            if (!r.created)
-                msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + Number(r.filesAdded || 0).toLocaleString(Qt.locale(), "f", 0) + "</b>)</td>"
-            msg += "</tr>"
-            msg += "<tr><td>" + qsTr("Total file size: ") + "</td><td align='right'><b>" + appManager1.formatDataSize(r.totalSize || 0) + "</b></td>"
-            if (!r.created)
-                msg += "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(r.sizeAdded || 0) + "</b>)</td>"
-            msg += "</tr></table>"
-            return msg
+            return figureRow(qsTr("Number of files: "),
+                             Number(r.fileCount || 0).toLocaleString(Qt.locale(), "f", 0),
+                             r.created ? undefined : Number(r.filesAdded || 0).toLocaleString(Qt.locale(), "f", 0))
+                 + figureRow(qsTr("Total file size: "),
+                             appManager1.formatDataSize(r.totalSize || 0),
+                             r.created ? undefined : appManager1.formatDataSizeDelta(r.sizeAdded || 0))
         }
         function catalogsUpdated(r) {
-            return "<br/>" + qsTr("Catalogs updated:") + " <b>" + (r.catalogsUpdated || 0) + "</b> (" + (r.catalogsSkipped || 0) + " " + qsTr("skipped") + ")<br/>"
+            return emptyRow + textRow(qsTr("Catalogs updated:") + " <b>" + (r.catalogsUpdated || 0) + "</b> (" + (r.catalogsSkipped || 0) + " " + qsTr("skipped") + ")")
         }
         function storageHeader(name, path) {
-            return "<br/><table>"
-                 + "<tr><td>" + qsTr("Storage updated: ") + "</td><td align='center'><b>" + (name || "") + "</b></td></tr>"
-                 + "<tr><td>" + qsTr("Path: ")            + "</td><td><b>" + (path || "") + "</b></td></tr>"
-                 + "</table>"
+            return emptyRow + headerRow(qsTr("Storage updated: "), name) + headerRow(qsTr("Path: "), path)
         }
         function spaceRow(label, size, added) {
-            return "<tr><td>" + label + "</td><td align='right'><b>" + appManager1.formatDataSize(size || 0) + "</b></td>"
-                 + "<td>&nbsp;&nbsp;" + qsTr("(added: ") + "</td><td align='right'><b>" + appManager1.formatDataSizeDelta(added || 0) + "</b>)</td></tr>"
+            return figureRow(label, appManager1.formatDataSize(size || 0), appManager1.formatDataSizeDelta(added || 0))
         }
         function storageFigures(r, title) {
-            return "<br/><table>" + (title ? "<tr><td>" + title + "</td></tr>" : "")
+            return emptyRow + (title ? textRow(title) : "")
                  + spaceRow(qsTr("Used Space: "),  r.storageUsed,  r.storageUsedAdded)
                  + spaceRow(qsTr("Free Space: "),  r.storageFree,  r.storageFreeAdded)
                  + spaceRow(qsTr("Total Space: "), r.storageTotal, r.storageTotalAdded)
-                 + "</table>"
         }
         function reportText(r) {
             if (!r || !r.deviceType) return ""
-            var msg = ""
+            var msg = "<table>"
 
             if (r.deviceType === "Catalog") {
-                msg += "<table>"
-                msg += "<tr><td>" + (r.created ? qsTr("Catalog created: ") : qsTr("Catalog updated: "))
-                     + "</td><td align='center'><b>" + r.deviceName + "</b></td></tr>"
-                msg += "<tr><td>" + qsTr("Path: ") + "</td><td><b>" + r.devicePath + "</b></td></tr>"
-                msg += "</table><br/><table>" + catalogFigures(r)
+                msg += headerRow(r.created ? qsTr("Catalog created: ") : qsTr("Catalog updated: "), r.deviceName)
+                msg += headerRow(qsTr("Path: "), r.devicePath)
+                msg += emptyRow + catalogFigures(r)
                 if (r.storageUpdated)
                     msg += storageHeader(r.storageName, r.storagePath) + storageFigures(r)
 
             } else if (r.deviceType === "Storage") {
                 // Combined result of the storage's catalogs, then the storage (OPQ-F21)
-                msg += "<table>" + catalogFigures(r) + catalogsUpdated(r)
+                msg += catalogFigures(r) + catalogsUpdated(r)
                 msg += storageHeader(r.deviceName, r.devicePath) + storageFigures(r)
 
             } else if (r.deviceType === "Virtual") {
-                msg += "<table>"
-                msg += "<tr><td>" + qsTr("Virtual device updated: ") + "</td><td align='center'><b>" + r.deviceName + "</b></td></tr>"
-                msg += "</table><br/><table>" + catalogFigures(r) + catalogsUpdated(r)
+                msg += headerRow(qsTr("Virtual device updated: "), r.deviceName)
+                msg += emptyRow + catalogFigures(r) + catalogsUpdated(r)
                 if (r.storageUpdated)
                     msg += storageFigures(r, qsTr("Storage"))
 
             } else if (r.deviceType === "list") {
-                msg += "<table><br/>"
-                msg += qsTr("Selected active catalogs are updated.") + "&nbsp;<br/>"
-                msg += catalogFigures(r) + catalogsUpdated(r)
+                msg += textRow(qsTr("Selected active catalogs are updated."))
+                msg += emptyRow + catalogFigures(r) + catalogsUpdated(r)
                 if (r.storageUpdated)
                     msg += storageFigures(r)
             }
-            return msg
+            return msg + "</table>"
         }
 
         title: "Katalog"
