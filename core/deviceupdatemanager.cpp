@@ -362,6 +362,8 @@ void DeviceUpdateManager::processChildren(Device* device)
         m_skippedCatalogs = 0;
         m_totalCatalogFiles = 0;
         m_totalCatalogSize = 0;
+        m_totalDeltaFiles = 0;
+        m_totalDeltaSize = 0;
 
 
         // Add all children to remaining list
@@ -1117,9 +1119,9 @@ void DeviceUpdateManager::completeOperation()
 
         results << 1;                     // Index 0: Success flag
         results << m_totalCatalogFiles;   // Index 1: Total files from all catalogs
-        results << 0;                     // Index 2: Delta files
+        results << m_totalDeltaFiles;     // Index 2: Delta files
         results << m_totalCatalogSize;    // Index 3: Total size from all catalogs
-        results << 0;                     // Index 4: Delta size
+        results << m_totalDeltaSize;      // Index 4: Delta size
         results << m_updatedCatalogs;     // Index 5: Updated catalogs
         results << m_skippedCatalogs;     // Index 6: Skipped catalogs
 
@@ -1204,6 +1206,15 @@ void DeviceUpdateManager::onCatalogOperationCompleted()
         // Accumulate results
         m_totalCatalogFiles += m_currentDevice->totalFileCount;
         m_totalCatalogSize += m_currentDevice->totalFileSize;
+
+        // Accumulate deltas from catalog job (OPQ-F22)
+        if (m_currentCatalogJob) {
+            const QList<qint64> jobResults = m_currentCatalogJob->getResults();
+            if (jobResults.size() >= 5) {
+                m_totalDeltaFiles += jobResults[2];
+                m_totalDeltaSize += jobResults[4];
+            }
+        }
 
         // Emit individual report signal for this catalog
         QList<qint64> catalogResults = buildCatalogUpdateResults(m_currentDevice, m_storageUpdateResult);
@@ -1555,9 +1566,9 @@ void DeviceUpdateManager::completeVirtualProcessing()
     // Build results directly instead of calling buildVirtualResults()
     results << 1;  // Success flag
     results << m_totalCatalogFiles;   // Total files from all catalogs
-    results << 0;  // Delta files
+    results << m_totalDeltaFiles;     // Delta files
     results << m_totalCatalogSize;    // Total size from all catalogs
-    results << 0;  // Delta size
+    results << m_totalDeltaSize;      // Delta size
     results << m_updatedCatalogs;     // Updated catalogs
     results << m_skippedCatalogs;     // Skipped catalogs
 

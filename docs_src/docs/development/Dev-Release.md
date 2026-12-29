@@ -6,100 +6,133 @@ description: "Steps to prepare, package and publish a Katalog release"
 
 # Release Process
 
-This page describes the steps to Release Katalog.
-This includes:
-- Preparation
-- Building the packages
-- Communication
+This page describes the steps to Release Katalog.<br/>
+The sections follow the check list of the Release issue, in the same order.
 
----
-## Version Number & date
-KDE-aligned versioning policy that works with current major.minor approach.
+## Release issue (check list)
 
-### Core Principles:
-1. Single Source of Truth: **CMakeLists.txt defines the version**
-2. Automatic Propagation: Version flows to code via CMake
-3. Consistent Naming: Align with KDE practices while keeping the major.minor format (patch number only used in Katalog for Flathub publishing)
-4. Automatic Dates: Build-time date generation
+Each release has its own issue on GitHub.
 
-### Version Format
-- CMakeLists.txt: `VERSION 2.8`
-  - Katalog 3: `qt_quick/CMakeLists.txt` — `project(... VERSION 3.0)` and `KATALOG_VERSION_STRING`
-  - Katalog 2: `qt_widgets/CMakeLists.txt` — `project(... VERSION 2.13)`
-  - A pre-release version string contains `alpha` or `beta`; it makes Katalog 3 use its own pre-release settings file. The release string must contain neither.
-- Tags: `v2.8`, `v2.9`
-- Display: "Katalog 2.8"
-
-### Database Schema Versioning
-see [SpecVersions](SpecVersions)
-- **Schema version = App version** when DB changes occur
-- **Schema version unchanged** when no DB changes (like 2.7 staying at 2.6)
-
-
-## Release Check list
-
-### Local folder
-/Katalog/Release/x.xx
-
-
-### GitHub
-#### Release issue template (Check list) 
-
-Name:
-Release x.xx
+| Field | Value |
+|---|---|
+| Name | `Release x.xx` |
+| Type, label | Task, `3_Code_improvement` |
+| Milestone | x.xx |
+| Project status | *In Progress* for the version in development, *Release Backlog* for the later ones |
 
 Description:
 
+```markdown
 This issue is a check list to help preparing and publishing the Release
 
+Details of each step: [Release Process](https://stephanecouturier.github.io/Katalog/docs/development/Dev-Release)
+
 Functional updates
-- [ ] Version number, date (Katalog 3 and Katalog 2 CMakeLists.txt)
-- [ ] No pre-release marker left: search `beta` / `alpha` case-insensitively in version strings and every user-visible text (translated or not), e.g. dialog titles
-- [ ] Clean Application Output: no debug messages, errors, and warnings, when running the Debug version from the console with the Fusion style (`QT_QUICK_CONTROLS_STYLE=Fusion`, the style used on Windows, macOS and the AppImage). Known and accepted: Kirigami's `StackView has detected conflicting anchors`
-- [ ] macOS yml if using new KF6 libraries
+- [ ] Version number, date
+- [ ] Clean Application Output: no debug messages, errors, and warnings
 
 Language & documentation
-- [ ] Language check: `lupdate` finds no new text, no unfinished translation left (except `en_US`), `python3 translations/scripts/check_translations.py --summary` reports 0, `.qm` files up to date in `translations/`, and a quick look at the new features in French
-- [ ] Code: no new compiler warning, no leftover debug or commented-out code in the files changed since the last release (see [Code Practices](Dev-CodePractice))
-- [ ] Documentation: English, French and Czech pages, version badge of **all** the user pages set to the release version, links of the `Dev-DocUpdates` page written with `/docs/` (see [Documentation](Dev-Documentation#links)), `npm run build` without error, copy to /docs
-- [ ] Documentation review page `Dev-DocUpdates-<version>.md` up to date and reviewed, and its *New screenshots* done (`grep -la screenshot-placeholder docs_src/static/img/*.png` lists none) (see [Documentation](Dev-Documentation#release-review))
-- [ ] Flatpak metainfo (`packaging/linux/io.github.stephanecouturier.katalog.appdata.xml`): new `<release>` entry with **one sentence** naming the main new features (no list, no advice: these belong to the release notes), same date as in `qt_quick/CMakeLists.txt`, screenshot URLs still valid on `katalog_master`
-- [ ] Release notes draft complete (see [Release notes](#release-notes))
+- [ ] Language updates
+- [ ] Comments, code style, and structure.
+- [ ] Documentation (inc build and copy to /docs)
+- [ ] Update xml version note for Flatpak
 
 Packaging
-- [ ] Linux AppImage locally
-- [ ] Windows Portable (see [Building the packages](#building-the-packages))
-- [ ] Windows AdvancedInstaller
-- [ ] Merge and push katalog_development to katalog_master (see [Merge to katalog_master](#merge-to-katalog_master))
-- [ ] Linux AppImages with GitHub Actions (or keep the tested `katalog_development` build, see [Building the packages](#building-the-packages))
-- [ ] macOS versions with GitHub Actions (same)
+- [ ] Pre-build Linux AppImages & macOS on katalog_development in Github
+- [ ] Build Windows Portable
+- [ ] Build Windows AdvancedInstaller
+- [ ] Merge and push katalog_development to katalog_master
+- [ ] Build Linux and macOS versions with gitHub Actions
 
 Publishing
 - [ ] Load packages to SourceForge
 - [ ] Define Default package for Linux, Windows, macOS
 - [ ] Release publish (sourceforge)
 - [ ] Release publish (github)
-- [ ] Flatpak: update `tag` and `commit` in `packaging/linux/io.github.stephanecouturier.Katalog.yml`, then submit the update to Flathub (see [Flatpak on Flathub](#flatpak-on-flathub))
 - [ ] Release publish (Facebook)
-- [ ] Close GitHub issues and milestone
+- [ ] Close the Version (inc. GitHub issues and milestone)
+- [ ] Submit Flatpak update
 - [ ] Inform users who submitted bugs or ideas
+```
 
-### Building the packages {#building-the-packages}
-- **Windows, source:** before building, update the source and check that `git log -1` shows the
-  same commit as `katalog_development` on GitHub. An outdated source brings back bugs that are
-  already fixed (seen in 3.1: folder paths starting with `/C:/`).
-- **Windows, package content:** `org/kde/kirigami/styles/Fusion/Theme.qml` is the copy from
-  `packaging/Theme.qml` (see [SpecK3Deployment](SpecK3Deployment)), and `imageformats` contains
-  `qwebp.dll`, needed for `.webp` storage pictures.
-- **GitHub builds, no need to build twice:** the merge is a fast-forward, so a package built from
-  `katalog_development` can be released if nothing that goes into the application changed between
-  its commit and `katalog_master`. The commit is shown on the page of the run.
+---
+## Functional updates
+
+### Version number, date
+KDE-aligned versioning policy that works with current major.minor approach.
+
+#### Core Principles
+1. Single Source of Truth: **CMakeLists.txt defines the version**
+2. Automatic Propagation: Version flows to code via CMake
+3. Consistent Naming: Align with KDE practices while keeping the major.minor format (patch number only used in Katalog for Flathub publishing)
+4. Automatic Dates: Build-time date generation
+
+#### Version Format
+- CMakeLists.txt: `VERSION 2.8`
+  - Katalog 3: `qt_quick/CMakeLists.txt` — `project(... VERSION 3.0)` and `KATALOG_VERSION_STRING`
+  - Katalog 2: `qt_widgets/CMakeLists.txt` — `project(... VERSION 2.13)`
+  - A pre-release version string contains `alpha` or `beta`; it makes Katalog 3 use its own pre-release settings file. The release string must contain neither.
+- Date: `KATALOG_RELEASE_DATE` in `qt_quick/CMakeLists.txt` holds the target date during the development; set the actual date for the release
+- Tags: `v2.8`, `v2.9`
+- Display: "Katalog 2.8"
+
+#### Database Schema Versioning
+see [SpecVersions](SpecVersions)
+- **Schema version = App version** when DB changes occur
+- **Schema version unchanged** when no DB changes (like 2.7 staying at 2.6)
+
+### Clean Application Output
+- No debug messages, errors, and warnings, when running the Debug version from the console with the Fusion style (`QT_QUICK_CONTROLS_STYLE=Fusion`, the style used on Windows, macOS and the AppImage).
+- Known and accepted: Kirigami's `StackView has detected conflicting anchors`
+
+---
+## Language & documentation
+
+### Language updates
+- `lupdate` finds no new text, no unfinished translation left (except `en_US`)
+- `python3 translations/scripts/check_translations.py --summary` reports 0
+- `.qm` files up to date in `translations/`
+- A quick look at the new features in French
+
+### Comments, code style, and structure
+No new compiler warning, no leftover debug or commented-out code in the files changed since the last release (see [Code Practices](Dev-CodePractice)).
+
+### Documentation
+- **Review page:** `Dev-DocUpdates-<version>.md` up to date and reviewed, and its *New screenshots* done (`grep -la screenshot-placeholder docs_src/static/img/*.png` lists none) (see [Documentation](Dev-Documentation#release-review))
+- **User pages:** English, French and Czech, version badge of **all** the user pages set to the release version
+- **Links** of the `Dev-DocUpdates` page written with `/docs/` (see [Documentation](Dev-Documentation#links))
+- **Build:** `npm run build` without error, copy to /docs
+
+### Update xml version note for Flatpak
+In `packaging/linux/io.github.stephanecouturier.katalog.appdata.xml`:
+- New `<release>` entry with **one sentence** naming the main new features (no list, no advice: these belong to the release notes)
+- Same date as in `qt_quick/CMakeLists.txt`
+- Screenshot URLs still valid on `katalog_master`
+
+---
+## Packaging {#building-the-packages}
+
+Local folder for the packages: `/Katalog/Release/x.xx`
+
+### Pre-build Linux AppImages & macOS on katalog_development
+- **macOS yml:** update it if using new KF6 libraries.
 - **GitHub builds, duration:** the first Linux build on a branch compiles KF6 (about 16 minutes
   instead of 3). `katalog_master` cannot use the cache made on `katalog_development`.
 - **GitHub builds, download error (403) from `invent.kde.org`:** the KDE server refuses the
   request; use the mirror on `https://github.com/KDE/` first, as done for `plasma-wayland-protocols`.
 
-### Merge to katalog_master {#merge-to-katalog_master}
+### Build Windows Portable
+- **Source:** before building, update the source and check that `git log -1` shows the
+  same commit as `katalog_development` on GitHub. An outdated source brings back bugs that are
+  already fixed (seen in 3.1: folder paths starting with `/C:/`).
+- **Package content:** `org/kde/kirigami/styles/Fusion/Theme.qml` is the copy from
+  `packaging/Theme.qml` (see [SpecK3Deployment](SpecK3Deployment)), and `imageformats` contains
+  `qwebp.dll`, needed for `.webp` storage pictures.
+
+### Build Windows AdvancedInstaller
+Same source and package content as the Windows Portable.
+
+### Merge and push katalog_development to katalog_master {#merge-to-katalog_master}
 `katalog_master` only receives releases, so the merge is a fast-forward: master moves to the
 last commit of `katalog_development`, with no merge commit. Commit everything on
 `katalog_development` first.
@@ -115,11 +148,71 @@ git checkout katalog_development
 If `--ff-only` stops with "Not possible to fast-forward", master has a commit that development
 does not: look at it (`git log katalog_development..katalog_master`) before going further.
 
-### Flatpak on Flathub {#flatpak-on-flathub}
+### Build Linux and macOS versions with GitHub Actions
+- **No need to build twice:** the merge is a fast-forward, so a package built from
+  `katalog_development` can be released if nothing that goes into the application changed between
+  its commit and `katalog_master`. The commit is shown on the page of the run.
+
+---
+## Publishing
+
+### Load packages to SourceForge
+Despite some features in GitHub to provide downloads, SourceForge is still used as the place for user to download all versions.
+
+https://sourceforge.net/projects/katalogg/files/
+
+Benefits: 
+* auto selection of latest version based on Operating System
+* download tracking and reporting system
+* anonymous Help & Requests forum
+
+### Define Default package for Linux, Windows, macOS
+Default version per OS is set on SourceForge.
+
+### Release publish (sourceforge, github, Facebook) {#release-notes}
+The three use the same release notes.
+
+Written as a draft release on GitHub during the development, then reused for SourceForge and Facebook.
+
+**Title:** `vx.xx - ` and the 2 to 4 main changes, separated by commas.
+
+**Sections**, always in this order:
+
+| Section | Content |
+|---|---|
+| ✨ Main improvements | One line per feature: `- **#123** AREA: description`. If useful, 1 or 2 lines of explanation and a link to the documentation. Bug fixes are summarised in one line. |
+| ⚠️ Technical changes | Always: the advice to backup the collections. |
+| | **Database updates**, if the schema changed: what the new fields are for, and what happens if an older version opens the collection (see [SpecVersions](SpecVersions)). |
+| | Any other change or action needed from existing users: settings, permissions, slow first run. |
+| 📦 Distribution Formats | Windows, Linux, macOS, Flathub; new, changed or discontinued formats. |
+| 📋 Release details | Links: issues of the milestone, code changelog (previous version...this version), download, documentation. |
+
+**Links to the documentation:** always write the final address, `https://stephanecouturier.github.io/Katalog/docs/...`, even when the page is not published yet: it works once the documentation is published with the release. Never use a `localhost` address.
+
+**Facebook version:** the same text as GitHub, word for word, with the same sections, order and icons. Only what Facebook cannot show changes: no `###` or `**`, links written in full. Title: `🚀 Release x.xx - ` and the main changes, as decided by the maintainer. A line of tags at the end: `#Katalog #OpenSource #Linux #Windows #macOS #KDE`.
+
+**Before publishing:**
+- The documentation links open the right page. On the `Dev-DocUpdates` page, opened from its full address, also click a few links
+- Version numbers updated in the milestone and changelog links (the changelog link works once the `vx.xx` tag exists)
+
+### Close the Version {#close-the-version}
+
+**Close the released version** (example: 3.1)
+1. Check that all the issues of the milestone are closed.
+2. Close the milestone on GitHub.
+
+**Start the new version** (example: 3.2)
+1. Create the milestone of the release + 2, with its target date (example: create 3.3 when releasing 3.1).
+2. In `qt_quick/CMakeLists.txt`, set the new version number and its target date, the due date of its milestone:
+   - `project(... VERSION 3.2)`
+   - `KATALOG_VERSION_STRING "3.2"`
+   - `KATALOG_RELEASE_DATE "2027-03-31"`
+
+### Submit Flatpak update {#flatpak-on-flathub}
 Flathub builds Katalog from its own repository,
 [flathub/io.github.stephanecouturier.Katalog](https://github.com/flathub/io.github.stephanecouturier.Katalog),
 which holds a copy of the manifest. The copy in `packaging/linux/` is the reference: update it
-first, then copy it to the Flathub repository. Do this after the `vx.xx` tag is pushed and
+first (`tag` and `commit`), then copy it to the Flathub repository. Do this after the `vx.xx` tag is pushed and
 `katalog_master` is merged, because the manifest builds from that tag and the metainfo
 screenshots are read from `katalog_master`.
 
@@ -160,43 +253,7 @@ To follow the build and publication:
   then `flat-manager/commit`, `flat-manager/publish` and `flat-manager/update-repo`
   (pages on `hub.flathub.org/status/`). The release is live once `update-repo` succeeds.
 
-### Packages on SourceForge
-Despite some features in GitHub to provide downloads, SourceForge is still used as the place for user to download all versions.
-
-https://sourceforge.net/projects/katalogg/files/
-
-Benefits: 
-* auto selection of latest version based on Operating System
-* download tracking and reporting system
-* anonymous Help & Requests forum
-
-Default version per OS is set.
-
-### Release notes {#release-notes}
-Written as a draft release on GitHub during the development, then reused for SourceForge and Facebook.
-
-**Title:** `vx.xx - ` and the 2 to 4 main changes, separated by commas.
-
-**Sections**, always in this order:
-
-| Section | Content |
-|---|---|
-| ✨ Main improvements | One line per feature: `- **#123** AREA: description`. If useful, 1 or 2 lines of explanation and a link to the documentation. Bug fixes are summarised in one line. |
-| ⚠️ Technical changes | Always: the advice to backup the collections. |
-| | **Database updates**, if the schema changed: what the new fields are for, and what happens if an older version opens the collection (see [SpecVersions](SpecVersions)). |
-| | Any other change or action needed from existing users: settings, permissions, slow first run. |
-| 📦 Distribution Formats | Windows, Linux, macOS, Flathub; new, changed or discontinued formats. |
-| 📋 Release details | Links: issues of the milestone, code changelog (previous version...this version), download, documentation. |
-
-**Links to the documentation:** always write the final address, `https://stephanecouturier.github.io/Katalog/docs/...`, even when the page is not published yet: it works once the documentation is published with the release. Never use a `localhost` address.
-
-**Facebook version:** the same text as GitHub, word for word, with the same sections, order and icons. Only what Facebook cannot show changes: no `###` or `**`, links written in full. Title: `🚀 Release x.xx - ` and the main changes, as decided by the maintainer. A line of tags at the end: `#Katalog #OpenSource #Linux #Windows #macOS #KDE`.
-
-**Before publishing:**
-- The documentation links open the right page. On the `Dev-DocUpdates` page, opened from its full address, also click a few links
-- Version numbers updated in the milestone and changelog links (the changelog link works once the `vx.xx` tag exists)
-
-### Close issues & close Milestone
+### Inform users who submitted bugs or ideas
 
 ---
 
