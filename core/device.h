@@ -162,8 +162,8 @@ public:
 
         void updateNumbersFromChildren();
         void updateParentsNumbers();
-        // Archive (true) or restore a Catalog or Storage, on all its rows (SpecDeviceArchive.md
-        // DAR-F3). False when not allowed: DAR-F16, DAR-F32.
+        // Archive (true) or restore a device, on all its rows (SpecDeviceArchive.md
+        // DAR-F3). False when not allowed: DAR-F16, F17, F32, F35.
         bool setArchived(bool value);
         void getCatalogStorageID();
         void generateDeviceID();

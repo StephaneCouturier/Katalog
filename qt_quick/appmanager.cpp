@@ -3224,24 +3224,32 @@ bool AppManager::deviceIsArchived(int deviceId) const
 //----------------------------------------------------------------------
 bool AppManager::canToggleArchived(int deviceId) const
 {
+    // Katalog needs these two; the holder is found by ID, so a rename holds (DAR-F36)
+    if (deviceId <= 1 || deviceId == collection->getHolderDeviceId(
+                             QString::fromLatin1(Collection::SEARCH_RESULTS_DEVICE_PARAMETER)))
+        return false;
+
     Device dev;
     dev.ID = deviceId;
     dev.loadDevice(m_connectionName);
-    if (dev.type == QLatin1String("Storage") && !dev.archived) {
+    if (!dev.archived) {   // nothing current in it (DAR-F16, DAR-F17)
         for (const auto &row : std::as_const(dev.deviceListTable))
-            if (row.type == QLatin1String("Catalog") && !row.archived)
+            if (!row.archived)
                 return false;
-    } else if (dev.type == QLatin1String("Catalog") && dev.archived) {
-        // The Storage is the parent in the Physical group, not of a row under a Virtual device
-        const QList<Device::DeviceTreeNode> nodes = Device::loadDeviceTree(m_connectionName);
-        QSet<int> archivedStorages;
-        for (const Device::DeviceTreeNode &n : nodes)
-            if (n.isArchived && n.type == QLatin1String("Storage"))
-                archivedStorages.insert(n.id);
-        for (const Device::DeviceTreeNode &n : nodes)
-            if (n.type == QLatin1String("Catalog") && n.externalId == dev.externalID
-                && archivedStorages.contains(n.parentId))
-                return false;
+        return true;
+    }
+
+    // Not inside an archived device, wherever it is placed (DAR-F32, DAR-F35)
+    const QList<Device::DeviceTreeNode> nodes = Device::loadDeviceTree(m_connectionName);
+    QSet<int> archivedIds;
+    for (const Device::DeviceTreeNode &n : nodes)
+        if (n.isArchived)
+            archivedIds.insert(n.id);
+    for (const Device::DeviceTreeNode &n : nodes) {
+        const bool sameDevice = n.id == deviceId
+            || (dev.type != QLatin1String("Virtual") && n.type == dev.type && n.externalId == dev.externalID);
+        if (sameDevice && archivedIds.contains(n.parentId))
+            return false;
     }
     return true;
 }
@@ -3272,6 +3280,9 @@ bool AppManager::setDeviceArchived(int deviceId, bool archived)
         qWarning() << "AppManager::setDeviceArchived: refused, an operation is running";
         return false;
     }
+
+    if (!canToggleArchived(deviceId))
+        return false;
 
     Device dev;
     dev.ID = deviceId;
@@ -3515,6 +3526,8 @@ int AppManager::addDeviceVirtual(int parentId)
     Device parent;
     parent.ID = parentId;
     parent.loadDevice(conn);
+    if (parentId > 0 && parent.archived)   // read-only (DAR-F37)
+        return 0;
 
     Device *newDevice = new Device();
     newDevice->generateDeviceID();
@@ -3545,10 +3558,14 @@ int AppManager::addDeviceStorage(int parentId)
             Device selected;
             selected.ID = selectedDevice->ID;
             selected.loadDevice(m_connectionName);
-            if (selected.type == QLatin1String("Virtual") && selected.groupID == 0)
+            if (selected.type == QLatin1String("Virtual") && selected.groupID == 0
+                && !selected.archived)
                 parentId = selected.ID;
         }
     }
+
+    if (deviceIsArchived(parentId))   // read-only (DAR-F37)
+        return 0;
 
     Device *newDevice = new Device();
     newDevice->generateDeviceID();
@@ -4143,7 +4160,7 @@ QString AppManager::assignCatalogToDevice(int catalogDeviceId, int virtualDevice
     catalogDev.loadDevice(conn);
     if (catalogDev.type != QStringLiteral("Catalog"))
         return tr("The selected device is not a catalog.");
-    if (catalogDev.archived)   // read-only (DAR-C9)
+    if (catalogDev.archived || deviceIsArchived(virtualDeviceId))   // read-only (DAR-C9, DAR-F37)
         return tr("Failed to assign catalog to device.");
 
     Device virtualDev;

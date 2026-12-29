@@ -600,39 +600,40 @@ void Device::updateNumbersFromChildren()
 }
 
 bool Device::setArchived(bool value)
-{// Only the user changes this state (DAR-F2). Virtual devices are DAR-F17.
-    if (type != "Catalog" && type != "Storage")
+{// Only the user changes this state (DAR-F2)
+    if (type != "Catalog" && type != "Storage" && type != "Virtual")
         return false;
 
-    if (type == "Storage" && value) {
-        // Only when it holds no current catalog (DAR-F16)
+    // Every place of the device in the tree: Physical group and Virtual devices (DAR-F3).
+    // Virtual devices all share the external ID 0: only their own row counts.
+    const bool isVirtual = (type == "Virtual");
+    const QString sameDevice = isVirtual
+        ? QStringLiteral("device_id = :id")
+        : QStringLiteral("device_type = :type AND device_external_id = :id");
+
+    if (value) {
+        // Only when it holds no current device (DAR-F16, DAR-F17)
         loadSubDeviceList(m_connectionName);
         for (const auto &row : std::as_const(deviceListTable))
-            if (row.type == "Catalog" && !row.archived)
+            if (!row.archived)
                 return false;
-    }
-    if (type == "Catalog" && !value) {
-        // Not inside an archived Storage (DAR-F32)
-        QSqlQuery storageQuery(QSqlDatabase::database(m_connectionName));
-        storageQuery.prepare(QLatin1String(R"(
-            SELECT COUNT(*) FROM device c
-            JOIN   device s ON s.device_id = c.device_parent_id
-            WHERE  c.device_type = 'Catalog' AND c.device_external_id = :external_id
-            AND    s.device_type = 'Storage' AND s.device_archived = 1
-        )"));
-        storageQuery.bindValue(":external_id", externalID);
-        if (!storageQuery.exec() || !storageQuery.next() || storageQuery.value(0).toInt() > 0)
+    } else {
+        // Not inside an archived device, wherever it is placed (DAR-F32, DAR-F35)
+        QSqlQuery parentQuery(QSqlDatabase::database(m_connectionName));
+        parentQuery.prepare("SELECT COUNT(*) FROM device WHERE device_archived = 1 AND device_id IN "
+                            "(SELECT device_parent_id FROM device WHERE " + sameDevice + ")");
+        if (!isVirtual)
+            parentQuery.bindValue(":type", type);
+        parentQuery.bindValue(":id", isVirtual ? ID : externalID);
+        if (!parentQuery.exec() || !parentQuery.next() || parentQuery.value(0).toInt() > 0)
             return false;
     }
 
-    // Every place of the device in the tree: Physical group and Virtual devices (DAR-F3)
     QSqlQuery rows(QSqlDatabase::database(m_connectionName));
-    rows.prepare(QLatin1String(R"(
-        SELECT device_id FROM device
-        WHERE  device_type = :type AND device_external_id = :external_id
-    )"));
-    rows.bindValue(":type", type);
-    rows.bindValue(":external_id", externalID);
+    rows.prepare("SELECT device_id FROM device WHERE " + sameDevice);
+    if (!isVirtual)
+        rows.bindValue(":type", type);
+    rows.bindValue(":id", isVirtual ? ID : externalID);
     if (!rows.exec()) {
         qWarning() << "WARNING: Device::setArchived: failed to list rows:" << rows.lastError().text();
         return false;
@@ -642,13 +643,11 @@ bool Device::setArchived(bool value)
         ids << rows.value(0).toInt();
 
     QSqlQuery update(QSqlDatabase::database(m_connectionName));
-    update.prepare(QLatin1String(R"(
-        UPDATE device SET device_archived = :archived
-        WHERE  device_type = :type AND device_external_id = :external_id
-    )"));
+    update.prepare("UPDATE device SET device_archived = :archived WHERE " + sameDevice);
     update.bindValue(":archived", value ? 1 : 0);
-    update.bindValue(":type", type);
-    update.bindValue(":external_id", externalID);
+    if (!isVirtual)
+        update.bindValue(":type", type);
+    update.bindValue(":id", isVirtual ? ID : externalID);
     if (!update.exec()) {
         qWarning() << "WARNING: Device::setArchived: failed:" << update.lastError().text();
         return false;

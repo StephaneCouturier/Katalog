@@ -30,9 +30,8 @@ Storage, then a Virtual device.
 
 | | |
 |---|---|
-| **In scope** | Archiving and restoring one Catalog or one Storage; K3, in Memory, File and Hosted modes |
+| **In scope** | Archiving and restoring a Catalog, a Storage or a Virtual device; K3, in Memory, File and Hosted modes |
 | **Out of scope** | Moving, deleting or compressing files on disk; archiving automatically; K2 |
-| **Later** | Virtual devices (`DAR-F17`) |
 
 ---
 
@@ -58,7 +57,7 @@ only when the requirement is specific to that type.
 | DAR-F3 | Archiving or restoring a device applies to all its places in the device tree: its place in the Physical group and every Virtual device it is assigned to. | [Implemented] |
 | DAR-F4 | Archived devices are hidden on the Selection and Devices pages. One option, `Show archived` (`SEL-F15`, `SpecSelection.md`), shows them on both pages; they are then dimmed. The other display options of the Selection page do not apply to the Devices page. | [Implemented] |
 | DAR-F5 | A search, including duplicates and differences, skips the archived devices found under its scope. | [Implemented] |
-| DAR-F6 | A search whose scope is the archived device itself searches it. For an archived Storage, its archived catalogs are searched (approved by the maintainer on 2026-12-29). | [Implemented] |
+| DAR-F6 | A search whose scope is the archived device itself searches it. For an archived Storage or Virtual device, its archived catalogs are searched (approved by the maintainer on 2026-12-29). | [Implemented] |
 | DAR-F7 | An archived **Catalog** can be opened in Explore once it is selected. (Catalog only: no other device is explored.) | [Implemented] |
 | DAR-F8 | Updating a device, or the whole collection, skips the archived devices under it. | [Implemented] |
 | DAR-F9 | An archived device is not counted in the totals of the devices above it. These totals are recalculated when it is archived and when it is restored. | [Implemented] |
@@ -72,7 +71,10 @@ only when the requirement is specific to that type.
 | DAR-F32 | A catalog cannot be restored while its Storage is archived: `Restore` is disabled on it until the Storage is restored. Restoring a Storage does not restore its catalogs. An archived Storage therefore holds no current catalog, except in the import case under *Known limits*. Approved by the maintainer on 2026-12-29. | [Implemented] |
 | DAR-F33 | The space of an archived Storage is not counted in the devices above it, nor in the summary line of the Devices page (`DAR-F9`, `DAR-F27`). Its own details are kept. Approved by the maintainer on 2026-12-29. | [Implemented] |
 | DAR-F34 | An archived Storage is not offered, nor preselected, as the Storage of a new catalog or as the parent of a device being edited. Approved by the maintainer on 2026-12-29. | [Implemented] |
-| DAR-F17 | The user can archive and restore a Virtual device. | [Backlog] |
+| DAR-F35 | No device inside an archived Virtual device can be restored before that device: `Restore` is disabled on it, as in `DAR-F32`. This also holds for a catalog assigned to an archived Virtual device. Approved by the maintainer on 2026-12-29. | [Implemented] |
+| DAR-F36 | The *Physical Group* and *Search Results* devices cannot be archived: `Archive` is disabled on them. Approved by the maintainer on 2026-12-29. | [Implemented] |
+| DAR-F37 | Nothing can be added to, or assigned to, an archived Virtual device (`DAR-F18`), and it is not offered as a parent (`DAR-F34`). Approved by the maintainer on 2026-12-29. | [Implemented] |
+| DAR-F17 | The user can archive and restore a **Virtual device**, under the same rule as a Storage (`DAR-F16`): only when it is empty, or when every device in it, at any level, is archived. Otherwise `Archive` is disabled. The rule is the same in and outside the Physical group. Approved by the maintainer on 2026-12-29. | [Implemented] |
 | DAR-F18 | An archived device is **read-only**: it can be selected, searched, explored and opened, and its files opened. Nothing that changes it is possible until it is restored: edit, update, save, duplicate, verify, split, assign, unassign. The context menu offers only the reading actions, `Restore` and *Delete* (`DAR-F21`). | [Implemented] |
 | DAR-F19 | Archiving the selected device keeps it selected. The reminder at the top of the Selection page still names it when it is hidden (`SEL-F5`, `SEL-F16`). | [Implemented] |
 | DAR-F20 | Restoring a past search run on a device archived since then selects that device again and searches it (`DAR-F6`). If the search was run on a device above it, the archived device is skipped (`DAR-F5`), so fewer files may be found than before. | [Implemented] |
@@ -102,7 +104,7 @@ only when the requirement is specific to that type.
 | DAR-C8 | The device context menu labels are exactly `Archive` and `Restore` (approved by the maintainer on 2026-12-29), translated in all languages in the same job. Both are **verbs**: the existing translations of `Archive` are the noun naming the K2 link type (German *Archiv*, French *Archive*) and MUST NOT be reused. | [Implemented] |
 | DAR-C9 | `DAR-F18` holds for every path, not only for the context menu: an operation already queued, a link run, an import that updates existing devices and the command line MUST NOT change an archived device. Three things may still be written: its active status (`DAR-F2`), its archived state, and its group when a parent device is moved (`DAR-C5`). | [Implemented] |
 | DAR-C10 | The confirmation of `DAR-F14` has the title `Katalog` (`SpecValidationRules.md`), the existing `Yes` and `No` buttons, and two new texts, approved by the maintainer on 2026-12-29: `Do you want to <b>archive</b> this %1 device?<br/><br/>Name: <b>%2</b>` and `%1 Backup link(s) using this device will be hidden until it is restored.` Without backup links, *Archive* acts at once. | [Implemented] |
-| DAR-C11 | Changes in `core/`, approved by the maintainer on 2026-12-29. **New:** `Database::runMigration_3_2`; `Device::setArchived(bool)`, which sets the state on all rows of the same device and recalculates the totals above each. **Changed:** the device table definition, load, insert and tree list; the Memory mode device file; `Device::updateNumbersFromChildren`; the sub-device list, which marks archived devices; the search, duplicates and differences job; the two device update classes; `Collection::recordDevicesSnapshot`; `BackupMappingManager`; `CollectionImporter`; and `CommandLineHandler::initializeDatabase`, which runs the migrations as the window does (`CLI-C7`). Added the same day: `Device::replaceStorageRootInIndexes`; `CommandLineHandler` (update and list commands); `CatalogDifferenceEngine::resolveCatalogDeviceIds`; `Search::initializeProgressTracking`. For a Storage: the two refusals of `DAR-F16` and `DAR-F32` in `Device::setArchived`; the scope rule of `DAR-F6` in the search classes; `Device::getFirstStorageDescendantId` (`DAR-F34`). Any other `core/` change needs its own approval. | [Implemented] |
+| DAR-C11 | Changes in `core/`, approved by the maintainer on 2026-12-29. **New:** `Database::runMigration_3_2`; `Device::setArchived(bool)`, which sets the state on all rows of the same device and recalculates the totals above each. **Changed:** the device table definition, load, insert and tree list; the Memory mode device file; `Device::updateNumbersFromChildren`; the sub-device list, which marks archived devices; the search, duplicates and differences job; the two device update classes; `Collection::recordDevicesSnapshot`; `BackupMappingManager`; `CollectionImporter`; and `CommandLineHandler::initializeDatabase`, which runs the migrations as the window does (`CLI-C7`). Added the same day: `Device::replaceStorageRootInIndexes`; `CommandLineHandler` (update and list commands); `CatalogDifferenceEngine::resolveCatalogDeviceIds`; `Search::initializeProgressTracking`. For a Virtual device: `Device::setArchived` accepts it, with the refusals of `DAR-F17` and `DAR-F35`. For a Storage: the two refusals of `DAR-F16` and `DAR-F32` in `Device::setArchived`; the scope rule of `DAR-F6` in the search classes; `Device::getFirstStorageDescendantId` (`DAR-F34`). Any other `core/` change needs its own approval. | [Implemented] |
 | DAR-C12 | `Device::saveDevice()` MUST NOT write the archived state: a device loaded earlier and saved later would otherwise change it (`DAR-F2`). | [Implemented] |
 
 ---
@@ -111,7 +113,7 @@ only when the requirement is specific to that type.
 
 | Item | Detail |
 |------|--------|
-| Virtual device (`DAR-F17`) | Its catalogs may also belong to other groups: whether they are archived with it. |
+| Archiving a group without its catalogs | Outside the Physical group, archiving a Virtual device while its catalogs stay current elsewhere. Considered on 2026-12-29, not retained: one rule for every device. |
 
 ---
 
@@ -167,4 +169,7 @@ Run in Memory and File modes, and Hosted when available.
 - **DAR-F32** — With an archived storage shown, `Restore` is disabled on its catalogs. Restore the storage: its catalogs stay archived and can be restored one by one.
 - **DAR-F33** — Compare the space of the devices above, before and after archiving a storage.
 - **DAR-F34** — Create a catalog, with the archived storage selected: it is neither offered nor preselected.
-- **DAR-F17** — Backlog, not testable yet.
+- **DAR-F17** — On a Virtual device holding one current device, `Archive` is disabled; archive that device: it is enabled. Repeat with an empty one, and with one holding a Storage two levels down.
+- **DAR-F35** — Archive a Virtual device with an assigned catalog: `Restore` is disabled on that catalog, also at its place in the Physical group, until the Virtual device is restored.
+- **DAR-F36** — `Archive` is disabled on *Physical Group* and *Search Results*, even when empty.
+- **DAR-F37** — On an archived Virtual device, the menu has no action to add or assign a device.

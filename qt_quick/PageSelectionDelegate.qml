@@ -129,12 +129,10 @@ Kirigami.AbstractCard {
             }
         }
 
-        // Archive or Restore (DAR-F24). Not for a Virtual device until DAR-F17.
+        // Archive or Restore (DAR-F24).
         Controls.MenuItem {
             text: model.isArchived ? qsTr("Restore") : qsTr("Archive")
             icon.name: model.isArchived ? "archive-extract" : "document-preview-archive"
-            visible: model.type === "Catalog" || model.type === "Storage"
-            height: visible ? implicitHeight : 0
             enabled: applicationWindow().archiveAllowed && contextMenu.canToggleArchived
             onTriggered: applicationWindow().setArchived(model.deviceId, model.name, model.type, !model.isArchived)
         }

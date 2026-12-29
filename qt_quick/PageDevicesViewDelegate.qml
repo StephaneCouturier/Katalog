@@ -237,23 +237,23 @@ Kirigami.AbstractCard {
         }
 
         // Virtual section: separator, then virtual device actions
-        Controls.MenuSeparator { visible: card.devType === "Virtual" }
+        Controls.MenuSeparator { visible: card.devType === "Virtual" && !card.devArchived }
         Controls.MenuItem {
             text: qsTr("Add Virtual device")
             icon.name: "document-new"
-            visible: card.devType === "Virtual"
+            visible: card.devType === "Virtual" && !card.devArchived
             onTriggered: card.addVirtualChildRequested(card.devId)
         }
         Controls.MenuItem {
             text: qsTr("Add Storage device")
             icon.name: "document-new"
-            visible: card.devType === "Virtual" && card.devGroupId === 0
+            visible: card.devType === "Virtual" && !card.devArchived && card.devGroupId === 0
             onTriggered: card.addStorageChildRequested(card.devId)
         }
         Controls.MenuItem {
             text: qsTr("Assign selected catalog")
             icon.name: "document-new"
-            visible: card.devType === "Virtual" && card.devGroupId !== 0
+            visible: card.devType === "Virtual" && !card.devArchived && card.devGroupId !== 0
             enabled: appManager1.selectedDeviceType === "Catalog"
                      && !appManager1.selectedDeviceIsArchived
             onTriggered: card.assignCatalogRequested(card.devId)
@@ -267,11 +267,10 @@ Kirigami.AbstractCard {
             visible: card.canUnassign && !card.devArchived
             onTriggered: card.unassignRequested(card.devId, card.devParent, card.devName)
         }
-        // Archive or Restore (DAR-F24). Not for a Virtual device until DAR-F17.
+        // Archive or Restore (DAR-F24).
         Controls.MenuItem {
             text: card.devArchived ? qsTr("Restore") : qsTr("Archive")
             icon.name: card.devArchived ? "archive-extract" : "document-preview-archive"
-            visible: card.devType === "Catalog" || card.devType === "Storage"
             enabled: applicationWindow().archiveAllowed && contextMenu.canToggleArchived
             onTriggered: applicationWindow().setArchived(card.devId, card.devName, card.devType, !card.devArchived)
         }
