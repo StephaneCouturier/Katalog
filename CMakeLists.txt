@@ -39,11 +39,8 @@ set(CMAKE_AUTORCC ON)
 # Find KF6 components
 find_package(KF6CoreAddons REQUIRED)
 #find_package(KF6I18n REQUIRED)
-find_package(KF6XmlGui QUIET)
-find_package(KF6Config REQUIRED)
 #find_package(KF6IconThemes REQUIRED)
 find_package(KF6FileMetaData REQUIRED)
-find_package(KF6Completion QUIET)
 
 add_definitions(-DQT_DEPRECATED_WARNINGS)
 
@@ -53,17 +50,10 @@ add_subdirectory(core)
 # Shared translation sources
 add_subdirectory(translations)
 
-# Variants — build one at a time.
-# Katalog 3 is the default: it is the version under active development and the one that
-# will ship as Katalog. Katalog 2 stays available and is built by passing
-# -DBUILD_QT_WIDGETS=ON -DBUILD_QT_QUICK=OFF.
-option(BUILD_QT_WIDGETS "Build Katalog2 - QtWidgets/KF6 desktop" OFF)
-option(BUILD_QT_QUICK   "Build Katalog3 - QtQuick/KF6 desktop"   ON)
+# User interfaces
+option(BUILD_QT_QUICK "Build Katalog3 - QtQuick/KF6 desktop"   ON)
 # option(BUILD_WEB_SERVER  "Build KatalogWeb - REST API server"    OFF)
 
-if(BUILD_QT_WIDGETS)
-    add_subdirectory(qt_widgets)
-endif()
 if(BUILD_QT_QUICK)
     add_subdirectory(qt_quick)
 endif()

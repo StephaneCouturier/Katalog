@@ -89,11 +89,7 @@ qt_add_qml_module(Katalog3
 # If you are developing for iOS or macOS you should consider setting an
 # explicit, fixed bundle identifier manually though.
 set_target_properties(Katalog3 PROPERTIES
-    # The shipped program is called Katalog: Katalog 3 IS Katalog, and the "3" is a
-    # transition marker, the same way the pre-release settings file carries one and drops
-    # it at release (AppManager). Only the cmake target keeps the suffix, because
-    # qt_widgets already declares a target named Katalog and two targets cannot share a
-    # name if both variants are ever enabled in one tree.
+    # The shipped program is called Katalog. Only the cmake target keeps the "3" suffix.
     OUTPUT_NAME "Katalog"
 #    MACOSX_BUNDLE_GUI_IDENTIFIER com.example.Katalog3
     MACOSX_BUNDLE_BUNDLE_VERSION ${PROJECT_VERSION}
@@ -148,16 +144,14 @@ install(TARGETS Katalog3
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 )
 
-# Desktop entry. K2 and K3 both install as bin/Katalog and deliberately share
-# one desktop entry and one application id — they are mutually exclusive
-# installs, so one shared file in packaging/linux/ is installed by both. Its
+# Desktop entry, with the same application id as Katalog 2 had. Its
 # translated Name/GenericName/Comment/Keywords values must not be edited.
 # See SpecApplicationIcon.md (ICO-F3, ICO-C6, ICO-C7).
 install(FILES ${CMAKE_SOURCE_DIR}/packaging/linux/Katalog.desktop
     DESTINATION share/applications
     RENAME io.github.stephanecouturier.Katalog.desktop)
 
-# Licence and AppStream metainfo, shared with K2 like the desktop entry above:
+# Licence and AppStream metainfo:
 # Flathub requires both in the installed tree.
 install(FILES ${CMAKE_SOURCE_DIR}/LICENSE.md
     DESTINATION share/licenses/io.github.stephanecouturier.Katalog

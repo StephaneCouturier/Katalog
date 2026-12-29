@@ -377,7 +377,6 @@ jobs:
           -DCMAKE_BUILD_TYPE=Release \
           -DCMAKE_INSTALL_PREFIX=/usr \
           -DCMAKE_PREFIX_PATH="/opt/kf6;$QT_ROOT_DIR" \
-          -DBUILD_QT_WIDGETS=OFF \
           -DBUILD_QT_QUICK=ON \
           -DBUILD_TESTS=OFF
 

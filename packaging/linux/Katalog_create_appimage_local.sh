@@ -46,7 +46,7 @@ NC='\033[0m' # No Color
 #   --build  <path>   Override BUILD_BASE_DIR
 # ---------------------------------------------------------------------------
 
-# SOURCE_DIR — root of the Katalog source tree (contains core/, qt_widgets/, qt_quick/, …)
+# SOURCE_DIR — root of the Katalog source tree (contains core/, qt_quick/, …)
 # This script is meant to be copied/run outside the source tree, so the path is explicit.
 # Override with:  --source <path>
 SOURCE_DIR="/home/stephane/Documents/Informatique/Katalog/_Source_Katalog2"
@@ -57,10 +57,10 @@ SOURCE_DIR="/home/stephane/Documents/Informatique/Katalog/_Source_Katalog2"
 BUILD_BASE_DIR="/home/stephane/Developments/Katalog/Application/Portable/AppImage"
 
 # Derived paths — do not edit these; change SOURCE_DIR / BUILD_BASE_DIR above.
-# BUILD_DIR is finalised in configure_variant() so K2 and K3 get separate cmake caches.
+# BUILD_DIR is finalised in configure_build().
 PROJECT_ROOT="$SOURCE_DIR"           # alias used throughout the script
-BUILD_DIR=""                         # set by configure_variant: build-appimage-k2 or build-appimage-k3
-APPDIR=""                            # set by configure_variant: $BUILD_DIR/AppDir
+BUILD_DIR=""                         # set by configure_build: build-appimage-k3
+APPDIR=""                            # set by configure_build: $BUILD_DIR/AppDir
 
 # ---------------------------------------------------------------------------
 VERBOSE=false
@@ -68,9 +68,6 @@ CLEAN_BUILD=false
 CMAKE_BUILD_TYPE="Release"
 LINUXDEPLOY_DIR="$HOME/.local/share/linuxdeploy"   # linuxdeploy + appimagetool wrapper scripts
 BUILD_QT_LIB_DIR=""   # resolved by capture_build_qt_path() from ldd on the build binary
-
-# Variant selection (K2 = Qt Widgets, K3 = Qt Quick/QML)
-VARIANT="K2"
 
 # Print functions
 print_header() {
@@ -111,15 +108,13 @@ show_help() {
     echo "  -v, --verbose        Enable verbose output"
     echo "  -c, --clean          Clean build (remove build directory first)"
     echo "  -d, --debug          Build in Debug mode instead of Release"
-    echo "  --k2                 Build Katalog 2 (Qt Widgets) [default]"
-    echo "  --k3                 Build Katalog 3 (Qt Quick / QML)"
+    echo "  --k3                 Accepted for compatibility: Katalog 3 is always built"
     echo "  --install-deps       Install required dependencies"
     echo "  --source <path>      Source tree root  (default: $SOURCE_DIR)"
     echo "  --build  <path>      AppImage output directory (default: $BUILD_BASE_DIR)"
     echo ""
     echo "Examples:"
-    echo "  $0                   # Normal build (K2)"
-    echo "  $0 --k3              # Build K3"
+    echo "  $0                   # Normal build"
     echo "  $0 -c                # Clean build"
     echo "  $0 -v -d             # Verbose debug build"
     echo "  $0 --install-deps    # Install dependencies first"
@@ -147,12 +142,7 @@ parse_arguments() {
                 CMAKE_BUILD_TYPE="Debug"
                 shift
                 ;;
-            --k2)
-                VARIANT="K2"
-                shift
-                ;;
-            --k3)
-                VARIANT="K3"
+            --k3)   # Katalog 3 is always built
                 shift
                 ;;
             --install-deps)
@@ -166,7 +156,7 @@ parse_arguments() {
                 ;;
             --build)
                 BUILD_BASE_DIR="$2"
-                # BUILD_DIR and APPDIR are recalculated in configure_variant
+                # BUILD_DIR and APPDIR are recalculated in configure_build
                 shift 2
                 ;;
             *)
@@ -178,36 +168,18 @@ parse_arguments() {
     done
 }
 
-# Configure variant-specific variables
-configure_variant() {
-    if [ "$VARIANT" = "K3" ]; then
-        APP_NAME="Katalog3"
-        APP_ID="io.github.stephanecouturier.katalog3"
-        BUILD_QT_WIDGETS="OFF"
-        BUILD_QT_QUICK="ON"
-        CMAKELISTS_PATH="$PROJECT_ROOT/qt_quick/CMakeLists.txt"
-        PROJECT_CMAKE_NAME="Katalog3"
-        # KF6 packages specific to K3 (no xmlgui/completion; adds archive)
-        KF6_EXTRA_ZYPPER="kf6-karchive-devel"
-        KF6_EXTRA_APT="libkf6archive-dev"
-        QT6_EXTRA_APT="qt6-declarative-dev"
-        QT6_EXTRA_ZYPPER="qt6-quick-devel"
-    else
-        APP_NAME="Katalog"
-        APP_ID="io.github.stephanecouturier.katalog"
-        BUILD_QT_WIDGETS="ON"
-        BUILD_QT_QUICK="OFF"
-        CMAKELISTS_PATH="$PROJECT_ROOT/qt_widgets/CMakeLists.txt"
-        PROJECT_CMAKE_NAME="Katalog"
-        # KF6 packages specific to K2
-        KF6_EXTRA_ZYPPER="kf6-kxmlgui-devel kf6-kcompletion-devel"
-        KF6_EXTRA_APT="libkf6xmlgui-dev libkf6completion-dev"
-        QT6_EXTRA_APT=""
-        QT6_EXTRA_ZYPPER=""
-    fi
+# Configure build variables
+configure_build() {
+    APP_NAME="Katalog3"
+    APP_ID="io.github.stephanecouturier.katalog3"
+    CMAKELISTS_PATH="$PROJECT_ROOT/qt_quick/CMakeLists.txt"
+    PROJECT_CMAKE_NAME="Katalog3"
+    KF6_EXTRA_ZYPPER="kf6-karchive-devel"
+    KF6_EXTRA_APT="libkf6archive-dev"
+    QT6_EXTRA_APT="qt6-declarative-dev"
+    QT6_EXTRA_ZYPPER="qt6-quick-devel"
 
-    # Each variant gets its own build directory so cmake caches never cross-contaminate.
-    BUILD_DIR="$BUILD_BASE_DIR/build-appimage-${VARIANT,,}"
+    BUILD_DIR="$BUILD_BASE_DIR/build-appimage-k3"
     APPDIR="$BUILD_DIR/AppDir"
 }
 
@@ -312,7 +284,7 @@ install_dependencies() {
 
 # Install dependencies for openSUSE
 install_deps_opensuse() {
-    print_info "Installing packages for openSUSE ($VARIANT)..."
+    print_info "Installing packages for openSUSE..."
     sudo zypper refresh
     sudo zypper install -y \
         cmake \
@@ -339,7 +311,7 @@ install_deps_opensuse() {
 
 # Install dependencies for Ubuntu/Debian
 install_deps_ubuntu() {
-    print_info "Installing packages for Ubuntu/Debian ($VARIANT)..."
+    print_info "Installing packages for Ubuntu/Debian..."
     sudo apt update
     sudo apt install -y \
         cmake \
@@ -522,8 +494,7 @@ build_application() {
         -GNinja
         -DCMAKE_BUILD_TYPE="$CMAKE_BUILD_TYPE"
         -DCMAKE_INSTALL_PREFIX=/usr
-        -DBUILD_QT_WIDGETS="$BUILD_QT_WIDGETS"
-        -DBUILD_QT_QUICK="$BUILD_QT_QUICK"
+        -DBUILD_QT_QUICK=ON
         -DBUILD_TESTS=OFF
     )
 
@@ -831,10 +802,8 @@ write_apprun() {
         printf 'export LD_LIBRARY_PATH="${HERE}/usr/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"\n'
         printf 'export QT_PLUGIN_PATH="${HERE}/usr/plugins${QT_PLUGIN_PATH:+:$QT_PLUGIN_PATH}"\n'
         printf 'export XDG_DATA_DIRS="${HERE}/usr/share${XDG_DATA_DIRS:+:$XDG_DATA_DIRS}"\n'
-        if [ "$VARIANT" = "K3" ]; then
-            printf 'export QML2_IMPORT_PATH="${HERE}/usr/qml${QML2_IMPORT_PATH:+:$QML2_IMPORT_PATH}"\n'
-            printf 'export QML_IMPORT_PATH="${HERE}/usr/qml${QML_IMPORT_PATH:+:$QML_IMPORT_PATH}"\n'
-        fi
+        printf 'export QML2_IMPORT_PATH="${HERE}/usr/qml${QML2_IMPORT_PATH:+:$QML2_IMPORT_PATH}"\n'
+        printf 'export QML_IMPORT_PATH="${HERE}/usr/qml${QML_IMPORT_PATH:+:$QML_IMPORT_PATH}"\n'
         printf 'if [ -z "$KDE_SESSION_VERSION" ] && [ -z "$KDE_FULL_SESSION" ]; then\n'
         printf '    unset QT_QPA_PLATFORMTHEME\n'
         printf 'fi\n'
@@ -985,10 +954,8 @@ create_appimage() {
     done
     print_success "OpenSSL 3 bundled"
 
-    # Step 3: For K3, manually deploy QML modules
-    if [ "$VARIANT" = "K3" ]; then
-        deploy_k3_qml_modules
-    fi
+    # Step 3: Manually deploy QML modules
+    deploy_k3_qml_modules
 
     # Step 4: Package as AppImage using linuxdeploy's bundled appimagetool with
     # the type2 runtime (fuse2 + fuse3 + fuse-free bwrap fallback).
@@ -1072,10 +1039,10 @@ main() {
     print_header
 
     parse_arguments "$@"
-    configure_variant
+    configure_build
 
     echo "Build Configuration:"
-    echo "  Variant:      $VARIANT ($APP_NAME)"
+    echo "  Application:  $APP_NAME"
     echo "  Project Root: $PROJECT_ROOT"
     echo "  Build Base Dir: $BUILD_BASE_DIR"
     echo "  Build Dir: $BUILD_DIR"

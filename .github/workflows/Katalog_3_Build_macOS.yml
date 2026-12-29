@@ -198,7 +198,6 @@ jobs:
           -DCMAKE_PREFIX_PATH="$CMAKE_PREFIX_PATH" \
           -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0 \
           -DBUILD_TESTS=OFF \
-          -DBUILD_QT_WIDGETS=OFF \
           -DBUILD_QT_QUICK=ON \
           -DCMAKE_INSTALL_PREFIX=/Applications
 
