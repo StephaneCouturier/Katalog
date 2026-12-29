@@ -68,6 +68,10 @@ protected:
     bool filterAcceptsRow(int sourceRow, const QModelIndex &sourceParent) const override;
 
 private:
+    // Called around every change of the filter values below.
+    void aboutToChangeFilter();
+    void filterChanged();
+
     bool    m_caseSensitive = false;
     QString   m_nameFilter;
     QSet<int> m_hiddenCatalogs;

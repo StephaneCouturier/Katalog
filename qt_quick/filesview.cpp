@@ -111,12 +111,30 @@ constexpr int ColumnFileName  = 0;
 constexpr int ColumnCatalogId = 5;
 }
 
+// Qt 6.10 replaces invalidateFilter() with a begin/end pair.
+void FilesView::aboutToChangeFilter()
+{
+#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
+    beginFilterChange();
+#endif
+}
+
+void FilesView::filterChanged()
+{
+#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
+    endFilterChange(QSortFilterProxyModel::Direction::Rows);
+#else
+    invalidateFilter();
+#endif
+}
+
 void FilesView::setNameFilter(const QString &text)
 {
     if (m_nameFilter == text)
         return;
+    aboutToChangeFilter();
     m_nameFilter = text;
-    invalidateFilter();
+    filterChanged();
 }
 
 QList<int> FilesView::hiddenCatalogs() const
@@ -127,11 +145,12 @@ QList<int> FilesView::hiddenCatalogs() const
 // Unticks or re-ticks one catalog (SRF-F5).
 void FilesView::toggleCatalogHidden(int catalogId)
 {
+    aboutToChangeFilter();
     if (m_hiddenCatalogs.contains(catalogId))
         m_hiddenCatalogs.remove(catalogId);
     else
         m_hiddenCatalogs.insert(catalogId);
-    invalidateFilter();
+    filterChanged();
 }
 
 // "All" passes an empty list, "None" every listed catalog (SRF-F11).
@@ -140,8 +159,9 @@ void FilesView::setHiddenCatalogs(const QList<int> &catalogIds)
     const QSet<int> hidden(catalogIds.cbegin(), catalogIds.cend());
     if (hidden == m_hiddenCatalogs)
         return;
+    aboutToChangeFilter();
     m_hiddenCatalogs = hidden;
-    invalidateFilter();
+    filterChanged();
 }
 
 // Called when new results arrive: a filter left over from the previous search
@@ -151,9 +171,10 @@ void FilesView::clearFilters()
 {
     if (m_nameFilter.isEmpty() && m_hiddenCatalogs.isEmpty())
         return;
+    aboutToChangeFilter();
     m_nameFilter.clear();
     m_hiddenCatalogs.clear();
-    invalidateFilter();
+    filterChanged();
 }
 
 // The two filters stack: a row must satisfy both to be shown (SRF-F6). The file

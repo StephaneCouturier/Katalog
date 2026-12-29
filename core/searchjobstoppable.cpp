@@ -856,9 +856,7 @@ void SearchJobStoppable::searchFilesInDirectory(const QString &sourceDirectory, 
     // Scan directory and create a list of files
     QDirIterator iterator(sourceDirectory, fileTypes, QDir::Files | QDir::Hidden, QDirIterator::Subdirectories);
 
-    // Track both processed files and found files separately
     int filesProcessedCount = 0;  // All files examined
-    int filesFoundCount = 0;      // Files that match criteria
     int batchProcessedCount = 0;  // Batch counter for progress reporting
 
 
@@ -1067,9 +1065,6 @@ void SearchJobStoppable::searchFilesInDirectory(const QString &sourceDirectory, 
                 if (!deviceFoundIDList.contains(sourceDirectory)) {
                     deviceFoundIDList.append(sourceDirectory);
                 }
-
-                // Count found files separately
-                filesFoundCount++;
             }
         }
         else {
@@ -1116,9 +1111,6 @@ void SearchJobStoppable::searchFilesInDirectory(const QString &sourceDirectory, 
                 if (!deviceFoundIDList.contains(sourceDirectory)) {
                     deviceFoundIDList.append(sourceDirectory);
                 }
-
-                // Count found files separately
-                filesFoundCount++;
             }
         }
 

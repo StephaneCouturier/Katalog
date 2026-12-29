@@ -42,7 +42,6 @@
 #include <QJsonValue>
 #include <QPair>
 #include <algorithm>
-#include <qelapsedtimer.h>
 #include <qjsonarray.h>
 
 //-----------------------------------------------------------------------------------------------------
@@ -607,14 +606,6 @@ bool FileMetadata::extractAndStore(const QString &filePath,
                                    int catalogId,
                                    QString includeMetadata)
 {
-    static QElapsedTimer timer;
-    static int callCount = 0;
-
-    if (callCount == 0) {
-        timer.start();
-    }
-    callCount++;
-
     QFileInfo fileInfo(filePath);
     if (!fileInfo.exists() || !fileInfo.isReadable()) {
         return false;
@@ -628,29 +619,14 @@ bool FileMetadata::extractAndStore(const QString &filePath,
     }
 
     // Store in database
-    bool result = updateFileMetadata(connectionName, catalogId,
-                                     fileInfo.fileName(),
-                                     fileInfo.absolutePath(),
-                                     metadata);
-
-    if (callCount % 100 == 0) {
-    }
-
-    if (callCount == 5745) {
-    }
-
-    return result;
+    return updateFileMetadata(connectionName, catalogId,
+                              fileInfo.fileName(),
+                              fileInfo.absolutePath(),
+                              metadata);
 }
 //-----------------------------------------------------------------------------------------------------
 QVariantMap FileMetadata::extractMetadata(const QString &filePath, QString includeMetadata)
 {
-    static QElapsedTimer timer;
-    static int callCount = 0;
-    static int totalExtractMs = 0;//, totalUpdateMs = 0;
-
-    if (callCount == 0) timer.start();
-    callCount++;
-
     QVariantMap result;
 
     // No metadata extraction
@@ -691,7 +667,6 @@ QVariantMap FileMetadata::extractMetadata(const QString &filePath, QString inclu
         if (!shouldExtractMetadata) {
             return result;
         }
-        int extractStartMs = timer.elapsed();
         // Try to extract metadata using KFileMetaData
         KFileMetaData::ExtractorCollection* extractors = getCachedExtractorCollection();
         const auto extractorsList = extractors->fetchExtractors(guessMimeType);
@@ -816,12 +791,6 @@ QVariantMap FileMetadata::extractMetadata(const QString &filePath, QString inclu
         }
 
         //qDebug() << "  Final result keys:" << result.keys();
-        int extractEndMs = timer.elapsed();
-        totalExtractMs += (extractEndMs - extractStartMs);
-
-        if (callCount % 500 == 0 || callCount == 5745) {
-        }
-
         return result;
     } catch (const std::exception& e) {
         qWarning() << "WARNING: Exception in extractMetadata:" << e.what();

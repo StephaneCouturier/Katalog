@@ -2302,7 +2302,6 @@ void CatalogJobStoppable::insertNewFilesFromFiletemp(const QList<QVariantList> &
                     :size, :date, :catalog_name, :extension, :file_type, :mime_type)
         )");
 
-        int successCount = 0;
         for (const auto &fileData : newFiles) {
             if (!shouldContinue()) break;
 
@@ -2327,9 +2326,7 @@ void CatalogJobStoppable::insertNewFilesFromFiletemp(const QList<QVariantList> &
             individualQuery.bindValue(":file_type", fileData[5]);  // file_type
             individualQuery.bindValue(":mime_type", fileData[6]);  // mime_type
 
-            if (individualQuery.exec()) {
-                successCount++;
-            } else {
+            if (!individualQuery.exec()) {
                 qWarning() << "WARNING: Failed to insert file:" << fileData[0].toString()
                 << "Error:" << individualQuery.lastError().text();
             }
@@ -2403,7 +2400,6 @@ void CatalogJobStoppable::updateModifiedFilesFromFiletemp(const QList<QVariantLi
               AND file_full_path = :full_path
         )");
 
-        int successCount = 0;
         for (const auto &fileData : modifiedFiles) {
             if (!shouldContinue()) break;
 
@@ -2419,9 +2415,7 @@ void CatalogJobStoppable::updateModifiedFilesFromFiletemp(const QList<QVariantLi
             individualQuery.bindValue(":extension", fileData[5]);   // file_extension
             individualQuery.bindValue(":file_type", fileData[6]);   // file_type
 
-            if (individualQuery.exec()) {
-                successCount++;
-            } else {
+            if (!individualQuery.exec()) {
                 qWarning() << "WARNING: Failed to update file:" << fileData[0].toString()
                 << "Error:" << individualQuery.lastError().text();
             }
