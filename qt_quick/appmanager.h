@@ -476,7 +476,6 @@ public slots:
     int                      getOperationQueueWaitingCount() const { return m_pendingDeviceUpdates.size(); }
     Q_INVOKABLE void         removeQueuedOperation(int index);
     Q_INVOKABLE void         clearOperationQueue();
-    Q_INVOKABLE void         acknowledgeUpdateReport();
     Q_INVOKABLE void         stopDeviceUpdate();
     Q_INVOKABLE void         gentleStopDeviceUpdate();
     Q_INVOKABLE QVariantMap  recordDevicesSnapshot();
@@ -744,7 +743,7 @@ signals:
     void backupPreviewReady(int mappingId, bool success, bool cancelled);
     void deviceUpdateStateChanged();
     void deviceUpdateStatusChanged();
-    void deviceUpdateReportReady(QVariantMap report);
+    void deviceUpdateReportsReady(QVariantList reports);
     void firstRunChanged();
     void deviceListChanged();
     // Another storage already carries the number just saved (STI-F5). The save
@@ -933,8 +932,10 @@ private:
     int     m_operationsStarted      = 0;
     int     m_currentUpdateDeviceId  = 0;
     bool    m_isBatchUpdate          = false;
-    bool    m_showEachUpdateReport   = false;
-    bool    m_waitingForReportAck    = false;
+    // Reports of the operations finished since the queue was last empty, in run
+    // order. Shown together once nothing is waiting (OPQ-F10).
+    QVariantList m_finishedReports;
+    void showFinishedReports();
     void setupDeviceUpdateManagerForDevices();
     void onDevicePageUpdateCompleted(const QList<qint64> &results);
     void startNextDeviceUpdate();

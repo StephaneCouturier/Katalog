@@ -3106,7 +3106,7 @@ void AppManager::onCatalogCreationCompleted(const QList<qint64> &results)
     }
     emit catalogCreationCompleted(true, QString());
     if (!report.isEmpty())
-        emit deviceUpdateReportReady(report);
+        m_finishedReports.append(report);
     m_creatingDevice = nullptr;
 
     finishRunningOperation();
@@ -3645,32 +3645,24 @@ void AppManager::onDevicePageUpdateCompleted(const QList<qint64> &results)
         return;
     }
 
-    if (m_isBatchUpdate) {
-        // Single operationCompleted for the whole "All Active" batch — show aggregate
-        QVariantMap report = buildBatchUpdateReport(results);
-        if (!report.isEmpty())
-            emit deviceUpdateReportReady(report);
-
-        m_isBatchUpdate = false;
-        finishRunningOperation();
-    } else {
-        if (m_showEachUpdateReport) {
-            QVariantMap report = buildUpdateReport(m_currentUpdateDeviceId, results);
-            if (!report.isEmpty()) {
-                emit deviceUpdateReportReady(report);
-                if (!m_pendingDeviceUpdates.isEmpty()) {
-                    // More entries waiting — the queue holds until the user
-                    // acknowledges this report (OPQ-F10). The entry itself is
-                    // over, so it stops being shown as running right away.
-                    m_waitingForReportAck = true;
-                    m_hasRunningOperation = false;
-                    emitQueueChanged();
-                    return;
-                }
-            }
-        }
-        finishRunningOperation();
-    }
+    // Built now, while the figures are those of this operation, and shown when
+    // nothing is waiting any more (OPQ-F10). The "All Active" batch ends with a
+    // single operationCompleted and has one aggregate report.
+    const QVariantMap report = m_isBatchUpdate ? buildBatchUpdateReport(results)
+                                               : buildUpdateReport(m_currentUpdateDeviceId, results);
+    if (!report.isEmpty())
+        m_finishedReports.append(report);
+    m_isBatchUpdate = false;
+    finishRunningOperation();
+}
+//----------------------------------------------------------------------
+void AppManager::showFinishedReports()
+{
+    if (m_finishedReports.isEmpty())
+        return;
+    const QVariantList reports = m_finishedReports;
+    m_finishedReports.clear();
+    emit deviceUpdateReportsReady(reports);
 }
 //----------------------------------------------------------------------
 QVariantList AppManager::getOperationQueue() const
@@ -3777,6 +3769,8 @@ void AppManager::finishRunningOperation()
     // (OPQ-F7, OPQ-F9).
     m_hasRunningOperation = false;
     emitQueueChanged();
+    if (m_pendingDeviceUpdates.isEmpty())
+        showFinishedReports();
     scheduleNextOperation();
 }
 //----------------------------------------------------------------------
@@ -3815,6 +3809,9 @@ void AppManager::startNextDeviceUpdate()
         m_hasRunningOperation   = false;
         emitQueueChanged();
         emit deviceUpdateStateChanged();
+        // The last waiting entries may have been removed or skipped after the
+        // previous operation ended (OPQ-F10)
+        showFinishedReports();
         // Status text lingers for 5 seconds then clears (K2 behaviour)
         QTimer::singleShot(5000, this, [this]() {
             m_deviceUpdateStatusText.clear();
@@ -3841,6 +3838,8 @@ void AppManager::startNextDeviceUpdate()
     m_deviceUpdateIsRunning = true;
     emit deviceUpdateStateChanged();
 
+    // The aggregate batch never starts here; one that failed leaves its flag set
+    m_isBatchUpdate         = false;
     m_currentUpdateDeviceId = next.deviceId;
     Device *dev = new Device();
     dev->ID = next.deviceId;
@@ -4059,8 +4058,6 @@ void AppManager::updateDevice(int deviceId)
         return;
     }
 
-    m_isBatchUpdate          = false;
-    m_showEachUpdateReport   = true;  // single update always reports
     enqueueOperation(deviceId, false, dev.name);
     startNextDeviceUpdate();
 }
@@ -4088,19 +4085,17 @@ void AppManager::updateAllActiveDevices(bool showEachReport)
         // Busy: append every active catalog as its own entry rather than drop the
         // request (OPQ-F1, OPQ-F4). The aggregate form cannot be queued — it runs
         // the whole set as a single hierarchy — so work queued this way always
-        // reports per catalog. m_showEachUpdateReport is deliberately left alone:
-        // changing it now would change how the running operation reports itself.
+        // reports per catalog.
         for (Device *d : activeCatalogs)
             enqueueOperation(d->ID, false, d->name);
         qDeleteAll(activeCatalogs);
         return;
     }
 
-    m_showEachUpdateReport  = showEachReport;
     m_currentUpdateDeviceId = -1;
 
     if (showEachReport) {
-        // Process one catalog at a time so each report can pause for acknowledgement.
+        // One entry per catalog, so each has its own report (OPQ-F10).
         // Appends: anything already waiting keeps its place (OPQ-F4).
         m_isBatchUpdate = false;
         for (Device *d : activeCatalogs)
@@ -4130,19 +4125,11 @@ void AppManager::updateAllActiveDevices(bool showEachReport)
 //----------------------------------------------------------------------
 void AppManager::stopDeviceUpdate()
 {
-    m_waitingForReportAck = false;
     if (m_deviceUpdateManager && m_deviceUpdateManager->operationRunning()) {
         // The queue is left intact: the cancellation handler starts the next
         // entry. Use Clear to empty the queue.
         m_deviceUpdateManager->requestHardStop();
     }
-}
-//----------------------------------------------------------------------
-void AppManager::acknowledgeUpdateReport()
-{
-    if (!m_waitingForReportAck) return;
-    m_waitingForReportAck = false;
-    scheduleNextOperation();
 }
 //----------------------------------------------------------------------
 void AppManager::gentleStopDeviceUpdate()
@@ -4924,10 +4911,8 @@ void AppManager::triggerStoragePathReplace(int deviceId, const QString &previous
     }
 
     m_isBatchUpdate = false;
-    // m_showEachUpdateReport is deliberately left alone: it is a drain-wide mode,
-    // not a per-entry one, and an update queued behind this replacement still owes
-    // the user its report. The replacement opens no dialog of its own because
-    // onDevicePageUpdateCompleted() returns before that flag is consulted (DSR-F8).
+    // The replacement has no report of its own: onDevicePageUpdateCompleted()
+    // returns before building one (DSR-F8).
     enqueueReplaceRoot(deviceId, dev.name, previousPath, newPath);
     startNextDeviceUpdate();
 }

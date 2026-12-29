@@ -1877,10 +1877,11 @@ Kirigami.ApplicationWindow {
         }
     }
 
-    // Device update result dialog — shown after single update or each catalog in "All active" with Yes
+    // Create and update result dialog — shown once nothing is waiting in the queue, with
+    // the report of every operation finished since it was last empty (OPQ-F10)
     Controls.Dialog {
         id: devUpdateReportDialog
-        property var report: ({})
+        property var reports: []
 
         // Every report is built from the blocks below, always in the same order:
         // catalog figures at the top, storage at the bottom (as K2 reportAllUpdates).
@@ -1927,8 +1928,7 @@ Kirigami.ApplicationWindow {
                  + spaceRow(qsTr("Total Space: "), r.storageTotal, r.storageTotalAdded)
         }
         function reportText(r) {
-            if (!r || !r.deviceType) return ""
-            var msg = "<table>"
+            var msg = ""
 
             if (r.deviceType === "Catalog") {
                 msg += headerRow(r.created ? qsTr("Catalog created: ") : qsTr("Catalog updated: "), r.deviceName)
@@ -1954,19 +1954,26 @@ Kirigami.ApplicationWindow {
                 if (r.storageUpdated)
                     msg += storageFigures(r)
             }
-            return msg + "</table>"
+            return msg
+        }
+        // All the reports are rows of the same table, separated by a line
+        function reportsText(list) {
+            return "<table>" + list.map(reportText).join("<tr><td colspan='5'><hr></td></tr>") + "</table>"
         }
 
         title: "Katalog"
         modal: true
         anchors.centerIn: parent
         width: Math.min(460, root.width - Kirigami.Units.largeSpacing * 4)
-        contentItem: ColumnLayout {
+        height: Math.min(implicitHeight, root.height - Kirigami.Units.largeSpacing * 4)
+        contentItem: Controls.ScrollView {
+            id: devUpdateReportScrollView
+            clip: true
             Controls.Label {
-                Layout.fillWidth: true
+                width: devUpdateReportScrollView.availableWidth
                 wrapMode: Text.WordWrap
                 textFormat: Text.RichText
-                text: devUpdateReportDialog.reportText(devUpdateReportDialog.report)
+                text: devUpdateReportDialog.reportsText(devUpdateReportDialog.reports)
             }
         }
         footer: Controls.DialogButtonBox {
@@ -1974,17 +1981,15 @@ Kirigami.ApplicationWindow {
                 text: qsTr("OK")
                 Controls.DialogButtonBox.buttonRole: Controls.DialogButtonBox.AcceptRole
             }
-            onAccepted: {
-                devUpdateReportDialog.close()
-                appManager1.acknowledgeUpdateReport()
-            }
+            onAccepted: devUpdateReportDialog.close()
         }
     }
 
     Connections {
         target: appManager1
-        function onDeviceUpdateReportReady(report) {
-            devUpdateReportDialog.report = report
+        function onDeviceUpdateReportsReady(reports) {
+            devUpdateReportDialog.reports = reports
+            devUpdateReportScrollView.contentItem.contentY = 0
             devUpdateReportDialog.open()
         }
     }
