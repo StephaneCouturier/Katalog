@@ -182,11 +182,13 @@ the `check_translations.py` summary line.
 ### B. Pipeline — make wrapped strings render translated
 Wrapping is necessary but NOT sufficient. Tools live at `/usr/lib64/qt6/bin/`
 when the CMake build is unavailable.
-1. **lupdate** (collect; adds new sources as `unfinished`). Pass the **full K2 + K3
-   source set** from `translations/CMakeLists.txt` (`K2_TR_SOURCES`, `K3_QML_FILES`, `CORE_TR_SOURCES`, `TS_FILES`) — scanning only K3
-   marks every K2 string obsolete, and **omitting `CORE_TR_SOURCES` marks every
-   core progress/status string (`StatusBarMessageBuilder`, `*ProgressManager`)
-   obsolete**. Options: `-extensions cpp,h,ui,qml -locations relative`.
+1. **lupdate** (collect; adds new sources as `unfinished`): run the
+   `translations_lupdate` target. Its scan list is in `translations/CMakeLists.txt`
+   (`K3_QML_FILES`, `CORE_TR_SOURCES`, `TS_FILES`). **Omitting `CORE_TR_SOURCES` marks
+   every core progress/status string (`StatusBarMessageBuilder`, `*ProgressManager`)
+   obsolete.** Options: `-extensions cpp,h,ui,qml -locations relative`. K2 is no longer
+   scanned (issue #869): its texts stay in the `.ts` files as `vanished` entries, which
+   the bridge below still reuses. Never remove them (no `-no-obsolete`).
 2. **bridge**: `python3 translations/scripts/sync_k3_translations.py` — copies finished K2
    translations into matching K3 contexts; idempotent.
 3. **lrelease**: compile `.ts` → `.qm` with `-compress -nounfinished` (drops

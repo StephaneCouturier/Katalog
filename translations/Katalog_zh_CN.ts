@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+120"/>
         <location line="+14"/>
-        <location line="+5577"/>
+        <location line="+5607"/>
         <source>Search</source>
         <translation>搜索</translation>
     </message>
     <message>
-        <location line="-5707"/>
+        <location line="-5737"/>
         <source>Stopped</source>
         <translation>已停止</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+106"/>
-        <location line="+3931"/>
+        <location line="+3959"/>
         <source>Evaluated</source>
         <translation>已评估</translation>
     </message>
     <message>
-        <location line="-4059"/>
+        <location line="-4087"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+105"/>
@@ -46,13 +46,13 @@
         <location line="+7"/>
         <location line="+91"/>
         <location line="+2675"/>
-        <location line="+764"/>
+        <location line="+804"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+429"/>
+        <location line="+417"/>
         <location line="+33"/>
         <location line="+83"/>
-        <location line="+567"/>
+        <location line="+569"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -68,8 +68,8 @@
         <translation>进行中</translation>
     </message>
     <message>
-        <location line="-5578"/>
-        <location line="+4645"/>
+        <location line="-5608"/>
+        <location line="+4675"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>已完成</translation>
     </message>
     <message>
-        <location line="-5117"/>
+        <location line="-5147"/>
         <source>Empty database path provided</source>
         <translation>提供的数据库路径为空</translation>
     </message>
@@ -131,8 +131,8 @@
         <location line="+352"/>
         <location line="+4"/>
         <location line="+67"/>
-        <location line="+1458"/>
-        <location line="+1164"/>
+        <location line="+1493"/>
+        <location line="+1157"/>
         <source>Search Results</source>
         <translation>搜索结果</translation>
     </message>
@@ -141,7 +141,7 @@
         <translation type="vanished">结果副本</translation>
     </message>
     <message>
-        <location line="-2196"/>
+        <location line="-2224"/>
         <source>Case sensitive</source>
         <translation>区分大小写</translation>
     </message>
@@ -177,12 +177,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3189"/>
+        <location line="+3219"/>
         <source>Size</source>
         <translation>大小</translation>
     </message>
     <message>
-        <location line="-3188"/>
+        <location line="-3218"/>
         <source>Date</source>
         <translation>日期</translation>
     </message>
@@ -264,13 +264,13 @@
         <translation>其中一些已归档。启用&lt;b&gt;显示已归档项&lt;/b&gt;即可查看。</translation>
     </message>
     <message>
-        <location line="+1191"/>
+        <location line="+1219"/>
         <location line="+25"/>
         <source>Failed to duplicate device.</source>
         <translation>无法创建设备副本。</translation>
     </message>
     <message>
-        <location line="+1895"/>
+        <location line="+1897"/>
         <source>Catalog Archive</source>
         <translation>目录存档</translation>
     </message>
@@ -284,7 +284,7 @@
         <translation type="vanished">源目录不存在。</translation>
     </message>
     <message>
-        <location line="-3337"/>
+        <location line="-3367"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -296,20 +296,20 @@ Choose a different name and try again.</source>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1320"/>
+        <location line="+1348"/>
         <location line="+111"/>
-        <location line="+550"/>
+        <location line="+552"/>
         <source>A device operation is already running.</source>
         <translation>设备操作已在运行。</translation>
     </message>
     <message>
-        <location line="-1893"/>
-        <location line="+789"/>
+        <location line="-1923"/>
+        <location line="+829"/>
         <source>Create</source>
         <translation>创建</translation>
     </message>
     <message>
-        <location line="-682"/>
+        <location line="-722"/>
         <source>Catalog creation was stopped.</source>
         <translation>目录创建已停止。</translation>
     </message>
@@ -319,23 +319,23 @@ Choose a different name and try again.</source>
         <translation>所选设备在拥有子设备时无法删除。</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+150"/>
         <source>Deletion cancelled.</source>
         <translation>已取消删除。</translation>
     </message>
     <message>
         <location line="+25"/>
-        <location line="+2875"/>
+        <location line="+2870"/>
         <source>Deletion failed</source>
         <translation>删除失败</translation>
     </message>
     <message>
-        <location line="-2720"/>
+        <location line="-2713"/>
         <source>Virtual</source>
         <translation>虚拟</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+41"/>
         <source>Storage</source>
         <translation>存储</translation>
     </message>
@@ -345,13 +345,13 @@ Choose a different name and try again.</source>
         <translation>错误：%1</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="+242"/>
         <location line="+46"/>
         <source>Update</source>
         <translation>更新</translation>
     </message>
     <message>
-        <location line="+260"/>
+        <location line="+248"/>
         <source>The selected device is not a catalog.</source>
         <translation>所选设备不是目录。</translation>
     </message>
@@ -496,7 +496,7 @@ Choose a different name.</source>
         <translation type="vanished">已存在使用此 ID 的存储。请选择其他 ID。</translation>
     </message>
     <message>
-        <location line="+203"/>
+        <location line="+205"/>
         <source>Selected device is not a catalog</source>
         <translation>所选设备不是目录</translation>
     </message>
@@ -565,29 +565,29 @@ Choose a different name.</source>
         <translation>已取消</translation>
     </message>
     <message>
-        <location line="-4458"/>
-        <location line="+4344"/>
+        <location line="-4488"/>
+        <location line="+4374"/>
         <source>Results Backup</source>
         <translation>结果备份</translation>
     </message>
     <message>
-        <location line="-4344"/>
-        <location line="+4343"/>
+        <location line="-4374"/>
+        <location line="+4373"/>
         <source>Results Archive</source>
         <translation>结果存档</translation>
     </message>
     <message>
-        <location line="-3343"/>
+        <location line="-3373"/>
         <source>The source folder does not exist.</source>
         <translation>源文件夹不存在。</translation>
     </message>
     <message>
-        <location line="+1758"/>
+        <location line="+1786"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>包含子文件夹: %1 → %2</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="+242"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>浏览</translation>
@@ -1135,19 +1135,16 @@ Choose a different name.</source>
 <context>
     <name>ExploreTreeModel</name>
     <message>
-        <location filename="../qt_widgets/exploretreemodel.cpp" line="+39"/>
         <source>Folder</source>
-        <translation>文件夹</translation>
+        <translation type="vanished">文件夹</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>No of items</source>
-        <translation>项目数量</translation>
+        <translation type="vanished">项目数量</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Full path</source>
-        <translation>完整路径</translation>
+        <translation type="vanished">完整路径</translation>
     </message>
 </context>
 <context>
@@ -1164,30 +1161,30 @@ Choose a different name.</source>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+145"/>
+        <location line="+150"/>
         <source>Yes</source>
         <translation>是</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-497"/>
         <location line="+107"/>
         <location line="+250"/>
-        <location line="+958"/>
+        <location line="+963"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location line="-1593"/>
+        <location line="-1598"/>
         <location line="+116"/>
         <location line="+116"/>
         <location line="+179"/>
-        <location line="+200"/>
+        <location line="+207"/>
         <source>OK</source>
         <translation>确定</translation>
     </message>
     <message>
-        <location line="-544"/>
+        <location line="-551"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;欢迎使用Katalog！&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;看起来这是第一次运行。&lt;br/&gt;&lt;br/&gt;已应用以下设置：&lt;br/&gt; - 语言：&lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - 主题：&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;您可以在%3页面中更改这些设置。</translation>
     </message>
@@ -1234,42 +1231,42 @@ Choose a different name.</source>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+957"/>
+        <location line="+962"/>
         <source>Selection</source>
         <translation>选择</translation>
     </message>
     <message>
-        <location line="-947"/>
-        <location line="+1361"/>
+        <location line="-952"/>
+        <location line="+1366"/>
         <source>Devices</source>
         <translation>设备</translation>
     </message>
     <message>
-        <location line="-1356"/>
-        <location line="+1457"/>
+        <location line="-1361"/>
+        <location line="+1462"/>
         <source>Explore</source>
         <translation>浏览</translation>
     </message>
     <message>
-        <location line="-1447"/>
-        <location line="+1768"/>
+        <location line="-1452"/>
+        <location line="+1773"/>
         <source>Backup</source>
         <translation>备份</translation>
     </message>
     <message>
-        <location line="-1763"/>
-        <location line="+1720"/>
+        <location line="-1768"/>
+        <location line="+1725"/>
         <source>Statistics</source>
         <translation>统计</translation>
     </message>
     <message>
-        <location line="-1715"/>
-        <location line="+1737"/>
+        <location line="-1720"/>
+        <location line="+1742"/>
         <source>Tags</source>
         <translation>标签</translation>
     </message>
     <message>
-        <location line="-1724"/>
+        <location line="-1729"/>
         <source>Documentation</source>
         <translation>文档</translation>
     </message>
@@ -1369,12 +1366,12 @@ Choose a different name.</source>
         <location line="+96"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+144"/>
+        <location line="+149"/>
         <source>No</source>
         <translation>否</translation>
     </message>
     <message>
-        <location line="-461"/>
+        <location line="-466"/>
         <source>Do you want to &lt;b&gt;archive&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>是否要&lt;b&gt;归档&lt;/b&gt;此 %1 设备？&lt;br/&gt;&lt;br/&gt;名称：&lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1498,13 +1495,13 @@ Choose a different name.</source>
         <translation>目录已创建：</translation>
     </message>
     <message>
-        <location line="-16"/>
-        <location line="+17"/>
+        <location line="-15"/>
+        <location line="+16"/>
         <source>Path: </source>
         <translation>路径：</translation>
     </message>
     <message>
-        <location line="-28"/>
+        <location line="-27"/>
         <source>Number of files: </source>
         <translation>文件数量：</translation>
     </message>
@@ -1539,12 +1536,12 @@ Choose a different name.</source>
         <translation>总空间：</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+18"/>
         <source>Virtual device updated: </source>
         <translation>虚拟设备已更新： </translation>
     </message>
     <message>
-        <location line="-31"/>
+        <location line="-30"/>
         <source>Catalogs updated:</source>
         <translation>已更新目录：</translation>
     </message>
@@ -1554,12 +1551,12 @@ Choose a different name.</source>
         <translation>已跳过</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+36"/>
         <source>Selected active catalogs are updated.</source>
         <translation>所选的活动目录将被更新。</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+56"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1583,14 +1580,14 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>所有文件放入同一目标文件夹</translation>
     </message>
     <message>
-        <location line="-1956"/>
-        <location line="+1193"/>
+        <location line="-1961"/>
+        <location line="+1198"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>搜索</translation>
     </message>
     <message>
-        <location line="-1021"/>
+        <location line="-1026"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>欢迎使用 Katalog 3。新闻、问题和反馈在项目讨论区中分享：</translation>
     </message>
@@ -1600,7 +1597,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>1- 选择整个驱动器或文件夹，&lt;br/&gt;2- 选择选项，&lt;br/&gt;3- 点击&quot;创建&quot;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+672"/>
+        <location line="+677"/>
         <source>Name</source>
         <translation>名称</translation>
     </message>
@@ -1761,8 +1758,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>目录创建失败： </translation>
     </message>
     <message>
-        <location line="-1602"/>
-        <location line="+1586"/>
+        <location line="-1607"/>
+        <location line="+1591"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>创建</translation>
@@ -1878,200 +1875,148 @@ Do you want to save it anyway (the catalog would be empty)?</source>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2347"/>
         <source>Include Checksum</source>
-        <translation>包含校验和</translation>
+        <translation type="vanished">包含校验和</translation>
     </message>
     <message>
-        <location line="+525"/>
-        <location line="+46"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1121"/>
-        <location line="+544"/>
-        <location line="+15"/>
-        <location line="+22"/>
         <source>Verify Checksums</source>
-        <translation>验证校验和</translation>
+        <translation type="vanished">验证校验和</translation>
     </message>
     <message>
-        <location line="-45"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+76"/>
-        <location line="+7"/>
         <source>Loading</source>
-        <translation>加载中</translation>
+        <translation type="vanished">加载中</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>files</source>
-        <translation>文件</translation>
+        <translation type="vanished">文件</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>No checksums to verify.</source>
-        <translation>没有要验证的校验和。</translation>
+        <translation type="vanished">没有要验证的校验和。</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Verify checksums for %1 files?</source>
-        <translation>验证 %1 个文件的校验和？</translation>
+        <translation type="vanished">验证 %1 个文件的校验和？</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Verifying</source>
-        <translation>验证中</translation>
+        <translation type="vanished">验证中</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location line="+5"/>
         <source>Verified:</source>
-        <translation>已验证：</translation>
+        <translation type="vanished">已验证：</translation>
     </message>
     <message>
-        <location line="-4"/>
         <source>All checksums match.</source>
-        <translation>所有校验和均匹配。</translation>
+        <translation type="vanished">所有校验和均匹配。</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Mismatches:</source>
-        <translation>不匹配：</translation>
+        <translation type="vanished">不匹配：</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Missing:</source>
-        <translation>缺失：</translation>
+        <translation type="vanished">缺失：</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Mismatched files:</source>
-        <translation>不匹配的文件：</translation>
+        <translation type="vanished">不匹配的文件：</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Missing files:</source>
-        <translation>缺失的文件：</translation>
+        <translation type="vanished">缺失的文件：</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+8123"/>
         <source>Include File Type</source>
-        <translation>包含文件类型</translation>
+        <translation type="vanished">包含文件类型</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+254"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-864"/>
         <source>Copy Checksum</source>
-        <translation>复制校验和</translation>
+        <translation type="vanished">复制校验和</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-8"/>
         <source>Calculate Checksum</source>
-        <translation>计算校验和</translation>
+        <translation type="vanished">计算校验和</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+13"/>
         <source>Verify Checksum</source>
-        <translation>验证校验和</translation>
+        <translation type="vanished">验证校验和</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1246"/>
         <source>Verifying checksum...</source>
-        <translation>正在验证校验和...</translation>
+        <translation type="vanished">正在验证校验和...</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+58"/>
-        <location line="+68"/>
         <source>Checksum saved to database.</source>
-        <translation>校验和已保存到数据库。</translation>
+        <translation type="vanished">校验和已保存到数据库。</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Checksums match.</source>
-        <translation>校验和匹配。</translation>
+        <translation type="vanished">校验和匹配。</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location line="+122"/>
         <source>Copy to Clipboard</source>
-        <translation>复制到剪贴板</translation>
+        <translation type="vanished">复制到剪贴板</translation>
     </message>
     <message>
-        <location line="-100"/>
         <source>Checksums do not match.</source>
-        <translation>校验和不匹配。</translation>
+        <translation type="vanished">校验和不匹配。</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Expected:</source>
-        <translation>预期：</translation>
+        <translation type="vanished">预期：</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Actual:</source>
-        <translation>实际：</translation>
+        <translation type="vanished">实际：</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Update Checksum</source>
-        <translation>更新校验和</translation>
+        <translation type="vanished">更新校验和</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>File not found:</source>
-        <translation>文件未找到：</translation>
+        <translation type="vanished">文件未找到：</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Calculating checksum...</source>
-        <translation>正在计算校验和...</translation>
+        <translation type="vanished">正在计算校验和...</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Checksum calculation failed.</source>
-        <translation>校验和计算失败。</translation>
+        <translation type="vanished">校验和计算失败。</translation>
     </message>
     <message>
         <source>Invalid database hostname.</source>
         <translation type="vanished">无效的数据库主机名。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+124"/>
         <source>Invalid hostname.</source>
-        <translation>无效的主机名。</translation>
+        <translation type="vanished">无效的主机名。</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only local or private network allowed.</source>
-        <translation>仅允许本地或专用网络。</translation>
+        <translation type="vanished">仅允许本地或专用网络。</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Valid:</source>
-        <translation>有效：</translation>
+        <translation type="vanished">有效：</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Private network connection</source>
-        <translation>专用网络连接</translation>
+        <translation type="vanished">专用网络连接</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your data will be sent to this network database.</source>
-        <translation>您的数据将发送到此网络数据库。</translation>
+        <translation type="vanished">您的数据将发送到此网络数据库。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1987"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+1"/>
         <source>Continue?</source>
-        <translation>继续？</translation>
+        <translation type="vanished">继续？</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>此集合集使用 Katalog 版本 %1 创建，该版本已不再受支持。&lt;br/&gt;&lt;br/&gt;若要转换，请先使用 Katalog 2.10 打开它。&lt;br/&gt;&lt;br/&gt;请选择其他集合集文件夹。</translation>
+        <translation type="vanished">此集合集使用 Katalog 版本 %1 创建，该版本已不再受支持。&lt;br/&gt;&lt;br/&gt;若要转换，请先使用 Katalog 2.10 打开它。&lt;br/&gt;&lt;br/&gt;请选择其他集合集文件夹。</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2085,104 +2030,68 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>校验和已计算</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5542"/>
-        <location line="+737"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1324"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+141"/>
         <location filename="../core/search.cpp" line="+251"/>
         <source>Checksum</source>
         <translation>校验和</translation>
     </message>
     <message>
+        <location line="+1"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Checksum Date</source>
         <translation>校验和日期</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
         <source>Within selected device</source>
-        <translation>在所选设备内</translation>
+        <translation type="vanished">在所选设备内</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Compare two devices</source>
-        <translation>比较两个设备</translation>
+        <translation type="vanished">比较两个设备</translation>
     </message>
     <message>
-        <location line="+170"/>
-        <location line="+521"/>
         <source>compared to</source>
-        <translation>相比于</translation>
+        <translation type="vanished">相比于</translation>
     </message>
     <message>
-        <location line="-208"/>
         <source>and</source>
-        <translation>和</translation>
+        <translation type="vanished">和</translation>
     </message>
     <message>
-        <location line="+2778"/>
-        <location line="+2135"/>
         <source>Include files checksum</source>
-        <translation>包含文件校验和</translation>
+        <translation type="vanished">包含文件校验和</translation>
     </message>
     <message>
-        <location line="-202"/>
         <source>Stop the cataloging (no data will be saved)</source>
-        <translation>停止编目（不会保存任何数据）</translation>
+        <translation type="vanished">停止编目（不会保存任何数据）</translation>
     </message>
     <message>
-        <location line="+1254"/>
-        <location line="+52"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+95"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+448"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+409"/>
-        <location line="+176"/>
-        <location line="+154"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+38"/>
-        <location line="+30"/>
         <source>Backup</source>
-        <translation>备份</translation>
+        <translation type="vanished">备份</translation>
     </message>
     <message>
-        <location line="-867"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-128"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+68"/>
         <source>Archive</source>
-        <translation>存档</translation>
+        <translation type="vanished">存档</translation>
     </message>
     <message>
-        <location line="-851"/>
         <source>Generate Profile</source>
-        <translation>生成配置文件</translation>
+        <translation type="vanished">生成配置文件</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Only selected</source>
-        <translation>仅选中的</translation>
+        <translation type="vanished">仅选中的</translation>
     </message>
     <message>
         <source>Copy file checksum</source>
         <translation type="vanished">复制文件校验和</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+295"/>
-        <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>未找到备份链接。</translation>
+        <translation type="vanished">未找到备份链接。</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>备份配置文件已创建。</translation>
+        <translation type="vanished">备份配置文件已创建。</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2242,37 +2151,25 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>已索引</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+313"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-210"/>
+        <location line="-210"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+441"/>
         <source>File Types Updated</source>
         <translation>文件类型已更新</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-170"/>
+        <location line="-170"/>
         <location line="+157"/>
         <source>Counted</source>
         <translation>已计数</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-802"/>
         <location filename="../core/searchprogressmanager.cpp" line="+85"/>
         <source>Paused</source>
         <translation>已暂停</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+922"/>
-        <location line="+4"/>
-        <location line="+30"/>
-        <location line="+54"/>
-        <location line="+25"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1434"/>
-        <location line="+23"/>
         <location line="+27"/>
-        <location line="+21"/>
-        <location filename="../core/searchprogressmanager.cpp" line="+27"/>
         <location line="+24"/>
         <location line="+18"/>
         <location line="+34"/>
@@ -2280,16 +2177,6 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>已评估</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-105"/>
-        <location line="+436"/>
-        <location line="+128"/>
-        <location line="+101"/>
-        <location line="+135"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-37"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-49"/>
-        <location line="+48"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+285"/>
-        <location line="+36"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-107"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+166"/>
         <location filename="../core/searchprogressmanager.cpp" line="-13"/>
@@ -2297,169 +2184,121 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>已完成</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+361"/>
         <source>Used Space</source>
-        <translation>已用空间</translation>
+        <translation type="vanished">已用空间</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-345"/>
-        <location line="+109"/>
-        <location line="+101"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-76"/>
+        <location line="-76"/>
         <source>Cancelled</source>
         <translation>已取消</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location line="+21"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="+18"/>
+        <location line="+18"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+38"/>
         <source>Loaded</source>
         <translation>已加载</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+429"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-23"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-71"/>
-        <location line="+54"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-89"/>
-        <location line="+15"/>
-        <location line="+64"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-24"/>
+        <location line="-24"/>
         <location filename="../core/searchprogressmanager.cpp" line="-98"/>
         <source>In Progress</source>
         <translation>进行中</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-127"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-36"/>
+        <location line="-36"/>
         <source>Stopped</source>
         <translation>已停止</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+410"/>
         <source>MIME Verification Complete</source>
-        <translation>MIME验证完成</translation>
+        <translation type="vanished">MIME验证完成</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Open Report</source>
-        <translation>打开报告</translation>
+        <translation type="vanished">打开报告</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-431"/>
         <source>Hidden</source>
-        <translation>隐藏</translation>
+        <translation type="vanished">隐藏</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Metadata</source>
-        <translation>元数据</translation>
+        <translation type="vanished">元数据</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5645"/>
         <source>File metadata</source>
-        <translation>文件元数据</translation>
+        <translation type="vanished">文件元数据</translation>
     </message>
     <message>
-        <location line="+279"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+274"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-6"/>
         <location filename="../core/search.cpp" line="-9"/>
         <source>Height</source>
         <translation>高度</translation>
     </message>
     <message>
-        <location line="+169"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-1"/>
+        <location line="-1"/>
         <location filename="../core/search.cpp" line="-1"/>
         <source>Width</source>
         <translation>宽度</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Duration</source>
         <translation>时长</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+73"/>
         <source>HH:mm:ss</source>
-        <translation>HH:mm:ss</translation>
+        <translation type="vanished">HH:mm:ss</translation>
     </message>
     <message>
-        <location line="+1592"/>
-        <location line="+2076"/>
         <source>Include files metadata</source>
-        <translation>包含文件元数据</translation>
+        <translation type="vanished">包含文件元数据</translation>
     </message>
     <message>
-        <location line="-1301"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Detect actual MIME types and identify mismatches (long process)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;检测实际MIME类型并识别不匹配项（耗时较长）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;检测实际MIME类型并识别不匹配项（耗时较长）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Verify MIME types</source>
-        <translation>验证MIME类型</translation>
+        <translation type="vanished">验证MIME类型</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+502"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Other</source>
-        <translation>其他</translation>
+        <translation type="vanished">其他</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+12"/>
-        <location line="+34"/>
-        <location line="+8"/>
-        <location line="+15"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+697"/>
-        <location line="+1"/>
         <source>None</source>
-        <translation>无</translation>
+        <translation type="vanished">无</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-658"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-957"/>
         <source>Show extended metadata (JSON)</source>
-        <translation>显示扩展元数据（JSON）</translation>
+        <translation type="vanished">显示扩展元数据（JSON）</translation>
     </message>
     <message>
-        <location line="+655"/>
+        <location line="-3"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>MIME Type</source>
         <translation>MIME类型</translation>
     </message>
     <message>
-        <location line="+4"/>
         <location filename="../core/search.cpp" line="+4"/>
         <source>Video Width</source>
         <translation>视频宽度</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Video Height</source>
         <translation>视频高度</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Audio Duration</source>
         <translation>音频时长</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+4"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Artist</source>
         <translation>艺术家</translation>
@@ -2477,81 +2316,60 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>标题</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-250"/>
-        <location line="+8"/>
         <source>Copy JSON</source>
-        <translation>复制JSON</translation>
+        <translation type="vanished">复制JSON</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-47"/>
-        <location line="+16"/>
-        <location line="+32"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-3"/>
         <source>Copied</source>
-        <translation>已复制</translation>
+        <translation type="vanished">已复制</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+8"/>
         <source>Close</source>
-        <translation>关闭</translation>
+        <translation type="vanished">关闭</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>File Property</source>
-        <translation>文件属性</translation>
+        <translation type="vanished">文件属性</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Value</source>
-        <translation>值</translation>
+        <translation type="vanished">值</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
         <source>The folder does not exist. Create it?</source>
-        <translation>文件夹不存在。是否创建？</translation>
+        <translation type="vanished">文件夹不存在。是否创建？</translation>
     </message>
     <message>
-        <location line="+87"/>
         <source>Invalid Collection Folder</source>
-        <translation>无效的集合文件夹</translation>
+        <translation type="vanished">无效的集合文件夹</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;Selected folder: &lt;i&gt;%1&lt;/i&gt;</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;所选文件夹：&lt;i&gt;%1&lt;/i&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;所选文件夹：&lt;i&gt;%1&lt;/i&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;对于您的第一个集合，请选择一个合适的文件夹。</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;对于您的第一个集合，请选择一个合适的文件夹。</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>在此创建新集合</translation>
+        <translation type="vanished">在此创建新集合</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+9"/>
         <source>Select Different Folder</source>
-        <translation>选择不同的文件夹</translation>
+        <translation type="vanished">选择不同的文件夹</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+9"/>
         <source>Use Application Folder</source>
-        <translation>使用应用程序文件夹</translation>
+        <translation type="vanished">使用应用程序文件夹</translation>
     </message>
     <message>
         <source>MIME Type Only</source>
         <translation type="vanished">仅MIME类型</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-77"/>
-        <location line="+12"/>
         <source>Media Basic</source>
-        <translation>媒体基本</translation>
+        <translation type="vanished">媒体基本</translation>
     </message>
     <message>
         <source>Extended Custom</source>
@@ -2562,69 +2380,49 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">扩展完整</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Media Extended</source>
-        <translation>媒体扩展</translation>
+        <translation type="vanished">媒体扩展</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Full Extended</source>
-        <translation>完整扩展</translation>
+        <translation type="vanished">完整扩展</translation>
     </message>
     <message>
-        <location filename="../core/device.cpp" line="+784"/>
+        <location filename="../core/device.cpp" line="+806"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
         <translation>您要&lt;span style=&apos;color: red&apos;;&gt;删除&lt;/span&gt;这个 %1 设备吗？</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+789"/>
-        <location line="+38"/>
         <source>Catalogs updated:&lt;b&gt; %1 &lt;/b&gt;(%2 skipped)</source>
-        <translation>目录已更新：&lt;b&gt; %1 &lt;/b&gt;（%2 个跳过）</translation>
+        <translation type="vanished">目录已更新：&lt;b&gt; %1 &lt;/b&gt;（%2 个跳过）</translation>
     </message>
     <message>
-        <location line="-14"/>
         <source>Virtual device updated: </source>
-        <translation>虚拟设备已更新： </translation>
+        <translation type="vanished">虚拟设备已更新： </translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1331"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click: Stop immediately (hard stop)&lt;/p&gt;&lt;p&gt;Ctrl+Click: Stop after current catalog (gentle stop)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;点击：立即停止（强制停止）&lt;/p&gt;&lt;p&gt;Ctrl+点击：当前目录完成后停止（温和停止）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;点击：立即停止（强制停止）&lt;/p&gt;&lt;p&gt;Ctrl+点击：当前目录完成后停止（温和停止）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>The source directory does not exist.</source>
         <translation type="vanished">源目录不存在。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
-        <translation>源文件夹不包含任何文件。&lt;br/&gt;这可能意味着源为空或设备未挂载到此文件夹。&lt;br/&gt;您是否仍要保存（目录将为空）？</translation>
+        <translation type="vanished">源文件夹不包含任何文件。&lt;br/&gt;这可能意味着源为空或设备未挂载到此文件夹。&lt;br/&gt;您是否仍要保存（目录将为空）？</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+81"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2917"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-483"/>
-        <location line="+117"/>
-        <location line="+72"/>
-        <location line="+136"/>
-        <location line="+116"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+246"/>
-        <location line="+40"/>
         <source>A device operation is already running.</source>
-        <translation>设备操作已在运行。</translation>
+        <translation type="vanished">设备操作已在运行。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1796"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+901"/>
         <source>Operation cancelled</source>
         <translation>操作已取消</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-934"/>
+        <location line="-934"/>
         <source>Invalid storage device</source>
         <translation>无效的存储设备</translation>
     </message>
@@ -2654,25 +2452,10 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>当前目录完成后停止...</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5498"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+867"/>
-        <location line="+6"/>
         <source>Katalog</source>
-        <translation>Katalog</translation>
+        <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location line="+667"/>
-        <location line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-94"/>
-        <location line="+37"/>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-434"/>
-        <location line="+20"/>
-        <location line="+30"/>
-        <location line="+150"/>
-        <location line="+53"/>
-        <location line="+316"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-1"/>
         <location line="+53"/>
         <location line="+45"/>
@@ -2680,302 +2463,180 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>搜索</translation>
     </message>
     <message>
-        <location line="-357"/>
         <source>Search for files or folders</source>
-        <translation>搜索文件或文件夹</translation>
+        <translation type="vanished">搜索文件或文件夹</translation>
     </message>
     <message>
-        <location line="+3110"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+84"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Text</source>
-        <translation>文本</translation>
+        <translation type="vanished">文本</translation>
     </message>
     <message>
-        <location line="-2844"/>
         <source>Paste the text from the clipboard</source>
-        <translation>粘贴剪贴板中的文本</translation>
+        <translation type="vanished">粘贴剪贴板中的文本</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Get the text from the clipboard</source>
-        <translation>从剪贴板获取文本</translation>
+        <translation type="vanished">从剪贴板获取文本</translation>
     </message>
     <message>
-        <location line="+82"/>
-        <location line="+31"/>
         <source>Launch the search of files.</source>
-        <translation>启动文件搜索。</translation>
+        <translation type="vanished">启动文件搜索。</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>with</source>
-        <translation>包含</translation>
+        <translation type="vanished">包含</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+368"/>
         <source>All Words</source>
-        <translation>所有词语</translation>
+        <translation type="vanished">所有词语</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Exact Phrase</source>
-        <translation>精确短语</translation>
+        <translation type="vanished">精确短语</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Begins With</source>
-        <translation>以...开始</translation>
+        <translation type="vanished">以...开始</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Any Word</source>
-        <translation>任何词语</translation>
+        <translation type="vanished">任何词语</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>in</source>
-        <translation>在</translation>
+        <translation type="vanished">在</translation>
     </message>
     <message>
-        <location line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>文件名或文件夹路径</translation>
+        <translation type="vanished">文件名或文件夹路径</translation>
     </message>
     <message>
-        <location line="-5"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-5"/>
-        <location line="+4"/>
-        <location line="+1015"/>
         <source>File names only</source>
-        <translation>仅文件名</translation>
+        <translation type="vanished">仅文件名</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>仅文件夹路径</translation>
+        <translation type="vanished">仅文件夹路径</translation>
     </message>
     <message>
-        <location line="+3328"/>
         <source>Choose to only show folders as results</source>
-        <translation>选择仅显示文件夹作为结果</translation>
+        <translation type="vanished">选择仅显示文件夹作为结果</translation>
     </message>
     <message>
-        <location line="-3902"/>
         <source>Reset all criteria to default values, and clear previous results.</source>
-        <translation>将所有条件重置为默认值，并清除之前的结果。</translation>
+        <translation type="vanished">将所有条件重置为默认值，并清除之前的结果。</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+4545"/>
         <source>Reset</source>
-        <translation>重置</translation>
+        <translation type="vanished">重置</translation>
     </message>
     <message>
-        <location line="+5672"/>
         <source>Port</source>
-        <translation>端口</translation>
+        <translation type="vanished">端口</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2498"/>
         <source>Password</source>
-        <translation>密码</translation>
+        <translation type="vanished">密码</translation>
     </message>
     <message>
-        <location line="-583"/>
         <source>Database File Path</source>
-        <translation>数据库文件路径</translation>
+        <translation type="vanished">数据库文件路径</translation>
     </message>
     <message>
-        <location line="+429"/>
-        <location line="+748"/>
         <source>Data mode</source>
-        <translation>数据模式</translation>
+        <translation type="vanished">数据模式</translation>
     </message>
     <message>
-        <location line="-735"/>
-        <location line="+743"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+332"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-266"/>
         <source>File</source>
-        <translation>文件</translation>
+        <translation type="vanished">文件</translation>
     </message>
     <message>
-        <location line="-9783"/>
-        <location line="+652"/>
-        <location line="+709"/>
-        <location line="+725"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-53"/>
-        <location line="+143"/>
-        <location line="+384"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-31"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-244"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-10"/>
         <location filename="../core/search.cpp" line="-18"/>
         <source>Size</source>
         <translation>大小</translation>
     </message>
     <message>
-        <location line="-3679"/>
-        <location line="+5261"/>
         <source>Device tree</source>
-        <translation>设备树</translation>
+        <translation type="vanished">设备树</translation>
     </message>
     <message>
-        <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>重新载入所有集合的数据</translation>
+        <translation type="vanished">重新载入所有集合的数据</translation>
     </message>
     <message>
-        <location line="+1277"/>
-        <location line="+346"/>
-        <location line="+1774"/>
-        <location line="+169"/>
-        <location line="+220"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="vanished">&gt;</translation>
     </message>
     <message>
-        <location line="-2459"/>
         <source>File size unit for minimum value</source>
-        <translation>最小值的文件大小单位</translation>
+        <translation type="vanished">最小值的文件大小单位</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location line="+328"/>
-        <location line="+1773"/>
-        <location line="+169"/>
-        <location line="+227"/>
         <source>&lt;</source>
-        <translation>&lt;</translation>
+        <translation type="vanished">&lt;</translation>
     </message>
     <message>
-        <location line="-2450"/>
         <source>File size unit for maximum value</source>
-        <translation>最大值的文件大小单位</translation>
+        <translation type="vanished">最大值的文件大小单位</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+4277"/>
-        <location line="+3820"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-95"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1530"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
         <source>Type</source>
-        <translation>类型</translation>
+        <translation type="vanished">类型</translation>
     </message>
     <message>
-        <location line="-8066"/>
         <source>Select the type of files</source>
-        <translation>选择文件类型</translation>
+        <translation type="vanished">选择文件类型</translation>
     </message>
     <message>
-        <location line="+5622"/>
         <source>Catalog Parameters</source>
-        <translation>目录参数</translation>
+        <translation type="vanished">目录参数</translation>
     </message>
     <message>
-        <location line="+923"/>
         <source>Global Parameters</source>
-        <translation>全局参数</translation>
+        <translation type="vanished">全局参数</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>Excluded from all catalogs</source>
-        <translation>从所有目录中排除</translation>
+        <translation type="vanished">从所有目录中排除</translation>
     </message>
     <message>
-        <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>设备的备份 &amp; 存档链接</translation>
+        <translation type="vanished">设备的备份 &amp; 存档链接</translation>
     </message>
     <message>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-6"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-33"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+91"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+964"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+108"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+9"/>
-        <location line="+1"/>
-        <location line="+62"/>
-        <location line="+2"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1110"/>
-        <location line="+1"/>
         <source>All</source>
-        <translation>全部</translation>
+        <translation type="vanished">全部</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-129"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Audio</source>
-        <translation>音频</translation>
+        <translation type="vanished">音频</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Image</source>
-        <translation>图像</translation>
+        <translation type="vanished">图像</translation>
     </message>
     <message>
-        <location line="-28"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Video</source>
-        <translation>视频</translation>
+        <translation type="vanished">视频</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4563"/>
         <source>only list folders in results</source>
-        <translation>仅在结果中列出文件夹</translation>
+        <translation type="vanished">仅在结果中列出文件夹</translation>
     </message>
     <message>
-        <location line="+354"/>
-        <location line="+3"/>
         <source>Define which batch process to execute on all results</source>
-        <translation>定义要在所有结果上执行的批处理</translation>
+        <translation type="vanished">定义要在所有结果上执行的批处理</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+300"/>
         <source>Export Results</source>
-        <translation>导出结果</translation>
+        <translation type="vanished">导出结果</translation>
     </message>
     <message>
-        <location line="-221"/>
         <source>Show/Hide Catalogs with results</source>
-        <translation>显示/隐藏有结果的目录</translation>
+        <translation type="vanished">显示/隐藏有结果的目录</translation>
     </message>
     <message>
-        <location line="+101"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+473"/>
-        <location line="+50"/>
-        <location line="+24"/>
-        <location line="+24"/>
-        <location line="+33"/>
-        <location line="+21"/>
-        <location line="+25"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-80"/>
         <location line="+69"/>
         <location line="+32"/>
@@ -2983,91 +2644,34 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>找到的文件</translation>
     </message>
     <message>
-        <location line="+24"/>
-        <location line="+46"/>
-        <location line="+647"/>
-        <location line="+38"/>
-        <location line="+26"/>
-        <location line="+26"/>
-        <location line="+978"/>
-        <location line="+35"/>
-        <location line="+35"/>
-        <location line="+472"/>
-        <location line="+90"/>
-        <location line="+50"/>
-        <location line="+1957"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+169"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="vanished">0</translation>
     </message>
     <message>
-        <location line="-3120"/>
-        <location line="+347"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-16"/>
         <source>Catalogs</source>
-        <translation>目录</translation>
+        <translation type="vanished">目录</translation>
     </message>
     <message>
-        <location line="-312"/>
-        <location line="+2154"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-30"/>
         <source>Total File Size</source>
-        <translation>总文件大小</translation>
+        <translation type="vanished">总文件大小</translation>
     </message>
     <message>
-        <location line="-2119"/>
         <source>Total Number of Files</source>
-        <translation>文件总数</translation>
+        <translation type="vanished">文件总数</translation>
     </message>
     <message>
-        <location line="-1201"/>
         <source>All active</source>
-        <translation>全部激活</translation>
+        <translation type="vanished">全部激活</translation>
     </message>
     <message>
-        <location line="+1289"/>
-        <location line="+4718"/>
-        <location line="+55"/>
-        <location line="+10"/>
         <source>Import</source>
-        <translation>导入</translation>
+        <translation type="vanished">导入</translation>
     </message>
     <message>
-        <location line="-4455"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-425"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-327"/>
-        <location line="+21"/>
-        <location line="+18"/>
-        <location line="+18"/>
-        <location line="+14"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-166"/>
         <source>Explore</source>
-        <translation>浏览</translation>
+        <translation type="vanished">浏览</translation>
     </message>
     <message>
-        <location line="-1801"/>
-        <location line="+991"/>
-        <location line="+5272"/>
-        <location line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-269"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-27"/>
-        <location line="+119"/>
-        <location line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-102"/>
-        <location line="+36"/>
-        <location line="+40"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3076,45 +2680,22 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>更新</translation>
     </message>
     <message>
-        <location line="-1197"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-149"/>
-        <location line="+103"/>
-        <location line="+71"/>
         <source>Edit</source>
-        <translation>编辑</translation>
+        <translation type="vanished">编辑</translation>
     </message>
     <message>
-        <location line="-5394"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1166"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+44"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+68"/>
         <source>Delete</source>
-        <translation>删除</translation>
+        <translation type="vanished">删除</translation>
     </message>
     <message>
-        <location line="+2112"/>
         <source>Explore a catalog</source>
-        <translation>浏览目录</translation>
+        <translation type="vanished">浏览目录</translation>
     </message>
     <message>
-        <location line="-7034"/>
-        <location line="+7387"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+6"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+255"/>
         <source>Catalog</source>
-        <translation>目录</translation>
+        <translation type="vanished">目录</translation>
     </message>
     <message>
-        <location line="+799"/>
-        <location line="+3263"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+733"/>
-        <location line="+143"/>
-        <location line="+297"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-938"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="+6"/>
         <source>Path</source>
         <translation>路径</translation>
@@ -3124,199 +2705,138 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">目录</translation>
     </message>
     <message>
-        <location line="-11137"/>
-        <location line="+11324"/>
         <source>Show/Hide Filters</source>
-        <translation>显示/隐藏筛选器</translation>
+        <translation type="vanished">显示/隐藏筛选器</translation>
     </message>
     <message>
-        <location line="-11704"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1140"/>
         <source>Virtual</source>
-        <translation>虚拟</translation>
+        <translation type="vanished">虚拟</translation>
     </message>
     <message>
-        <location line="+761"/>
-        <location line="+832"/>
-        <location line="+1963"/>
-        <location line="+937"/>
         <source>Use the criteria in the Search</source>
-        <translation>使用搜索条件</translation>
+        <translation type="vanished">使用搜索条件</translation>
     </message>
     <message>
-        <location line="-3672"/>
         <source>Clear the search text</source>
-        <translation>清除搜索文本</translation>
+        <translation type="vanished">清除搜索文本</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location line="+4443"/>
-        <location line="+2463"/>
         <source>Stop</source>
-        <translation>停止</translation>
+        <translation type="vanished">停止</translation>
     </message>
     <message>
-        <location line="-6706"/>
         <source>Regex</source>
-        <translation>正则表达式</translation>
+        <translation type="vanished">正则表达式</translation>
     </message>
     <message>
-        <location line="+3799"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-74"/>
         <source>Select...</source>
-        <translation>选择...</translation>
+        <translation type="vanished">选择...</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+29"/>
         <source>Rename (KRename)</source>
-        <translation>重命名 (KRename)</translation>
+        <translation type="vanished">重命名 (KRename)</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-729"/>
-        <location line="+735"/>
         <source>Move to Trash</source>
-        <translation>移动到回收站</translation>
+        <translation type="vanished">移动到回收站</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Run process on all results</source>
-        <translation>对所有结果运行处理</translation>
+        <translation type="vanished">对所有结果运行处理</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1330"/>
         <source>Keep last 10</source>
-        <translation>保留最后10个</translation>
+        <translation type="vanished">保留最后10个</translation>
     </message>
     <message>
-        <location line="+146"/>
         <source>Catalogs list</source>
-        <translation>目录列表</translation>
+        <translation type="vanished">目录列表</translation>
     </message>
     <message>
-        <location line="+505"/>
         <source>The change will be applied only when Saving</source>
-        <translation>更改仅在保存时应用</translation>
+        <translation type="vanished">更改仅在保存时应用</translation>
     </message>
     <message>
         <source>Excluded folders from this catalog</source>
         <translation type="vanished">从此目录中排除的文件夹</translation>
     </message>
     <message>
-        <location line="+2639"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>要排除的文件夹路径或模式</translation>
+        <translation type="vanished">要排除的文件夹路径或模式</translation>
     </message>
     <message>
-        <location line="-2445"/>
-        <location line="+2083"/>
-        <location line="+393"/>
         <source>Add</source>
-        <translation>添加</translation>
+        <translation type="vanished">添加</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2083"/>
         <source>Exclude folders or files</source>
-        <translation>排除文件夹或文件</translation>
+        <translation type="vanished">排除文件夹或文件</translation>
     </message>
     <message>
-        <location line="-1898"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+894"/>
         <source>Comment 1</source>
-        <translation>注释 1</translation>
+        <translation type="vanished">注释 1</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 2</source>
-        <translation>注释 2</translation>
+        <translation type="vanished">注释 2</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 3</source>
-        <translation>注释 3</translation>
+        <translation type="vanished">注释 3</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-6"/>
         <source>Brand</source>
-        <translation>品牌</translation>
+        <translation type="vanished">品牌</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Model</source>
-        <translation>型号</translation>
+        <translation type="vanished">型号</translation>
     </message>
     <message>
-        <location line="+396"/>
         <source>&lt;&lt;</source>
-        <translation>&lt;&lt;</translation>
+        <translation type="vanished">&lt;&lt;</translation>
     </message>
     <message>
-        <location line="+79"/>
         <source>Display the *Physical Group* and its related Devices.</source>
-        <translation>显示*物理组*及其相关设备。</translation>
+        <translation type="vanished">显示*物理组*及其相关设备。</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Virtual Groups* and their related Devices.</source>
-        <translation>显示*虚拟组*及其相关设备。</translation>
+        <translation type="vanished">显示*虚拟组*及其相关设备。</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Storage* devices (if unticked, the Catalogs would be hidden too).</source>
-        <translation>显示*存储*设备（如果未选中，目录也会被隐藏）。</translation>
+        <translation type="vanished">显示*存储*设备（如果未选中，目录也会被隐藏）。</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>Display the *Catalog* devices.</source>
-        <translation>显示*目录*设备。</translation>
+        <translation type="vanished">显示*目录*设备。</translation>
     </message>
     <message>
-        <location line="+68"/>
         <source>Create and insert a new Virtual Group device at the top of the hierarchy, and open the Edit panel.</source>
-        <translation>在层次结构顶部创建并插入新的虚拟组设备，并打开编辑面板。</translation>
+        <translation type="vanished">在层次结构顶部创建并插入新的虚拟组设备，并打开编辑面板。</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create and insert a new Virtual device under the selected device in the hierarchy, and open the Edit panel.</source>
-        <translation>在层次结构中选定设备下创建并插入新的虚拟设备，并打开编辑面板。</translation>
+        <translation type="vanished">在层次结构中选定设备下创建并插入新的虚拟设备，并打开编辑面板。</translation>
     </message>
     <message>
-        <location line="+120"/>
-        <location line="+2915"/>
         <source>Folders</source>
-        <translation>文件夹</translation>
+        <translation type="vanished">文件夹</translation>
     </message>
     <message>
-        <location line="-2825"/>
-        <location line="+1559"/>
-        <location line="+845"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
-        <location line="+94"/>
-        <location line="+38"/>
         <source>Number of Files</source>
-        <translation>文件数量</translation>
+        <translation type="vanished">文件数量</translation>
     </message>
     <message>
-        <location line="-2301"/>
         <source>Click to open the file</source>
-        <translation>点击打开文件</translation>
+        <translation type="vanished">点击打开文件</translation>
     </message>
     <message>
-        <location line="+91"/>
         <source>and all subfolders</source>
-        <translation>和所有子文件夹</translation>
+        <translation type="vanished">和所有子文件夹</translation>
     </message>
     <message>
-        <location line="+118"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
-        <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3324,35 +2844,28 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>创建</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Create a catalog</source>
-        <translation>创建目录</translation>
+        <translation type="vanished">创建目录</translation>
     </message>
     <message>
-        <location line="+367"/>
         <source>2- </source>
-        <translation>2- </translation>
+        <translation type="vanished">2- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select Content options</source>
-        <translation>选择内容选项</translation>
+        <translation type="vanished">选择内容选项</translation>
     </message>
     <message>
-        <location line="+1863"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
         <source>Replicate folders</source>
-        <translation>复制文件夹</translation>
+        <translation type="vanished">复制文件夹</translation>
     </message>
     <message>
-        <location line="+277"/>
         <source>Include empty</source>
-        <translation>包含空目录</translation>
+        <translation type="vanished">包含空目录</translation>
     </message>
     <message>
-        <location line="+1345"/>
         <source>Images folder</source>
-        <translation>图片文件夹</translation>
+        <translation type="vanished">图片文件夹</translation>
     </message>
     <message>
         <source>include File Type</source>
@@ -3371,570 +2884,404 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">添加要排除的目录</translation>
     </message>
     <message>
-        <location line="-3806"/>
         <source>3- </source>
-        <translation>3- </translation>
+        <translation type="vanished">3- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Define &amp; Create catalog</source>
-        <translation>定义并创建目录</translation>
+        <translation type="vanished">定义并创建目录</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>Select Storage</source>
-        <translation>选择存储</translation>
+        <translation type="vanished">选择存储</translation>
     </message>
     <message>
-        <location line="+25"/>
         <source>Add a new storage device</source>
-        <translation>添加新的存储设备</translation>
+        <translation type="vanished">添加新的存储设备</translation>
     </message>
     <message>
-        <location line="-2004"/>
-        <location line="+2007"/>
         <source>Add Storage</source>
-        <translation>添加存储</translation>
+        <translation type="vanished">添加存储</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Enter the Name of the new catalog</source>
-        <translation>输入新目录的名称</translation>
+        <translation type="vanished">输入新目录的名称</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>NewCatalog</source>
-        <translation>新目录</translation>
+        <translation type="vanished">新目录</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Enter a name for your new catalog</source>
-        <translation>为您的新目录输入名称</translation>
+        <translation type="vanished">为您的新目录输入名称</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+2224"/>
         <source>Generate</source>
-        <translation>生成</translation>
+        <translation type="vanished">生成</translation>
     </message>
     <message>
-        <location line="-2182"/>
         <source>Launch the cataloging and save it to a file</source>
-        <translation>启动目录编制并保存到文件</translation>
+        <translation type="vanished">启动目录编制并保存到文件</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Create Catalog</source>
-        <translation>创建目录</translation>
+        <translation type="vanished">创建目录</translation>
     </message>
     <message>
-        <location line="+357"/>
         <source>1- </source>
-        <translation>1- </translation>
+        <translation type="vanished">1- </translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select Source path</source>
-        <translation>选择源路径</translation>
+        <translation type="vanished">选择源路径</translation>
     </message>
     <message>
-        <location line="-1328"/>
         <source>Tree options</source>
-        <translation>树选项</translation>
+        <translation type="vanished">树选项</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Physical Group</source>
-        <translation>物理组</translation>
+        <translation type="vanished">物理组</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Virtual Groups</source>
-        <translation>虚拟组</translation>
+        <translation type="vanished">虚拟组</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Insert Virtual Group</source>
-        <translation>插入虚拟组</translation>
+        <translation type="vanished">插入虚拟组</translation>
     </message>
     <message>
-        <location line="-1656"/>
         <source>View</source>
-        <translation>视图</translation>
+        <translation type="vanished">视图</translation>
     </message>
     <message>
-        <location line="-19"/>
         <source>Storage list</source>
-        <translation>存储列表</translation>
+        <translation type="vanished">存储列表</translation>
     </message>
     <message>
-        <location line="+558"/>
         <source>Catalog fields</source>
-        <translation>目录字段</translation>
+        <translation type="vanished">目录字段</translation>
     </message>
     <message>
-        <location line="+434"/>
-        <location line="+28"/>
         <source>Free Space</source>
-        <translation>可用空间</translation>
+        <translation type="vanished">可用空间</translation>
     </message>
     <message>
-        <location line="-242"/>
         <source>Device Picture</source>
-        <translation>设备图片</translation>
+        <translation type="vanished">设备图片</translation>
     </message>
     <message>
-        <location line="-694"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>记录所有设备的值，用于整个集合的统计。</translation>
+        <translation type="vanished">记录所有设备的值，用于整个集合的统计。</translation>
     </message>
     <message>
-        <location line="+839"/>
         <source>Storage fields</source>
-        <translation>存储字段</translation>
+        <translation type="vanished">存储字段</translation>
     </message>
     <message>
-        <location line="+5051"/>
         <source>Icons</source>
-        <translation>图标</translation>
+        <translation type="vanished">图标</translation>
     </message>
     <message>
-        <location line="-20"/>
         <source>Use bigger icon size</source>
-        <translation>使用更大的图标尺寸</translation>
+        <translation type="vanished">使用更大的图标尺寸</translation>
     </message>
     <message>
-        <location line="-649"/>
         <source>Load last catalog to Explore</source>
-        <translation>加载上次目录以进行浏览</translation>
+        <translation type="vanished">加载上次目录以进行浏览</translation>
     </message>
     <message>
-        <location line="+279"/>
         <source>Database Name</source>
-        <translation>数据库名称</translation>
+        <translation type="vanished">数据库名称</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>User Name</source>
-        <translation>用户名</translation>
+        <translation type="vanished">用户名</translation>
     </message>
     <message>
-        <location line="-16"/>
         <source>Host Name</source>
-        <translation>主机名</translation>
+        <translation type="vanished">主机名</translation>
     </message>
     <message>
-        <location line="-473"/>
         <source>Create a new database file</source>
-        <translation>创建新的数据库文件</translation>
+        <translation type="vanished">创建新的数据库文件</translation>
     </message>
     <message>
-        <location line="+366"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+1"/>
         <source>Hosted</source>
-        <translation>托管</translation>
+        <translation type="vanished">托管</translation>
     </message>
     <message>
-        <location line="-41"/>
         <source>Data management</source>
-        <translation>数据管理</translation>
+        <translation type="vanished">数据管理</translation>
     </message>
     <message>
-        <location line="-10400"/>
-        <location line="+5740"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
         <source>Select the path</source>
-        <translation>选择路径</translation>
+        <translation type="vanished">选择路径</translation>
     </message>
     <message>
-        <location line="-8248"/>
-        <location line="+5540"/>
-        <location line="+200"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
-        <location line="+479"/>
-        <location line="+2377"/>
-        <location line="+89"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-65"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-334"/>
-        <location line="+214"/>
-        <location line="+5"/>
         <source>Select</source>
-        <translation>选择</translation>
+        <translation type="vanished">选择</translation>
     </message>
     <message>
-        <location line="-11478"/>
-        <location line="+6893"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-861"/>
-        <location line="+2658"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+15"/>
-        <location line="+2"/>
         <source>Storage</source>
-        <translation>存储</translation>
+        <translation type="vanished">存储</translation>
     </message>
     <message>
-        <location line="+3464"/>
         <source>New</source>
-        <translation>新建</translation>
+        <translation type="vanished">新建</translation>
     </message>
     <message>
-        <location line="-5119"/>
-        <location line="+261"/>
         <source>Devices</source>
-        <translation>设备</translation>
+        <translation type="vanished">设备</translation>
     </message>
     <message>
-        <location line="+38"/>
-        <location line="+722"/>
-        <location line="+28"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+0"/>
         <source>Total Space</source>
-        <translation>总空间</translation>
+        <translation type="vanished">总空间</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>%</source>
-        <translation>%</translation>
+        <translation type="vanished">%</translation>
     </message>
     <message>
-        <location line="+3018"/>
-        <location line="+287"/>
         <source>Reload</source>
-        <translation>重新加载</translation>
+        <translation type="vanished">重新加载</translation>
     </message>
     <message>
-        <location line="-363"/>
         <source>Statistics</source>
-        <translation>统计</translation>
+        <translation type="vanished">统计</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>View collection statistics</source>
-        <translation>查看集合统计</translation>
+        <translation type="vanished">查看集合统计</translation>
     </message>
     <message>
-        <location line="+150"/>
         <source>Type of data</source>
-        <translation>数据类型</translation>
+        <translation type="vanished">数据类型</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select the type of data</source>
-        <translation>选择数据类型</translation>
+        <translation type="vanished">选择数据类型</translation>
     </message>
     <message>
-        <location line="-115"/>
         <source>Edit the file storing all records</source>
-        <translation>编辑存储所有记录的文件</translation>
+        <translation type="vanished">编辑存储所有记录的文件</translation>
     </message>
     <message>
-        <location line="-1642"/>
         <source>Add Virtual</source>
-        <translation>添加虚拟</translation>
+        <translation type="vanished">添加虚拟</translation>
     </message>
     <message>
-        <location line="-1698"/>
         <source>Edit List</source>
-        <translation>编辑列表</translation>
+        <translation type="vanished">编辑列表</translation>
     </message>
     <message>
-        <location line="+123"/>
-        <location line="+4290"/>
         <source>Full Table</source>
-        <translation>完整表格</translation>
+        <translation type="vanished">完整表格</translation>
     </message>
     <message>
-        <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
-        <translation>设备名称</translation>
+        <translation type="vanished">设备名称</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Parent name (ID)</source>
-        <translation>父名称 (ID)</translation>
+        <translation type="vanished">父名称 (ID)</translation>
     </message>
     <message>
-        <location line="-26"/>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1"/>
         <source>Device ID</source>
-        <translation>设备ID</translation>
+        <translation type="vanished">设备ID</translation>
     </message>
     <message>
-        <location line="+2877"/>
         <source>Edit Statistics</source>
-        <translation>编辑统计</translation>
+        <translation type="vanished">编辑统计</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Reload the file storing all records</source>
-        <translation>重新加载存储所有记录的文件</translation>
+        <translation type="vanished">重新加载存储所有记录的文件</translation>
     </message>
     <message>
-        <location line="+126"/>
         <source>Display each value</source>
-        <translation>显示每个值</translation>
+        <translation type="vanished">显示每个值</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>Tags</source>
-        <translation>标签</translation>
+        <translation type="vanished">标签</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>为搜索和统计标记文件夹</translation>
+        <translation type="vanished">为搜索和统计标记文件夹</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>为此文件夹添加标签</translation>
+        <translation type="vanished">为此文件夹添加标签</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>标记文件夹</translation>
+        <translation type="vanished">标记文件夹</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>当前文件夹和标签</translation>
+        <translation type="vanished">当前文件夹和标签</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Select a tag</source>
-        <translation>选择标签</translation>
+        <translation type="vanished">选择标签</translation>
     </message>
     <message>
-        <location line="+20"/>
-        <location line="+24"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-144"/>
         <source>Select a folder</source>
-        <translation>选择文件夹</translation>
+        <translation type="vanished">选择文件夹</translation>
     </message>
     <message>
-        <location line="-107"/>
         <source>Existing tags</source>
-        <translation>现有标签</translation>
+        <translation type="vanished">现有标签</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>重新加载存储标签的文件</translation>
+        <translation type="vanished">重新加载存储标签的文件</translation>
     </message>
     <message>
-        <location line="+1017"/>
         <source>Link name</source>
-        <translation>链接名称</translation>
+        <translation type="vanished">链接名称</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Create link</source>
-        <translation>创建链接</translation>
+        <translation type="vanished">创建链接</translation>
     </message>
     <message>
-        <location line="-595"/>
         <source>Catalog Links</source>
-        <translation>目录链接</translation>
+        <translation type="vanished">目录链接</translation>
     </message>
     <message>
-        <location line="-3461"/>
-        <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>要排除的路径或名称</translation>
+        <translation type="vanished">要排除的路径或名称</translation>
     </message>
     <message>
-        <location line="+1139"/>
         <source>Linked</source>
-        <translation>已链接</translation>
+        <translation type="vanished">已链接</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Unlinked</source>
-        <translation>未链接</translation>
+        <translation type="vanished">未链接</translation>
     </message>
     <message>
-        <location line="+161"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-41"/>
-        <location line="+8"/>
-        <location line="+7"/>
-        <location line="+3"/>
-        <location line="+31"/>
-        <location line="+7"/>
-        <location line="+10"/>
-        <location line="+7"/>
-        <location line="+5"/>
         <source>Export</source>
-        <translation>导出</translation>
+        <translation type="vanished">导出</translation>
     </message>
     <message>
-        <location line="+297"/>
         <source>Update catalogs</source>
-        <translation>更新目录</translation>
+        <translation type="vanished">更新目录</translation>
     </message>
     <message>
         <source>Replicate directories</source>
         <translation type="vanished">复制目录</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
-        <location line="+1272"/>
-        <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>备份预览</translation>
+        <translation type="vanished">备份预览</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1293"/>
-        <location line="+283"/>
-        <location line="+993"/>
-        <location line="+14"/>
         <source>Run Backup</source>
-        <translation>执行备份</translation>
+        <translation type="vanished">执行备份</translation>
     </message>
     <message>
-        <location line="+76"/>
-        <location line="+53"/>
         <source>Load Catalogs</source>
-        <translation>加载目录</translation>
+        <translation type="vanished">加载目录</translation>
     </message>
     <message>
-        <location line="-37"/>
-        <location line="+53"/>
         <source>without links</source>
-        <translation>无链接</translation>
+        <translation type="vanished">无链接</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Strict copy</source>
-        <translation>严格复制</translation>
+        <translation type="vanished">严格复制</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Scan source drive directly</source>
-        <translation>直接扫描源驱动器</translation>
+        <translation type="vanished">直接扫描源驱动器</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-78"/>
         <source>On conflict</source>
-        <translation>发生冲突时</translation>
+        <translation type="vanished">发生冲突时</translation>
     </message>
     <message>
-        <location line="+11"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2419"/>
-        <location line="+1658"/>
         <source>Skip</source>
-        <translation>跳过</translation>
+        <translation type="vanished">跳过</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Rename oldest</source>
-        <translation>重命名最旧的</translation>
+        <translation type="vanished">重命名最旧的</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+486"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-362"/>
         <source>Settings</source>
-        <translation>设置</translation>
+        <translation type="vanished">设置</translation>
     </message>
     <message>
-        <location line="+521"/>
-        <location line="+29"/>
         <source>Version</source>
-        <translation>版本</translation>
+        <translation type="vanished">版本</translation>
     </message>
     <message>
-        <location line="+29"/>
         <source>Release Notes</source>
-        <translation>发布说明</translation>
+        <translation type="vanished">发布说明</translation>
     </message>
     <message>
-        <location line="-437"/>
-        <location line="+57"/>
         <source>(Changing requires to restart)</source>
-        <translation>（更改需要重新启动）</translation>
+        <translation type="vanished">（更改需要重新启动）</translation>
     </message>
     <message>
-        <location line="-371"/>
         <source>Data mode &quot;Memory&quot;</source>
-        <translation>数据模式&quot;内存&quot;</translation>
+        <translation type="vanished">数据模式&quot;内存&quot;</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Select and read folder</source>
-        <translation>选择并读取文件夹</translation>
+        <translation type="vanished">选择并读取文件夹</translation>
     </message>
     <message>
-        <location line="+132"/>
         <source>Preload last catalogs</source>
-        <translation>预加载上次目录</translation>
+        <translation type="vanished">预加载上次目录</translation>
     </message>
     <message>
-        <location line="-13"/>
         <source>Start up</source>
-        <translation>启动</translation>
+        <translation type="vanished">启动</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>Back up</source>
-        <translation>备份</translation>
+        <translation type="vanished">备份</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Data mode &quot;SQLite local file&quot;</source>
-        <translation>数据模式&quot;SQLite本地文件&quot;</translation>
+        <translation type="vanished">数据模式&quot;SQLite本地文件&quot;</translation>
     </message>
     <message>
-        <location line="-3473"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>将选项应用于选择设备树。</translation>
+        <translation type="vanished">将选项应用于选择设备树。</translation>
     </message>
     <message>
-        <location line="+1493"/>
         <source>Type of source</source>
-        <translation>源类型</translation>
+        <translation type="vanished">源类型</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Local drive</source>
-        <translation>本地驱动器</translation>
+        <translation type="vanished">本地驱动器</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Samba share</source>
-        <translation>Samba共享</translation>
+        <translation type="vanished">Samba共享</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>IP address</source>
-        <translation>IP地址</translation>
+        <translation type="vanished">IP地址</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>Username</source>
-        <translation>用户名</translation>
+        <translation type="vanished">用户名</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Connection settings</source>
-        <translation>连接设置</translation>
+        <translation type="vanished">连接设置</translation>
     </message>
     <message>
-        <location line="-101"/>
         <source>Verify connection</source>
-        <translation>验证连接</translation>
+        <translation type="vanished">验证连接</translation>
     </message>
     <message>
         <source>BackUp</source>
@@ -3945,19 +3292,16 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">设备备份链接</translation>
     </message>
     <message>
-        <location line="+811"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reload links and refresh statistics for the selected device.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;重新加载链接并刷新选定设备的统计信息。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;重新加载链接并刷新选定设备的统计信息。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+265"/>
         <source>Create new link</source>
-        <translation>创建新链接</translation>
+        <translation type="vanished">创建新链接</translation>
     </message>
     <message>
-        <location line="-193"/>
         <source>Coverage</source>
-        <translation>覆盖率</translation>
+        <translation type="vanished">覆盖率</translation>
     </message>
     <message>
         <source>Load Source Catalogs</source>
@@ -3968,193 +3312,131 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">加载目标目录</translation>
     </message>
     <message>
-        <location line="+1021"/>
         <source>File list display</source>
-        <translation>文件列表显示</translation>
+        <translation type="vanished">文件列表显示</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>If enabled, the sorting will respect case sensitive sorting, so as to have this order AA, AB, AC, Aa, Ab, Ac</source>
-        <translation>如果启用，排序将遵循区分大小写的排序，以便具有此顺序 AA、AB、AC、Aa、Ab、Ac</translation>
+        <translation type="vanished">如果启用，排序将遵循区分大小写的排序，以便具有此顺序 AA、AB、AC、Aa、Ab、Ac</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>File sorting is Case Sensitive</source>
-        <translation>文件排序区分大小写</translation>
+        <translation type="vanished">文件排序区分大小写</translation>
     </message>
     <message>
-        <location line="+880"/>
         <source>Documentation</source>
-        <translation>文档</translation>
+        <translation type="vanished">文档</translation>
     </message>
     <message>
-        <location line="-830"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>集合数据保存到SQLite .db文件。</translation>
+        <translation type="vanished">集合数据保存到SQLite .db文件。</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+184"/>
         <source>Apply</source>
-        <translation>应用</translation>
+        <translation type="vanished">应用</translation>
     </message>
     <message>
-        <location line="-154"/>
         <source>Select and open database file</source>
-        <translation>选择并打开数据库文件</translation>
+        <translation type="vanished">选择并打开数据库文件</translation>
     </message>
     <message>
-        <location line="+219"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>导出以转换并在&quot;文件&quot;模式下打开集合。</translation>
+        <translation type="vanished">导出以转换并在&quot;文件&quot;模式下打开集合。</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+545"/>
         <source>Export to Memory mode (csv)</source>
-        <translation>导出到内存模式 (csv)</translation>
+        <translation type="vanished">导出到内存模式 (csv)</translation>
     </message>
     <message>
-        <location line="-374"/>
-        <location line="+364"/>
         <source>Export to SQLite file</source>
-        <translation>导出到SQLite文件</translation>
+        <translation type="vanished">导出到SQLite文件</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Data mode &quot;Hosted database&quot;</source>
-        <translation>数据模式&quot;托管数据库&quot;</translation>
+        <translation type="vanished">数据模式&quot;托管数据库&quot;</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>集合数据保存到托管在本地或远程服务器上的数据库。</translation>
+        <translation type="vanished">集合数据保存到托管在本地或远程服务器上的数据库。</translation>
     </message>
     <message>
-        <location line="+163"/>
         <source>Apply and restart</source>
-        <translation>应用并重新启动</translation>
+        <translation type="vanished">应用并重新启动</translation>
     </message>
     <message>
-        <location line="+264"/>
         <source>Select a theme</source>
-        <translation>选择主题</translation>
+        <translation type="vanished">选择主题</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Desktop Theme</source>
         <extracomment>Using desktop theme</extracomment>
-        <translation>桌面主题</translation>
+        <translation type="vanished">桌面主题</translation>
     </message>
     <message>
-        <location line="-17"/>
         <source>Theme</source>
-        <translation>主题</translation>
+        <translation type="vanished">主题</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>(requires to restart)</source>
-        <translation>（需要重新启动）</translation>
+        <translation type="vanished">（需要重新启动）</translation>
     </message>
     <message>
-        <location line="-7"/>
         <source>Language</source>
-        <translation>语言</translation>
+        <translation type="vanished">语言</translation>
     </message>
     <message>
-        <location line="-831"/>
         <source>Collection folder</source>
-        <translation>集合文件夹</translation>
+        <translation type="vanished">集合文件夹</translation>
     </message>
     <message>
-        <location line="-144"/>
-        <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>选择不同的集合文件夹</translation>
+        <translation type="vanished">选择不同的集合文件夹</translation>
     </message>
     <message>
-        <location line="-349"/>
         <source>Other Settings</source>
-        <translation>其他设置</translation>
+        <translation type="vanished">其他设置</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location line="+152"/>
-        <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>打开集合文件夹</translation>
+        <translation type="vanished">打开集合文件夹</translation>
     </message>
     <message>
-        <location line="-336"/>
         <source>Open</source>
-        <translation>打开</translation>
+        <translation type="vanished">打开</translation>
     </message>
     <message>
-        <location line="-1259"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-677"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+480"/>
         <source>Open file</source>
-        <translation>打开文件</translation>
+        <translation type="vanished">打开文件</translation>
     </message>
     <message>
-        <location line="+1598"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-211"/>
-        <location line="+103"/>
-        <location line="+71"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
-        <location line="+109"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+42"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Open folder</source>
-        <translation>打开文件夹</translation>
+        <translation type="vanished">打开文件夹</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-62"/>
-        <location line="+68"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+64"/>
         <source>Copy folder path</source>
-        <translation>复制文件夹路径</translation>
+        <translation type="vanished">复制文件夹路径</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>复制文件绝对路径</translation>
+        <translation type="vanished">复制文件绝对路径</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name with extension</source>
-        <translation>复制带扩展名的文件名</translation>
+        <translation type="vanished">复制带扩展名的文件名</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name without extension</source>
-        <translation>复制不带扩展名的文件名</translation>
+        <translation type="vanished">复制不带扩展名的文件名</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-8214"/>
-        <location line="+709"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1294"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+607"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-654"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/device.cpp" line="+2"/>
         <location filename="../core/search.cpp" line="-7"/>
         <source>Name</source>
         <translation>名称</translation>
     </message>
     <message>
-        <location line="-999"/>
-        <location line="+9046"/>
-        <location line="+53"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1174"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+20"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Date</source>
         <translation>日期</translation>
@@ -4168,87 +3450,58 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">选择此集合的目录</translation>
     </message>
     <message>
-        <location line="-6274"/>
-        <location line="+2406"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total Size</source>
-        <translation>总大小</translation>
+        <translation type="vanished">总大小</translation>
     </message>
     <message>
-        <location line="-1440"/>
-        <location line="+1610"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+742"/>
         <source>Source Path</source>
-        <translation>源路径</translation>
+        <translation type="vanished">源路径</translation>
     </message>
     <message>
-        <location line="-1526"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-725"/>
-        <location line="+694"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+9"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+7"/>
         <source>File Type</source>
         <translation>文件类型</translation>
     </message>
     <message>
-        <location line="+3612"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+5"/>
-        <location line="+7"/>
         <source>File Size</source>
-        <translation>文件大小</translation>
+        <translation type="vanished">文件大小</translation>
     </message>
     <message>
-        <location line="-3065"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>卷标</translation>
+        <translation type="vanished">卷标</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>FileSystem</source>
-        <translation>文件系统</translation>
+        <translation type="vanished">文件系统</translation>
     </message>
     <message>
-        <location line="+2741"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+4"/>
         <source>Total</source>
-        <translation>总计</translation>
+        <translation type="vanished">总计</translation>
     </message>
     <message>
-        <location line="-3611"/>
         <source>Free</source>
-        <translation>可用</translation>
+        <translation type="vanished">可用</translation>
     </message>
     <message>
-        <location line="+804"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+3"/>
         <source>Serial Number</source>
-        <translation>序列号</translation>
+        <translation type="vanished">序列号</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Build Date</source>
-        <translation>构建日期</translation>
+        <translation type="vanished">构建日期</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1316"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>该目录已分配给此虚拟设备。</translation>
+        <translation type="vanished">该目录已分配给此虚拟设备。</translation>
     </message>
     <message>
-        <location line="+37"/>
         <source>Do you want to unassign this catalog from this virtual device?</source>
-        <translation>您要从此虚拟设备中取消分配此目录吗？</translation>
+        <translation type="vanished">您要从此虚拟设备中取消分配此目录吗？</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>Deletion failed</source>
-        <translation>删除失败</translation>
+        <translation type="vanished">删除失败</translation>
     </message>
     <message>
         <source>This catalog has no immediate sub-directories to split by.</source>
@@ -4265,52 +3518,42 @@ This operation cannot be undone.</source>
 此操作无法撤消。</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
-        <translation>拆分失败：未创建任何目录。</translation>
+        <translation type="vanished">拆分失败：未创建任何目录。</translation>
     </message>
     <message>
-        <location line="-23"/>
         <source>Verify file types before splitting?</source>
-        <translation>拆分前验证文件类型？</translation>
+        <translation type="vanished">拆分前验证文件类型？</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File types in the catalog may be based on file extensions only. Running a verification reads each file from disk and ensures the split uses accurate types. The device must be connected.</source>
-        <translation>目录中的文件类型可能仅基于文件扩展名。运行验证会从磁盘读取每个文件，确保拆分使用准确的类型。设备必须已连接。</translation>
+        <translation type="vanished">目录中的文件类型可能仅基于文件扩展名。运行验证会从磁盘读取每个文件，确保拆分使用准确的类型。设备必须已连接。</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Verify then Split</source>
-        <translation>验证后拆分</translation>
+        <translation type="vanished">验证后拆分</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Split without verifying</source>
-        <translation>不验证直接拆分</translation>
+        <translation type="vanished">不验证直接拆分</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>The device must be connected to verify file types.</source>
-        <translation>验证文件类型需要设备已连接。</translation>
+        <translation type="vanished">验证文件类型需要设备已连接。</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>MIME verification failed: %1
 Split was not performed.</source>
-        <translation>MIME验证失败：%1
+        <translation type="vanished">MIME验证失败：%1
 拆分未执行。</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;已记录此集合的快照：&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;目录&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;文件数量：&lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (已添加：&lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;总文件大小：&lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (已添加：&lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;存储&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;存储可用空间：&lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (已添加：&lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;存储总空间：&lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (已添加：&lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;已记录此集合的快照：&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;目录&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;文件数量：&lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (已添加：&lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;总文件大小：&lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (已添加：&lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;存储&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;存储可用空间：&lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (已添加：&lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;存储总空间：&lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (已添加：&lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+328"/>
         <source>There is already a Catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>已经存在具有此名称的目录：&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">已经存在具有此名称的目录：&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
         <source>There is already a Storage with this ID.&lt;b&gt;</source>
@@ -4321,315 +3564,209 @@ Split was not performed.</source>
         <translation type="vanished">选择不同的ID并重试。</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>A Catalog in the Physical group can only be set under a Storage or this group. Select a Storage in this group.&lt;br/&gt;&lt;br/&gt;To use this catalog under a device in a virtual group, use the Assign command.&lt;b&gt;</source>
-        <translation>物理组中的目录只能设置在存储或此组下。选择此组中的存储。&lt;br/&gt;&lt;br/&gt;要在虚拟组中的设备下使用此目录，请使用分配命令。&lt;b&gt;</translation>
+        <translation type="vanished">物理组中的目录只能设置在存储或此组下。选择此组中的存储。&lt;br/&gt;&lt;br/&gt;要在虚拟组中的设备下使用此目录，请使用分配命令。&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>存储路径已更改。</translation>
+        <translation type="vanished">存储路径已更改。</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+1658"/>
         <source>Old path:</source>
-        <translation>旧路径：</translation>
+        <translation type="vanished">旧路径：</translation>
     </message>
     <message>
-        <location line="-1657"/>
-        <location line="+1658"/>
         <source>New path:</source>
-        <translation>新路径：</translation>
+        <translation type="vanished">新路径：</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>How should the catalog indexes be updated?</source>
-        <translation>应如何更新目录索引？</translation>
+        <translation type="vanished">应如何更新目录索引？</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>替换路径根目录</translation>
+        <translation type="vanished">替换路径根目录</translation>
     </message>
     <message>
         <source>Full re-scan</source>
         <translation type="vanished">完全重新扫描</translation>
     </message>
     <message>
-        <location line="-1591"/>
         <source>Another storage already uses this ID.</source>
-        <translation>另一个存储已使用此ID。</translation>
+        <translation type="vanished">另一个存储已使用此ID。</translation>
     </message>
     <message>
-        <location line="+303"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Parent ID</source>
-        <translation>父ID</translation>
+        <translation type="vanished">父ID</translation>
     </message>
     <message>
-        <location line="-2240"/>
         <source>External ID</source>
-        <translation>外部ID</translation>
+        <translation type="vanished">外部ID</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Number of files</source>
-        <translation>文件数量</translation>
+        <translation type="vanished">文件数量</translation>
     </message>
     <message>
-        <location line="-492"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Free space</source>
-        <translation>可用空间</translation>
+        <translation type="vanished">可用空间</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total space</source>
-        <translation>总空间</translation>
+        <translation type="vanished">总空间</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Date updated</source>
-        <translation>更新日期</translation>
+        <translation type="vanished">更新日期</translation>
     </message>
     <message>
-        <location line="-493"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Group ID</source>
-        <translation>组ID</translation>
+        <translation type="vanished">组ID</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="-4"/>
         <source>Catalog ID</source>
         <translation>目录ID</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Parent storage</source>
-        <translation>父存储</translation>
+        <translation type="vanished">父存储</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Fulldevice</source>
-        <translation>完整设备</translation>
+        <translation type="vanished">完整设备</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Loaded</source>
-        <translation>加载日期</translation>
+        <translation type="vanished">加载日期</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>App Version</source>
-        <translation>应用版本</translation>
+        <translation type="vanished">应用版本</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Path</source>
-        <translation>文件路径</translation>
+        <translation type="vanished">文件路径</translation>
     </message>
     <message>
-        <location line="+275"/>
         <source>Indexing - Start: %1 | End: %2 | Duration: %3</source>
-        <translation>索引 - 开始: %1 | 结束: %2 | 持续时间: %3</translation>
+        <translation type="vanished">索引 - 开始: %1 | 结束: %2 | 持续时间: %3</translation>
     </message>
     <message>
-        <location line="+407"/>
         <source>Save changes to the definition of the catalog?&lt;br/&gt;</source>
-        <translation>保存对目录定义的更改？&lt;br/&gt;</translation>
+        <translation type="vanished">保存对目录定义的更改？&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>field</source>
-        <translation>字段</translation>
+        <translation type="vanished">字段</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>previous value</source>
-        <translation>先前值</translation>
+        <translation type="vanished">先前值</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>new value</source>
-        <translation>新值</translation>
+        <translation type="vanished">新值</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Include Hidden</source>
-        <translation>包括隐藏</translation>
+        <translation type="vanished">包括隐藏</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Is Full Device</source>
-        <translation>是完整设备</translation>
+        <translation type="vanished">是完整设备</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>(The catalog must be updated to reflect these changes)</source>
-        <translation>（必须更新目录以反映这些更改）</translation>
+        <translation type="vanished">（必须更新目录以反映这些更改）</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>The catalog source path changed.</source>
-        <translation>目录源路径已更改。</translation>
+        <translation type="vanished">目录源路径已更改。</translation>
     </message>
     <message>
-        <location line="-1650"/>
-        <location line="+1658"/>
         <source>Full re-index</source>
-        <translation>完全重新索引</translation>
+        <translation type="vanished">完全重新索引</translation>
     </message>
     <message>
-        <location line="-2249"/>
         <source>This catalog has no immediate subfolders to split by.</source>
-        <translation>此目录没有可供拆分的直接子文件夹。</translation>
+        <translation type="vanished">此目录没有可供拆分的直接子文件夹。</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>拆分目录 &quot;%1&quot;？
+        <translation type="vanished">拆分目录 &quot;%1&quot;？
 
 这将创建 %2 个新目录（每个子文件夹一个，加上一个用于根文件），并删除原始目录。
 此操作无法撤消。</translation>
     </message>
     <message>
-        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
-        <translation>使用新标准更新目录内容？
+        <translation type="vanished">使用新标准更新目录内容？
 </translation>
     </message>
     <message>
-        <location line="+86"/>
         <source>Select the csv file to be imported</source>
-        <translation>选择要导入的csv文件</translation>
+        <translation type="vanished">选择要导入的csv文件</translation>
     </message>
     <message>
-        <location line="+17"/>
-        <location line="+90"/>
         <source>No catalog found.</source>
-        <translation>未找到目录。</translation>
+        <translation type="vanished">未找到目录。</translation>
     </message>
     <message>
-        <location line="-76"/>
         <source>A file was found, but could not be loaded</source>
-        <translation>找到文件，但无法加载</translation>
+        <translation type="vanished">找到文件，但无法加载</translation>
     </message>
     <message>
-        <location line="+449"/>
         <source>Catalog updated: </source>
-        <translation>目录已更新：</translation>
+        <translation type="vanished">目录已更新：</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+22"/>
-        <location line="+17"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Path: </source>
-        <translation>路径：</translation>
+        <translation type="vanished">路径：</translation>
     </message>
     <message>
-        <location line="-100"/>
-        <location line="+39"/>
         <source>Number of files: </source>
-        <translation>文件数量：</translation>
+        <translation type="vanished">文件数量：</translation>
     </message>
     <message>
-        <location line="-39"/>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+37"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+24"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+19"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+64"/>
-        <location line="+1"/>
-        <location line="+1"/>
         <source>(added: </source>
-        <translation>（已添加：</translation>
+        <translation type="vanished">（已添加：</translation>
     </message>
     <message>
-        <location line="-171"/>
-        <location line="+39"/>
         <source>Total file size: </source>
-        <translation>总文件大小：</translation>
+        <translation type="vanished">总文件大小：</translation>
     </message>
     <message>
-        <location line="-27"/>
-        <location line="+39"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Storage updated: </source>
-        <translation>存储已更新：</translation>
+        <translation type="vanished">存储已更新：</translation>
     </message>
     <message>
-        <location line="-81"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Used Space: </source>
-        <translation>已用空间：</translation>
+        <translation type="vanished">已用空间：</translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Free Space: </source>
-        <translation>可用空间：</translation>
+        <translation type="vanished">可用空间：</translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Total Space: </source>
-        <translation>总空间：</translation>
+        <translation type="vanished">总空间：</translation>
     </message>
     <message>
-        <location line="-137"/>
         <source>Catalog created: </source>
-        <translation>目录已创建：</translation>
+        <translation type="vanished">目录已创建：</translation>
     </message>
     <message>
-        <location line="+77"/>
         <source>&lt;table&gt;&lt;br/&gt;Selected active catalogs from &lt;b&gt;%1&lt;/b&gt; are updated.&amp;nbsp;&lt;br/&gt;</source>
-        <translation>&lt;table&gt;&lt;br/&gt;来自&lt;b&gt;%1&lt;/b&gt;的选定活动目录已更新。&amp;nbsp;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;br/&gt;来自&lt;b&gt;%1&lt;/b&gt;的选定活动目录已更新。&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
-        <translation>您想要每个目录的更新摘要吗？</translation>
+        <translation type="vanished">您想要每个目录的更新摘要吗？</translation>
     </message>
     <message>
         <source>Upgraded collection to v2.0.</source>
@@ -4640,414 +3777,312 @@ This operation cannot be undone.</source>
         <translation type="vanished">选定的设备必须是目录。请尝试使用不同的设备ID</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1990"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Used space</source>
-        <translation>已用空间</translation>
+        <translation type="vanished">已用空间</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-199"/>
         <source>All device records</source>
-        <translation>所有设备记录</translation>
+        <translation type="vanished">所有设备记录</translation>
     </message>
     <message>
-        <location line="+187"/>
         <source>of</source>
-        <translation>的</translation>
+        <translation type="vanished">的</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5212"/>
-        <location line="+1555"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>定义搜索文本是否应仅用于查找文件名、文件夹路径或两者。</translation>
+        <translation type="vanished">定义搜索文本是否应仅用于查找文件名、文件夹路径或两者。</translation>
     </message>
     <message>
-        <location line="-2283"/>
-        <location line="+3"/>
         <source>Define how the search text should be used.</source>
-        <translation>定义如何使用搜索文本。</translation>
+        <translation type="vanished">定义如何使用搜索文本。</translation>
     </message>
     <message>
-        <location line="+4886"/>
-        <location line="+2073"/>
         <source>Include Hidden files</source>
-        <translation>包括隐藏文件</translation>
+        <translation type="vanished">包括隐藏文件</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Follow symbolic links</source>
-        <translation>跟随符号链接</translation>
+        <translation type="vanished">跟随符号链接</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>基于路径生成目录名称。</translation>
+        <translation type="vanished">基于路径生成目录名称。</translation>
     </message>
     <message>
-        <location line="-7348"/>
         <source>Reset all filters</source>
-        <translation>重置所有筛选器</translation>
+        <translation type="vanished">重置所有筛选器</translation>
     </message>
     <message>
-        <location line="+10629"/>
         <source>About</source>
-        <translation>关于</translation>
+        <translation type="vanished">关于</translation>
     </message>
     <message>
-        <location line="-425"/>
         <source>Auto-backup catalogs</source>
-        <translation>自动备份目录</translation>
+        <translation type="vanished">自动备份目录</translation>
     </message>
     <message>
-        <location line="+662"/>
         <source>Keep records of files and size for Statistics</source>
-        <translation>保留文件和大小记录以用于统计</translation>
+        <translation type="vanished">保留文件和大小记录以用于统计</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-876"/>
-        <location line="+11"/>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-115"/>
         <source>GiB</source>
-        <translation>GiB</translation>
+        <translation type="vanished">GiB</translation>
     </message>
     <message>
-        <location line="-44"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+8"/>
         <source>KiB</source>
-        <translation>KiB</translation>
+        <translation type="vanished">KiB</translation>
     </message>
     <message>
-        <location line="-12"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>MiB</source>
-        <translation>MiB</translation>
+        <translation type="vanished">MiB</translation>
     </message>
     <message>
-        <location line="-391"/>
         <source>Explore folder</source>
-        <translation>浏览文件夹</translation>
+        <translation type="vanished">浏览文件夹</translation>
     </message>
     <message>
-        <location line="+250"/>
-        <location line="+600"/>
         <source>MOVE</source>
-        <translation>移动</translation>
+        <translation type="vanished">移动</translation>
     </message>
     <message>
-        <location line="-599"/>
         <source>Move this file to the trash?</source>
-        <translation>将此文件移动到回收站？</translation>
+        <translation type="vanished">将此文件移动到回收站？</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <location line="+64"/>
         <source>Information</source>
-        <translation>信息</translation>
+        <translation type="vanished">信息</translation>
     </message>
     <message>
-        <location line="-54"/>
         <source>Moving a folder to Trash is not available.</source>
-        <translation>将文件夹移动到回收站不可用。</translation>
+        <translation type="vanished">将文件夹移动到回收站不可用。</translation>
     </message>
     <message>
-        <location line="-770"/>
-        <location line="+13"/>
-        <location line="+803"/>
-        <location line="+575"/>
         <source>DELETE</source>
-        <translation>删除</translation>
+        <translation type="vanished">删除</translation>
     </message>
     <message>
-        <location line="-574"/>
         <source>Delete this file?</source>
-        <translation>删除此文件？</translation>
+        <translation type="vanished">删除此文件？</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Deleting a folder is not available.</source>
-        <translation>删除文件夹不可用。</translation>
+        <translation type="vanished">删除文件夹不可用。</translation>
     </message>
     <message>
-        <location line="+46"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-8"/>
         <source>TiB</source>
-        <translation>TiB</translation>
+        <translation type="vanished">TiB</translation>
     </message>
     <message>
-        <location line="-7"/>
-        <location line="+11"/>
-        <location line="+30"/>
         <source>Bytes</source>
-        <translation>字节</translation>
+        <translation type="vanished">字节</translation>
     </message>
     <message>
-        <location line="+385"/>
         <source>Select first a process to be applied to all results below.</source>
-        <translation>首先选择要应用于下面所有结果的过程。</translation>
+        <translation type="vanished">首先选择要应用于下面所有结果的过程。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-977"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+15"/>
         <source>Results exported to the collection folder:</source>
-        <translation>结果已导出到集合文件夹：</translation>
+        <translation type="vanished">结果已导出到集合文件夹：</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Results exported a new Catalog:</source>
-        <translation>结果已导出新目录：</translation>
+        <translation type="vanished">结果已导出新目录：</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Move all %1 files (%2) from these results to trash?</source>
-        <translation>将这些结果中的所有 %1 个文件 (%2) 移动到回收站？</translation>
+        <translation type="vanished">将这些结果中的所有 %1 个文件 (%2) 移动到回收站？</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Problem moving file: </source>
-        <translation>移动文件时出现问题：</translation>
+        <translation type="vanished">移动文件时出现问题：</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>%1 files were moved to trash, out of %2 files from the results.</source>
-        <translation>在结果中的 %2 个文件中，%1 个文件被移动到回收站。</translation>
+        <translation type="vanished">在结果中的 %2 个文件中，%1 个文件被移动到回收站。</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Moving a list of folders to Trash is not available.</source>
-        <translation>将文件夹列表移动到回收站不可用。</translation>
+        <translation type="vanished">将文件夹列表移动到回收站不可用。</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Delete permanently all %1 files (%2) from these results?</source>
-        <translation>永久删除这些结果中的所有 %1 个文件 (%2)？</translation>
+        <translation type="vanished">永久删除这些结果中的所有 %1 个文件 (%2)？</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>%1 files were deleted, out of %2 files from the results.</source>
-        <translation>在结果中的 %2 个文件中，%1 个文件被删除。</translation>
+        <translation type="vanished">在结果中的 %2 个文件中，%1 个文件被删除。</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Deleting a list of folders is not available.</source>
-        <translation>删除文件夹列表不可用。</translation>
+        <translation type="vanished">删除文件夹列表不可用。</translation>
     </message>
     <message>
-        <location line="+47"/>
         <source>Matched</source>
-        <translation>匹配</translation>
+        <translation type="vanished">匹配</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mismatched</source>
-        <translation>不匹配</translation>
+        <translation type="vanished">不匹配</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Calculated</source>
-        <translation>已计算</translation>
+        <translation type="vanished">已计算</translation>
     </message>
     <message>
-        <location line="+46"/>
         <source>Updated</source>
-        <translation>已更新</translation>
+        <translation type="vanished">已更新</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skipped</source>
-        <translation>已跳过</translation>
+        <translation type="vanished">已跳过</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Create a catalog from these results?&lt;br/&gt;- Yes: create a &lt;b&gt;Catalog&lt;/b&gt; to store the results and use it to refine your search,&lt;br/&gt;- No:  export results to a &lt;b&gt;csv file&lt;/b&gt;.</source>
-        <translation>从这些结果创建目录？&lt;br/&gt;- 是：创建一个&lt;b&gt;目录&lt;/b&gt;来存储结果并使用它来完善您的搜索，&lt;br/&gt;- 否：将结果导出到&lt;b&gt;csv文件&lt;/b&gt;。</translation>
+        <translation type="vanished">从这些结果创建目录？&lt;br/&gt;- 是：创建一个&lt;b&gt;目录&lt;/b&gt;来存储结果并使用它来完善您的搜索，&lt;br/&gt;- 否：将结果导出到&lt;b&gt;csv文件&lt;/b&gt;。</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>search_results</source>
-        <translation>搜索结果</translation>
+        <translation type="vanished">搜索结果</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Search Results</source>
-        <translation>搜索结果</translation>
+        <translation type="vanished">搜索结果</translation>
     </message>
     <message>
-        <location line="+204"/>
         <source>Text Phrase selected</source>
-        <translation>选择的文本短语</translation>
+        <translation type="vanished">选择的文本短语</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Phrase</source>
-        <translation>文本短语</translation>
+        <translation type="vanished">文本短语</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Criteria</source>
-        <translation>文本条件</translation>
+        <translation type="vanished">文本条件</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Search In</source>
-        <translation>文本搜索范围</translation>
+        <translation type="vanished">文本搜索范围</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Case Sensitive</source>
-        <translation>区分大小写</translation>
+        <translation type="vanished">区分大小写</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Exclude</source>
-        <translation>排除文本</translation>
+        <translation type="vanished">排除文本</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Criteria selected</source>
-        <translation>选择的文件条件</translation>
+        <translation type="vanished">选择的文件条件</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Type selected</source>
-        <translation>选择的文件类型</translation>
+        <translation type="vanished">选择的文件类型</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>File Size selected</source>
-        <translation>选择的文件大小</translation>
+        <translation type="vanished">选择的文件大小</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min</source>
-        <translation>最小文件大小</translation>
+        <translation type="vanished">最小文件大小</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min Unit</source>
-        <translation>最小文件大小单位</translation>
+        <translation type="vanished">最小文件大小单位</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max</source>
-        <translation>最大文件大小</translation>
+        <translation type="vanished">最大文件大小</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max Unit</source>
-        <translation>最大文件大小单位</translation>
+        <translation type="vanished">最大文件大小单位</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified selected</source>
-        <translation>选择的修改日期</translation>
+        <translation type="vanished">选择的修改日期</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Min</source>
-        <translation>最小修改日期</translation>
+        <translation type="vanished">最小修改日期</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Max</source>
-        <translation>最大修改日期</translation>
+        <translation type="vanished">最大修改日期</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates selected</source>
-        <translation>选择的重复项</translation>
+        <translation type="vanished">选择的重复项</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>重复项名称</translation>
+        <translation type="vanished">重复项名称</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>重复项大小</translation>
+        <translation type="vanished">重复项大小</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>重复项修改日期</translation>
+        <translation type="vanished">重复项修改日期</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences selected</source>
-        <translation>选择的差异</translation>
+        <translation type="vanished">选择的差异</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Name</source>
-        <translation>差异名称</translation>
+        <translation type="vanished">差异名称</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Size</source>
-        <translation>差异大小</translation>
+        <translation type="vanished">差异大小</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Date Modified</source>
-        <translation>差异修改日期</translation>
+        <translation type="vanished">差异修改日期</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Catalogs</source>
-        <translation>差异目录</translation>
+        <translation type="vanished">差异目录</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Folders selected</source>
-        <translation>选择的文件夹</translation>
+        <translation type="vanished">选择的文件夹</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Show Folders</source>
-        <translation>显示文件夹</translation>
+        <translation type="vanished">显示文件夹</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Tag selected</source>
-        <translation>选择的标签</translation>
+        <translation type="vanished">选择的标签</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Selected Location</source>
-        <translation>选择的位置</translation>
+        <translation type="vanished">选择的位置</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Storage</source>
-        <translation>选择的存储</translation>
+        <translation type="vanished">选择的存储</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Catalog</source>
-        <translation>选择的目录</translation>
+        <translation type="vanished">选择的目录</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Catalog selected</source>
-        <translation>选择的搜索目录</translation>
+        <translation type="vanished">选择的搜索目录</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Folder selected</source>
-        <translation>选择的搜索文件夹</translation>
+        <translation type="vanished">选择的搜索文件夹</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Folder</source>
-        <translation>选择的文件夹</translation>
+        <translation type="vanished">选择的文件夹</translation>
     </message>
     <message>
         <source>Search Directory selected</source>
@@ -5058,19 +4093,16 @@ This operation cannot be undone.</source>
         <translation type="vanished">选择的目录</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Device ID List</source>
-        <translation>选择的设备ID列表</translation>
+        <translation type="vanished">选择的设备ID列表</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-665"/>
         <source>Always keep one back of each catalog</source>
-        <translation>始终保留每个目录的一个备份</translation>
+        <translation type="vanished">始终保留每个目录的一个备份</translation>
     </message>
     <message>
-        <location line="-5024"/>
         <source>Used</source>
-        <translation>已用</translation>
+        <translation type="vanished">已用</translation>
     </message>
     <message>
         <source>Remove this directory</source>
@@ -5081,520 +4113,370 @@ This operation cannot be undone.</source>
         <translation type="vanished">选择要排除的目录</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the folder to be cataloged in this new catalog</source>
-        <translation>选择要编入此新目录的文件夹</translation>
+        <translation type="vanished">选择要编入此新目录的文件夹</translation>
     </message>
     <message>
-        <location line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
         <source>Select the folder to exclude</source>
-        <translation>选择要排除的文件夹</translation>
+        <translation type="vanished">选择要排除的文件夹</translation>
     </message>
     <message>
-        <location line="-77"/>
-        <location line="+103"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+35"/>
         <source>Remove</source>
-        <translation>删除</translation>
+        <translation type="vanished">删除</translation>
     </message>
     <message>
-        <location line="+48"/>
         <source>Provide a name for this new catalog.&lt;br/&gt;</source>
-        <translation>为此新目录提供名称。&lt;br/&gt;</translation>
+        <translation type="vanished">为此新目录提供名称。&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>为此新目录提供路径。&lt;br/&gt;</translation>
+        <translation type="vanished">为此新目录提供路径。&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>为此新目录选择存储。&lt;br/&gt;（左侧的选择面板和下拉列表）</translation>
+        <translation type="vanished">为此新目录选择存储。&lt;br/&gt;（左侧的选择面板和下拉列表）</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>The source folder does not exist.</source>
-        <translation>源文件夹不存在。</translation>
+        <translation type="vanished">源文件夹不存在。</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>已经存在具有此名称的目录：&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">已经存在具有此名称的目录：&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-940"/>
         <source>Choose a different name and try again.</source>
-        <translation>选择不同的名称并重试。</translation>
+        <translation type="vanished">选择不同的名称并重试。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+5580"/>
         <source>Check at start up</source>
-        <translation>启动时检查</translation>
+        <translation type="vanished">启动时检查</translation>
     </message>
     <message>
         <source>Include Hidden Files</source>
         <translation type="vanished">包括隐藏文件</translation>
     </message>
     <message>
-        <location line="-4643"/>
         <source>Save</source>
-        <translation>保存</translation>
+        <translation type="vanished">保存</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;欢迎使用Katalog！&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;看起来这是第一次运行。&lt;br/&gt;&lt;br/&gt;已应用以下设置：&lt;br/&gt; - 语言：&lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - 主题：&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;您可以在选项卡%3中更改这些设置。</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;欢迎使用Katalog！&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;看起来这是第一次运行。&lt;br/&gt;&lt;br/&gt;已应用以下设置：&lt;br/&gt; - 语言：&lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - 主题：&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;您可以在选项卡%3中更改这些设置。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1112"/>
         <source>Snapshot</source>
-        <translation>快照</translation>
+        <translation type="vanished">快照</translation>
     </message>
     <message>
-        <location line="+3285"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-144"/>
-        <location line="+347"/>
-        <location line="+764"/>
         <source>Source</source>
-        <translation>源</translation>
+        <translation type="vanished">源</translation>
     </message>
     <message>
-        <location line="-3246"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update all the catalogs that are active, if the device is available.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;如果设备可用，更新所有活动的目录。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;如果设备可用，更新所有活动的目录。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1289"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Import a list of volumes from VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;从VVV导入卷列表&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;从VVV导入卷列表&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-200"/>
-        <location line="+3286"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
-        <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
-        <location line="+107"/>
-        <location line="+9"/>
-        <location line="+127"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-96"/>
-        <location line="+18"/>
-        <location line="+49"/>
         <source>Cancel</source>
-        <translation>取消</translation>
+        <translation type="vanished">取消</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+441"/>
         <source>This is version: v%1 &lt;br/&gt;&lt;br/&gt;A new version is available: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Find the list of new features in the &lt;a href=&apos;%3&apos;&gt;Release Notes&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Do you want to download it?</source>
-        <translation>当前版本：v%1 &lt;br/&gt;&lt;br/&gt;有新版本可用：&lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; 在&lt;a href=&apos;%3&apos;&gt;发布说明&lt;/a&gt;中查找新功能列表&lt;br/&gt;&lt;br/&gt;您想要下载吗？</translation>
+        <translation type="vanished">当前版本：v%1 &lt;br/&gt;&lt;br/&gt;有新版本可用：&lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; 在&lt;a href=&apos;%3&apos;&gt;发布说明&lt;/a&gt;中查找新功能列表&lt;br/&gt;&lt;br/&gt;您想要下载吗？</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-3664"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1158"/>
         <source>Storage ID</source>
-        <translation>存储ID</translation>
+        <translation type="vanished">存储ID</translation>
     </message>
     <message>
-        <location line="-895"/>
-        <location line="+991"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update the selected catalog&apos;s files, if the device is available&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;如果设备可用，更新选定目录的文件&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;如果设备可用，更新选定目录的文件&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Directory</source>
         <translation type="vanished">目录</translation>
     </message>
     <message>
-        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
-        <translation>清除搜索文本中的字符，如 _ - . ,</translation>
+        <translation type="vanished">清除搜索文本中的字符，如 _ - . ,</translation>
     </message>
     <message>
-        <location line="+1410"/>
         <source>Duplicates on</source>
-        <translation>重复项基于</translation>
+        <translation type="vanished">重复项基于</translation>
     </message>
     <message>
-        <location line="+95"/>
-        <location line="+709"/>
         <source>Date Modified</source>
-        <translation>修改日期</translation>
+        <translation type="vanished">修改日期</translation>
     </message>
     <message>
-        <location line="+8094"/>
         <source>Verify if a new version of Katalog is available when starting the app.</source>
-        <translation>启动应用程序时验证是否有新版本的Katalog可用。</translation>
+        <translation type="vanished">启动应用程序时验证是否有新版本的Katalog可用。</translation>
     </message>
     <message>
-        <location line="-6043"/>
         <source>Show/Hide search history</source>
-        <translation>显示/隐藏搜索历史</translation>
+        <translation type="vanished">显示/隐藏搜索历史</translation>
     </message>
     <message>
-        <location line="-4483"/>
         <source>Search criteria</source>
-        <translation>搜索条件</translation>
+        <translation type="vanished">搜索条件</translation>
     </message>
     <message>
-        <location line="+4008"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>标签</translation>
+        <translation type="vanished">标签</translation>
     </message>
     <message>
-        <location line="+147"/>
         <source>View more statitics about the results</source>
-        <translation>查看有关结果的更多统计信息</translation>
+        <translation type="vanished">查看有关结果的更多统计信息</translation>
     </message>
     <message>
-        <location line="+359"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1777"/>
-        <location line="+13"/>
         <source>Search history</source>
-        <translation>搜索历史</translation>
+        <translation type="vanished">搜索历史</translation>
     </message>
     <message>
         <source>&lt;br/&gt;&lt;br/&gt;On the next screen, pick an existing Collection folder or create a new one.</source>
         <translation type="vanished">&lt;br/&gt;&lt;br/&gt;在下一个屏幕上，选择现有的集合文件夹或创建一个新的。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-434"/>
         <source>Open existing...</source>
-        <translation>打开现有...</translation>
+        <translation type="vanished">打开现有...</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Create new...</source>
-        <translation>新建...</translation>
+        <translation type="vanished">新建...</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
         <source>Select the folder for this collection</source>
-        <translation>选择此集合的文件夹</translation>
+        <translation type="vanished">选择此集合的文件夹</translation>
     </message>
     <message>
-        <location line="+75"/>
-        <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>为此集合选择或创建数据库文件</translation>
+        <translation type="vanished">为此集合选择或创建数据库文件</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+6"/>
         <source>Database files (*.db)</source>
-        <translation>数据库文件 (*.db)</translation>
+        <translation type="vanished">数据库文件 (*.db)</translation>
     </message>
     <message>
-        <location line="+36"/>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
-        <translation>无法打开数据库文件：%1</translation>
+        <translation type="vanished">无法打开数据库文件：%1</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;br/&gt;&lt;b&gt;Ready to create a file catalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;&lt;b&gt;准备创建文件目录：&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;准备创建文件目录：&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- 选择整个驱动器或文件夹，&lt;br/&gt;2- 选择选项，&lt;br/&gt;3- 点击&quot;创建&quot;&lt;br/&gt;</translation>
+        <translation type="vanished">1- 选择整个驱动器或文件夹，&lt;br/&gt;2- 选择选项，&lt;br/&gt;3- 点击&quot;创建&quot;&lt;br/&gt;</translation>
     </message>
     <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation type="vanished">1- 选择整个驱动器或目录，&lt;br/&gt;2- 选择选项，&lt;br/&gt;3- 点击&quot;创建&quot;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
         <source>Show/Hide search criteria</source>
-        <translation>显示/隐藏搜索条件</translation>
+        <translation type="vanished">显示/隐藏搜索条件</translation>
     </message>
     <message>
-        <location line="-353"/>
         <source>Search in connected drives</source>
-        <translation>在连接的驱动器中搜索</translation>
+        <translation type="vanished">在连接的驱动器中搜索</translation>
     </message>
     <message>
-        <location line="-36"/>
         <source>Search in file catalogs</source>
-        <translation>在文件目录中搜索</translation>
+        <translation type="vanished">在文件目录中搜索</translation>
     </message>
     <message>
-        <location line="+1198"/>
         <source>exclude</source>
-        <translation>排除</translation>
+        <translation type="vanished">排除</translation>
     </message>
     <message>
-        <location line="+4590"/>
         <source>is full device</source>
-        <translation>是完整设备</translation>
+        <translation type="vanished">是完整设备</translation>
     </message>
     <message>
-        <location line="+1695"/>
         <source>catalog is for the full device</source>
-        <translation>目录是完整设备的</translation>
+        <translation type="vanished">目录是完整设备的</translation>
     </message>
     <message>
-        <location line="-5438"/>
-        <location line="+706"/>
         <source>Choose to search duplicates based on the next criteria</source>
-        <translation>选择基于下一个条件搜索重复项</translation>
+        <translation type="vanished">选择基于下一个条件搜索重复项</translation>
     </message>
     <message>
-        <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>选择使用标签过滤结果</translation>
+        <translation type="vanished">选择使用标签过滤结果</translation>
     </message>
     <message>
-        <location line="-3297"/>
         <source>case sensitive</source>
-        <translation>区分大小写</translation>
+        <translation type="vanished">区分大小写</translation>
     </message>
     <message>
-        <location line="-3"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The results should match exactly the text (sensitive to capitalization of letters)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;结果应完全匹配文本（对字母大小写敏感）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;结果应完全匹配文本（对字母大小写敏感）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+9284"/>
-        <location line="+23"/>
         <source>Preload last selected catalogs at start-up to accelerate next search</source>
-        <translation>启动时预加载最后选择的目录以加快下一次搜索</translation>
+        <translation type="vanished">启动时预加载最后选择的目录以加快下一次搜索</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
-        <translation>移动文件到回收站</translation>
+        <translation type="vanished">移动文件到回收站</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location line="+33"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-2"/>
-        <location line="+739"/>
-        <location line="+64"/>
-        <location line="+536"/>
-        <location line="+39"/>
         <source>Confirmation</source>
-        <translation>确认</translation>
+        <translation type="vanished">确认</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+3"/>
-        <location line="+35"/>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-627"/>
-        <location line="+64"/>
         <source>Warning</source>
-        <translation>警告</translation>
+        <translation type="vanished">警告</translation>
     </message>
     <message>
-        <location line="-41"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-67"/>
         <source>Moved to trash:&lt;br/&gt;</source>
-        <translation>已移动到回收站：&lt;br/&gt;</translation>
+        <translation type="vanished">已移动到回收站：&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Move to trash failed.</source>
-        <translation>移动到回收站失败。</translation>
+        <translation type="vanished">移动到回收站失败。</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+61"/>
         <source>Deleted.</source>
-        <translation>已删除。</translation>
+        <translation type="vanished">已删除。</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Failed to delete.</source>
-        <translation>删除失败。</translation>
+        <translation type="vanished">删除失败。</translation>
     </message>
     <message>
-        <location line="-182"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-214"/>
         <source>Delete file</source>
-        <translation>删除文件</translation>
+        <translation type="vanished">删除文件</translation>
     </message>
     <message>
-        <location line="+138"/>
         <source>Move
 %1
 to the trash?</source>
-        <translation>移动
+        <translation type="vanished">移动
 %1
 到回收站？</translation>
     </message>
     <message>
-        <location line="+33"/>
         <source>&lt;span style=&apos;color:red;&apos;&gt;DELETE&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</source>
-        <translation>&lt;span style=&apos;color:red;&apos;&gt;删除&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;？</translation>
+        <translation type="vanished">&lt;span style=&apos;color:red;&apos;&gt;删除&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;？</translation>
     </message>
     <message>
-        <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>标记此文件夹</translation>
+        <translation type="vanished">标记此文件夹</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
         <source>Selection</source>
-        <translation>选择</translation>
+        <translation type="vanished">选择</translation>
     </message>
     <message>
-        <location line="-249"/>
-        <location line="+25"/>
-        <location line="+6650"/>
-        <location line="+25"/>
         <source>Expand 1 level, 2 levels, or collapse</source>
-        <translation>展开1级、2级或折叠</translation>
+        <translation type="vanished">展开1级、2级或折叠</translation>
     </message>
     <message>
-        <location line="+1885"/>
         <source>all records</source>
-        <translation>所有记录</translation>
+        <translation type="vanished">所有记录</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+36"/>
         <source>updates only</source>
-        <translation>仅更新</translation>
+        <translation type="vanished">仅更新</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>snapshots only</source>
-        <translation>仅快照</translation>
+        <translation type="vanished">仅快照</translation>
     </message>
     <message>
-        <location line="-5967"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
-        <location line="+5743"/>
         <source>Device</source>
-        <translation>设备</translation>
+        <translation type="vanished">设备</translation>
     </message>
     <message>
         <source>Delete selected</source>
         <translation type="vanished">删除选定的</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>as Source</source>
-        <translation>作为源</translation>
+        <translation type="vanished">作为源</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>as Target</source>
-        <translation>作为目标</translation>
+        <translation type="vanished">作为目标</translation>
     </message>
     <message>
-        <location line="+660"/>
         <source>Select Source catalog</source>
-        <translation>选择源目录</translation>
+        <translation type="vanished">选择源目录</translation>
     </message>
     <message>
-        <location line="+53"/>
         <source>Select Target catalog</source>
-        <translation>选择目标目录</translation>
+        <translation type="vanished">选择目标目录</translation>
     </message>
     <message>
-        <location line="+522"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>集合数据保存到计算机本地的.idx或.csv文件。</translation>
+        <translation type="vanished">集合数据保存到计算机本地的.idx或.csv文件。</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>The database is in Memory only (RAM).</source>
-        <translation>数据库仅在内存中（RAM）。</translation>
+        <translation type="vanished">数据库仅在内存中（RAM）。</translation>
     </message>
     <message>
-        <location line="+797"/>
         <source>Katalog Colors</source>
         <extracomment>With some custom colors, for desktop light or dark theme.</extracomment>
-        <translation>Katalog颜色</translation>
+        <translation type="vanished">Katalog颜色</translation>
     </message>
     <message>
-        <location line="+107"/>
         <source>Language &amp; Theme</source>
-        <translation>语言和主题</translation>
+        <translation type="vanished">语言和主题</translation>
     </message>
     <message>
-        <location line="-1221"/>
         <source>Open Settings file</source>
-        <translation>打开设置文件</translation>
+        <translation type="vanished">打开设置文件</translation>
     </message>
     <message>
-        <location line="-2781"/>
         <source>Display folders</source>
-        <translation>显示文件夹</translation>
+        <translation type="vanished">显示文件夹</translation>
     </message>
     <message>
         <source>and all sub-folders</source>
         <translation type="vanished">和所有子文件夹</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Order folders first</source>
-        <translation>首先排序文件夹</translation>
+        <translation type="vanished">首先排序文件夹</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+151"/>
         <source>Copy folder name</source>
-        <translation>复制文件夹名称</translation>
+        <translation type="vanished">复制文件夹名称</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Move folder to Trash</source>
-        <translation>移动文件夹到回收站</translation>
+        <translation type="vanished">移动文件夹到回收站</translation>
     </message>
     <message>
-        <location line="+547"/>
-        <location filename="../core/search.cpp" line="+1"/>
+        <location line="+1"/>
         <source>orderValue</source>
         <translation>排序值</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1664"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-244"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Device Type</source>
-        <translation>设备类型</translation>
+        <translation type="vanished">设备类型</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-356"/>
         <source>The selected catalog contains more than %1 files.&lt;br/&gt;It may take several minutes to open.&lt;br/&gt;Continue?</source>
-        <translation>选定的目录包含超过%1个文件。&lt;br/&gt;打开可能需要几分钟。&lt;br/&gt;继续？</translation>
+        <translation type="vanished">选定的目录包含超过%1个文件。&lt;br/&gt;打开可能需要几分钟。&lt;br/&gt;继续？</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+4973"/>
-        <location line="+753"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="-2"/>
         <source>Memory</source>
-        <translation>内存</translation>
+        <translation type="vanished">内存</translation>
     </message>
     <message>
         <source>Use the Text criteria in the Search</source>
         <translation type="vanished">在搜索中使用文本条件</translation>
     </message>
     <message>
-        <location line="-8509"/>
         <source>Differences on</source>
-        <translation>差异基于</translation>
+        <translation type="vanished">差异基于</translation>
     </message>
     <message>
         <source>Catalog 1</source>
@@ -5605,53 +4487,40 @@ to the trash?</source>
         <translation type="vanished">目录2</translation>
     </message>
     <message>
-        <location line="-2236"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-439"/>
         <source>File name</source>
-        <translation>文件名</translation>
+        <translation type="vanished">文件名</translation>
     </message>
     <message>
-        <location line="+832"/>
         <source>File criteria</source>
-        <translation>文件条件</translation>
+        <translation type="vanished">文件条件</translation>
     </message>
     <message>
-        <location line="+2900"/>
         <source>Folder criteria</source>
-        <translation>文件夹条件</translation>
+        <translation type="vanished">文件夹条件</translation>
     </message>
     <message>
-        <location line="+4368"/>
         <source>Graphic Start Date</source>
-        <translation>图形开始日期</translation>
+        <translation type="vanished">图形开始日期</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>Select date</source>
-        <translation>选择日期</translation>
+        <translation type="vanished">选择日期</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1017"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+263"/>
-        <location line="+594"/>
-        <location line="+14"/>
-        <location line="+20"/>
         <source>Include Metadata</source>
-        <translation>包括元数据</translation>
+        <translation type="vanished">包括元数据</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+272"/>
         <source>Local disk</source>
-        <translation>本地磁盘</translation>
+        <translation type="vanished">本地磁盘</translation>
     </message>
     <message>
         <source>The directory does not exist. Create it?</source>
         <translation type="vanished">目录不存在。创建它？</translation>
     </message>
     <message>
-        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
-        <translation>数据库文件不存在。创建它？</translation>
+        <translation type="vanished">数据库文件不存在。创建它？</translation>
     </message>
     <message>
         <source>Collection Upgrade Required</source>
@@ -5702,358 +4571,245 @@ to the trash?</source>
         <translation type="vanished">退出应用程序</translation>
     </message>
     <message>
-        <location line="+345"/>
         <source>Select the database to open:</source>
-        <translation>选择要打开的数据库：</translation>
+        <translation type="vanished">选择要打开的数据库：</translation>
     </message>
     <message>
-        <location line="-244"/>
         <source>Select the database to create and open:</source>
-        <translation>选择要创建和打开的数据库：</translation>
+        <translation type="vanished">选择要创建和打开的数据库：</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+58"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+6"/>
-        <location line="+399"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+319"/>
         <source>Catalogs with results</source>
-        <translation>有结果的目录</translation>
+        <translation type="vanished">有结果的目录</translation>
     </message>
     <message>
-        <location line="+71"/>
         <source>Some changes in the Storage device list have not been saved.&lt;br/&gt;Save and exit, discard and exit, or cancel exit?</source>
-        <translation>存储设备列表中的某些更改尚未保存。&lt;br/&gt;保存并退出、丢弃并退出，还是取消退出？</translation>
+        <translation type="vanished">存储设备列表中的某些更改尚未保存。&lt;br/&gt;保存并退出、丢弃并退出，还是取消退出？</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+276"/>
         <source> Physical Group</source>
-        <translation>物理组</translation>
+        <translation type="vanished">物理组</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Virtual device</source>
-        <translation>虚拟设备</translation>
+        <translation type="vanished">虚拟设备</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>删除此标签</translation>
+        <translation type="vanished">删除此标签</translation>
     </message>
     <message>
         <source>Catalog with results</source>
         <translation type="vanished">有结果的目录</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+432"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1222"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <location filename="../core/device.cpp" line="-1"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mapping Name</source>
-        <translation>映射名称</translation>
+        <translation type="vanished">映射名称</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Source ID</source>
-        <translation>源ID</translation>
+        <translation type="vanished">源ID</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2242"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Active</source>
-        <translation>活动</translation>
+        <translation type="vanished">活动</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+189"/>
         <source>Files</source>
-        <translation>文件</translation>
+        <translation type="vanished">文件</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+7"/>
         <source>Date Updated</source>
-        <translation>更新日期</translation>
+        <translation type="vanished">更新日期</translation>
     </message>
     <message>
-        <location line="-6"/>
         <source>Target ID</source>
-        <translation>目标ID</translation>
+        <translation type="vanished">目标ID</translation>
     </message>
     <message>
-        <location line="-1116"/>
-        <location line="+347"/>
-        <location line="+770"/>
         <source>Target</source>
-        <translation>目标</translation>
+        <translation type="vanished">目标</translation>
     </message>
     <message>
-        <location line="-1221"/>
-        <location line="+1290"/>
         <source>Run Archive</source>
-        <translation>执行存档</translation>
+        <translation type="vanished">执行存档</translation>
     </message>
     <message>
-        <location line="-1285"/>
-        <location line="+1288"/>
         <source>Preview Archive</source>
-        <translation>存档预览</translation>
+        <translation type="vanished">存档预览</translation>
     </message>
     <message>
-        <location line="-1273"/>
         <source>Invert (swap source and target)</source>
-        <translation>反转（交换源和目标）</translation>
+        <translation type="vanished">反转（交换源和目标）</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+114"/>
-        <location line="+236"/>
-        <location line="+467"/>
         <source>Select a mapping first.</source>
-        <translation>请先选择一个链接。</translation>
+        <translation type="vanished">请先选择一个链接。</translation>
     </message>
     <message>
-        <location line="-795"/>
-        <location line="+111"/>
-        <location line="+236"/>
         <source>Both source and target must be Catalog devices.</source>
-        <translation>源和目标都必须是目录设备。</translation>
+        <translation type="vanished">源和目标都必须是目录设备。</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+65"/>
         <source>Replicate</source>
-        <translation>复制</translation>
+        <translation type="vanished">复制</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location line="+347"/>
         <source>%1 not available</source>
-        <translation>%1 不可用</translation>
+        <translation type="vanished">%1 不可用</translation>
     </message>
     <message>
-        <location line="-336"/>
-        <location line="+93"/>
-        <location line="+255"/>
         <source>A catalog update is already in progress. Please wait and try again.</source>
-        <translation>目录更新已在进行中。请等待并重试。</translation>
+        <translation type="vanished">目录更新已在进行中。请等待并重试。</translation>
     </message>
     <message>
-        <location line="-293"/>
         <source>Created</source>
-        <translation>已创建</translation>
+        <translation type="vanished">已创建</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Already existing</source>
-        <translation>已存在</translation>
+        <translation type="vanished">已存在</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+666"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-361"/>
-        <location line="+47"/>
         <source>Errors</source>
-        <translation>错误</translation>
+        <translation type="vanished">错误</translation>
     </message>
     <message>
-        <location line="-232"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Move</source>
-        <translation>移动</translation>
+        <translation type="vanished">移动</translation>
     </message>
     <message>
-        <location line="-326"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Copy</source>
-        <translation>复制</translation>
+        <translation type="vanished">复制</translation>
     </message>
     <message>
-        <location line="-325"/>
-        <location line="+254"/>
         <source>Already in target</source>
-        <translation>已在目标中</translation>
+        <translation type="vanished">已在目标中</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+8"/>
         <source>%1s</source>
-        <translation>%1秒</translation>
+        <translation type="vanished">%1秒</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1m %2s</source>
-        <translation>%1分%2秒</translation>
+        <translation type="vanished">%1分%2秒</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1h %2m</source>
-        <translation>%1小时%2分</translation>
+        <translation type="vanished">%1小时%2分</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>Moving</source>
-        <translation>移动中</translation>
+        <translation type="vanished">移动中</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Copying</source>
-        <translation>复制中</translation>
+        <translation type="vanished">复制中</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+1"/>
         <source>%1</source>
-        <translation>%1</translation>
+        <translation type="vanished">%1</translation>
     </message>
     <message>
-        <location line="+74"/>
-        <location line="+143"/>
         <source>Status</source>
-        <translation>状态</translation>
+        <translation type="vanished">状态</translation>
     </message>
     <message>
-        <location line="-128"/>
         <source>Moved</source>
-        <translation>已移动</translation>
+        <translation type="vanished">已移动</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location line="+33"/>
         <source>Archived</source>
-        <translation>已存档</translation>
+        <translation type="vanished">已存档</translation>
     </message>
     <message>
-        <location line="-25"/>
-        <location line="+132"/>
         <source>Conflict</source>
-        <translation>冲突</translation>
+        <translation type="vanished">冲突</translation>
     </message>
     <message>
-        <location line="-124"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-173"/>
-        <location line="+64"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+73"/>
-        <location line="+35"/>
         <source>Error</source>
-        <translation>错误</translation>
+        <translation type="vanished">错误</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Report</source>
-        <translation>报告</translation>
+        <translation type="vanished">报告</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location line="+23"/>
         <source>Conflicts</source>
-        <translation>冲突</translation>
+        <translation type="vanished">冲突</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
-        <translation>磁盘空间不足 - 需要: %1，可用: %2，缺少: %3</translation>
+        <translation type="vanished">磁盘空间不足 - 需要: %1，可用: %2，缺少: %3</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Low target space: %1 remaining after operation</source>
-        <translation>目标空间不足：操作后剩余 %1</translation>
+        <translation type="vanished">目标空间不足：操作后剩余 %1</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>File Name</source>
-        <translation>文件名</translation>
+        <translation type="vanished">文件名</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source> — source &amp; target offline</source>
-        <translation> — 源 &amp; 目标离线</translation>
+        <translation type="vanished"> — 源 &amp; 目标离线</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — source offline</source>
-        <translation> — 源离线</translation>
+        <translation type="vanished"> — 源离线</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — target offline</source>
-        <translation> — 目标离线</translation>
+        <translation type="vanished"> — 目标离线</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Preview</source>
-        <translation>预览</translation>
+        <translation type="vanished">预览</translation>
     </message>
     <message>
-        <location line="+247"/>
         <source>Copy mode</source>
-        <translation>复制模式</translation>
+        <translation type="vanished">复制模式</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Source mode</source>
-        <translation>源模式</translation>
+        <translation type="vanished">源模式</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Size Diff.</source>
-        <translation>大小差异</translation>
+        <translation type="vanished">大小差异</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Size Diff.(%)</source>
-        <translation>大小差异(%)</translation>
+        <translation type="vanished">大小差异(%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.</source>
-        <translation>文件差异</translation>
+        <translation type="vanished">文件差异</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.(%)</source>
-        <translation>文件差异(%)</translation>
+        <translation type="vanished">文件差异(%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Diff.</source>
-        <translation>日期差异</translation>
+        <translation type="vanished">日期差异</translation>
     </message>
     <message>
-        <location line="+70"/>
         <source>Parent Device</source>
-        <translation>父设备</translation>
+        <translation type="vanished">父设备</translation>
     </message>
     <message>
-        <location line="+168"/>
         <source>Select a source catalog first.</source>
-        <translation>请先选择源目录。</translation>
+        <translation type="vanished">请先选择源目录。</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Select a target catalog first.</source>
-        <translation>请先选择目标目录。</translation>
+        <translation type="vanished">请先选择目标目录。</translation>
     </message>
     <message>
         <source>Populate the lists first (One or both device lists are empty).</source>
@@ -6076,164 +4832,125 @@ to the trash?</source>
         <translation type="vanished">空设备ID。</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Provide a mapping name.</source>
-        <translation>提供映射名称。</translation>
+        <translation type="vanished">提供映射名称。</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
-        <translation>选择不同的源或目标（设备不能映射到自己）。</translation>
+        <translation type="vanished">选择不同的源或目标（设备不能映射到自己）。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-100"/>
         <source>Virtual Group</source>
-        <translation>虚拟组</translation>
+        <translation type="vanished">虚拟组</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>A Virtual device can only be added to another virtual device.&lt;br/&gt;</source>
-        <translation>虚拟设备只能添加到另一个虚拟设备。&lt;br/&gt;</translation>
+        <translation type="vanished">虚拟设备只能添加到另一个虚拟设备。&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+271"/>
-        <location line="+90"/>
         <source>Filelight</source>
-        <translation>Filelight</translation>
+        <translation type="vanished">Filelight</translation>
     </message>
     <message>
         <source>Split catalog by sub-directory</source>
         <translation type="vanished">按子目录拆分目录</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by subfolder</source>
-        <translation>按子文件夹拆分目录</translation>
+        <translation type="vanished">按子文件夹拆分目录</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Split catalog by file type</source>
-        <translation>按文件类型拆分目录</translation>
+        <translation type="vanished">按文件类型拆分目录</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Unassign this catalog</source>
-        <translation>取消分配此目录</translation>
+        <translation type="vanished">取消分配此目录</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Delete this catalog</source>
-        <translation>删除此目录</translation>
+        <translation type="vanished">删除此目录</translation>
     </message>
     <message>
-        <location line="+66"/>
         <source>Unassign this storage</source>
-        <translation>取消分配此存储</translation>
+        <translation type="vanished">取消分配此存储</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Delete this storage</source>
-        <translation>删除此存储</translation>
+        <translation type="vanished">删除此存储</translation>
     </message>
     <message>
-        <location line="+55"/>
         <source>Add Virtual device</source>
-        <translation>添加虚拟设备</translation>
+        <translation type="vanished">添加虚拟设备</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Add Storage device</source>
-        <translation>添加存储设备</translation>
+        <translation type="vanished">添加存储设备</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Assign selected catalog</source>
-        <translation>分配选定的目录</translation>
+        <translation type="vanished">分配选定的目录</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>This Group is necessary to host Storage and Catalogs.&lt;br/&gt;It cannot be deleted.</source>
-        <translation>此组是托管存储和目录所必需的。&lt;br/&gt;无法删除。</translation>
+        <translation type="vanished">此组是托管存储和目录所必需的。&lt;br/&gt;无法删除。</translation>
     </message>
     <message>
-        <location line="+207"/>
         <source>MIME verification completed successfully.&lt;br/&gt;No mismatches found between file extensions and actual content.</source>
-        <translation>MIME验证成功完成。&lt;br/&gt;文件扩展名与实际内容之间未发现不匹配。</translation>
+        <translation type="vanished">MIME验证成功完成。&lt;br/&gt;文件扩展名与实际内容之间未发现不匹配。</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>MIME verification completed.&lt;br/&gt;%1 mismatch(es) found between file extensions and actual content.&lt;br/&gt;&lt;br/&gt;Report saved to:&lt;br/&gt;%2</source>
-        <translation>MIME验证完成。&lt;br/&gt;在文件扩展名与实际内容之间发现%1个不匹配。&lt;br/&gt;&lt;br/&gt;报告已保存至：&lt;br/&gt;%2</translation>
+        <translation type="vanished">MIME验证完成。&lt;br/&gt;在文件扩展名与实际内容之间发现%1个不匹配。&lt;br/&gt;&lt;br/&gt;报告已保存至：&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
-        <translation>MIME验证失败：&lt;br/&gt;%1</translation>
+        <translation type="vanished">MIME验证失败：&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-644"/>
-        <location line="+322"/>
         <source>Search Error</source>
-        <translation>搜索错误</translation>
+        <translation type="vanished">搜索错误</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>文件夹</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>目录名称</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1194"/>
-        <location line="+999"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+150"/>
-        <location line="+42"/>
         <source>Pause</source>
-        <translation>暂停</translation>
+        <translation type="vanished">暂停</translation>
     </message>
     <message>
-        <location line="-992"/>
-        <location line="+992"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-28"/>
-        <location line="+30"/>
         <source>Resume</source>
-        <translation>恢复</translation>
+        <translation type="vanished">恢复</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-19"/>
         <source>Searching...</source>
-        <translation>搜索中...</translation>
+        <translation type="vanished">搜索中...</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Start a new search</source>
-        <translation>开始新搜索</translation>
+        <translation type="vanished">开始新搜索</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Pause the current search</source>
-        <translation>暂停当前搜索</translation>
+        <translation type="vanished">暂停当前搜索</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Resume the paused search</source>
-        <translation>恢复暂停的搜索</translation>
+        <translation type="vanished">恢复暂停的搜索</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Stop the current search</source>
-        <translation>停止当前搜索</translation>
+        <translation type="vanished">停止当前搜索</translation>
     </message>
     <message>
-        <location line="+232"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
         <location filename="../core/searchprogressmanager.cpp" line="-101"/>
         <location line="+69"/>
@@ -6242,70 +4959,56 @@ to the trash?</source>
         <translation>找到的文件夹</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>Duplicates found</source>
-        <translation>找到的重复项</translation>
+        <translation type="vanished">找到的重复项</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Differences found</source>
-        <translation>找到的差异</translation>
+        <translation type="vanished">找到的差异</translation>
     </message>
     <message>
-        <location line="+205"/>
         <source>No search results available.</source>
-        <translation>没有可用的搜索结果。</translation>
+        <translation type="vanished">没有可用的搜索结果。</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Folders Found Statistics</source>
-        <translation>找到的文件夹统计</translation>
+        <translation type="vanished">找到的文件夹统计</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Files Found Statistics</source>
-        <translation>找到的文件统计</translation>
+        <translation type="vanished">找到的文件统计</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Catalogs processed: %1 of %2</source>
-        <translation>处理的目录：%1 / %2</translation>
+        <translation type="vanished">处理的目录：%1 / %2</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>Interrupted Search, incomplete results</source>
-        <translation>搜索中断，结果不完整</translation>
+        <translation type="vanished">搜索中断，结果不完整</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+11"/>
         <source>&lt;tr&gt;&lt;td&gt;Files processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;处理的文件：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;处理的文件：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="-5"/>
         <source>&lt;tr&gt;&lt;td&gt;Percentage processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;处理百分比：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;处理百分比：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Folders found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;找到的文件夹：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;找到的文件夹：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Files found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;找到的文件：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;找到的文件：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total size:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Average size: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;总大小：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最小大小：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最大大小：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;平均大小：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最小日期：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最大日期：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;总大小：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最小大小：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最大大小：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;平均大小：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最小日期：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最大日期：&lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>Search completed | Files found: %1</source>
-        <translation>搜索完成 | 找到的文件：%1</translation>
+        <translation type="vanished">搜索完成 | 找到的文件：%1</translation>
     </message>
     <message>
         <source>Select the directory and file name for his export.</source>
@@ -6336,89 +5039,62 @@ to the trash?</source>
         <translation type="vanished">导出失败：%1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="-29"/>
         <source>It seems this catalog was not correctly imported or has an old format.&lt;br/&gt;Edit it and make sure it has the following first 2 lines:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copy/paste these lines at the beginning of the file and modify the values after the &gt;:&lt;br/&gt;- the catalogSourcePath is the folder to catalog the files from.&lt;br/&gt;- the catalogFileCount number does not matter as much, it can be updated.&lt;br/&gt;</source>
-        <translation>看起来此目录未正确导入或使用旧格式。&lt;br/&gt;编辑它并确保它具有以下前2行：&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;在文件开头复制/粘贴这些行并修改&gt;后面的值：&lt;br/&gt;- catalogSourcePath是要编目文件的文件夹。&lt;br/&gt;- catalogFileCount数字不太重要，可以更新。&lt;br/&gt;</translation>
+        <translation type="vanished">看起来此目录未正确导入或使用旧格式。&lt;br/&gt;编辑它并确保它具有以下前2行：&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;在文件开头复制/粘贴这些行并修改&gt;后面的值：&lt;br/&gt;- catalogSourcePath是要编目文件的文件夹。&lt;br/&gt;- catalogFileCount数字不太重要，可以更新。&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+53"/>
         <source>Select a catalog first (some info is missing).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</source>
-        <translation>首先选择目录（某些信息缺失）。&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
+        <translation type="vanished">首先选择目录（某些信息缺失）。&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>目录&lt;b&gt;%1&lt;/b&gt;无法更新。&lt;br/&gt;&lt;br/&gt; 未找到源文件夹。&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; 可能原因：&lt;br/&gt;    - 设备未连接和安装，&lt;br/&gt;    - 源文件夹已移动或重命名，&lt;br/&gt;    - 输入的源文件夹不正确。</translation>
+        <translation type="vanished">目录&lt;b&gt;%1&lt;/b&gt;无法更新。&lt;br/&gt;&lt;br/&gt; 未找到源文件夹。&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; 可能原因：&lt;br/&gt;    - 设备未连接和安装，&lt;br/&gt;    - 源文件夹已移动或重命名，&lt;br/&gt;    - 输入的源文件夹不正确。</translation>
     </message>
     <message>
-        <location line="+14"/>
-        <location line="+87"/>
         <source>Could not open file.</source>
-        <translation>无法打开文件。</translation>
+        <translation type="vanished">无法打开文件。</translation>
     </message>
     <message>
-        <location line="-12"/>
         <source>Error opening output file.</source>
-        <translation>打开输出文件错误。</translation>
+        <translation type="vanished">打开输出文件错误。</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>选择具有有效路径的目录。</translation>
+        <translation type="vanished">选择具有有效路径的目录。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>存储：&lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;源文件夹不包含任何文件：&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;这可能意味着设备未安装到此文件夹，&lt;br/&gt;或文件夹只是空的。&lt;br/&gt;&lt;br/&gt;强制尝试获取值吗？</translation>
+        <translation type="vanished">存储：&lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;源文件夹不包含任何文件：&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;这可能意味着设备未安装到此文件夹，&lt;br/&gt;或文件夹只是空的。&lt;br/&gt;&lt;br/&gt;强制尝试获取值吗？</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+184"/>
         <source>Strict</source>
-        <translation>严格</translation>
+        <translation type="vanished">严格</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Unique</source>
-        <translation>唯一</translation>
+        <translation type="vanished">唯一</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Drive</source>
-        <translation>驱动器</translation>
+        <translation type="vanished">驱动器</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-177"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+38"/>
-        <location line="+9"/>
         <source>Collection Import</source>
-        <translation>导入集合集</translation>
+        <translation type="vanished">导入集合集</translation>
     </message>
     <message>
-        <location line="-129"/>
         <source>Schema version mismatch. Import cancelled. (%1)</source>
-        <translation>架构版本不匹配。导入已取消。(%1)</translation>
+        <translation type="vanished">架构版本不匹配。导入已取消。(%1)</translation>
     </message>
     <message>
-        <location line="+58"/>
         <location filename="../core/collectionimporter.cpp" line="-803"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>没有打开源集合集。</translation>
     </message>
     <message>
-        <location line="+88"/>
-        <location line="+10"/>
-        <location line="+8"/>
         <source>Collection Update</source>
-        <translation>更新集合集</translation>
+        <translation type="vanished">更新集合集</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -7221,7 +5897,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageCreateForm</name>
     <message>
-        <location filename="../qt_quick/PageCreateForm.qml" line="+221"/>
+        <location filename="../qt_quick/PageCreateForm.qml" line="+222"/>
         <location line="+47"/>
         <source>All</source>
         <translation>全部</translation>
@@ -7237,7 +5913,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>音频</translation>
     </message>
     <message>
-        <location line="-199"/>
+        <location line="-200"/>
         <source>Provide a name for this new catalog.</source>
         <translation>请为这个新目录提供一个名称。</translation>
     </message>
@@ -7270,18 +5946,18 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+6"/>
-        <location line="+156"/>
+        <location line="+157"/>
         <location line="+81"/>
         <source>Select the path</source>
         <translation>选择路径</translation>
     </message>
     <message>
-        <location line="-229"/>
+        <location line="-230"/>
         <source>Storage</source>
         <translation>存储</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Catalog name</source>
         <translation>目录名称</translation>
     </message>
@@ -7461,12 +6137,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+4"/>
-        <location line="+364"/>
+        <location line="+365"/>
         <source>Type</source>
         <translation>类型</translation>
     </message>
     <message>
-        <location line="-302"/>
+        <location line="-303"/>
         <source>Name</source>
         <translation>名称</translation>
     </message>
@@ -7476,7 +6152,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>父设备</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+22"/>
         <source>Comment</source>
         <translation>注释</translation>
     </message>
@@ -7963,7 +6639,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+151"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+154"/>
         <source>Update</source>
         <translation>更新</translation>
     </message>
@@ -8058,7 +6734,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>归档</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
         <source>Delete this catalog</source>
         <translation>删除此目录</translation>
     </message>
@@ -8073,7 +6749,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>删除</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-189"/>
         <source>files</source>
         <translation>文件</translation>
     </message>
@@ -8093,7 +6769,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>总计</translation>
     </message>
     <message>
-        <location line="+309"/>
+        <location line="+311"/>
         <source>Expand</source>
         <translation>展开</translation>
     </message>
@@ -8537,7 +7213,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4273"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4303"/>
         <source>Exact Phrase</source>
         <translation>精确短语</translation>
     </message>
@@ -9232,7 +7908,7 @@ Errors: %3</source>
 <context>
     <name>PageSelectionDelegate</name>
     <message>
-        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+69"/>
+        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+72"/>
         <source>Search</source>
         <translation>搜索</translation>
     </message>

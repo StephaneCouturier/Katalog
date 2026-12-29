@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+120"/>
         <location line="+14"/>
-        <location line="+5577"/>
+        <location line="+5607"/>
         <source>Search</source>
         <translation>Sök</translation>
     </message>
     <message>
-        <location line="-5707"/>
+        <location line="-5737"/>
         <source>Stopped</source>
         <translation>Stoppad</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+106"/>
-        <location line="+3931"/>
+        <location line="+3959"/>
         <source>Evaluated</source>
         <translation>Utvärderad</translation>
     </message>
     <message>
-        <location line="-4059"/>
+        <location line="-4087"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+105"/>
@@ -46,13 +46,13 @@
         <location line="+7"/>
         <location line="+91"/>
         <location line="+2675"/>
-        <location line="+764"/>
+        <location line="+804"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+429"/>
+        <location line="+417"/>
         <location line="+33"/>
         <location line="+83"/>
-        <location line="+567"/>
+        <location line="+569"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -68,8 +68,8 @@
         <translation>Pågår</translation>
     </message>
     <message>
-        <location line="-5578"/>
-        <location line="+4645"/>
+        <location line="-5608"/>
+        <location line="+4675"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Slutförd</translation>
     </message>
     <message>
-        <location line="-5117"/>
+        <location line="-5147"/>
         <source>Empty database path provided</source>
         <translation>Tom databassökväg angiven</translation>
     </message>
@@ -131,8 +131,8 @@
         <location line="+352"/>
         <location line="+4"/>
         <location line="+67"/>
-        <location line="+1458"/>
-        <location line="+1164"/>
+        <location line="+1493"/>
+        <location line="+1157"/>
         <source>Search Results</source>
         <translation>Sökresultat</translation>
     </message>
@@ -141,7 +141,7 @@
         <translation type="vanished">Resultatkopia</translation>
     </message>
     <message>
-        <location line="-2196"/>
+        <location line="-2224"/>
         <source>Case sensitive</source>
         <translation>Skiftlägeskänslig</translation>
     </message>
@@ -177,12 +177,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3189"/>
+        <location line="+3219"/>
         <source>Size</source>
         <translation>Storlek</translation>
     </message>
     <message>
-        <location line="-3188"/>
+        <location line="-3218"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
@@ -264,13 +264,13 @@
         <translation>Några av dem är arkiverade. Slå på &lt;b&gt;Visa arkiverade&lt;/b&gt; för att se dem.</translation>
     </message>
     <message>
-        <location line="+1191"/>
+        <location line="+1219"/>
         <location line="+25"/>
         <source>Failed to duplicate device.</source>
         <translation>Det gick inte att duplicera enheten.</translation>
     </message>
     <message>
-        <location line="+1895"/>
+        <location line="+1897"/>
         <source>Catalog Archive</source>
         <translation>Katalogarkiv</translation>
     </message>
@@ -284,7 +284,7 @@
         <translation type="vanished">Källkatalogen finns inte.</translation>
     </message>
     <message>
-        <location line="-3337"/>
+        <location line="-3367"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -296,20 +296,20 @@ Välj ett annat namn och försök igen.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1320"/>
+        <location line="+1348"/>
         <location line="+111"/>
-        <location line="+550"/>
+        <location line="+552"/>
         <source>A device operation is already running.</source>
         <translation>En enhetsoperation körs redan.</translation>
     </message>
     <message>
-        <location line="-1893"/>
-        <location line="+789"/>
+        <location line="-1923"/>
+        <location line="+829"/>
         <source>Create</source>
         <translation>Skapa</translation>
     </message>
     <message>
-        <location line="-682"/>
+        <location line="-722"/>
         <source>Catalog creation was stopped.</source>
         <translation>Skapandet av katalogen stoppades.</translation>
     </message>
@@ -319,23 +319,23 @@ Välj ett annat namn och försök igen.</translation>
         <translation>Den valda enheten kan inte tas bort så länge den har underenheter.</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+150"/>
         <source>Deletion cancelled.</source>
         <translation>Borttagning avbruten.</translation>
     </message>
     <message>
         <location line="+25"/>
-        <location line="+2875"/>
+        <location line="+2870"/>
         <source>Deletion failed</source>
         <translation>Borttagning misslyckades</translation>
     </message>
     <message>
-        <location line="-2720"/>
+        <location line="-2713"/>
         <source>Virtual</source>
         <translation>Virtuell</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+41"/>
         <source>Storage</source>
         <translation>Lagring</translation>
     </message>
@@ -345,13 +345,13 @@ Välj ett annat namn och försök igen.</translation>
         <translation>Fel: %1</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="+242"/>
         <location line="+46"/>
         <source>Update</source>
         <translation>Uppdatera</translation>
     </message>
     <message>
-        <location line="+260"/>
+        <location line="+248"/>
         <source>The selected device is not a catalog.</source>
         <translation>Den valda enheten är inte en katalog.</translation>
     </message>
@@ -496,7 +496,7 @@ Välj ett annat namn.</translation>
         <translation type="vanished">Det finns redan en lagring med detta ID. Välj ett annat ID.</translation>
     </message>
     <message>
-        <location line="+203"/>
+        <location line="+205"/>
         <source>Selected device is not a catalog</source>
         <translation>Vald enhet är inte en katalog</translation>
     </message>
@@ -565,29 +565,29 @@ Välj ett annat namn.</translation>
         <translation>Avbruten</translation>
     </message>
     <message>
-        <location line="-4458"/>
-        <location line="+4344"/>
+        <location line="-4488"/>
+        <location line="+4374"/>
         <source>Results Backup</source>
         <translation>Resultatsäkerhetskopia</translation>
     </message>
     <message>
-        <location line="-4344"/>
-        <location line="+4343"/>
+        <location line="-4374"/>
+        <location line="+4373"/>
         <source>Results Archive</source>
         <translation>Resultatarkiv</translation>
     </message>
     <message>
-        <location line="-3343"/>
+        <location line="-3373"/>
         <source>The source folder does not exist.</source>
         <translation>Källmappen finns inte.</translation>
     </message>
     <message>
-        <location line="+1758"/>
+        <location line="+1786"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Inkludera undermappar: %1 → %2</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="+242"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Utforska</translation>
@@ -1135,19 +1135,16 @@ Välj ett annat namn.</translation>
 <context>
     <name>ExploreTreeModel</name>
     <message>
-        <location filename="../qt_widgets/exploretreemodel.cpp" line="+39"/>
         <source>Folder</source>
-        <translation>Mapp</translation>
+        <translation type="vanished">Mapp</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>No of items</source>
-        <translation>Antal objekt</translation>
+        <translation type="vanished">Antal objekt</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Full path</source>
-        <translation>Fullständig sökväg</translation>
+        <translation type="vanished">Fullständig sökväg</translation>
     </message>
 </context>
 <context>
@@ -1164,30 +1161,30 @@ Välj ett annat namn.</translation>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+145"/>
+        <location line="+150"/>
         <source>Yes</source>
         <translation>Ja</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-497"/>
         <location line="+107"/>
         <location line="+250"/>
-        <location line="+958"/>
+        <location line="+963"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Avbryt</translation>
     </message>
     <message>
-        <location line="-1593"/>
+        <location line="-1598"/>
         <location line="+116"/>
         <location line="+116"/>
         <location line="+179"/>
-        <location line="+200"/>
+        <location line="+207"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location line="-544"/>
+        <location line="-551"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Välkommen till Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Det verkar som detta är första körningen.&lt;br/&gt;&lt;br/&gt;Följande inställningar har tillämpats:&lt;br/&gt; - Språk: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Du kan ändra dessa på sidan %3.</translation>
     </message>
@@ -1234,42 +1231,42 @@ Välj ett annat namn.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+957"/>
+        <location line="+962"/>
         <source>Selection</source>
         <translation>Urval</translation>
     </message>
     <message>
-        <location line="-947"/>
-        <location line="+1361"/>
+        <location line="-952"/>
+        <location line="+1366"/>
         <source>Devices</source>
         <translation>Enheter</translation>
     </message>
     <message>
-        <location line="-1356"/>
-        <location line="+1457"/>
+        <location line="-1361"/>
+        <location line="+1462"/>
         <source>Explore</source>
         <translation>Utforska</translation>
     </message>
     <message>
-        <location line="-1447"/>
-        <location line="+1768"/>
+        <location line="-1452"/>
+        <location line="+1773"/>
         <source>Backup</source>
         <translation>Säkerhetskopia</translation>
     </message>
     <message>
-        <location line="-1763"/>
-        <location line="+1720"/>
+        <location line="-1768"/>
+        <location line="+1725"/>
         <source>Statistics</source>
         <translation>Statistik</translation>
     </message>
     <message>
-        <location line="-1715"/>
-        <location line="+1737"/>
+        <location line="-1720"/>
+        <location line="+1742"/>
         <source>Tags</source>
         <translation>Etiketter</translation>
     </message>
     <message>
-        <location line="-1724"/>
+        <location line="-1729"/>
         <source>Documentation</source>
         <translation>Dokumentation</translation>
     </message>
@@ -1369,12 +1366,12 @@ Välj ett annat namn.</translation>
         <location line="+96"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+144"/>
+        <location line="+149"/>
         <source>No</source>
         <translation>Nej</translation>
     </message>
     <message>
-        <location line="-461"/>
+        <location line="-466"/>
         <source>Do you want to &lt;b&gt;archive&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Vill du &lt;b&gt;arkivera&lt;/b&gt; den här %1-enheten?&lt;br/&gt;&lt;br/&gt;Namn: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1498,13 +1495,13 @@ Välj ett annat namn.</translation>
         <translation>Katalog skapad: </translation>
     </message>
     <message>
-        <location line="-16"/>
-        <location line="+17"/>
+        <location line="-15"/>
+        <location line="+16"/>
         <source>Path: </source>
         <translation>Sökväg: </translation>
     </message>
     <message>
-        <location line="-28"/>
+        <location line="-27"/>
         <source>Number of files: </source>
         <translation>Antal filer: </translation>
     </message>
@@ -1539,12 +1536,12 @@ Välj ett annat namn.</translation>
         <translation>Totalt utrymme: </translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+18"/>
         <source>Virtual device updated: </source>
         <translation>Virtuell enhet uppdaterad: </translation>
     </message>
     <message>
-        <location line="-31"/>
+        <location line="-30"/>
         <source>Catalogs updated:</source>
         <translation>Uppdaterade kataloger:</translation>
     </message>
@@ -1554,12 +1551,12 @@ Välj ett annat namn.</translation>
         <translation>överhoppade</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+36"/>
         <source>Selected active catalogs are updated.</source>
         <translation>De valda aktiva katalogerna uppdateras.</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+56"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1583,14 +1580,14 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Alla filer i samma målmapp</translation>
     </message>
     <message>
-        <location line="-1956"/>
-        <location line="+1193"/>
+        <location line="-1961"/>
+        <location line="+1198"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>Sök</translation>
     </message>
     <message>
-        <location line="-1021"/>
+        <location line="-1026"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Välkommen till Katalog 3. Nyheter, frågor och återkoppling delas i projektets diskussioner:</translation>
     </message>
@@ -1600,7 +1597,7 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>1- Välj en hel enhet eller mapp, &lt;br/&gt;2- välj alternativ, och &lt;br/&gt;3- klicka &apos;Skapa&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+672"/>
+        <location line="+677"/>
         <source>Name</source>
         <translation>Namn</translation>
     </message>
@@ -1761,8 +1758,8 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Det gick inte att skapa katalogen: </translation>
     </message>
     <message>
-        <location line="-1602"/>
-        <location line="+1586"/>
+        <location line="-1607"/>
+        <location line="+1591"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Skapa</translation>
@@ -1878,200 +1875,148 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2347"/>
         <source>Include Checksum</source>
-        <translation>Inkludera checksumma</translation>
+        <translation type="vanished">Inkludera checksumma</translation>
     </message>
     <message>
-        <location line="+525"/>
-        <location line="+46"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1121"/>
-        <location line="+544"/>
-        <location line="+15"/>
-        <location line="+22"/>
         <source>Verify Checksums</source>
-        <translation>Verifiera checksummor</translation>
+        <translation type="vanished">Verifiera checksummor</translation>
     </message>
     <message>
-        <location line="-45"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+76"/>
-        <location line="+7"/>
         <source>Loading</source>
-        <translation>Laddar</translation>
+        <translation type="vanished">Laddar</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>files</source>
-        <translation>filer</translation>
+        <translation type="vanished">filer</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>No checksums to verify.</source>
-        <translation>Inga checksummor att verifiera.</translation>
+        <translation type="vanished">Inga checksummor att verifiera.</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Verify checksums for %1 files?</source>
-        <translation>Verifiera checksummor för %1 filer?</translation>
+        <translation type="vanished">Verifiera checksummor för %1 filer?</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Verifying</source>
-        <translation>Verifierar</translation>
+        <translation type="vanished">Verifierar</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location line="+5"/>
         <source>Verified:</source>
-        <translation>Verifierad:</translation>
+        <translation type="vanished">Verifierad:</translation>
     </message>
     <message>
-        <location line="-4"/>
         <source>All checksums match.</source>
-        <translation>Alla checksummor stämmer.</translation>
+        <translation type="vanished">Alla checksummor stämmer.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Mismatches:</source>
-        <translation>Avvikelser:</translation>
+        <translation type="vanished">Avvikelser:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Missing:</source>
-        <translation>Saknas:</translation>
+        <translation type="vanished">Saknas:</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Mismatched files:</source>
-        <translation>Avvikande filer:</translation>
+        <translation type="vanished">Avvikande filer:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Missing files:</source>
-        <translation>Saknade filer:</translation>
+        <translation type="vanished">Saknade filer:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+8123"/>
         <source>Include File Type</source>
-        <translation>Inkludera filtyp</translation>
+        <translation type="vanished">Inkludera filtyp</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+254"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-864"/>
         <source>Copy Checksum</source>
-        <translation>Kopiera checksumma</translation>
+        <translation type="vanished">Kopiera checksumma</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-8"/>
         <source>Calculate Checksum</source>
-        <translation>Beräkna checksumma</translation>
+        <translation type="vanished">Beräkna checksumma</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+13"/>
         <source>Verify Checksum</source>
-        <translation>Verifiera checksumma</translation>
+        <translation type="vanished">Verifiera checksumma</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1246"/>
         <source>Verifying checksum...</source>
-        <translation>Verifierar checksumma...</translation>
+        <translation type="vanished">Verifierar checksumma...</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+58"/>
-        <location line="+68"/>
         <source>Checksum saved to database.</source>
-        <translation>Checksumma sparad i databasen.</translation>
+        <translation type="vanished">Checksumma sparad i databasen.</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Checksums match.</source>
-        <translation>Checksummorna stämmer.</translation>
+        <translation type="vanished">Checksummorna stämmer.</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location line="+122"/>
         <source>Copy to Clipboard</source>
-        <translation>Kopiera till urklipp</translation>
+        <translation type="vanished">Kopiera till urklipp</translation>
     </message>
     <message>
-        <location line="-100"/>
         <source>Checksums do not match.</source>
-        <translation>Checksummorna stämmer inte.</translation>
+        <translation type="vanished">Checksummorna stämmer inte.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Expected:</source>
-        <translation>Förväntat:</translation>
+        <translation type="vanished">Förväntat:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Actual:</source>
-        <translation>Faktiskt:</translation>
+        <translation type="vanished">Faktiskt:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Update Checksum</source>
-        <translation>Uppdatera checksumma</translation>
+        <translation type="vanished">Uppdatera checksumma</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>File not found:</source>
-        <translation>Filen hittades inte:</translation>
+        <translation type="vanished">Filen hittades inte:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Calculating checksum...</source>
-        <translation>Beräknar checksumma...</translation>
+        <translation type="vanished">Beräknar checksumma...</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Checksum calculation failed.</source>
-        <translation>Beräkning av checksumma misslyckades.</translation>
+        <translation type="vanished">Beräkning av checksumma misslyckades.</translation>
     </message>
     <message>
         <source>Invalid database hostname.</source>
         <translation type="vanished">Ogiltigt databasvärdnamn.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+124"/>
         <source>Invalid hostname.</source>
-        <translation>Ogiltigt värdnamn.</translation>
+        <translation type="vanished">Ogiltigt värdnamn.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only local or private network allowed.</source>
-        <translation>Endast lokalt eller privat nätverk tillåtet.</translation>
+        <translation type="vanished">Endast lokalt eller privat nätverk tillåtet.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Valid:</source>
-        <translation>Giltigt:</translation>
+        <translation type="vanished">Giltigt:</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Private network connection</source>
-        <translation>Privat nätverksanslutning</translation>
+        <translation type="vanished">Privat nätverksanslutning</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your data will be sent to this network database.</source>
-        <translation>Dina data kommer att skickas till denna nätverksdatabas.</translation>
+        <translation type="vanished">Dina data kommer att skickas till denna nätverksdatabas.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1987"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+1"/>
         <source>Continue?</source>
-        <translation>Fortsätt?</translation>
+        <translation type="vanished">Fortsätt?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>Den här samlingen skapades med Katalog version %1, som inte längre stöds.&lt;br/&gt;&lt;br/&gt;För att konvertera den, öppna den med Katalog 2.10 först.&lt;br/&gt;&lt;br/&gt;Välj en annan samlingsmapp.</translation>
+        <translation type="vanished">Den här samlingen skapades med Katalog version %1, som inte längre stöds.&lt;br/&gt;&lt;br/&gt;För att konvertera den, öppna den med Katalog 2.10 först.&lt;br/&gt;&lt;br/&gt;Välj en annan samlingsmapp.</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2085,104 +2030,68 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Checksummor beräknade</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5542"/>
-        <location line="+737"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1324"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+141"/>
         <location filename="../core/search.cpp" line="+251"/>
         <source>Checksum</source>
         <translation>Checksumma</translation>
     </message>
     <message>
+        <location line="+1"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Checksum Date</source>
         <translation>Checksumma datum</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
         <source>Within selected device</source>
-        <translation>Inom vald enhet</translation>
+        <translation type="vanished">Inom vald enhet</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Compare two devices</source>
-        <translation>Jämför två enheter</translation>
+        <translation type="vanished">Jämför två enheter</translation>
     </message>
     <message>
-        <location line="+170"/>
-        <location line="+521"/>
         <source>compared to</source>
-        <translation>jämfört med</translation>
+        <translation type="vanished">jämfört med</translation>
     </message>
     <message>
-        <location line="-208"/>
         <source>and</source>
-        <translation>och</translation>
+        <translation type="vanished">och</translation>
     </message>
     <message>
-        <location line="+2778"/>
-        <location line="+2135"/>
         <source>Include files checksum</source>
-        <translation>Inkludera filers checksumma</translation>
+        <translation type="vanished">Inkludera filers checksumma</translation>
     </message>
     <message>
-        <location line="-202"/>
         <source>Stop the cataloging (no data will be saved)</source>
-        <translation>Stoppa katalogiseringen (inga data kommer att sparas)</translation>
+        <translation type="vanished">Stoppa katalogiseringen (inga data kommer att sparas)</translation>
     </message>
     <message>
-        <location line="+1254"/>
-        <location line="+52"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+95"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+448"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+409"/>
-        <location line="+176"/>
-        <location line="+154"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+38"/>
-        <location line="+30"/>
         <source>Backup</source>
-        <translation>Säkerhetskopia</translation>
+        <translation type="vanished">Säkerhetskopia</translation>
     </message>
     <message>
-        <location line="-867"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-128"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+68"/>
         <source>Archive</source>
-        <translation>Arkiv</translation>
+        <translation type="vanished">Arkiv</translation>
     </message>
     <message>
-        <location line="-851"/>
         <source>Generate Profile</source>
-        <translation>Generera profil</translation>
+        <translation type="vanished">Generera profil</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Only selected</source>
-        <translation>Endast valda</translation>
+        <translation type="vanished">Endast valda</translation>
     </message>
     <message>
         <source>Copy file checksum</source>
         <translation type="vanished">Kopiera filens kontrollsumma</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+295"/>
-        <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>Inga säkerhetskopieringslänkar hittades.</translation>
+        <translation type="vanished">Inga säkerhetskopieringslänkar hittades.</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>Säkerhetskopieringsprofil skapad.</translation>
+        <translation type="vanished">Säkerhetskopieringsprofil skapad.</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2242,37 +2151,25 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Indexerad</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+313"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-210"/>
+        <location line="-210"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+441"/>
         <source>File Types Updated</source>
         <translation>Filtyper uppdaterade</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-170"/>
+        <location line="-170"/>
         <location line="+157"/>
         <source>Counted</source>
         <translation>Räknad</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-802"/>
         <location filename="../core/searchprogressmanager.cpp" line="+85"/>
         <source>Paused</source>
         <translation>Pausad</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+922"/>
-        <location line="+4"/>
-        <location line="+30"/>
-        <location line="+54"/>
-        <location line="+25"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1434"/>
-        <location line="+23"/>
         <location line="+27"/>
-        <location line="+21"/>
-        <location filename="../core/searchprogressmanager.cpp" line="+27"/>
         <location line="+24"/>
         <location line="+18"/>
         <location line="+34"/>
@@ -2280,16 +2177,6 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Utvärderad</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-105"/>
-        <location line="+436"/>
-        <location line="+128"/>
-        <location line="+101"/>
-        <location line="+135"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-37"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-49"/>
-        <location line="+48"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+285"/>
-        <location line="+36"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-107"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+166"/>
         <location filename="../core/searchprogressmanager.cpp" line="-13"/>
@@ -2297,169 +2184,121 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Slutförd</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+361"/>
         <source>Used Space</source>
-        <translation>Använt utrymme</translation>
+        <translation type="vanished">Använt utrymme</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-345"/>
-        <location line="+109"/>
-        <location line="+101"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-76"/>
+        <location line="-76"/>
         <source>Cancelled</source>
         <translation>Avbruten</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location line="+21"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="+18"/>
+        <location line="+18"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+38"/>
         <source>Loaded</source>
         <translation>Laddad</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+429"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-23"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-71"/>
-        <location line="+54"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-89"/>
-        <location line="+15"/>
-        <location line="+64"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-24"/>
+        <location line="-24"/>
         <location filename="../core/searchprogressmanager.cpp" line="-98"/>
         <source>In Progress</source>
         <translation>Pågår</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-127"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-36"/>
+        <location line="-36"/>
         <source>Stopped</source>
         <translation>Stoppad</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+410"/>
         <source>MIME Verification Complete</source>
-        <translation>MIME-Verifiering Slutförd</translation>
+        <translation type="vanished">MIME-Verifiering Slutförd</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Open Report</source>
-        <translation>Öppna Rapport</translation>
+        <translation type="vanished">Öppna Rapport</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-431"/>
         <source>Hidden</source>
-        <translation>Dold</translation>
+        <translation type="vanished">Dold</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Metadata</source>
-        <translation>Metadata</translation>
+        <translation type="vanished">Metadata</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5645"/>
         <source>File metadata</source>
-        <translation>Filmetadata</translation>
+        <translation type="vanished">Filmetadata</translation>
     </message>
     <message>
-        <location line="+279"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+274"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-6"/>
         <location filename="../core/search.cpp" line="-9"/>
         <source>Height</source>
         <translation>Höjd</translation>
     </message>
     <message>
-        <location line="+169"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-1"/>
+        <location line="-1"/>
         <location filename="../core/search.cpp" line="-1"/>
         <source>Width</source>
         <translation>Bredd</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Duration</source>
         <translation>Varaktighet</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+73"/>
         <source>HH:mm:ss</source>
-        <translation>HH:mm:ss</translation>
+        <translation type="vanished">HH:mm:ss</translation>
     </message>
     <message>
-        <location line="+1592"/>
-        <location line="+2076"/>
         <source>Include files metadata</source>
-        <translation>Inkludera filmetadata</translation>
+        <translation type="vanished">Inkludera filmetadata</translation>
     </message>
     <message>
-        <location line="-1301"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Detect actual MIME types and identify mismatches (long process)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Upptäck faktiska MIME-typer och identifiera avvikelser (lång process)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Upptäck faktiska MIME-typer och identifiera avvikelser (lång process)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Verify MIME types</source>
-        <translation>Verifiera MIME-typer</translation>
+        <translation type="vanished">Verifiera MIME-typer</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+502"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Other</source>
-        <translation>Övrigt</translation>
+        <translation type="vanished">Övrigt</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+12"/>
-        <location line="+34"/>
-        <location line="+8"/>
-        <location line="+15"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+697"/>
-        <location line="+1"/>
         <source>None</source>
-        <translation>Ingen</translation>
+        <translation type="vanished">Ingen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-658"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-957"/>
         <source>Show extended metadata (JSON)</source>
-        <translation>Visa utökad metadata (JSON)</translation>
+        <translation type="vanished">Visa utökad metadata (JSON)</translation>
     </message>
     <message>
-        <location line="+655"/>
+        <location line="-3"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>MIME Type</source>
         <translation>MIME-Typ</translation>
     </message>
     <message>
-        <location line="+4"/>
         <location filename="../core/search.cpp" line="+4"/>
         <source>Video Width</source>
         <translation>Videobredd</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Video Height</source>
         <translation>Videohöjd</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Audio Duration</source>
         <translation>Ljudlängd</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+4"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Artist</source>
         <translation>Artist</translation>
@@ -2477,81 +2316,60 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Titel</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-250"/>
-        <location line="+8"/>
         <source>Copy JSON</source>
-        <translation>Kopiera JSON</translation>
+        <translation type="vanished">Kopiera JSON</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-47"/>
-        <location line="+16"/>
-        <location line="+32"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-3"/>
         <source>Copied</source>
-        <translation>Kopierad</translation>
+        <translation type="vanished">Kopierad</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+8"/>
         <source>Close</source>
-        <translation>Stäng</translation>
+        <translation type="vanished">Stäng</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>File Property</source>
-        <translation>Filegenskap</translation>
+        <translation type="vanished">Filegenskap</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Value</source>
-        <translation>Värde</translation>
+        <translation type="vanished">Värde</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
         <source>The folder does not exist. Create it?</source>
-        <translation>Mappen existerar inte. Skapa den?</translation>
+        <translation type="vanished">Mappen existerar inte. Skapa den?</translation>
     </message>
     <message>
-        <location line="+87"/>
         <source>Invalid Collection Folder</source>
-        <translation>Ogiltig samlingsmapp</translation>
+        <translation type="vanished">Ogiltig samlingsmapp</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;Selected folder: &lt;i&gt;%1&lt;/i&gt;</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Vald mapp: &lt;i&gt;%1&lt;/i&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Vald mapp: &lt;i&gt;%1&lt;/i&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;För din första samling, vänligen välj en lämplig mapp.</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;För din första samling, vänligen välj en lämplig mapp.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>Skapa Ny Samling Här</translation>
+        <translation type="vanished">Skapa Ny Samling Här</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+9"/>
         <source>Select Different Folder</source>
-        <translation>Välj Annan Mapp</translation>
+        <translation type="vanished">Välj Annan Mapp</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+9"/>
         <source>Use Application Folder</source>
-        <translation>Använd Programmapp</translation>
+        <translation type="vanished">Använd Programmapp</translation>
     </message>
     <message>
         <source>MIME Type Only</source>
         <translation type="vanished">Endast MIME-Typ</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-77"/>
-        <location line="+12"/>
         <source>Media Basic</source>
-        <translation>Media Grundläggande</translation>
+        <translation type="vanished">Media Grundläggande</translation>
     </message>
     <message>
         <source>Extended Custom</source>
@@ -2562,69 +2380,49 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation type="vanished">Utökad Fullständig</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Media Extended</source>
-        <translation>Media Utökad</translation>
+        <translation type="vanished">Media Utökad</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Full Extended</source>
-        <translation>Fullständig Utökad</translation>
+        <translation type="vanished">Fullständig Utökad</translation>
     </message>
     <message>
-        <location filename="../core/device.cpp" line="+784"/>
+        <location filename="../core/device.cpp" line="+806"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
         <translation>Vill du &lt;span style=&apos;color: red&apos;;&gt;ta bort&lt;/span&gt; denna %1 enhet?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+789"/>
-        <location line="+38"/>
         <source>Catalogs updated:&lt;b&gt; %1 &lt;/b&gt;(%2 skipped)</source>
-        <translation>Kataloger uppdaterade:&lt;b&gt; %1 &lt;/b&gt;(%2 hoppade över)</translation>
+        <translation type="vanished">Kataloger uppdaterade:&lt;b&gt; %1 &lt;/b&gt;(%2 hoppade över)</translation>
     </message>
     <message>
-        <location line="-14"/>
         <source>Virtual device updated: </source>
-        <translation>Virtuell enhet uppdaterad: </translation>
+        <translation type="vanished">Virtuell enhet uppdaterad: </translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1331"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click: Stop immediately (hard stop)&lt;/p&gt;&lt;p&gt;Ctrl+Click: Stop after current catalog (gentle stop)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klick: Stoppa omedelbart (hårt stopp)&lt;/p&gt;&lt;p&gt;Ctrl+Klick: Stoppa efter nuvarande katalog (mjukt stopp)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klick: Stoppa omedelbart (hårt stopp)&lt;/p&gt;&lt;p&gt;Ctrl+Klick: Stoppa efter nuvarande katalog (mjukt stopp)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>The source directory does not exist.</source>
         <translation type="vanished">Källkatalogen finns inte.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
-        <translation>Källmappen innehåller inga filer.&lt;br/&gt;Detta kan betyda att källan är tom eller att enheten inte är monterad till denna mapp.&lt;br/&gt;Vill du spara den ändå (katalogen skulle vara tom)?</translation>
+        <translation type="vanished">Källmappen innehåller inga filer.&lt;br/&gt;Detta kan betyda att källan är tom eller att enheten inte är monterad till denna mapp.&lt;br/&gt;Vill du spara den ändå (katalogen skulle vara tom)?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+81"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2917"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-483"/>
-        <location line="+117"/>
-        <location line="+72"/>
-        <location line="+136"/>
-        <location line="+116"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+246"/>
-        <location line="+40"/>
         <source>A device operation is already running.</source>
-        <translation>En enhetsoperation körs redan.</translation>
+        <translation type="vanished">En enhetsoperation körs redan.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1796"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+901"/>
         <source>Operation cancelled</source>
         <translation>Operation avbruten</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-934"/>
+        <location line="-934"/>
         <source>Invalid storage device</source>
         <translation>Ogiltig lagringsenhet</translation>
     </message>
@@ -2654,25 +2452,10 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Stoppar efter nuvarande katalog slutförs...</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5498"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+867"/>
-        <location line="+6"/>
         <source>Katalog</source>
-        <translation>Katalog</translation>
+        <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location line="+667"/>
-        <location line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-94"/>
-        <location line="+37"/>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-434"/>
-        <location line="+20"/>
-        <location line="+30"/>
-        <location line="+150"/>
-        <location line="+53"/>
-        <location line="+316"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-1"/>
         <location line="+53"/>
         <location line="+45"/>
@@ -2680,302 +2463,180 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Sök</translation>
     </message>
     <message>
-        <location line="-357"/>
         <source>Search for files or folders</source>
-        <translation>Sök efter filer eller mappar</translation>
+        <translation type="vanished">Sök efter filer eller mappar</translation>
     </message>
     <message>
-        <location line="+3110"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+84"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Text</source>
-        <translation>Text</translation>
+        <translation type="vanished">Text</translation>
     </message>
     <message>
-        <location line="-2844"/>
         <source>Paste the text from the clipboard</source>
-        <translation>Klistra in text från urklipp</translation>
+        <translation type="vanished">Klistra in text från urklipp</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Get the text from the clipboard</source>
-        <translation>Hämta text från urklipp</translation>
+        <translation type="vanished">Hämta text från urklipp</translation>
     </message>
     <message>
-        <location line="+82"/>
-        <location line="+31"/>
         <source>Launch the search of files.</source>
-        <translation>Starta filsökning.</translation>
+        <translation type="vanished">Starta filsökning.</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>with</source>
-        <translation>med</translation>
+        <translation type="vanished">med</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+368"/>
         <source>All Words</source>
-        <translation>Alla ord</translation>
+        <translation type="vanished">Alla ord</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Exact Phrase</source>
-        <translation>Exakt fras</translation>
+        <translation type="vanished">Exakt fras</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Begins With</source>
-        <translation>Börjar med</translation>
+        <translation type="vanished">Börjar med</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Any Word</source>
-        <translation>Något ord</translation>
+        <translation type="vanished">Något ord</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>in</source>
-        <translation>i</translation>
+        <translation type="vanished">i</translation>
     </message>
     <message>
-        <location line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>Filnamn eller mappsökvägar</translation>
+        <translation type="vanished">Filnamn eller mappsökvägar</translation>
     </message>
     <message>
-        <location line="-5"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-5"/>
-        <location line="+4"/>
-        <location line="+1015"/>
         <source>File names only</source>
-        <translation>Endast filnamn</translation>
+        <translation type="vanished">Endast filnamn</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>Endast mappsökväg</translation>
+        <translation type="vanished">Endast mappsökväg</translation>
     </message>
     <message>
-        <location line="+3328"/>
         <source>Choose to only show folders as results</source>
-        <translation>Välj att endast visa mappar som resultat</translation>
+        <translation type="vanished">Välj att endast visa mappar som resultat</translation>
     </message>
     <message>
-        <location line="-3902"/>
         <source>Reset all criteria to default values, and clear previous results.</source>
-        <translation>Återställ alla kriterier till standardvärden och rensa tidigare resultat.</translation>
+        <translation type="vanished">Återställ alla kriterier till standardvärden och rensa tidigare resultat.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+4545"/>
         <source>Reset</source>
-        <translation>Återställ</translation>
+        <translation type="vanished">Återställ</translation>
     </message>
     <message>
-        <location line="+5672"/>
         <source>Port</source>
-        <translation>Port</translation>
+        <translation type="vanished">Port</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2498"/>
         <source>Password</source>
-        <translation>Lösenord</translation>
+        <translation type="vanished">Lösenord</translation>
     </message>
     <message>
-        <location line="-583"/>
         <source>Database File Path</source>
-        <translation>Sökväg till databasfil</translation>
+        <translation type="vanished">Sökväg till databasfil</translation>
     </message>
     <message>
-        <location line="+429"/>
-        <location line="+748"/>
         <source>Data mode</source>
-        <translation>Dataläge</translation>
+        <translation type="vanished">Dataläge</translation>
     </message>
     <message>
-        <location line="-735"/>
-        <location line="+743"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+332"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-266"/>
         <source>File</source>
-        <translation>Fil</translation>
+        <translation type="vanished">Fil</translation>
     </message>
     <message>
-        <location line="-9783"/>
-        <location line="+652"/>
-        <location line="+709"/>
-        <location line="+725"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-53"/>
-        <location line="+143"/>
-        <location line="+384"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-31"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-244"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-10"/>
         <location filename="../core/search.cpp" line="-18"/>
         <source>Size</source>
         <translation>Storlek</translation>
     </message>
     <message>
-        <location line="-3679"/>
-        <location line="+5261"/>
         <source>Device tree</source>
-        <translation>Enhetsträd</translation>
+        <translation type="vanished">Enhetsträd</translation>
     </message>
     <message>
-        <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>Ladda om all samlingsdata</translation>
+        <translation type="vanished">Ladda om all samlingsdata</translation>
     </message>
     <message>
-        <location line="+1277"/>
-        <location line="+346"/>
-        <location line="+1774"/>
-        <location line="+169"/>
-        <location line="+220"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="vanished">&gt;</translation>
     </message>
     <message>
-        <location line="-2459"/>
         <source>File size unit for minimum value</source>
-        <translation>Filstorleksenhet för minimivärde</translation>
+        <translation type="vanished">Filstorleksenhet för minimivärde</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location line="+328"/>
-        <location line="+1773"/>
-        <location line="+169"/>
-        <location line="+227"/>
         <source>&lt;</source>
-        <translation>&lt;</translation>
+        <translation type="vanished">&lt;</translation>
     </message>
     <message>
-        <location line="-2450"/>
         <source>File size unit for maximum value</source>
-        <translation>Filstorleksenhet för maximivärde</translation>
+        <translation type="vanished">Filstorleksenhet för maximivärde</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+4277"/>
-        <location line="+3820"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-95"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1530"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
         <source>Type</source>
-        <translation>Typ</translation>
+        <translation type="vanished">Typ</translation>
     </message>
     <message>
-        <location line="-8066"/>
         <source>Select the type of files</source>
-        <translation>Välj filtyp</translation>
+        <translation type="vanished">Välj filtyp</translation>
     </message>
     <message>
-        <location line="+5622"/>
         <source>Catalog Parameters</source>
-        <translation>Katalogparametrar</translation>
+        <translation type="vanished">Katalogparametrar</translation>
     </message>
     <message>
-        <location line="+923"/>
         <source>Global Parameters</source>
-        <translation>Globala parametrar</translation>
+        <translation type="vanished">Globala parametrar</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>Excluded from all catalogs</source>
-        <translation>Undantagen från alla kataloger</translation>
+        <translation type="vanished">Undantagen från alla kataloger</translation>
     </message>
     <message>
-        <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>Säkerhetskopia &amp; arkivlänkar för enhet</translation>
+        <translation type="vanished">Säkerhetskopia &amp; arkivlänkar för enhet</translation>
     </message>
     <message>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-6"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-33"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+91"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+964"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+108"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+9"/>
-        <location line="+1"/>
-        <location line="+62"/>
-        <location line="+2"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1110"/>
-        <location line="+1"/>
         <source>All</source>
-        <translation>Alla</translation>
+        <translation type="vanished">Alla</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-129"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Audio</source>
-        <translation>Ljud</translation>
+        <translation type="vanished">Ljud</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Image</source>
-        <translation>Bild</translation>
+        <translation type="vanished">Bild</translation>
     </message>
     <message>
-        <location line="-28"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Video</source>
-        <translation>Video</translation>
+        <translation type="vanished">Video</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4563"/>
         <source>only list folders in results</source>
-        <translation>visa endast mappar i resultaten</translation>
+        <translation type="vanished">visa endast mappar i resultaten</translation>
     </message>
     <message>
-        <location line="+354"/>
-        <location line="+3"/>
         <source>Define which batch process to execute on all results</source>
-        <translation>Definiera vilken batchprocess som ska köras på alla resultat</translation>
+        <translation type="vanished">Definiera vilken batchprocess som ska köras på alla resultat</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+300"/>
         <source>Export Results</source>
-        <translation>Exportera resultat</translation>
+        <translation type="vanished">Exportera resultat</translation>
     </message>
     <message>
-        <location line="-221"/>
         <source>Show/Hide Catalogs with results</source>
-        <translation>Visa/dölj kataloger med resultat</translation>
+        <translation type="vanished">Visa/dölj kataloger med resultat</translation>
     </message>
     <message>
-        <location line="+101"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+473"/>
-        <location line="+50"/>
-        <location line="+24"/>
-        <location line="+24"/>
-        <location line="+33"/>
-        <location line="+21"/>
-        <location line="+25"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-80"/>
         <location line="+69"/>
         <location line="+32"/>
@@ -2983,91 +2644,34 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Filer hittade</translation>
     </message>
     <message>
-        <location line="+24"/>
-        <location line="+46"/>
-        <location line="+647"/>
-        <location line="+38"/>
-        <location line="+26"/>
-        <location line="+26"/>
-        <location line="+978"/>
-        <location line="+35"/>
-        <location line="+35"/>
-        <location line="+472"/>
-        <location line="+90"/>
-        <location line="+50"/>
-        <location line="+1957"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+169"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="vanished">0</translation>
     </message>
     <message>
-        <location line="-3120"/>
-        <location line="+347"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-16"/>
         <source>Catalogs</source>
-        <translation>Kataloger</translation>
+        <translation type="vanished">Kataloger</translation>
     </message>
     <message>
-        <location line="-312"/>
-        <location line="+2154"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-30"/>
         <source>Total File Size</source>
-        <translation>Total filstorlek</translation>
+        <translation type="vanished">Total filstorlek</translation>
     </message>
     <message>
-        <location line="-2119"/>
         <source>Total Number of Files</source>
-        <translation>Totalt antal filer</translation>
+        <translation type="vanished">Totalt antal filer</translation>
     </message>
     <message>
-        <location line="-1201"/>
         <source>All active</source>
-        <translation>Alla aktiva</translation>
+        <translation type="vanished">Alla aktiva</translation>
     </message>
     <message>
-        <location line="+1289"/>
-        <location line="+4718"/>
-        <location line="+55"/>
-        <location line="+10"/>
         <source>Import</source>
-        <translation>Importera</translation>
+        <translation type="vanished">Importera</translation>
     </message>
     <message>
-        <location line="-4455"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-425"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-327"/>
-        <location line="+21"/>
-        <location line="+18"/>
-        <location line="+18"/>
-        <location line="+14"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-166"/>
         <source>Explore</source>
-        <translation>Utforska</translation>
+        <translation type="vanished">Utforska</translation>
     </message>
     <message>
-        <location line="-1801"/>
-        <location line="+991"/>
-        <location line="+5272"/>
-        <location line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-269"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-27"/>
-        <location line="+119"/>
-        <location line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-102"/>
-        <location line="+36"/>
-        <location line="+40"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3076,45 +2680,22 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Uppdatera</translation>
     </message>
     <message>
-        <location line="-1197"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-149"/>
-        <location line="+103"/>
-        <location line="+71"/>
         <source>Edit</source>
-        <translation>Redigera</translation>
+        <translation type="vanished">Redigera</translation>
     </message>
     <message>
-        <location line="-5394"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1166"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+44"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+68"/>
         <source>Delete</source>
-        <translation>Ta bort</translation>
+        <translation type="vanished">Ta bort</translation>
     </message>
     <message>
-        <location line="+2112"/>
         <source>Explore a catalog</source>
-        <translation>Utforska en katalog</translation>
+        <translation type="vanished">Utforska en katalog</translation>
     </message>
     <message>
-        <location line="-7034"/>
-        <location line="+7387"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+6"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+255"/>
         <source>Catalog</source>
-        <translation>Katalog</translation>
+        <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location line="+799"/>
-        <location line="+3263"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+733"/>
-        <location line="+143"/>
-        <location line="+297"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-938"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="+6"/>
         <source>Path</source>
         <translation>Sökväg</translation>
@@ -3124,199 +2705,138 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation type="vanished">Kataloger</translation>
     </message>
     <message>
-        <location line="-11137"/>
-        <location line="+11324"/>
         <source>Show/Hide Filters</source>
-        <translation>Visa/dölj filter</translation>
+        <translation type="vanished">Visa/dölj filter</translation>
     </message>
     <message>
-        <location line="-11704"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1140"/>
         <source>Virtual</source>
-        <translation>Virtuell</translation>
+        <translation type="vanished">Virtuell</translation>
     </message>
     <message>
-        <location line="+761"/>
-        <location line="+832"/>
-        <location line="+1963"/>
-        <location line="+937"/>
         <source>Use the criteria in the Search</source>
-        <translation>Använd sökkriterier</translation>
+        <translation type="vanished">Använd sökkriterier</translation>
     </message>
     <message>
-        <location line="-3672"/>
         <source>Clear the search text</source>
-        <translation>Rensa söktexten</translation>
+        <translation type="vanished">Rensa söktexten</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location line="+4443"/>
-        <location line="+2463"/>
         <source>Stop</source>
-        <translation>Stoppa</translation>
+        <translation type="vanished">Stoppa</translation>
     </message>
     <message>
-        <location line="-6706"/>
         <source>Regex</source>
-        <translation>Regex</translation>
+        <translation type="vanished">Regex</translation>
     </message>
     <message>
-        <location line="+3799"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-74"/>
         <source>Select...</source>
-        <translation>Välj...</translation>
+        <translation type="vanished">Välj...</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+29"/>
         <source>Rename (KRename)</source>
-        <translation>Byt namn (KRename)</translation>
+        <translation type="vanished">Byt namn (KRename)</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-729"/>
-        <location line="+735"/>
         <source>Move to Trash</source>
-        <translation>Flytta till papperskorg</translation>
+        <translation type="vanished">Flytta till papperskorg</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Run process on all results</source>
-        <translation>Kör process på alla resultat</translation>
+        <translation type="vanished">Kör process på alla resultat</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1330"/>
         <source>Keep last 10</source>
-        <translation>Behåll de senaste 10</translation>
+        <translation type="vanished">Behåll de senaste 10</translation>
     </message>
     <message>
-        <location line="+146"/>
         <source>Catalogs list</source>
-        <translation>Kataloglista</translation>
+        <translation type="vanished">Kataloglista</translation>
     </message>
     <message>
-        <location line="+505"/>
         <source>The change will be applied only when Saving</source>
-        <translation>Ändringen tillämpas endast vid sparande</translation>
+        <translation type="vanished">Ändringen tillämpas endast vid sparande</translation>
     </message>
     <message>
         <source>Excluded folders from this catalog</source>
         <translation type="vanished">Undantagna mappar från denna katalog</translation>
     </message>
     <message>
-        <location line="+2639"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>Mappsökväg eller mönster att undanta</translation>
+        <translation type="vanished">Mappsökväg eller mönster att undanta</translation>
     </message>
     <message>
-        <location line="-2445"/>
-        <location line="+2083"/>
-        <location line="+393"/>
         <source>Add</source>
-        <translation>Lägg till</translation>
+        <translation type="vanished">Lägg till</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2083"/>
         <source>Exclude folders or files</source>
-        <translation>Uteslut mappar eller filer</translation>
+        <translation type="vanished">Uteslut mappar eller filer</translation>
     </message>
     <message>
-        <location line="-1898"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+894"/>
         <source>Comment 1</source>
-        <translation>Kommentar 1</translation>
+        <translation type="vanished">Kommentar 1</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 2</source>
-        <translation>Kommentar 2</translation>
+        <translation type="vanished">Kommentar 2</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 3</source>
-        <translation>Kommentar 3</translation>
+        <translation type="vanished">Kommentar 3</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-6"/>
         <source>Brand</source>
-        <translation>Märke</translation>
+        <translation type="vanished">Märke</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Model</source>
-        <translation>Modell</translation>
+        <translation type="vanished">Modell</translation>
     </message>
     <message>
-        <location line="+396"/>
         <source>&lt;&lt;</source>
-        <translation>&lt;&lt;</translation>
+        <translation type="vanished">&lt;&lt;</translation>
     </message>
     <message>
-        <location line="+79"/>
         <source>Display the *Physical Group* and its related Devices.</source>
-        <translation>Visa *Fysisk grupp* och dess relaterade enheter.</translation>
+        <translation type="vanished">Visa *Fysisk grupp* och dess relaterade enheter.</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Virtual Groups* and their related Devices.</source>
-        <translation>Visa *Virtuella grupper* och dess relaterade enheter.</translation>
+        <translation type="vanished">Visa *Virtuella grupper* och dess relaterade enheter.</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Storage* devices (if unticked, the Catalogs would be hidden too).</source>
-        <translation>Visa *Lagrings*enheter (om inte ikryssad döljs även katalogerna).</translation>
+        <translation type="vanished">Visa *Lagrings*enheter (om inte ikryssad döljs även katalogerna).</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>Display the *Catalog* devices.</source>
-        <translation>Visa *Katalog*enheter.</translation>
+        <translation type="vanished">Visa *Katalog*enheter.</translation>
     </message>
     <message>
-        <location line="+68"/>
         <source>Create and insert a new Virtual Group device at the top of the hierarchy, and open the Edit panel.</source>
-        <translation>Skapa och infoga en ny virtuell gruppenhet högst upp i hierarkin och öppna redigeringspanelen.</translation>
+        <translation type="vanished">Skapa och infoga en ny virtuell gruppenhet högst upp i hierarkin och öppna redigeringspanelen.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create and insert a new Virtual device under the selected device in the hierarchy, and open the Edit panel.</source>
-        <translation>Skapa och infoga en ny virtuell enhet under den valda enheten i hierarkin och öppna redigeringspanelen.</translation>
+        <translation type="vanished">Skapa och infoga en ny virtuell enhet under den valda enheten i hierarkin och öppna redigeringspanelen.</translation>
     </message>
     <message>
-        <location line="+120"/>
-        <location line="+2915"/>
         <source>Folders</source>
-        <translation>Mappar</translation>
+        <translation type="vanished">Mappar</translation>
     </message>
     <message>
-        <location line="-2825"/>
-        <location line="+1559"/>
-        <location line="+845"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
-        <location line="+94"/>
-        <location line="+38"/>
         <source>Number of Files</source>
-        <translation>Antal filer</translation>
+        <translation type="vanished">Antal filer</translation>
     </message>
     <message>
-        <location line="-2301"/>
         <source>Click to open the file</source>
-        <translation>Klicka för att öppna filen</translation>
+        <translation type="vanished">Klicka för att öppna filen</translation>
     </message>
     <message>
-        <location line="+91"/>
         <source>and all subfolders</source>
-        <translation>och alla undermappar</translation>
+        <translation type="vanished">och alla undermappar</translation>
     </message>
     <message>
-        <location line="+118"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
-        <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3324,35 +2844,28 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation>Skapa</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Create a catalog</source>
-        <translation>Skapa en katalog</translation>
+        <translation type="vanished">Skapa en katalog</translation>
     </message>
     <message>
-        <location line="+367"/>
         <source>2- </source>
-        <translation>2- </translation>
+        <translation type="vanished">2- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select Content options</source>
-        <translation>Välj innehållsalternativ</translation>
+        <translation type="vanished">Välj innehållsalternativ</translation>
     </message>
     <message>
-        <location line="+1863"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
         <source>Replicate folders</source>
-        <translation>Replikera mappar</translation>
+        <translation type="vanished">Replikera mappar</translation>
     </message>
     <message>
-        <location line="+277"/>
         <source>Include empty</source>
-        <translation>Inkludera tomma</translation>
+        <translation type="vanished">Inkludera tomma</translation>
     </message>
     <message>
-        <location line="+1345"/>
         <source>Images folder</source>
-        <translation>Bildmapp</translation>
+        <translation type="vanished">Bildmapp</translation>
     </message>
     <message>
         <source>include File Type</source>
@@ -3371,570 +2884,404 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation type="vanished">Lägg till katalog att utesluta</translation>
     </message>
     <message>
-        <location line="-3806"/>
         <source>3- </source>
-        <translation>3- </translation>
+        <translation type="vanished">3- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Define &amp; Create catalog</source>
-        <translation>Definiera &amp; skapa katalog</translation>
+        <translation type="vanished">Definiera &amp; skapa katalog</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>Select Storage</source>
-        <translation>Välj lagring</translation>
+        <translation type="vanished">Välj lagring</translation>
     </message>
     <message>
-        <location line="+25"/>
         <source>Add a new storage device</source>
-        <translation>Lägg till en ny lagringsenhet</translation>
+        <translation type="vanished">Lägg till en ny lagringsenhet</translation>
     </message>
     <message>
-        <location line="-2004"/>
-        <location line="+2007"/>
         <source>Add Storage</source>
-        <translation>Lägg till lagring</translation>
+        <translation type="vanished">Lägg till lagring</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Enter the Name of the new catalog</source>
-        <translation>Ange namnet på den nya katalogen</translation>
+        <translation type="vanished">Ange namnet på den nya katalogen</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>NewCatalog</source>
-        <translation>NyKatalog</translation>
+        <translation type="vanished">NyKatalog</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Enter a name for your new catalog</source>
-        <translation>Ange ett namn för din nya katalog</translation>
+        <translation type="vanished">Ange ett namn för din nya katalog</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+2224"/>
         <source>Generate</source>
-        <translation>Generera</translation>
+        <translation type="vanished">Generera</translation>
     </message>
     <message>
-        <location line="-2182"/>
         <source>Launch the cataloging and save it to a file</source>
-        <translation>Starta katalogiseringen och spara till fil</translation>
+        <translation type="vanished">Starta katalogiseringen och spara till fil</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Create Catalog</source>
-        <translation>Skapa katalog</translation>
+        <translation type="vanished">Skapa katalog</translation>
     </message>
     <message>
-        <location line="+357"/>
         <source>1- </source>
-        <translation>1- </translation>
+        <translation type="vanished">1- </translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select Source path</source>
-        <translation>Välj källsökväg</translation>
+        <translation type="vanished">Välj källsökväg</translation>
     </message>
     <message>
-        <location line="-1328"/>
         <source>Tree options</source>
-        <translation>Trädalternativ</translation>
+        <translation type="vanished">Trädalternativ</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Physical Group</source>
-        <translation>Fysisk grupp</translation>
+        <translation type="vanished">Fysisk grupp</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Virtual Groups</source>
-        <translation>Virtuella grupper</translation>
+        <translation type="vanished">Virtuella grupper</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Insert Virtual Group</source>
-        <translation>Infoga virtuell grupp</translation>
+        <translation type="vanished">Infoga virtuell grupp</translation>
     </message>
     <message>
-        <location line="-1656"/>
         <source>View</source>
-        <translation>Visa</translation>
+        <translation type="vanished">Visa</translation>
     </message>
     <message>
-        <location line="-19"/>
         <source>Storage list</source>
-        <translation>Lagringslista</translation>
+        <translation type="vanished">Lagringslista</translation>
     </message>
     <message>
-        <location line="+558"/>
         <source>Catalog fields</source>
-        <translation>Katalogfält</translation>
+        <translation type="vanished">Katalogfält</translation>
     </message>
     <message>
-        <location line="+434"/>
-        <location line="+28"/>
         <source>Free Space</source>
-        <translation>Ledigt utrymme</translation>
+        <translation type="vanished">Ledigt utrymme</translation>
     </message>
     <message>
-        <location line="-242"/>
         <source>Device Picture</source>
-        <translation>Enhetsbild</translation>
+        <translation type="vanished">Enhetsbild</translation>
     </message>
     <message>
-        <location line="-694"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>Registrera värden för alla enheter för statistik över hela samlingen.</translation>
+        <translation type="vanished">Registrera värden för alla enheter för statistik över hela samlingen.</translation>
     </message>
     <message>
-        <location line="+839"/>
         <source>Storage fields</source>
-        <translation>Lagringsfält</translation>
+        <translation type="vanished">Lagringsfält</translation>
     </message>
     <message>
-        <location line="+5051"/>
         <source>Icons</source>
-        <translation>Ikoner</translation>
+        <translation type="vanished">Ikoner</translation>
     </message>
     <message>
-        <location line="-20"/>
         <source>Use bigger icon size</source>
-        <translation>Använd större ikonstorlek</translation>
+        <translation type="vanished">Använd större ikonstorlek</translation>
     </message>
     <message>
-        <location line="-649"/>
         <source>Load last catalog to Explore</source>
-        <translation>Ladda senaste katalog för utforskning</translation>
+        <translation type="vanished">Ladda senaste katalog för utforskning</translation>
     </message>
     <message>
-        <location line="+279"/>
         <source>Database Name</source>
-        <translation>Databasnamn</translation>
+        <translation type="vanished">Databasnamn</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>User Name</source>
-        <translation>Användarnamn</translation>
+        <translation type="vanished">Användarnamn</translation>
     </message>
     <message>
-        <location line="-16"/>
         <source>Host Name</source>
-        <translation>Värdnamn</translation>
+        <translation type="vanished">Värdnamn</translation>
     </message>
     <message>
-        <location line="-473"/>
         <source>Create a new database file</source>
-        <translation>Skapa en ny databasfil</translation>
+        <translation type="vanished">Skapa en ny databasfil</translation>
     </message>
     <message>
-        <location line="+366"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+1"/>
         <source>Hosted</source>
-        <translation>Värdbaserad</translation>
+        <translation type="vanished">Värdbaserad</translation>
     </message>
     <message>
-        <location line="-41"/>
         <source>Data management</source>
-        <translation>Datahantering</translation>
+        <translation type="vanished">Datahantering</translation>
     </message>
     <message>
-        <location line="-10400"/>
-        <location line="+5740"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
         <source>Select the path</source>
-        <translation>Välj sökvägen</translation>
+        <translation type="vanished">Välj sökvägen</translation>
     </message>
     <message>
-        <location line="-8248"/>
-        <location line="+5540"/>
-        <location line="+200"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
-        <location line="+479"/>
-        <location line="+2377"/>
-        <location line="+89"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-65"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-334"/>
-        <location line="+214"/>
-        <location line="+5"/>
         <source>Select</source>
-        <translation>Välj</translation>
+        <translation type="vanished">Välj</translation>
     </message>
     <message>
-        <location line="-11478"/>
-        <location line="+6893"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-861"/>
-        <location line="+2658"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+15"/>
-        <location line="+2"/>
         <source>Storage</source>
-        <translation>Lagring</translation>
+        <translation type="vanished">Lagring</translation>
     </message>
     <message>
-        <location line="+3464"/>
         <source>New</source>
-        <translation>Ny</translation>
+        <translation type="vanished">Ny</translation>
     </message>
     <message>
-        <location line="-5119"/>
-        <location line="+261"/>
         <source>Devices</source>
-        <translation>Enheter</translation>
+        <translation type="vanished">Enheter</translation>
     </message>
     <message>
-        <location line="+38"/>
-        <location line="+722"/>
-        <location line="+28"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+0"/>
         <source>Total Space</source>
-        <translation>Totalt utrymme</translation>
+        <translation type="vanished">Totalt utrymme</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>%</source>
-        <translation>%</translation>
+        <translation type="vanished">%</translation>
     </message>
     <message>
-        <location line="+3018"/>
-        <location line="+287"/>
         <source>Reload</source>
-        <translation>Ladda om</translation>
+        <translation type="vanished">Ladda om</translation>
     </message>
     <message>
-        <location line="-363"/>
         <source>Statistics</source>
-        <translation>Statistik</translation>
+        <translation type="vanished">Statistik</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>View collection statistics</source>
-        <translation>Visa samlingsstatistik</translation>
+        <translation type="vanished">Visa samlingsstatistik</translation>
     </message>
     <message>
-        <location line="+150"/>
         <source>Type of data</source>
-        <translation>Datatyp</translation>
+        <translation type="vanished">Datatyp</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select the type of data</source>
-        <translation>Välj datatyp</translation>
+        <translation type="vanished">Välj datatyp</translation>
     </message>
     <message>
-        <location line="-115"/>
         <source>Edit the file storing all records</source>
-        <translation>Redigera filen som lagrar alla poster</translation>
+        <translation type="vanished">Redigera filen som lagrar alla poster</translation>
     </message>
     <message>
-        <location line="-1642"/>
         <source>Add Virtual</source>
-        <translation>Lägg till virtuell</translation>
+        <translation type="vanished">Lägg till virtuell</translation>
     </message>
     <message>
-        <location line="-1698"/>
         <source>Edit List</source>
-        <translation>Redigera lista</translation>
+        <translation type="vanished">Redigera lista</translation>
     </message>
     <message>
-        <location line="+123"/>
-        <location line="+4290"/>
         <source>Full Table</source>
-        <translation>Fullständig tabell</translation>
+        <translation type="vanished">Fullständig tabell</translation>
     </message>
     <message>
-        <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
-        <translation>Enhetsnamn</translation>
+        <translation type="vanished">Enhetsnamn</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Parent name (ID)</source>
-        <translation>Föräldranamn (ID)</translation>
+        <translation type="vanished">Föräldranamn (ID)</translation>
     </message>
     <message>
-        <location line="-26"/>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1"/>
         <source>Device ID</source>
-        <translation>Enhets-ID</translation>
+        <translation type="vanished">Enhets-ID</translation>
     </message>
     <message>
-        <location line="+2877"/>
         <source>Edit Statistics</source>
-        <translation>Redigera statistik</translation>
+        <translation type="vanished">Redigera statistik</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Reload the file storing all records</source>
-        <translation>Ladda om filen som lagrar alla poster</translation>
+        <translation type="vanished">Ladda om filen som lagrar alla poster</translation>
     </message>
     <message>
-        <location line="+126"/>
         <source>Display each value</source>
-        <translation>Visa varje värde</translation>
+        <translation type="vanished">Visa varje värde</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>Tags</source>
-        <translation>Etiketter</translation>
+        <translation type="vanished">Etiketter</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Sätt etiketter på mappar för sökning och statistik</translation>
+        <translation type="vanished">Sätt etiketter på mappar för sökning och statistik</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Lägg till etiketten till denna mapp</translation>
+        <translation type="vanished">Lägg till etiketten till denna mapp</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Sätt etikett på mappen</translation>
+        <translation type="vanished">Sätt etikett på mappen</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Aktuella mappar och etiketter</translation>
+        <translation type="vanished">Aktuella mappar och etiketter</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Välj en etikett</translation>
+        <translation type="vanished">Välj en etikett</translation>
     </message>
     <message>
-        <location line="+20"/>
-        <location line="+24"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-144"/>
         <source>Select a folder</source>
-        <translation>Välj en mapp</translation>
+        <translation type="vanished">Välj en mapp</translation>
     </message>
     <message>
-        <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Befintliga etiketter</translation>
+        <translation type="vanished">Befintliga etiketter</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Ladda om filen som lagrar etiketterna</translation>
+        <translation type="vanished">Ladda om filen som lagrar etiketterna</translation>
     </message>
     <message>
-        <location line="+1017"/>
         <source>Link name</source>
-        <translation>Länknamn</translation>
+        <translation type="vanished">Länknamn</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Create link</source>
-        <translation>Skapa länk</translation>
+        <translation type="vanished">Skapa länk</translation>
     </message>
     <message>
-        <location line="-595"/>
         <source>Catalog Links</source>
-        <translation>Kataloglänkar</translation>
+        <translation type="vanished">Kataloglänkar</translation>
     </message>
     <message>
-        <location line="-3461"/>
-        <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>Sökväg eller namn att utesluta</translation>
+        <translation type="vanished">Sökväg eller namn att utesluta</translation>
     </message>
     <message>
-        <location line="+1139"/>
         <source>Linked</source>
-        <translation>Länkad</translation>
+        <translation type="vanished">Länkad</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Unlinked</source>
-        <translation>Olänkad</translation>
+        <translation type="vanished">Olänkad</translation>
     </message>
     <message>
-        <location line="+161"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-41"/>
-        <location line="+8"/>
-        <location line="+7"/>
-        <location line="+3"/>
-        <location line="+31"/>
-        <location line="+7"/>
-        <location line="+10"/>
-        <location line="+7"/>
-        <location line="+5"/>
         <source>Export</source>
-        <translation>Exportera</translation>
+        <translation type="vanished">Exportera</translation>
     </message>
     <message>
-        <location line="+297"/>
         <source>Update catalogs</source>
-        <translation>Uppdatera kataloger</translation>
+        <translation type="vanished">Uppdatera kataloger</translation>
     </message>
     <message>
         <source>Replicate directories</source>
         <translation type="vanished">Replikera kataloger</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
-        <location line="+1272"/>
-        <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>Förhandsgranska säkerhetskopia</translation>
+        <translation type="vanished">Förhandsgranska säkerhetskopia</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1293"/>
-        <location line="+283"/>
-        <location line="+993"/>
-        <location line="+14"/>
         <source>Run Backup</source>
-        <translation>Kör säkerhetskopia</translation>
+        <translation type="vanished">Kör säkerhetskopia</translation>
     </message>
     <message>
-        <location line="+76"/>
-        <location line="+53"/>
         <source>Load Catalogs</source>
-        <translation>Läs in kataloger</translation>
+        <translation type="vanished">Läs in kataloger</translation>
     </message>
     <message>
-        <location line="-37"/>
-        <location line="+53"/>
         <source>without links</source>
-        <translation>utan länkar</translation>
+        <translation type="vanished">utan länkar</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Strict copy</source>
-        <translation>Strikt kopiering</translation>
+        <translation type="vanished">Strikt kopiering</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Scan source drive directly</source>
-        <translation>Skanna källenheten direkt</translation>
+        <translation type="vanished">Skanna källenheten direkt</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-78"/>
         <source>On conflict</source>
-        <translation>Vid konflikt</translation>
+        <translation type="vanished">Vid konflikt</translation>
     </message>
     <message>
-        <location line="+11"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2419"/>
-        <location line="+1658"/>
         <source>Skip</source>
-        <translation>Hoppa över</translation>
+        <translation type="vanished">Hoppa över</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Rename oldest</source>
-        <translation>Byt namn på äldsta</translation>
+        <translation type="vanished">Byt namn på äldsta</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+486"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-362"/>
         <source>Settings</source>
-        <translation>Inställningar</translation>
+        <translation type="vanished">Inställningar</translation>
     </message>
     <message>
-        <location line="+521"/>
-        <location line="+29"/>
         <source>Version</source>
-        <translation>Version</translation>
+        <translation type="vanished">Version</translation>
     </message>
     <message>
-        <location line="+29"/>
         <source>Release Notes</source>
-        <translation>Versionsanteckningar</translation>
+        <translation type="vanished">Versionsanteckningar</translation>
     </message>
     <message>
-        <location line="-437"/>
-        <location line="+57"/>
         <source>(Changing requires to restart)</source>
-        <translation>(Ändring kräver omstart)</translation>
+        <translation type="vanished">(Ändring kräver omstart)</translation>
     </message>
     <message>
-        <location line="-371"/>
         <source>Data mode &quot;Memory&quot;</source>
-        <translation>Dataläge &quot;Minne&quot;</translation>
+        <translation type="vanished">Dataläge &quot;Minne&quot;</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Select and read folder</source>
-        <translation>Välj och läs mapp</translation>
+        <translation type="vanished">Välj och läs mapp</translation>
     </message>
     <message>
-        <location line="+132"/>
         <source>Preload last catalogs</source>
-        <translation>Förladda senaste kataloger</translation>
+        <translation type="vanished">Förladda senaste kataloger</translation>
     </message>
     <message>
-        <location line="-13"/>
         <source>Start up</source>
-        <translation>Uppstart</translation>
+        <translation type="vanished">Uppstart</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>Back up</source>
-        <translation>Säkerhetskopiera</translation>
+        <translation type="vanished">Säkerhetskopiera</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Data mode &quot;SQLite local file&quot;</source>
-        <translation>Dataläge &quot;SQLite lokal fil&quot;</translation>
+        <translation type="vanished">Dataläge &quot;SQLite lokal fil&quot;</translation>
     </message>
     <message>
-        <location line="-3473"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>Tillämpa alternativ på urvalsenhetsträdet.</translation>
+        <translation type="vanished">Tillämpa alternativ på urvalsenhetsträdet.</translation>
     </message>
     <message>
-        <location line="+1493"/>
         <source>Type of source</source>
-        <translation>Typ av källa</translation>
+        <translation type="vanished">Typ av källa</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Local drive</source>
-        <translation>Lokal enhet</translation>
+        <translation type="vanished">Lokal enhet</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Samba share</source>
-        <translation>Samba-delning</translation>
+        <translation type="vanished">Samba-delning</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>IP address</source>
-        <translation>IP-adress</translation>
+        <translation type="vanished">IP-adress</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>Username</source>
-        <translation>Användarnamn</translation>
+        <translation type="vanished">Användarnamn</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Connection settings</source>
-        <translation>Anslutningsinställningar</translation>
+        <translation type="vanished">Anslutningsinställningar</translation>
     </message>
     <message>
-        <location line="-101"/>
         <source>Verify connection</source>
-        <translation>Verifiera anslutning</translation>
+        <translation type="vanished">Verifiera anslutning</translation>
     </message>
     <message>
         <source>BackUp</source>
@@ -3945,19 +3292,16 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation type="vanished">Säkerhetskopieringslänkar för enhet</translation>
     </message>
     <message>
-        <location line="+811"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reload links and refresh statistics for the selected device.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ladda om länkar och uppdatera statistik för den valda enheten.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ladda om länkar och uppdatera statistik för den valda enheten.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+265"/>
         <source>Create new link</source>
-        <translation>Skapa ny länk</translation>
+        <translation type="vanished">Skapa ny länk</translation>
     </message>
     <message>
-        <location line="-193"/>
         <source>Coverage</source>
-        <translation>Täckning</translation>
+        <translation type="vanished">Täckning</translation>
     </message>
     <message>
         <source>Load Source Catalogs</source>
@@ -3968,193 +3312,131 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation type="vanished">Ladda målkataloger</translation>
     </message>
     <message>
-        <location line="+1021"/>
         <source>File list display</source>
-        <translation>Fillistevisning</translation>
+        <translation type="vanished">Fillistevisning</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>If enabled, the sorting will respect case sensitive sorting, so as to have this order AA, AB, AC, Aa, Ab, Ac</source>
-        <translation>Om aktiverad kommer sorteringen att respektera skiftlägeskänslig sortering, så att ordningen blir AA, AB, AC, Aa, Ab, Ac</translation>
+        <translation type="vanished">Om aktiverad kommer sorteringen att respektera skiftlägeskänslig sortering, så att ordningen blir AA, AB, AC, Aa, Ab, Ac</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>File sorting is Case Sensitive</source>
-        <translation>Filsortering är skiftlägeskänslig</translation>
+        <translation type="vanished">Filsortering är skiftlägeskänslig</translation>
     </message>
     <message>
-        <location line="+880"/>
         <source>Documentation</source>
-        <translation>Dokumentation</translation>
+        <translation type="vanished">Dokumentation</translation>
     </message>
     <message>
-        <location line="-830"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>Samlingsdata sparas till en SQLite .db-fil.</translation>
+        <translation type="vanished">Samlingsdata sparas till en SQLite .db-fil.</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+184"/>
         <source>Apply</source>
-        <translation>Tillämpa</translation>
+        <translation type="vanished">Tillämpa</translation>
     </message>
     <message>
-        <location line="-154"/>
         <source>Select and open database file</source>
-        <translation>Välj och öppna databasfil</translation>
+        <translation type="vanished">Välj och öppna databasfil</translation>
     </message>
     <message>
-        <location line="+219"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>Exportera för att konvertera och öppna samlingen i &quot;Fil&quot;-läge.</translation>
+        <translation type="vanished">Exportera för att konvertera och öppna samlingen i &quot;Fil&quot;-läge.</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+545"/>
         <source>Export to Memory mode (csv)</source>
-        <translation>Exportera till minnesläge (csv)</translation>
+        <translation type="vanished">Exportera till minnesläge (csv)</translation>
     </message>
     <message>
-        <location line="-374"/>
-        <location line="+364"/>
         <source>Export to SQLite file</source>
-        <translation>Exportera till SQLite-fil</translation>
+        <translation type="vanished">Exportera till SQLite-fil</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Data mode &quot;Hosted database&quot;</source>
-        <translation>Dataläge &quot;Värdbaserad databas&quot;</translation>
+        <translation type="vanished">Dataläge &quot;Värdbaserad databas&quot;</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>Samlingsdata sparas till en databas som finns på en lokal eller fjärrserver.</translation>
+        <translation type="vanished">Samlingsdata sparas till en databas som finns på en lokal eller fjärrserver.</translation>
     </message>
     <message>
-        <location line="+163"/>
         <source>Apply and restart</source>
-        <translation>Tillämpa och starta om</translation>
+        <translation type="vanished">Tillämpa och starta om</translation>
     </message>
     <message>
-        <location line="+264"/>
         <source>Select a theme</source>
-        <translation>Välj ett tema</translation>
+        <translation type="vanished">Välj ett tema</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Desktop Theme</source>
         <extracomment>Using desktop theme</extracomment>
-        <translation>Skrivbordstema</translation>
+        <translation type="vanished">Skrivbordstema</translation>
     </message>
     <message>
-        <location line="-17"/>
         <source>Theme</source>
-        <translation>Tema</translation>
+        <translation type="vanished">Tema</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>(requires to restart)</source>
-        <translation>(kräver omstart)</translation>
+        <translation type="vanished">(kräver omstart)</translation>
     </message>
     <message>
-        <location line="-7"/>
         <source>Language</source>
-        <translation>Språk</translation>
+        <translation type="vanished">Språk</translation>
     </message>
     <message>
-        <location line="-831"/>
         <source>Collection folder</source>
-        <translation>Samlingsmapp</translation>
+        <translation type="vanished">Samlingsmapp</translation>
     </message>
     <message>
-        <location line="-144"/>
-        <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>Välj en annan samlingsmapp</translation>
+        <translation type="vanished">Välj en annan samlingsmapp</translation>
     </message>
     <message>
-        <location line="-349"/>
         <source>Other Settings</source>
-        <translation>Andra inställningar</translation>
+        <translation type="vanished">Andra inställningar</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location line="+152"/>
-        <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>Öppna samlingsmappen</translation>
+        <translation type="vanished">Öppna samlingsmappen</translation>
     </message>
     <message>
-        <location line="-336"/>
         <source>Open</source>
-        <translation>Öppna</translation>
+        <translation type="vanished">Öppna</translation>
     </message>
     <message>
-        <location line="-1259"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-677"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+480"/>
         <source>Open file</source>
-        <translation>Öppna fil</translation>
+        <translation type="vanished">Öppna fil</translation>
     </message>
     <message>
-        <location line="+1598"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-211"/>
-        <location line="+103"/>
-        <location line="+71"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
-        <location line="+109"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+42"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Open folder</source>
-        <translation>Öppna mapp</translation>
+        <translation type="vanished">Öppna mapp</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-62"/>
-        <location line="+68"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+64"/>
         <source>Copy folder path</source>
-        <translation>Kopiera mappsökväg</translation>
+        <translation type="vanished">Kopiera mappsökväg</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Kopiera absolut filsökväg</translation>
+        <translation type="vanished">Kopiera absolut filsökväg</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name with extension</source>
-        <translation>Kopiera filnamn med filändelse</translation>
+        <translation type="vanished">Kopiera filnamn med filändelse</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name without extension</source>
-        <translation>Kopiera filnamn utan filändelse</translation>
+        <translation type="vanished">Kopiera filnamn utan filändelse</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-8214"/>
-        <location line="+709"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1294"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+607"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-654"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/device.cpp" line="+2"/>
         <location filename="../core/search.cpp" line="-7"/>
         <source>Name</source>
         <translation>Namn</translation>
     </message>
     <message>
-        <location line="-999"/>
-        <location line="+9046"/>
-        <location line="+53"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1174"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+20"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Date</source>
         <translation>Datum</translation>
@@ -4168,87 +3450,58 @@ Vill du spara den ändå (katalogen blir tom)?</translation>
         <translation type="vanished">Välj katalogen för denna samling</translation>
     </message>
     <message>
-        <location line="-6274"/>
-        <location line="+2406"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total Size</source>
-        <translation>Total storlek</translation>
+        <translation type="vanished">Total storlek</translation>
     </message>
     <message>
-        <location line="-1440"/>
-        <location line="+1610"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+742"/>
         <source>Source Path</source>
-        <translation>Källsökväg</translation>
+        <translation type="vanished">Källsökväg</translation>
     </message>
     <message>
-        <location line="-1526"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-725"/>
-        <location line="+694"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+9"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+7"/>
         <source>File Type</source>
         <translation>Filtyp</translation>
     </message>
     <message>
-        <location line="+3612"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+5"/>
-        <location line="+7"/>
         <source>File Size</source>
-        <translation>Filstorlek</translation>
+        <translation type="vanished">Filstorlek</translation>
     </message>
     <message>
-        <location line="-3065"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>Beskrivning</translation>
+        <translation type="vanished">Beskrivning</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>FileSystem</source>
-        <translation>Filsystem</translation>
+        <translation type="vanished">Filsystem</translation>
     </message>
     <message>
-        <location line="+2741"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+4"/>
         <source>Total</source>
-        <translation>Totalt</translation>
+        <translation type="vanished">Totalt</translation>
     </message>
     <message>
-        <location line="-3611"/>
         <source>Free</source>
-        <translation>Ledigt</translation>
+        <translation type="vanished">Ledigt</translation>
     </message>
     <message>
-        <location line="+804"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+3"/>
         <source>Serial Number</source>
-        <translation>Serienummer</translation>
+        <translation type="vanished">Serienummer</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Build Date</source>
-        <translation>Byggdatum</translation>
+        <translation type="vanished">Byggdatum</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1316"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>Katalogen är redan tilldelad denna virtuella enhet.</translation>
+        <translation type="vanished">Katalogen är redan tilldelad denna virtuella enhet.</translation>
     </message>
     <message>
-        <location line="+37"/>
         <source>Do you want to unassign this catalog from this virtual device?</source>
-        <translation>Vill du ta bort tilldelningen av denna katalog från denna virtuella enhet?</translation>
+        <translation type="vanished">Vill du ta bort tilldelningen av denna katalog från denna virtuella enhet?</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>Deletion failed</source>
-        <translation>Borttagning misslyckades</translation>
+        <translation type="vanished">Borttagning misslyckades</translation>
     </message>
     <message>
         <source>This catalog has no immediate sub-directories to split by.</source>
@@ -4265,52 +3518,42 @@ Detta skapar %2 nya kataloger (en per underkatalog plus en för rotfiler) och ta
 Denna åtgärd kan inte ångras.</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
-        <translation>Delning misslyckades: inga kataloger skapades.</translation>
+        <translation type="vanished">Delning misslyckades: inga kataloger skapades.</translation>
     </message>
     <message>
-        <location line="-23"/>
         <source>Verify file types before splitting?</source>
-        <translation>Verifiera filtyper innan delning?</translation>
+        <translation type="vanished">Verifiera filtyper innan delning?</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File types in the catalog may be based on file extensions only. Running a verification reads each file from disk and ensures the split uses accurate types. The device must be connected.</source>
-        <translation>Filtyper i katalogen kan vara baserade enbart på filtillägg. Att köra en verifiering läser varje fil från disk och säkerställer att delningen använder korrekta typer. Enheten måste vara ansluten.</translation>
+        <translation type="vanished">Filtyper i katalogen kan vara baserade enbart på filtillägg. Att köra en verifiering läser varje fil från disk och säkerställer att delningen använder korrekta typer. Enheten måste vara ansluten.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Verify then Split</source>
-        <translation>Verifiera och dela</translation>
+        <translation type="vanished">Verifiera och dela</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Split without verifying</source>
-        <translation>Dela utan att verifiera</translation>
+        <translation type="vanished">Dela utan att verifiera</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>The device must be connected to verify file types.</source>
-        <translation>Enheten måste vara ansluten för att verifiera filtyper.</translation>
+        <translation type="vanished">Enheten måste vara ansluten för att verifiera filtyper.</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>MIME verification failed: %1
 Split was not performed.</source>
-        <translation>MIME-verifiering misslyckades: %1
+        <translation type="vanished">MIME-verifiering misslyckades: %1
 Delning utfördes inte.</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;En ögonblicksbild av denna samling registrerades:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Kataloger&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Antal filer: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (tillagt: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total filstorlek: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (tillagt: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Lagring&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ledigt lagringsutrymme: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (tillagt: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Totalt lagringsutrymme: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (tillagt: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;En ögonblicksbild av denna samling registrerades:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Kataloger&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Antal filer: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (tillagt: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total filstorlek: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (tillagt: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Lagring&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ledigt lagringsutrymme: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (tillagt: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Totalt lagringsutrymme: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (tillagt: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+328"/>
         <source>There is already a Catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>Det finns redan en katalog med detta namn:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">Det finns redan en katalog med detta namn:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
         <source>There is already a Storage with this ID.&lt;b&gt;</source>
@@ -4321,315 +3564,209 @@ Delning utfördes inte.</translation>
         <translation type="vanished">Välj ett annat ID och försök igen.</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>A Catalog in the Physical group can only be set under a Storage or this group. Select a Storage in this group.&lt;br/&gt;&lt;br/&gt;To use this catalog under a device in a virtual group, use the Assign command.&lt;b&gt;</source>
-        <translation>En katalog i den fysiska gruppen kan endast placeras under en lagring eller denna grupp. Välj en lagring i denna grupp.&lt;br/&gt;&lt;br/&gt;För att använda denna katalog under en enhet i en virtuell grupp, använd kommandot Tilldela.&lt;b&gt;</translation>
+        <translation type="vanished">En katalog i den fysiska gruppen kan endast placeras under en lagring eller denna grupp. Välj en lagring i denna grupp.&lt;br/&gt;&lt;br/&gt;För att använda denna katalog under en enhet i en virtuell grupp, använd kommandot Tilldela.&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>Lagringssökvägen har ändrats.</translation>
+        <translation type="vanished">Lagringssökvägen har ändrats.</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+1658"/>
         <source>Old path:</source>
-        <translation>Gammal sökväg:</translation>
+        <translation type="vanished">Gammal sökväg:</translation>
     </message>
     <message>
-        <location line="-1657"/>
-        <location line="+1658"/>
         <source>New path:</source>
-        <translation>Ny sökväg:</translation>
+        <translation type="vanished">Ny sökväg:</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>How should the catalog indexes be updated?</source>
-        <translation>Hur ska katalogindexen uppdateras?</translation>
+        <translation type="vanished">Hur ska katalogindexen uppdateras?</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>Ersätt sökvägrot</translation>
+        <translation type="vanished">Ersätt sökvägrot</translation>
     </message>
     <message>
         <source>Full re-scan</source>
         <translation type="vanished">Fullständig omskanning</translation>
     </message>
     <message>
-        <location line="-1591"/>
         <source>Another storage already uses this ID.</source>
-        <translation>En annan lagring använder redan detta ID.</translation>
+        <translation type="vanished">En annan lagring använder redan detta ID.</translation>
     </message>
     <message>
-        <location line="+303"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Parent ID</source>
-        <translation>Förälder-ID</translation>
+        <translation type="vanished">Förälder-ID</translation>
     </message>
     <message>
-        <location line="-2240"/>
         <source>External ID</source>
-        <translation>Externt ID</translation>
+        <translation type="vanished">Externt ID</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Number of files</source>
-        <translation>Antal filer</translation>
+        <translation type="vanished">Antal filer</translation>
     </message>
     <message>
-        <location line="-492"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Free space</source>
-        <translation>Ledigt utrymme</translation>
+        <translation type="vanished">Ledigt utrymme</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total space</source>
-        <translation>Totalt utrymme</translation>
+        <translation type="vanished">Totalt utrymme</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Date updated</source>
-        <translation>Datum uppdaterad</translation>
+        <translation type="vanished">Datum uppdaterad</translation>
     </message>
     <message>
-        <location line="-493"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Group ID</source>
-        <translation>Grupp-ID</translation>
+        <translation type="vanished">Grupp-ID</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="-4"/>
         <source>Catalog ID</source>
         <translation>Katalog-ID</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Parent storage</source>
-        <translation>Föräldralagring</translation>
+        <translation type="vanished">Föräldralagring</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Fulldevice</source>
-        <translation>Hellenhet</translation>
+        <translation type="vanished">Hellenhet</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Loaded</source>
-        <translation>Datum laddad</translation>
+        <translation type="vanished">Datum laddad</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>App Version</source>
-        <translation>Appversion</translation>
+        <translation type="vanished">Appversion</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Path</source>
-        <translation>Filsökväg</translation>
+        <translation type="vanished">Filsökväg</translation>
     </message>
     <message>
-        <location line="+275"/>
         <source>Indexing - Start: %1 | End: %2 | Duration: %3</source>
-        <translation>Indexering - Start: %1 | Slut: %2 | Varaktighet: %3</translation>
+        <translation type="vanished">Indexering - Start: %1 | Slut: %2 | Varaktighet: %3</translation>
     </message>
     <message>
-        <location line="+407"/>
         <source>Save changes to the definition of the catalog?&lt;br/&gt;</source>
-        <translation>Spara ändringar av katalogdefinitionen?&lt;br/&gt;</translation>
+        <translation type="vanished">Spara ändringar av katalogdefinitionen?&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>field</source>
-        <translation>fält</translation>
+        <translation type="vanished">fält</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>previous value</source>
-        <translation>tidigare värde</translation>
+        <translation type="vanished">tidigare värde</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>new value</source>
-        <translation>nytt värde</translation>
+        <translation type="vanished">nytt värde</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Include Hidden</source>
-        <translation>Inkludera dolda</translation>
+        <translation type="vanished">Inkludera dolda</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Is Full Device</source>
-        <translation>Är hellenhet</translation>
+        <translation type="vanished">Är hellenhet</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>(The catalog must be updated to reflect these changes)</source>
-        <translation>(Katalogen måste uppdateras för att återspegla dessa ändringar)</translation>
+        <translation type="vanished">(Katalogen måste uppdateras för att återspegla dessa ändringar)</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>The catalog source path changed.</source>
-        <translation>Katalogens källsökväg har ändrats.</translation>
+        <translation type="vanished">Katalogens källsökväg har ändrats.</translation>
     </message>
     <message>
-        <location line="-1650"/>
-        <location line="+1658"/>
         <source>Full re-index</source>
-        <translation>Fullständig omindexering</translation>
+        <translation type="vanished">Fullständig omindexering</translation>
     </message>
     <message>
-        <location line="-2249"/>
         <source>This catalog has no immediate subfolders to split by.</source>
-        <translation>Denna katalog har inga omedelbara undermappar att dela efter.</translation>
+        <translation type="vanished">Denna katalog har inga omedelbara undermappar att dela efter.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Dela katalog &quot;%1&quot;?
+        <translation type="vanished">Dela katalog &quot;%1&quot;?
 
 Detta skapar %2 nya kataloger (en per undermapp plus en för rotfiler) och tar bort originalet.
 Denna åtgärd kan inte ångras.</translation>
     </message>
     <message>
-        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
-        <translation>Uppdatera kataloginnehållet med de nya kriterierna?
+        <translation type="vanished">Uppdatera kataloginnehållet med de nya kriterierna?
 </translation>
     </message>
     <message>
-        <location line="+86"/>
         <source>Select the csv file to be imported</source>
-        <translation>Välj csv-filen som ska importeras</translation>
+        <translation type="vanished">Välj csv-filen som ska importeras</translation>
     </message>
     <message>
-        <location line="+17"/>
-        <location line="+90"/>
         <source>No catalog found.</source>
-        <translation>Ingen katalog hittades.</translation>
+        <translation type="vanished">Ingen katalog hittades.</translation>
     </message>
     <message>
-        <location line="-76"/>
         <source>A file was found, but could not be loaded</source>
-        <translation>En fil hittades, men kunde inte laddas</translation>
+        <translation type="vanished">En fil hittades, men kunde inte laddas</translation>
     </message>
     <message>
-        <location line="+449"/>
         <source>Catalog updated: </source>
-        <translation>Katalog uppdaterad: </translation>
+        <translation type="vanished">Katalog uppdaterad: </translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+22"/>
-        <location line="+17"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Path: </source>
-        <translation>Sökväg: </translation>
+        <translation type="vanished">Sökväg: </translation>
     </message>
     <message>
-        <location line="-100"/>
-        <location line="+39"/>
         <source>Number of files: </source>
-        <translation>Antal filer: </translation>
+        <translation type="vanished">Antal filer: </translation>
     </message>
     <message>
-        <location line="-39"/>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+37"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+24"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+19"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+64"/>
-        <location line="+1"/>
-        <location line="+1"/>
         <source>(added: </source>
-        <translation>(tillagt: </translation>
+        <translation type="vanished">(tillagt: </translation>
     </message>
     <message>
-        <location line="-171"/>
-        <location line="+39"/>
         <source>Total file size: </source>
-        <translation>Total filstorlek: </translation>
+        <translation type="vanished">Total filstorlek: </translation>
     </message>
     <message>
-        <location line="-27"/>
-        <location line="+39"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Storage updated: </source>
-        <translation>Lagring uppdaterad: </translation>
+        <translation type="vanished">Lagring uppdaterad: </translation>
     </message>
     <message>
-        <location line="-81"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Used Space: </source>
-        <translation>Använt utrymme: </translation>
+        <translation type="vanished">Använt utrymme: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Free Space: </source>
-        <translation>Ledigt utrymme: </translation>
+        <translation type="vanished">Ledigt utrymme: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Total Space: </source>
-        <translation>Totalt utrymme: </translation>
+        <translation type="vanished">Totalt utrymme: </translation>
     </message>
     <message>
-        <location line="-137"/>
         <source>Catalog created: </source>
-        <translation>Katalog skapad: </translation>
+        <translation type="vanished">Katalog skapad: </translation>
     </message>
     <message>
-        <location line="+77"/>
         <source>&lt;table&gt;&lt;br/&gt;Selected active catalogs from &lt;b&gt;%1&lt;/b&gt; are updated.&amp;nbsp;&lt;br/&gt;</source>
-        <translation>&lt;table&gt;&lt;br/&gt;Valda aktiva kataloger från &lt;b&gt;%1&lt;/b&gt; uppdateras.&amp;nbsp;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;br/&gt;Valda aktiva kataloger från &lt;b&gt;%1&lt;/b&gt; uppdateras.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
-        <translation>Vill du ha sammanfattningen av uppdateringar för varje katalog?</translation>
+        <translation type="vanished">Vill du ha sammanfattningen av uppdateringar för varje katalog?</translation>
     </message>
     <message>
         <source>Upgraded collection to v2.0.</source>
@@ -4640,414 +3777,312 @@ Denna åtgärd kan inte ångras.</translation>
         <translation type="vanished">Den valda enheten måste vara en katalog. Försök med ett annat enhets-ID</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1990"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Used space</source>
-        <translation>Använt utrymme</translation>
+        <translation type="vanished">Använt utrymme</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-199"/>
         <source>All device records</source>
-        <translation>Alla enhetsposter</translation>
+        <translation type="vanished">Alla enhetsposter</translation>
     </message>
     <message>
-        <location line="+187"/>
         <source>of</source>
-        <translation>av</translation>
+        <translation type="vanished">av</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5212"/>
-        <location line="+1555"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>Definiera om söktexten ska användas för att leta endast i filnamn, mappsökvägar eller båda.</translation>
+        <translation type="vanished">Definiera om söktexten ska användas för att leta endast i filnamn, mappsökvägar eller båda.</translation>
     </message>
     <message>
-        <location line="-2283"/>
-        <location line="+3"/>
         <source>Define how the search text should be used.</source>
-        <translation>Definiera hur söktexten ska användas.</translation>
+        <translation type="vanished">Definiera hur söktexten ska användas.</translation>
     </message>
     <message>
-        <location line="+4886"/>
-        <location line="+2073"/>
         <source>Include Hidden files</source>
-        <translation>Inkludera dolda filer</translation>
+        <translation type="vanished">Inkludera dolda filer</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Follow symbolic links</source>
-        <translation>Följ symboliska länkar</translation>
+        <translation type="vanished">Följ symboliska länkar</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>Generera ett katalognamn baserat på sökvägen.</translation>
+        <translation type="vanished">Generera ett katalognamn baserat på sökvägen.</translation>
     </message>
     <message>
-        <location line="-7348"/>
         <source>Reset all filters</source>
-        <translation>Återställ alla filter</translation>
+        <translation type="vanished">Återställ alla filter</translation>
     </message>
     <message>
-        <location line="+10629"/>
         <source>About</source>
-        <translation>Om</translation>
+        <translation type="vanished">Om</translation>
     </message>
     <message>
-        <location line="-425"/>
         <source>Auto-backup catalogs</source>
-        <translation>Säkerhetskopiera kataloger automatiskt</translation>
+        <translation type="vanished">Säkerhetskopiera kataloger automatiskt</translation>
     </message>
     <message>
-        <location line="+662"/>
         <source>Keep records of files and size for Statistics</source>
-        <translation>Behåll register över filer och storlek för statistik</translation>
+        <translation type="vanished">Behåll register över filer och storlek för statistik</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-876"/>
-        <location line="+11"/>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-115"/>
         <source>GiB</source>
-        <translation>GiB</translation>
+        <translation type="vanished">GiB</translation>
     </message>
     <message>
-        <location line="-44"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+8"/>
         <source>KiB</source>
-        <translation>KiB</translation>
+        <translation type="vanished">KiB</translation>
     </message>
     <message>
-        <location line="-12"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>MiB</source>
-        <translation>MiB</translation>
+        <translation type="vanished">MiB</translation>
     </message>
     <message>
-        <location line="-391"/>
         <source>Explore folder</source>
-        <translation>Utforska mapp</translation>
+        <translation type="vanished">Utforska mapp</translation>
     </message>
     <message>
-        <location line="+250"/>
-        <location line="+600"/>
         <source>MOVE</source>
-        <translation>FLYTTA</translation>
+        <translation type="vanished">FLYTTA</translation>
     </message>
     <message>
-        <location line="-599"/>
         <source>Move this file to the trash?</source>
-        <translation>Flytta denna fil till papperskorgen?</translation>
+        <translation type="vanished">Flytta denna fil till papperskorgen?</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <location line="+64"/>
         <source>Information</source>
-        <translation>Information</translation>
+        <translation type="vanished">Information</translation>
     </message>
     <message>
-        <location line="-54"/>
         <source>Moving a folder to Trash is not available.</source>
-        <translation>Att flytta en mapp till papperskorgen är inte tillgängligt.</translation>
+        <translation type="vanished">Att flytta en mapp till papperskorgen är inte tillgängligt.</translation>
     </message>
     <message>
-        <location line="-770"/>
-        <location line="+13"/>
-        <location line="+803"/>
-        <location line="+575"/>
         <source>DELETE</source>
-        <translation>TA BORT</translation>
+        <translation type="vanished">TA BORT</translation>
     </message>
     <message>
-        <location line="-574"/>
         <source>Delete this file?</source>
-        <translation>Ta bort denna fil?</translation>
+        <translation type="vanished">Ta bort denna fil?</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Deleting a folder is not available.</source>
-        <translation>Att ta bort en mapp är inte tillgängligt.</translation>
+        <translation type="vanished">Att ta bort en mapp är inte tillgängligt.</translation>
     </message>
     <message>
-        <location line="+46"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-8"/>
         <source>TiB</source>
-        <translation>TiB</translation>
+        <translation type="vanished">TiB</translation>
     </message>
     <message>
-        <location line="-7"/>
-        <location line="+11"/>
-        <location line="+30"/>
         <source>Bytes</source>
-        <translation>Bytes</translation>
+        <translation type="vanished">Bytes</translation>
     </message>
     <message>
-        <location line="+385"/>
         <source>Select first a process to be applied to all results below.</source>
-        <translation>Välj först en process som ska tillämpas på alla resultat nedan.</translation>
+        <translation type="vanished">Välj först en process som ska tillämpas på alla resultat nedan.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-977"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+15"/>
         <source>Results exported to the collection folder:</source>
-        <translation>Resultat exporterade till samlingsmappen:</translation>
+        <translation type="vanished">Resultat exporterade till samlingsmappen:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Results exported a new Catalog:</source>
-        <translation>Resultat exporterade till en ny katalog:</translation>
+        <translation type="vanished">Resultat exporterade till en ny katalog:</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Move all %1 files (%2) from these results to trash?</source>
-        <translation>Flytta alla %1 filer (%2) från dessa resultat till papperskorgen?</translation>
+        <translation type="vanished">Flytta alla %1 filer (%2) från dessa resultat till papperskorgen?</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Problem moving file: </source>
-        <translation>Problem med att flytta fil: </translation>
+        <translation type="vanished">Problem med att flytta fil: </translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>%1 files were moved to trash, out of %2 files from the results.</source>
-        <translation>%1 filer flyttades till papperskorgen, av %2 filer från resultaten.</translation>
+        <translation type="vanished">%1 filer flyttades till papperskorgen, av %2 filer från resultaten.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Moving a list of folders to Trash is not available.</source>
-        <translation>Att flytta en lista med mappar till papperskorgen är inte tillgängligt.</translation>
+        <translation type="vanished">Att flytta en lista med mappar till papperskorgen är inte tillgängligt.</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Delete permanently all %1 files (%2) from these results?</source>
-        <translation>Ta bort permanent alla %1 filer (%2) från dessa resultat?</translation>
+        <translation type="vanished">Ta bort permanent alla %1 filer (%2) från dessa resultat?</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>%1 files were deleted, out of %2 files from the results.</source>
-        <translation>%1 filer togs bort, av %2 filer från resultaten.</translation>
+        <translation type="vanished">%1 filer togs bort, av %2 filer från resultaten.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Deleting a list of folders is not available.</source>
-        <translation>Att ta bort en lista med mappar är inte tillgängligt.</translation>
+        <translation type="vanished">Att ta bort en lista med mappar är inte tillgängligt.</translation>
     </message>
     <message>
-        <location line="+47"/>
         <source>Matched</source>
-        <translation>Matchade</translation>
+        <translation type="vanished">Matchade</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mismatched</source>
-        <translation>Ej matchade</translation>
+        <translation type="vanished">Ej matchade</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Calculated</source>
-        <translation>Beräknade</translation>
+        <translation type="vanished">Beräknade</translation>
     </message>
     <message>
-        <location line="+46"/>
         <source>Updated</source>
-        <translation>Uppdaterade</translation>
+        <translation type="vanished">Uppdaterade</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skipped</source>
-        <translation>Överhoppade</translation>
+        <translation type="vanished">Överhoppade</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Create a catalog from these results?&lt;br/&gt;- Yes: create a &lt;b&gt;Catalog&lt;/b&gt; to store the results and use it to refine your search,&lt;br/&gt;- No:  export results to a &lt;b&gt;csv file&lt;/b&gt;.</source>
-        <translation>Skapa en katalog från dessa resultat?&lt;br/&gt;- Ja: skapa en &lt;b&gt;Katalog&lt;/b&gt; för att lagra resultaten och använd den för att förfina din sökning,&lt;br/&gt;- Nej: exportera resultat till en &lt;b&gt;csv-fil&lt;/b&gt;.</translation>
+        <translation type="vanished">Skapa en katalog från dessa resultat?&lt;br/&gt;- Ja: skapa en &lt;b&gt;Katalog&lt;/b&gt; för att lagra resultaten och använd den för att förfina din sökning,&lt;br/&gt;- Nej: exportera resultat till en &lt;b&gt;csv-fil&lt;/b&gt;.</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>search_results</source>
-        <translation>sökresultat</translation>
+        <translation type="vanished">sökresultat</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Search Results</source>
-        <translation>Sökresultat</translation>
+        <translation type="vanished">Sökresultat</translation>
     </message>
     <message>
-        <location line="+204"/>
         <source>Text Phrase selected</source>
-        <translation>Textfras vald</translation>
+        <translation type="vanished">Textfras vald</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Phrase</source>
-        <translation>Textfras</translation>
+        <translation type="vanished">Textfras</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Criteria</source>
-        <translation>Textkriterier</translation>
+        <translation type="vanished">Textkriterier</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Search In</source>
-        <translation>Textsökning i</translation>
+        <translation type="vanished">Textsökning i</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Case Sensitive</source>
-        <translation>Skiftlägeskänslig</translation>
+        <translation type="vanished">Skiftlägeskänslig</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Exclude</source>
-        <translation>Textuteslutning</translation>
+        <translation type="vanished">Textuteslutning</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Criteria selected</source>
-        <translation>Filkriterier valda</translation>
+        <translation type="vanished">Filkriterier valda</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Type selected</source>
-        <translation>Filtyp vald</translation>
+        <translation type="vanished">Filtyp vald</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>File Size selected</source>
-        <translation>Filstorlek vald</translation>
+        <translation type="vanished">Filstorlek vald</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min</source>
-        <translation>Filstorlek min</translation>
+        <translation type="vanished">Filstorlek min</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min Unit</source>
-        <translation>Filstorlek min enhet</translation>
+        <translation type="vanished">Filstorlek min enhet</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max</source>
-        <translation>Filstorlek max</translation>
+        <translation type="vanished">Filstorlek max</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max Unit</source>
-        <translation>Filstorlek max enhet</translation>
+        <translation type="vanished">Filstorlek max enhet</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified selected</source>
-        <translation>Ändringsdatum valt</translation>
+        <translation type="vanished">Ändringsdatum valt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Min</source>
-        <translation>Ändringsdatum min</translation>
+        <translation type="vanished">Ändringsdatum min</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Max</source>
-        <translation>Ändringsdatum max</translation>
+        <translation type="vanished">Ändringsdatum max</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates selected</source>
-        <translation>Dubbletter valda</translation>
+        <translation type="vanished">Dubbletter valda</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>Dubbletter namn</translation>
+        <translation type="vanished">Dubbletter namn</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>Dubbletter storlek</translation>
+        <translation type="vanished">Dubbletter storlek</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>Dubbletter ändringsdatum</translation>
+        <translation type="vanished">Dubbletter ändringsdatum</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences selected</source>
-        <translation>Skillnader valda</translation>
+        <translation type="vanished">Skillnader valda</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Name</source>
-        <translation>Skillnader namn</translation>
+        <translation type="vanished">Skillnader namn</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Size</source>
-        <translation>Skillnader storlek</translation>
+        <translation type="vanished">Skillnader storlek</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Date Modified</source>
-        <translation>Skillnader ändringsdatum</translation>
+        <translation type="vanished">Skillnader ändringsdatum</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Catalogs</source>
-        <translation>Skillnader kataloger</translation>
+        <translation type="vanished">Skillnader kataloger</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Folders selected</source>
-        <translation>Mappar valda</translation>
+        <translation type="vanished">Mappar valda</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Show Folders</source>
-        <translation>Visa mappar</translation>
+        <translation type="vanished">Visa mappar</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Etikett vald</translation>
+        <translation type="vanished">Etikett vald</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Selected Location</source>
-        <translation>Vald plats</translation>
+        <translation type="vanished">Vald plats</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Storage</source>
-        <translation>Vald lagring</translation>
+        <translation type="vanished">Vald lagring</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Catalog</source>
-        <translation>Vald katalog</translation>
+        <translation type="vanished">Vald katalog</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Catalog selected</source>
-        <translation>Sökkatalog vald</translation>
+        <translation type="vanished">Sökkatalog vald</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Folder selected</source>
-        <translation>Sökmapp vald</translation>
+        <translation type="vanished">Sökmapp vald</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Folder</source>
-        <translation>Vald mapp</translation>
+        <translation type="vanished">Vald mapp</translation>
     </message>
     <message>
         <source>Search Directory selected</source>
@@ -5058,19 +4093,16 @@ Denna åtgärd kan inte ångras.</translation>
         <translation type="vanished">Vald katalog</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Device ID List</source>
-        <translation>Vald enhets-ID-lista</translation>
+        <translation type="vanished">Vald enhets-ID-lista</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-665"/>
         <source>Always keep one back of each catalog</source>
-        <translation>Behåll alltid en säkerhetskopia av varje katalog</translation>
+        <translation type="vanished">Behåll alltid en säkerhetskopia av varje katalog</translation>
     </message>
     <message>
-        <location line="-5024"/>
         <source>Used</source>
-        <translation>Använt</translation>
+        <translation type="vanished">Använt</translation>
     </message>
     <message>
         <source>Remove this directory</source>
@@ -5081,520 +4113,370 @@ Denna åtgärd kan inte ångras.</translation>
         <translation type="vanished">Välj katalog att undanta</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the folder to be cataloged in this new catalog</source>
-        <translation>Välj mappen som ska katalogiseras i denna nya katalog</translation>
+        <translation type="vanished">Välj mappen som ska katalogiseras i denna nya katalog</translation>
     </message>
     <message>
-        <location line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
         <source>Select the folder to exclude</source>
-        <translation>Välj mapp att undanta</translation>
+        <translation type="vanished">Välj mapp att undanta</translation>
     </message>
     <message>
-        <location line="-77"/>
-        <location line="+103"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+35"/>
         <source>Remove</source>
-        <translation>Ta bort</translation>
+        <translation type="vanished">Ta bort</translation>
     </message>
     <message>
-        <location line="+48"/>
         <source>Provide a name for this new catalog.&lt;br/&gt;</source>
-        <translation>Ange ett namn för denna nya katalog.&lt;br/&gt;</translation>
+        <translation type="vanished">Ange ett namn för denna nya katalog.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>Ange en sökväg för denna nya katalog.&lt;br/&gt;</translation>
+        <translation type="vanished">Ange en sökväg för denna nya katalog.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>Välj en lagring för denna nya katalog.&lt;br/&gt;(Urvalspanel till vänster och rullgardinslista)</translation>
+        <translation type="vanished">Välj en lagring för denna nya katalog.&lt;br/&gt;(Urvalspanel till vänster och rullgardinslista)</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>The source folder does not exist.</source>
-        <translation>Källmappen finns inte.</translation>
+        <translation type="vanished">Källmappen finns inte.</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>Det finns redan en katalog med detta namn:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">Det finns redan en katalog med detta namn:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-940"/>
         <source>Choose a different name and try again.</source>
-        <translation>Välj ett annat namn och försök igen.</translation>
+        <translation type="vanished">Välj ett annat namn och försök igen.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+5580"/>
         <source>Check at start up</source>
-        <translation>Kontrollera vid uppstart</translation>
+        <translation type="vanished">Kontrollera vid uppstart</translation>
     </message>
     <message>
         <source>Include Hidden Files</source>
         <translation type="vanished">Inkludera dolda filer</translation>
     </message>
     <message>
-        <location line="-4643"/>
         <source>Save</source>
-        <translation>Spara</translation>
+        <translation type="vanished">Spara</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Välkommen till Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Det verkar som detta är första körningen.&lt;br/&gt;&lt;br/&gt;Följande inställningar har tillämpats:&lt;br/&gt; - Språk: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Du kan ändra dessa i fliken %3.</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Välkommen till Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Det verkar som detta är första körningen.&lt;br/&gt;&lt;br/&gt;Följande inställningar har tillämpats:&lt;br/&gt; - Språk: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Du kan ändra dessa i fliken %3.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1112"/>
         <source>Snapshot</source>
-        <translation>Ögonblicksbild</translation>
+        <translation type="vanished">Ögonblicksbild</translation>
     </message>
     <message>
-        <location line="+3285"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-144"/>
-        <location line="+347"/>
-        <location line="+764"/>
         <source>Source</source>
-        <translation>Källa</translation>
+        <translation type="vanished">Källa</translation>
     </message>
     <message>
-        <location line="-3246"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update all the catalogs that are active, if the device is available.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Uppdatera alla kataloger som är aktiva, om enheten är tillgänglig.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Uppdatera alla kataloger som är aktiva, om enheten är tillgänglig.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1289"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Import a list of volumes from VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Importera en lista med volymer från VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Importera en lista med volymer från VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-200"/>
-        <location line="+3286"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
-        <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
-        <location line="+107"/>
-        <location line="+9"/>
-        <location line="+127"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-96"/>
-        <location line="+18"/>
-        <location line="+49"/>
         <source>Cancel</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+441"/>
         <source>This is version: v%1 &lt;br/&gt;&lt;br/&gt;A new version is available: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Find the list of new features in the &lt;a href=&apos;%3&apos;&gt;Release Notes&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Do you want to download it?</source>
-        <translation>Detta är version: v%1 &lt;br/&gt;&lt;br/&gt;En ny version är tillgänglig: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Hitta listan över nya funktioner i &lt;a href=&apos;%3&apos;&gt;Versionsanteckningarna&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Vill du ladda ner den?</translation>
+        <translation type="vanished">Detta är version: v%1 &lt;br/&gt;&lt;br/&gt;En ny version är tillgänglig: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Hitta listan över nya funktioner i &lt;a href=&apos;%3&apos;&gt;Versionsanteckningarna&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Vill du ladda ner den?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-3664"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1158"/>
         <source>Storage ID</source>
-        <translation>Lagrings-ID</translation>
+        <translation type="vanished">Lagrings-ID</translation>
     </message>
     <message>
-        <location line="-895"/>
-        <location line="+991"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update the selected catalog&apos;s files, if the device is available&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Uppdatera den valda katalogens filer, om enheten är tillgänglig&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Uppdatera den valda katalogens filer, om enheten är tillgänglig&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Directory</source>
         <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
-        <translation>Rensa söktexten från tecken som _ - . ,</translation>
+        <translation type="vanished">Rensa söktexten från tecken som _ - . ,</translation>
     </message>
     <message>
-        <location line="+1410"/>
         <source>Duplicates on</source>
-        <translation>Dubbletter på</translation>
+        <translation type="vanished">Dubbletter på</translation>
     </message>
     <message>
-        <location line="+95"/>
-        <location line="+709"/>
         <source>Date Modified</source>
-        <translation>Ändringsdatum</translation>
+        <translation type="vanished">Ändringsdatum</translation>
     </message>
     <message>
-        <location line="+8094"/>
         <source>Verify if a new version of Katalog is available when starting the app.</source>
-        <translation>Kontrollera om en ny version av Katalog är tillgänglig när appen startas.</translation>
+        <translation type="vanished">Kontrollera om en ny version av Katalog är tillgänglig när appen startas.</translation>
     </message>
     <message>
-        <location line="-6043"/>
         <source>Show/Hide search history</source>
-        <translation>Visa/dölj sökhistorik</translation>
+        <translation type="vanished">Visa/dölj sökhistorik</translation>
     </message>
     <message>
-        <location line="-4483"/>
         <source>Search criteria</source>
-        <translation>Sökkriterier</translation>
+        <translation type="vanished">Sökkriterier</translation>
     </message>
     <message>
-        <location line="+4008"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>Etikett</translation>
+        <translation type="vanished">Etikett</translation>
     </message>
     <message>
-        <location line="+147"/>
         <source>View more statitics about the results</source>
-        <translation>Visa mer statistik om resultaten</translation>
+        <translation type="vanished">Visa mer statistik om resultaten</translation>
     </message>
     <message>
-        <location line="+359"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1777"/>
-        <location line="+13"/>
         <source>Search history</source>
-        <translation>Sökhistorik</translation>
+        <translation type="vanished">Sökhistorik</translation>
     </message>
     <message>
         <source>&lt;br/&gt;&lt;br/&gt;On the next screen, pick an existing Collection folder or create a new one.</source>
         <translation type="vanished">&lt;br/&gt;&lt;br/&gt;På nästa skärm, välj en befintlig samlingsmapp eller skapa en ny.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-434"/>
         <source>Open existing...</source>
-        <translation>Öppna befintlig...</translation>
+        <translation type="vanished">Öppna befintlig...</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Create new...</source>
-        <translation>Skapa ny...</translation>
+        <translation type="vanished">Skapa ny...</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
         <source>Select the folder for this collection</source>
-        <translation>Välj mappen för denna samling</translation>
+        <translation type="vanished">Välj mappen för denna samling</translation>
     </message>
     <message>
-        <location line="+75"/>
-        <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>Välj eller skapa en databasfil för denna samling</translation>
+        <translation type="vanished">Välj eller skapa en databasfil för denna samling</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+6"/>
         <source>Database files (*.db)</source>
-        <translation>Databasfiler (*.db)</translation>
+        <translation type="vanished">Databasfiler (*.db)</translation>
     </message>
     <message>
-        <location line="+36"/>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
-        <translation>Det gick inte att öppna databasfilen: %1</translation>
+        <translation type="vanished">Det gick inte att öppna databasfilen: %1</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;br/&gt;&lt;b&gt;Ready to create a file catalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Redo att skapa en filkatalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Redo att skapa en filkatalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Välj en hel enhet eller mapp, &lt;br/&gt;2- välj alternativ, och &lt;br/&gt;3- klicka &apos;Skapa&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Välj en hel enhet eller mapp, &lt;br/&gt;2- välj alternativ, och &lt;br/&gt;3- klicka &apos;Skapa&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation type="vanished">1- Välj en hel enhet eller katalog, &lt;br/&gt;2- välj alternativ, och &lt;br/&gt;3- klicka &apos;Skapa&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
         <source>Show/Hide search criteria</source>
-        <translation>Visa/dölj sökkriterier</translation>
+        <translation type="vanished">Visa/dölj sökkriterier</translation>
     </message>
     <message>
-        <location line="-353"/>
         <source>Search in connected drives</source>
-        <translation>Sök i anslutna enheter</translation>
+        <translation type="vanished">Sök i anslutna enheter</translation>
     </message>
     <message>
-        <location line="-36"/>
         <source>Search in file catalogs</source>
-        <translation>Sök i filkataloger</translation>
+        <translation type="vanished">Sök i filkataloger</translation>
     </message>
     <message>
-        <location line="+1198"/>
         <source>exclude</source>
-        <translation>uteslut</translation>
+        <translation type="vanished">uteslut</translation>
     </message>
     <message>
-        <location line="+4590"/>
         <source>is full device</source>
-        <translation>är hellenhet</translation>
+        <translation type="vanished">är hellenhet</translation>
     </message>
     <message>
-        <location line="+1695"/>
         <source>catalog is for the full device</source>
-        <translation>katalogen är för hela enheten</translation>
+        <translation type="vanished">katalogen är för hela enheten</translation>
     </message>
     <message>
-        <location line="-5438"/>
-        <location line="+706"/>
         <source>Choose to search duplicates based on the next criteria</source>
-        <translation>Välj att söka dubbletter baserat på nästa kriterier</translation>
+        <translation type="vanished">Välj att söka dubbletter baserat på nästa kriterier</translation>
     </message>
     <message>
-        <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Välj att använda etiketter för att filtrera resultat</translation>
+        <translation type="vanished">Välj att använda etiketter för att filtrera resultat</translation>
     </message>
     <message>
-        <location line="-3297"/>
         <source>case sensitive</source>
-        <translation>skiftlägeskänslig</translation>
+        <translation type="vanished">skiftlägeskänslig</translation>
     </message>
     <message>
-        <location line="-3"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The results should match exactly the text (sensitive to capitalization of letters)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Resultaten ska matcha texten exakt (känslig för versaler och gemener)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Resultaten ska matcha texten exakt (känslig för versaler och gemener)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+9284"/>
-        <location line="+23"/>
         <source>Preload last selected catalogs at start-up to accelerate next search</source>
-        <translation>Förladda senast valda kataloger vid uppstart för att påskynda nästa sökning</translation>
+        <translation type="vanished">Förladda senast valda kataloger vid uppstart för att påskynda nästa sökning</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
-        <translation>Flytta fil till papperskorg</translation>
+        <translation type="vanished">Flytta fil till papperskorg</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location line="+33"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-2"/>
-        <location line="+739"/>
-        <location line="+64"/>
-        <location line="+536"/>
-        <location line="+39"/>
         <source>Confirmation</source>
-        <translation>Bekräftelse</translation>
+        <translation type="vanished">Bekräftelse</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+3"/>
-        <location line="+35"/>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-627"/>
-        <location line="+64"/>
         <source>Warning</source>
-        <translation>Varning</translation>
+        <translation type="vanished">Varning</translation>
     </message>
     <message>
-        <location line="-41"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-67"/>
         <source>Moved to trash:&lt;br/&gt;</source>
-        <translation>Flyttad till papperskorg:&lt;br/&gt;</translation>
+        <translation type="vanished">Flyttad till papperskorg:&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Move to trash failed.</source>
-        <translation>Flytt till papperskorg misslyckades.</translation>
+        <translation type="vanished">Flytt till papperskorg misslyckades.</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+61"/>
         <source>Deleted.</source>
-        <translation>Borttagen.</translation>
+        <translation type="vanished">Borttagen.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Failed to delete.</source>
-        <translation>Misslyckades att ta bort.</translation>
+        <translation type="vanished">Misslyckades att ta bort.</translation>
     </message>
     <message>
-        <location line="-182"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-214"/>
         <source>Delete file</source>
-        <translation>Ta bort fil</translation>
+        <translation type="vanished">Ta bort fil</translation>
     </message>
     <message>
-        <location line="+138"/>
         <source>Move
 %1
 to the trash?</source>
-        <translation>Flytta
+        <translation type="vanished">Flytta
 %1
 till papperskorgen?</translation>
     </message>
     <message>
-        <location line="+33"/>
         <source>&lt;span style=&apos;color:red;&apos;&gt;DELETE&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</source>
-        <translation>&lt;span style=&apos;color:red;&apos;&gt;TA BORT&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
+        <translation type="vanished">&lt;span style=&apos;color:red;&apos;&gt;TA BORT&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
     </message>
     <message>
-        <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Sätt etikett på denna mapp</translation>
+        <translation type="vanished">Sätt etikett på denna mapp</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
         <source>Selection</source>
-        <translation>Urval</translation>
+        <translation type="vanished">Urval</translation>
     </message>
     <message>
-        <location line="-249"/>
-        <location line="+25"/>
-        <location line="+6650"/>
-        <location line="+25"/>
         <source>Expand 1 level, 2 levels, or collapse</source>
-        <translation>Expandera 1 nivå, 2 nivåer eller kollaps</translation>
+        <translation type="vanished">Expandera 1 nivå, 2 nivåer eller kollaps</translation>
     </message>
     <message>
-        <location line="+1885"/>
         <source>all records</source>
-        <translation>alla poster</translation>
+        <translation type="vanished">alla poster</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+36"/>
         <source>updates only</source>
-        <translation>endast uppdateringar</translation>
+        <translation type="vanished">endast uppdateringar</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>snapshots only</source>
-        <translation>endast ögonblicksbilder</translation>
+        <translation type="vanished">endast ögonblicksbilder</translation>
     </message>
     <message>
-        <location line="-5967"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
-        <location line="+5743"/>
         <source>Device</source>
-        <translation>Enhet</translation>
+        <translation type="vanished">Enhet</translation>
     </message>
     <message>
         <source>Delete selected</source>
         <translation type="vanished">Ta bort valda</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>as Source</source>
-        <translation>som källa</translation>
+        <translation type="vanished">som källa</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>as Target</source>
-        <translation>som mål</translation>
+        <translation type="vanished">som mål</translation>
     </message>
     <message>
-        <location line="+660"/>
         <source>Select Source catalog</source>
-        <translation>Välj källkatalog</translation>
+        <translation type="vanished">Välj källkatalog</translation>
     </message>
     <message>
-        <location line="+53"/>
         <source>Select Target catalog</source>
-        <translation>Välj målkatalog</translation>
+        <translation type="vanished">Välj målkatalog</translation>
     </message>
     <message>
-        <location line="+522"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>Samlingsdata sparas till .idx eller .csv-filer lokalt på datorn.</translation>
+        <translation type="vanished">Samlingsdata sparas till .idx eller .csv-filer lokalt på datorn.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>The database is in Memory only (RAM).</source>
-        <translation>Databasen finns endast i minnet (RAM).</translation>
+        <translation type="vanished">Databasen finns endast i minnet (RAM).</translation>
     </message>
     <message>
-        <location line="+797"/>
         <source>Katalog Colors</source>
         <extracomment>With some custom colors, for desktop light or dark theme.</extracomment>
-        <translation>Katalog-färger</translation>
+        <translation type="vanished">Katalog-färger</translation>
     </message>
     <message>
-        <location line="+107"/>
         <source>Language &amp; Theme</source>
-        <translation>Språk &amp; tema</translation>
+        <translation type="vanished">Språk &amp; tema</translation>
     </message>
     <message>
-        <location line="-1221"/>
         <source>Open Settings file</source>
-        <translation>Öppna inställningsfil</translation>
+        <translation type="vanished">Öppna inställningsfil</translation>
     </message>
     <message>
-        <location line="-2781"/>
         <source>Display folders</source>
-        <translation>Visa mappar</translation>
+        <translation type="vanished">Visa mappar</translation>
     </message>
     <message>
         <source>and all sub-folders</source>
         <translation type="vanished">och alla undermappar</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Order folders first</source>
-        <translation>Ordna mappar först</translation>
+        <translation type="vanished">Ordna mappar först</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+151"/>
         <source>Copy folder name</source>
-        <translation>Kopiera mappnamn</translation>
+        <translation type="vanished">Kopiera mappnamn</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Move folder to Trash</source>
-        <translation>Flytta mapp till papperskorg</translation>
+        <translation type="vanished">Flytta mapp till papperskorg</translation>
     </message>
     <message>
-        <location line="+547"/>
-        <location filename="../core/search.cpp" line="+1"/>
+        <location line="+1"/>
         <source>orderValue</source>
         <translation>ordningsvärde</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1664"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-244"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Device Type</source>
-        <translation>Enhetstyp</translation>
+        <translation type="vanished">Enhetstyp</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-356"/>
         <source>The selected catalog contains more than %1 files.&lt;br/&gt;It may take several minutes to open.&lt;br/&gt;Continue?</source>
-        <translation>Den valda katalogen innehåller mer än %1 filer.&lt;br/&gt;Det kan ta flera minuter att öppna.&lt;br/&gt;Fortsätt?</translation>
+        <translation type="vanished">Den valda katalogen innehåller mer än %1 filer.&lt;br/&gt;Det kan ta flera minuter att öppna.&lt;br/&gt;Fortsätt?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+4973"/>
-        <location line="+753"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="-2"/>
         <source>Memory</source>
-        <translation>Minne</translation>
+        <translation type="vanished">Minne</translation>
     </message>
     <message>
         <source>Use the Text criteria in the Search</source>
         <translation type="vanished">Använd textkriterier i sökningen</translation>
     </message>
     <message>
-        <location line="-8509"/>
         <source>Differences on</source>
-        <translation>Skillnader på</translation>
+        <translation type="vanished">Skillnader på</translation>
     </message>
     <message>
         <source>Catalog 1</source>
@@ -5605,53 +4487,40 @@ till papperskorgen?</translation>
         <translation type="vanished">Katalog2</translation>
     </message>
     <message>
-        <location line="-2236"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-439"/>
         <source>File name</source>
-        <translation>Filnamn</translation>
+        <translation type="vanished">Filnamn</translation>
     </message>
     <message>
-        <location line="+832"/>
         <source>File criteria</source>
-        <translation>Filkriterier</translation>
+        <translation type="vanished">Filkriterier</translation>
     </message>
     <message>
-        <location line="+2900"/>
         <source>Folder criteria</source>
-        <translation>Mappkriterier</translation>
+        <translation type="vanished">Mappkriterier</translation>
     </message>
     <message>
-        <location line="+4368"/>
         <source>Graphic Start Date</source>
-        <translation>Grafik startdatum</translation>
+        <translation type="vanished">Grafik startdatum</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>Select date</source>
-        <translation>Välj datum</translation>
+        <translation type="vanished">Välj datum</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1017"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+263"/>
-        <location line="+594"/>
-        <location line="+14"/>
-        <location line="+20"/>
         <source>Include Metadata</source>
-        <translation>Inkludera metadata</translation>
+        <translation type="vanished">Inkludera metadata</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+272"/>
         <source>Local disk</source>
-        <translation>Lokal disk</translation>
+        <translation type="vanished">Lokal disk</translation>
     </message>
     <message>
         <source>The directory does not exist. Create it?</source>
         <translation type="vanished">Katalogen existerar inte. Skapa den?</translation>
     </message>
     <message>
-        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
-        <translation>Databasfilen existerar inte. Skapa den?</translation>
+        <translation type="vanished">Databasfilen existerar inte. Skapa den?</translation>
     </message>
     <message>
         <source>Collection Upgrade Required</source>
@@ -5702,358 +4571,245 @@ till papperskorgen?</translation>
         <translation type="vanished">Avsluta applikation</translation>
     </message>
     <message>
-        <location line="+345"/>
         <source>Select the database to open:</source>
-        <translation>Välj databasen att öppna:</translation>
+        <translation type="vanished">Välj databasen att öppna:</translation>
     </message>
     <message>
-        <location line="-244"/>
         <source>Select the database to create and open:</source>
-        <translation>Välj databasen att skapa och öppna:</translation>
+        <translation type="vanished">Välj databasen att skapa och öppna:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+58"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+6"/>
-        <location line="+399"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+319"/>
         <source>Catalogs with results</source>
-        <translation>Kataloger med resultat</translation>
+        <translation type="vanished">Kataloger med resultat</translation>
     </message>
     <message>
-        <location line="+71"/>
         <source>Some changes in the Storage device list have not been saved.&lt;br/&gt;Save and exit, discard and exit, or cancel exit?</source>
-        <translation>Vissa ändringar i lagringsenhetslistam har inte sparats.&lt;br/&gt;Spara och avsluta, kasta och avsluta, eller avbryt avslutning?</translation>
+        <translation type="vanished">Vissa ändringar i lagringsenhetslistam har inte sparats.&lt;br/&gt;Spara och avsluta, kasta och avsluta, eller avbryt avslutning?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+276"/>
         <source> Physical Group</source>
-        <translation> Fysisk grupp</translation>
+        <translation type="vanished"> Fysisk grupp</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Virtual device</source>
-        <translation>Virtuell enhet</translation>
+        <translation type="vanished">Virtuell enhet</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Ta bort denna etikett</translation>
+        <translation type="vanished">Ta bort denna etikett</translation>
     </message>
     <message>
         <source>Catalog with results</source>
         <translation type="vanished">Katalog med resultat</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+432"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1222"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <location filename="../core/device.cpp" line="-1"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mapping Name</source>
-        <translation>Mappningsnamn</translation>
+        <translation type="vanished">Mappningsnamn</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Source ID</source>
-        <translation>Käll-ID</translation>
+        <translation type="vanished">Käll-ID</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2242"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Active</source>
-        <translation>Aktiv</translation>
+        <translation type="vanished">Aktiv</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+189"/>
         <source>Files</source>
-        <translation>Filer</translation>
+        <translation type="vanished">Filer</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+7"/>
         <source>Date Updated</source>
-        <translation>Datum uppdaterad</translation>
+        <translation type="vanished">Datum uppdaterad</translation>
     </message>
     <message>
-        <location line="-6"/>
         <source>Target ID</source>
-        <translation>Mål-ID</translation>
+        <translation type="vanished">Mål-ID</translation>
     </message>
     <message>
-        <location line="-1116"/>
-        <location line="+347"/>
-        <location line="+770"/>
         <source>Target</source>
-        <translation>Mål</translation>
+        <translation type="vanished">Mål</translation>
     </message>
     <message>
-        <location line="-1221"/>
-        <location line="+1290"/>
         <source>Run Archive</source>
-        <translation>Kör arkiv</translation>
+        <translation type="vanished">Kör arkiv</translation>
     </message>
     <message>
-        <location line="-1285"/>
-        <location line="+1288"/>
         <source>Preview Archive</source>
-        <translation>Förhandsgranska arkiv</translation>
+        <translation type="vanished">Förhandsgranska arkiv</translation>
     </message>
     <message>
-        <location line="-1273"/>
         <source>Invert (swap source and target)</source>
-        <translation>Invertera (byt källa och mål)</translation>
+        <translation type="vanished">Invertera (byt källa och mål)</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+114"/>
-        <location line="+236"/>
-        <location line="+467"/>
         <source>Select a mapping first.</source>
-        <translation>Välj en länk först.</translation>
+        <translation type="vanished">Välj en länk först.</translation>
     </message>
     <message>
-        <location line="-795"/>
-        <location line="+111"/>
-        <location line="+236"/>
         <source>Both source and target must be Catalog devices.</source>
-        <translation>Källa och mål måste vara katalogenheter.</translation>
+        <translation type="vanished">Källa och mål måste vara katalogenheter.</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+65"/>
         <source>Replicate</source>
-        <translation>Replikera</translation>
+        <translation type="vanished">Replikera</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location line="+347"/>
         <source>%1 not available</source>
-        <translation>%1 inte tillgänglig</translation>
+        <translation type="vanished">%1 inte tillgänglig</translation>
     </message>
     <message>
-        <location line="-336"/>
-        <location line="+93"/>
-        <location line="+255"/>
         <source>A catalog update is already in progress. Please wait and try again.</source>
-        <translation>En kataloguppdatering pågår redan. Vänta och försök igen.</translation>
+        <translation type="vanished">En kataloguppdatering pågår redan. Vänta och försök igen.</translation>
     </message>
     <message>
-        <location line="-293"/>
         <source>Created</source>
-        <translation>Skapad</translation>
+        <translation type="vanished">Skapad</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Already existing</source>
-        <translation>Finns redan</translation>
+        <translation type="vanished">Finns redan</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+666"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-361"/>
-        <location line="+47"/>
         <source>Errors</source>
-        <translation>Fel</translation>
+        <translation type="vanished">Fel</translation>
     </message>
     <message>
-        <location line="-232"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Move</source>
-        <translation>Flytta</translation>
+        <translation type="vanished">Flytta</translation>
     </message>
     <message>
-        <location line="-326"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Copy</source>
-        <translation>Kopiera</translation>
+        <translation type="vanished">Kopiera</translation>
     </message>
     <message>
-        <location line="-325"/>
-        <location line="+254"/>
         <source>Already in target</source>
-        <translation>Finns redan i målet</translation>
+        <translation type="vanished">Finns redan i målet</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+8"/>
         <source>%1s</source>
-        <translation>%1s</translation>
+        <translation type="vanished">%1s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1m %2s</source>
-        <translation>%1m %2s</translation>
+        <translation type="vanished">%1m %2s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1h %2m</source>
-        <translation>%1h %2m</translation>
+        <translation type="vanished">%1h %2m</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>Moving</source>
-        <translation>Flyttar</translation>
+        <translation type="vanished">Flyttar</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Copying</source>
-        <translation>Kopierar</translation>
+        <translation type="vanished">Kopierar</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+1"/>
         <source>%1</source>
-        <translation>%1</translation>
+        <translation type="vanished">%1</translation>
     </message>
     <message>
-        <location line="+74"/>
-        <location line="+143"/>
         <source>Status</source>
-        <translation>Status</translation>
+        <translation type="vanished">Status</translation>
     </message>
     <message>
-        <location line="-128"/>
         <source>Moved</source>
-        <translation>Flyttad</translation>
+        <translation type="vanished">Flyttad</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location line="+33"/>
         <source>Archived</source>
-        <translation>Arkiverad</translation>
+        <translation type="vanished">Arkiverad</translation>
     </message>
     <message>
-        <location line="-25"/>
-        <location line="+132"/>
         <source>Conflict</source>
-        <translation>Konflikt</translation>
+        <translation type="vanished">Konflikt</translation>
     </message>
     <message>
-        <location line="-124"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-173"/>
-        <location line="+64"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+73"/>
-        <location line="+35"/>
         <source>Error</source>
-        <translation>Fel</translation>
+        <translation type="vanished">Fel</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Report</source>
-        <translation>Rapport</translation>
+        <translation type="vanished">Rapport</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location line="+23"/>
         <source>Conflicts</source>
-        <translation>Konflikter</translation>
+        <translation type="vanished">Konflikter</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
-        <translation>Otillräckligt diskutrymme - Krävs: %1, Tillgängligt: %2, Saknas: %3</translation>
+        <translation type="vanished">Otillräckligt diskutrymme - Krävs: %1, Tillgängligt: %2, Saknas: %3</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Low target space: %1 remaining after operation</source>
-        <translation>Lågt målutrymme: %1 kvar efter åtgärden</translation>
+        <translation type="vanished">Lågt målutrymme: %1 kvar efter åtgärden</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>File Name</source>
-        <translation>Filnamn</translation>
+        <translation type="vanished">Filnamn</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source> — source &amp; target offline</source>
-        <translation> — källa &amp; mål offline</translation>
+        <translation type="vanished"> — källa &amp; mål offline</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — source offline</source>
-        <translation> — källa offline</translation>
+        <translation type="vanished"> — källa offline</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — target offline</source>
-        <translation> — mål offline</translation>
+        <translation type="vanished"> — mål offline</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Preview</source>
-        <translation>Förhandsgranska</translation>
+        <translation type="vanished">Förhandsgranska</translation>
     </message>
     <message>
-        <location line="+247"/>
         <source>Copy mode</source>
-        <translation>Kopieringsläge</translation>
+        <translation type="vanished">Kopieringsläge</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Source mode</source>
-        <translation>Källäge</translation>
+        <translation type="vanished">Källäge</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Size Diff.</source>
-        <translation>Storleksskillnad</translation>
+        <translation type="vanished">Storleksskillnad</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Size Diff.(%)</source>
-        <translation>Storleksskillnad (%)</translation>
+        <translation type="vanished">Storleksskillnad (%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.</source>
-        <translation>Filskillnad</translation>
+        <translation type="vanished">Filskillnad</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.(%)</source>
-        <translation>Filskillnad (%)</translation>
+        <translation type="vanished">Filskillnad (%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Diff.</source>
-        <translation>Datumskillnad</translation>
+        <translation type="vanished">Datumskillnad</translation>
     </message>
     <message>
-        <location line="+70"/>
         <source>Parent Device</source>
-        <translation>Föräldraenhet</translation>
+        <translation type="vanished">Föräldraenhet</translation>
     </message>
     <message>
-        <location line="+168"/>
         <source>Select a source catalog first.</source>
-        <translation>Välj en källkatalog först.</translation>
+        <translation type="vanished">Välj en källkatalog först.</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Select a target catalog first.</source>
-        <translation>Välj en målkatalog först.</translation>
+        <translation type="vanished">Välj en målkatalog först.</translation>
     </message>
     <message>
         <source>Populate the lists first (One or both device lists are empty).</source>
@@ -6076,164 +4832,125 @@ till papperskorgen?</translation>
         <translation type="vanished">Tomt enhets-ID.</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Provide a mapping name.</source>
-        <translation>Ange ett mappningsnamn.</translation>
+        <translation type="vanished">Ange ett mappningsnamn.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
-        <translation>Välj en annan källa eller mål (en enhet ska inte mappas till sig själv).</translation>
+        <translation type="vanished">Välj en annan källa eller mål (en enhet ska inte mappas till sig själv).</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-100"/>
         <source>Virtual Group</source>
-        <translation>Virtuell grupp</translation>
+        <translation type="vanished">Virtuell grupp</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>A Virtual device can only be added to another virtual device.&lt;br/&gt;</source>
-        <translation>En virtuell enhet kan endast läggas till i en annan virtuell enhet.&lt;br/&gt;</translation>
+        <translation type="vanished">En virtuell enhet kan endast läggas till i en annan virtuell enhet.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+271"/>
-        <location line="+90"/>
         <source>Filelight</source>
-        <translation>Filelight</translation>
+        <translation type="vanished">Filelight</translation>
     </message>
     <message>
         <source>Split catalog by sub-directory</source>
         <translation type="vanished">Dela katalog efter underkatalog</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by subfolder</source>
-        <translation>Dela katalog efter undermapp</translation>
+        <translation type="vanished">Dela katalog efter undermapp</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Split catalog by file type</source>
-        <translation>Dela katalog efter filtyp</translation>
+        <translation type="vanished">Dela katalog efter filtyp</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Unassign this catalog</source>
-        <translation>Ta bort tilldelning av denna katalog</translation>
+        <translation type="vanished">Ta bort tilldelning av denna katalog</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Delete this catalog</source>
-        <translation>Ta bort denna katalog</translation>
+        <translation type="vanished">Ta bort denna katalog</translation>
     </message>
     <message>
-        <location line="+66"/>
         <source>Unassign this storage</source>
-        <translation>Ta bort tilldelning av denna lagring</translation>
+        <translation type="vanished">Ta bort tilldelning av denna lagring</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Delete this storage</source>
-        <translation>Ta bort denna lagring</translation>
+        <translation type="vanished">Ta bort denna lagring</translation>
     </message>
     <message>
-        <location line="+55"/>
         <source>Add Virtual device</source>
-        <translation>Lägg till virtuell enhet</translation>
+        <translation type="vanished">Lägg till virtuell enhet</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Add Storage device</source>
-        <translation>Lägg till lagringsenhet</translation>
+        <translation type="vanished">Lägg till lagringsenhet</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Assign selected catalog</source>
-        <translation>Tilldela vald katalog</translation>
+        <translation type="vanished">Tilldela vald katalog</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>This Group is necessary to host Storage and Catalogs.&lt;br/&gt;It cannot be deleted.</source>
-        <translation>Denna grupp är nödvändig för att hålla lagring och kataloger.&lt;br/&gt;Den kan inte tas bort.</translation>
+        <translation type="vanished">Denna grupp är nödvändig för att hålla lagring och kataloger.&lt;br/&gt;Den kan inte tas bort.</translation>
     </message>
     <message>
-        <location line="+207"/>
         <source>MIME verification completed successfully.&lt;br/&gt;No mismatches found between file extensions and actual content.</source>
-        <translation>MIME-verifiering slutförd framgångsrikt.&lt;br/&gt;Inga avvikelser hittades mellan filtillägg och faktiskt innehåll.</translation>
+        <translation type="vanished">MIME-verifiering slutförd framgångsrikt.&lt;br/&gt;Inga avvikelser hittades mellan filtillägg och faktiskt innehåll.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>MIME verification completed.&lt;br/&gt;%1 mismatch(es) found between file extensions and actual content.&lt;br/&gt;&lt;br/&gt;Report saved to:&lt;br/&gt;%2</source>
-        <translation>MIME-verifiering slutförd.&lt;br/&gt;%1 avvikelse(r) hittades mellan filtillägg och faktiskt innehåll.&lt;br/&gt;&lt;br/&gt;Rapport sparad i:&lt;br/&gt;%2</translation>
+        <translation type="vanished">MIME-verifiering slutförd.&lt;br/&gt;%1 avvikelse(r) hittades mellan filtillägg och faktiskt innehåll.&lt;br/&gt;&lt;br/&gt;Rapport sparad i:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
-        <translation>MIME-verifiering misslyckades:&lt;br/&gt;%1</translation>
+        <translation type="vanished">MIME-verifiering misslyckades:&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-644"/>
-        <location line="+322"/>
         <source>Search Error</source>
-        <translation>Sökfel</translation>
+        <translation type="vanished">Sökfel</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Mapp</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Katalognamn</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1194"/>
-        <location line="+999"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+150"/>
-        <location line="+42"/>
         <source>Pause</source>
-        <translation>Pausa</translation>
+        <translation type="vanished">Pausa</translation>
     </message>
     <message>
-        <location line="-992"/>
-        <location line="+992"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-28"/>
-        <location line="+30"/>
         <source>Resume</source>
-        <translation>Återuppta</translation>
+        <translation type="vanished">Återuppta</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-19"/>
         <source>Searching...</source>
-        <translation>Söker...</translation>
+        <translation type="vanished">Söker...</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Start a new search</source>
-        <translation>Starta en ny sökning</translation>
+        <translation type="vanished">Starta en ny sökning</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Pause the current search</source>
-        <translation>Pausa aktuell sökning</translation>
+        <translation type="vanished">Pausa aktuell sökning</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Resume the paused search</source>
-        <translation>Återuppta pausad sökning</translation>
+        <translation type="vanished">Återuppta pausad sökning</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Stop the current search</source>
-        <translation>Stoppa aktuell sökning</translation>
+        <translation type="vanished">Stoppa aktuell sökning</translation>
     </message>
     <message>
-        <location line="+232"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
         <location filename="../core/searchprogressmanager.cpp" line="-101"/>
         <location line="+69"/>
@@ -6242,70 +4959,56 @@ till papperskorgen?</translation>
         <translation>Mappar hittade</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>Duplicates found</source>
-        <translation>Dubbletter hittade</translation>
+        <translation type="vanished">Dubbletter hittade</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Differences found</source>
-        <translation>Skillnader hittade</translation>
+        <translation type="vanished">Skillnader hittade</translation>
     </message>
     <message>
-        <location line="+205"/>
         <source>No search results available.</source>
-        <translation>Inga sökresultat tillgängliga.</translation>
+        <translation type="vanished">Inga sökresultat tillgängliga.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Folders Found Statistics</source>
-        <translation>Statistik över hittade mappar</translation>
+        <translation type="vanished">Statistik över hittade mappar</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Files Found Statistics</source>
-        <translation>Statistik över hittade filer</translation>
+        <translation type="vanished">Statistik över hittade filer</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Catalogs processed: %1 of %2</source>
-        <translation>Kataloger behandlade: %1 av %2</translation>
+        <translation type="vanished">Kataloger behandlade: %1 av %2</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>Interrupted Search, incomplete results</source>
-        <translation>Avbruten sökning, ofullständiga resultat</translation>
+        <translation type="vanished">Avbruten sökning, ofullständiga resultat</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+11"/>
         <source>&lt;tr&gt;&lt;td&gt;Files processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Filer behandlade: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;Filer behandlade: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="-5"/>
         <source>&lt;tr&gt;&lt;td&gt;Percentage processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Procent behandlade: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;Procent behandlade: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Folders found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Mappar hittade:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;Mappar hittade:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Files found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Filer hittade:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;Filer hittade:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total size:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Average size: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total storlek:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min storlek:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max storlek:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Genomsnittlig storlek: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min datum:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max datum:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total storlek:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min storlek:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max storlek:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Genomsnittlig storlek: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min datum:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max datum:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>Search completed | Files found: %1</source>
-        <translation>Sökning slutförd | Filer hittade: %1</translation>
+        <translation type="vanished">Sökning slutförd | Filer hittade: %1</translation>
     </message>
     <message>
         <source>Select the directory and file name for his export.</source>
@@ -6336,89 +5039,62 @@ till papperskorgen?</translation>
         <translation type="vanished">Export misslyckades: %1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="-29"/>
         <source>It seems this catalog was not correctly imported or has an old format.&lt;br/&gt;Edit it and make sure it has the following first 2 lines:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copy/paste these lines at the beginning of the file and modify the values after the &gt;:&lt;br/&gt;- the catalogSourcePath is the folder to catalog the files from.&lt;br/&gt;- the catalogFileCount number does not matter as much, it can be updated.&lt;br/&gt;</source>
-        <translation>Det verkar som denna katalog inte importerades korrekt eller har ett gammalt format.&lt;br/&gt;Redigera den och se till att den har följande första 2 rader:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/mappsökväg&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Kopiera/klistra in dessa rader i början av filen och ändra värdena efter &gt;:&lt;br/&gt;- catalogSourcePath är mappen att katalogisera filerna från.&lt;br/&gt;- catalogFileCount-numret spelar inte lika stor roll, det kan uppdateras.&lt;br/&gt;</translation>
+        <translation type="vanished">Det verkar som denna katalog inte importerades korrekt eller har ett gammalt format.&lt;br/&gt;Redigera den och se till att den har följande första 2 rader:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/mappsökväg&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Kopiera/klistra in dessa rader i början av filen och ändra värdena efter &gt;:&lt;br/&gt;- catalogSourcePath är mappen att katalogisera filerna från.&lt;br/&gt;- catalogFileCount-numret spelar inte lika stor roll, det kan uppdateras.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+53"/>
         <source>Select a catalog first (some info is missing).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</source>
-        <translation>Välj en katalog först (viss information saknas).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
+        <translation type="vanished">Välj en katalog först (viss information saknas).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>Katalogen &lt;b&gt;%1&lt;/b&gt; kan inte uppdateras.&lt;br/&gt;&lt;br/&gt; Källmappen hittades inte.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Möjliga orsaker:&lt;br/&gt;    - enheten är inte ansluten och monterad,&lt;br/&gt;    - källmappen flyttades eller döptes om,&lt;br/&gt;    - källmappen som angavs är felaktig.</translation>
+        <translation type="vanished">Katalogen &lt;b&gt;%1&lt;/b&gt; kan inte uppdateras.&lt;br/&gt;&lt;br/&gt; Källmappen hittades inte.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Möjliga orsaker:&lt;br/&gt;    - enheten är inte ansluten och monterad,&lt;br/&gt;    - källmappen flyttades eller döptes om,&lt;br/&gt;    - källmappen som angavs är felaktig.</translation>
     </message>
     <message>
-        <location line="+14"/>
-        <location line="+87"/>
         <source>Could not open file.</source>
-        <translation>Kunde inte öppna fil.</translation>
+        <translation type="vanished">Kunde inte öppna fil.</translation>
     </message>
     <message>
-        <location line="-12"/>
         <source>Error opening output file.</source>
-        <translation>Fel vid öppning av utdatafil.</translation>
+        <translation type="vanished">Fel vid öppning av utdatafil.</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>Välj en katalog med en giltig sökväg.</translation>
+        <translation type="vanished">Välj en katalog med en giltig sökväg.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>Lagring: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Källmappen innehåller ingen fil:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Detta kan betyda att enheten inte är monterad till denna mapp,&lt;br/&gt;eller att mappen helt enkelt är tom.&lt;br/&gt;&lt;br/&gt;Tvinga försök att hämta värden ändå?</translation>
+        <translation type="vanished">Lagring: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Källmappen innehåller ingen fil:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Detta kan betyda att enheten inte är monterad till denna mapp,&lt;br/&gt;eller att mappen helt enkelt är tom.&lt;br/&gt;&lt;br/&gt;Tvinga försök att hämta värden ändå?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+184"/>
         <source>Strict</source>
-        <translation>Strikt</translation>
+        <translation type="vanished">Strikt</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Unique</source>
-        <translation>Unik</translation>
+        <translation type="vanished">Unik</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Drive</source>
-        <translation>Enhet</translation>
+        <translation type="vanished">Enhet</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-177"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+38"/>
-        <location line="+9"/>
         <source>Collection Import</source>
-        <translation>Importera samling</translation>
+        <translation type="vanished">Importera samling</translation>
     </message>
     <message>
-        <location line="-129"/>
         <source>Schema version mismatch. Import cancelled. (%1)</source>
-        <translation>Schemaversion stämmer inte. Import avbrutet. (%1)</translation>
+        <translation type="vanished">Schemaversion stämmer inte. Import avbrutet. (%1)</translation>
     </message>
     <message>
-        <location line="+58"/>
         <location filename="../core/collectionimporter.cpp" line="-803"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Ingen källsamling är öppen.</translation>
     </message>
     <message>
-        <location line="+88"/>
-        <location line="+10"/>
-        <location line="+8"/>
         <source>Collection Update</source>
-        <translation>Uppdatera samling</translation>
+        <translation type="vanished">Uppdatera samling</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -7221,7 +5897,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
 <context>
     <name>PageCreateForm</name>
     <message>
-        <location filename="../qt_quick/PageCreateForm.qml" line="+221"/>
+        <location filename="../qt_quick/PageCreateForm.qml" line="+222"/>
         <location line="+47"/>
         <source>All</source>
         <translation>Alla</translation>
@@ -7237,7 +5913,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Ljud</translation>
     </message>
     <message>
-        <location line="-199"/>
+        <location line="-200"/>
         <source>Provide a name for this new catalog.</source>
         <translation>Ange ett namn för den nya katalogen.</translation>
     </message>
@@ -7270,18 +5946,18 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     </message>
     <message>
         <location line="+6"/>
-        <location line="+156"/>
+        <location line="+157"/>
         <location line="+81"/>
         <source>Select the path</source>
         <translation>Välj sökvägen</translation>
     </message>
     <message>
-        <location line="-229"/>
+        <location line="-230"/>
         <source>Storage</source>
         <translation>Lagring</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Catalog name</source>
         <translation>Katalognamn</translation>
     </message>
@@ -7461,12 +6137,12 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     </message>
     <message>
         <location line="+4"/>
-        <location line="+364"/>
+        <location line="+365"/>
         <source>Type</source>
         <translation>Typ</translation>
     </message>
     <message>
-        <location line="-302"/>
+        <location line="-303"/>
         <source>Name</source>
         <translation>Namn</translation>
     </message>
@@ -7476,7 +6152,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Överordnad enhet</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+22"/>
         <source>Comment</source>
         <translation>Kommentar</translation>
     </message>
@@ -7963,7 +6639,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+151"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+154"/>
         <source>Update</source>
         <translation>Uppdatera</translation>
     </message>
@@ -8058,7 +6734,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Arkivera</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
         <source>Delete this catalog</source>
         <translation>Ta bort denna katalog</translation>
     </message>
@@ -8073,7 +6749,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>Ta bort</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-189"/>
         <source>files</source>
         <translation>filer</translation>
     </message>
@@ -8093,7 +6769,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
         <translation>totalt</translation>
     </message>
     <message>
-        <location line="+309"/>
+        <location line="+311"/>
         <source>Expand</source>
         <translation>Expandera</translation>
     </message>
@@ -8537,7 +7213,7 @@ Kontrollera att källmappen (%1) är korrekt, eller att enheten är monterad i k
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4273"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4303"/>
         <source>Exact Phrase</source>
         <translation>Exakt fras</translation>
     </message>
@@ -9232,7 +7908,7 @@ Fel: %3</translation>
 <context>
     <name>PageSelectionDelegate</name>
     <message>
-        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+69"/>
+        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+72"/>
         <source>Search</source>
         <translation>Sök</translation>
     </message>

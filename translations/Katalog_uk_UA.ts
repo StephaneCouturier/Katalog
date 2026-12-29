@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+120"/>
         <location line="+14"/>
-        <location line="+5577"/>
+        <location line="+5607"/>
         <source>Search</source>
         <translation>Пошук</translation>
     </message>
     <message>
-        <location line="-5707"/>
+        <location line="-5737"/>
         <source>Stopped</source>
         <translation>Зупинено</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+106"/>
-        <location line="+3931"/>
+        <location line="+3959"/>
         <source>Evaluated</source>
         <translation>Оцінено</translation>
     </message>
     <message>
-        <location line="-4059"/>
+        <location line="-4087"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+105"/>
@@ -46,13 +46,13 @@
         <location line="+7"/>
         <location line="+91"/>
         <location line="+2675"/>
-        <location line="+764"/>
+        <location line="+804"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+429"/>
+        <location line="+417"/>
         <location line="+33"/>
         <location line="+83"/>
-        <location line="+567"/>
+        <location line="+569"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -68,8 +68,8 @@
         <translation>Виконується</translation>
     </message>
     <message>
-        <location line="-5578"/>
-        <location line="+4645"/>
+        <location line="-5608"/>
+        <location line="+4675"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Завершено</translation>
     </message>
     <message>
-        <location line="-5117"/>
+        <location line="-5147"/>
         <source>Empty database path provided</source>
         <translation>Вказано порожній шлях до бази даних</translation>
     </message>
@@ -131,8 +131,8 @@
         <location line="+352"/>
         <location line="+4"/>
         <location line="+67"/>
-        <location line="+1458"/>
-        <location line="+1164"/>
+        <location line="+1493"/>
+        <location line="+1157"/>
         <source>Search Results</source>
         <translation>Результати пошуку</translation>
     </message>
@@ -141,7 +141,7 @@
         <translation type="vanished">Копія результатів</translation>
     </message>
     <message>
-        <location line="-2196"/>
+        <location line="-2224"/>
         <source>Case sensitive</source>
         <translation>З урахуванням регістру</translation>
     </message>
@@ -177,12 +177,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3189"/>
+        <location line="+3219"/>
         <source>Size</source>
         <translation>Розмір</translation>
     </message>
     <message>
-        <location line="-3188"/>
+        <location line="-3218"/>
         <source>Date</source>
         <translation>Дата</translation>
     </message>
@@ -264,13 +264,13 @@
         <translation>Деякі з них архівовані. Увімкніть &lt;b&gt;Показати архівовані&lt;/b&gt;, щоб побачити їх.</translation>
     </message>
     <message>
-        <location line="+1191"/>
+        <location line="+1219"/>
         <location line="+25"/>
         <source>Failed to duplicate device.</source>
         <translation>Не вдалося продублювати пристрій.</translation>
     </message>
     <message>
-        <location line="+1895"/>
+        <location line="+1897"/>
         <source>Catalog Archive</source>
         <translation>Архів каталогу</translation>
     </message>
@@ -284,7 +284,7 @@
         <translation type="vanished">Вихідний каталог не існує.</translation>
     </message>
     <message>
-        <location line="-3337"/>
+        <location line="-3367"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -296,20 +296,20 @@ Choose a different name and try again.</source>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1320"/>
+        <location line="+1348"/>
         <location line="+111"/>
-        <location line="+550"/>
+        <location line="+552"/>
         <source>A device operation is already running.</source>
         <translation>Операція пристрою вже виконується.</translation>
     </message>
     <message>
-        <location line="-1893"/>
-        <location line="+789"/>
+        <location line="-1923"/>
+        <location line="+829"/>
         <source>Create</source>
         <translation>Створити</translation>
     </message>
     <message>
-        <location line="-682"/>
+        <location line="-722"/>
         <source>Catalog creation was stopped.</source>
         <translation>Створення каталогу зупинено.</translation>
     </message>
@@ -319,23 +319,23 @@ Choose a different name and try again.</source>
         <translation>Вибраний пристрій не можна видалити, доки він має підпристрої.</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+150"/>
         <source>Deletion cancelled.</source>
         <translation>Видалення скасовано.</translation>
     </message>
     <message>
         <location line="+25"/>
-        <location line="+2875"/>
+        <location line="+2870"/>
         <source>Deletion failed</source>
         <translation>Видалення не вдалося</translation>
     </message>
     <message>
-        <location line="-2720"/>
+        <location line="-2713"/>
         <source>Virtual</source>
         <translation>Віртуальний</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+41"/>
         <source>Storage</source>
         <translation>Сховище</translation>
     </message>
@@ -345,13 +345,13 @@ Choose a different name and try again.</source>
         <translation>Помилка: %1</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="+242"/>
         <location line="+46"/>
         <source>Update</source>
         <translation>Оновити</translation>
     </message>
     <message>
-        <location line="+260"/>
+        <location line="+248"/>
         <source>The selected device is not a catalog.</source>
         <translation>Вибраний пристрій не є каталогом.</translation>
     </message>
@@ -496,7 +496,7 @@ Choose a different name.</source>
         <translation type="vanished">Сховище з таким ідентифікатором уже існує. Виберіть інший ідентифікатор.</translation>
     </message>
     <message>
-        <location line="+203"/>
+        <location line="+205"/>
         <source>Selected device is not a catalog</source>
         <translation>Вибраний пристрій не є каталогом</translation>
     </message>
@@ -565,29 +565,29 @@ Choose a different name.</source>
         <translation>Скасовано</translation>
     </message>
     <message>
-        <location line="-4458"/>
-        <location line="+4344"/>
+        <location line="-4488"/>
+        <location line="+4374"/>
         <source>Results Backup</source>
         <translation>Резервна копія результатів</translation>
     </message>
     <message>
-        <location line="-4344"/>
-        <location line="+4343"/>
+        <location line="-4374"/>
+        <location line="+4373"/>
         <source>Results Archive</source>
         <translation>Архів результатів</translation>
     </message>
     <message>
-        <location line="-3343"/>
+        <location line="-3373"/>
         <source>The source folder does not exist.</source>
         <translation>Вихідна тека не існує.</translation>
     </message>
     <message>
-        <location line="+1758"/>
+        <location line="+1786"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Включати підтеки: %1 → %2</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="+242"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Переглянути</translation>
@@ -1135,19 +1135,16 @@ Choose a different name.</source>
 <context>
     <name>ExploreTreeModel</name>
     <message>
-        <location filename="../qt_widgets/exploretreemodel.cpp" line="+39"/>
         <source>Folder</source>
-        <translation>Тека</translation>
+        <translation type="vanished">Тека</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>No of items</source>
-        <translation>Кількість елементів</translation>
+        <translation type="vanished">Кількість елементів</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Full path</source>
-        <translation>Повний шлях</translation>
+        <translation type="vanished">Повний шлях</translation>
     </message>
 </context>
 <context>
@@ -1164,30 +1161,30 @@ Choose a different name.</source>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+145"/>
+        <location line="+150"/>
         <source>Yes</source>
         <translation>Так</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-497"/>
         <location line="+107"/>
         <location line="+250"/>
-        <location line="+958"/>
+        <location line="+963"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Скасувати</translation>
     </message>
     <message>
-        <location line="-1593"/>
+        <location line="-1598"/>
         <location line="+116"/>
         <location line="+116"/>
         <location line="+179"/>
-        <location line="+200"/>
+        <location line="+207"/>
         <source>OK</source>
         <translation>Гаразд</translation>
     </message>
     <message>
-        <location line="-544"/>
+        <location line="-551"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Ласкаво просимо до Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Схоже, це перший запуск.&lt;br/&gt;&lt;br/&gt;Застосовано наступні параметри:&lt;br/&gt; - Мова: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Тема: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ви можете змінити їх на сторінці %3.</translation>
     </message>
@@ -1234,42 +1231,42 @@ Choose a different name.</source>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+957"/>
+        <location line="+962"/>
         <source>Selection</source>
         <translation>Вибір</translation>
     </message>
     <message>
-        <location line="-947"/>
-        <location line="+1361"/>
+        <location line="-952"/>
+        <location line="+1366"/>
         <source>Devices</source>
         <translation>Пристрої</translation>
     </message>
     <message>
-        <location line="-1356"/>
-        <location line="+1457"/>
+        <location line="-1361"/>
+        <location line="+1462"/>
         <source>Explore</source>
         <translation>Переглянути</translation>
     </message>
     <message>
-        <location line="-1447"/>
-        <location line="+1768"/>
+        <location line="-1452"/>
+        <location line="+1773"/>
         <source>Backup</source>
         <translation>Резервна копія</translation>
     </message>
     <message>
-        <location line="-1763"/>
-        <location line="+1720"/>
+        <location line="-1768"/>
+        <location line="+1725"/>
         <source>Statistics</source>
         <translation>Статистика</translation>
     </message>
     <message>
-        <location line="-1715"/>
-        <location line="+1737"/>
+        <location line="-1720"/>
+        <location line="+1742"/>
         <source>Tags</source>
         <translation>Мітки</translation>
     </message>
     <message>
-        <location line="-1724"/>
+        <location line="-1729"/>
         <source>Documentation</source>
         <translation>Документація</translation>
     </message>
@@ -1369,12 +1366,12 @@ Choose a different name.</source>
         <location line="+96"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+144"/>
+        <location line="+149"/>
         <source>No</source>
         <translation>Ні</translation>
     </message>
     <message>
-        <location line="-461"/>
+        <location line="-466"/>
         <source>Do you want to &lt;b&gt;archive&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Бажаєте &lt;b&gt;архівувати&lt;/b&gt; цей пристрій %1?&lt;br/&gt;&lt;br/&gt;Назва: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1498,13 +1495,13 @@ Choose a different name.</source>
         <translation>Каталог створено: </translation>
     </message>
     <message>
-        <location line="-16"/>
-        <location line="+17"/>
+        <location line="-15"/>
+        <location line="+16"/>
         <source>Path: </source>
         <translation>Шлях: </translation>
     </message>
     <message>
-        <location line="-28"/>
+        <location line="-27"/>
         <source>Number of files: </source>
         <translation>Кількість файлів: </translation>
     </message>
@@ -1539,12 +1536,12 @@ Choose a different name.</source>
         <translation>Загальне місце: </translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+18"/>
         <source>Virtual device updated: </source>
         <translation>Віртуальний пристрій оновлено: </translation>
     </message>
     <message>
-        <location line="-31"/>
+        <location line="-30"/>
         <source>Catalogs updated:</source>
         <translation>Оновлені каталоги:</translation>
     </message>
@@ -1554,12 +1551,12 @@ Choose a different name.</source>
         <translation>пропущено</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+36"/>
         <source>Selected active catalogs are updated.</source>
         <translation>Вибрані активні каталоги оновлюються.</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+56"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1583,14 +1580,14 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Усі файли в одну цільову теку</translation>
     </message>
     <message>
-        <location line="-1956"/>
-        <location line="+1193"/>
+        <location line="-1961"/>
+        <location line="+1198"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>Пошук</translation>
     </message>
     <message>
-        <location line="-1021"/>
+        <location line="-1026"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Ласкаво просимо до Katalog 3. Новини, запитання та відгуки публікуються в обговореннях проєкту:</translation>
     </message>
@@ -1600,7 +1597,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>1- Виберіть весь диск або теку, &lt;br/&gt;2- виберіть параметри, і &lt;br/&gt;3- натисніть &apos;Створити&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+672"/>
+        <location line="+677"/>
         <source>Name</source>
         <translation>Назва</translation>
     </message>
@@ -1761,8 +1758,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Не вдалося створити каталог: </translation>
     </message>
     <message>
-        <location line="-1602"/>
-        <location line="+1586"/>
+        <location line="-1607"/>
+        <location line="+1591"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Створити</translation>
@@ -1878,200 +1875,148 @@ Do you want to save it anyway (the catalog would be empty)?</source>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2347"/>
         <source>Include Checksum</source>
-        <translation>Включити контрольну суму</translation>
+        <translation type="vanished">Включити контрольну суму</translation>
     </message>
     <message>
-        <location line="+525"/>
-        <location line="+46"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1121"/>
-        <location line="+544"/>
-        <location line="+15"/>
-        <location line="+22"/>
         <source>Verify Checksums</source>
-        <translation>Перевірити контрольні суми</translation>
+        <translation type="vanished">Перевірити контрольні суми</translation>
     </message>
     <message>
-        <location line="-45"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+76"/>
-        <location line="+7"/>
         <source>Loading</source>
-        <translation>Завантаження</translation>
+        <translation type="vanished">Завантаження</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>files</source>
-        <translation>файли</translation>
+        <translation type="vanished">файли</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>No checksums to verify.</source>
-        <translation>Немає контрольних сум для перевірки.</translation>
+        <translation type="vanished">Немає контрольних сум для перевірки.</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Verify checksums for %1 files?</source>
-        <translation>Перевірити контрольні суми для %1 файлів?</translation>
+        <translation type="vanished">Перевірити контрольні суми для %1 файлів?</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Verifying</source>
-        <translation>Перевірка</translation>
+        <translation type="vanished">Перевірка</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location line="+5"/>
         <source>Verified:</source>
-        <translation>Перевірено:</translation>
+        <translation type="vanished">Перевірено:</translation>
     </message>
     <message>
-        <location line="-4"/>
         <source>All checksums match.</source>
-        <translation>Усі контрольні суми збігаються.</translation>
+        <translation type="vanished">Усі контрольні суми збігаються.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Mismatches:</source>
-        <translation>Невідповідності:</translation>
+        <translation type="vanished">Невідповідності:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Missing:</source>
-        <translation>Відсутні:</translation>
+        <translation type="vanished">Відсутні:</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Mismatched files:</source>
-        <translation>Невідповідні файли:</translation>
+        <translation type="vanished">Невідповідні файли:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Missing files:</source>
-        <translation>Відсутні файли:</translation>
+        <translation type="vanished">Відсутні файли:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+8123"/>
         <source>Include File Type</source>
-        <translation>Включити тип файлу</translation>
+        <translation type="vanished">Включити тип файлу</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+254"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-864"/>
         <source>Copy Checksum</source>
-        <translation>Копіювати контрольну суму</translation>
+        <translation type="vanished">Копіювати контрольну суму</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-8"/>
         <source>Calculate Checksum</source>
-        <translation>Обчислити контрольну суму</translation>
+        <translation type="vanished">Обчислити контрольну суму</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+13"/>
         <source>Verify Checksum</source>
-        <translation>Перевірити контрольну суму</translation>
+        <translation type="vanished">Перевірити контрольну суму</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1246"/>
         <source>Verifying checksum...</source>
-        <translation>Перевірка контрольної суми...</translation>
+        <translation type="vanished">Перевірка контрольної суми...</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+58"/>
-        <location line="+68"/>
         <source>Checksum saved to database.</source>
-        <translation>Контрольна сума збережена в базі даних.</translation>
+        <translation type="vanished">Контрольна сума збережена в базі даних.</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Checksums match.</source>
-        <translation>Контрольні суми збігаються.</translation>
+        <translation type="vanished">Контрольні суми збігаються.</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location line="+122"/>
         <source>Copy to Clipboard</source>
-        <translation>Копіювати в буфер обміну</translation>
+        <translation type="vanished">Копіювати в буфер обміну</translation>
     </message>
     <message>
-        <location line="-100"/>
         <source>Checksums do not match.</source>
-        <translation>Контрольні суми не збігаються.</translation>
+        <translation type="vanished">Контрольні суми не збігаються.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Expected:</source>
-        <translation>Очікується:</translation>
+        <translation type="vanished">Очікується:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Actual:</source>
-        <translation>Фактичне:</translation>
+        <translation type="vanished">Фактичне:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Update Checksum</source>
-        <translation>Оновити контрольну суму</translation>
+        <translation type="vanished">Оновити контрольну суму</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>File not found:</source>
-        <translation>Файл не знайдено:</translation>
+        <translation type="vanished">Файл не знайдено:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Calculating checksum...</source>
-        <translation>Обчислення контрольної суми...</translation>
+        <translation type="vanished">Обчислення контрольної суми...</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Checksum calculation failed.</source>
-        <translation>Обчислення контрольної суми не вдалося.</translation>
+        <translation type="vanished">Обчислення контрольної суми не вдалося.</translation>
     </message>
     <message>
         <source>Invalid database hostname.</source>
         <translation type="vanished">Недійсне ім&apos;я хоста бази даних.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+124"/>
         <source>Invalid hostname.</source>
-        <translation>Недійсне ім&apos;я хоста.</translation>
+        <translation type="vanished">Недійсне ім&apos;я хоста.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only local or private network allowed.</source>
-        <translation>Дозволена лише локальна або приватна мережа.</translation>
+        <translation type="vanished">Дозволена лише локальна або приватна мережа.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Valid:</source>
-        <translation>Дійсне:</translation>
+        <translation type="vanished">Дійсне:</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Private network connection</source>
-        <translation>З&apos;єднання з приватною мережею</translation>
+        <translation type="vanished">З&apos;єднання з приватною мережею</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your data will be sent to this network database.</source>
-        <translation>Ваші дані будуть надіслані до цієї мережевої бази даних.</translation>
+        <translation type="vanished">Ваші дані будуть надіслані до цієї мережевої бази даних.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1987"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+1"/>
         <source>Continue?</source>
-        <translation>Продовжити?</translation>
+        <translation type="vanished">Продовжити?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>Цю збірку було створено в Katalog версії %1, яка більше не підтримується.&lt;br/&gt;&lt;br/&gt;Щоб конвертувати її, спочатку відкрийте її в Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Будь ласка, виберіть іншу теку збірки.</translation>
+        <translation type="vanished">Цю збірку було створено в Katalog версії %1, яка більше не підтримується.&lt;br/&gt;&lt;br/&gt;Щоб конвертувати її, спочатку відкрийте її в Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Будь ласка, виберіть іншу теку збірки.</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2085,104 +2030,68 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Контрольні суми обчислено</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5542"/>
-        <location line="+737"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1324"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+141"/>
         <location filename="../core/search.cpp" line="+251"/>
         <source>Checksum</source>
         <translation>Контрольна сума</translation>
     </message>
     <message>
+        <location line="+1"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Checksum Date</source>
         <translation>Дата контрольної суми</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
         <source>Within selected device</source>
-        <translation>У межах вибраного пристрою</translation>
+        <translation type="vanished">У межах вибраного пристрою</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Compare two devices</source>
-        <translation>Порівняти два пристрої</translation>
+        <translation type="vanished">Порівняти два пристрої</translation>
     </message>
     <message>
-        <location line="+170"/>
-        <location line="+521"/>
         <source>compared to</source>
-        <translation>порівняно з</translation>
+        <translation type="vanished">порівняно з</translation>
     </message>
     <message>
-        <location line="-208"/>
         <source>and</source>
-        <translation>та</translation>
+        <translation type="vanished">та</translation>
     </message>
     <message>
-        <location line="+2778"/>
-        <location line="+2135"/>
         <source>Include files checksum</source>
-        <translation>Включити контрольні суми файлів</translation>
+        <translation type="vanished">Включити контрольні суми файлів</translation>
     </message>
     <message>
-        <location line="-202"/>
         <source>Stop the cataloging (no data will be saved)</source>
-        <translation>Зупинити каталогізацію (дані не будуть збережені)</translation>
+        <translation type="vanished">Зупинити каталогізацію (дані не будуть збережені)</translation>
     </message>
     <message>
-        <location line="+1254"/>
-        <location line="+52"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+95"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+448"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+409"/>
-        <location line="+176"/>
-        <location line="+154"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+38"/>
-        <location line="+30"/>
         <source>Backup</source>
-        <translation>Резервна копія</translation>
+        <translation type="vanished">Резервна копія</translation>
     </message>
     <message>
-        <location line="-867"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-128"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+68"/>
         <source>Archive</source>
-        <translation>Архів</translation>
+        <translation type="vanished">Архів</translation>
     </message>
     <message>
-        <location line="-851"/>
         <source>Generate Profile</source>
-        <translation>Згенерувати профіль</translation>
+        <translation type="vanished">Згенерувати профіль</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Only selected</source>
-        <translation>Лише вибрані</translation>
+        <translation type="vanished">Лише вибрані</translation>
     </message>
     <message>
         <source>Copy file checksum</source>
         <translation type="vanished">Копіювати контрольну суму файлу</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+295"/>
-        <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>Не знайдено посилань резервного копіювання.</translation>
+        <translation type="vanished">Не знайдено посилань резервного копіювання.</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>Профіль резервного копіювання створено.</translation>
+        <translation type="vanished">Профіль резервного копіювання створено.</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2242,37 +2151,25 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Індексовано</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+313"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-210"/>
+        <location line="-210"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+441"/>
         <source>File Types Updated</source>
         <translation>Типи файлів оновлено</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-170"/>
+        <location line="-170"/>
         <location line="+157"/>
         <source>Counted</source>
         <translation>Підраховано</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-802"/>
         <location filename="../core/searchprogressmanager.cpp" line="+85"/>
         <source>Paused</source>
         <translation>Призупинено</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+922"/>
-        <location line="+4"/>
-        <location line="+30"/>
-        <location line="+54"/>
-        <location line="+25"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1434"/>
-        <location line="+23"/>
         <location line="+27"/>
-        <location line="+21"/>
-        <location filename="../core/searchprogressmanager.cpp" line="+27"/>
         <location line="+24"/>
         <location line="+18"/>
         <location line="+34"/>
@@ -2280,16 +2177,6 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Оцінено</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-105"/>
-        <location line="+436"/>
-        <location line="+128"/>
-        <location line="+101"/>
-        <location line="+135"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-37"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-49"/>
-        <location line="+48"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+285"/>
-        <location line="+36"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-107"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+166"/>
         <location filename="../core/searchprogressmanager.cpp" line="-13"/>
@@ -2297,169 +2184,121 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Завершено</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+361"/>
         <source>Used Space</source>
-        <translation>Використаний простір</translation>
+        <translation type="vanished">Використаний простір</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-345"/>
-        <location line="+109"/>
-        <location line="+101"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-76"/>
+        <location line="-76"/>
         <source>Cancelled</source>
         <translation>Скасовано</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location line="+21"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="+18"/>
+        <location line="+18"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+38"/>
         <source>Loaded</source>
         <translation>Завантажено</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+429"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-23"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-71"/>
-        <location line="+54"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-89"/>
-        <location line="+15"/>
-        <location line="+64"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-24"/>
+        <location line="-24"/>
         <location filename="../core/searchprogressmanager.cpp" line="-98"/>
         <source>In Progress</source>
         <translation>Виконується</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-127"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-36"/>
+        <location line="-36"/>
         <source>Stopped</source>
         <translation>Зупинено</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+410"/>
         <source>MIME Verification Complete</source>
-        <translation>Перевірка MIME Завершена</translation>
+        <translation type="vanished">Перевірка MIME Завершена</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Open Report</source>
-        <translation>Відкрити Звіт</translation>
+        <translation type="vanished">Відкрити Звіт</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-431"/>
         <source>Hidden</source>
-        <translation>Приховано</translation>
+        <translation type="vanished">Приховано</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Metadata</source>
-        <translation>Метадані</translation>
+        <translation type="vanished">Метадані</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5645"/>
         <source>File metadata</source>
-        <translation>Метадані файлу</translation>
+        <translation type="vanished">Метадані файлу</translation>
     </message>
     <message>
-        <location line="+279"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+274"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-6"/>
         <location filename="../core/search.cpp" line="-9"/>
         <source>Height</source>
         <translation>Висота</translation>
     </message>
     <message>
-        <location line="+169"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-1"/>
+        <location line="-1"/>
         <location filename="../core/search.cpp" line="-1"/>
         <source>Width</source>
         <translation>Ширина</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Duration</source>
         <translation>Тривалість</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+73"/>
         <source>HH:mm:ss</source>
-        <translation>HH:mm:ss</translation>
+        <translation type="vanished">HH:mm:ss</translation>
     </message>
     <message>
-        <location line="+1592"/>
-        <location line="+2076"/>
         <source>Include files metadata</source>
-        <translation>Включити метадані файлів</translation>
+        <translation type="vanished">Включити метадані файлів</translation>
     </message>
     <message>
-        <location line="-1301"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Detect actual MIME types and identify mismatches (long process)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Виявити фактичні типи MIME та ідентифікувати невідповідності (тривалий процес)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Виявити фактичні типи MIME та ідентифікувати невідповідності (тривалий процес)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Verify MIME types</source>
-        <translation>Перевірити типи MIME</translation>
+        <translation type="vanished">Перевірити типи MIME</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+502"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Other</source>
-        <translation>Інше</translation>
+        <translation type="vanished">Інше</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+12"/>
-        <location line="+34"/>
-        <location line="+8"/>
-        <location line="+15"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+697"/>
-        <location line="+1"/>
         <source>None</source>
-        <translation>Немає</translation>
+        <translation type="vanished">Немає</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-658"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-957"/>
         <source>Show extended metadata (JSON)</source>
-        <translation>Показати розширені метадані (JSON)</translation>
+        <translation type="vanished">Показати розширені метадані (JSON)</translation>
     </message>
     <message>
-        <location line="+655"/>
+        <location line="-3"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>MIME Type</source>
         <translation>Тип MIME</translation>
     </message>
     <message>
-        <location line="+4"/>
         <location filename="../core/search.cpp" line="+4"/>
         <source>Video Width</source>
         <translation>Ширина Відео</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Video Height</source>
         <translation>Висота Відео</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Audio Duration</source>
         <translation>Тривалість Аудіо</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+4"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Artist</source>
         <translation>Виконавець</translation>
@@ -2477,81 +2316,60 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Назва</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-250"/>
-        <location line="+8"/>
         <source>Copy JSON</source>
-        <translation>Копіювати JSON</translation>
+        <translation type="vanished">Копіювати JSON</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-47"/>
-        <location line="+16"/>
-        <location line="+32"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-3"/>
         <source>Copied</source>
-        <translation>Скопійовано</translation>
+        <translation type="vanished">Скопійовано</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+8"/>
         <source>Close</source>
-        <translation>Закрити</translation>
+        <translation type="vanished">Закрити</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>File Property</source>
-        <translation>Властивість Файлу</translation>
+        <translation type="vanished">Властивість Файлу</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Value</source>
-        <translation>Значення</translation>
+        <translation type="vanished">Значення</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
         <source>The folder does not exist. Create it?</source>
-        <translation>Тека не існує. Створити її?</translation>
+        <translation type="vanished">Тека не існує. Створити її?</translation>
     </message>
     <message>
-        <location line="+87"/>
         <source>Invalid Collection Folder</source>
-        <translation>Недійсна Тека Збірки</translation>
+        <translation type="vanished">Недійсна Тека Збірки</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;Selected folder: &lt;i&gt;%1&lt;/i&gt;</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Вибрана тека: &lt;i&gt;%1&lt;/i&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Вибрана тека: &lt;i&gt;%1&lt;/i&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Для вашої першої збірки виберіть відповідну теку.</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Для вашої першої збірки виберіть відповідну теку.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>Створити Нову Збірку Тут</translation>
+        <translation type="vanished">Створити Нову Збірку Тут</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+9"/>
         <source>Select Different Folder</source>
-        <translation>Вибрати Іншу Теку</translation>
+        <translation type="vanished">Вибрати Іншу Теку</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+9"/>
         <source>Use Application Folder</source>
-        <translation>Використати Теку Програми</translation>
+        <translation type="vanished">Використати Теку Програми</translation>
     </message>
     <message>
         <source>MIME Type Only</source>
         <translation type="vanished">Тільки Тип MIME</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-77"/>
-        <location line="+12"/>
         <source>Media Basic</source>
-        <translation>Медіа Базовий</translation>
+        <translation type="vanished">Медіа Базовий</translation>
     </message>
     <message>
         <source>Extended Custom</source>
@@ -2562,69 +2380,49 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Розширений Повний</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Media Extended</source>
-        <translation>Медіа Розширений</translation>
+        <translation type="vanished">Медіа Розширений</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Full Extended</source>
-        <translation>Повний Розширений</translation>
+        <translation type="vanished">Повний Розширений</translation>
     </message>
     <message>
-        <location filename="../core/device.cpp" line="+784"/>
+        <location filename="../core/device.cpp" line="+806"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
         <translation>Чи хочете &lt;span style=&apos;color: red&apos;;&gt;видалити&lt;/span&gt; цей %1 пристрій?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+789"/>
-        <location line="+38"/>
         <source>Catalogs updated:&lt;b&gt; %1 &lt;/b&gt;(%2 skipped)</source>
-        <translation>Каталоги оновлено:&lt;b&gt; %1 &lt;/b&gt;(%2 пропущено)</translation>
+        <translation type="vanished">Каталоги оновлено:&lt;b&gt; %1 &lt;/b&gt;(%2 пропущено)</translation>
     </message>
     <message>
-        <location line="-14"/>
         <source>Virtual device updated: </source>
-        <translation>Віртуальний пристрій оновлено: </translation>
+        <translation type="vanished">Віртуальний пристрій оновлено: </translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1331"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click: Stop immediately (hard stop)&lt;/p&gt;&lt;p&gt;Ctrl+Click: Stop after current catalog (gentle stop)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Клік: Зупинити негайно (жорстка зупинка)&lt;/p&gt;&lt;p&gt;Ctrl+Клік: Зупинити після поточного каталогу (м&apos;яка зупинка)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Клік: Зупинити негайно (жорстка зупинка)&lt;/p&gt;&lt;p&gt;Ctrl+Клік: Зупинити після поточного каталогу (м&apos;яка зупинка)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>The source directory does not exist.</source>
         <translation type="vanished">Вихідний каталог не існує.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
-        <translation>Вихідна тека не містить жодного файлу.&lt;br/&gt;Це може означати, що джерело порожнє або пристрій не підключений до цієї теки.&lt;br/&gt;Чи хочете зберегти це в будь-якому випадку (каталог буде порожнім)?</translation>
+        <translation type="vanished">Вихідна тека не містить жодного файлу.&lt;br/&gt;Це може означати, що джерело порожнє або пристрій не підключений до цієї теки.&lt;br/&gt;Чи хочете зберегти це в будь-якому випадку (каталог буде порожнім)?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+81"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2917"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-483"/>
-        <location line="+117"/>
-        <location line="+72"/>
-        <location line="+136"/>
-        <location line="+116"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+246"/>
-        <location line="+40"/>
         <source>A device operation is already running.</source>
-        <translation>Операція пристрою вже виконується.</translation>
+        <translation type="vanished">Операція пристрою вже виконується.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1796"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+901"/>
         <source>Operation cancelled</source>
         <translation>Операція скасована</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-934"/>
+        <location line="-934"/>
         <source>Invalid storage device</source>
         <translation>Недійсний пристрій сховища</translation>
     </message>
@@ -2654,25 +2452,10 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Зупинка після завершення поточного каталогу...</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5498"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+867"/>
-        <location line="+6"/>
         <source>Katalog</source>
-        <translation>Katalog</translation>
+        <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location line="+667"/>
-        <location line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-94"/>
-        <location line="+37"/>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-434"/>
-        <location line="+20"/>
-        <location line="+30"/>
-        <location line="+150"/>
-        <location line="+53"/>
-        <location line="+316"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-1"/>
         <location line="+53"/>
         <location line="+45"/>
@@ -2680,302 +2463,180 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Пошук</translation>
     </message>
     <message>
-        <location line="-357"/>
         <source>Search for files or folders</source>
-        <translation>Пошук файлів або тек</translation>
+        <translation type="vanished">Пошук файлів або тек</translation>
     </message>
     <message>
-        <location line="+3110"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+84"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Text</source>
-        <translation>Текст</translation>
+        <translation type="vanished">Текст</translation>
     </message>
     <message>
-        <location line="-2844"/>
         <source>Paste the text from the clipboard</source>
-        <translation>Вставити текст з буфера обміну</translation>
+        <translation type="vanished">Вставити текст з буфера обміну</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Get the text from the clipboard</source>
-        <translation>Отримати текст з буфера обміну</translation>
+        <translation type="vanished">Отримати текст з буфера обміну</translation>
     </message>
     <message>
-        <location line="+82"/>
-        <location line="+31"/>
         <source>Launch the search of files.</source>
-        <translation>Запустити пошук файлів.</translation>
+        <translation type="vanished">Запустити пошук файлів.</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>with</source>
-        <translation>з</translation>
+        <translation type="vanished">з</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+368"/>
         <source>All Words</source>
-        <translation>Всі слова</translation>
+        <translation type="vanished">Всі слова</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Exact Phrase</source>
-        <translation>Точна фраза</translation>
+        <translation type="vanished">Точна фраза</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Begins With</source>
-        <translation>Починається з</translation>
+        <translation type="vanished">Починається з</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Any Word</source>
-        <translation>Будь-яке слово</translation>
+        <translation type="vanished">Будь-яке слово</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>in</source>
-        <translation>в</translation>
+        <translation type="vanished">в</translation>
     </message>
     <message>
-        <location line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>Імена файлів або шляхи тек</translation>
+        <translation type="vanished">Імена файлів або шляхи тек</translation>
     </message>
     <message>
-        <location line="-5"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-5"/>
-        <location line="+4"/>
-        <location line="+1015"/>
         <source>File names only</source>
-        <translation>Тільки імена файлів</translation>
+        <translation type="vanished">Тільки імена файлів</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>Тільки шлях теки</translation>
+        <translation type="vanished">Тільки шлях теки</translation>
     </message>
     <message>
-        <location line="+3328"/>
         <source>Choose to only show folders as results</source>
-        <translation>Показувати тільки теки в результатах</translation>
+        <translation type="vanished">Показувати тільки теки в результатах</translation>
     </message>
     <message>
-        <location line="-3902"/>
         <source>Reset all criteria to default values, and clear previous results.</source>
-        <translation>Скинути всі критерії до значень за замовчуванням та очистити попередні результати.</translation>
+        <translation type="vanished">Скинути всі критерії до значень за замовчуванням та очистити попередні результати.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+4545"/>
         <source>Reset</source>
-        <translation>Скинути</translation>
+        <translation type="vanished">Скинути</translation>
     </message>
     <message>
-        <location line="+5672"/>
         <source>Port</source>
-        <translation>Порт</translation>
+        <translation type="vanished">Порт</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2498"/>
         <source>Password</source>
-        <translation>Пароль</translation>
+        <translation type="vanished">Пароль</translation>
     </message>
     <message>
-        <location line="-583"/>
         <source>Database File Path</source>
-        <translation>Шлях до файлу бази даних</translation>
+        <translation type="vanished">Шлях до файлу бази даних</translation>
     </message>
     <message>
-        <location line="+429"/>
-        <location line="+748"/>
         <source>Data mode</source>
-        <translation>Режим даних</translation>
+        <translation type="vanished">Режим даних</translation>
     </message>
     <message>
-        <location line="-735"/>
-        <location line="+743"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+332"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-266"/>
         <source>File</source>
-        <translation>Файл</translation>
+        <translation type="vanished">Файл</translation>
     </message>
     <message>
-        <location line="-9783"/>
-        <location line="+652"/>
-        <location line="+709"/>
-        <location line="+725"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-53"/>
-        <location line="+143"/>
-        <location line="+384"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-31"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-244"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-10"/>
         <location filename="../core/search.cpp" line="-18"/>
         <source>Size</source>
         <translation>Розмір</translation>
     </message>
     <message>
-        <location line="-3679"/>
-        <location line="+5261"/>
         <source>Device tree</source>
-        <translation>Дерево пристроїв</translation>
+        <translation type="vanished">Дерево пристроїв</translation>
     </message>
     <message>
-        <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>Перезавантажити всі дані збірки</translation>
+        <translation type="vanished">Перезавантажити всі дані збірки</translation>
     </message>
     <message>
-        <location line="+1277"/>
-        <location line="+346"/>
-        <location line="+1774"/>
-        <location line="+169"/>
-        <location line="+220"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="vanished">&gt;</translation>
     </message>
     <message>
-        <location line="-2459"/>
         <source>File size unit for minimum value</source>
-        <translation>Одиниця розміру файлу для мінімального значення</translation>
+        <translation type="vanished">Одиниця розміру файлу для мінімального значення</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location line="+328"/>
-        <location line="+1773"/>
-        <location line="+169"/>
-        <location line="+227"/>
         <source>&lt;</source>
-        <translation>&lt;</translation>
+        <translation type="vanished">&lt;</translation>
     </message>
     <message>
-        <location line="-2450"/>
         <source>File size unit for maximum value</source>
-        <translation>Одиниця розміру файлу для максимального значення</translation>
+        <translation type="vanished">Одиниця розміру файлу для максимального значення</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+4277"/>
-        <location line="+3820"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-95"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1530"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
         <source>Type</source>
-        <translation>Тип</translation>
+        <translation type="vanished">Тип</translation>
     </message>
     <message>
-        <location line="-8066"/>
         <source>Select the type of files</source>
-        <translation>Виберіть тип файлів</translation>
+        <translation type="vanished">Виберіть тип файлів</translation>
     </message>
     <message>
-        <location line="+5622"/>
         <source>Catalog Parameters</source>
-        <translation>Параметри каталогу</translation>
+        <translation type="vanished">Параметри каталогу</translation>
     </message>
     <message>
-        <location line="+923"/>
         <source>Global Parameters</source>
-        <translation>Глобальні параметри</translation>
+        <translation type="vanished">Глобальні параметри</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>Excluded from all catalogs</source>
-        <translation>Виключено з усіх каталогів</translation>
+        <translation type="vanished">Виключено з усіх каталогів</translation>
     </message>
     <message>
-        <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>Посилання резервного копіювання &amp; архіву для пристрою</translation>
+        <translation type="vanished">Посилання резервного копіювання &amp; архіву для пристрою</translation>
     </message>
     <message>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-6"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-33"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+91"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+964"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+108"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+9"/>
-        <location line="+1"/>
-        <location line="+62"/>
-        <location line="+2"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1110"/>
-        <location line="+1"/>
         <source>All</source>
-        <translation>Усі</translation>
+        <translation type="vanished">Усі</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-129"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Audio</source>
-        <translation>Аудіо</translation>
+        <translation type="vanished">Аудіо</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Image</source>
-        <translation>Зображення</translation>
+        <translation type="vanished">Зображення</translation>
     </message>
     <message>
-        <location line="-28"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Video</source>
-        <translation>Відео</translation>
+        <translation type="vanished">Відео</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4563"/>
         <source>only list folders in results</source>
-        <translation>показувати тільки теки в результатах</translation>
+        <translation type="vanished">показувати тільки теки в результатах</translation>
     </message>
     <message>
-        <location line="+354"/>
-        <location line="+3"/>
         <source>Define which batch process to execute on all results</source>
-        <translation>Визначити, який пакетний процес виконати для всіх результатів</translation>
+        <translation type="vanished">Визначити, який пакетний процес виконати для всіх результатів</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+300"/>
         <source>Export Results</source>
-        <translation>Експортувати результати</translation>
+        <translation type="vanished">Експортувати результати</translation>
     </message>
     <message>
-        <location line="-221"/>
         <source>Show/Hide Catalogs with results</source>
-        <translation>Показати/Приховати каталоги з результатами</translation>
+        <translation type="vanished">Показати/Приховати каталоги з результатами</translation>
     </message>
     <message>
-        <location line="+101"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+473"/>
-        <location line="+50"/>
-        <location line="+24"/>
-        <location line="+24"/>
-        <location line="+33"/>
-        <location line="+21"/>
-        <location line="+25"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-80"/>
         <location line="+69"/>
         <location line="+32"/>
@@ -2983,91 +2644,34 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Знайдено файлів</translation>
     </message>
     <message>
-        <location line="+24"/>
-        <location line="+46"/>
-        <location line="+647"/>
-        <location line="+38"/>
-        <location line="+26"/>
-        <location line="+26"/>
-        <location line="+978"/>
-        <location line="+35"/>
-        <location line="+35"/>
-        <location line="+472"/>
-        <location line="+90"/>
-        <location line="+50"/>
-        <location line="+1957"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+169"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="vanished">0</translation>
     </message>
     <message>
-        <location line="-3120"/>
-        <location line="+347"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-16"/>
         <source>Catalogs</source>
-        <translation>Каталоги</translation>
+        <translation type="vanished">Каталоги</translation>
     </message>
     <message>
-        <location line="-312"/>
-        <location line="+2154"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-30"/>
         <source>Total File Size</source>
-        <translation>Загальний розмір файлів</translation>
+        <translation type="vanished">Загальний розмір файлів</translation>
     </message>
     <message>
-        <location line="-2119"/>
         <source>Total Number of Files</source>
-        <translation>Загальна кількість файлів</translation>
+        <translation type="vanished">Загальна кількість файлів</translation>
     </message>
     <message>
-        <location line="-1201"/>
         <source>All active</source>
-        <translation>Усі активні</translation>
+        <translation type="vanished">Усі активні</translation>
     </message>
     <message>
-        <location line="+1289"/>
-        <location line="+4718"/>
-        <location line="+55"/>
-        <location line="+10"/>
         <source>Import</source>
-        <translation>Імпорт</translation>
+        <translation type="vanished">Імпорт</translation>
     </message>
     <message>
-        <location line="-4455"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-425"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-327"/>
-        <location line="+21"/>
-        <location line="+18"/>
-        <location line="+18"/>
-        <location line="+14"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-166"/>
         <source>Explore</source>
-        <translation>Переглянути</translation>
+        <translation type="vanished">Переглянути</translation>
     </message>
     <message>
-        <location line="-1801"/>
-        <location line="+991"/>
-        <location line="+5272"/>
-        <location line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-269"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-27"/>
-        <location line="+119"/>
-        <location line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-102"/>
-        <location line="+36"/>
-        <location line="+40"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3076,45 +2680,22 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Оновити</translation>
     </message>
     <message>
-        <location line="-1197"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-149"/>
-        <location line="+103"/>
-        <location line="+71"/>
         <source>Edit</source>
-        <translation>Редагувати</translation>
+        <translation type="vanished">Редагувати</translation>
     </message>
     <message>
-        <location line="-5394"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1166"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+44"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+68"/>
         <source>Delete</source>
-        <translation>Видалити</translation>
+        <translation type="vanished">Видалити</translation>
     </message>
     <message>
-        <location line="+2112"/>
         <source>Explore a catalog</source>
-        <translation>Переглянути каталог</translation>
+        <translation type="vanished">Переглянути каталог</translation>
     </message>
     <message>
-        <location line="-7034"/>
-        <location line="+7387"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+6"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+255"/>
         <source>Catalog</source>
-        <translation>Каталог</translation>
+        <translation type="vanished">Каталог</translation>
     </message>
     <message>
-        <location line="+799"/>
-        <location line="+3263"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+733"/>
-        <location line="+143"/>
-        <location line="+297"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-938"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="+6"/>
         <source>Path</source>
         <translation>Шлях</translation>
@@ -3124,199 +2705,138 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Каталоги</translation>
     </message>
     <message>
-        <location line="-11137"/>
-        <location line="+11324"/>
         <source>Show/Hide Filters</source>
-        <translation>Показати/Приховати фільтри</translation>
+        <translation type="vanished">Показати/Приховати фільтри</translation>
     </message>
     <message>
-        <location line="-11704"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1140"/>
         <source>Virtual</source>
-        <translation>Віртуальний</translation>
+        <translation type="vanished">Віртуальний</translation>
     </message>
     <message>
-        <location line="+761"/>
-        <location line="+832"/>
-        <location line="+1963"/>
-        <location line="+937"/>
         <source>Use the criteria in the Search</source>
-        <translation>Використовувати критерії пошуку</translation>
+        <translation type="vanished">Використовувати критерії пошуку</translation>
     </message>
     <message>
-        <location line="-3672"/>
         <source>Clear the search text</source>
-        <translation>Очистити текст пошуку</translation>
+        <translation type="vanished">Очистити текст пошуку</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location line="+4443"/>
-        <location line="+2463"/>
         <source>Stop</source>
-        <translation>Зупинити</translation>
+        <translation type="vanished">Зупинити</translation>
     </message>
     <message>
-        <location line="-6706"/>
         <source>Regex</source>
-        <translation>Regex</translation>
+        <translation type="vanished">Regex</translation>
     </message>
     <message>
-        <location line="+3799"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-74"/>
         <source>Select...</source>
-        <translation>Вибрати...</translation>
+        <translation type="vanished">Вибрати...</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+29"/>
         <source>Rename (KRename)</source>
-        <translation>Перейменувати (KRename)</translation>
+        <translation type="vanished">Перейменувати (KRename)</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-729"/>
-        <location line="+735"/>
         <source>Move to Trash</source>
-        <translation>Перемістити в кошик</translation>
+        <translation type="vanished">Перемістити в кошик</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Run process on all results</source>
-        <translation>Запустити процес для всіх результатів</translation>
+        <translation type="vanished">Запустити процес для всіх результатів</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1330"/>
         <source>Keep last 10</source>
-        <translation>Зберегти останні 10</translation>
+        <translation type="vanished">Зберегти останні 10</translation>
     </message>
     <message>
-        <location line="+146"/>
         <source>Catalogs list</source>
-        <translation>Список каталогів</translation>
+        <translation type="vanished">Список каталогів</translation>
     </message>
     <message>
-        <location line="+505"/>
         <source>The change will be applied only when Saving</source>
-        <translation>Зміни будуть застосовані тільки при збереженні</translation>
+        <translation type="vanished">Зміни будуть застосовані тільки при збереженні</translation>
     </message>
     <message>
         <source>Excluded folders from this catalog</source>
         <translation type="vanished">Виключені папки з цього каталогу</translation>
     </message>
     <message>
-        <location line="+2639"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>Шлях до теки або шаблон для виключення</translation>
+        <translation type="vanished">Шлях до теки або шаблон для виключення</translation>
     </message>
     <message>
-        <location line="-2445"/>
-        <location line="+2083"/>
-        <location line="+393"/>
         <source>Add</source>
-        <translation>Додати</translation>
+        <translation type="vanished">Додати</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2083"/>
         <source>Exclude folders or files</source>
-        <translation>Виключити теки або файли</translation>
+        <translation type="vanished">Виключити теки або файли</translation>
     </message>
     <message>
-        <location line="-1898"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+894"/>
         <source>Comment 1</source>
-        <translation>Коментар 1</translation>
+        <translation type="vanished">Коментар 1</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 2</source>
-        <translation>Коментар 2</translation>
+        <translation type="vanished">Коментар 2</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 3</source>
-        <translation>Коментар 3</translation>
+        <translation type="vanished">Коментар 3</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-6"/>
         <source>Brand</source>
-        <translation>Бренд</translation>
+        <translation type="vanished">Бренд</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Model</source>
-        <translation>Модель</translation>
+        <translation type="vanished">Модель</translation>
     </message>
     <message>
-        <location line="+396"/>
         <source>&lt;&lt;</source>
-        <translation>&lt;&lt;</translation>
+        <translation type="vanished">&lt;&lt;</translation>
     </message>
     <message>
-        <location line="+79"/>
         <source>Display the *Physical Group* and its related Devices.</source>
-        <translation>Показати *Фізичну групу* та пов&apos;язані з нею пристрої.</translation>
+        <translation type="vanished">Показати *Фізичну групу* та пов&apos;язані з нею пристрої.</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Virtual Groups* and their related Devices.</source>
-        <translation>Показати *Віртуальні групи* та пов&apos;язані з ними пристрої.</translation>
+        <translation type="vanished">Показати *Віртуальні групи* та пов&apos;язані з ними пристрої.</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Storage* devices (if unticked, the Catalogs would be hidden too).</source>
-        <translation>Показати пристрої *Сховища* (якщо не відмічено, каталоги також будуть приховані).</translation>
+        <translation type="vanished">Показати пристрої *Сховища* (якщо не відмічено, каталоги також будуть приховані).</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>Display the *Catalog* devices.</source>
-        <translation>Показати пристрої *Каталогу*.</translation>
+        <translation type="vanished">Показати пристрої *Каталогу*.</translation>
     </message>
     <message>
-        <location line="+68"/>
         <source>Create and insert a new Virtual Group device at the top of the hierarchy, and open the Edit panel.</source>
-        <translation>Створити та вставити новий пристрій Віртуальної групи на вершині ієрархії та відкрити панель редагування.</translation>
+        <translation type="vanished">Створити та вставити новий пристрій Віртуальної групи на вершині ієрархії та відкрити панель редагування.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create and insert a new Virtual device under the selected device in the hierarchy, and open the Edit panel.</source>
-        <translation>Створити та вставити новий віртуальний пристрій під вибраним пристроєм в ієрархії та відкрити панель редагування.</translation>
+        <translation type="vanished">Створити та вставити новий віртуальний пристрій під вибраним пристроєм в ієрархії та відкрити панель редагування.</translation>
     </message>
     <message>
-        <location line="+120"/>
-        <location line="+2915"/>
         <source>Folders</source>
-        <translation>Теки</translation>
+        <translation type="vanished">Теки</translation>
     </message>
     <message>
-        <location line="-2825"/>
-        <location line="+1559"/>
-        <location line="+845"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
-        <location line="+94"/>
-        <location line="+38"/>
         <source>Number of Files</source>
-        <translation>Кількість файлів</translation>
+        <translation type="vanished">Кількість файлів</translation>
     </message>
     <message>
-        <location line="-2301"/>
         <source>Click to open the file</source>
-        <translation>Клацніть, щоб відкрити файл</translation>
+        <translation type="vanished">Клацніть, щоб відкрити файл</translation>
     </message>
     <message>
-        <location line="+91"/>
         <source>and all subfolders</source>
-        <translation>та всі підтеки</translation>
+        <translation type="vanished">та всі підтеки</translation>
     </message>
     <message>
-        <location line="+118"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
-        <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3324,35 +2844,28 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Створити</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Create a catalog</source>
-        <translation>Створити каталог</translation>
+        <translation type="vanished">Створити каталог</translation>
     </message>
     <message>
-        <location line="+367"/>
         <source>2- </source>
-        <translation>2- </translation>
+        <translation type="vanished">2- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select Content options</source>
-        <translation>Вибрати параметри вмісту</translation>
+        <translation type="vanished">Вибрати параметри вмісту</translation>
     </message>
     <message>
-        <location line="+1863"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
         <source>Replicate folders</source>
-        <translation>Реплікувати теки</translation>
+        <translation type="vanished">Реплікувати теки</translation>
     </message>
     <message>
-        <location line="+277"/>
         <source>Include empty</source>
-        <translation>Включити порожні</translation>
+        <translation type="vanished">Включити порожні</translation>
     </message>
     <message>
-        <location line="+1345"/>
         <source>Images folder</source>
-        <translation>Тека зображень</translation>
+        <translation type="vanished">Тека зображень</translation>
     </message>
     <message>
         <source>include File Type</source>
@@ -3371,570 +2884,404 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Додати каталог для виключення</translation>
     </message>
     <message>
-        <location line="-3806"/>
         <source>3- </source>
-        <translation>3- </translation>
+        <translation type="vanished">3- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Define &amp; Create catalog</source>
-        <translation>Визначити та створити каталог</translation>
+        <translation type="vanished">Визначити та створити каталог</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>Select Storage</source>
-        <translation>Вибрати сховище</translation>
+        <translation type="vanished">Вибрати сховище</translation>
     </message>
     <message>
-        <location line="+25"/>
         <source>Add a new storage device</source>
-        <translation>Додати новий пристрій сховища</translation>
+        <translation type="vanished">Додати новий пристрій сховища</translation>
     </message>
     <message>
-        <location line="-2004"/>
-        <location line="+2007"/>
         <source>Add Storage</source>
-        <translation>Додати сховище</translation>
+        <translation type="vanished">Додати сховище</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Enter the Name of the new catalog</source>
-        <translation>Введіть назву нового каталогу</translation>
+        <translation type="vanished">Введіть назву нового каталогу</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>NewCatalog</source>
-        <translation>НовийКаталог</translation>
+        <translation type="vanished">НовийКаталог</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Enter a name for your new catalog</source>
-        <translation>Введіть назву для вашого нового каталогу</translation>
+        <translation type="vanished">Введіть назву для вашого нового каталогу</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+2224"/>
         <source>Generate</source>
-        <translation>Згенерувати</translation>
+        <translation type="vanished">Згенерувати</translation>
     </message>
     <message>
-        <location line="-2182"/>
         <source>Launch the cataloging and save it to a file</source>
-        <translation>Запустити каталогізацію та зберегти в файл</translation>
+        <translation type="vanished">Запустити каталогізацію та зберегти в файл</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Create Catalog</source>
-        <translation>Створити каталог</translation>
+        <translation type="vanished">Створити каталог</translation>
     </message>
     <message>
-        <location line="+357"/>
         <source>1- </source>
-        <translation>1- </translation>
+        <translation type="vanished">1- </translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select Source path</source>
-        <translation>Вибрати шлях джерела</translation>
+        <translation type="vanished">Вибрати шлях джерела</translation>
     </message>
     <message>
-        <location line="-1328"/>
         <source>Tree options</source>
-        <translation>Параметри дерева</translation>
+        <translation type="vanished">Параметри дерева</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Physical Group</source>
-        <translation>Фізична група</translation>
+        <translation type="vanished">Фізична група</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Virtual Groups</source>
-        <translation>Віртуальні групи</translation>
+        <translation type="vanished">Віртуальні групи</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Insert Virtual Group</source>
-        <translation>Вставити віртуальну групу</translation>
+        <translation type="vanished">Вставити віртуальну групу</translation>
     </message>
     <message>
-        <location line="-1656"/>
         <source>View</source>
-        <translation>Вигляд</translation>
+        <translation type="vanished">Вигляд</translation>
     </message>
     <message>
-        <location line="-19"/>
         <source>Storage list</source>
-        <translation>Список сховищ</translation>
+        <translation type="vanished">Список сховищ</translation>
     </message>
     <message>
-        <location line="+558"/>
         <source>Catalog fields</source>
-        <translation>Поля каталогу</translation>
+        <translation type="vanished">Поля каталогу</translation>
     </message>
     <message>
-        <location line="+434"/>
-        <location line="+28"/>
         <source>Free Space</source>
-        <translation>Вільне місце</translation>
+        <translation type="vanished">Вільне місце</translation>
     </message>
     <message>
-        <location line="-242"/>
         <source>Device Picture</source>
-        <translation>Зображення пристрою</translation>
+        <translation type="vanished">Зображення пристрою</translation>
     </message>
     <message>
-        <location line="-694"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>Записувати значення всіх пристроїв для статистики повної збірки.</translation>
+        <translation type="vanished">Записувати значення всіх пристроїв для статистики повної збірки.</translation>
     </message>
     <message>
-        <location line="+839"/>
         <source>Storage fields</source>
-        <translation>Поля сховища</translation>
+        <translation type="vanished">Поля сховища</translation>
     </message>
     <message>
-        <location line="+5051"/>
         <source>Icons</source>
-        <translation>Іконки</translation>
+        <translation type="vanished">Іконки</translation>
     </message>
     <message>
-        <location line="-20"/>
         <source>Use bigger icon size</source>
-        <translation>Використовувати більший розмір іконок</translation>
+        <translation type="vanished">Використовувати більший розмір іконок</translation>
     </message>
     <message>
-        <location line="-649"/>
         <source>Load last catalog to Explore</source>
-        <translation>Завантажити останній каталог для перегляду</translation>
+        <translation type="vanished">Завантажити останній каталог для перегляду</translation>
     </message>
     <message>
-        <location line="+279"/>
         <source>Database Name</source>
-        <translation>Назва бази даних</translation>
+        <translation type="vanished">Назва бази даних</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>User Name</source>
-        <translation>Ім&apos;я користувача</translation>
+        <translation type="vanished">Ім&apos;я користувача</translation>
     </message>
     <message>
-        <location line="-16"/>
         <source>Host Name</source>
-        <translation>Ім&apos;я хоста</translation>
+        <translation type="vanished">Ім&apos;я хоста</translation>
     </message>
     <message>
-        <location line="-473"/>
         <source>Create a new database file</source>
-        <translation>Створити новий файл бази даних</translation>
+        <translation type="vanished">Створити новий файл бази даних</translation>
     </message>
     <message>
-        <location line="+366"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+1"/>
         <source>Hosted</source>
-        <translation>Розміщена</translation>
+        <translation type="vanished">Розміщена</translation>
     </message>
     <message>
-        <location line="-41"/>
         <source>Data management</source>
-        <translation>Управління даними</translation>
+        <translation type="vanished">Управління даними</translation>
     </message>
     <message>
-        <location line="-10400"/>
-        <location line="+5740"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
         <source>Select the path</source>
-        <translation>Вибрати шлях</translation>
+        <translation type="vanished">Вибрати шлях</translation>
     </message>
     <message>
-        <location line="-8248"/>
-        <location line="+5540"/>
-        <location line="+200"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
-        <location line="+479"/>
-        <location line="+2377"/>
-        <location line="+89"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-65"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-334"/>
-        <location line="+214"/>
-        <location line="+5"/>
         <source>Select</source>
-        <translation>Вибрати</translation>
+        <translation type="vanished">Вибрати</translation>
     </message>
     <message>
-        <location line="-11478"/>
-        <location line="+6893"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-861"/>
-        <location line="+2658"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+15"/>
-        <location line="+2"/>
         <source>Storage</source>
-        <translation>Сховище</translation>
+        <translation type="vanished">Сховище</translation>
     </message>
     <message>
-        <location line="+3464"/>
         <source>New</source>
-        <translation>Новий</translation>
+        <translation type="vanished">Новий</translation>
     </message>
     <message>
-        <location line="-5119"/>
-        <location line="+261"/>
         <source>Devices</source>
-        <translation>Пристрої</translation>
+        <translation type="vanished">Пристрої</translation>
     </message>
     <message>
-        <location line="+38"/>
-        <location line="+722"/>
-        <location line="+28"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+0"/>
         <source>Total Space</source>
-        <translation>Загальне місце</translation>
+        <translation type="vanished">Загальне місце</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>%</source>
-        <translation>%</translation>
+        <translation type="vanished">%</translation>
     </message>
     <message>
-        <location line="+3018"/>
-        <location line="+287"/>
         <source>Reload</source>
-        <translation>Перезавантажити</translation>
+        <translation type="vanished">Перезавантажити</translation>
     </message>
     <message>
-        <location line="-363"/>
         <source>Statistics</source>
-        <translation>Статистика</translation>
+        <translation type="vanished">Статистика</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>View collection statistics</source>
-        <translation>Переглянути статистику збірки</translation>
+        <translation type="vanished">Переглянути статистику збірки</translation>
     </message>
     <message>
-        <location line="+150"/>
         <source>Type of data</source>
-        <translation>Тип даних</translation>
+        <translation type="vanished">Тип даних</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select the type of data</source>
-        <translation>Вибрати тип даних</translation>
+        <translation type="vanished">Вибрати тип даних</translation>
     </message>
     <message>
-        <location line="-115"/>
         <source>Edit the file storing all records</source>
-        <translation>Редагувати файл, що зберігає всі записи</translation>
+        <translation type="vanished">Редагувати файл, що зберігає всі записи</translation>
     </message>
     <message>
-        <location line="-1642"/>
         <source>Add Virtual</source>
-        <translation>Додати віртуальний</translation>
+        <translation type="vanished">Додати віртуальний</translation>
     </message>
     <message>
-        <location line="-1698"/>
         <source>Edit List</source>
-        <translation>Редагувати список</translation>
+        <translation type="vanished">Редагувати список</translation>
     </message>
     <message>
-        <location line="+123"/>
-        <location line="+4290"/>
         <source>Full Table</source>
-        <translation>Повна таблиця</translation>
+        <translation type="vanished">Повна таблиця</translation>
     </message>
     <message>
-        <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
-        <translation>Назва пристрою</translation>
+        <translation type="vanished">Назва пристрою</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Parent name (ID)</source>
-        <translation>Назва батьківського (ID)</translation>
+        <translation type="vanished">Назва батьківського (ID)</translation>
     </message>
     <message>
-        <location line="-26"/>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1"/>
         <source>Device ID</source>
-        <translation>ID пристрою</translation>
+        <translation type="vanished">ID пристрою</translation>
     </message>
     <message>
-        <location line="+2877"/>
         <source>Edit Statistics</source>
-        <translation>Редагувати статистику</translation>
+        <translation type="vanished">Редагувати статистику</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Reload the file storing all records</source>
-        <translation>Перезавантажити файл, що зберігає всі записи</translation>
+        <translation type="vanished">Перезавантажити файл, що зберігає всі записи</translation>
     </message>
     <message>
-        <location line="+126"/>
         <source>Display each value</source>
-        <translation>Показати кожне значення</translation>
+        <translation type="vanished">Показати кожне значення</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>Tags</source>
-        <translation>Мітки</translation>
+        <translation type="vanished">Мітки</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Позначати теки мітками для пошуку та статистики</translation>
+        <translation type="vanished">Позначати теки мітками для пошуку та статистики</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Додати мітку до цієї теки</translation>
+        <translation type="vanished">Додати мітку до цієї теки</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Позначити теку міткою</translation>
+        <translation type="vanished">Позначити теку міткою</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Поточні теки та мітки</translation>
+        <translation type="vanished">Поточні теки та мітки</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Вибрати мітку</translation>
+        <translation type="vanished">Вибрати мітку</translation>
     </message>
     <message>
-        <location line="+20"/>
-        <location line="+24"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-144"/>
         <source>Select a folder</source>
-        <translation>Вибрати теку</translation>
+        <translation type="vanished">Вибрати теку</translation>
     </message>
     <message>
-        <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Наявні мітки</translation>
+        <translation type="vanished">Наявні мітки</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Перезавантажити файл, що зберігає мітки</translation>
+        <translation type="vanished">Перезавантажити файл, що зберігає мітки</translation>
     </message>
     <message>
-        <location line="+1017"/>
         <source>Link name</source>
-        <translation>Назва посилання</translation>
+        <translation type="vanished">Назва посилання</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Create link</source>
-        <translation>Створити посилання</translation>
+        <translation type="vanished">Створити посилання</translation>
     </message>
     <message>
-        <location line="-595"/>
         <source>Catalog Links</source>
-        <translation>Посилання каталогу</translation>
+        <translation type="vanished">Посилання каталогу</translation>
     </message>
     <message>
-        <location line="-3461"/>
-        <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>Шлях або назва для виключення</translation>
+        <translation type="vanished">Шлях або назва для виключення</translation>
     </message>
     <message>
-        <location line="+1139"/>
         <source>Linked</source>
-        <translation>Пов&apos;язані</translation>
+        <translation type="vanished">Пов&apos;язані</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Unlinked</source>
-        <translation>Непов&apos;язані</translation>
+        <translation type="vanished">Непов&apos;язані</translation>
     </message>
     <message>
-        <location line="+161"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-41"/>
-        <location line="+8"/>
-        <location line="+7"/>
-        <location line="+3"/>
-        <location line="+31"/>
-        <location line="+7"/>
-        <location line="+10"/>
-        <location line="+7"/>
-        <location line="+5"/>
         <source>Export</source>
-        <translation>Експортувати</translation>
+        <translation type="vanished">Експортувати</translation>
     </message>
     <message>
-        <location line="+297"/>
         <source>Update catalogs</source>
-        <translation>Оновити каталоги</translation>
+        <translation type="vanished">Оновити каталоги</translation>
     </message>
     <message>
         <source>Replicate directories</source>
         <translation type="vanished">Реплікувати папки</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
-        <location line="+1272"/>
-        <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>Попередній перегляд резервної копії</translation>
+        <translation type="vanished">Попередній перегляд резервної копії</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1293"/>
-        <location line="+283"/>
-        <location line="+993"/>
-        <location line="+14"/>
         <source>Run Backup</source>
-        <translation>Запустити резервне копіювання</translation>
+        <translation type="vanished">Запустити резервне копіювання</translation>
     </message>
     <message>
-        <location line="+76"/>
-        <location line="+53"/>
         <source>Load Catalogs</source>
-        <translation>Завантажити каталоги</translation>
+        <translation type="vanished">Завантажити каталоги</translation>
     </message>
     <message>
-        <location line="-37"/>
-        <location line="+53"/>
         <source>without links</source>
-        <translation>без посилань</translation>
+        <translation type="vanished">без посилань</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Strict copy</source>
-        <translation>Суворе копіювання</translation>
+        <translation type="vanished">Суворе копіювання</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Scan source drive directly</source>
-        <translation>Сканувати вихідний диск безпосередньо</translation>
+        <translation type="vanished">Сканувати вихідний диск безпосередньо</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-78"/>
         <source>On conflict</source>
-        <translation>При конфлікті</translation>
+        <translation type="vanished">При конфлікті</translation>
     </message>
     <message>
-        <location line="+11"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2419"/>
-        <location line="+1658"/>
         <source>Skip</source>
-        <translation>Пропустити</translation>
+        <translation type="vanished">Пропустити</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Rename oldest</source>
-        <translation>Перейменувати найстарший</translation>
+        <translation type="vanished">Перейменувати найстарший</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+486"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-362"/>
         <source>Settings</source>
-        <translation>Параметри</translation>
+        <translation type="vanished">Параметри</translation>
     </message>
     <message>
-        <location line="+521"/>
-        <location line="+29"/>
         <source>Version</source>
-        <translation>Версія</translation>
+        <translation type="vanished">Версія</translation>
     </message>
     <message>
-        <location line="+29"/>
         <source>Release Notes</source>
-        <translation>Примітки до випуску</translation>
+        <translation type="vanished">Примітки до випуску</translation>
     </message>
     <message>
-        <location line="-437"/>
-        <location line="+57"/>
         <source>(Changing requires to restart)</source>
-        <translation>(Зміна вимагає перезапуску)</translation>
+        <translation type="vanished">(Зміна вимагає перезапуску)</translation>
     </message>
     <message>
-        <location line="-371"/>
         <source>Data mode &quot;Memory&quot;</source>
-        <translation>Режим даних &quot;Пам&apos;ять&quot;</translation>
+        <translation type="vanished">Режим даних &quot;Пам&apos;ять&quot;</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Select and read folder</source>
-        <translation>Вибрати та читати теку</translation>
+        <translation type="vanished">Вибрати та читати теку</translation>
     </message>
     <message>
-        <location line="+132"/>
         <source>Preload last catalogs</source>
-        <translation>Попередньо завантажити останні каталоги</translation>
+        <translation type="vanished">Попередньо завантажити останні каталоги</translation>
     </message>
     <message>
-        <location line="-13"/>
         <source>Start up</source>
-        <translation>Запуск</translation>
+        <translation type="vanished">Запуск</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>Back up</source>
-        <translation>Резервне копіювання</translation>
+        <translation type="vanished">Резервне копіювання</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Data mode &quot;SQLite local file&quot;</source>
-        <translation>Режим даних &quot;Локальний файл SQLite&quot;</translation>
+        <translation type="vanished">Режим даних &quot;Локальний файл SQLite&quot;</translation>
     </message>
     <message>
-        <location line="-3473"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>Застосувати параметри до дерева пристроїв вибору.</translation>
+        <translation type="vanished">Застосувати параметри до дерева пристроїв вибору.</translation>
     </message>
     <message>
-        <location line="+1493"/>
         <source>Type of source</source>
-        <translation>Тип джерела</translation>
+        <translation type="vanished">Тип джерела</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Local drive</source>
-        <translation>Локальний диск</translation>
+        <translation type="vanished">Локальний диск</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Samba share</source>
-        <translation>Мережева тека Samba</translation>
+        <translation type="vanished">Мережева тека Samba</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>IP address</source>
-        <translation>IP-адреса</translation>
+        <translation type="vanished">IP-адреса</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>Username</source>
-        <translation>Ім&apos;я користувача</translation>
+        <translation type="vanished">Ім&apos;я користувача</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Connection settings</source>
-        <translation>Параметри з&apos;єднання</translation>
+        <translation type="vanished">Параметри з&apos;єднання</translation>
     </message>
     <message>
-        <location line="-101"/>
         <source>Verify connection</source>
-        <translation>Перевірити з&apos;єднання</translation>
+        <translation type="vanished">Перевірити з&apos;єднання</translation>
     </message>
     <message>
         <source>BackUp</source>
@@ -3945,19 +3292,16 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Посилання резервного копіювання для пристрою</translation>
     </message>
     <message>
-        <location line="+811"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reload links and refresh statistics for the selected device.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Перезавантажити посилання та оновити статистику для вибраного пристрою.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Перезавантажити посилання та оновити статистику для вибраного пристрою.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+265"/>
         <source>Create new link</source>
-        <translation>Створити нове посилання</translation>
+        <translation type="vanished">Створити нове посилання</translation>
     </message>
     <message>
-        <location line="-193"/>
         <source>Coverage</source>
-        <translation>Покриття</translation>
+        <translation type="vanished">Покриття</translation>
     </message>
     <message>
         <source>Load Source Catalogs</source>
@@ -3968,193 +3312,131 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Завантажити цільові каталоги</translation>
     </message>
     <message>
-        <location line="+1021"/>
         <source>File list display</source>
-        <translation>Відображення списку файлів</translation>
+        <translation type="vanished">Відображення списку файлів</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>If enabled, the sorting will respect case sensitive sorting, so as to have this order AA, AB, AC, Aa, Ab, Ac</source>
-        <translation>Якщо увімкнено, сортування буде враховувати регістр, щоб мати такий порядок AA, AB, AC, Aa, Ab, Ac</translation>
+        <translation type="vanished">Якщо увімкнено, сортування буде враховувати регістр, щоб мати такий порядок AA, AB, AC, Aa, Ab, Ac</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>File sorting is Case Sensitive</source>
-        <translation>Сортування файлів чутливе до регістру</translation>
+        <translation type="vanished">Сортування файлів чутливе до регістру</translation>
     </message>
     <message>
-        <location line="+880"/>
         <source>Documentation</source>
-        <translation>Документація</translation>
+        <translation type="vanished">Документація</translation>
     </message>
     <message>
-        <location line="-830"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>Дані збірки зберігаються у файл SQLite .db.</translation>
+        <translation type="vanished">Дані збірки зберігаються у файл SQLite .db.</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+184"/>
         <source>Apply</source>
-        <translation>Застосувати</translation>
+        <translation type="vanished">Застосувати</translation>
     </message>
     <message>
-        <location line="-154"/>
         <source>Select and open database file</source>
-        <translation>Вибрати та відкрити файл бази даних</translation>
+        <translation type="vanished">Вибрати та відкрити файл бази даних</translation>
     </message>
     <message>
-        <location line="+219"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>Експортувати для конвертації та відкриття збірки в режимі &quot;Файл&quot;.</translation>
+        <translation type="vanished">Експортувати для конвертації та відкриття збірки в режимі &quot;Файл&quot;.</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+545"/>
         <source>Export to Memory mode (csv)</source>
-        <translation>Експортувати в режим пам&apos;яті (csv)</translation>
+        <translation type="vanished">Експортувати в режим пам&apos;яті (csv)</translation>
     </message>
     <message>
-        <location line="-374"/>
-        <location line="+364"/>
         <source>Export to SQLite file</source>
-        <translation>Експортувати в файл SQLite</translation>
+        <translation type="vanished">Експортувати в файл SQLite</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Data mode &quot;Hosted database&quot;</source>
-        <translation>Режим даних &quot;Розміщена база даних&quot;</translation>
+        <translation type="vanished">Режим даних &quot;Розміщена база даних&quot;</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>Дані збірки зберігаються в базі даних, розміщеній на локальному або віддаленому сервері.</translation>
+        <translation type="vanished">Дані збірки зберігаються в базі даних, розміщеній на локальному або віддаленому сервері.</translation>
     </message>
     <message>
-        <location line="+163"/>
         <source>Apply and restart</source>
-        <translation>Застосувати та перезапустити</translation>
+        <translation type="vanished">Застосувати та перезапустити</translation>
     </message>
     <message>
-        <location line="+264"/>
         <source>Select a theme</source>
-        <translation>Вибрати тему</translation>
+        <translation type="vanished">Вибрати тему</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Desktop Theme</source>
         <extracomment>Using desktop theme</extracomment>
-        <translation>Тема робочого столу</translation>
+        <translation type="vanished">Тема робочого столу</translation>
     </message>
     <message>
-        <location line="-17"/>
         <source>Theme</source>
-        <translation>Тема</translation>
+        <translation type="vanished">Тема</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>(requires to restart)</source>
-        <translation>(вимагає перезапуску)</translation>
+        <translation type="vanished">(вимагає перезапуску)</translation>
     </message>
     <message>
-        <location line="-7"/>
         <source>Language</source>
-        <translation>Мова</translation>
+        <translation type="vanished">Мова</translation>
     </message>
     <message>
-        <location line="-831"/>
         <source>Collection folder</source>
-        <translation>Тека збірки</translation>
+        <translation type="vanished">Тека збірки</translation>
     </message>
     <message>
-        <location line="-144"/>
-        <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>Вибрати іншу теку збірки</translation>
+        <translation type="vanished">Вибрати іншу теку збірки</translation>
     </message>
     <message>
-        <location line="-349"/>
         <source>Other Settings</source>
-        <translation>Інші параметри</translation>
+        <translation type="vanished">Інші параметри</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location line="+152"/>
-        <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>Відкрити теку збірки</translation>
+        <translation type="vanished">Відкрити теку збірки</translation>
     </message>
     <message>
-        <location line="-336"/>
         <source>Open</source>
-        <translation>Відкрити</translation>
+        <translation type="vanished">Відкрити</translation>
     </message>
     <message>
-        <location line="-1259"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-677"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+480"/>
         <source>Open file</source>
-        <translation>Відкрити файл</translation>
+        <translation type="vanished">Відкрити файл</translation>
     </message>
     <message>
-        <location line="+1598"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-211"/>
-        <location line="+103"/>
-        <location line="+71"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
-        <location line="+109"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+42"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Open folder</source>
-        <translation>Відкрити теку</translation>
+        <translation type="vanished">Відкрити теку</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-62"/>
-        <location line="+68"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+64"/>
         <source>Copy folder path</source>
-        <translation>Копіювати шлях теки</translation>
+        <translation type="vanished">Копіювати шлях теки</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Копіювати абсолютний шлях файлу</translation>
+        <translation type="vanished">Копіювати абсолютний шлях файлу</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name with extension</source>
-        <translation>Копіювати ім&apos;я файлу з розширенням</translation>
+        <translation type="vanished">Копіювати ім&apos;я файлу з розширенням</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name without extension</source>
-        <translation>Копіювати ім&apos;я файлу без розширення</translation>
+        <translation type="vanished">Копіювати ім&apos;я файлу без розширення</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-8214"/>
-        <location line="+709"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1294"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+607"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-654"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/device.cpp" line="+2"/>
         <location filename="../core/search.cpp" line="-7"/>
         <source>Name</source>
         <translation>Назва</translation>
     </message>
     <message>
-        <location line="-999"/>
-        <location line="+9046"/>
-        <location line="+53"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1174"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+20"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Date</source>
         <translation>Дата</translation>
@@ -4168,87 +3450,58 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Вибрати каталог для цієї збірки</translation>
     </message>
     <message>
-        <location line="-6274"/>
-        <location line="+2406"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total Size</source>
-        <translation>Загальний розмір</translation>
+        <translation type="vanished">Загальний розмір</translation>
     </message>
     <message>
-        <location line="-1440"/>
-        <location line="+1610"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+742"/>
         <source>Source Path</source>
-        <translation>Шлях джерела</translation>
+        <translation type="vanished">Шлях джерела</translation>
     </message>
     <message>
-        <location line="-1526"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-725"/>
-        <location line="+694"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+9"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+7"/>
         <source>File Type</source>
         <translation>Тип файлу</translation>
     </message>
     <message>
-        <location line="+3612"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+5"/>
-        <location line="+7"/>
         <source>File Size</source>
-        <translation>Розмір файлу</translation>
+        <translation type="vanished">Розмір файлу</translation>
     </message>
     <message>
-        <location line="-3065"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>Напис</translation>
+        <translation type="vanished">Напис</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>FileSystem</source>
-        <translation>Файлова система</translation>
+        <translation type="vanished">Файлова система</translation>
     </message>
     <message>
-        <location line="+2741"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+4"/>
         <source>Total</source>
-        <translation>Загалом</translation>
+        <translation type="vanished">Загалом</translation>
     </message>
     <message>
-        <location line="-3611"/>
         <source>Free</source>
-        <translation>Вільно</translation>
+        <translation type="vanished">Вільно</translation>
     </message>
     <message>
-        <location line="+804"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+3"/>
         <source>Serial Number</source>
-        <translation>Серійний номер</translation>
+        <translation type="vanished">Серійний номер</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Build Date</source>
-        <translation>Дата збірки</translation>
+        <translation type="vanished">Дата збірки</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1316"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>Каталог уже призначений цьому віртуальному пристрою.</translation>
+        <translation type="vanished">Каталог уже призначений цьому віртуальному пристрою.</translation>
     </message>
     <message>
-        <location line="+37"/>
         <source>Do you want to unassign this catalog from this virtual device?</source>
-        <translation>Чи бажаєте ви скасувати призначення цього каталогу з цього віртуального пристрою?</translation>
+        <translation type="vanished">Чи бажаєте ви скасувати призначення цього каталогу з цього віртуального пристрою?</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>Deletion failed</source>
-        <translation>Видалення не вдалося</translation>
+        <translation type="vanished">Видалення не вдалося</translation>
     </message>
     <message>
         <source>This catalog has no immediate sub-directories to split by.</source>
@@ -4265,52 +3518,42 @@ This operation cannot be undone.</source>
 Цю операцію не можна скасувати.</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
-        <translation>Розділення не вдалося: каталоги не були створені.</translation>
+        <translation type="vanished">Розділення не вдалося: каталоги не були створені.</translation>
     </message>
     <message>
-        <location line="-23"/>
         <source>Verify file types before splitting?</source>
-        <translation>Перевірити типи файлів перед розділенням?</translation>
+        <translation type="vanished">Перевірити типи файлів перед розділенням?</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File types in the catalog may be based on file extensions only. Running a verification reads each file from disk and ensures the split uses accurate types. The device must be connected.</source>
-        <translation>Типи файлів у каталозі можуть базуватися лише на розширеннях файлів. Запуск перевірки читає кожен файл з диска і гарантує, що розділення використовує точні типи. Пристрій повинен бути підключений.</translation>
+        <translation type="vanished">Типи файлів у каталозі можуть базуватися лише на розширеннях файлів. Запуск перевірки читає кожен файл з диска і гарантує, що розділення використовує точні типи. Пристрій повинен бути підключений.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Verify then Split</source>
-        <translation>Перевірити та розділити</translation>
+        <translation type="vanished">Перевірити та розділити</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Split without verifying</source>
-        <translation>Розділити без перевірки</translation>
+        <translation type="vanished">Розділити без перевірки</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>The device must be connected to verify file types.</source>
-        <translation>Пристрій повинен бути підключений для перевірки типів файлів.</translation>
+        <translation type="vanished">Пристрій повинен бути підключений для перевірки типів файлів.</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>MIME verification failed: %1
 Split was not performed.</source>
-        <translation>Перевірка MIME не вдалася: %1
+        <translation type="vanished">Перевірка MIME не вдалася: %1
 Розділення не було виконано.</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;Знімок цієї збірки було записано:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Каталоги&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Кількість файлів: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Загальний розмір файлів: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Сховище&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Вільне місце сховища: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Загальне місце сховища: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;Знімок цієї збірки було записано:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Каталоги&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Кількість файлів: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Загальний розмір файлів: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Сховище&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Вільне місце сховища: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Загальне місце сховища: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (додано: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+328"/>
         <source>There is already a Catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>Каталог з такою назвою вже існує:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">Каталог з такою назвою вже існує:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
         <source>There is already a Storage with this ID.&lt;b&gt;</source>
@@ -4321,315 +3564,209 @@ Split was not performed.</source>
         <translation type="vanished">Виберіть інший ID та спробуйте знову.</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>A Catalog in the Physical group can only be set under a Storage or this group. Select a Storage in this group.&lt;br/&gt;&lt;br/&gt;To use this catalog under a device in a virtual group, use the Assign command.&lt;b&gt;</source>
-        <translation>Каталог у фізичній групі може бути встановлений тільки під сховищем або цією групою. Виберіть сховище в цій групі.&lt;br/&gt;&lt;br/&gt;Щоб використовувати цей каталог під пристроєм у віртуальній групі, використовуйте команду Призначити.&lt;b&gt;</translation>
+        <translation type="vanished">Каталог у фізичній групі може бути встановлений тільки під сховищем або цією групою. Виберіть сховище в цій групі.&lt;br/&gt;&lt;br/&gt;Щоб використовувати цей каталог під пристроєм у віртуальній групі, використовуйте команду Призначити.&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>Шлях сховища змінився.</translation>
+        <translation type="vanished">Шлях сховища змінився.</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+1658"/>
         <source>Old path:</source>
-        <translation>Старий шлях:</translation>
+        <translation type="vanished">Старий шлях:</translation>
     </message>
     <message>
-        <location line="-1657"/>
-        <location line="+1658"/>
         <source>New path:</source>
-        <translation>Новий шлях:</translation>
+        <translation type="vanished">Новий шлях:</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>How should the catalog indexes be updated?</source>
-        <translation>Як слід оновити індекси каталогу?</translation>
+        <translation type="vanished">Як слід оновити індекси каталогу?</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>Замінити корінь шляху</translation>
+        <translation type="vanished">Замінити корінь шляху</translation>
     </message>
     <message>
         <source>Full re-scan</source>
         <translation type="vanished">Повне повторне сканування</translation>
     </message>
     <message>
-        <location line="-1591"/>
         <source>Another storage already uses this ID.</source>
-        <translation>Цей ID вже використовує інше сховище.</translation>
+        <translation type="vanished">Цей ID вже використовує інше сховище.</translation>
     </message>
     <message>
-        <location line="+303"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Parent ID</source>
-        <translation>ID батьківського</translation>
+        <translation type="vanished">ID батьківського</translation>
     </message>
     <message>
-        <location line="-2240"/>
         <source>External ID</source>
-        <translation>Зовнішній ID</translation>
+        <translation type="vanished">Зовнішній ID</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Number of files</source>
-        <translation>Кількість файлів</translation>
+        <translation type="vanished">Кількість файлів</translation>
     </message>
     <message>
-        <location line="-492"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Free space</source>
-        <translation>Вільне місце</translation>
+        <translation type="vanished">Вільне місце</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total space</source>
-        <translation>Загальне місце</translation>
+        <translation type="vanished">Загальне місце</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Date updated</source>
-        <translation>Дата оновлення</translation>
+        <translation type="vanished">Дата оновлення</translation>
     </message>
     <message>
-        <location line="-493"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Group ID</source>
-        <translation>ID групи</translation>
+        <translation type="vanished">ID групи</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="-4"/>
         <source>Catalog ID</source>
         <translation>ID каталогу</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Parent storage</source>
-        <translation>Батьківське сховище</translation>
+        <translation type="vanished">Батьківське сховище</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Fulldevice</source>
-        <translation>Повний пристрій</translation>
+        <translation type="vanished">Повний пристрій</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Loaded</source>
-        <translation>Дата завантаження</translation>
+        <translation type="vanished">Дата завантаження</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>App Version</source>
-        <translation>Версія додатка</translation>
+        <translation type="vanished">Версія додатка</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Path</source>
-        <translation>Шлях файлу</translation>
+        <translation type="vanished">Шлях файлу</translation>
     </message>
     <message>
-        <location line="+275"/>
         <source>Indexing - Start: %1 | End: %2 | Duration: %3</source>
-        <translation>Індексування - Початок: %1 | Кінець: %2 | Тривалість: %3</translation>
+        <translation type="vanished">Індексування - Початок: %1 | Кінець: %2 | Тривалість: %3</translation>
     </message>
     <message>
-        <location line="+407"/>
         <source>Save changes to the definition of the catalog?&lt;br/&gt;</source>
-        <translation>Зберегти зміни в визначенні каталогу?&lt;br/&gt;</translation>
+        <translation type="vanished">Зберегти зміни в визначенні каталогу?&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>field</source>
-        <translation>поле</translation>
+        <translation type="vanished">поле</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>previous value</source>
-        <translation>попереднє значення</translation>
+        <translation type="vanished">попереднє значення</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>new value</source>
-        <translation>нове значення</translation>
+        <translation type="vanished">нове значення</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Include Hidden</source>
-        <translation>Включити приховані</translation>
+        <translation type="vanished">Включити приховані</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Is Full Device</source>
-        <translation>Це повний пристрій</translation>
+        <translation type="vanished">Це повний пристрій</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>(The catalog must be updated to reflect these changes)</source>
-        <translation>(Каталог повинен бути оновлений, щоб відобразити ці зміни)</translation>
+        <translation type="vanished">(Каталог повинен бути оновлений, щоб відобразити ці зміни)</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>The catalog source path changed.</source>
-        <translation>Вихідний шлях каталогу змінився.</translation>
+        <translation type="vanished">Вихідний шлях каталогу змінився.</translation>
     </message>
     <message>
-        <location line="-1650"/>
-        <location line="+1658"/>
         <source>Full re-index</source>
-        <translation>Повне переіндексування</translation>
+        <translation type="vanished">Повне переіндексування</translation>
     </message>
     <message>
-        <location line="-2249"/>
         <source>This catalog has no immediate subfolders to split by.</source>
-        <translation>Цей каталог не має безпосередніх підтек для розділення.</translation>
+        <translation type="vanished">Цей каталог не має безпосередніх підтек для розділення.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Розділити каталог &quot;%1&quot;?
+        <translation type="vanished">Розділити каталог &quot;%1&quot;?
 
 Це створить %2 нових каталогів (по одному для кожної підтеки плюс один для кореневих файлів) і видалить оригінал.
 Цю операцію не можна скасувати.</translation>
     </message>
     <message>
-        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
-        <translation>Оновити вміст каталогу з новими критеріями?
+        <translation type="vanished">Оновити вміст каталогу з новими критеріями?
 </translation>
     </message>
     <message>
-        <location line="+86"/>
         <source>Select the csv file to be imported</source>
-        <translation>Вибрати csv файл для імпорту</translation>
+        <translation type="vanished">Вибрати csv файл для імпорту</translation>
     </message>
     <message>
-        <location line="+17"/>
-        <location line="+90"/>
         <source>No catalog found.</source>
-        <translation>Каталог не знайдено.</translation>
+        <translation type="vanished">Каталог не знайдено.</translation>
     </message>
     <message>
-        <location line="-76"/>
         <source>A file was found, but could not be loaded</source>
-        <translation>Файл знайдено, але його не вдалося завантажити</translation>
+        <translation type="vanished">Файл знайдено, але його не вдалося завантажити</translation>
     </message>
     <message>
-        <location line="+449"/>
         <source>Catalog updated: </source>
-        <translation>Каталог оновлено: </translation>
+        <translation type="vanished">Каталог оновлено: </translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+22"/>
-        <location line="+17"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Path: </source>
-        <translation>Шлях: </translation>
+        <translation type="vanished">Шлях: </translation>
     </message>
     <message>
-        <location line="-100"/>
-        <location line="+39"/>
         <source>Number of files: </source>
-        <translation>Кількість файлів: </translation>
+        <translation type="vanished">Кількість файлів: </translation>
     </message>
     <message>
-        <location line="-39"/>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+37"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+24"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+19"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+64"/>
-        <location line="+1"/>
-        <location line="+1"/>
         <source>(added: </source>
-        <translation>(додано: </translation>
+        <translation type="vanished">(додано: </translation>
     </message>
     <message>
-        <location line="-171"/>
-        <location line="+39"/>
         <source>Total file size: </source>
-        <translation>Загальний розмір файлів: </translation>
+        <translation type="vanished">Загальний розмір файлів: </translation>
     </message>
     <message>
-        <location line="-27"/>
-        <location line="+39"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Storage updated: </source>
-        <translation>Сховище оновлено: </translation>
+        <translation type="vanished">Сховище оновлено: </translation>
     </message>
     <message>
-        <location line="-81"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Used Space: </source>
-        <translation>Використане місце: </translation>
+        <translation type="vanished">Використане місце: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Free Space: </source>
-        <translation>Вільне місце: </translation>
+        <translation type="vanished">Вільне місце: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Total Space: </source>
-        <translation>Загальне місце: </translation>
+        <translation type="vanished">Загальне місце: </translation>
     </message>
     <message>
-        <location line="-137"/>
         <source>Catalog created: </source>
-        <translation>Каталог створено: </translation>
+        <translation type="vanished">Каталог створено: </translation>
     </message>
     <message>
-        <location line="+77"/>
         <source>&lt;table&gt;&lt;br/&gt;Selected active catalogs from &lt;b&gt;%1&lt;/b&gt; are updated.&amp;nbsp;&lt;br/&gt;</source>
-        <translation>&lt;table&gt;&lt;br/&gt;Вибрані активні каталоги з &lt;b&gt;%1&lt;/b&gt; оновлено.&amp;nbsp;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;br/&gt;Вибрані активні каталоги з &lt;b&gt;%1&lt;/b&gt; оновлено.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
-        <translation>Чи бажаєте ви отримати звіт про оновлення для кожного каталогу?</translation>
+        <translation type="vanished">Чи бажаєте ви отримати звіт про оновлення для кожного каталогу?</translation>
     </message>
     <message>
         <source>Upgraded collection to v2.0.</source>
@@ -4640,414 +3777,312 @@ This operation cannot be undone.</source>
         <translation type="vanished">Вибраний пристрій повинен бути каталогом. Спробуйте з іншим ID пристрою</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1990"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Used space</source>
-        <translation>Використане місце</translation>
+        <translation type="vanished">Використане місце</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-199"/>
         <source>All device records</source>
-        <translation>Всі записи пристроїв</translation>
+        <translation type="vanished">Всі записи пристроїв</translation>
     </message>
     <message>
-        <location line="+187"/>
         <source>of</source>
-        <translation>з</translation>
+        <translation type="vanished">з</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5212"/>
-        <location line="+1555"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>Визначити, чи слід використовувати текст пошуку тільки в іменах файлів, або шляхах тек, або в обох.</translation>
+        <translation type="vanished">Визначити, чи слід використовувати текст пошуку тільки в іменах файлів, або шляхах тек, або в обох.</translation>
     </message>
     <message>
-        <location line="-2283"/>
-        <location line="+3"/>
         <source>Define how the search text should be used.</source>
-        <translation>Визначити, як слід використовувати текст пошуку.</translation>
+        <translation type="vanished">Визначити, як слід використовувати текст пошуку.</translation>
     </message>
     <message>
-        <location line="+4886"/>
-        <location line="+2073"/>
         <source>Include Hidden files</source>
-        <translation>Включити приховані файли</translation>
+        <translation type="vanished">Включити приховані файли</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Follow symbolic links</source>
-        <translation>Слідувати символічним посиланням</translation>
+        <translation type="vanished">Слідувати символічним посиланням</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>Згенерувати назву каталогу на основі шляху.</translation>
+        <translation type="vanished">Згенерувати назву каталогу на основі шляху.</translation>
     </message>
     <message>
-        <location line="-7348"/>
         <source>Reset all filters</source>
-        <translation>Скинути всі фільтри</translation>
+        <translation type="vanished">Скинути всі фільтри</translation>
     </message>
     <message>
-        <location line="+10629"/>
         <source>About</source>
-        <translation>Про програму</translation>
+        <translation type="vanished">Про програму</translation>
     </message>
     <message>
-        <location line="-425"/>
         <source>Auto-backup catalogs</source>
-        <translation>Автоматичне резервне копіювання каталогів</translation>
+        <translation type="vanished">Автоматичне резервне копіювання каталогів</translation>
     </message>
     <message>
-        <location line="+662"/>
         <source>Keep records of files and size for Statistics</source>
-        <translation>Зберігати записи файлів та розміру для статистики</translation>
+        <translation type="vanished">Зберігати записи файлів та розміру для статистики</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-876"/>
-        <location line="+11"/>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-115"/>
         <source>GiB</source>
-        <translation>ГіБ</translation>
+        <translation type="vanished">ГіБ</translation>
     </message>
     <message>
-        <location line="-44"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+8"/>
         <source>KiB</source>
-        <translation>КіБ</translation>
+        <translation type="vanished">КіБ</translation>
     </message>
     <message>
-        <location line="-12"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>MiB</source>
-        <translation>МіБ</translation>
+        <translation type="vanished">МіБ</translation>
     </message>
     <message>
-        <location line="-391"/>
         <source>Explore folder</source>
-        <translation>Переглянути теку</translation>
+        <translation type="vanished">Переглянути теку</translation>
     </message>
     <message>
-        <location line="+250"/>
-        <location line="+600"/>
         <source>MOVE</source>
-        <translation>ПЕРЕМІСТИТИ</translation>
+        <translation type="vanished">ПЕРЕМІСТИТИ</translation>
     </message>
     <message>
-        <location line="-599"/>
         <source>Move this file to the trash?</source>
-        <translation>Перемістити цей файл у кошик?</translation>
+        <translation type="vanished">Перемістити цей файл у кошик?</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <location line="+64"/>
         <source>Information</source>
-        <translation>Інформація</translation>
+        <translation type="vanished">Інформація</translation>
     </message>
     <message>
-        <location line="-54"/>
         <source>Moving a folder to Trash is not available.</source>
-        <translation>Переміщення теки в кошик недоступне.</translation>
+        <translation type="vanished">Переміщення теки в кошик недоступне.</translation>
     </message>
     <message>
-        <location line="-770"/>
-        <location line="+13"/>
-        <location line="+803"/>
-        <location line="+575"/>
         <source>DELETE</source>
-        <translation>ВИДАЛИТИ</translation>
+        <translation type="vanished">ВИДАЛИТИ</translation>
     </message>
     <message>
-        <location line="-574"/>
         <source>Delete this file?</source>
-        <translation>Видалити цей файл?</translation>
+        <translation type="vanished">Видалити цей файл?</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Deleting a folder is not available.</source>
-        <translation>Видалення теки недоступне.</translation>
+        <translation type="vanished">Видалення теки недоступне.</translation>
     </message>
     <message>
-        <location line="+46"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-8"/>
         <source>TiB</source>
-        <translation>ТіБ</translation>
+        <translation type="vanished">ТіБ</translation>
     </message>
     <message>
-        <location line="-7"/>
-        <location line="+11"/>
-        <location line="+30"/>
         <source>Bytes</source>
-        <translation>Байт</translation>
+        <translation type="vanished">Байт</translation>
     </message>
     <message>
-        <location line="+385"/>
         <source>Select first a process to be applied to all results below.</source>
-        <translation>Спочатку виберіть процес для застосування до всіх результатів нижче.</translation>
+        <translation type="vanished">Спочатку виберіть процес для застосування до всіх результатів нижче.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-977"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+15"/>
         <source>Results exported to the collection folder:</source>
-        <translation>Результати експортовано в теку збірки:</translation>
+        <translation type="vanished">Результати експортовано в теку збірки:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Results exported a new Catalog:</source>
-        <translation>Результати експортовано в новий каталог:</translation>
+        <translation type="vanished">Результати експортовано в новий каталог:</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Move all %1 files (%2) from these results to trash?</source>
-        <translation>Перемістити всі %1 файлів (%2) з цих результатів у кошик?</translation>
+        <translation type="vanished">Перемістити всі %1 файлів (%2) з цих результатів у кошик?</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Problem moving file: </source>
-        <translation>Проблема переміщення файлу: </translation>
+        <translation type="vanished">Проблема переміщення файлу: </translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>%1 files were moved to trash, out of %2 files from the results.</source>
-        <translation>%1 файлів було переміщено в кошик з %2 файлів з результатів.</translation>
+        <translation type="vanished">%1 файлів було переміщено в кошик з %2 файлів з результатів.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Moving a list of folders to Trash is not available.</source>
-        <translation>Переміщення списку тек у кошик недоступне.</translation>
+        <translation type="vanished">Переміщення списку тек у кошик недоступне.</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Delete permanently all %1 files (%2) from these results?</source>
-        <translation>Остаточно видалити всі %1 файлів (%2) з цих результатів?</translation>
+        <translation type="vanished">Остаточно видалити всі %1 файлів (%2) з цих результатів?</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>%1 files were deleted, out of %2 files from the results.</source>
-        <translation>%1 файлів було видалено з %2 файлів з результатів.</translation>
+        <translation type="vanished">%1 файлів було видалено з %2 файлів з результатів.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Deleting a list of folders is not available.</source>
-        <translation>Видалення списку тек недоступне.</translation>
+        <translation type="vanished">Видалення списку тек недоступне.</translation>
     </message>
     <message>
-        <location line="+47"/>
         <source>Matched</source>
-        <translation>Збігаються</translation>
+        <translation type="vanished">Збігаються</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mismatched</source>
-        <translation>Не збігаються</translation>
+        <translation type="vanished">Не збігаються</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Calculated</source>
-        <translation>Обчислено</translation>
+        <translation type="vanished">Обчислено</translation>
     </message>
     <message>
-        <location line="+46"/>
         <source>Updated</source>
-        <translation>Оновлено</translation>
+        <translation type="vanished">Оновлено</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skipped</source>
-        <translation>Пропущено</translation>
+        <translation type="vanished">Пропущено</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Create a catalog from these results?&lt;br/&gt;- Yes: create a &lt;b&gt;Catalog&lt;/b&gt; to store the results and use it to refine your search,&lt;br/&gt;- No:  export results to a &lt;b&gt;csv file&lt;/b&gt;.</source>
-        <translation>Створити каталог з цих результатів?&lt;br/&gt;- Так: створити &lt;b&gt;Каталог&lt;/b&gt; для зберігання результатів та використання для уточнення пошуку,&lt;br/&gt;- Ні: експортувати результати в &lt;b&gt;csv файл&lt;/b&gt;.</translation>
+        <translation type="vanished">Створити каталог з цих результатів?&lt;br/&gt;- Так: створити &lt;b&gt;Каталог&lt;/b&gt; для зберігання результатів та використання для уточнення пошуку,&lt;br/&gt;- Ні: експортувати результати в &lt;b&gt;csv файл&lt;/b&gt;.</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>search_results</source>
-        <translation>результати_пошуку</translation>
+        <translation type="vanished">результати_пошуку</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Search Results</source>
-        <translation>Результати пошуку</translation>
+        <translation type="vanished">Результати пошуку</translation>
     </message>
     <message>
-        <location line="+204"/>
         <source>Text Phrase selected</source>
-        <translation>Текстова фраза вибрана</translation>
+        <translation type="vanished">Текстова фраза вибрана</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Phrase</source>
-        <translation>Текстова фраза</translation>
+        <translation type="vanished">Текстова фраза</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Criteria</source>
-        <translation>Текстові критерії</translation>
+        <translation type="vanished">Текстові критерії</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Search In</source>
-        <translation>Пошук тексту в</translation>
+        <translation type="vanished">Пошук тексту в</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Case Sensitive</source>
-        <translation>Чутливий до регістру</translation>
+        <translation type="vanished">Чутливий до регістру</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Exclude</source>
-        <translation>Виключити текст</translation>
+        <translation type="vanished">Виключити текст</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Criteria selected</source>
-        <translation>Критерії файлу вибрані</translation>
+        <translation type="vanished">Критерії файлу вибрані</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Type selected</source>
-        <translation>Тип файлу вибраний</translation>
+        <translation type="vanished">Тип файлу вибраний</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>File Size selected</source>
-        <translation>Розмір файлу вибраний</translation>
+        <translation type="vanished">Розмір файлу вибраний</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min</source>
-        <translation>Мінімальний розмір файлу</translation>
+        <translation type="vanished">Мінімальний розмір файлу</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min Unit</source>
-        <translation>Одиниця мінімального розміру файлу</translation>
+        <translation type="vanished">Одиниця мінімального розміру файлу</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max</source>
-        <translation>Максимальний розмір файлу</translation>
+        <translation type="vanished">Максимальний розмір файлу</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max Unit</source>
-        <translation>Одиниця максимального розміру файлу</translation>
+        <translation type="vanished">Одиниця максимального розміру файлу</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified selected</source>
-        <translation>Дата зміни вибрана</translation>
+        <translation type="vanished">Дата зміни вибрана</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Min</source>
-        <translation>Мінімальна дата зміни</translation>
+        <translation type="vanished">Мінімальна дата зміни</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Max</source>
-        <translation>Максимальна дата зміни</translation>
+        <translation type="vanished">Максимальна дата зміни</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates selected</source>
-        <translation>Дублікати вибрані</translation>
+        <translation type="vanished">Дублікати вибрані</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>Назва дублікатів</translation>
+        <translation type="vanished">Назва дублікатів</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>Розмір дублікатів</translation>
+        <translation type="vanished">Розмір дублікатів</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>Дата зміни дублікатів</translation>
+        <translation type="vanished">Дата зміни дублікатів</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences selected</source>
-        <translation>Відмінності вибрані</translation>
+        <translation type="vanished">Відмінності вибрані</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Name</source>
-        <translation>Назва відмінностей</translation>
+        <translation type="vanished">Назва відмінностей</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Size</source>
-        <translation>Розмір відмінностей</translation>
+        <translation type="vanished">Розмір відмінностей</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Date Modified</source>
-        <translation>Дата зміни відмінностей</translation>
+        <translation type="vanished">Дата зміни відмінностей</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Catalogs</source>
-        <translation>Каталоги відмінностей</translation>
+        <translation type="vanished">Каталоги відмінностей</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Folders selected</source>
-        <translation>Теки вибрані</translation>
+        <translation type="vanished">Теки вибрані</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Show Folders</source>
-        <translation>Показати теки</translation>
+        <translation type="vanished">Показати теки</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Мітку вибрано</translation>
+        <translation type="vanished">Мітку вибрано</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Selected Location</source>
-        <translation>Вибране розташування</translation>
+        <translation type="vanished">Вибране розташування</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Storage</source>
-        <translation>Вибране сховище</translation>
+        <translation type="vanished">Вибране сховище</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Catalog</source>
-        <translation>Вибраний каталог</translation>
+        <translation type="vanished">Вибраний каталог</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Catalog selected</source>
-        <translation>Каталог пошуку вибраний</translation>
+        <translation type="vanished">Каталог пошуку вибраний</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Folder selected</source>
-        <translation>Теку пошуку вибрано</translation>
+        <translation type="vanished">Теку пошуку вибрано</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Folder</source>
-        <translation>Вибрана тека</translation>
+        <translation type="vanished">Вибрана тека</translation>
     </message>
     <message>
         <source>Search Directory selected</source>
@@ -5058,19 +4093,16 @@ This operation cannot be undone.</source>
         <translation type="vanished">Вибраний каталог</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Device ID List</source>
-        <translation>Список ID вибраних пристроїв</translation>
+        <translation type="vanished">Список ID вибраних пристроїв</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-665"/>
         <source>Always keep one back of each catalog</source>
-        <translation>Завжди зберігати одну резервну копію кожного каталогу</translation>
+        <translation type="vanished">Завжди зберігати одну резервну копію кожного каталогу</translation>
     </message>
     <message>
-        <location line="-5024"/>
         <source>Used</source>
-        <translation>Використано</translation>
+        <translation type="vanished">Використано</translation>
     </message>
     <message>
         <source>Remove this directory</source>
@@ -5081,520 +4113,370 @@ This operation cannot be undone.</source>
         <translation type="vanished">Виберіть папку для виключення</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the folder to be cataloged in this new catalog</source>
-        <translation>Вибрати теку для каталогізації в цьому новому каталозі</translation>
+        <translation type="vanished">Вибрати теку для каталогізації в цьому новому каталозі</translation>
     </message>
     <message>
-        <location line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
         <source>Select the folder to exclude</source>
-        <translation>Виберіть теку для виключення</translation>
+        <translation type="vanished">Виберіть теку для виключення</translation>
     </message>
     <message>
-        <location line="-77"/>
-        <location line="+103"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+35"/>
         <source>Remove</source>
-        <translation>Видалити</translation>
+        <translation type="vanished">Видалити</translation>
     </message>
     <message>
-        <location line="+48"/>
         <source>Provide a name for this new catalog.&lt;br/&gt;</source>
-        <translation>Вкажіть назву для цього нового каталогу.&lt;br/&gt;</translation>
+        <translation type="vanished">Вкажіть назву для цього нового каталогу.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>Вкажіть шлях для цього нового каталогу.&lt;br/&gt;</translation>
+        <translation type="vanished">Вкажіть шлях для цього нового каталогу.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>Виберіть сховище для цього нового каталогу.&lt;br/&gt;(Панель вибору зліва та випадаючий список)</translation>
+        <translation type="vanished">Виберіть сховище для цього нового каталогу.&lt;br/&gt;(Панель вибору зліва та випадаючий список)</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>The source folder does not exist.</source>
-        <translation>Вихідна тека не існує.</translation>
+        <translation type="vanished">Вихідна тека не існує.</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>Каталог з такою назвою вже існує:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">Каталог з такою назвою вже існує:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-940"/>
         <source>Choose a different name and try again.</source>
-        <translation>Виберіть іншу назву та спробуйте знову.</translation>
+        <translation type="vanished">Виберіть іншу назву та спробуйте знову.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+5580"/>
         <source>Check at start up</source>
-        <translation>Перевіряти при запуску</translation>
+        <translation type="vanished">Перевіряти при запуску</translation>
     </message>
     <message>
         <source>Include Hidden Files</source>
         <translation type="vanished">Включити приховані файли</translation>
     </message>
     <message>
-        <location line="-4643"/>
         <source>Save</source>
-        <translation>Зберегти</translation>
+        <translation type="vanished">Зберегти</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Ласкаво просимо до Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Схоже, це перший запуск.&lt;br/&gt;&lt;br/&gt;Застосовано наступні параметри:&lt;br/&gt; - Мова: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Тема: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ви можете змінити їх на вкладці %3.</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Ласкаво просимо до Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Схоже, це перший запуск.&lt;br/&gt;&lt;br/&gt;Застосовано наступні параметри:&lt;br/&gt; - Мова: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Тема: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ви можете змінити їх на вкладці %3.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1112"/>
         <source>Snapshot</source>
-        <translation>Знімок</translation>
+        <translation type="vanished">Знімок</translation>
     </message>
     <message>
-        <location line="+3285"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-144"/>
-        <location line="+347"/>
-        <location line="+764"/>
         <source>Source</source>
-        <translation>Джерело</translation>
+        <translation type="vanished">Джерело</translation>
     </message>
     <message>
-        <location line="-3246"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update all the catalogs that are active, if the device is available.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Оновити всі каталоги, які активні, якщо пристрій доступний.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Оновити всі каталоги, які активні, якщо пристрій доступний.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1289"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Import a list of volumes from VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Імпортувати список томів з VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Імпортувати список томів з VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-200"/>
-        <location line="+3286"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
-        <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
-        <location line="+107"/>
-        <location line="+9"/>
-        <location line="+127"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-96"/>
-        <location line="+18"/>
-        <location line="+49"/>
         <source>Cancel</source>
-        <translation>Скасувати</translation>
+        <translation type="vanished">Скасувати</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+441"/>
         <source>This is version: v%1 &lt;br/&gt;&lt;br/&gt;A new version is available: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Find the list of new features in the &lt;a href=&apos;%3&apos;&gt;Release Notes&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Do you want to download it?</source>
-        <translation>Це версія: v%1 &lt;br/&gt;&lt;br/&gt;Доступна нова версія: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Знайдіть список нових функцій у &lt;a href=&apos;%3&apos;&gt;Примітках до випуску&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Чи бажаєте завантажити її?</translation>
+        <translation type="vanished">Це версія: v%1 &lt;br/&gt;&lt;br/&gt;Доступна нова версія: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Знайдіть список нових функцій у &lt;a href=&apos;%3&apos;&gt;Примітках до випуску&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Чи бажаєте завантажити її?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-3664"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1158"/>
         <source>Storage ID</source>
-        <translation>ID сховища</translation>
+        <translation type="vanished">ID сховища</translation>
     </message>
     <message>
-        <location line="-895"/>
-        <location line="+991"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update the selected catalog&apos;s files, if the device is available&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Оновити файли вибраного каталогу, якщо пристрій доступний&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Оновити файли вибраного каталогу, якщо пристрій доступний&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Directory</source>
         <translation type="vanished">Каталог</translation>
     </message>
     <message>
-        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
-        <translation>Очистити текст пошуку від символів, таких як _ - . ,</translation>
+        <translation type="vanished">Очистити текст пошуку від символів, таких як _ - . ,</translation>
     </message>
     <message>
-        <location line="+1410"/>
         <source>Duplicates on</source>
-        <translation>Дублікати за</translation>
+        <translation type="vanished">Дублікати за</translation>
     </message>
     <message>
-        <location line="+95"/>
-        <location line="+709"/>
         <source>Date Modified</source>
-        <translation>Дата зміни</translation>
+        <translation type="vanished">Дата зміни</translation>
     </message>
     <message>
-        <location line="+8094"/>
         <source>Verify if a new version of Katalog is available when starting the app.</source>
-        <translation>Перевіряти наявність нової версії Katalog при запуску програми.</translation>
+        <translation type="vanished">Перевіряти наявність нової версії Katalog при запуску програми.</translation>
     </message>
     <message>
-        <location line="-6043"/>
         <source>Show/Hide search history</source>
-        <translation>Показати/Приховати історію пошуку</translation>
+        <translation type="vanished">Показати/Приховати історію пошуку</translation>
     </message>
     <message>
-        <location line="-4483"/>
         <source>Search criteria</source>
-        <translation>Критерії пошуку</translation>
+        <translation type="vanished">Критерії пошуку</translation>
     </message>
     <message>
-        <location line="+4008"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>Мітка</translation>
+        <translation type="vanished">Мітка</translation>
     </message>
     <message>
-        <location line="+147"/>
         <source>View more statitics about the results</source>
-        <translation>Переглянути більше статистики про результати</translation>
+        <translation type="vanished">Переглянути більше статистики про результати</translation>
     </message>
     <message>
-        <location line="+359"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1777"/>
-        <location line="+13"/>
         <source>Search history</source>
-        <translation>Історія пошуку</translation>
+        <translation type="vanished">Історія пошуку</translation>
     </message>
     <message>
         <source>&lt;br/&gt;&lt;br/&gt;On the next screen, pick an existing Collection folder or create a new one.</source>
         <translation type="vanished">&lt;br/&gt;&lt;br/&gt;На наступному екрані виберіть існуючу папку колекції або створіть нову.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-434"/>
         <source>Open existing...</source>
-        <translation>Відкрити наявний...</translation>
+        <translation type="vanished">Відкрити наявний...</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Create new...</source>
-        <translation>Створити новий...</translation>
+        <translation type="vanished">Створити новий...</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
         <source>Select the folder for this collection</source>
-        <translation>Вибрати теку для цієї збірки</translation>
+        <translation type="vanished">Вибрати теку для цієї збірки</translation>
     </message>
     <message>
-        <location line="+75"/>
-        <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>Виберіть або створіть файл бази даних для цієї збірки</translation>
+        <translation type="vanished">Виберіть або створіть файл бази даних для цієї збірки</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+6"/>
         <source>Database files (*.db)</source>
-        <translation>Файли бази даних (*.db)</translation>
+        <translation type="vanished">Файли бази даних (*.db)</translation>
     </message>
     <message>
-        <location line="+36"/>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
-        <translation>Не вдалося відкрити файл бази даних: %1</translation>
+        <translation type="vanished">Не вдалося відкрити файл бази даних: %1</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;br/&gt;&lt;b&gt;Ready to create a file catalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Готовий до створення каталогу файлів:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Готовий до створення каталогу файлів:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Виберіть весь диск або теку, &lt;br/&gt;2- виберіть параметри, і &lt;br/&gt;3- натисніть &apos;Створити&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Виберіть весь диск або теку, &lt;br/&gt;2- виберіть параметри, і &lt;br/&gt;3- натисніть &apos;Створити&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation type="vanished">1- Виберіть весь диск або каталог, &lt;br/&gt;2- виберіть параметри, і &lt;br/&gt;3- натисніть &apos;Створити&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
         <source>Show/Hide search criteria</source>
-        <translation>Показати/Приховати критерії пошуку</translation>
+        <translation type="vanished">Показати/Приховати критерії пошуку</translation>
     </message>
     <message>
-        <location line="-353"/>
         <source>Search in connected drives</source>
-        <translation>Шукати на підключених дисках</translation>
+        <translation type="vanished">Шукати на підключених дисках</translation>
     </message>
     <message>
-        <location line="-36"/>
         <source>Search in file catalogs</source>
-        <translation>Шукати в каталогах файлів</translation>
+        <translation type="vanished">Шукати в каталогах файлів</translation>
     </message>
     <message>
-        <location line="+1198"/>
         <source>exclude</source>
-        <translation>виключити</translation>
+        <translation type="vanished">виключити</translation>
     </message>
     <message>
-        <location line="+4590"/>
         <source>is full device</source>
-        <translation>це повний пристрій</translation>
+        <translation type="vanished">це повний пристрій</translation>
     </message>
     <message>
-        <location line="+1695"/>
         <source>catalog is for the full device</source>
-        <translation>каталог для повного пристрою</translation>
+        <translation type="vanished">каталог для повного пристрою</translation>
     </message>
     <message>
-        <location line="-5438"/>
-        <location line="+706"/>
         <source>Choose to search duplicates based on the next criteria</source>
-        <translation>Вибрати пошук дублікатів на основі наступних критеріїв</translation>
+        <translation type="vanished">Вибрати пошук дублікатів на основі наступних критеріїв</translation>
     </message>
     <message>
-        <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Вибрати використання міток для фільтрації результатів</translation>
+        <translation type="vanished">Вибрати використання міток для фільтрації результатів</translation>
     </message>
     <message>
-        <location line="-3297"/>
         <source>case sensitive</source>
-        <translation>чутливий до регістру</translation>
+        <translation type="vanished">чутливий до регістру</translation>
     </message>
     <message>
-        <location line="-3"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The results should match exactly the text (sensitive to capitalization of letters)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Результати повинні точно відповідати тексту (чутливо до регістру літер)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Результати повинні точно відповідати тексту (чутливо до регістру літер)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+9284"/>
-        <location line="+23"/>
         <source>Preload last selected catalogs at start-up to accelerate next search</source>
-        <translation>Попередньо завантажити останні вибрані каталоги при запуску для прискорення наступного пошуку</translation>
+        <translation type="vanished">Попередньо завантажити останні вибрані каталоги при запуску для прискорення наступного пошуку</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
-        <translation>Перемістити файл у кошик</translation>
+        <translation type="vanished">Перемістити файл у кошик</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location line="+33"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-2"/>
-        <location line="+739"/>
-        <location line="+64"/>
-        <location line="+536"/>
-        <location line="+39"/>
         <source>Confirmation</source>
-        <translation>Підтвердження</translation>
+        <translation type="vanished">Підтвердження</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+3"/>
-        <location line="+35"/>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-627"/>
-        <location line="+64"/>
         <source>Warning</source>
-        <translation>Попередження</translation>
+        <translation type="vanished">Попередження</translation>
     </message>
     <message>
-        <location line="-41"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-67"/>
         <source>Moved to trash:&lt;br/&gt;</source>
-        <translation>Переміщено в кошик:&lt;br/&gt;</translation>
+        <translation type="vanished">Переміщено в кошик:&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Move to trash failed.</source>
-        <translation>Не вдалося перемістити в кошик.</translation>
+        <translation type="vanished">Не вдалося перемістити в кошик.</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+61"/>
         <source>Deleted.</source>
-        <translation>Видалено.</translation>
+        <translation type="vanished">Видалено.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Failed to delete.</source>
-        <translation>Не вдалося видалити.</translation>
+        <translation type="vanished">Не вдалося видалити.</translation>
     </message>
     <message>
-        <location line="-182"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-214"/>
         <source>Delete file</source>
-        <translation>Видалити файл</translation>
+        <translation type="vanished">Видалити файл</translation>
     </message>
     <message>
-        <location line="+138"/>
         <source>Move
 %1
 to the trash?</source>
-        <translation>Перемістити
+        <translation type="vanished">Перемістити
 %1
 в кошик?</translation>
     </message>
     <message>
-        <location line="+33"/>
         <source>&lt;span style=&apos;color:red;&apos;&gt;DELETE&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</source>
-        <translation>&lt;span style=&apos;color:red;&apos;&gt;ВИДАЛИТИ&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
+        <translation type="vanished">&lt;span style=&apos;color:red;&apos;&gt;ВИДАЛИТИ&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
     </message>
     <message>
-        <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Позначити цю теку міткою</translation>
+        <translation type="vanished">Позначити цю теку міткою</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
         <source>Selection</source>
-        <translation>Вибір</translation>
+        <translation type="vanished">Вибір</translation>
     </message>
     <message>
-        <location line="-249"/>
-        <location line="+25"/>
-        <location line="+6650"/>
-        <location line="+25"/>
         <source>Expand 1 level, 2 levels, or collapse</source>
-        <translation>Розгорнути 1 рівень, 2 рівні або згорнути</translation>
+        <translation type="vanished">Розгорнути 1 рівень, 2 рівні або згорнути</translation>
     </message>
     <message>
-        <location line="+1885"/>
         <source>all records</source>
-        <translation>всі записи</translation>
+        <translation type="vanished">всі записи</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+36"/>
         <source>updates only</source>
-        <translation>тільки оновлення</translation>
+        <translation type="vanished">тільки оновлення</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>snapshots only</source>
-        <translation>тільки знімки</translation>
+        <translation type="vanished">тільки знімки</translation>
     </message>
     <message>
-        <location line="-5967"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
-        <location line="+5743"/>
         <source>Device</source>
-        <translation>Пристрій</translation>
+        <translation type="vanished">Пристрій</translation>
     </message>
     <message>
         <source>Delete selected</source>
         <translation type="vanished">Видалити вибрані</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>as Source</source>
-        <translation>як джерело</translation>
+        <translation type="vanished">як джерело</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>as Target</source>
-        <translation>як ціль</translation>
+        <translation type="vanished">як ціль</translation>
     </message>
     <message>
-        <location line="+660"/>
         <source>Select Source catalog</source>
-        <translation>Вибрати каталог джерела</translation>
+        <translation type="vanished">Вибрати каталог джерела</translation>
     </message>
     <message>
-        <location line="+53"/>
         <source>Select Target catalog</source>
-        <translation>Вибрати цільовий каталог</translation>
+        <translation type="vanished">Вибрати цільовий каталог</translation>
     </message>
     <message>
-        <location line="+522"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>Дані збірки зберігаються у файли .idx або .csv локально на комп&apos;ютері.</translation>
+        <translation type="vanished">Дані збірки зберігаються у файли .idx або .csv локально на комп&apos;ютері.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>The database is in Memory only (RAM).</source>
-        <translation>База даних знаходиться тільки в пам&apos;яті (RAM).</translation>
+        <translation type="vanished">База даних знаходиться тільки в пам&apos;яті (RAM).</translation>
     </message>
     <message>
-        <location line="+797"/>
         <source>Katalog Colors</source>
         <extracomment>With some custom colors, for desktop light or dark theme.</extracomment>
-        <translation>Кольори Katalog</translation>
+        <translation type="vanished">Кольори Katalog</translation>
     </message>
     <message>
-        <location line="+107"/>
         <source>Language &amp; Theme</source>
-        <translation>Мова та тема</translation>
+        <translation type="vanished">Мова та тема</translation>
     </message>
     <message>
-        <location line="-1221"/>
         <source>Open Settings file</source>
-        <translation>Відкрити файл параметрів</translation>
+        <translation type="vanished">Відкрити файл параметрів</translation>
     </message>
     <message>
-        <location line="-2781"/>
         <source>Display folders</source>
-        <translation>Показати теки</translation>
+        <translation type="vanished">Показати теки</translation>
     </message>
     <message>
         <source>and all sub-folders</source>
         <translation type="vanished">та всі підтеки</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Order folders first</source>
-        <translation>Спочатку теки</translation>
+        <translation type="vanished">Спочатку теки</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+151"/>
         <source>Copy folder name</source>
-        <translation>Копіювати назву теки</translation>
+        <translation type="vanished">Копіювати назву теки</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Move folder to Trash</source>
-        <translation>Перемістити теку в кошик</translation>
+        <translation type="vanished">Перемістити теку в кошик</translation>
     </message>
     <message>
-        <location line="+547"/>
-        <location filename="../core/search.cpp" line="+1"/>
+        <location line="+1"/>
         <source>orderValue</source>
         <translation>значенняПорядку</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1664"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-244"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Device Type</source>
-        <translation>Тип пристрою</translation>
+        <translation type="vanished">Тип пристрою</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-356"/>
         <source>The selected catalog contains more than %1 files.&lt;br/&gt;It may take several minutes to open.&lt;br/&gt;Continue?</source>
-        <translation>Вибраний каталог містить більше %1 файлів.&lt;br/&gt;Відкриття може зайняти кілька хвилин.&lt;br/&gt;Продовжити?</translation>
+        <translation type="vanished">Вибраний каталог містить більше %1 файлів.&lt;br/&gt;Відкриття може зайняти кілька хвилин.&lt;br/&gt;Продовжити?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+4973"/>
-        <location line="+753"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="-2"/>
         <source>Memory</source>
-        <translation>Пам&apos;ять</translation>
+        <translation type="vanished">Пам&apos;ять</translation>
     </message>
     <message>
         <source>Use the Text criteria in the Search</source>
         <translation type="vanished">Використовувати текстові критерії в пошуку</translation>
     </message>
     <message>
-        <location line="-8509"/>
         <source>Differences on</source>
-        <translation>Відмінності за</translation>
+        <translation type="vanished">Відмінності за</translation>
     </message>
     <message>
         <source>Catalog 1</source>
@@ -5605,53 +4487,40 @@ to the trash?</source>
         <translation type="vanished">Каталог2</translation>
     </message>
     <message>
-        <location line="-2236"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-439"/>
         <source>File name</source>
-        <translation>Ім&apos;я файлу</translation>
+        <translation type="vanished">Ім&apos;я файлу</translation>
     </message>
     <message>
-        <location line="+832"/>
         <source>File criteria</source>
-        <translation>Критерії файлу</translation>
+        <translation type="vanished">Критерії файлу</translation>
     </message>
     <message>
-        <location line="+2900"/>
         <source>Folder criteria</source>
-        <translation>Критерії теки</translation>
+        <translation type="vanished">Критерії теки</translation>
     </message>
     <message>
-        <location line="+4368"/>
         <source>Graphic Start Date</source>
-        <translation>Початкова дата графіка</translation>
+        <translation type="vanished">Початкова дата графіка</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>Select date</source>
-        <translation>Вибрати дату</translation>
+        <translation type="vanished">Вибрати дату</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1017"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+263"/>
-        <location line="+594"/>
-        <location line="+14"/>
-        <location line="+20"/>
         <source>Include Metadata</source>
-        <translation>Включити метадані</translation>
+        <translation type="vanished">Включити метадані</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+272"/>
         <source>Local disk</source>
-        <translation>Локальний диск</translation>
+        <translation type="vanished">Локальний диск</translation>
     </message>
     <message>
         <source>The directory does not exist. Create it?</source>
         <translation type="vanished">Каталог не існує. Створити його?</translation>
     </message>
     <message>
-        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
-        <translation>Файл бази даних не існує. Створити його?</translation>
+        <translation type="vanished">Файл бази даних не існує. Створити його?</translation>
     </message>
     <message>
         <source>Collection Upgrade Required</source>
@@ -5702,358 +4571,245 @@ to the trash?</source>
         <translation type="vanished">Вийти з програми</translation>
     </message>
     <message>
-        <location line="+345"/>
         <source>Select the database to open:</source>
-        <translation>Виберіть базу даних для відкриття:</translation>
+        <translation type="vanished">Виберіть базу даних для відкриття:</translation>
     </message>
     <message>
-        <location line="-244"/>
         <source>Select the database to create and open:</source>
-        <translation>Виберіть базу даних для створення та відкриття:</translation>
+        <translation type="vanished">Виберіть базу даних для створення та відкриття:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+58"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+6"/>
-        <location line="+399"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+319"/>
         <source>Catalogs with results</source>
-        <translation>Каталоги з результатами</translation>
+        <translation type="vanished">Каталоги з результатами</translation>
     </message>
     <message>
-        <location line="+71"/>
         <source>Some changes in the Storage device list have not been saved.&lt;br/&gt;Save and exit, discard and exit, or cancel exit?</source>
-        <translation>Деякі зміни в списку пристроїв сховища не було збережено.&lt;br/&gt;Зберегти та вийти, відхилити та вийти, або скасувати вихід?</translation>
+        <translation type="vanished">Деякі зміни в списку пристроїв сховища не було збережено.&lt;br/&gt;Зберегти та вийти, відхилити та вийти, або скасувати вихід?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+276"/>
         <source> Physical Group</source>
-        <translation> Фізична група</translation>
+        <translation type="vanished"> Фізична група</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Virtual device</source>
-        <translation>Віртуальний пристрій</translation>
+        <translation type="vanished">Віртуальний пристрій</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Видалити цю мітку</translation>
+        <translation type="vanished">Видалити цю мітку</translation>
     </message>
     <message>
         <source>Catalog with results</source>
         <translation type="vanished">Каталог з результатами</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+432"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1222"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <location filename="../core/device.cpp" line="-1"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mapping Name</source>
-        <translation>Назва відображення</translation>
+        <translation type="vanished">Назва відображення</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Source ID</source>
-        <translation>ID джерела</translation>
+        <translation type="vanished">ID джерела</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2242"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Active</source>
-        <translation>Активний</translation>
+        <translation type="vanished">Активний</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+189"/>
         <source>Files</source>
-        <translation>Файли</translation>
+        <translation type="vanished">Файли</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+7"/>
         <source>Date Updated</source>
-        <translation>Дата оновлення</translation>
+        <translation type="vanished">Дата оновлення</translation>
     </message>
     <message>
-        <location line="-6"/>
         <source>Target ID</source>
-        <translation>ID цілі</translation>
+        <translation type="vanished">ID цілі</translation>
     </message>
     <message>
-        <location line="-1116"/>
-        <location line="+347"/>
-        <location line="+770"/>
         <source>Target</source>
-        <translation>Ціль</translation>
+        <translation type="vanished">Ціль</translation>
     </message>
     <message>
-        <location line="-1221"/>
-        <location line="+1290"/>
         <source>Run Archive</source>
-        <translation>Запустити архівування</translation>
+        <translation type="vanished">Запустити архівування</translation>
     </message>
     <message>
-        <location line="-1285"/>
-        <location line="+1288"/>
         <source>Preview Archive</source>
-        <translation>Попередній перегляд архіву</translation>
+        <translation type="vanished">Попередній перегляд архіву</translation>
     </message>
     <message>
-        <location line="-1273"/>
         <source>Invert (swap source and target)</source>
-        <translation>Інвертувати (поміняти джерело та ціль місцями)</translation>
+        <translation type="vanished">Інвертувати (поміняти джерело та ціль місцями)</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+114"/>
-        <location line="+236"/>
-        <location line="+467"/>
         <source>Select a mapping first.</source>
-        <translation>Спочатку виберіть посилання.</translation>
+        <translation type="vanished">Спочатку виберіть посилання.</translation>
     </message>
     <message>
-        <location line="-795"/>
-        <location line="+111"/>
-        <location line="+236"/>
         <source>Both source and target must be Catalog devices.</source>
-        <translation>Джерело і ціль повинні бути каталоговими пристроями.</translation>
+        <translation type="vanished">Джерело і ціль повинні бути каталоговими пристроями.</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+65"/>
         <source>Replicate</source>
-        <translation>Реплікувати</translation>
+        <translation type="vanished">Реплікувати</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location line="+347"/>
         <source>%1 not available</source>
-        <translation>%1 недоступний</translation>
+        <translation type="vanished">%1 недоступний</translation>
     </message>
     <message>
-        <location line="-336"/>
-        <location line="+93"/>
-        <location line="+255"/>
         <source>A catalog update is already in progress. Please wait and try again.</source>
-        <translation>Оновлення каталогу вже виконується. Зачекайте і спробуйте знову.</translation>
+        <translation type="vanished">Оновлення каталогу вже виконується. Зачекайте і спробуйте знову.</translation>
     </message>
     <message>
-        <location line="-293"/>
         <source>Created</source>
-        <translation>Створено</translation>
+        <translation type="vanished">Створено</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Already existing</source>
-        <translation>Вже існує</translation>
+        <translation type="vanished">Вже існує</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+666"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-361"/>
-        <location line="+47"/>
         <source>Errors</source>
-        <translation>Помилки</translation>
+        <translation type="vanished">Помилки</translation>
     </message>
     <message>
-        <location line="-232"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Move</source>
-        <translation>Перемістити</translation>
+        <translation type="vanished">Перемістити</translation>
     </message>
     <message>
-        <location line="-326"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Copy</source>
-        <translation>Копіювати</translation>
+        <translation type="vanished">Копіювати</translation>
     </message>
     <message>
-        <location line="-325"/>
-        <location line="+254"/>
         <source>Already in target</source>
-        <translation>Вже в цілі</translation>
+        <translation type="vanished">Вже в цілі</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+8"/>
         <source>%1s</source>
-        <translation>%1s</translation>
+        <translation type="vanished">%1s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1m %2s</source>
-        <translation>%1m %2s</translation>
+        <translation type="vanished">%1m %2s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1h %2m</source>
-        <translation>%1h %2m</translation>
+        <translation type="vanished">%1h %2m</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>Moving</source>
-        <translation>Переміщення</translation>
+        <translation type="vanished">Переміщення</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Copying</source>
-        <translation>Копіювання</translation>
+        <translation type="vanished">Копіювання</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+1"/>
         <source>%1</source>
-        <translation>%1</translation>
+        <translation type="vanished">%1</translation>
     </message>
     <message>
-        <location line="+74"/>
-        <location line="+143"/>
         <source>Status</source>
-        <translation>Статус</translation>
+        <translation type="vanished">Статус</translation>
     </message>
     <message>
-        <location line="-128"/>
         <source>Moved</source>
-        <translation>Переміщено</translation>
+        <translation type="vanished">Переміщено</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location line="+33"/>
         <source>Archived</source>
-        <translation>Архівовано</translation>
+        <translation type="vanished">Архівовано</translation>
     </message>
     <message>
-        <location line="-25"/>
-        <location line="+132"/>
         <source>Conflict</source>
-        <translation>Конфлікт</translation>
+        <translation type="vanished">Конфлікт</translation>
     </message>
     <message>
-        <location line="-124"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-173"/>
-        <location line="+64"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+73"/>
-        <location line="+35"/>
         <source>Error</source>
-        <translation>Помилка</translation>
+        <translation type="vanished">Помилка</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Report</source>
-        <translation>Звіт</translation>
+        <translation type="vanished">Звіт</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location line="+23"/>
         <source>Conflicts</source>
-        <translation>Конфлікти</translation>
+        <translation type="vanished">Конфлікти</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
-        <translation>Недостатньо місця на диску - Потрібно: %1, Доступно: %2, Бракує: %3</translation>
+        <translation type="vanished">Недостатньо місця на диску - Потрібно: %1, Доступно: %2, Бракує: %3</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Low target space: %1 remaining after operation</source>
-        <translation>Мало місця в цілі: %1 залишилося після операції</translation>
+        <translation type="vanished">Мало місця в цілі: %1 залишилося після операції</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>File Name</source>
-        <translation>Ім&apos;я файлу</translation>
+        <translation type="vanished">Ім&apos;я файлу</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source> — source &amp; target offline</source>
-        <translation> — джерело &amp; ціль офлайн</translation>
+        <translation type="vanished"> — джерело &amp; ціль офлайн</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — source offline</source>
-        <translation> — джерело офлайн</translation>
+        <translation type="vanished"> — джерело офлайн</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — target offline</source>
-        <translation> — ціль офлайн</translation>
+        <translation type="vanished"> — ціль офлайн</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Preview</source>
-        <translation>Попередній перегляд</translation>
+        <translation type="vanished">Попередній перегляд</translation>
     </message>
     <message>
-        <location line="+247"/>
         <source>Copy mode</source>
-        <translation>Режим копіювання</translation>
+        <translation type="vanished">Режим копіювання</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Source mode</source>
-        <translation>Режим джерела</translation>
+        <translation type="vanished">Режим джерела</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Size Diff.</source>
-        <translation>Різниця розміру</translation>
+        <translation type="vanished">Різниця розміру</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Size Diff.(%)</source>
-        <translation>Різниця розміру (%)</translation>
+        <translation type="vanished">Різниця розміру (%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.</source>
-        <translation>Різниця файлів</translation>
+        <translation type="vanished">Різниця файлів</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.(%)</source>
-        <translation>Різниця файлів (%)</translation>
+        <translation type="vanished">Різниця файлів (%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Diff.</source>
-        <translation>Різниця дати</translation>
+        <translation type="vanished">Різниця дати</translation>
     </message>
     <message>
-        <location line="+70"/>
         <source>Parent Device</source>
-        <translation>Батьківський пристрій</translation>
+        <translation type="vanished">Батьківський пристрій</translation>
     </message>
     <message>
-        <location line="+168"/>
         <source>Select a source catalog first.</source>
-        <translation>Спочатку виберіть каталог джерела.</translation>
+        <translation type="vanished">Спочатку виберіть каталог джерела.</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Select a target catalog first.</source>
-        <translation>Спочатку виберіть каталог цілі.</translation>
+        <translation type="vanished">Спочатку виберіть каталог цілі.</translation>
     </message>
     <message>
         <source>Populate the lists first (One or both device lists are empty).</source>
@@ -6076,164 +4832,125 @@ to the trash?</source>
         <translation type="vanished">Порожній ID пристрою.</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Provide a mapping name.</source>
-        <translation>Вкажіть назву відображення.</translation>
+        <translation type="vanished">Вкажіть назву відображення.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
-        <translation>Виберіть інше джерело або ціль (пристрій не може бути відображений на самого себе).</translation>
+        <translation type="vanished">Виберіть інше джерело або ціль (пристрій не може бути відображений на самого себе).</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-100"/>
         <source>Virtual Group</source>
-        <translation>Віртуальна група</translation>
+        <translation type="vanished">Віртуальна група</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>A Virtual device can only be added to another virtual device.&lt;br/&gt;</source>
-        <translation>Віртуальний пристрій може бути доданий тільки до іншого віртуального пристрою.&lt;br/&gt;</translation>
+        <translation type="vanished">Віртуальний пристрій може бути доданий тільки до іншого віртуального пристрою.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+271"/>
-        <location line="+90"/>
         <source>Filelight</source>
-        <translation>Filelight</translation>
+        <translation type="vanished">Filelight</translation>
     </message>
     <message>
         <source>Split catalog by sub-directory</source>
         <translation type="vanished">Розділити каталог за підкаталогом</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by subfolder</source>
-        <translation>Розділити каталог за підтекою</translation>
+        <translation type="vanished">Розділити каталог за підтекою</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Split catalog by file type</source>
-        <translation>Розділити каталог за типом файлу</translation>
+        <translation type="vanished">Розділити каталог за типом файлу</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Unassign this catalog</source>
-        <translation>Скасувати призначення цього каталогу</translation>
+        <translation type="vanished">Скасувати призначення цього каталогу</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Delete this catalog</source>
-        <translation>Видалити цей каталог</translation>
+        <translation type="vanished">Видалити цей каталог</translation>
     </message>
     <message>
-        <location line="+66"/>
         <source>Unassign this storage</source>
-        <translation>Скасувати призначення цього сховища</translation>
+        <translation type="vanished">Скасувати призначення цього сховища</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Delete this storage</source>
-        <translation>Видалити це сховище</translation>
+        <translation type="vanished">Видалити це сховище</translation>
     </message>
     <message>
-        <location line="+55"/>
         <source>Add Virtual device</source>
-        <translation>Додати віртуальний пристрій</translation>
+        <translation type="vanished">Додати віртуальний пристрій</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Add Storage device</source>
-        <translation>Додати пристрій сховища</translation>
+        <translation type="vanished">Додати пристрій сховища</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Assign selected catalog</source>
-        <translation>Призначити вибраний каталог</translation>
+        <translation type="vanished">Призначити вибраний каталог</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>This Group is necessary to host Storage and Catalogs.&lt;br/&gt;It cannot be deleted.</source>
-        <translation>Ця група необхідна для розміщення сховищ та каталогів.&lt;br/&gt;Її не можна видалити.</translation>
+        <translation type="vanished">Ця група необхідна для розміщення сховищ та каталогів.&lt;br/&gt;Її не можна видалити.</translation>
     </message>
     <message>
-        <location line="+207"/>
         <source>MIME verification completed successfully.&lt;br/&gt;No mismatches found between file extensions and actual content.</source>
-        <translation>MIME перевірку успішно завершено.&lt;br/&gt;Невідповідностей між розширеннями файлів та фактичним вмістом не знайдено.</translation>
+        <translation type="vanished">MIME перевірку успішно завершено.&lt;br/&gt;Невідповідностей між розширеннями файлів та фактичним вмістом не знайдено.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>MIME verification completed.&lt;br/&gt;%1 mismatch(es) found between file extensions and actual content.&lt;br/&gt;&lt;br/&gt;Report saved to:&lt;br/&gt;%2</source>
-        <translation>MIME перевірку завершено.&lt;br/&gt;Знайдено %1 невідповідність(-ей) між розширеннями файлів та фактичним вмістом.&lt;br/&gt;&lt;br/&gt;Звіт збережено в:&lt;br/&gt;%2</translation>
+        <translation type="vanished">MIME перевірку завершено.&lt;br/&gt;Знайдено %1 невідповідність(-ей) між розширеннями файлів та фактичним вмістом.&lt;br/&gt;&lt;br/&gt;Звіт збережено в:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
-        <translation>MIME перевірка не вдалася:&lt;br/&gt;%1</translation>
+        <translation type="vanished">MIME перевірка не вдалася:&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-644"/>
-        <location line="+322"/>
         <source>Search Error</source>
-        <translation>Помилка пошуку</translation>
+        <translation type="vanished">Помилка пошуку</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Тека</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Назва каталогу</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1194"/>
-        <location line="+999"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+150"/>
-        <location line="+42"/>
         <source>Pause</source>
-        <translation>Пауза</translation>
+        <translation type="vanished">Пауза</translation>
     </message>
     <message>
-        <location line="-992"/>
-        <location line="+992"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-28"/>
-        <location line="+30"/>
         <source>Resume</source>
-        <translation>Продовжити</translation>
+        <translation type="vanished">Продовжити</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-19"/>
         <source>Searching...</source>
-        <translation>Пошук...</translation>
+        <translation type="vanished">Пошук...</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Start a new search</source>
-        <translation>Почати новий пошук</translation>
+        <translation type="vanished">Почати новий пошук</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Pause the current search</source>
-        <translation>Призупинити поточний пошук</translation>
+        <translation type="vanished">Призупинити поточний пошук</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Resume the paused search</source>
-        <translation>Продовжити призупинений пошук</translation>
+        <translation type="vanished">Продовжити призупинений пошук</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Stop the current search</source>
-        <translation>Зупинити поточний пошук</translation>
+        <translation type="vanished">Зупинити поточний пошук</translation>
     </message>
     <message>
-        <location line="+232"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
         <location filename="../core/searchprogressmanager.cpp" line="-101"/>
         <location line="+69"/>
@@ -6242,70 +4959,56 @@ to the trash?</source>
         <translation>Знайдено тек</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>Duplicates found</source>
-        <translation>Знайдено дублікатів</translation>
+        <translation type="vanished">Знайдено дублікатів</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Differences found</source>
-        <translation>Знайдено відмінностей</translation>
+        <translation type="vanished">Знайдено відмінностей</translation>
     </message>
     <message>
-        <location line="+205"/>
         <source>No search results available.</source>
-        <translation>Результати пошуку недоступні.</translation>
+        <translation type="vanished">Результати пошуку недоступні.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Folders Found Statistics</source>
-        <translation>Статистика знайдених тек</translation>
+        <translation type="vanished">Статистика знайдених тек</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Files Found Statistics</source>
-        <translation>Статистика знайдених файлів</translation>
+        <translation type="vanished">Статистика знайдених файлів</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Catalogs processed: %1 of %2</source>
-        <translation>Оброблено каталогів: %1 з %2</translation>
+        <translation type="vanished">Оброблено каталогів: %1 з %2</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>Interrupted Search, incomplete results</source>
-        <translation>Перерваний пошук, неповні результати</translation>
+        <translation type="vanished">Перерваний пошук, неповні результати</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+11"/>
         <source>&lt;tr&gt;&lt;td&gt;Files processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Оброблено файлів: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;Оброблено файлів: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="-5"/>
         <source>&lt;tr&gt;&lt;td&gt;Percentage processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Відсоток оброблених: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;Відсоток оброблених: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Folders found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Знайдено тек:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;Знайдено тек:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Files found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Знайдено файлів:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;Знайдено файлів:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total size:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Average size: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Загальний розмір:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Мін. розмір:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Макс. розмір:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Середній розмір: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Мін. дата:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Макс. дата:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Загальний розмір:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Мін. розмір:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Макс. розмір:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Середній розмір: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Мін. дата:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Макс. дата:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>Search completed | Files found: %1</source>
-        <translation>Пошук завершено | Знайдено файлів: %1</translation>
+        <translation type="vanished">Пошук завершено | Знайдено файлів: %1</translation>
     </message>
     <message>
         <source>Select the directory and file name for his export.</source>
@@ -6336,89 +5039,62 @@ to the trash?</source>
         <translation type="vanished">Експорт не вдався: %1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="-29"/>
         <source>It seems this catalog was not correctly imported or has an old format.&lt;br/&gt;Edit it and make sure it has the following first 2 lines:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copy/paste these lines at the beginning of the file and modify the values after the &gt;:&lt;br/&gt;- the catalogSourcePath is the folder to catalog the files from.&lt;br/&gt;- the catalogFileCount number does not matter as much, it can be updated.&lt;br/&gt;</source>
-        <translation>Схоже, цей каталог був неправильно імпортований або має старий формат.&lt;br/&gt;Відредагуйте його та переконайтеся, що він має наступні перші 2 рядки:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/шлях_теки&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Скопіюйте/вставте ці рядки на початок файлу та змініть значення після &gt;:&lt;br/&gt;- catalogSourcePath - це тека для каталогізації файлів.&lt;br/&gt;- число catalogFileCount не так важливе, його можна оновити.&lt;br/&gt;</translation>
+        <translation type="vanished">Схоже, цей каталог був неправильно імпортований або має старий формат.&lt;br/&gt;Відредагуйте його та переконайтеся, що він має наступні перші 2 рядки:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/шлях_теки&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Скопіюйте/вставте ці рядки на початок файлу та змініть значення після &gt;:&lt;br/&gt;- catalogSourcePath - це тека для каталогізації файлів.&lt;br/&gt;- число catalogFileCount не так важливе, його можна оновити.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+53"/>
         <source>Select a catalog first (some info is missing).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</source>
-        <translation>Спочатку виберіть каталог (деяка інформація відсутня).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
+        <translation type="vanished">Спочатку виберіть каталог (деяка інформація відсутня).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>Каталог &lt;b&gt;%1&lt;/b&gt; не може бути оновлений.&lt;br/&gt;&lt;br/&gt; Теку джерела не знайдено.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Можливі причини:&lt;br/&gt;    - пристрій не підключений і не змонтований,&lt;br/&gt;    - теку джерела було переміщено або перейменовано,&lt;br/&gt;    - введена неправильна тека джерела.</translation>
+        <translation type="vanished">Каталог &lt;b&gt;%1&lt;/b&gt; не може бути оновлений.&lt;br/&gt;&lt;br/&gt; Теку джерела не знайдено.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Можливі причини:&lt;br/&gt;    - пристрій не підключений і не змонтований,&lt;br/&gt;    - теку джерела було переміщено або перейменовано,&lt;br/&gt;    - введена неправильна тека джерела.</translation>
     </message>
     <message>
-        <location line="+14"/>
-        <location line="+87"/>
         <source>Could not open file.</source>
-        <translation>Не вдалося відкрити файл.</translation>
+        <translation type="vanished">Не вдалося відкрити файл.</translation>
     </message>
     <message>
-        <location line="-12"/>
         <source>Error opening output file.</source>
-        <translation>Помилка відкриття вихідного файлу.</translation>
+        <translation type="vanished">Помилка відкриття вихідного файлу.</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>Виберіть каталог з правильним шляхом.</translation>
+        <translation type="vanished">Виберіть каталог з правильним шляхом.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>Сховище: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Тека джерела не містить жодного файлу:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Це може означати, що пристрій не підключений до цієї теки,&lt;br/&gt;або тека просто порожня.&lt;br/&gt;&lt;br/&gt;Примусово спробувати отримати значення в будь-якому випадку?</translation>
+        <translation type="vanished">Сховище: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Тека джерела не містить жодного файлу:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Це може означати, що пристрій не підключений до цієї теки,&lt;br/&gt;або тека просто порожня.&lt;br/&gt;&lt;br/&gt;Примусово спробувати отримати значення в будь-якому випадку?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+184"/>
         <source>Strict</source>
-        <translation>Суворий</translation>
+        <translation type="vanished">Суворий</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Unique</source>
-        <translation>Унікальний</translation>
+        <translation type="vanished">Унікальний</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Drive</source>
-        <translation>Диск</translation>
+        <translation type="vanished">Диск</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-177"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+38"/>
-        <location line="+9"/>
         <source>Collection Import</source>
-        <translation>Імпортувати збірку</translation>
+        <translation type="vanished">Імпортувати збірку</translation>
     </message>
     <message>
-        <location line="-129"/>
         <source>Schema version mismatch. Import cancelled. (%1)</source>
-        <translation>Невідповідність версії схеми. Імпорт скасовано. (%1)</translation>
+        <translation type="vanished">Невідповідність версії схеми. Імпорт скасовано. (%1)</translation>
     </message>
     <message>
-        <location line="+58"/>
         <location filename="../core/collectionimporter.cpp" line="-803"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Жодна вихідна збірка не відкрита.</translation>
     </message>
     <message>
-        <location line="+88"/>
-        <location line="+10"/>
-        <location line="+8"/>
         <source>Collection Update</source>
-        <translation>Оновити збірку</translation>
+        <translation type="vanished">Оновити збірку</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -7221,7 +5897,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageCreateForm</name>
     <message>
-        <location filename="../qt_quick/PageCreateForm.qml" line="+221"/>
+        <location filename="../qt_quick/PageCreateForm.qml" line="+222"/>
         <location line="+47"/>
         <source>All</source>
         <translation>Усі</translation>
@@ -7237,7 +5913,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Аудіо</translation>
     </message>
     <message>
-        <location line="-199"/>
+        <location line="-200"/>
         <source>Provide a name for this new catalog.</source>
         <translation>Вкажіть назву для цього нового каталогу.</translation>
     </message>
@@ -7270,18 +5946,18 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+6"/>
-        <location line="+156"/>
+        <location line="+157"/>
         <location line="+81"/>
         <source>Select the path</source>
         <translation>Вибрати шлях</translation>
     </message>
     <message>
-        <location line="-229"/>
+        <location line="-230"/>
         <source>Storage</source>
         <translation>Сховище</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Catalog name</source>
         <translation>Назва каталогу</translation>
     </message>
@@ -7461,12 +6137,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+4"/>
-        <location line="+364"/>
+        <location line="+365"/>
         <source>Type</source>
         <translation>Тип</translation>
     </message>
     <message>
-        <location line="-302"/>
+        <location line="-303"/>
         <source>Name</source>
         <translation>Назва</translation>
     </message>
@@ -7476,7 +6152,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Батьківський пристрій</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+22"/>
         <source>Comment</source>
         <translation>Коментар</translation>
     </message>
@@ -7963,7 +6639,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+151"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+154"/>
         <source>Update</source>
         <translation>Оновити</translation>
     </message>
@@ -8058,7 +6734,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Архівувати</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
         <source>Delete this catalog</source>
         <translation>Видалити цей каталог</translation>
     </message>
@@ -8073,7 +6749,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Видалити</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-189"/>
         <source>files</source>
         <translation>файли</translation>
     </message>
@@ -8093,7 +6769,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>всього</translation>
     </message>
     <message>
-        <location line="+309"/>
+        <location line="+311"/>
         <source>Expand</source>
         <translation>Розгорнути</translation>
     </message>
@@ -8537,7 +7213,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4273"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4303"/>
         <source>Exact Phrase</source>
         <translation>Точна фраза</translation>
     </message>
@@ -9232,7 +7908,7 @@ Errors: %3</source>
 <context>
     <name>PageSelectionDelegate</name>
     <message>
-        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+69"/>
+        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+72"/>
         <source>Search</source>
         <translation>Пошук</translation>
     </message>

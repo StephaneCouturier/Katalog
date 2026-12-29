@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+120"/>
         <location line="+14"/>
-        <location line="+5577"/>
+        <location line="+5607"/>
         <source>Search</source>
         <translation>Suche</translation>
     </message>
     <message>
-        <location line="-5707"/>
+        <location line="-5737"/>
         <source>Stopped</source>
         <translation>Gestoppt</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+106"/>
-        <location line="+3931"/>
+        <location line="+3959"/>
         <source>Evaluated</source>
         <translation>Ausgewertet</translation>
     </message>
     <message>
-        <location line="-4059"/>
+        <location line="-4087"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+105"/>
@@ -46,13 +46,13 @@
         <location line="+7"/>
         <location line="+91"/>
         <location line="+2675"/>
-        <location line="+764"/>
+        <location line="+804"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+429"/>
+        <location line="+417"/>
         <location line="+33"/>
         <location line="+83"/>
-        <location line="+567"/>
+        <location line="+569"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -68,8 +68,8 @@
         <translation>In Bearbeitung</translation>
     </message>
     <message>
-        <location line="-5578"/>
-        <location line="+4645"/>
+        <location line="-5608"/>
+        <location line="+4675"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Abgeschlossen</translation>
     </message>
     <message>
-        <location line="-5117"/>
+        <location line="-5147"/>
         <source>Empty database path provided</source>
         <translation>Leerer Datenbankpfad angegeben</translation>
     </message>
@@ -131,8 +131,8 @@
         <location line="+352"/>
         <location line="+4"/>
         <location line="+67"/>
-        <location line="+1458"/>
-        <location line="+1164"/>
+        <location line="+1493"/>
+        <location line="+1157"/>
         <source>Search Results</source>
         <translation>Suchergebnisse</translation>
     </message>
@@ -141,7 +141,7 @@
         <translation type="vanished">Ergebniskopie</translation>
     </message>
     <message>
-        <location line="-2196"/>
+        <location line="-2224"/>
         <source>Case sensitive</source>
         <translation>Groß-/Kleinschreibung beachten</translation>
     </message>
@@ -177,12 +177,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3189"/>
+        <location line="+3219"/>
         <source>Size</source>
         <translation>Größe</translation>
     </message>
     <message>
-        <location line="-3188"/>
+        <location line="-3218"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
@@ -264,13 +264,13 @@
         <translation>Einige davon sind archiviert. Aktivieren Sie &lt;b&gt;Archivierte anzeigen&lt;/b&gt;, um sie zu sehen.</translation>
     </message>
     <message>
-        <location line="+1191"/>
+        <location line="+1219"/>
         <location line="+25"/>
         <source>Failed to duplicate device.</source>
         <translation>Duplizieren des Geräts fehlgeschlagen.</translation>
     </message>
     <message>
-        <location line="+1895"/>
+        <location line="+1897"/>
         <source>Catalog Archive</source>
         <translation>Katalogarchiv</translation>
     </message>
@@ -284,7 +284,7 @@
         <translation type="vanished">Das Quellverzeichnis existiert nicht.</translation>
     </message>
     <message>
-        <location line="-3337"/>
+        <location line="-3367"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -296,20 +296,20 @@ Wählen Sie einen anderen Namen und versuchen Sie es erneut.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1320"/>
+        <location line="+1348"/>
         <location line="+111"/>
-        <location line="+550"/>
+        <location line="+552"/>
         <source>A device operation is already running.</source>
         <translation>Eine Geräteoperation läuft bereits.</translation>
     </message>
     <message>
-        <location line="-1893"/>
-        <location line="+789"/>
+        <location line="-1923"/>
+        <location line="+829"/>
         <source>Create</source>
         <translation>Erstellen</translation>
     </message>
     <message>
-        <location line="-682"/>
+        <location line="-722"/>
         <source>Catalog creation was stopped.</source>
         <translation>Die Katalogerstellung wurde gestoppt.</translation>
     </message>
@@ -319,23 +319,23 @@ Wählen Sie einen anderen Namen und versuchen Sie es erneut.</translation>
         <translation>Das ausgewählte Gerät kann nicht gelöscht werden, solange es Untergeräte besitzt.</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+150"/>
         <source>Deletion cancelled.</source>
         <translation>Löschen abgebrochen.</translation>
     </message>
     <message>
         <location line="+25"/>
-        <location line="+2875"/>
+        <location line="+2870"/>
         <source>Deletion failed</source>
         <translation>Löschen fehlgeschlagen</translation>
     </message>
     <message>
-        <location line="-2720"/>
+        <location line="-2713"/>
         <source>Virtual</source>
         <translation>Virtuell</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+41"/>
         <source>Storage</source>
         <translation>Speicher</translation>
     </message>
@@ -345,13 +345,13 @@ Wählen Sie einen anderen Namen und versuchen Sie es erneut.</translation>
         <translation>Fehler: %1</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="+242"/>
         <location line="+46"/>
         <source>Update</source>
         <translation>Aktualisieren</translation>
     </message>
     <message>
-        <location line="+260"/>
+        <location line="+248"/>
         <source>The selected device is not a catalog.</source>
         <translation>Das ausgewählte Gerät ist kein Katalog.</translation>
     </message>
@@ -496,7 +496,7 @@ Wählen Sie einen anderen Namen.</translation>
         <translation type="vanished">Es existiert bereits ein Speichergerät mit dieser ID. Wählen Sie eine andere ID.</translation>
     </message>
     <message>
-        <location line="+203"/>
+        <location line="+205"/>
         <source>Selected device is not a catalog</source>
         <translation>Ausgewähltes Gerät ist kein Katalog</translation>
     </message>
@@ -565,29 +565,29 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>Abgebrochen</translation>
     </message>
     <message>
-        <location line="-4458"/>
-        <location line="+4344"/>
+        <location line="-4488"/>
+        <location line="+4374"/>
         <source>Results Backup</source>
         <translation>Ergebnissicherung</translation>
     </message>
     <message>
-        <location line="-4344"/>
-        <location line="+4343"/>
+        <location line="-4374"/>
+        <location line="+4373"/>
         <source>Results Archive</source>
         <translation>Ergebnisarchiv</translation>
     </message>
     <message>
-        <location line="-3343"/>
+        <location line="-3373"/>
         <source>The source folder does not exist.</source>
         <translation>Der Quellordner existiert nicht.</translation>
     </message>
     <message>
-        <location line="+1758"/>
+        <location line="+1786"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Unterordner einbeziehen: %1 → %2</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="+242"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Entdecken</translation>
@@ -1135,19 +1135,16 @@ Wählen Sie einen anderen Namen.</translation>
 <context>
     <name>ExploreTreeModel</name>
     <message>
-        <location filename="../qt_widgets/exploretreemodel.cpp" line="+39"/>
         <source>Folder</source>
-        <translation>Ordner</translation>
+        <translation type="vanished">Ordner</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>No of items</source>
-        <translation>Anzahl der Artikel</translation>
+        <translation type="vanished">Anzahl der Artikel</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Full path</source>
-        <translation>Vollständigen Pfad</translation>
+        <translation type="vanished">Vollständigen Pfad</translation>
     </message>
 </context>
 <context>
@@ -1164,30 +1161,30 @@ Wählen Sie einen anderen Namen.</translation>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+145"/>
+        <location line="+150"/>
         <source>Yes</source>
         <translation>Ja</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-497"/>
         <location line="+107"/>
         <location line="+250"/>
-        <location line="+958"/>
+        <location line="+963"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Abbrechen</translation>
     </message>
     <message>
-        <location line="-1593"/>
+        <location line="-1598"/>
         <location line="+116"/>
         <location line="+116"/>
         <location line="+179"/>
-        <location line="+200"/>
+        <location line="+207"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location line="-544"/>
+        <location line="-551"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Willkommen im Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Dies scheint der erste Lauf zu sein.&lt;br/&gt;&lt;br/&gt;Die folgenden Einstellungen wurden angewendet:&lt;br/&gt; - Sprache: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Thema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Diese können Sie auf der Seite %3 ändern.</translation>
     </message>
@@ -1234,42 +1231,42 @@ Wählen Sie einen anderen Namen.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+957"/>
+        <location line="+962"/>
         <source>Selection</source>
         <translation>Auswahl</translation>
     </message>
     <message>
-        <location line="-947"/>
-        <location line="+1361"/>
+        <location line="-952"/>
+        <location line="+1366"/>
         <source>Devices</source>
         <translation>Geräte</translation>
     </message>
     <message>
-        <location line="-1356"/>
-        <location line="+1457"/>
+        <location line="-1361"/>
+        <location line="+1462"/>
         <source>Explore</source>
         <translation>Entdecken</translation>
     </message>
     <message>
-        <location line="-1447"/>
-        <location line="+1768"/>
+        <location line="-1452"/>
+        <location line="+1773"/>
         <source>Backup</source>
         <translation>Sicherung</translation>
     </message>
     <message>
-        <location line="-1763"/>
-        <location line="+1720"/>
+        <location line="-1768"/>
+        <location line="+1725"/>
         <source>Statistics</source>
         <translation>Statistiken</translation>
     </message>
     <message>
-        <location line="-1715"/>
-        <location line="+1737"/>
+        <location line="-1720"/>
+        <location line="+1742"/>
         <source>Tags</source>
         <translation>Stichworte</translation>
     </message>
     <message>
-        <location line="-1724"/>
+        <location line="-1729"/>
         <source>Documentation</source>
         <translation>Dokumentation</translation>
     </message>
@@ -1369,12 +1366,12 @@ Wählen Sie einen anderen Namen.</translation>
         <location line="+96"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+144"/>
+        <location line="+149"/>
         <source>No</source>
         <translation>Nein</translation>
     </message>
     <message>
-        <location line="-461"/>
+        <location line="-466"/>
         <source>Do you want to &lt;b&gt;archive&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Möchten Sie dieses %1-Gerät &lt;b&gt;archivieren&lt;/b&gt;?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1498,13 +1495,13 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>Katalog erstellt: </translation>
     </message>
     <message>
-        <location line="-16"/>
-        <location line="+17"/>
+        <location line="-15"/>
+        <location line="+16"/>
         <source>Path: </source>
         <translation>Pfad: </translation>
     </message>
     <message>
-        <location line="-28"/>
+        <location line="-27"/>
         <source>Number of files: </source>
         <translation>Anzahl der Dateien: </translation>
     </message>
@@ -1539,12 +1536,12 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>Gesamter Speicherplatz: </translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+18"/>
         <source>Virtual device updated: </source>
         <translation>Virtuelles Gerät aktualisiert: </translation>
     </message>
     <message>
-        <location line="-31"/>
+        <location line="-30"/>
         <source>Catalogs updated:</source>
         <translation>Aktualisierte Kataloge:</translation>
     </message>
@@ -1554,12 +1551,12 @@ Wählen Sie einen anderen Namen.</translation>
         <translation>übersprungen</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+36"/>
         <source>Selected active catalogs are updated.</source>
         <translation>Ausgewählte aktive Kataloge werden aktualisiert.</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+56"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1583,14 +1580,14 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Alle Dateien im selben Zielordner</translation>
     </message>
     <message>
-        <location line="-1956"/>
-        <location line="+1193"/>
+        <location line="-1961"/>
+        <location line="+1198"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>Suche</translation>
     </message>
     <message>
-        <location line="-1021"/>
+        <location line="-1026"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Willkommen bei Katalog 3. Neuigkeiten, Fragen und Feedback werden in den Diskussionen des Projekts geteilt:</translation>
     </message>
@@ -1600,7 +1597,7 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>1- Wählen Sie ein ganzes Laufwerk oder einen Ordner aus, &lt;br/&gt;2- wählen Sie Optionen aus und &lt;br/&gt;3- klicken Sie auf &quot;Erstellen&quot;.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+672"/>
+        <location line="+677"/>
         <source>Name</source>
         <translation>Name</translation>
     </message>
@@ -1761,8 +1758,8 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Katalogerstellung fehlgeschlagen: </translation>
     </message>
     <message>
-        <location line="-1602"/>
-        <location line="+1586"/>
+        <location line="-1607"/>
+        <location line="+1591"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Erstellen</translation>
@@ -1878,200 +1875,148 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2347"/>
         <source>Include Checksum</source>
-        <translation>Prüfsumme einbeziehen</translation>
+        <translation type="vanished">Prüfsumme einbeziehen</translation>
     </message>
     <message>
-        <location line="+525"/>
-        <location line="+46"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1121"/>
-        <location line="+544"/>
-        <location line="+15"/>
-        <location line="+22"/>
         <source>Verify Checksums</source>
-        <translation>Prüfsummen überprüfen</translation>
+        <translation type="vanished">Prüfsummen überprüfen</translation>
     </message>
     <message>
-        <location line="-45"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+76"/>
-        <location line="+7"/>
         <source>Loading</source>
-        <translation>Laden</translation>
+        <translation type="vanished">Laden</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>files</source>
-        <translation>Dateien</translation>
+        <translation type="vanished">Dateien</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>No checksums to verify.</source>
-        <translation>Keine Prüfsummen zu überprüfen.</translation>
+        <translation type="vanished">Keine Prüfsummen zu überprüfen.</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Verify checksums for %1 files?</source>
-        <translation>Prüfsummen für %1 Dateien überprüfen?</translation>
+        <translation type="vanished">Prüfsummen für %1 Dateien überprüfen?</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Verifying</source>
-        <translation>Überprüfen</translation>
+        <translation type="vanished">Überprüfen</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location line="+5"/>
         <source>Verified:</source>
-        <translation>Überprüft:</translation>
+        <translation type="vanished">Überprüft:</translation>
     </message>
     <message>
-        <location line="-4"/>
         <source>All checksums match.</source>
-        <translation>Alle Prüfsummen stimmen überein.</translation>
+        <translation type="vanished">Alle Prüfsummen stimmen überein.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Mismatches:</source>
-        <translation>Abweichungen:</translation>
+        <translation type="vanished">Abweichungen:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Missing:</source>
-        <translation>Fehlend:</translation>
+        <translation type="vanished">Fehlend:</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Mismatched files:</source>
-        <translation>Nicht übereinstimmende Dateien:</translation>
+        <translation type="vanished">Nicht übereinstimmende Dateien:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Missing files:</source>
-        <translation>Fehlende Dateien:</translation>
+        <translation type="vanished">Fehlende Dateien:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+8123"/>
         <source>Include File Type</source>
-        <translation>Dateityp einbeziehen</translation>
+        <translation type="vanished">Dateityp einbeziehen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+254"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-864"/>
         <source>Copy Checksum</source>
-        <translation>Prüfsumme kopieren</translation>
+        <translation type="vanished">Prüfsumme kopieren</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-8"/>
         <source>Calculate Checksum</source>
-        <translation>Prüfsumme berechnen</translation>
+        <translation type="vanished">Prüfsumme berechnen</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+13"/>
         <source>Verify Checksum</source>
-        <translation>Prüfsumme überprüfen</translation>
+        <translation type="vanished">Prüfsumme überprüfen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1246"/>
         <source>Verifying checksum...</source>
-        <translation>Prüfsumme wird überprüft...</translation>
+        <translation type="vanished">Prüfsumme wird überprüft...</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+58"/>
-        <location line="+68"/>
         <source>Checksum saved to database.</source>
-        <translation>Prüfsumme in Datenbank gespeichert.</translation>
+        <translation type="vanished">Prüfsumme in Datenbank gespeichert.</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Checksums match.</source>
-        <translation>Prüfsummen stimmen überein.</translation>
+        <translation type="vanished">Prüfsummen stimmen überein.</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location line="+122"/>
         <source>Copy to Clipboard</source>
-        <translation>In Zwischenablage kopieren</translation>
+        <translation type="vanished">In Zwischenablage kopieren</translation>
     </message>
     <message>
-        <location line="-100"/>
         <source>Checksums do not match.</source>
-        <translation>Prüfsummen stimmen nicht überein.</translation>
+        <translation type="vanished">Prüfsummen stimmen nicht überein.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Expected:</source>
-        <translation>Erwartet:</translation>
+        <translation type="vanished">Erwartet:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Actual:</source>
-        <translation>Tatsächlich:</translation>
+        <translation type="vanished">Tatsächlich:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Update Checksum</source>
-        <translation>Prüfsumme aktualisieren</translation>
+        <translation type="vanished">Prüfsumme aktualisieren</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>File not found:</source>
-        <translation>Datei nicht gefunden:</translation>
+        <translation type="vanished">Datei nicht gefunden:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Calculating checksum...</source>
-        <translation>Prüfsumme wird berechnet...</translation>
+        <translation type="vanished">Prüfsumme wird berechnet...</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Checksum calculation failed.</source>
-        <translation>Prüfsummenberechnung fehlgeschlagen.</translation>
+        <translation type="vanished">Prüfsummenberechnung fehlgeschlagen.</translation>
     </message>
     <message>
         <source>Invalid database hostname.</source>
         <translation type="vanished">Ungültiger Datenbank-Hostname.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+124"/>
         <source>Invalid hostname.</source>
-        <translation>Ungültiger Hostname.</translation>
+        <translation type="vanished">Ungültiger Hostname.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only local or private network allowed.</source>
-        <translation>Nur lokales oder privates Netzwerk erlaubt.</translation>
+        <translation type="vanished">Nur lokales oder privates Netzwerk erlaubt.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Valid:</source>
-        <translation>Gültig:</translation>
+        <translation type="vanished">Gültig:</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Private network connection</source>
-        <translation>Private Netzwerkverbindung</translation>
+        <translation type="vanished">Private Netzwerkverbindung</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your data will be sent to this network database.</source>
-        <translation>Ihre Daten werden an diese Netzwerkdatenbank gesendet.</translation>
+        <translation type="vanished">Ihre Daten werden an diese Netzwerkdatenbank gesendet.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1987"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+1"/>
         <source>Continue?</source>
-        <translation>Fortfahren?</translation>
+        <translation type="vanished">Fortfahren?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>Diese Sammlung wurde mit Katalog Version %1 erstellt, die nicht mehr unterstützt wird.&lt;br/&gt;&lt;br/&gt;Um sie zu konvertieren, öffnen Sie sie zuerst mit Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Bitte wählen Sie einen anderen Sammlungsordner.</translation>
+        <translation type="vanished">Diese Sammlung wurde mit Katalog Version %1 erstellt, die nicht mehr unterstützt wird.&lt;br/&gt;&lt;br/&gt;Um sie zu konvertieren, öffnen Sie sie zuerst mit Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Bitte wählen Sie einen anderen Sammlungsordner.</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2085,74 +2030,60 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Prüfsummen berechnet</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5542"/>
-        <location line="+737"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1324"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+141"/>
         <location filename="../core/search.cpp" line="+251"/>
         <source>Checksum</source>
         <translation>Prüfsumme</translation>
     </message>
     <message>
+        <location line="+1"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Checksum Date</source>
         <translation>Datum der Prüfsummenberechnung</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
         <source>Within selected device</source>
-        <translation>Innerhalb des ausgewählten Geräts</translation>
+        <translation type="vanished">Innerhalb des ausgewählten Geräts</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Compare two devices</source>
-        <translation>Zwei Geräte vergleichen</translation>
+        <translation type="vanished">Zwei Geräte vergleichen</translation>
     </message>
     <message>
-        <location line="+170"/>
-        <location line="+521"/>
         <source>compared to</source>
-        <translation>verglichen mit</translation>
+        <translation type="vanished">verglichen mit</translation>
     </message>
     <message>
-        <location line="-208"/>
         <source>and</source>
-        <translation>und</translation>
+        <translation type="vanished">und</translation>
     </message>
     <message>
-        <location line="+2778"/>
-        <location line="+2135"/>
         <source>Include files checksum</source>
-        <translation>Datei-Prüfsummen einbeziehen</translation>
+        <translation type="vanished">Datei-Prüfsummen einbeziehen</translation>
     </message>
     <message>
-        <location line="-202"/>
         <source>Stop the cataloging (no data will be saved)</source>
-        <translation>Katalogisierung stoppen (keine Daten werden gespeichert)</translation>
+        <translation type="vanished">Katalogisierung stoppen (keine Daten werden gespeichert)</translation>
     </message>
     <message>
-        <location line="+1332"/>
         <source>Generate Profile</source>
-        <translation>Profil generieren</translation>
+        <translation type="vanished">Profil generieren</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Only selected</source>
-        <translation>Nur ausgewählte</translation>
+        <translation type="vanished">Nur ausgewählte</translation>
     </message>
     <message>
         <source>Copy file checksum</source>
         <translation type="vanished">Datei-Prüfsumme kopieren</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1162"/>
-        <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>Keine Sicherungslinks gefunden.</translation>
+        <translation type="vanished">Keine Sicherungslinks gefunden.</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>Sicherungsprofil erstellt.</translation>
+        <translation type="vanished">Sicherungsprofil erstellt.</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2212,37 +2143,25 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Indiziert</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+313"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-210"/>
+        <location line="-210"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+441"/>
         <source>File Types Updated</source>
         <translation>Dateitypen aktualisiert</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-170"/>
+        <location line="-170"/>
         <location line="+157"/>
         <source>Counted</source>
         <translation>Gezählt</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-802"/>
         <location filename="../core/searchprogressmanager.cpp" line="+85"/>
         <source>Paused</source>
         <translation>Pausiert</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+922"/>
-        <location line="+4"/>
-        <location line="+30"/>
-        <location line="+54"/>
-        <location line="+25"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1434"/>
-        <location line="+23"/>
         <location line="+27"/>
-        <location line="+21"/>
-        <location filename="../core/searchprogressmanager.cpp" line="+27"/>
         <location line="+24"/>
         <location line="+18"/>
         <location line="+34"/>
@@ -2250,16 +2169,6 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Ausgewertet</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-105"/>
-        <location line="+436"/>
-        <location line="+128"/>
-        <location line="+101"/>
-        <location line="+135"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-37"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-49"/>
-        <location line="+48"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+285"/>
-        <location line="+36"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-107"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+166"/>
         <location filename="../core/searchprogressmanager.cpp" line="-13"/>
@@ -2267,169 +2176,121 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Abgeschlossen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+361"/>
         <source>Used Space</source>
-        <translation>Belegter Speicherplatz</translation>
+        <translation type="vanished">Belegter Speicherplatz</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-345"/>
-        <location line="+109"/>
-        <location line="+101"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-76"/>
+        <location line="-76"/>
         <source>Cancelled</source>
         <translation>Abgebrochen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location line="+21"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="+18"/>
+        <location line="+18"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+38"/>
         <source>Loaded</source>
         <translation>Geladen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+429"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-23"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-71"/>
-        <location line="+54"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-89"/>
-        <location line="+15"/>
-        <location line="+64"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-24"/>
+        <location line="-24"/>
         <location filename="../core/searchprogressmanager.cpp" line="-98"/>
         <source>In Progress</source>
         <translation>In Bearbeitung</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-127"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-36"/>
+        <location line="-36"/>
         <source>Stopped</source>
         <translation>Gestoppt</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+410"/>
         <source>MIME Verification Complete</source>
-        <translation>MIME-Überprüfung abgeschlossen</translation>
+        <translation type="vanished">MIME-Überprüfung abgeschlossen</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Open Report</source>
-        <translation>Bericht öffnen</translation>
+        <translation type="vanished">Bericht öffnen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-431"/>
         <source>Hidden</source>
-        <translation>Versteckt</translation>
+        <translation type="vanished">Versteckt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Metadata</source>
-        <translation>Metadaten</translation>
+        <translation type="vanished">Metadaten</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5645"/>
         <source>File metadata</source>
-        <translation>Datei-Metadaten</translation>
+        <translation type="vanished">Datei-Metadaten</translation>
     </message>
     <message>
-        <location line="+279"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+274"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-6"/>
         <location filename="../core/search.cpp" line="-9"/>
         <source>Height</source>
         <translation>Höhe</translation>
     </message>
     <message>
-        <location line="+169"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-1"/>
+        <location line="-1"/>
         <location filename="../core/search.cpp" line="-1"/>
         <source>Width</source>
         <translation>Breite</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Duration</source>
         <translation>Dauer</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+73"/>
         <source>HH:mm:ss</source>
-        <translation>HH:mm:ss</translation>
+        <translation type="vanished">HH:mm:ss</translation>
     </message>
     <message>
-        <location line="+1592"/>
-        <location line="+2076"/>
         <source>Include files metadata</source>
-        <translation>Datei-Metadaten einbeziehen</translation>
+        <translation type="vanished">Datei-Metadaten einbeziehen</translation>
     </message>
     <message>
-        <location line="-1301"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Detect actual MIME types and identify mismatches (long process)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tatsächliche MIME-Typen erkennen und Diskrepanzen identifizieren (langer Prozess)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tatsächliche MIME-Typen erkennen und Diskrepanzen identifizieren (langer Prozess)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Verify MIME types</source>
-        <translation>MIME-Typen überprüfen</translation>
+        <translation type="vanished">MIME-Typen überprüfen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+502"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Other</source>
-        <translation>Andere</translation>
+        <translation type="vanished">Andere</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+12"/>
-        <location line="+34"/>
-        <location line="+8"/>
-        <location line="+15"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+697"/>
-        <location line="+1"/>
         <source>None</source>
-        <translation>Keine</translation>
+        <translation type="vanished">Keine</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-658"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-957"/>
         <source>Show extended metadata (JSON)</source>
-        <translation>Erweiterte Metadaten anzeigen (JSON)</translation>
+        <translation type="vanished">Erweiterte Metadaten anzeigen (JSON)</translation>
     </message>
     <message>
-        <location line="+655"/>
+        <location line="-3"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>MIME Type</source>
         <translation>MIME-Typ</translation>
     </message>
     <message>
-        <location line="+4"/>
         <location filename="../core/search.cpp" line="+4"/>
         <source>Video Width</source>
         <translation>Videobreite</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Video Height</source>
         <translation>Videohöhe</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Audio Duration</source>
         <translation>Audiodauer</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+4"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Artist</source>
         <translation>Künstler</translation>
@@ -2447,81 +2308,60 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Titel</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-250"/>
-        <location line="+8"/>
         <source>Copy JSON</source>
-        <translation>JSON kopieren</translation>
+        <translation type="vanished">JSON kopieren</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-47"/>
-        <location line="+16"/>
-        <location line="+32"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-3"/>
         <source>Copied</source>
-        <translation>Kopiert</translation>
+        <translation type="vanished">Kopiert</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+8"/>
         <source>Close</source>
-        <translation>Schließen</translation>
+        <translation type="vanished">Schließen</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>File Property</source>
-        <translation>Dateieigenschaft</translation>
+        <translation type="vanished">Dateieigenschaft</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Value</source>
-        <translation>Wert</translation>
+        <translation type="vanished">Wert</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
         <source>The folder does not exist. Create it?</source>
-        <translation>Der Ordner existiert nicht. Soll er erstellt werden?</translation>
+        <translation type="vanished">Der Ordner existiert nicht. Soll er erstellt werden?</translation>
     </message>
     <message>
-        <location line="+87"/>
         <source>Invalid Collection Folder</source>
-        <translation>Ungültiger Sammlungsordner</translation>
+        <translation type="vanished">Ungültiger Sammlungsordner</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;Selected folder: &lt;i&gt;%1&lt;/i&gt;</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Ausgewählter Ordner: &lt;i&gt;%1&lt;/i&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Ausgewählter Ordner: &lt;i&gt;%1&lt;/i&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Für Ihre erste Sammlung wählen Sie bitte einen geeigneten Ordner.</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Für Ihre erste Sammlung wählen Sie bitte einen geeigneten Ordner.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>Neue Sammlung hier erstellen</translation>
+        <translation type="vanished">Neue Sammlung hier erstellen</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+9"/>
         <source>Select Different Folder</source>
-        <translation>Anderen Ordner auswählen</translation>
+        <translation type="vanished">Anderen Ordner auswählen</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+9"/>
         <source>Use Application Folder</source>
-        <translation>Anwendungsordner verwenden</translation>
+        <translation type="vanished">Anwendungsordner verwenden</translation>
     </message>
     <message>
         <source>MIME Type Only</source>
         <translation type="vanished">Nur MIME-Typ</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-77"/>
-        <location line="+12"/>
         <source>Media Basic</source>
-        <translation>Medien – Basisinformationen</translation>
+        <translation type="vanished">Medien – Basisinformationen</translation>
     </message>
     <message>
         <source>Extended Custom</source>
@@ -2532,69 +2372,49 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation type="vanished">Erweitert vollständig</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Media Extended</source>
-        <translation>Medien – erweiterte Metadaten</translation>
+        <translation type="vanished">Medien – erweiterte Metadaten</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Full Extended</source>
-        <translation>Alle unterstützten Metadaten</translation>
+        <translation type="vanished">Alle unterstützten Metadaten</translation>
     </message>
     <message>
-        <location filename="../core/device.cpp" line="+784"/>
+        <location filename="../core/device.cpp" line="+806"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
         <translation>Möchten Sie dieses %1 Gerät &lt;span style=&apos;color: red&apos;;&gt;löschen&lt;/span&gt;?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+789"/>
-        <location line="+38"/>
         <source>Catalogs updated:&lt;b&gt; %1 &lt;/b&gt;(%2 skipped)</source>
-        <translation>Kataloge aktualisiert:&lt;b&gt; %1 &lt;/b&gt;(%2 übersprungen)</translation>
+        <translation type="vanished">Kataloge aktualisiert:&lt;b&gt; %1 &lt;/b&gt;(%2 übersprungen)</translation>
     </message>
     <message>
-        <location line="-14"/>
         <source>Virtual device updated: </source>
-        <translation>Virtuelles Gerät aktualisiert: </translation>
+        <translation type="vanished">Virtuelles Gerät aktualisiert: </translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1331"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click: Stop immediately (hard stop)&lt;/p&gt;&lt;p&gt;Ctrl+Click: Stop after current catalog (gentle stop)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klick: Sofort stoppen (harter Stopp)&lt;/p&gt;&lt;p&gt;Strg+Klick: Nach aktuellem Katalog stoppen (sanfter Stopp)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klick: Sofort stoppen (harter Stopp)&lt;/p&gt;&lt;p&gt;Strg+Klick: Nach aktuellem Katalog stoppen (sanfter Stopp)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>The source directory does not exist.</source>
         <translation type="vanished">Das Quellverzeichnis existiert nicht.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
-        <translation>Der Quellordner enthält keine Dateien.&lt;br/&gt;Dies könnte bedeuten, dass die Quelle leer ist oder das Gerät nicht in diesem Ordner eingehängt ist.&lt;br/&gt;Möchten Sie trotzdem speichern (der Katalog wäre leer)?</translation>
+        <translation type="vanished">Der Quellordner enthält keine Dateien.&lt;br/&gt;Dies könnte bedeuten, dass die Quelle leer ist oder das Gerät nicht in diesem Ordner eingehängt ist.&lt;br/&gt;Möchten Sie trotzdem speichern (der Katalog wäre leer)?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+81"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2917"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-483"/>
-        <location line="+117"/>
-        <location line="+72"/>
-        <location line="+136"/>
-        <location line="+116"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+246"/>
-        <location line="+40"/>
         <source>A device operation is already running.</source>
-        <translation>Eine Geräteoperation läuft bereits.</translation>
+        <translation type="vanished">Eine Geräteoperation läuft bereits.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1796"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+901"/>
         <source>Operation cancelled</source>
         <translation>Operation abgebrochen</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-934"/>
+        <location line="-934"/>
         <source>Invalid storage device</source>
         <translation>Ungültiges Speichergerät</translation>
     </message>
@@ -2624,148 +2444,102 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Stoppen nach Abschluss des aktuellen Katalogs...</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5498"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+867"/>
-        <location line="+6"/>
         <source>Katalog</source>
-        <translation>Katalog</translation>
+        <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location line="+534"/>
         <source>Reset all filters</source>
-        <translation>Alle Filter zurücksetzen</translation>
+        <translation type="vanished">Alle Filter zurücksetzen</translation>
     </message>
     <message>
-        <location line="-392"/>
-        <location line="+6893"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2387"/>
-        <location line="+2658"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+0"/>
-        <location line="+2"/>
         <source>Storage</source>
-        <translation>Speicher</translation>
+        <translation type="vanished">Speicher</translation>
     </message>
     <message>
-        <location line="-6871"/>
-        <location line="+7387"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+103"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-28"/>
         <source>Catalog</source>
-        <translation>Katalog</translation>
+        <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location line="+1287"/>
         <source>all records</source>
-        <translation>alle Datensätze</translation>
+        <translation type="vanished">alle Datensätze</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-71"/>
         <source>updates only</source>
-        <translation>Nur Updates</translation>
+        <translation type="vanished">Nur Updates</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>snapshots only</source>
-        <translation>Nur Momentaufnahmen</translation>
+        <translation type="vanished">Nur Momentaufnahmen</translation>
     </message>
     <message>
-        <location line="+1051"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-819"/>
         <source>Replicate folders</source>
-        <translation>Ordner replizieren</translation>
+        <translation type="vanished">Ordner replizieren</translation>
     </message>
     <message>
-        <location line="+203"/>
         <source>Link name</source>
-        <translation>Linkname</translation>
+        <translation type="vanished">Linkname</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Create link</source>
-        <translation>Verknüpfung erstellen</translation>
+        <translation type="vanished">Verknüpfung erstellen</translation>
     </message>
     <message>
-        <location line="-595"/>
         <source>Catalog Links</source>
-        <translation>Kataloglinks</translation>
+        <translation type="vanished">Kataloglinks</translation>
     </message>
     <message>
-        <location line="-239"/>
         <source>Linked</source>
-        <translation>Verlinkt</translation>
+        <translation type="vanished">Verlinkt</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Unlinked</source>
-        <translation>Nicht verknüpft</translation>
+        <translation type="vanished">Nicht verknüpft</translation>
     </message>
     <message>
-        <location line="+598"/>
-        <location line="+53"/>
         <source>without links</source>
-        <translation>ohne Links</translation>
+        <translation type="vanished">ohne Links</translation>
     </message>
     <message>
-        <location line="+166"/>
-        <location line="+486"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+99"/>
         <source>Settings</source>
-        <translation>Einstellungen</translation>
+        <translation type="vanished">Einstellungen</translation>
     </message>
     <message>
-        <location line="+435"/>
         <source>About</source>
-        <translation>Über</translation>
+        <translation type="vanished">Über</translation>
     </message>
     <message>
-        <location line="+86"/>
-        <location line="+29"/>
         <source>Version</source>
-        <translation>Ausführung</translation>
+        <translation type="vanished">Ausführung</translation>
     </message>
     <message>
-        <location line="-9115"/>
-        <location line="+9046"/>
-        <location line="+53"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-2"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-371"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1200"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+95"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-9"/>
         <location filename="../core/search.cpp" line="-17"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
     <message>
-        <location line="+45"/>
         <source>Release Notes</source>
-        <translation>Versionshinweise</translation>
+        <translation type="vanished">Versionshinweise</translation>
     </message>
     <message>
-        <location line="+130"/>
         <source>(requires to restart)</source>
-        <translation>(erfordert Neustart)</translation>
+        <translation type="vanished">(erfordert Neustart)</translation>
     </message>
     <message>
-        <location line="-37"/>
         <source>Keep records of files and size for Statistics</source>
-        <translation>Führen Sie Aufzeichnungen über Dateien und Größe für Statistiken</translation>
+        <translation type="vanished">Führen Sie Aufzeichnungen über Dateien und Größe für Statistiken</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>Language</source>
-        <translation>Sprache</translation>
+        <translation type="vanished">Sprache</translation>
     </message>
     <message>
-        <location line="-695"/>
         <source>Always keep one back of each catalog</source>
-        <translation>Bewahren Sie von jedem Katalog immer eine Rückseite auf</translation>
+        <translation type="vanished">Bewahren Sie von jedem Katalog immer eine Rückseite auf</translation>
     </message>
     <message>
-        <location line="-3823"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>Wenden Sie Optionen auf den Geräteauswahlbaum an.</translation>
+        <translation type="vanished">Wenden Sie Optionen auf den Geräteauswahlbaum an.</translation>
     </message>
     <message>
         <source>BackUp</source>
@@ -2780,348 +2554,219 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation type="vanished">Zielkataloge laden</translation>
     </message>
     <message>
-        <location line="+3426"/>
         <source>File list display</source>
-        <translation>Anzeige der Dateiliste</translation>
+        <translation type="vanished">Anzeige der Dateiliste</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>If enabled, the sorting will respect case sensitive sorting, so as to have this order AA, AB, AC, Aa, Ab, Ac</source>
-        <translation>Wenn aktiviert, wird bei der Sortierung die Groß- und Kleinschreibung beachtet, so dass die Reihenfolge AA, AB, AC, Aa, Ab, Ac lautet</translation>
+        <translation type="vanished">Wenn aktiviert, wird bei der Sortierung die Groß- und Kleinschreibung beachtet, so dass die Reihenfolge AA, AB, AC, Aa, Ab, Ac lautet</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>File sorting is Case Sensitive</source>
-        <translation>Bei der Dateisortierung wird zwischen Groß- und Kleinschreibung unterschieden</translation>
+        <translation type="vanished">Bei der Dateisortierung wird zwischen Groß- und Kleinschreibung unterschieden</translation>
     </message>
     <message>
-        <location line="+880"/>
         <source>Documentation</source>
-        <translation>Dokumentation</translation>
+        <translation type="vanished">Dokumentation</translation>
     </message>
     <message>
-        <location line="-659"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>Die Daten der Sammlung werden lokal auf dem Computer in .idx- oder .csv-Dateien gespeichert.</translation>
+        <translation type="vanished">Die Daten der Sammlung werden lokal auf dem Computer in .idx- oder .csv-Dateien gespeichert.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>The database is in Memory only (RAM).</source>
-        <translation>Die Datenbank befindet sich nur im Arbeitsspeicher (RAM).</translation>
+        <translation type="vanished">Die Datenbank befindet sich nur im Arbeitsspeicher (RAM).</translation>
     </message>
     <message>
-        <location line="+95"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>Exportieren, um die Sammlung zu konvertieren und im „Datei“-Modus zu öffnen.</translation>
+        <translation type="vanished">Exportieren, um die Sammlung zu konvertieren und im „Datei“-Modus zu öffnen.</translation>
     </message>
     <message>
         <source>Excluded folders from this catalog</source>
         <translation type="vanished">Aus diesem Katalog ausgeschlossene Ordner</translation>
     </message>
     <message>
-        <location line="-9760"/>
         <source>Clear the search text</source>
-        <translation>Suchtext löschen</translation>
+        <translation type="vanished">Suchtext löschen</translation>
     </message>
     <message>
-        <location line="+341"/>
         <source>Regex</source>
-        <translation>Regex</translation>
+        <translation type="vanished">Regex</translation>
     </message>
     <message>
-        <location line="+4071"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1734"/>
         <source>Keep last 10</source>
-        <translation>Letzte 10 behalten</translation>
+        <translation type="vanished">Letzte 10 behalten</translation>
     </message>
     <message>
-        <location line="+3290"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>Ordnerpfad oder Muster zum Ausschließen</translation>
+        <translation type="vanished">Ordnerpfad oder Muster zum Ausschließen</translation>
     </message>
     <message>
-        <location line="-2445"/>
-        <location line="+2083"/>
-        <location line="+393"/>
         <source>Add</source>
-        <translation>Hinzufügen</translation>
+        <translation type="vanished">Hinzufügen</translation>
     </message>
     <message>
-        <location line="-966"/>
         <source>Catalog Parameters</source>
-        <translation>Katalogparameter</translation>
+        <translation type="vanished">Katalogparameter</translation>
     </message>
     <message>
-        <location line="+923"/>
         <source>Global Parameters</source>
-        <translation>Globale Parameter</translation>
+        <translation type="vanished">Globale Parameter</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>Excluded from all catalogs</source>
-        <translation>Von allen Katalogen ausgeschlossen</translation>
+        <translation type="vanished">Von allen Katalogen ausgeschlossen</translation>
     </message>
     <message>
-        <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>Sicherungs- &amp; Archiv-Links für Gerät</translation>
+        <translation type="vanished">Sicherungs- &amp; Archiv-Links für Gerät</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location line="+52"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="-8"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+349"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+257"/>
-        <location line="+176"/>
-        <location line="+154"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+38"/>
-        <location line="+30"/>
         <source>Backup</source>
-        <translation>Sicherung</translation>
+        <translation type="vanished">Sicherung</translation>
     </message>
     <message>
-        <location line="-3997"/>
-        <location line="+2083"/>
         <source>Exclude folders or files</source>
-        <translation>Ordner oder Dateien ausschließen</translation>
+        <translation type="vanished">Ordner oder Dateien ausschließen</translation>
     </message>
     <message>
-        <location line="+1047"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-128"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+68"/>
         <source>Archive</source>
-        <translation>Archiv</translation>
+        <translation type="vanished">Archiv</translation>
     </message>
     <message>
-        <location line="-555"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-300"/>
-        <location line="+8"/>
-        <location line="+7"/>
-        <location line="+3"/>
-        <location line="+31"/>
-        <location line="+7"/>
-        <location line="+10"/>
-        <location line="+7"/>
-        <location line="+5"/>
         <source>Export</source>
-        <translation>Exportieren</translation>
+        <translation type="vanished">Exportieren</translation>
     </message>
     <message>
-        <location line="+297"/>
         <source>Update catalogs</source>
-        <translation>Kataloge aktualisieren</translation>
+        <translation type="vanished">Kataloge aktualisieren</translation>
     </message>
     <message>
         <source>Replicate directories</source>
         <translation type="vanished">Verzeichnisse replizieren</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-721"/>
-        <location line="+1272"/>
-        <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>Vorschau Sicherung</translation>
+        <translation type="vanished">Vorschau Sicherung</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1293"/>
-        <location line="+283"/>
-        <location line="+993"/>
-        <location line="+14"/>
         <source>Run Backup</source>
-        <translation>Sicherung starten</translation>
+        <translation type="vanished">Sicherung starten</translation>
     </message>
     <message>
-        <location line="+76"/>
-        <location line="+53"/>
         <source>Load Catalogs</source>
-        <translation>Kataloge laden</translation>
+        <translation type="vanished">Kataloge laden</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Strict copy</source>
-        <translation>Strenge Kopie</translation>
+        <translation type="vanished">Strenge Kopie</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Scan source drive directly</source>
-        <translation>Quelllaufwerk direkt scannen</translation>
+        <translation type="vanished">Quelllaufwerk direkt scannen</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Include empty</source>
-        <translation>Leere einschließen</translation>
+        <translation type="vanished">Leere einschließen</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-78"/>
         <source>On conflict</source>
-        <translation>Bei Konflikt</translation>
+        <translation type="vanished">Bei Konflikt</translation>
     </message>
     <message>
-        <location line="+11"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+10"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2419"/>
-        <location line="+1658"/>
         <source>Skip</source>
-        <translation>Überspringen</translation>
+        <translation type="vanished">Überspringen</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Rename oldest</source>
-        <translation>Älteste umbenennen</translation>
+        <translation type="vanished">Älteste umbenennen</translation>
     </message>
     <message>
-        <location line="+478"/>
-        <location line="+364"/>
         <source>Export to SQLite file</source>
-        <translation>In SQLite-Datei exportieren</translation>
+        <translation type="vanished">In SQLite-Datei exportieren</translation>
     </message>
     <message>
-        <location line="-306"/>
         <source>Auto-backup catalogs</source>
-        <translation>Kataloge mit automatischer Sicherung</translation>
+        <translation type="vanished">Kataloge mit automatischer Sicherung</translation>
     </message>
     <message>
-        <location line="+182"/>
         <source>Data mode &quot;Hosted database&quot;</source>
-        <translation>Datenmodus „Gehostete Datenbank“</translation>
+        <translation type="vanished">Datenmodus „Gehostete Datenbank“</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>Die Daten der Sammlung werden in einer Datenbank gespeichert, die auf einem lokalen oder Remote-Server gehostet wird.</translation>
+        <translation type="vanished">Die Daten der Sammlung werden in einer Datenbank gespeichert, die auf einem lokalen oder Remote-Server gehostet wird.</translation>
     </message>
     <message>
-        <location line="+163"/>
         <source>Apply and restart</source>
-        <translation>Anwenden und neu starten</translation>
+        <translation type="vanished">Anwenden und neu starten</translation>
     </message>
     <message>
-        <location line="+251"/>
         <source>Theme</source>
-        <translation>Thema</translation>
+        <translation type="vanished">Thema</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Select a theme</source>
-        <translation>Wähle ein Thema</translation>
+        <translation type="vanished">Wähle ein Thema</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Desktop Theme</source>
         <extracomment>Using desktop theme</extracomment>
-        <translation>Desktop-Design</translation>
+        <translation type="vanished">Desktop-Design</translation>
     </message>
     <message>
-        <location line="+112"/>
         <source>Language &amp; Theme</source>
-        <translation>Sprache und Thema</translation>
+        <translation type="vanished">Sprache und Thema</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>Images folder</source>
-        <translation>Bilderordner</translation>
+        <translation type="vanished">Bilderordner</translation>
     </message>
     <message>
-        <location line="-1228"/>
         <source>Other Settings</source>
-        <translation>Andere Einstellungen</translation>
+        <translation type="vanished">Andere Einstellungen</translation>
     </message>
     <message>
-        <location line="+998"/>
         <source>Check at start up</source>
-        <translation>Beim Start prüfen</translation>
+        <translation type="vanished">Beim Start prüfen</translation>
     </message>
     <message>
-        <location line="-280"/>
         <source>Port</source>
-        <translation>Pforte</translation>
+        <translation type="vanished">Pforte</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2498"/>
         <source>Password</source>
-        <translation>Passwort</translation>
+        <translation type="vanished">Passwort</translation>
     </message>
     <message>
-        <location line="-583"/>
         <source>Database File Path</source>
-        <translation>Pfad der Datenbankdatei</translation>
+        <translation type="vanished">Pfad der Datenbankdatei</translation>
     </message>
     <message>
-        <location line="+184"/>
         <source>Collection folder</source>
-        <translation>Sammlungsordner</translation>
+        <translation type="vanished">Sammlungsordner</translation>
     </message>
     <message>
-        <location line="-144"/>
-        <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>Wählen Sie einen anderen Sammlungsordner</translation>
+        <translation type="vanished">Wählen Sie einen anderen Sammlungsordner</translation>
     </message>
     <message>
-        <location line="-10218"/>
-        <location line="+5540"/>
-        <location line="+200"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
-        <location line="+479"/>
-        <location line="+2377"/>
-        <location line="+89"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+62"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-112"/>
-        <location line="+214"/>
-        <location line="+5"/>
         <source>Select</source>
-        <translation>Auswählen</translation>
+        <translation type="vanished">Auswählen</translation>
     </message>
     <message>
-        <location line="-2819"/>
-        <location line="+287"/>
         <source>Reload</source>
-        <translation>Neu laden</translation>
+        <translation type="vanished">Neu laden</translation>
     </message>
     <message>
-        <location line="+1237"/>
-        <location line="+152"/>
-        <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>Öffne den Sammlungsordner</translation>
+        <translation type="vanished">Öffne den Sammlungsordner</translation>
     </message>
     <message>
-        <location line="-336"/>
         <source>Open</source>
-        <translation>Offen</translation>
+        <translation type="vanished">Offen</translation>
     </message>
     <message>
-        <location line="-9661"/>
-        <location line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-94"/>
-        <location line="+37"/>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-63"/>
-        <location line="+20"/>
-        <location line="+30"/>
-        <location line="+150"/>
-        <location line="+53"/>
-        <location line="+316"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-1"/>
         <location line="+53"/>
         <location line="+45"/>
@@ -3129,371 +2774,224 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Suche</translation>
     </message>
     <message>
-        <location line="+9825"/>
-        <location line="+753"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+331"/>
         <source>Memory</source>
-        <translation>Speicher</translation>
+        <translation type="vanished">Speicher</translation>
     </message>
     <message>
-        <location line="-10935"/>
         <source>Search for files or folders</source>
-        <translation>Nach Dateien oder Ordnern suchen</translation>
+        <translation type="vanished">Nach Dateien oder Ordnern suchen</translation>
     </message>
     <message>
         <source>Use the Text criteria in the Search</source>
         <translation type="vanished">Verwenden Sie die Textkriterien in der Suche</translation>
     </message>
     <message>
-        <location line="+3110"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+84"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Text</source>
-        <translation>Text</translation>
+        <translation type="vanished">Text</translation>
     </message>
     <message>
-        <location line="-2844"/>
         <source>Paste the text from the clipboard</source>
-        <translation>Fügen Sie den Text aus der Zwischenablage ein</translation>
+        <translation type="vanished">Fügen Sie den Text aus der Zwischenablage ein</translation>
     </message>
     <message>
-        <location line="-79"/>
-        <location line="+832"/>
-        <location line="+1963"/>
-        <location line="+937"/>
         <source>Use the criteria in the Search</source>
-        <translation>Kriterien aus der Suche verwenden</translation>
+        <translation type="vanished">Kriterien aus der Suche verwenden</translation>
     </message>
     <message>
-        <location line="-3650"/>
         <source>Get the text from the clipboard</source>
-        <translation>Holen Sie sich den Text aus der Zwischenablage</translation>
+        <translation type="vanished">Holen Sie sich den Text aus der Zwischenablage</translation>
     </message>
     <message>
-        <location line="+82"/>
-        <location line="+31"/>
         <source>Launch the search of files.</source>
-        <translation>Starten Sie die Suche nach Dateien.</translation>
+        <translation type="vanished">Starten Sie die Suche nach Dateien.</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>with</source>
-        <translation>mit</translation>
+        <translation type="vanished">mit</translation>
     </message>
     <message>
-        <location line="+25"/>
-        <location line="+3"/>
         <source>Define how the search text should be used.</source>
-        <translation>Definieren Sie, wie der Suchtext verwendet werden soll.</translation>
+        <translation type="vanished">Definieren Sie, wie der Suchtext verwendet werden soll.</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+902"/>
         <source>All Words</source>
-        <translation>Alle Wörter</translation>
+        <translation type="vanished">Alle Wörter</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Exact Phrase</source>
-        <translation>Exakte Wortfolge</translation>
+        <translation type="vanished">Exakte Wortfolge</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Begins With</source>
-        <translation>Beginnt mit</translation>
+        <translation type="vanished">Beginnt mit</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Any Word</source>
-        <translation>Beliebiges Wort</translation>
+        <translation type="vanished">Beliebiges Wort</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>in</source>
-        <translation>in</translation>
+        <translation type="vanished">in</translation>
     </message>
     <message>
-        <location line="+25"/>
-        <location line="+1555"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>Legen Sie fest, ob der Suchtext verwendet werden soll, um nur in Dateinamen oder Ordnerpfaden oder beidem zu suchen.</translation>
+        <translation type="vanished">Legen Sie fest, ob der Suchtext verwendet werden soll, um nur in Dateinamen oder Ordnerpfaden oder beidem zu suchen.</translation>
     </message>
     <message>
-        <location line="-2154"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>Dateinamen oder Ordnerpfade</translation>
+        <translation type="vanished">Dateinamen oder Ordnerpfade</translation>
     </message>
     <message>
-        <location line="-5"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-5"/>
-        <location line="+4"/>
-        <location line="+1015"/>
         <source>File names only</source>
-        <translation>Nur Dateinamen</translation>
+        <translation type="vanished">Nur Dateinamen</translation>
     </message>
     <message>
-        <location line="-375"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
-        <translation>Bereinigen Sie den Suchtext von Zeichen wie _ - . ,</translation>
+        <translation type="vanished">Bereinigen Sie den Suchtext von Zeichen wie _ - . ,</translation>
     </message>
     <message>
-        <location line="+385"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>Nur Ordnerpfad</translation>
+        <translation type="vanished">Nur Ordnerpfad</translation>
     </message>
     <message>
-        <location line="+3328"/>
         <source>Choose to only show folders as results</source>
-        <translation>Wählen Sie aus, dass nur Ordner als Ergebnisse angezeigt werden</translation>
+        <translation type="vanished">Wählen Sie aus, dass nur Ordner als Ergebnisse angezeigt werden</translation>
     </message>
     <message>
-        <location line="-3902"/>
         <source>Reset all criteria to default values, and clear previous results.</source>
-        <translation>Setzen Sie alle Kriterien auf die Standardwerte zurück und löschen Sie vorherige Ergebnisse.</translation>
+        <translation type="vanished">Setzen Sie alle Kriterien auf die Standardwerte zurück und löschen Sie vorherige Ergebnisse.</translation>
     </message>
     <message>
-        <location line="-413"/>
         <source>Search in connected drives</source>
-        <translation>In verbundenen Laufwerken suchen</translation>
+        <translation type="vanished">In verbundenen Laufwerken suchen</translation>
     </message>
     <message>
-        <location line="-36"/>
         <source>Search in file catalogs</source>
-        <translation>Suche in Katalogen</translation>
+        <translation type="vanished">Suche in Katalogen</translation>
     </message>
     <message>
-        <location line="+1198"/>
         <source>exclude</source>
-        <translation>ausschließen</translation>
+        <translation type="vanished">ausschließen</translation>
     </message>
     <message>
-        <location line="-746"/>
-        <location line="+4545"/>
         <source>Reset</source>
-        <translation>Zurücksetzen</translation>
+        <translation type="vanished">Zurücksetzen</translation>
     </message>
     <message>
-        <location line="-4837"/>
         <source>Selection</source>
-        <translation>Auswahl</translation>
+        <translation type="vanished">Auswahl</translation>
     </message>
     <message>
-        <location line="-249"/>
-        <location line="+25"/>
-        <location line="+6650"/>
-        <location line="+25"/>
         <source>Expand 1 level, 2 levels, or collapse</source>
-        <translation>Erweitern Sie 1 Ebene, 2 Ebenen oder reduzieren Sie</translation>
+        <translation type="vanished">Erweitern Sie 1 Ebene, 2 Ebenen oder reduzieren Sie</translation>
     </message>
     <message>
-        <location line="+2007"/>
         <source>Graphic Start Date</source>
-        <translation>Startdatum des Diagramms</translation>
+        <translation type="vanished">Startdatum des Diagramms</translation>
     </message>
     <message>
-        <location line="+1791"/>
-        <location line="+23"/>
         <source>Preload last selected catalogs at start-up to accelerate next search</source>
-        <translation>Laden Sie die zuletzt ausgewählten Kataloge beim Start vorab, um die nächste Suche zu beschleunigen</translation>
+        <translation type="vanished">Laden Sie die zuletzt ausgewählten Kataloge beim Start vorab, um die nächste Suche zu beschleunigen</translation>
     </message>
     <message>
-        <location line="-509"/>
         <source>Open Settings file</source>
-        <translation>Öffnen Sie die Einstellungsdatei</translation>
+        <translation type="vanished">Öffnen Sie die Einstellungsdatei</translation>
     </message>
     <message>
-        <location line="-8795"/>
         <source>case sensitive</source>
-        <translation>Groß- und Kleinschreibung beachten</translation>
+        <translation type="vanished">Groß- und Kleinschreibung beachten</translation>
     </message>
     <message>
-        <location line="+9374"/>
-        <location line="+748"/>
         <source>Data mode</source>
-        <translation>Datenmodus</translation>
+        <translation type="vanished">Datenmodus</translation>
     </message>
     <message>
-        <location line="-735"/>
-        <location line="+743"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-266"/>
         <source>File</source>
-        <translation>Datei</translation>
+        <translation type="vanished">Datei</translation>
     </message>
     <message>
-        <location line="-9783"/>
-        <location line="+652"/>
-        <location line="+709"/>
-        <location line="+725"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-435"/>
-        <location line="+143"/>
-        <location line="+384"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-244"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/search.cpp" line="-1"/>
         <source>Size</source>
         <translation>Größe</translation>
     </message>
     <message>
-        <location line="-3679"/>
-        <location line="+5261"/>
         <source>Device tree</source>
-        <translation>Gerätebaum</translation>
+        <translation type="vanished">Gerätebaum</translation>
     </message>
     <message>
-        <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>Laden Sie alle Daten der Sammlung neu</translation>
+        <translation type="vanished">Laden Sie alle Daten der Sammlung neu</translation>
     </message>
     <message>
-        <location line="+1277"/>
-        <location line="+346"/>
-        <location line="+1774"/>
-        <location line="+169"/>
-        <location line="+220"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="vanished">&gt;</translation>
     </message>
     <message>
-        <location line="-2459"/>
         <source>File size unit for minimum value</source>
-        <translation>Dateigrößeneinheit für Mindestwert</translation>
+        <translation type="vanished">Dateigrößeneinheit für Mindestwert</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location line="+328"/>
-        <location line="+1773"/>
-        <location line="+169"/>
-        <location line="+227"/>
         <source>&lt;</source>
-        <translation>&lt;</translation>
+        <translation type="vanished">&lt;</translation>
     </message>
     <message>
-        <location line="-2450"/>
         <source>File size unit for maximum value</source>
-        <translation>Dateigrößeneinheit für Maximalwert</translation>
+        <translation type="vanished">Dateigrößeneinheit für Maximalwert</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+4277"/>
-        <location line="+3820"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-95"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1040"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
         <source>Type</source>
-        <translation>Typ</translation>
+        <translation type="vanished">Typ</translation>
     </message>
     <message>
-        <location line="-8066"/>
         <source>Select the type of files</source>
-        <translation>Wählen Sie den Dateityp aus</translation>
+        <translation type="vanished">Wählen Sie den Dateityp aus</translation>
     </message>
     <message>
-        <location line="+4092"/>
-        <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>Auszuschließender Pfad oder Name</translation>
+        <translation type="vanished">Auszuschließender Pfad oder Name</translation>
     </message>
     <message>
-        <location line="+1022"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-14"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-33"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+91"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+964"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+108"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+9"/>
-        <location line="+1"/>
-        <location line="+62"/>
-        <location line="+2"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1110"/>
-        <location line="+1"/>
         <source>All</source>
-        <translation>Alle</translation>
+        <translation type="vanished">Alle</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-129"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Audio</source>
-        <translation>Audio</translation>
+        <translation type="vanished">Audio</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Image</source>
-        <translation>Bild</translation>
+        <translation type="vanished">Bild</translation>
     </message>
     <message>
-        <location line="-28"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Video</source>
-        <translation>Video</translation>
+        <translation type="vanished">Video</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6872"/>
-        <location line="+706"/>
         <source>Choose to search duplicates based on the next criteria</source>
-        <translation>Wählen Sie die Suche nach Duplikaten basierend auf den nächsten Kriterien</translation>
+        <translation type="vanished">Wählen Sie die Suche nach Duplikaten basierend auf den nächsten Kriterien</translation>
     </message>
     <message>
-        <location line="+1603"/>
         <source>only list folders in results</source>
-        <translation>listet nur Ordner in den Ergebnissen auf</translation>
+        <translation type="vanished">listet nur Ordner in den Ergebnissen auf</translation>
     </message>
     <message>
-        <location line="+71"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Stichwörter zum Filtern der Ergebnisse verwenden</translation>
+        <translation type="vanished">Stichwörter zum Filtern der Ergebnisse verwenden</translation>
     </message>
     <message>
-        <location line="+283"/>
-        <location line="+3"/>
         <source>Define which batch process to execute on all results</source>
-        <translation>Definieren Sie, welcher Batch-Prozess für alle Ergebnisse ausgeführt werden soll</translation>
+        <translation type="vanished">Definieren Sie, welcher Batch-Prozess für alle Ergebnisse ausgeführt werden soll</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+300"/>
         <source>Export Results</source>
-        <translation>Ergebnisse exportieren</translation>
+        <translation type="vanished">Ergebnisse exportieren</translation>
     </message>
     <message>
-        <location line="-221"/>
         <source>Show/Hide Catalogs with results</source>
-        <translation>Kataloge mit Ergebnissen anzeigen/ausblenden</translation>
+        <translation type="vanished">Kataloge mit Ergebnissen anzeigen/ausblenden</translation>
     </message>
     <message>
-        <location line="+101"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+473"/>
-        <location line="+50"/>
-        <location line="+24"/>
-        <location line="+24"/>
-        <location line="+33"/>
-        <location line="+21"/>
-        <location line="+25"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-80"/>
         <location line="+69"/>
         <location line="+32"/>
@@ -3501,65 +2999,24 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Dateien gefunden</translation>
     </message>
     <message>
-        <location line="+24"/>
-        <location line="+46"/>
-        <location line="+647"/>
-        <location line="+38"/>
-        <location line="+26"/>
-        <location line="+26"/>
-        <location line="+978"/>
-        <location line="+35"/>
-        <location line="+35"/>
-        <location line="+472"/>
-        <location line="+90"/>
-        <location line="+50"/>
-        <location line="+1957"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+169"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="vanished">0</translation>
     </message>
     <message>
-        <location line="-3120"/>
-        <location line="+347"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-38"/>
         <source>Catalogs</source>
-        <translation>Kataloge</translation>
+        <translation type="vanished">Kataloge</translation>
     </message>
     <message>
-        <location line="-312"/>
-        <location line="+2154"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-30"/>
         <source>Total File Size</source>
-        <translation>Gesamtdateigröße</translation>
+        <translation type="vanished">Gesamtdateigröße</translation>
     </message>
     <message>
-        <location line="-2119"/>
         <source>Total Number of Files</source>
-        <translation>Gesamtzahl der Dateien</translation>
+        <translation type="vanished">Gesamtzahl der Dateien</translation>
     </message>
     <message>
-        <location line="+416"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-425"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-327"/>
-        <location line="+21"/>
-        <location line="+18"/>
-        <location line="+18"/>
-        <location line="+14"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-166"/>
         <source>Explore</source>
-        <translation>Entdecken</translation>
+        <translation type="vanished">Entdecken</translation>
     </message>
     <message>
         <source>Directories to exclude from catalogs</source>
@@ -3570,166 +3027,118 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation type="vanished">Auszuschließendes Verzeichnis hinzufügen</translation>
     </message>
     <message>
-        <location line="+1210"/>
         <source>Type of source</source>
-        <translation>Art der Quelle</translation>
+        <translation type="vanished">Art der Quelle</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Local drive</source>
-        <translation>Lokales Laufwerk</translation>
+        <translation type="vanished">Lokales Laufwerk</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Samba share</source>
-        <translation>Samba-Freigabe</translation>
+        <translation type="vanished">Samba-Freigabe</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>IP address</source>
-        <translation>IP-Adresse</translation>
+        <translation type="vanished">IP-Adresse</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>Username</source>
-        <translation>Benutzername</translation>
+        <translation type="vanished">Benutzername</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Connection settings</source>
-        <translation>Verbindungseinstellungen</translation>
+        <translation type="vanished">Verbindungseinstellungen</translation>
     </message>
     <message>
-        <location line="-101"/>
         <source>Verify connection</source>
-        <translation>Verbindung überprüfen</translation>
+        <translation type="vanished">Verbindung überprüfen</translation>
     </message>
     <message>
         <source>BackUp links for device</source>
         <translation type="vanished">BackUp-Links für Gerät</translation>
     </message>
     <message>
-        <location line="-5553"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
-        <location line="+5743"/>
         <source>Device</source>
-        <translation>Gerät</translation>
+        <translation type="vanished">Gerät</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reload links and refresh statistics for the selected device.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Links neu laden und Statistiken für das ausgewählte Gerät aktualisieren.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Links neu laden und Statistiken für das ausgewählte Gerät aktualisieren.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Delete selected</source>
         <translation type="vanished">Auswahl löschen</translation>
     </message>
     <message>
-        <location line="+79"/>
         <source>as Source</source>
-        <translation>als Quelle</translation>
+        <translation type="vanished">als Quelle</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>as Target</source>
-        <translation>als Ziel</translation>
+        <translation type="vanished">als Ziel</translation>
     </message>
     <message>
-        <location line="+660"/>
         <source>Select Source catalog</source>
-        <translation>Quellkatalog auswählen</translation>
+        <translation type="vanished">Quellkatalog auswählen</translation>
     </message>
     <message>
-        <location line="+53"/>
         <source>Select Target catalog</source>
-        <translation>Zielkatalog auswählen</translation>
+        <translation type="vanished">Zielkatalog auswählen</translation>
     </message>
     <message>
-        <location line="+381"/>
-        <location line="+184"/>
         <source>Apply</source>
-        <translation>Anwenden</translation>
+        <translation type="vanished">Anwenden</translation>
     </message>
     <message>
-        <location line="-103"/>
-        <location line="+545"/>
         <source>Export to Memory mode (csv)</source>
-        <translation>Export in den Speichermodus (csv)</translation>
+        <translation type="vanished">Export in den Speichermodus (csv)</translation>
     </message>
     <message>
-        <location line="-184"/>
-        <location line="+57"/>
         <source>(Changing requires to restart)</source>
-        <translation>(Änderung erfordert einen Neustart)</translation>
+        <translation type="vanished">(Änderung erfordert einen Neustart)</translation>
     </message>
     <message>
-        <location line="-371"/>
         <source>Data mode &quot;Memory&quot;</source>
-        <translation>Datenmodus „Speicher“</translation>
+        <translation type="vanished">Datenmodus „Speicher“</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Select and read folder</source>
-        <translation>Ordner auswählen und lesen</translation>
+        <translation type="vanished">Ordner auswählen und lesen</translation>
     </message>
     <message>
-        <location line="+132"/>
         <source>Preload last catalogs</source>
-        <translation>Letzte Kataloge vorab laden</translation>
+        <translation type="vanished">Letzte Kataloge vorab laden</translation>
     </message>
     <message>
-        <location line="-13"/>
         <source>Start up</source>
-        <translation>Start-up</translation>
+        <translation type="vanished">Start-up</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>Back up</source>
-        <translation>Sichern</translation>
+        <translation type="vanished">Sichern</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Data mode &quot;SQLite local file&quot;</source>
-        <translation>Datenmodus „SQLite lokale Datei“</translation>
+        <translation type="vanished">Datenmodus „SQLite lokale Datei“</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>Die Daten der Sammlung werden in einer SQLite-DB-Datei gespeichert.</translation>
+        <translation type="vanished">Die Daten der Sammlung werden in einer SQLite-DB-Datei gespeichert.</translation>
     </message>
     <message>
-        <location line="+60"/>
         <source>Select and open database file</source>
-        <translation>Datenbankdatei auswählen und öffnen</translation>
+        <translation type="vanished">Datenbankdatei auswählen und öffnen</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+15"/>
-        <location line="+103"/>
-        <location line="+71"/>
         <source>Edit</source>
-        <translation>Bearbeiten</translation>
+        <translation type="vanished">Bearbeiten</translation>
     </message>
     <message>
-        <location line="-5089"/>
-        <location line="+991"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update the selected catalog&apos;s files, if the device is available&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Aktualisieren Sie die Dateien des ausgewählten Katalogs, wenn das Gerät verfügbar ist&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Aktualisieren Sie die Dateien des ausgewählten Katalogs, wenn das Gerät verfügbar ist&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-988"/>
-        <location line="+991"/>
-        <location line="+5272"/>
-        <location line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-269"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-216"/>
-        <location line="+119"/>
-        <location line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-102"/>
-        <location line="+36"/>
-        <location line="+40"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3738,47 +3147,31 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Aktualisieren</translation>
     </message>
     <message>
-        <location line="-6102"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update all the catalogs that are active, if the device is available.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Aktualisieren Sie alle aktiven Kataloge, wenn das Gerät verfügbar ist.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Aktualisieren Sie alle aktiven Kataloge, wenn das Gerät verfügbar ist.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>All active</source>
-        <translation>Alle aktiv</translation>
+        <translation type="vanished">Alle aktiv</translation>
     </message>
     <message>
-        <location line="-492"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1166"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+69"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+68"/>
         <source>Delete</source>
-        <translation>Löschen</translation>
+        <translation type="vanished">Löschen</translation>
     </message>
     <message>
-        <location line="+450"/>
         <source>Snapshot</source>
-        <translation>Momentaufnahme</translation>
+        <translation type="vanished">Momentaufnahme</translation>
     </message>
     <message>
-        <location line="+1328"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Import a list of volumes from VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Eine Liste von Bänden aus VVV importieren&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Eine Liste von Bänden aus VVV importieren&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+4718"/>
-        <location line="+55"/>
-        <location line="+10"/>
         <source>Import</source>
-        <translation>Importieren</translation>
+        <translation type="vanished">Importieren</translation>
     </message>
     <message>
-        <location line="-5612"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-431"/>
-        <location line="+694"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+273"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+374"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="+8"/>
         <source>File Type</source>
         <translation>Dateityp</translation>
@@ -3788,117 +3181,69 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation type="vanished">Versteckte Dateien einschließen</translation>
     </message>
     <message>
-        <location line="-3585"/>
-        <location line="+709"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1213"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-22"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-654"/>
+        <location line="-4"/>
         <location filename="../core/device.cpp" line="+2"/>
         <location filename="../core/search.cpp" line="-9"/>
         <source>Name</source>
         <translation>Name</translation>
     </message>
     <message>
-        <location line="+8126"/>
         <source>Verify if a new version of Katalog is available when starting the app.</source>
-        <translation>Überprüfen Sie beim Starten der App, ob eine neue Version des Katalogs verfügbar ist.</translation>
+        <translation type="vanished">Überprüfen Sie beim Starten der App, ob eine neue Version des Katalogs verfügbar ist.</translation>
     </message>
     <message>
-        <location line="-6043"/>
         <source>Show/Hide search history</source>
-        <translation>Suchverlauf anzeigen/ausblenden</translation>
+        <translation type="vanished">Suchverlauf anzeigen/ausblenden</translation>
     </message>
     <message>
-        <location line="-4483"/>
         <source>Search criteria</source>
-        <translation>Suchkriterium</translation>
+        <translation type="vanished">Suchkriterium</translation>
     </message>
     <message>
-        <location line="-31"/>
         <source>Show/Hide search criteria</source>
-        <translation>Suchkriterien ein-/ausblenden</translation>
+        <translation type="vanished">Suchkriterien ein-/ausblenden</translation>
     </message>
     <message>
-        <location line="+1659"/>
         <source>Duplicates on</source>
-        <translation>Duplikate auf</translation>
+        <translation type="vanished">Duplikate auf</translation>
     </message>
     <message>
-        <location line="+95"/>
-        <location line="+709"/>
         <source>Date Modified</source>
-        <translation>Datum geändert</translation>
+        <translation type="vanished">Datum geändert</translation>
     </message>
     <message>
-        <location line="+1576"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+21"/>
         <source>Tag</source>
-        <translation>Stichwort</translation>
+        <translation type="vanished">Stichwort</translation>
     </message>
     <message>
-        <location line="+147"/>
         <source>View more statitics about the results</source>
-        <translation>Weitere Statistiken zu den Ergebnissen anzeigen</translation>
+        <translation type="vanished">Weitere Statistiken zu den Ergebnissen anzeigen</translation>
     </message>
     <message>
-        <location line="+359"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1777"/>
-        <location line="+13"/>
         <source>Search history</source>
-        <translation>Suchverlauf</translation>
+        <translation type="vanished">Suchverlauf</translation>
     </message>
     <message>
-        <location line="+678"/>
-        <location line="+1610"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-997"/>
         <source>Source Path</source>
-        <translation>Quellpfad</translation>
+        <translation type="vanished">Quellpfad</translation>
     </message>
     <message>
-        <location line="-1192"/>
         <source>Storage fields</source>
-        <translation>Speicherfelder</translation>
+        <translation type="vanished">Speicherfelder</translation>
     </message>
     <message>
-        <location line="+292"/>
-        <location line="+3286"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2157"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1830"/>
-        <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
-        <location line="+107"/>
-        <location line="+9"/>
-        <location line="+127"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-203"/>
-        <location line="+18"/>
-        <location line="+49"/>
         <source>Cancel</source>
-        <translation>Abbrechen</translation>
+        <translation type="vanished">Abbrechen</translation>
     </message>
     <message>
-        <location line="-3302"/>
         <source>Save</source>
-        <translation>Speichern</translation>
+        <translation type="vanished">Speichern</translation>
     </message>
     <message>
-        <location line="+550"/>
         <source>Explore a catalog</source>
-        <translation>Katalog entdecken</translation>
+        <translation type="vanished">Katalog entdecken</translation>
     </message>
     <message>
-        <location line="+1152"/>
-        <location line="+3263"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+733"/>
-        <location line="+143"/>
-        <location line="+297"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+925"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+7"/>
         <location filename="../core/search.cpp" line="+7"/>
         <source>Path</source>
         <translation>Pfad</translation>
@@ -3908,185 +3253,130 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation type="vanished">Verzeichnisse</translation>
     </message>
     <message>
-        <location line="-4269"/>
-        <location line="+1559"/>
-        <location line="+845"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
-        <location line="+94"/>
-        <location line="+38"/>
         <source>Number of Files</source>
-        <translation>Anzahl der Dateien</translation>
+        <translation type="vanished">Anzahl der Dateien</translation>
     </message>
     <message>
-        <location line="-2264"/>
         <source>Display folders</source>
-        <translation>Ordner anzeigen</translation>
+        <translation type="vanished">Ordner anzeigen</translation>
     </message>
     <message>
         <source>and all sub-folders</source>
         <translation type="vanished">und alle Unterordner</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Order folders first</source>
-        <translation>Ordner zuerst anzeigen</translation>
+        <translation type="vanished">Ordner zuerst anzeigen</translation>
     </message>
     <message>
-        <location line="-7049"/>
-        <location line="+11324"/>
         <source>Show/Hide Filters</source>
-        <translation>Filter ein-/ausblenden</translation>
+        <translation type="vanished">Filter ein-/ausblenden</translation>
     </message>
     <message>
-        <location line="-11704"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1140"/>
         <source>Virtual</source>
-        <translation>Virtuell</translation>
+        <translation type="vanished">Virtuell</translation>
     </message>
     <message>
-        <location line="+764"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-448"/>
         <source>File name</source>
-        <translation>Dateiname</translation>
+        <translation type="vanished">Dateiname</translation>
     </message>
     <message>
-        <location line="+198"/>
-        <location line="+4443"/>
-        <location line="+2463"/>
         <source>Stop</source>
-        <translation>Stoppen</translation>
+        <translation type="vanished">Stoppen</translation>
     </message>
     <message>
-        <location line="-6272"/>
         <source>File criteria</source>
-        <translation>Dateikriterien</translation>
+        <translation type="vanished">Dateikriterien</translation>
     </message>
     <message>
-        <location line="+2900"/>
         <source>Folder criteria</source>
-        <translation>Ordnerkriterien</translation>
+        <translation type="vanished">Ordnerkriterien</translation>
     </message>
     <message>
-        <location line="+465"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-652"/>
         <source>Select...</source>
-        <translation>Wählen...</translation>
+        <translation type="vanished">Wählen...</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+29"/>
         <source>Rename (KRename)</source>
-        <translation>Umbenennen (KRename)</translation>
+        <translation type="vanished">Umbenennen (KRename)</translation>
     </message>
     <message>
-        <location line="+36"/>
         <source>Run process on all results</source>
-        <translation>Führen Sie den Prozess für alle Ergebnisse aus</translation>
+        <translation type="vanished">Führen Sie den Prozess für alle Ergebnisse aus</translation>
     </message>
     <message>
-        <location line="+369"/>
         <source>Catalogs list</source>
-        <translation>Katalogliste</translation>
+        <translation type="vanished">Katalogliste</translation>
     </message>
     <message>
-        <location line="+505"/>
         <source>The change will be applied only when Saving</source>
-        <translation>Die Änderung wird erst beim Speichern übernommen</translation>
+        <translation type="vanished">Die Änderung wird erst beim Speichern übernommen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1858"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-462"/>
-        <location line="+594"/>
-        <location line="+14"/>
-        <location line="+20"/>
         <source>Include Metadata</source>
-        <translation>Metadaten einschließen</translation>
+        <translation type="vanished">Metadaten einschließen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+344"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-964"/>
         <source>Comment 1</source>
-        <translation>Kommentar 1</translation>
+        <translation type="vanished">Kommentar 1</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 2</source>
-        <translation>Kommentar 2</translation>
+        <translation type="vanished">Kommentar 2</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 3</source>
-        <translation>Kommentar 3</translation>
+        <translation type="vanished">Kommentar 3</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-6"/>
         <source>Brand</source>
-        <translation>Marke</translation>
+        <translation type="vanished">Marke</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Model</source>
-        <translation>Modell</translation>
+        <translation type="vanished">Modell</translation>
     </message>
     <message>
-        <location line="+396"/>
         <source>&lt;&lt;</source>
-        <translation>&lt;&lt;</translation>
+        <translation type="vanished">&lt;&lt;</translation>
     </message>
     <message>
-        <location line="+79"/>
         <source>Display the *Physical Group* and its related Devices.</source>
-        <translation>Zeigen Sie die *physische Gruppe* und die zugehörigen Geräte an.</translation>
+        <translation type="vanished">Zeigen Sie die *physische Gruppe* und die zugehörigen Geräte an.</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Virtual Groups* and their related Devices.</source>
-        <translation>Zeigen Sie die *virtuellen Gruppen* und die zugehörigen Geräte an.</translation>
+        <translation type="vanished">Zeigen Sie die *virtuellen Gruppen* und die zugehörigen Geräte an.</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Storage* devices (if unticked, the Catalogs would be hidden too).</source>
-        <translation>Zeigen Sie die *Speicher*-Geräte an (wenn diese Option nicht markiert ist, werden auch die Kataloge ausgeblendet).</translation>
+        <translation type="vanished">Zeigen Sie die *Speicher*-Geräte an (wenn diese Option nicht markiert ist, werden auch die Kataloge ausgeblendet).</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>Display the *Catalog* devices.</source>
-        <translation>Zeigen Sie die *Katalog*-Geräte an.</translation>
+        <translation type="vanished">Zeigen Sie die *Katalog*-Geräte an.</translation>
     </message>
     <message>
-        <location line="+68"/>
         <source>Create and insert a new Virtual Group device at the top of the hierarchy, and open the Edit panel.</source>
-        <translation>Erstellen und fügen Sie oben in der Hierarchie ein neues virtuelles Gruppengerät ein und öffnen Sie das Bearbeitungsfenster.</translation>
+        <translation type="vanished">Erstellen und fügen Sie oben in der Hierarchie ein neues virtuelles Gruppengerät ein und öffnen Sie das Bearbeitungsfenster.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create and insert a new Virtual device under the selected device in the hierarchy, and open the Edit panel.</source>
-        <translation>Erstellen und fügen Sie unter dem ausgewählten Gerät in der Hierarchie ein neues virtuelles Gerät ein und öffnen Sie das Bearbeitungsfenster.</translation>
+        <translation type="vanished">Erstellen und fügen Sie unter dem ausgewählten Gerät in der Hierarchie ein neues virtuelles Gerät ein und öffnen Sie das Bearbeitungsfenster.</translation>
     </message>
     <message>
-        <location line="+120"/>
-        <location line="+2915"/>
         <source>Folders</source>
-        <translation>Ordner</translation>
+        <translation type="vanished">Ordner</translation>
     </message>
     <message>
-        <location line="-2722"/>
         <source>Click to open the file</source>
-        <translation>Klicken Sie hier, um die Datei zu öffnen</translation>
+        <translation type="vanished">Klicken Sie hier, um die Datei zu öffnen</translation>
     </message>
     <message>
-        <location line="+91"/>
         <source>and all subfolders</source>
-        <translation>und alle Unterordner</translation>
+        <translation type="vanished">und alle Unterordner</translation>
     </message>
     <message>
-        <location line="+118"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-245"/>
-        <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -4094,19 +3384,16 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation>Erstellen</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Create a catalog</source>
-        <translation>Katalog erstellen</translation>
+        <translation type="vanished">Katalog erstellen</translation>
     </message>
     <message>
-        <location line="+367"/>
         <source>2- </source>
-        <translation>2- </translation>
+        <translation type="vanished">2- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select Content options</source>
-        <translation>Inhaltsoptionen auswählen</translation>
+        <translation type="vanished">Inhaltsoptionen auswählen</translation>
     </message>
     <message>
         <source>include File Type</source>
@@ -4117,253 +3404,192 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation type="vanished">Andere Optionen</translation>
     </message>
     <message>
-        <location line="-1916"/>
-        <location line="+2073"/>
         <source>Include Hidden files</source>
-        <translation>Versteckte Dateien einschließen</translation>
+        <translation type="vanished">Versteckte Dateien einschließen</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Follow symbolic links</source>
-        <translation>Folgen Sie symbolischen Links</translation>
+        <translation type="vanished">Folgen Sie symbolischen Links</translation>
     </message>
     <message>
-        <location line="-498"/>
         <source>3- </source>
-        <translation>3- </translation>
+        <translation type="vanished">3- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Define &amp; Create catalog</source>
-        <translation>Katalog definieren und erstellen</translation>
+        <translation type="vanished">Katalog definieren und erstellen</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>Select Storage</source>
-        <translation>Wählen Sie Speicher</translation>
+        <translation type="vanished">Wählen Sie Speicher</translation>
     </message>
     <message>
-        <location line="+25"/>
         <source>Add a new storage device</source>
-        <translation>Neues Speichergerät hinzufügen</translation>
+        <translation type="vanished">Neues Speichergerät hinzufügen</translation>
     </message>
     <message>
-        <location line="-2004"/>
-        <location line="+2007"/>
         <source>Add Storage</source>
-        <translation>Speicher hinzufügen</translation>
+        <translation type="vanished">Speicher hinzufügen</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Enter the Name of the new catalog</source>
-        <translation>Geben Sie den Namen des neuen Katalogs ein</translation>
+        <translation type="vanished">Geben Sie den Namen des neuen Katalogs ein</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>NewCatalog</source>
-        <translation>NeuKatalog</translation>
+        <translation type="vanished">NeuKatalog</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Enter a name for your new catalog</source>
-        <translation>Geben Sie einen Namen für Ihren neuen Katalog ein</translation>
+        <translation type="vanished">Geben Sie einen Namen für Ihren neuen Katalog ein</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>Generieren Sie einen Katalognamen basierend auf dem Pfad.</translation>
+        <translation type="vanished">Generieren Sie einen Katalognamen basierend auf dem Pfad.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+2224"/>
         <source>Generate</source>
-        <translation>Generieren</translation>
+        <translation type="vanished">Generieren</translation>
     </message>
     <message>
-        <location line="-2182"/>
         <source>Launch the cataloging and save it to a file</source>
-        <translation>Starten Sie die Katalogisierung und speichern Sie sie in einer Datei</translation>
+        <translation type="vanished">Starten Sie die Katalogisierung und speichern Sie sie in einer Datei</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Create Catalog</source>
-        <translation>Katalog erstellen</translation>
+        <translation type="vanished">Katalog erstellen</translation>
     </message>
     <message>
-        <location line="+357"/>
         <source>1- </source>
-        <translation>1- </translation>
+        <translation type="vanished">1- </translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select Source path</source>
-        <translation>Quellpfad auswählen</translation>
+        <translation type="vanished">Quellpfad auswählen</translation>
     </message>
     <message>
-        <location line="-1328"/>
         <source>Tree options</source>
-        <translation>Baumoptionen</translation>
+        <translation type="vanished">Baumoptionen</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Physical Group</source>
-        <translation>Physische Gruppe</translation>
+        <translation type="vanished">Physische Gruppe</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Virtual Groups</source>
-        <translation>Virtuelle Gruppen</translation>
+        <translation type="vanished">Virtuelle Gruppen</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Insert Virtual Group</source>
-        <translation>Virtuelle Gruppe einfügen</translation>
+        <translation type="vanished">Virtuelle Gruppe einfügen</translation>
     </message>
     <message>
-        <location line="-1656"/>
         <source>View</source>
-        <translation>Sicht</translation>
+        <translation type="vanished">Sicht</translation>
     </message>
     <message>
-        <location line="-19"/>
         <source>Storage list</source>
-        <translation>Speicherliste</translation>
+        <translation type="vanished">Speicherliste</translation>
     </message>
     <message>
-        <location line="+558"/>
         <source>Catalog fields</source>
-        <translation>Katalogfelder</translation>
+        <translation type="vanished">Katalogfelder</translation>
     </message>
     <message>
-        <location line="+434"/>
-        <location line="+28"/>
         <source>Free Space</source>
-        <translation>Freier Speicherplatz</translation>
+        <translation type="vanished">Freier Speicherplatz</translation>
     </message>
     <message>
-        <location line="-242"/>
         <source>Device Picture</source>
-        <translation>Gerätebild</translation>
+        <translation type="vanished">Gerätebild</translation>
     </message>
     <message>
-        <location line="+5196"/>
         <source>Icons</source>
-        <translation>Symbole</translation>
+        <translation type="vanished">Symbole</translation>
     </message>
     <message>
-        <location line="-20"/>
         <source>Use bigger icon size</source>
-        <translation>Größere Symbole verwenden</translation>
+        <translation type="vanished">Größere Symbole verwenden</translation>
     </message>
     <message>
-        <location line="-649"/>
         <source>Load last catalog to Explore</source>
-        <translation>Letzten Katalog in Entdecken laden</translation>
+        <translation type="vanished">Letzten Katalog in Entdecken laden</translation>
     </message>
     <message>
-        <location line="+279"/>
         <source>Database Name</source>
-        <translation>Name der Datenbank</translation>
+        <translation type="vanished">Name der Datenbank</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>User Name</source>
-        <translation>Nutzername</translation>
+        <translation type="vanished">Nutzername</translation>
     </message>
     <message>
-        <location line="-16"/>
         <source>Host Name</source>
-        <translation>Hostname</translation>
+        <translation type="vanished">Hostname</translation>
     </message>
     <message>
-        <location line="-473"/>
         <source>Create a new database file</source>
-        <translation>Neue Datenbankdatei erstellen</translation>
+        <translation type="vanished">Neue Datenbankdatei erstellen</translation>
     </message>
     <message>
-        <location line="+366"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+1"/>
         <source>Hosted</source>
-        <translation>Bereitgestellt</translation>
+        <translation type="vanished">Bereitgestellt</translation>
     </message>
     <message>
-        <location line="-41"/>
         <source>Data management</source>
-        <translation>Datenmanagement</translation>
+        <translation type="vanished">Datenmanagement</translation>
     </message>
     <message>
-        <location line="-10400"/>
-        <location line="+5740"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
         <source>Select the path</source>
-        <translation>Wählen Sie den Pfad</translation>
+        <translation type="vanished">Wählen Sie den Pfad</translation>
     </message>
     <message>
-        <location line="+1827"/>
         <source>New</source>
-        <translation>Neu</translation>
+        <translation type="vanished">Neu</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-190"/>
-        <location line="+90"/>
         <source>Filelight</source>
-        <translation>Filelight</translation>
+        <translation type="vanished">Filelight</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5119"/>
-        <location line="+261"/>
         <source>Devices</source>
-        <translation>Geräte</translation>
+        <translation type="vanished">Geräte</translation>
     </message>
     <message>
-        <location line="-4174"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The results should match exactly the text (sensitive to capitalization of letters)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Die Ergebnisse sollten genau mit dem Text übereinstimmen (Großschreibung beachten)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Die Ergebnisse sollten genau mit dem Text übereinstimmen (Großschreibung beachten)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+4663"/>
         <source>is full device</source>
-        <translation>ist volles Gerät</translation>
+        <translation type="vanished">ist volles Gerät</translation>
     </message>
     <message>
-        <location line="+1695"/>
         <source>catalog is for the full device</source>
-        <translation>Katalog ist für das komplette Gerät</translation>
+        <translation type="vanished">Katalog ist für das komplette Gerät</translation>
     </message>
     <message>
-        <location line="-2146"/>
-        <location line="+722"/>
-        <location line="+28"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+17"/>
         <source>Total Space</source>
-        <translation>Gesamter Speicherplatz</translation>
+        <translation type="vanished">Gesamter Speicherplatz</translation>
     </message>
     <message>
-        <location line="-718"/>
         <source>Used</source>
-        <translation>Belegt</translation>
+        <translation type="vanished">Belegt</translation>
     </message>
     <message>
-        <location line="+26"/>
         <source>Free</source>
-        <translation>Frei</translation>
+        <translation type="vanished">Frei</translation>
     </message>
     <message>
-        <location line="+46"/>
         <source>%</source>
-        <translation>%</translation>
+        <translation type="vanished">%</translation>
     </message>
     <message>
-        <location line="+2942"/>
         <source>Statistics</source>
-        <translation>Statistiken</translation>
+        <translation type="vanished">Statistiken</translation>
     </message>
     <message>
-        <location line="-5629"/>
         <source>Differences on</source>
-        <translation>Unterschiede auf</translation>
+        <translation type="vanished">Unterschiede auf</translation>
     </message>
     <message>
         <source>Catalog 1</source>
@@ -4374,752 +3600,550 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation type="vanished">Katalog 2</translation>
     </message>
     <message>
-        <location line="+5686"/>
         <source>Edit Statistics</source>
-        <translation>Statistiken bearbeiten</translation>
+        <translation type="vanished">Statistiken bearbeiten</translation>
     </message>
     <message>
-        <location line="+142"/>
         <source>Display each value</source>
-        <translation>Zeigen Sie jeden Wert an</translation>
+        <translation type="vanished">Zeigen Sie jeden Wert an</translation>
     </message>
     <message>
-        <location line="+586"/>
         <source>Create new link</source>
-        <translation>Neuen Link erstellen</translation>
+        <translation type="vanished">Neuen Link erstellen</translation>
     </message>
     <message>
-        <location line="-193"/>
         <source>Coverage</source>
-        <translation>Abdeckung</translation>
+        <translation type="vanished">Abdeckung</translation>
     </message>
     <message>
-        <location line="+2062"/>
         <source>Katalog Colors</source>
         <extracomment>With some custom colors, for desktop light or dark theme.</extracomment>
-        <translation>Katalog-Farben</translation>
+        <translation type="vanished">Katalog-Farben</translation>
     </message>
     <message>
-        <location line="-2651"/>
         <source>View collection statistics</source>
-        <translation>Sammlungsstatistiken anzeigen</translation>
+        <translation type="vanished">Sammlungsstatistiken anzeigen</translation>
     </message>
     <message>
-        <location line="+93"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-672"/>
-        <location line="+347"/>
-        <location line="+764"/>
         <source>Source</source>
-        <translation>Quelle</translation>
+        <translation type="vanished">Quelle</translation>
     </message>
     <message>
-        <location line="+57"/>
         <source>Type of data</source>
-        <translation>Art der Daten</translation>
+        <translation type="vanished">Art der Daten</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select the type of data</source>
-        <translation>Wählen Sie den Datentyp aus</translation>
+        <translation type="vanished">Wählen Sie den Datentyp aus</translation>
     </message>
     <message>
-        <location line="-115"/>
         <source>Edit the file storing all records</source>
-        <translation>Bearbeiten Sie die Datei, in der alle Datensätze gespeichert sind</translation>
+        <translation type="vanished">Bearbeiten Sie die Datei, in der alle Datensätze gespeichert sind</translation>
     </message>
     <message>
-        <location line="-1642"/>
         <source>Add Virtual</source>
-        <translation>Virtuell hinzufügen</translation>
+        <translation type="vanished">Virtuell hinzufügen</translation>
     </message>
     <message>
-        <location line="-1698"/>
         <source>Edit List</source>
-        <translation>Liste bearbeiten</translation>
+        <translation type="vanished">Liste bearbeiten</translation>
     </message>
     <message>
-        <location line="+94"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>Zeichnen Sie die Werte aller Geräte auf, um Statistiken über die gesamte Sammlung zu erhalten.</translation>
+        <translation type="vanished">Zeichnen Sie die Werte aller Geräte auf, um Statistiken über die gesamte Sammlung zu erhalten.</translation>
     </message>
     <message>
-        <location line="+29"/>
-        <location line="+4290"/>
         <source>Full Table</source>
-        <translation>Vollständige Tabelle</translation>
+        <translation type="vanished">Vollständige Tabelle</translation>
     </message>
     <message>
-        <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+89"/>
         <source>Device Name</source>
-        <translation>Gerätename</translation>
+        <translation type="vanished">Gerätename</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Parent name (ID)</source>
-        <translation>Name des Elternteils (ID)</translation>
+        <translation type="vanished">Name des Elternteils (ID)</translation>
     </message>
     <message>
-        <location line="-26"/>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1"/>
         <source>Device ID</source>
-        <translation>Geräte ID</translation>
+        <translation type="vanished">Geräte ID</translation>
     </message>
     <message>
-        <location line="+2893"/>
         <source>Reload the file storing all records</source>
-        <translation>Laden Sie die Datei neu, in der alle Datensätze gespeichert sind</translation>
+        <translation type="vanished">Laden Sie die Datei neu, in der alle Datensätze gespeichert sind</translation>
     </message>
     <message>
-        <location line="+192"/>
         <source>Select date</source>
-        <translation>Datum auswählen</translation>
+        <translation type="vanished">Datum auswählen</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>Tags</source>
-        <translation>Stichworte</translation>
+        <translation type="vanished">Stichworte</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Stichworten Ordner für Suche und Statistik</translation>
+        <translation type="vanished">Stichworten Ordner für Suche und Statistik</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Stichwort diesem Ordner hinzufügen</translation>
+        <translation type="vanished">Stichwort diesem Ordner hinzufügen</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Ordner mit Stichwort versehen</translation>
+        <translation type="vanished">Ordner mit Stichwort versehen</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Aktuelle Ordner und Stichwörter</translation>
+        <translation type="vanished">Aktuelle Ordner und Stichwörter</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Stichwort auswählen</translation>
+        <translation type="vanished">Stichwort auswählen</translation>
     </message>
     <message>
-        <location line="+20"/>
-        <location line="+24"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-8"/>
         <source>Select a folder</source>
-        <translation>Wählen Sie einen Ordner</translation>
+        <translation type="vanished">Wählen Sie einen Ordner</translation>
     </message>
     <message>
-        <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Vorhandene Stichwörter</translation>
+        <translation type="vanished">Vorhandene Stichwörter</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Datei mit den Stichwörtern neu laden</translation>
+        <translation type="vanished">Datei mit den Stichwörtern neu laden</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-351"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Willkommen im Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Dies scheint der erste Lauf zu sein.&lt;br/&gt;&lt;br/&gt;Die folgenden Einstellungen wurden angewendet:&lt;br/&gt; - Sprache: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Thema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Diese können Sie im Reiter %3 ändern.</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Willkommen im Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Dies scheint der erste Lauf zu sein.&lt;br/&gt;&lt;br/&gt;Die folgenden Einstellungen wurden angewendet:&lt;br/&gt; - Sprache: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Thema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Diese können Sie im Reiter %3 ändern.</translation>
     </message>
     <message>
         <source>&lt;br/&gt;&lt;br/&gt;On the next screen, pick an existing Collection folder or create a new one.</source>
         <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Wählen Sie auf dem nächsten Bildschirm einen vorhandenen Sammlungsordner aus oder erstellen Sie einen neuen.</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Open existing...</source>
-        <translation>Vorhandene öffnen...</translation>
+        <translation type="vanished">Vorhandene öffnen...</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Create new...</source>
-        <translation>Neue erstellen...</translation>
+        <translation type="vanished">Neue erstellen...</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-84"/>
         <source>Select the folder for this collection</source>
-        <translation>Wählen Sie den Ordner für diese Sammlung</translation>
+        <translation type="vanished">Wählen Sie den Ordner für diese Sammlung</translation>
     </message>
     <message>
-        <location line="+75"/>
-        <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>Eine Datenbankdatei für diese Sammlung auswählen oder erstellen</translation>
+        <translation type="vanished">Eine Datenbankdatei für diese Sammlung auswählen oder erstellen</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+6"/>
         <source>Database files (*.db)</source>
-        <translation>Datenbankdateien (*.db)</translation>
+        <translation type="vanished">Datenbankdateien (*.db)</translation>
     </message>
     <message>
-        <location line="+36"/>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
-        <translation>Fehler beim Öffnen der Datenbankdatei: %1</translation>
+        <translation type="vanished">Fehler beim Öffnen der Datenbankdatei: %1</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;br/&gt;&lt;b&gt;Ready to create a file catalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Bereit zum Erstellen eines Dateikatalogs:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Bereit zum Erstellen eines Dateikatalogs:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Wählen Sie ein ganzes Laufwerk oder einen Ordner aus, &lt;br/&gt;2- wählen Sie Optionen aus und &lt;br/&gt;3- klicken Sie auf &quot;Erstellen&quot;.&lt;br/&gt;</translation>
+        <translation type="vanished">1- Wählen Sie ein ganzes Laufwerk oder einen Ordner aus, &lt;br/&gt;2- wählen Sie Optionen aus und &lt;br/&gt;3- klicken Sie auf &quot;Erstellen&quot;.&lt;br/&gt;</translation>
     </message>
     <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation type="vanished">1- Wählen Sie ein ganzes Laufwerk oder Verzeichnis aus, &lt;br/&gt;2- wählen Sie Optionen aus und &lt;br/&gt;3- klicken Sie auf &quot;Erstellen&quot;.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+264"/>
         <source>This is version: v%1 &lt;br/&gt;&lt;br/&gt;A new version is available: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Find the list of new features in the &lt;a href=&apos;%3&apos;&gt;Release Notes&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Do you want to download it?</source>
-        <translation>Dies ist Version: v%1 &lt;br/&gt;&lt;br/&gt;Eine neue Version ist verfügbar: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Die Liste der neuen Funktionen finden Sie im &lt;a href=&apos;%3 &apos;&gt;Versionshinweise&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Möchten Sie es herunterladen?</translation>
+        <translation type="vanished">Dies ist Version: v%1 &lt;br/&gt;&lt;br/&gt;Eine neue Version ist verfügbar: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Die Liste der neuen Funktionen finden Sie im &lt;a href=&apos;%3 &apos;&gt;Versionshinweise&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Möchten Sie es herunterladen?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-620"/>
-        <location line="+11"/>
-        <location line="+30"/>
         <source>Bytes</source>
-        <translation>Byte</translation>
+        <translation type="vanished">Byte</translation>
     </message>
     <message>
-        <location line="-44"/>
-        <location line="+11"/>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-103"/>
         <source>GiB</source>
-        <translation>GiB</translation>
+        <translation type="vanished">GiB</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1055"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+398"/>
         <source>Results exported to the collection folder:</source>
-        <translation>Ergebnisse, die in den Sammlungsordner exportiert wurden:</translation>
+        <translation type="vanished">Ergebnisse, die in den Sammlungsordner exportiert wurden:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-16"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-677"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-831"/>
         <source>Open file</source>
-        <translation>Datei öffnen</translation>
+        <translation type="vanished">Datei öffnen</translation>
     </message>
     <message>
-        <location line="+1598"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-111"/>
-        <location line="+103"/>
-        <location line="+71"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
-        <location line="+109"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+42"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Open folder</source>
-        <translation>Ordner öffnen</translation>
+        <translation type="vanished">Ordner öffnen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Explore folder</source>
-        <translation>Ordner entdecken</translation>
+        <translation type="vanished">Ordner entdecken</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-62"/>
-        <location line="+68"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+60"/>
         <source>Copy folder path</source>
-        <translation>Ordnerpfad kopieren</translation>
+        <translation type="vanished">Ordnerpfad kopieren</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Absoluten Dateipfad kopieren</translation>
+        <translation type="vanished">Absoluten Dateipfad kopieren</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name with extension</source>
-        <translation>Dateinamen mit Erweiterung kopieren</translation>
+        <translation type="vanished">Dateinamen mit Erweiterung kopieren</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name without extension</source>
-        <translation>Dateinamen ohne Erweiterung kopieren</translation>
+        <translation type="vanished">Dateinamen ohne Erweiterung kopieren</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5589"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+35"/>
-        <location line="+735"/>
         <source>Move to Trash</source>
-        <translation>In den Papierkorb verschieben</translation>
+        <translation type="vanished">In den Papierkorb verschieben</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+44"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-731"/>
         <source>Delete file</source>
-        <translation>Datei löschen</translation>
+        <translation type="vanished">Datei löschen</translation>
     </message>
     <message>
-        <location line="+137"/>
-        <location line="+33"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-601"/>
-        <location line="+739"/>
-        <location line="+64"/>
-        <location line="+536"/>
-        <location line="+39"/>
         <source>Confirmation</source>
-        <translation>Bestätigung</translation>
+        <translation type="vanished">Bestätigung</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>Catalog Name</source>
         <translation>Katalogname</translation>
     </message>
     <message>
-        <location line="-232"/>
-        <location line="+322"/>
         <source>Search Error</source>
-        <translation>Suchfehler</translation>
+        <translation type="vanished">Suchfehler</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+43"/>
-        <location line="+999"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+60"/>
-        <location line="+42"/>
         <source>Pause</source>
-        <translation>Pause</translation>
+        <translation type="vanished">Pause</translation>
     </message>
     <message>
-        <location line="-992"/>
-        <location line="+992"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-28"/>
-        <location line="+30"/>
         <source>Resume</source>
-        <translation>Vertretung</translation>
+        <translation type="vanished">Vertretung</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-19"/>
         <source>Searching...</source>
-        <translation>Suche läuft...</translation>
+        <translation type="vanished">Suche läuft...</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Start a new search</source>
-        <translation>Starten Sie eine neue Suche</translation>
+        <translation type="vanished">Starten Sie eine neue Suche</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Pause the current search</source>
-        <translation>Aktuelle Suche pausieren</translation>
+        <translation type="vanished">Aktuelle Suche pausieren</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Resume the paused search</source>
-        <translation>Setzen Sie die angehaltene Suche fort</translation>
+        <translation type="vanished">Setzen Sie die angehaltene Suche fort</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Stop the current search</source>
-        <translation>Beenden Sie die aktuelle Suche</translation>
+        <translation type="vanished">Beenden Sie die aktuelle Suche</translation>
     </message>
     <message>
-        <location line="+273"/>
         <source>Differences found</source>
-        <translation>Unterschiede festgestellt</translation>
+        <translation type="vanished">Unterschiede festgestellt</translation>
     </message>
     <message>
-        <location line="+321"/>
         <source>Search completed | Files found: %1</source>
-        <translation>Suche abgeschlossen | Dateien gefunden: %1</translation>
+        <translation type="vanished">Suche abgeschlossen | Dateien gefunden: %1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-80"/>
         <source>Select first a process to be applied to all results below.</source>
-        <translation>Wählen Sie unten zunächst einen Prozess aus, der auf alle Ergebnisse angewendet werden soll.</translation>
+        <translation type="vanished">Wählen Sie unten zunächst einen Prozess aus, der auf alle Ergebnisse angewendet werden soll.</translation>
     </message>
     <message>
-        <location line="+43"/>
         <source>Move all %1 files (%2) from these results to trash?</source>
-        <translation>Alle %1 Dateien (%2) aus diesen Ergebnissen in den Papierkorb verschieben?</translation>
+        <translation type="vanished">Alle %1 Dateien (%2) aus diesen Ergebnissen in den Papierkorb verschieben?</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Problem moving file: </source>
-        <translation>Problem beim Verschieben der Datei: </translation>
+        <translation type="vanished">Problem beim Verschieben der Datei: </translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>Delete permanently all %1 files (%2) from these results?</source>
-        <translation>Alle %1 Dateien (%2) dauerhaft aus diesen Ergebnissen löschen?</translation>
+        <translation type="vanished">Alle %1 Dateien (%2) dauerhaft aus diesen Ergebnissen löschen?</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Deleting a list of folders is not available.</source>
-        <translation>Das Löschen einer Liste von Ordnern ist nicht verfügbar.</translation>
+        <translation type="vanished">Das Löschen einer Liste von Ordnern ist nicht verfügbar.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-29"/>
-        <location line="+3"/>
-        <location line="+35"/>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-649"/>
-        <location line="+64"/>
         <source>Warning</source>
-        <translation>Warnung</translation>
+        <translation type="vanished">Warnung</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-116"/>
         <source>No search results available.</source>
-        <translation>Keine Suchergebnisse verfügbar.</translation>
+        <translation type="vanished">Keine Suchergebnisse verfügbar.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Folders Found Statistics</source>
-        <translation>Statistik der gefundenen Ordner</translation>
+        <translation type="vanished">Statistik der gefundenen Ordner</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Files Found Statistics</source>
-        <translation>Statistik der gefundenen Dateien</translation>
+        <translation type="vanished">Statistik der gefundenen Dateien</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Catalogs processed: %1 of %2</source>
-        <translation>Verarbeitete Kataloge: %1 von %2</translation>
+        <translation type="vanished">Verarbeitete Kataloge: %1 von %2</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>Interrupted Search, incomplete results</source>
-        <translation>Unterbrochene Suche, unvollständige Ergebnisse</translation>
+        <translation type="vanished">Unterbrochene Suche, unvollständige Ergebnisse</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+11"/>
         <source>&lt;tr&gt;&lt;td&gt;Files processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Verarbeitete Dateien: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;Verarbeitete Dateien: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="-5"/>
         <source>&lt;tr&gt;&lt;td&gt;Percentage processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Prozentsatz verarbeitet: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;Prozentsatz verarbeitet: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Folders found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Gefundene Ordner: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;Gefundene Ordner: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Files found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Gefundene Dateien: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;Gefundene Dateien: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total size:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Average size: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gesamtgröße: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Mindestgröße: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maximale Größe: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Durchschnittsgröße: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt; &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Mindestdatum: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maximales Datum: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gesamtgröße: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Mindestgröße: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maximale Größe: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Durchschnittsgröße: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt; &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Mindestdatum: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maximales Datum: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-75"/>
-        <location line="+600"/>
         <source>MOVE</source>
-        <translation>VERSCHIEBEN</translation>
+        <translation type="vanished">VERSCHIEBEN</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-41"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-592"/>
         <source>Moved to trash:&lt;br/&gt;</source>
-        <translation>In den Papierkorb verschoben:&lt;br/&gt;</translation>
+        <translation type="vanished">In den Papierkorb verschoben:&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+0"/>
-        <location line="+64"/>
         <source>Information</source>
-        <translation>Information</translation>
+        <translation type="vanished">Information</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-61"/>
         <source>Move to trash failed.</source>
-        <translation>In den Papierkorb verschieben fehlgeschlagen.</translation>
+        <translation type="vanished">In den Papierkorb verschieben fehlgeschlagen.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+7"/>
         <source>Moving a folder to Trash is not available.</source>
-        <translation>Das Verschieben eines Ordners in den Papierkorb ist nicht verfügbar.</translation>
+        <translation type="vanished">Das Verschieben eines Ordners in den Papierkorb ist nicht verfügbar.</translation>
     </message>
     <message>
-        <location line="-770"/>
-        <location line="+13"/>
-        <location line="+803"/>
-        <location line="+575"/>
         <source>DELETE</source>
-        <translation>LÖSCHEN</translation>
+        <translation type="vanished">LÖSCHEN</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-567"/>
         <source>Deleted.</source>
-        <translation>Gelöscht.</translation>
+        <translation type="vanished">Gelöscht.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Failed to delete.</source>
-        <translation>Löschen fehlgeschlagen.</translation>
+        <translation type="vanished">Löschen fehlgeschlagen.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+7"/>
         <source>Deleting a folder is not available.</source>
-        <translation>Das Löschen eines Ordners ist nicht verfügbar.</translation>
+        <translation type="vanished">Das Löschen eines Ordners ist nicht verfügbar.</translation>
     </message>
     <message>
-        <location line="+49"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+8"/>
         <source>KiB</source>
-        <translation>KiB</translation>
+        <translation type="vanished">KiB</translation>
     </message>
     <message>
-        <location line="+435"/>
         <source>Results exported a new Catalog:</source>
-        <translation>Ergebnisse exportierten einen neuen Katalog:</translation>
+        <translation type="vanished">Ergebnisse exportierten einen neuen Katalog:</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>%1 files were moved to trash, out of %2 files from the results.</source>
-        <translation>%1 Dateien wurden in den Papierkorb verschoben, von %2 Dateien aus den Ergebnissen.</translation>
+        <translation type="vanished">%1 Dateien wurden in den Papierkorb verschoben, von %2 Dateien aus den Ergebnissen.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Moving a list of folders to Trash is not available.</source>
-        <translation>Das Verschieben einer Liste von Ordnern in den Papierkorb ist nicht verfügbar.</translation>
+        <translation type="vanished">Das Verschieben einer Liste von Ordnern in den Papierkorb ist nicht verfügbar.</translation>
     </message>
     <message>
-        <location line="+27"/>
         <source>%1 files were deleted, out of %2 files from the results.</source>
-        <translation>%1 Dateien wurden gelöscht, von %2 Dateien aus den Ergebnissen.</translation>
+        <translation type="vanished">%1 Dateien wurden gelöscht, von %2 Dateien aus den Ergebnissen.</translation>
     </message>
     <message>
-        <location line="+56"/>
         <source>Matched</source>
-        <translation>Übereinstimmend</translation>
+        <translation type="vanished">Übereinstimmend</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mismatched</source>
-        <translation>Abweichend</translation>
+        <translation type="vanished">Abweichend</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Calculated</source>
-        <translation>Berechnet</translation>
+        <translation type="vanished">Berechnet</translation>
     </message>
     <message>
-        <location line="+46"/>
         <source>Updated</source>
-        <translation>Aktualisiert</translation>
+        <translation type="vanished">Aktualisiert</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skipped</source>
-        <translation>Übersprungen</translation>
+        <translation type="vanished">Übersprungen</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Create a catalog from these results?&lt;br/&gt;- Yes: create a &lt;b&gt;Catalog&lt;/b&gt; to store the results and use it to refine your search,&lt;br/&gt;- No:  export results to a &lt;b&gt;csv file&lt;/b&gt;.</source>
-        <translation>Aus diesen Ergebnissen einen Katalog erstellen?&lt;br/&gt;- Ja: Erstellen Sie einen &lt;b&gt;Katalog&lt;/b&gt;, um die Ergebnisse zu speichern und ihn zum Verfeinern Ihrer Suche zu verwenden.&lt;br/&gt;- Nein: Ergebnisse in ein &lt;b&gt; exportieren csv-Datei&lt;/b&gt;.</translation>
+        <translation type="vanished">Aus diesen Ergebnissen einen Katalog erstellen?&lt;br/&gt;- Ja: Erstellen Sie einen &lt;b&gt;Katalog&lt;/b&gt;, um die Ergebnisse zu speichern und ihn zum Verfeinern Ihrer Suche zu verwenden.&lt;br/&gt;- Nein: Ergebnisse in ein &lt;b&gt; exportieren csv-Datei&lt;/b&gt;.</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>search_results</source>
-        <translation>Suchergebnisse</translation>
+        <translation type="vanished">Suchergebnisse</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Search Results</source>
-        <translation>Suchergebnisse</translation>
+        <translation type="vanished">Suchergebnisse</translation>
     </message>
     <message>
-        <location line="+204"/>
         <source>Text Phrase selected</source>
-        <translation>Textphrase ausgewählt</translation>
+        <translation type="vanished">Textphrase ausgewählt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Phrase</source>
-        <translation>Textphrase</translation>
+        <translation type="vanished">Textphrase</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Criteria</source>
-        <translation>Textkriterien</translation>
+        <translation type="vanished">Textkriterien</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Search In</source>
-        <translation>Textsuche in</translation>
+        <translation type="vanished">Textsuche in</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Case Sensitive</source>
-        <translation>Groß- und Kleinschreibung beachten</translation>
+        <translation type="vanished">Groß- und Kleinschreibung beachten</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Exclude</source>
-        <translation>Text ausschließen</translation>
+        <translation type="vanished">Text ausschließen</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Criteria selected</source>
-        <translation>Dateikriterien ausgewählt</translation>
+        <translation type="vanished">Dateikriterien ausgewählt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Type selected</source>
-        <translation>Dateityp ausgewählt</translation>
+        <translation type="vanished">Dateityp ausgewählt</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>File Size selected</source>
-        <translation>Dateigröße ausgewählt</translation>
+        <translation type="vanished">Dateigröße ausgewählt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min</source>
-        <translation>Dateigröße Min</translation>
+        <translation type="vanished">Dateigröße Min</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min Unit</source>
-        <translation>Dateigröße Min. Einheit</translation>
+        <translation type="vanished">Dateigröße Min. Einheit</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max</source>
-        <translation>Dateigröße max</translation>
+        <translation type="vanished">Dateigröße max</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max Unit</source>
-        <translation>Maximale Einheit der Dateigröße</translation>
+        <translation type="vanished">Maximale Einheit der Dateigröße</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified selected</source>
-        <translation>Änderungsdatum ausgewählt</translation>
+        <translation type="vanished">Änderungsdatum ausgewählt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Min</source>
-        <translation>Änderungsdatum Min</translation>
+        <translation type="vanished">Änderungsdatum Min</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Max</source>
-        <translation>Änderungsdatum max</translation>
+        <translation type="vanished">Änderungsdatum max</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates selected</source>
-        <translation>Duplikate ausgewählt</translation>
+        <translation type="vanished">Duplikate ausgewählt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>Duplikate: Name</translation>
+        <translation type="vanished">Duplikate: Name</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>Duplikate: Größe</translation>
+        <translation type="vanished">Duplikate: Größe</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>Duplikate: Änderungsdatum</translation>
+        <translation type="vanished">Duplikate: Änderungsdatum</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences selected</source>
-        <translation>Unterschiede ausgewählt</translation>
+        <translation type="vanished">Unterschiede ausgewählt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Name</source>
-        <translation>Unterschiede Name</translation>
+        <translation type="vanished">Unterschiede Name</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Size</source>
-        <translation>Unterschiede Größe</translation>
+        <translation type="vanished">Unterschiede Größe</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Date Modified</source>
-        <translation>Unterschiede, Änderungsdatum</translation>
+        <translation type="vanished">Unterschiede, Änderungsdatum</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Catalogs</source>
-        <translation>Zu vergleichende Kataloge</translation>
+        <translation type="vanished">Zu vergleichende Kataloge</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Folders selected</source>
-        <translation>Ordner ausgewählt</translation>
+        <translation type="vanished">Ordner ausgewählt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Show Folders</source>
-        <translation>Ordner anzeigen</translation>
+        <translation type="vanished">Ordner anzeigen</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Stichwort ausgewählt</translation>
+        <translation type="vanished">Stichwort ausgewählt</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Selected Location</source>
-        <translation>Ausgewählter Standort</translation>
+        <translation type="vanished">Ausgewählter Standort</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Storage</source>
-        <translation>Ausgewählter Speicher</translation>
+        <translation type="vanished">Ausgewählter Speicher</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Catalog</source>
-        <translation>Ausgewählter Katalog</translation>
+        <translation type="vanished">Ausgewählter Katalog</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Catalog selected</source>
-        <translation>Katalog durchsuchen ausgewählt</translation>
+        <translation type="vanished">Katalog durchsuchen ausgewählt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Folder selected</source>
-        <translation>Suchordner ausgewählt</translation>
+        <translation type="vanished">Suchordner ausgewählt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Folder</source>
-        <translation>Ausgewählter Ordner</translation>
+        <translation type="vanished">Ausgewählter Ordner</translation>
     </message>
     <message>
         <source>Search Directory selected</source>
@@ -5130,59 +4154,44 @@ Möchten Sie ihn trotzdem speichern (der Katalog wäre leer)?</translation>
         <translation type="vanished">Ausgewähltes Verzeichnis</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Device ID List</source>
-        <translation>Liste der ausgewählten Geräte-IDs</translation>
+        <translation type="vanished">Liste der ausgewählten Geräte-IDs</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-44"/>
         <source>Move
 %1
 to the trash?</source>
-        <translation>Verschieben
+        <translation type="vanished">Verschieben
 %1
 in den Papierkorb?</translation>
     </message>
     <message>
-        <location line="+33"/>
         <source>&lt;span style=&apos;color:red;&apos;&gt;DELETE&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</source>
-        <translation>&lt;span style=&apos;color:red;&apos;&gt;LÖSCHEN&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
+        <translation type="vanished">&lt;span style=&apos;color:red;&apos;&gt;LÖSCHEN&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-903"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>MiB</source>
-        <translation>MiB</translation>
+        <translation type="vanished">MiB</translation>
     </message>
     <message>
-        <location line="-13"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-8"/>
         <source>TiB</source>
-        <translation>TiB</translation>
+        <translation type="vanished">TiB</translation>
     </message>
     <message>
-        <location line="-138"/>
         <source>Move this file to the trash?</source>
-        <translation>Diese Datei in den Papierkorb verschieben?</translation>
+        <translation type="vanished">Diese Datei in den Papierkorb verschieben?</translation>
     </message>
     <message>
-        <location line="+64"/>
         <source>Delete this file?</source>
-        <translation>Diese Datei löschen?</translation>
+        <translation type="vanished">Diese Datei löschen?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+2437"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+395"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-740"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="-1"/>
         <source>Folder</source>
         <translation>Ordner</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+429"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
         <location filename="../core/searchprogressmanager.cpp" line="-101"/>
         <location line="+69"/>
@@ -5191,9 +4200,8 @@ in den Papierkorb?</translation>
         <translation>Ordner gefunden</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>Duplicates found</source>
-        <translation>Duplikate gefunden</translation>
+        <translation type="vanished">Duplikate gefunden</translation>
     </message>
     <message>
         <source>Select the directory to be cataloged in this new catalog</source>
@@ -5208,105 +4216,77 @@ in den Papierkorb?</translation>
         <translation type="vanished">Auszuschließendes Verzeichnis auswählen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the folder to be cataloged in this new catalog</source>
-        <translation>Wählen Sie den Ordner aus, der in diesem neuen Katalog katalogisiert werden soll</translation>
+        <translation type="vanished">Wählen Sie den Ordner aus, der in diesem neuen Katalog katalogisiert werden soll</translation>
     </message>
     <message>
-        <location line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
         <source>Select the folder to exclude</source>
-        <translation>Auszuschließenden Ordner auswählen</translation>
+        <translation type="vanished">Auszuschließenden Ordner auswählen</translation>
     </message>
     <message>
-        <location line="-77"/>
-        <location line="+103"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+35"/>
         <source>Remove</source>
-        <translation>Entfernen</translation>
+        <translation type="vanished">Entfernen</translation>
     </message>
     <message>
-        <location line="+48"/>
         <source>Provide a name for this new catalog.&lt;br/&gt;</source>
-        <translation>Geben Sie einen Namen für diesen neuen Katalog ein.&lt;br/&gt;</translation>
+        <translation type="vanished">Geben Sie einen Namen für diesen neuen Katalog ein.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>Geben Sie einen Pfad für diesen neuen Katalog an.&lt;br/&gt;</translation>
+        <translation type="vanished">Geben Sie einen Pfad für diesen neuen Katalog an.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>Wählen Sie einen Speicher für diesen neuen Katalog aus.&lt;br/&gt;(Auswahlfeld links und Dropdown-Liste)</translation>
+        <translation type="vanished">Wählen Sie einen Speicher für diesen neuen Katalog aus.&lt;br/&gt;(Auswahlfeld links und Dropdown-Liste)</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>The source folder does not exist.</source>
-        <translation>Der Quellordner existiert nicht.</translation>
+        <translation type="vanished">Der Quellordner existiert nicht.</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>Es gibt bereits einen Katalog mit diesem Namen:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">Es gibt bereits einen Katalog mit diesem Namen:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+102"/>
         <source>Error opening output file.</source>
-        <translation>Fehler beim Öffnen der Ausgabedatei.</translation>
+        <translation type="vanished">Fehler beim Öffnen der Ausgabedatei.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-695"/>
         <source>Choose a different name and try again.</source>
-        <translation>Wählen Sie einen anderen Namen und versuchen Sie es erneut.</translation>
+        <translation type="vanished">Wählen Sie einen anderen Namen und versuchen Sie es erneut.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1856"/>
-        <location line="+90"/>
         <source>No catalog found.</source>
-        <translation>Kein Katalog gefunden.</translation>
+        <translation type="vanished">Kein Katalog gefunden.</translation>
     </message>
     <message>
-        <location line="-983"/>
         <source>App Version</source>
-        <translation>App Version</translation>
+        <translation type="vanished">App Version</translation>
     </message>
     <message>
-        <location line="-26"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-467"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Catalog ID</source>
         <translation>Katalog-ID</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-100"/>
         <source>Virtual Group</source>
-        <translation>Virtuelle Gruppe</translation>
+        <translation type="vanished">Virtuelle Gruppe</translation>
     </message>
     <message>
-        <location line="+302"/>
         <source>Split catalog by subfolder</source>
-        <translation>Katalog nach Unterordner aufteilen</translation>
+        <translation type="vanished">Katalog nach Unterordner aufteilen</translation>
     </message>
     <message>
-        <location line="+167"/>
         <source>Assign selected catalog</source>
-        <translation>Ausgewählten Katalog zuweisen</translation>
+        <translation type="vanished">Ausgewählten Katalog zuweisen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1556"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>Der Katalog ist diesem virtuellen Gerät bereits zugewiesen.</translation>
+        <translation type="vanished">Der Katalog ist diesem virtuellen Gerät bereits zugewiesen.</translation>
     </message>
     <message>
-        <location line="+37"/>
         <source>Do you want to unassign this catalog from this virtual device?</source>
-        <translation>Möchten Sie die Zuweisung dieses Katalogs zu diesem virtuellen Gerät aufheben?</translation>
+        <translation type="vanished">Möchten Sie die Zuweisung dieses Katalogs zu diesem virtuellen Gerät aufheben?</translation>
     </message>
     <message>
         <source>There is already a Storage with this ID.&lt;b&gt;</source>
@@ -5317,164 +4297,98 @@ in den Papierkorb?</translation>
         <translation type="vanished">Wählen Sie eine andere ID und versuchen Sie es erneut.</translation>
     </message>
     <message>
-        <location line="+1030"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Date updated</source>
-        <translation>Datum aktualisiert</translation>
+        <translation type="vanished">Datum aktualisiert</translation>
     </message>
     <message>
-        <location line="-493"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Group ID</source>
-        <translation>Gruppen-ID</translation>
+        <translation type="vanished">Gruppen-ID</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-2193"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-263"/>
         <source>Storage ID</source>
-        <translation>Speicher-ID</translation>
+        <translation type="vanished">Speicher-ID</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+278"/>
         <source>Parent storage</source>
-        <translation>Übergeordneter Speicher</translation>
+        <translation type="vanished">Übergeordneter Speicher</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Fulldevice</source>
-        <translation>Vollständiges Gerät</translation>
+        <translation type="vanished">Vollständiges Gerät</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Loaded</source>
-        <translation>Datum geladen</translation>
+        <translation type="vanished">Datum geladen</translation>
     </message>
     <message>
-        <location line="+277"/>
         <source>Indexing - Start: %1 | End: %2 | Duration: %3</source>
-        <translation>Indizierung - Start: %1 | Ende: %2 | Dauer: %3</translation>
+        <translation type="vanished">Indizierung - Start: %1 | Ende: %2 | Dauer: %3</translation>
     </message>
     <message>
-        <location line="+483"/>
         <source>The catalog source path changed.</source>
-        <translation>Der Quellpfad des Katalogs hat sich geändert.</translation>
+        <translation type="vanished">Der Quellpfad des Katalogs hat sich geändert.</translation>
     </message>
     <message>
-        <location line="-1650"/>
-        <location line="+1658"/>
         <source>Full re-index</source>
-        <translation>Vollständige Neuindizierung</translation>
+        <translation type="vanished">Vollständige Neuindizierung</translation>
     </message>
     <message>
-        <location line="-2249"/>
         <source>This catalog has no immediate subfolders to split by.</source>
-        <translation>Dieser Katalog hat keine direkten Unterordner zum Aufteilen.</translation>
+        <translation type="vanished">Dieser Katalog hat keine direkten Unterordner zum Aufteilen.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Katalog &quot;%1&quot; aufteilen?
+        <translation type="vanished">Katalog &quot;%1&quot; aufteilen?
 
 Dies erstellt %2 neue Kataloge (einen pro Unterordner und einen für Dateien im Stammordner) und entfernt das Original.
 Diese Aktion kann nicht rückgängig gemacht werden.</translation>
     </message>
     <message>
-        <location line="+2833"/>
         <source>Catalog updated: </source>
-        <translation>Katalog aktualisiert: </translation>
+        <translation type="vanished">Katalog aktualisiert: </translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+22"/>
-        <location line="+17"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Path: </source>
-        <translation>Pfad: </translation>
+        <translation type="vanished">Pfad: </translation>
     </message>
     <message>
-        <location line="-100"/>
-        <location line="+39"/>
         <source>Number of files: </source>
-        <translation>Anzahl der Dateien: </translation>
+        <translation type="vanished">Anzahl der Dateien: </translation>
     </message>
     <message>
-        <location line="-39"/>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+37"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+24"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+19"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+64"/>
-        <location line="+1"/>
-        <location line="+1"/>
         <source>(added: </source>
-        <translation>(hinzugefügt: </translation>
+        <translation type="vanished">(hinzugefügt: </translation>
     </message>
     <message>
-        <location line="-171"/>
-        <location line="+39"/>
         <source>Total file size: </source>
-        <translation>Gesamtgröße der Dateien: </translation>
+        <translation type="vanished">Gesamtgröße der Dateien: </translation>
     </message>
     <message>
-        <location line="-27"/>
-        <location line="+39"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Storage updated: </source>
-        <translation>Speicher aktualisiert: </translation>
+        <translation type="vanished">Speicher aktualisiert: </translation>
     </message>
     <message>
-        <location line="-81"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Used Space: </source>
-        <translation>Belegter Speicherplatz: </translation>
+        <translation type="vanished">Belegter Speicherplatz: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Free Space: </source>
-        <translation>Freier Speicherplatz: </translation>
+        <translation type="vanished">Freier Speicherplatz: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Total Space: </source>
-        <translation>Gesamter Speicherplatz: </translation>
+        <translation type="vanished">Gesamter Speicherplatz: </translation>
     </message>
     <message>
-        <location line="-137"/>
         <source>Catalog created: </source>
-        <translation>Katalog erstellt: </translation>
+        <translation type="vanished">Katalog erstellt: </translation>
     </message>
     <message>
-        <location line="+77"/>
         <source>&lt;table&gt;&lt;br/&gt;Selected active catalogs from &lt;b&gt;%1&lt;/b&gt; are updated.&amp;nbsp;&lt;br/&gt;</source>
-        <translation>&lt;table&gt;&lt;br/&gt;Ausgewählte aktive Kataloge von &lt;b&gt;%1&lt;/b&gt; werden aktualisiert.&amp;nbsp;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;br/&gt;Ausgewählte aktive Kataloge von &lt;b&gt;%1&lt;/b&gt; werden aktualisiert.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
         <source>Upgraded collection to v2.0.</source>
@@ -5485,14 +4399,12 @@ Diese Aktion kann nicht rückgängig gemacht werden.</translation>
         <translation type="vanished">Das ausgewählte Gerät muss ein Katalog sein. Versuchen Sie es mit einer anderen Geräte-ID</translation>
     </message>
     <message>
-        <location line="-1471"/>
         <source>File Path</source>
-        <translation>Dateipfad</translation>
+        <translation type="vanished">Dateipfad</translation>
     </message>
     <message>
-        <location line="-1506"/>
         <source>Deletion failed</source>
-        <translation>Löschen fehlgeschlagen</translation>
+        <translation type="vanished">Löschen fehlgeschlagen</translation>
     </message>
     <message>
         <source>This catalog has no immediate sub-directories to split by.</source>
@@ -5509,437 +4421,306 @@ Dies erstellt %2 neue Kataloge (einen pro Unterverzeichnis und einen für Dateie
 Diese Aktion kann nicht rückgängig gemacht werden.</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
-        <translation>Aufteilung fehlgeschlagen: Es wurden keine Kataloge erstellt.</translation>
+        <translation type="vanished">Aufteilung fehlgeschlagen: Es wurden keine Kataloge erstellt.</translation>
     </message>
     <message>
-        <location line="-23"/>
         <source>Verify file types before splitting?</source>
-        <translation>Dateitypen vor dem Aufteilen überprüfen?</translation>
+        <translation type="vanished">Dateitypen vor dem Aufteilen überprüfen?</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File types in the catalog may be based on file extensions only. Running a verification reads each file from disk and ensures the split uses accurate types. The device must be connected.</source>
-        <translation>Dateitypen im Katalog basieren möglicherweise nur auf Dateiendungen. Eine Überprüfung liest jede Datei von der Festplatte und stellt sicher, dass die Aufteilung genaue Typen verwendet. Das Gerät muss verbunden sein.</translation>
+        <translation type="vanished">Dateitypen im Katalog basieren möglicherweise nur auf Dateiendungen. Eine Überprüfung liest jede Datei von der Festplatte und stellt sicher, dass die Aufteilung genaue Typen verwendet. Das Gerät muss verbunden sein.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Verify then Split</source>
-        <translation>Überprüfen und aufteilen</translation>
+        <translation type="vanished">Überprüfen und aufteilen</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Split without verifying</source>
-        <translation>Ohne Überprüfung aufteilen</translation>
+        <translation type="vanished">Ohne Überprüfung aufteilen</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>The device must be connected to verify file types.</source>
-        <translation>Das Gerät muss verbunden sein, um Dateitypen zu überprüfen.</translation>
+        <translation type="vanished">Das Gerät muss verbunden sein, um Dateitypen zu überprüfen.</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>MIME verification failed: %1
 Split was not performed.</source>
-        <translation>MIME-Überprüfung fehlgeschlagen: %1
+        <translation type="vanished">MIME-Überprüfung fehlgeschlagen: %1
 Aufteilung wurde nicht durchgeführt.</translation>
     </message>
     <message>
-        <location line="+486"/>
         <source>The storage path changed.</source>
-        <translation>Der Speicherpfad hat sich geändert.</translation>
+        <translation type="vanished">Der Speicherpfad hat sich geändert.</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+1658"/>
         <source>Old path:</source>
-        <translation>Alter Pfad:</translation>
+        <translation type="vanished">Alter Pfad:</translation>
     </message>
     <message>
-        <location line="-1657"/>
-        <location line="+1658"/>
         <source>New path:</source>
-        <translation>Neuer Pfad:</translation>
+        <translation type="vanished">Neuer Pfad:</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>How should the catalog indexes be updated?</source>
-        <translation>Wie sollen die Katalogindizes aktualisiert werden?</translation>
+        <translation type="vanished">Wie sollen die Katalogindizes aktualisiert werden?</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>Pfadwurzel ersetzen</translation>
+        <translation type="vanished">Pfadwurzel ersetzen</translation>
     </message>
     <message>
         <source>Full re-scan</source>
         <translation type="vanished">Vollständige Neuprüfung</translation>
     </message>
     <message>
-        <location line="-1591"/>
         <source>Another storage already uses this ID.</source>
-        <translation>Ein anderer Speicher verwendet diese ID bereits.</translation>
+        <translation type="vanished">Ein anderer Speicher verwendet diese ID bereits.</translation>
     </message>
     <message>
-        <location line="+304"/>
         <source>External ID</source>
-        <translation>Externe ID</translation>
+        <translation type="vanished">Externe ID</translation>
     </message>
     <message>
-        <location line="+1204"/>
         <source>Save changes to the definition of the catalog?&lt;br/&gt;</source>
-        <translation>Änderungen an der Definition des Katalogs speichern?&lt;br/&gt;</translation>
+        <translation type="vanished">Änderungen an der Definition des Katalogs speichern?&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>field</source>
-        <translation>Feld</translation>
+        <translation type="vanished">Feld</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>previous value</source>
-        <translation>vorheriger Wert</translation>
+        <translation type="vanished">vorheriger Wert</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>new value</source>
-        <translation>neuer Wert</translation>
+        <translation type="vanished">neuer Wert</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Include Hidden</source>
-        <translation>Ausgeblendet einschließen</translation>
+        <translation type="vanished">Ausgeblendet einschließen</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Is Full Device</source>
-        <translation>Ist vollständiges Gerät</translation>
+        <translation type="vanished">Ist vollständiges Gerät</translation>
     </message>
     <message>
-        <location line="-2006"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;Eine Momentaufnahme dieser Sammlung wurde aufgezeichnet:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Kataloge&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Anzahl der Dateien: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (hinzugefügt: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gesamtgröße der Dateien: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (hinzugefügt: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Speicher&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Freier Speicherplatz: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (hinzugefügt: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gesamter Speicherplatz: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (hinzugefügt: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;Eine Momentaufnahme dieser Sammlung wurde aufgezeichnet:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Kataloge&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Anzahl der Dateien: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (hinzugefügt: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gesamtgröße der Dateien: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (hinzugefügt: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Speicher&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Freier Speicherplatz: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (hinzugefügt: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gesamter Speicherplatz: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (hinzugefügt: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1298"/>
-        <location line="+2406"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+774"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total Size</source>
-        <translation>Gesamtgröße</translation>
+        <translation type="vanished">Gesamtgröße</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-81"/>
         <source>Mapping Name</source>
-        <translation>Zuordnungsname</translation>
+        <translation type="vanished">Zuordnungsname</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Source ID</source>
-        <translation>Quell-ID</translation>
+        <translation type="vanished">Quell-ID</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-500"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Active</source>
-        <translation>Aktiv</translation>
+        <translation type="vanished">Aktiv</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+2256"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-5"/>
-        <location line="+7"/>
         <source>File Size</source>
-        <translation>Dateigröße</translation>
+        <translation type="vanished">Dateigröße</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+197"/>
         <source>Files</source>
-        <translation>Dateien</translation>
+        <translation type="vanished">Dateien</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+7"/>
         <source>Date Updated</source>
-        <translation>Aktualisierungsdatum</translation>
+        <translation type="vanished">Aktualisierungsdatum</translation>
     </message>
     <message>
-        <location line="-6"/>
         <source>Target ID</source>
-        <translation>Ziel-ID</translation>
+        <translation type="vanished">Ziel-ID</translation>
     </message>
     <message>
-        <location line="-1116"/>
-        <location line="+347"/>
-        <location line="+770"/>
         <source>Target</source>
-        <translation>Ziel</translation>
+        <translation type="vanished">Ziel</translation>
     </message>
     <message>
-        <location line="-1221"/>
-        <location line="+1290"/>
         <source>Run Archive</source>
-        <translation>Archivierung starten</translation>
+        <translation type="vanished">Archivierung starten</translation>
     </message>
     <message>
-        <location line="-1285"/>
-        <location line="+1288"/>
         <source>Preview Archive</source>
-        <translation>Vorschau Archivierung</translation>
+        <translation type="vanished">Vorschau Archivierung</translation>
     </message>
     <message>
-        <location line="-1273"/>
         <source>Invert (swap source and target)</source>
-        <translation>Umkehren (Quelle und Ziel tauschen)</translation>
+        <translation type="vanished">Umkehren (Quelle und Ziel tauschen)</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+114"/>
-        <location line="+236"/>
-        <location line="+467"/>
         <source>Select a mapping first.</source>
-        <translation>Wählen Sie zuerst eine Zuordnung aus.</translation>
+        <translation type="vanished">Wählen Sie zuerst eine Zuordnung aus.</translation>
     </message>
     <message>
-        <location line="-795"/>
-        <location line="+111"/>
-        <location line="+236"/>
         <source>Both source and target must be Catalog devices.</source>
-        <translation>Quelle und Ziel müssen Kataloggeräte sein.</translation>
+        <translation type="vanished">Quelle und Ziel müssen Kataloggeräte sein.</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+65"/>
         <source>Replicate</source>
-        <translation>Replizieren</translation>
+        <translation type="vanished">Replizieren</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location line="+347"/>
         <source>%1 not available</source>
-        <translation>%1 nicht verfügbar</translation>
+        <translation type="vanished">%1 nicht verfügbar</translation>
     </message>
     <message>
-        <location line="-336"/>
-        <location line="+93"/>
-        <location line="+255"/>
         <source>A catalog update is already in progress. Please wait and try again.</source>
-        <translation>Eine Katalogaktualisierung läuft bereits. Bitte warten und erneut versuchen.</translation>
+        <translation type="vanished">Eine Katalogaktualisierung läuft bereits. Bitte warten und erneut versuchen.</translation>
     </message>
     <message>
-        <location line="-293"/>
         <source>Created</source>
-        <translation>Erstellt</translation>
+        <translation type="vanished">Erstellt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Already existing</source>
-        <translation>Bereits vorhanden</translation>
+        <translation type="vanished">Bereits vorhanden</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+666"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+645"/>
-        <location line="+47"/>
         <source>Errors</source>
-        <translation>Fehler</translation>
+        <translation type="vanished">Fehler</translation>
     </message>
     <message>
-        <location line="-232"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Move</source>
-        <translation>Verschieben</translation>
+        <translation type="vanished">Verschieben</translation>
     </message>
     <message>
-        <location line="-326"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Copy</source>
-        <translation>Kopieren</translation>
+        <translation type="vanished">Kopieren</translation>
     </message>
     <message>
-        <location line="-325"/>
-        <location line="+254"/>
         <source>Already in target</source>
-        <translation>Bereits im Ziel</translation>
+        <translation type="vanished">Bereits im Ziel</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+8"/>
         <source>%1s</source>
-        <translation>%1s</translation>
+        <translation type="vanished">%1s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1m %2s</source>
-        <translation>%1m %2s</translation>
+        <translation type="vanished">%1m %2s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1h %2m</source>
-        <translation>%1h %2m</translation>
+        <translation type="vanished">%1h %2m</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>Moving</source>
-        <translation>Verschieben</translation>
+        <translation type="vanished">Verschieben</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Copying</source>
-        <translation>Kopieren</translation>
+        <translation type="vanished">Kopieren</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+1"/>
         <source>%1</source>
-        <translation>%1</translation>
+        <translation type="vanished">%1</translation>
     </message>
     <message>
-        <location line="+74"/>
-        <location line="+143"/>
         <source>Status</source>
-        <translation>Status</translation>
+        <translation type="vanished">Status</translation>
     </message>
     <message>
-        <location line="-128"/>
         <source>Moved</source>
-        <translation>Verschoben</translation>
+        <translation type="vanished">Verschoben</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location line="+33"/>
         <source>Archived</source>
-        <translation>Archiviert</translation>
+        <translation type="vanished">Archiviert</translation>
     </message>
     <message>
-        <location line="-25"/>
-        <location line="+132"/>
         <source>Conflict</source>
-        <translation>Konflikt</translation>
+        <translation type="vanished">Konflikt</translation>
     </message>
     <message>
-        <location line="-124"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-173"/>
-        <location line="+64"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+73"/>
-        <location line="+35"/>
         <source>Error</source>
-        <translation>Fehler</translation>
+        <translation type="vanished">Fehler</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Report</source>
-        <translation>Bericht</translation>
+        <translation type="vanished">Bericht</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location line="+23"/>
         <source>Conflicts</source>
-        <translation>Konflikte</translation>
+        <translation type="vanished">Konflikte</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
-        <translation>Unzureichender Speicherplatz - Benötigt: %1, Verfügbar: %2, Fehlend: %3</translation>
+        <translation type="vanished">Unzureichender Speicherplatz - Benötigt: %1, Verfügbar: %2, Fehlend: %3</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Low target space: %1 remaining after operation</source>
-        <translation>Wenig Speicherplatz im Ziel: %1 nach der Operation verbleibend</translation>
+        <translation type="vanished">Wenig Speicherplatz im Ziel: %1 nach der Operation verbleibend</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>File Name</source>
-        <translation>Dateiname</translation>
+        <translation type="vanished">Dateiname</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source> — source &amp; target offline</source>
-        <translation> — Quelle &amp; Ziel offline</translation>
+        <translation type="vanished"> — Quelle &amp; Ziel offline</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — source offline</source>
-        <translation> — Quelle offline</translation>
+        <translation type="vanished"> — Quelle offline</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — target offline</source>
-        <translation> — Ziel offline</translation>
+        <translation type="vanished"> — Ziel offline</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Preview</source>
-        <translation>Vorschau</translation>
+        <translation type="vanished">Vorschau</translation>
     </message>
     <message>
-        <location line="+247"/>
         <source>Copy mode</source>
-        <translation>Kopiermodus</translation>
+        <translation type="vanished">Kopiermodus</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Source mode</source>
-        <translation>Quellmodus</translation>
+        <translation type="vanished">Quellmodus</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Size Diff.</source>
-        <translation>Größenunterschied.</translation>
+        <translation type="vanished">Größenunterschied.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Size Diff.(%)</source>
-        <translation>Größenunterschied (%)</translation>
+        <translation type="vanished">Größenunterschied (%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.</source>
-        <translation>Dateien Diff.</translation>
+        <translation type="vanished">Dateien Diff.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.(%)</source>
-        <translation>Dateiunterschied (%)</translation>
+        <translation type="vanished">Dateiunterschied (%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Diff.</source>
-        <translation>Datumsunterschied.</translation>
+        <translation type="vanished">Datumsunterschied.</translation>
     </message>
     <message>
-        <location line="+70"/>
         <source>Parent Device</source>
-        <translation>Übergeordnetes Gerät</translation>
+        <translation type="vanished">Übergeordnetes Gerät</translation>
     </message>
     <message>
-        <location line="+168"/>
         <source>Select a source catalog first.</source>
-        <translation>Wählen Sie zuerst einen Quellkatalog aus.</translation>
+        <translation type="vanished">Wählen Sie zuerst einen Quellkatalog aus.</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Select a target catalog first.</source>
-        <translation>Wählen Sie zuerst einen Zielkatalog aus.</translation>
+        <translation type="vanished">Wählen Sie zuerst einen Zielkatalog aus.</translation>
     </message>
     <message>
         <source>Populate the lists first (One or both device lists are empty).</source>
@@ -5962,103 +4743,75 @@ Aufteilung wurde nicht durchgeführt.</translation>
         <translation type="vanished">Leere Geräte-ID.</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Provide a mapping name.</source>
-        <translation>Geben Sie einen Zuordnungsnamen an.</translation>
+        <translation type="vanished">Geben Sie einen Zuordnungsnamen an.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
-        <translation>Wählen Sie eine andere Quelle oder ein anderes Ziel (ein Gerät darf nicht auf sich selbst abgebildet werden).</translation>
+        <translation type="vanished">Wählen Sie eine andere Quelle oder ein anderes Ziel (ein Gerät darf nicht auf sich selbst abgebildet werden).</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+111"/>
         <source>Do you want the summary of updates for each catalog?</source>
-        <translation>Möchten Sie eine Zusammenfassung der Aktualisierungen für jeden Katalog?</translation>
+        <translation type="vanished">Möchten Sie eine Zusammenfassung der Aktualisierungen für jeden Katalog?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-841"/>
         <source>Select the csv file to be imported</source>
-        <translation>Wählen Sie die zu importierende CSV-Datei aus</translation>
+        <translation type="vanished">Wählen Sie die zu importierende CSV-Datei aus</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>A file was found, but could not be loaded</source>
-        <translation>Eine Datei wurde gefunden, konnte aber nicht geladen werden</translation>
+        <translation type="vanished">Eine Datei wurde gefunden, konnte aber nicht geladen werden</translation>
     </message>
     <message>
-        <location line="-182"/>
         <source>(The catalog must be updated to reflect these changes)</source>
-        <translation>(Der Katalog muss aktualisiert werden, um diese Änderungen widerzuspiegeln)</translation>
+        <translation type="vanished">(Der Katalog muss aktualisiert werden, um diese Änderungen widerzuspiegeln)</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="-75"/>
-        <location line="+87"/>
         <source>Could not open file.</source>
-        <translation>Konnte die Datei nicht öffnen.</translation>
+        <translation type="vanished">Konnte die Datei nicht öffnen.</translation>
     </message>
     <message>
-        <location line="-143"/>
         <source>It seems this catalog was not correctly imported or has an old format.&lt;br/&gt;Edit it and make sure it has the following first 2 lines:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copy/paste these lines at the beginning of the file and modify the values after the &gt;:&lt;br/&gt;- the catalogSourcePath is the folder to catalog the files from.&lt;br/&gt;- the catalogFileCount number does not matter as much, it can be updated.&lt;br/&gt;</source>
-        <translation>Es scheint, dass dieser Katalog nicht korrekt importiert wurde oder ein altes Format hat.&lt;br/&gt;Bearbeiten Sie ihn und stellen Sie sicher, dass die ersten beiden Zeilen die folgenden sind:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Kopieren/fügen Sie diese Zeilen am Anfang der Datei ein und ändern Sie die Werte nach dem &gt;:&lt;br/&gt;– Der catalogSourcePath ist der Ordner, aus dem die Dateien katalogisiert werden.&lt;br/&gt;– Die Zahl „catalogFileCount“ ist nicht so wichtig, sie kann aktualisiert werden.&lt;br/&gt;</translation>
+        <translation type="vanished">Es scheint, dass dieser Katalog nicht korrekt importiert wurde oder ein altes Format hat.&lt;br/&gt;Bearbeiten Sie ihn und stellen Sie sicher, dass die ersten beiden Zeilen die folgenden sind:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Kopieren/fügen Sie diese Zeilen am Anfang der Datei ein und ändern Sie die Werte nach dem &gt;:&lt;br/&gt;– Der catalogSourcePath ist der Ordner, aus dem die Dateien katalogisiert werden.&lt;br/&gt;– Die Zahl „catalogFileCount“ ist nicht so wichtig, sie kann aktualisiert werden.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+53"/>
         <source>Select a catalog first (some info is missing).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</source>
-        <translation>Wählen Sie zuerst einen Katalog aus (einige Informationen fehlen).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
+        <translation type="vanished">Wählen Sie zuerst einen Katalog aus (einige Informationen fehlen).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>Der Katalog &lt;b&gt;%1&lt;/b&gt; kann nicht aktualisiert werden.&lt;br/&gt;&lt;br/&gt; Der Quellordner wurde nicht gefunden.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Mögliche Ursachen:&lt;br/&gt;    - Das Gerät ist nicht verbunden oder eingebunden.&lt;br/&gt;    - Der Quellordner wurde verschoben oder umbenannt.&lt;br/&gt;    - Der angegebene Quellordner ist ungültig.</translation>
+        <translation type="vanished">Der Katalog &lt;b&gt;%1&lt;/b&gt; kann nicht aktualisiert werden.&lt;br/&gt;&lt;br/&gt; Der Quellordner wurde nicht gefunden.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Mögliche Ursachen:&lt;br/&gt;    - Das Gerät ist nicht verbunden oder eingebunden.&lt;br/&gt;    - Der Quellordner wurde verschoben oder umbenannt.&lt;br/&gt;    - Der angegebene Quellordner ist ungültig.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+65"/>
         <source>Update the catalog content with the new criteria?
 </source>
-        <translation>Kataloginhalt mit den neuen Kriterien aktualisieren?
+        <translation type="vanished">Kataloginhalt mit den neuen Kriterien aktualisieren?
 </translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-277"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1313"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <location filename="../core/device.cpp" line="-1"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-3065"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1989"/>
         <source>Label</source>
-        <translation>Bezeichnung</translation>
+        <translation type="vanished">Bezeichnung</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>FileSystem</source>
-        <translation>Dateisystem</translation>
+        <translation type="vanished">Dateisystem</translation>
     </message>
     <message>
-        <location line="+2741"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+131"/>
         <source>Total</source>
-        <translation>Gesamt</translation>
+        <translation type="vanished">Gesamt</translation>
     </message>
     <message>
-        <location line="-2807"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+3"/>
         <source>Serial Number</source>
-        <translation>Seriennummer</translation>
+        <translation type="vanished">Seriennummer</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Build Date</source>
-        <translation>Erstellungsdatum</translation>
+        <translation type="vanished">Erstellungsdatum</translation>
     </message>
     <message>
         <source>Directory</source>
@@ -6069,165 +4822,121 @@ Aufteilung wurde nicht durchgeführt.</translation>
         <translation type="vanished">Wählen Sie das Verzeichnis für diese Sammlung</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-558"/>
         <source>A Virtual device can only be added to another virtual device.&lt;br/&gt;</source>
-        <translation>Ein virtuelles Gerät kann nur zu einem anderen virtuellen Gerät hinzugefügt werden.&lt;br/&gt;</translation>
+        <translation type="vanished">Ein virtuelles Gerät kann nur zu einem anderen virtuellen Gerät hinzugefügt werden.&lt;br/&gt;</translation>
     </message>
     <message>
         <source>Split catalog by sub-directory</source>
         <translation type="vanished">Katalog nach Unterverzeichnis aufteilen</translation>
     </message>
     <message>
-        <location line="+286"/>
         <source>Split catalog by file type</source>
-        <translation>Katalog nach Dateityp aufteilen</translation>
+        <translation type="vanished">Katalog nach Dateityp aufteilen</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>Delete this catalog</source>
-        <translation>Löschen Sie diesen Katalog</translation>
+        <translation type="vanished">Löschen Sie diesen Katalog</translation>
     </message>
     <message>
-        <location line="+66"/>
         <source>Unassign this storage</source>
-        <translation>Heben Sie die Zuweisung dieses Speichers auf</translation>
+        <translation type="vanished">Heben Sie die Zuweisung dieses Speichers auf</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Delete this storage</source>
-        <translation>Löschen Sie diesen Speicher</translation>
+        <translation type="vanished">Löschen Sie diesen Speicher</translation>
     </message>
     <message>
-        <location line="+55"/>
         <source>Add Virtual device</source>
-        <translation>Virtuelles Gerät hinzufügen</translation>
+        <translation type="vanished">Virtuelles Gerät hinzufügen</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Add Storage device</source>
-        <translation>Speichergerät hinzufügen</translation>
+        <translation type="vanished">Speichergerät hinzufügen</translation>
     </message>
     <message>
-        <location line="+29"/>
         <source>This Group is necessary to host Storage and Catalogs.&lt;br/&gt;It cannot be deleted.</source>
-        <translation>Diese Gruppe ist zum Hosten von Speicher und Katalogen erforderlich.&lt;br/&gt;Sie kann nicht gelöscht werden.</translation>
+        <translation type="vanished">Diese Gruppe ist zum Hosten von Speicher und Katalogen erforderlich.&lt;br/&gt;Sie kann nicht gelöscht werden.</translation>
     </message>
     <message>
-        <location line="+207"/>
         <source>MIME verification completed successfully.&lt;br/&gt;No mismatches found between file extensions and actual content.</source>
-        <translation>MIME-Überprüfung erfolgreich abgeschlossen.&lt;br/&gt;Keine Unstimmigkeiten zwischen Dateierweiterungen und tatsächlichem Inhalt gefunden.</translation>
+        <translation type="vanished">MIME-Überprüfung erfolgreich abgeschlossen.&lt;br/&gt;Keine Unstimmigkeiten zwischen Dateierweiterungen und tatsächlichem Inhalt gefunden.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>MIME verification completed.&lt;br/&gt;%1 mismatch(es) found between file extensions and actual content.&lt;br/&gt;&lt;br/&gt;Report saved to:&lt;br/&gt;%2</source>
-        <translation>MIME-Überprüfung abgeschlossen.&lt;br/&gt;%1 Unstimmigkeit(en) zwischen Dateierweiterungen und tatsächlichem Inhalt gefunden.&lt;br/&gt;&lt;br/&gt;Bericht gespeichert in:&lt;br/&gt;%2</translation>
+        <translation type="vanished">MIME-Überprüfung abgeschlossen.&lt;br/&gt;%1 Unstimmigkeit(en) zwischen Dateierweiterungen und tatsächlichem Inhalt gefunden.&lt;br/&gt;&lt;br/&gt;Bericht gespeichert in:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
-        <translation>MIME-Überprüfung fehlgeschlagen:&lt;br/&gt;%1</translation>
+        <translation type="vanished">MIME-Überprüfung fehlgeschlagen:&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-254"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Number of files</source>
-        <translation>Anzahl der Dateien</translation>
+        <translation type="vanished">Anzahl der Dateien</translation>
     </message>
     <message>
-        <location line="-491"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total space</source>
-        <translation>Gesamter Speicherplatz</translation>
+        <translation type="vanished">Gesamter Speicherplatz</translation>
     </message>
     <message>
-        <location line="-944"/>
         <source>There is already a Catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>Es gibt bereits einen Katalog mit diesem Namen:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">Es gibt bereits einen Katalog mit diesem Namen:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>A Catalog in the Physical group can only be set under a Storage or this group. Select a Storage in this group.&lt;br/&gt;&lt;br/&gt;To use this catalog under a device in a virtual group, use the Assign command.&lt;b&gt;</source>
-        <translation>Ein Katalog in der Gruppe „Physisch“ kann nur unter einem Speicher oder dieser Gruppe festgelegt werden. Wählen Sie einen Speicher in dieser Gruppe aus.&lt;br/&gt;&lt;br/&gt;Um diesen Katalog unter einem Gerät in einer virtuellen Gruppe zu verwenden, verwenden Sie den Befehl „Zuweisen“.&lt;b&gt;</translation>
+        <translation type="vanished">Ein Katalog in der Gruppe „Physisch“ kann nur unter einem Speicher oder dieser Gruppe festgelegt werden. Wählen Sie einen Speicher in dieser Gruppe aus.&lt;br/&gt;&lt;br/&gt;Um diesen Katalog unter einem Gerät in einer virtuellen Gruppe zu verwenden, verwenden Sie den Befehl „Zuweisen“.&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+417"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Free space</source>
-        <translation>Freier Speicherplatz</translation>
+        <translation type="vanished">Freier Speicherplatz</translation>
     </message>
     <message>
-        <location line="-496"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Used space</source>
-        <translation>Belegter Speicherplatz</translation>
+        <translation type="vanished">Belegter Speicherplatz</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-199"/>
         <source>All device records</source>
-        <translation>Alle Gerätedatensätze</translation>
+        <translation type="vanished">Alle Gerätedatensätze</translation>
     </message>
     <message>
-        <location line="+187"/>
         <source>of</source>
-        <translation>von</translation>
+        <translation type="vanished">von</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
         <source>Move file to Trash</source>
-        <translation>Datei in den Papierkorb verschieben</translation>
+        <translation type="vanished">Datei in den Papierkorb verschieben</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Copy folder name</source>
-        <translation>Ordnernamen kopieren</translation>
+        <translation type="vanished">Ordnernamen kopieren</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Move folder to Trash</source>
-        <translation>Ordner in den Papierkorb verschieben</translation>
+        <translation type="vanished">Ordner in den Papierkorb verschieben</translation>
     </message>
     <message>
-        <location line="+191"/>
         <source>The selected catalog contains more than %1 files.&lt;br/&gt;It may take several minutes to open.&lt;br/&gt;Continue?</source>
-        <translation>Der ausgewählte Katalog enthält mehr als %1 Dateien.&lt;br/&gt;Das Öffnen kann einige Minuten dauern.&lt;br/&gt;Fortfahren?</translation>
+        <translation type="vanished">Der ausgewählte Katalog enthält mehr als %1 Dateien.&lt;br/&gt;Das Öffnen kann einige Minuten dauern.&lt;br/&gt;Fortfahren?</translation>
     </message>
     <message>
-        <location line="+356"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>orderValue</translation>
     </message>
     <message>
-        <location line="-704"/>
         <source>Tag this folder</source>
-        <translation>Diesen Ordner mit Stichwort versehen</translation>
+        <translation type="vanished">Diesen Ordner mit Stichwort versehen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-702"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-502"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Device Type</source>
-        <translation>Gerätetyp</translation>
+        <translation type="vanished">Gerätetyp</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2238"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Parent ID</source>
-        <translation>Eltern ID</translation>
+        <translation type="vanished">Eltern ID</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+272"/>
         <source>Local disk</source>
-        <translation>Lokale Festplatte</translation>
+        <translation type="vanished">Lokale Festplatte</translation>
     </message>
     <message>
         <source>The directory does not exist. Create it?</source>
@@ -6262,9 +4971,8 @@ Aufteilung wurde nicht durchgeführt.</translation>
         <translation type="vanished">Export fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
-        <translation>Die Datenbankdatei existiert nicht. Soll sie erstellt werden?</translation>
+        <translation type="vanished">Die Datenbankdatei existiert nicht. Soll sie erstellt werden?</translation>
     </message>
     <message>
         <source>Collection Upgrade Required</source>
@@ -6315,110 +5023,78 @@ Aufteilung wurde nicht durchgeführt.</translation>
         <translation type="vanished">Anwendung verlassen</translation>
     </message>
     <message>
-        <location line="+345"/>
         <source>Select the database to open:</source>
-        <translation>Wählen Sie die zu öffnende Datenbank aus:</translation>
+        <translation type="vanished">Wählen Sie die zu öffnende Datenbank aus:</translation>
     </message>
     <message>
-        <location line="-244"/>
         <source>Select the database to create and open:</source>
-        <translation>Wählen Sie die zu erstellende und zu öffnende Datenbank aus:</translation>
+        <translation type="vanished">Wählen Sie die zu erstellende und zu öffnende Datenbank aus:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+56"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+6"/>
-        <location line="+399"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+314"/>
         <source>Catalogs with results</source>
-        <translation>Kataloge mit Ergebnissen</translation>
+        <translation type="vanished">Kataloge mit Ergebnissen</translation>
     </message>
     <message>
-        <location line="+71"/>
         <source>Some changes in the Storage device list have not been saved.&lt;br/&gt;Save and exit, discard and exit, or cancel exit?</source>
-        <translation>Einige Änderungen in der Speichergeräteliste wurden nicht gespeichert.&lt;br/&gt;Speichern und beenden, verwerfen und beenden oder Beenden abbrechen?</translation>
+        <translation type="vanished">Einige Änderungen in der Speichergeräteliste wurden nicht gespeichert.&lt;br/&gt;Speichern und beenden, verwerfen und beenden oder Beenden abbrechen?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-412"/>
         <source>Unassign this catalog</source>
-        <translation>Heben Sie die Zuweisung dieses Katalogs auf</translation>
+        <translation type="vanished">Heben Sie die Zuweisung dieses Katalogs auf</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+276"/>
         <source> Physical Group</source>
-        <translation> Physische Gruppe</translation>
+        <translation type="vanished"> Physische Gruppe</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Virtual device</source>
-        <translation>Virtuelles Gerät</translation>
+        <translation type="vanished">Virtuelles Gerät</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+124"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>Wählen Sie einen Katalog mit einem gültigen Pfad aus.</translation>
+        <translation type="vanished">Wählen Sie einen Katalog mit einem gültigen Pfad aus.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>Speicher: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Der Quellordner enthält keine Datei:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Dies könnte bedeuten, dass das Gerät nicht in diesem Ordner gemountet ist&lt;br/&gt;oder der Ordner einfach leer ist.&lt;br/&gt;&lt;br/&gt;Erzwingen Sie trotzdem den Versuch, Werte abzurufen?</translation>
+        <translation type="vanished">Speicher: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Der Quellordner enthält keine Datei:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Dies könnte bedeuten, dass das Gerät nicht in diesem Ordner gemountet ist&lt;br/&gt;oder der Ordner einfach leer ist.&lt;br/&gt;&lt;br/&gt;Erzwingen Sie trotzdem den Versuch, Werte abzurufen?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Dieses Stichwort entfernen</translation>
+        <translation type="vanished">Dieses Stichwort entfernen</translation>
     </message>
     <message>
         <source>Catalog with results</source>
         <translation type="vanished">Katalog mit Ergebnissen</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-80"/>
         <source>Strict</source>
-        <translation>Streng</translation>
+        <translation type="vanished">Streng</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Unique</source>
-        <translation>Eindeutig</translation>
+        <translation type="vanished">Eindeutig</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Drive</source>
-        <translation>Laufwerk</translation>
+        <translation type="vanished">Laufwerk</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-177"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+38"/>
-        <location line="+9"/>
         <source>Collection Import</source>
-        <translation>Sammlung importieren</translation>
+        <translation type="vanished">Sammlung importieren</translation>
     </message>
     <message>
-        <location line="-129"/>
         <source>Schema version mismatch. Import cancelled. (%1)</source>
-        <translation>Schema-Versionskonflikt. Import abgebrochen. (%1)</translation>
+        <translation type="vanished">Schema-Versionskonflikt. Import abgebrochen. (%1)</translation>
     </message>
     <message>
-        <location line="+58"/>
         <location filename="../core/collectionimporter.cpp" line="-803"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Keine Quellsammlung ist geöffnet.</translation>
     </message>
     <message>
-        <location line="+88"/>
-        <location line="+10"/>
-        <location line="+8"/>
         <source>Collection Update</source>
-        <translation>Sammlung aktualisieren</translation>
+        <translation type="vanished">Sammlung aktualisieren</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -7221,7 +5897,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
 <context>
     <name>PageCreateForm</name>
     <message>
-        <location filename="../qt_quick/PageCreateForm.qml" line="+221"/>
+        <location filename="../qt_quick/PageCreateForm.qml" line="+222"/>
         <location line="+47"/>
         <source>All</source>
         <translation>Alle</translation>
@@ -7237,7 +5913,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Audio</translation>
     </message>
     <message>
-        <location line="-199"/>
+        <location line="-200"/>
         <source>Provide a name for this new catalog.</source>
         <translation>Geben Sie einen Namen für diesen neuen Katalog an.</translation>
     </message>
@@ -7270,18 +5946,18 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     </message>
     <message>
         <location line="+6"/>
-        <location line="+156"/>
+        <location line="+157"/>
         <location line="+81"/>
         <source>Select the path</source>
         <translation>Wählen Sie den Pfad</translation>
     </message>
     <message>
-        <location line="-229"/>
+        <location line="-230"/>
         <source>Storage</source>
         <translation>Speicher</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Catalog name</source>
         <translation>Katalogname</translation>
     </message>
@@ -7461,12 +6137,12 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     </message>
     <message>
         <location line="+4"/>
-        <location line="+364"/>
+        <location line="+365"/>
         <source>Type</source>
         <translation>Typ</translation>
     </message>
     <message>
-        <location line="-302"/>
+        <location line="-303"/>
         <source>Name</source>
         <translation>Name</translation>
     </message>
@@ -7476,7 +6152,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Übergeordnetes Gerät</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+22"/>
         <source>Comment</source>
         <translation>Kommentar</translation>
     </message>
@@ -7963,7 +6639,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+151"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+154"/>
         <source>Update</source>
         <translation>Aktualisieren</translation>
     </message>
@@ -8058,7 +6734,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Archivieren</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
         <source>Delete this catalog</source>
         <translation>Löschen Sie diesen Katalog</translation>
     </message>
@@ -8073,7 +6749,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>Löschen</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-189"/>
         <source>files</source>
         <translation>Dateien</translation>
     </message>
@@ -8093,7 +6769,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
         <translation>gesamt</translation>
     </message>
     <message>
-        <location line="+309"/>
+        <location line="+311"/>
         <source>Expand</source>
         <translation>Ausklappen</translation>
     </message>
@@ -8537,7 +7213,7 @@ Prüfen Sie, ob der Quellordner (%1) korrekt ist oder ob das Gerät im Quellordn
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4273"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4303"/>
         <source>Exact Phrase</source>
         <translation>Exakte Wortfolge</translation>
     </message>
@@ -9232,7 +7908,7 @@ Fehler: %3</translation>
 <context>
     <name>PageSelectionDelegate</name>
     <message>
-        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+69"/>
+        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+72"/>
         <source>Search</source>
         <translation>Suche</translation>
     </message>

@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+120"/>
         <location line="+14"/>
-        <location line="+5577"/>
+        <location line="+5607"/>
         <source>Search</source>
         <translation>Αναζήτηση</translation>
     </message>
     <message>
-        <location line="-5707"/>
+        <location line="-5737"/>
         <source>Stopped</source>
         <translation>Σταμάτησε</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+106"/>
-        <location line="+3931"/>
+        <location line="+3959"/>
         <source>Evaluated</source>
         <translation>Αξιολογημένο</translation>
     </message>
     <message>
-        <location line="-4059"/>
+        <location line="-4087"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+105"/>
@@ -46,13 +46,13 @@
         <location line="+7"/>
         <location line="+91"/>
         <location line="+2675"/>
-        <location line="+764"/>
+        <location line="+804"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+429"/>
+        <location line="+417"/>
         <location line="+33"/>
         <location line="+83"/>
-        <location line="+567"/>
+        <location line="+569"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -68,8 +68,8 @@
         <translation>Σε εξέλιξη</translation>
     </message>
     <message>
-        <location line="-5578"/>
-        <location line="+4645"/>
+        <location line="-5608"/>
+        <location line="+4675"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Ολοκληρωμένο</translation>
     </message>
     <message>
-        <location line="-5117"/>
+        <location line="-5147"/>
         <source>Empty database path provided</source>
         <translation>Δόθηκε κενή διαδρομή βάσης δεδομένων</translation>
     </message>
@@ -131,8 +131,8 @@
         <location line="+352"/>
         <location line="+4"/>
         <location line="+67"/>
-        <location line="+1458"/>
-        <location line="+1164"/>
+        <location line="+1493"/>
+        <location line="+1157"/>
         <source>Search Results</source>
         <translation>Αποτελέσματα αναζήτησης</translation>
     </message>
@@ -141,7 +141,7 @@
         <translation type="vanished">Αντίγραφο αποτελεσμάτων</translation>
     </message>
     <message>
-        <location line="-2196"/>
+        <location line="-2224"/>
         <source>Case sensitive</source>
         <translation>Με διάκριση πεζών-κεφαλαίων</translation>
     </message>
@@ -177,12 +177,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3189"/>
+        <location line="+3219"/>
         <source>Size</source>
         <translation>Μέγεθος</translation>
     </message>
     <message>
-        <location line="-3188"/>
+        <location line="-3218"/>
         <source>Date</source>
         <translation>Ημερομηνία</translation>
     </message>
@@ -264,13 +264,13 @@
         <translation>Ορισμένες από αυτές είναι αρχειοθετημένες. Ενεργοποιήστε την επιλογή &lt;b&gt;Εμφάνιση αρχειοθετημένων&lt;/b&gt; για να τις δείτε.</translation>
     </message>
     <message>
-        <location line="+1191"/>
+        <location line="+1219"/>
         <location line="+25"/>
         <source>Failed to duplicate device.</source>
         <translation>Αποτυχία δημιουργίας διπλότυπου της συσκευής.</translation>
     </message>
     <message>
-        <location line="+1895"/>
+        <location line="+1897"/>
         <source>Catalog Archive</source>
         <translation>Αρχειοθέτηση καταλόγου</translation>
     </message>
@@ -284,7 +284,7 @@
         <translation type="vanished">Ο κατάλογος προέλευσης δεν υπάρχει.</translation>
     </message>
     <message>
-        <location line="-3337"/>
+        <location line="-3367"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -296,20 +296,20 @@ Choose a different name and try again.</source>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1320"/>
+        <location line="+1348"/>
         <location line="+111"/>
-        <location line="+550"/>
+        <location line="+552"/>
         <source>A device operation is already running.</source>
         <translation>Μια λειτουργία συσκευής εκτελείται ήδη.</translation>
     </message>
     <message>
-        <location line="-1893"/>
-        <location line="+789"/>
+        <location line="-1923"/>
+        <location line="+829"/>
         <source>Create</source>
         <translation>Δημιουργία</translation>
     </message>
     <message>
-        <location line="-682"/>
+        <location line="-722"/>
         <source>Catalog creation was stopped.</source>
         <translation>Η δημιουργία του καταλόγου διακόπηκε.</translation>
     </message>
@@ -319,23 +319,23 @@ Choose a different name and try again.</source>
         <translation>Η επιλεγμένη συσκευή δεν μπορεί να διαγραφεί όσο έχει υποσυσκευές.</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+150"/>
         <source>Deletion cancelled.</source>
         <translation>Η διαγραφή ακυρώθηκε.</translation>
     </message>
     <message>
         <location line="+25"/>
-        <location line="+2875"/>
+        <location line="+2870"/>
         <source>Deletion failed</source>
         <translation>Αποτυχία διαγραφής</translation>
     </message>
     <message>
-        <location line="-2720"/>
+        <location line="-2713"/>
         <source>Virtual</source>
         <translation>Εικονική</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+41"/>
         <source>Storage</source>
         <translation>Αποθήκευση</translation>
     </message>
@@ -345,13 +345,13 @@ Choose a different name and try again.</source>
         <translation>Σφάλμα: %1</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="+242"/>
         <location line="+46"/>
         <source>Update</source>
         <translation>Ενημέρωση</translation>
     </message>
     <message>
-        <location line="+260"/>
+        <location line="+248"/>
         <source>The selected device is not a catalog.</source>
         <translation>Η επιλεγμένη συσκευή δεν είναι κατάλογος.</translation>
     </message>
@@ -496,7 +496,7 @@ Choose a different name.</source>
         <translation type="vanished">Υπάρχει ήδη χώρος αποθήκευσης με αυτό το αναγνωριστικό. Επιλέξτε διαφορετικό αναγνωριστικό.</translation>
     </message>
     <message>
-        <location line="+203"/>
+        <location line="+205"/>
         <source>Selected device is not a catalog</source>
         <translation>Η επιλεγμένη συσκευή δεν είναι κατάλογος</translation>
     </message>
@@ -565,29 +565,29 @@ Choose a different name.</source>
         <translation>Ακυρώθηκε</translation>
     </message>
     <message>
-        <location line="-4458"/>
-        <location line="+4344"/>
+        <location line="-4488"/>
+        <location line="+4374"/>
         <source>Results Backup</source>
         <translation>Αντίγραφο ασφαλείας αποτελεσμάτων</translation>
     </message>
     <message>
-        <location line="-4344"/>
-        <location line="+4343"/>
+        <location line="-4374"/>
+        <location line="+4373"/>
         <source>Results Archive</source>
         <translation>Αρχειοθέτηση αποτελεσμάτων</translation>
     </message>
     <message>
-        <location line="-3343"/>
+        <location line="-3373"/>
         <source>The source folder does not exist.</source>
         <translation>Ο φάκελος προέλευσης δεν υπάρχει.</translation>
     </message>
     <message>
-        <location line="+1758"/>
+        <location line="+1786"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Συμπερίληψη υποφακέλων: %1 → %2</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="+242"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Εξερεύνηση</translation>
@@ -1135,19 +1135,16 @@ Choose a different name.</source>
 <context>
     <name>ExploreTreeModel</name>
     <message>
-        <location filename="../qt_widgets/exploretreemodel.cpp" line="+39"/>
         <source>Folder</source>
-        <translation>Φάκελος</translation>
+        <translation type="vanished">Φάκελος</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>No of items</source>
-        <translation>Αριθμός στοιχείων</translation>
+        <translation type="vanished">Αριθμός στοιχείων</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Full path</source>
-        <translation>Πλήρης διαδρομή</translation>
+        <translation type="vanished">Πλήρης διαδρομή</translation>
     </message>
 </context>
 <context>
@@ -1164,30 +1161,30 @@ Choose a different name.</source>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+145"/>
+        <location line="+150"/>
         <source>Yes</source>
         <translation>Ναι</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-497"/>
         <location line="+107"/>
         <location line="+250"/>
-        <location line="+958"/>
+        <location line="+963"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Ακύρωση</translation>
     </message>
     <message>
-        <location line="-1593"/>
+        <location line="-1598"/>
         <location line="+116"/>
         <location line="+116"/>
         <location line="+179"/>
-        <location line="+200"/>
+        <location line="+207"/>
         <source>OK</source>
         <translation>Εντάξει</translation>
     </message>
     <message>
-        <location line="-544"/>
+        <location line="-551"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Καλώς ορίσατε στο Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Φαίνεται ότι αυτή είναι η πρώτη εκτέλεση.&lt;br/&gt;&lt;br/&gt;Έχουν εφαρμοστεί οι ακόλουθες ρυθμίσεις:&lt;br/&gt; - Γλώσσα: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Θέμα: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Μπορείτε να τις αλλάξετε στη σελίδα %3.</translation>
     </message>
@@ -1234,42 +1231,42 @@ Choose a different name.</source>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+957"/>
+        <location line="+962"/>
         <source>Selection</source>
         <translation>Επιλογή</translation>
     </message>
     <message>
-        <location line="-947"/>
-        <location line="+1361"/>
+        <location line="-952"/>
+        <location line="+1366"/>
         <source>Devices</source>
         <translation>Συσκευές</translation>
     </message>
     <message>
-        <location line="-1356"/>
-        <location line="+1457"/>
+        <location line="-1361"/>
+        <location line="+1462"/>
         <source>Explore</source>
         <translation>Εξερεύνηση</translation>
     </message>
     <message>
-        <location line="-1447"/>
-        <location line="+1768"/>
+        <location line="-1452"/>
+        <location line="+1773"/>
         <source>Backup</source>
         <translation>Αντίγραφο ασφαλείας</translation>
     </message>
     <message>
-        <location line="-1763"/>
-        <location line="+1720"/>
+        <location line="-1768"/>
+        <location line="+1725"/>
         <source>Statistics</source>
         <translation>Στατιστικά</translation>
     </message>
     <message>
-        <location line="-1715"/>
-        <location line="+1737"/>
+        <location line="-1720"/>
+        <location line="+1742"/>
         <source>Tags</source>
         <translation>Ετικέτες</translation>
     </message>
     <message>
-        <location line="-1724"/>
+        <location line="-1729"/>
         <source>Documentation</source>
         <translation>Τεκμηρίωση</translation>
     </message>
@@ -1369,12 +1366,12 @@ Choose a different name.</source>
         <location line="+96"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+144"/>
+        <location line="+149"/>
         <source>No</source>
         <translation>Όχι</translation>
     </message>
     <message>
-        <location line="-461"/>
+        <location line="-466"/>
         <source>Do you want to &lt;b&gt;archive&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Θέλετε να &lt;b&gt;αρχειοθετήσετε&lt;/b&gt; αυτή τη συσκευή %1;&lt;br/&gt;&lt;br/&gt;Όνομα: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1498,13 +1495,13 @@ Choose a different name.</source>
         <translation>Κατάλογος δημιουργήθηκε: </translation>
     </message>
     <message>
-        <location line="-16"/>
-        <location line="+17"/>
+        <location line="-15"/>
+        <location line="+16"/>
         <source>Path: </source>
         <translation>Διαδρομή: </translation>
     </message>
     <message>
-        <location line="-28"/>
+        <location line="-27"/>
         <source>Number of files: </source>
         <translation>Αριθμός αρχείων: </translation>
     </message>
@@ -1539,12 +1536,12 @@ Choose a different name.</source>
         <translation>Συνολικός χώρος: </translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+18"/>
         <source>Virtual device updated: </source>
         <translation>Εικονική συσκευή ενημερώθηκε: </translation>
     </message>
     <message>
-        <location line="-31"/>
+        <location line="-30"/>
         <source>Catalogs updated:</source>
         <translation>Ενημερωμένοι κατάλογοι:</translation>
     </message>
@@ -1554,12 +1551,12 @@ Choose a different name.</source>
         <translation>παραλείφθηκαν</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+36"/>
         <source>Selected active catalogs are updated.</source>
         <translation>Οι επιλεγμένοι ενεργοί κατάλογοι ενημερώνονται.</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+56"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1583,14 +1580,14 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Όλα τα αρχεία στον ίδιο φάκελο προορισμού</translation>
     </message>
     <message>
-        <location line="-1956"/>
-        <location line="+1193"/>
+        <location line="-1961"/>
+        <location line="+1198"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>Αναζήτηση</translation>
     </message>
     <message>
-        <location line="-1021"/>
+        <location line="-1026"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Καλώς ήρθατε στο Katalog 3. Νέα, ερωτήσεις και σχόλια μοιράζονται στις συζητήσεις του έργου:</translation>
     </message>
@@ -1600,7 +1597,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>1- Επιλέξτε μια ολόκληρη μονάδα δίσκου ή φάκελο, &lt;br/&gt;2- επιλέξτε επιλογές και &lt;br/&gt;3- κάντε κλικ στην επιλογή &apos;Δημιουργία&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+672"/>
+        <location line="+677"/>
         <source>Name</source>
         <translation>Όνομα</translation>
     </message>
@@ -1761,8 +1758,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Η δημιουργία καταλόγου απέτυχε: </translation>
     </message>
     <message>
-        <location line="-1602"/>
-        <location line="+1586"/>
+        <location line="-1607"/>
+        <location line="+1591"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Δημιουργία</translation>
@@ -1878,200 +1875,148 @@ Do you want to save it anyway (the catalog would be empty)?</source>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2347"/>
         <source>Include Checksum</source>
-        <translation>Συμπερίληψη αθροίσματος ελέγχου</translation>
+        <translation type="vanished">Συμπερίληψη αθροίσματος ελέγχου</translation>
     </message>
     <message>
-        <location line="+525"/>
-        <location line="+46"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1121"/>
-        <location line="+544"/>
-        <location line="+15"/>
-        <location line="+22"/>
         <source>Verify Checksums</source>
-        <translation>Επαλήθευση αθροισμάτων ελέγχου</translation>
+        <translation type="vanished">Επαλήθευση αθροισμάτων ελέγχου</translation>
     </message>
     <message>
-        <location line="-45"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+76"/>
-        <location line="+7"/>
         <source>Loading</source>
-        <translation>Φόρτωση</translation>
+        <translation type="vanished">Φόρτωση</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>files</source>
-        <translation>αρχεία</translation>
+        <translation type="vanished">αρχεία</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>No checksums to verify.</source>
-        <translation>Δεν υπάρχουν αθροίσματα ελέγχου για επαλήθευση.</translation>
+        <translation type="vanished">Δεν υπάρχουν αθροίσματα ελέγχου για επαλήθευση.</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Verify checksums for %1 files?</source>
-        <translation>Επαλήθευση αθροισμάτων ελέγχου για %1 αρχεία;</translation>
+        <translation type="vanished">Επαλήθευση αθροισμάτων ελέγχου για %1 αρχεία;</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Verifying</source>
-        <translation>Επαλήθευση</translation>
+        <translation type="vanished">Επαλήθευση</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location line="+5"/>
         <source>Verified:</source>
-        <translation>Επαληθεύτηκε:</translation>
+        <translation type="vanished">Επαληθεύτηκε:</translation>
     </message>
     <message>
-        <location line="-4"/>
         <source>All checksums match.</source>
-        <translation>Όλα τα αθροίσματα ελέγχου ταιριάζουν.</translation>
+        <translation type="vanished">Όλα τα αθροίσματα ελέγχου ταιριάζουν.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Mismatches:</source>
-        <translation>Αναντιστοιχίες:</translation>
+        <translation type="vanished">Αναντιστοιχίες:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Missing:</source>
-        <translation>Λείπουν:</translation>
+        <translation type="vanished">Λείπουν:</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Mismatched files:</source>
-        <translation>Αρχεία που δεν ταιριάζουν:</translation>
+        <translation type="vanished">Αρχεία που δεν ταιριάζουν:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Missing files:</source>
-        <translation>Αρχεία που λείπουν:</translation>
+        <translation type="vanished">Αρχεία που λείπουν:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+8123"/>
         <source>Include File Type</source>
-        <translation>Συμπερίληψη τύπου αρχείου</translation>
+        <translation type="vanished">Συμπερίληψη τύπου αρχείου</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+254"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-864"/>
         <source>Copy Checksum</source>
-        <translation>Αντιγραφή αθροίσματος ελέγχου</translation>
+        <translation type="vanished">Αντιγραφή αθροίσματος ελέγχου</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-8"/>
         <source>Calculate Checksum</source>
-        <translation>Υπολογισμός αθροίσματος ελέγχου</translation>
+        <translation type="vanished">Υπολογισμός αθροίσματος ελέγχου</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+13"/>
         <source>Verify Checksum</source>
-        <translation>Επαλήθευση αθροίσματος ελέγχου</translation>
+        <translation type="vanished">Επαλήθευση αθροίσματος ελέγχου</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1246"/>
         <source>Verifying checksum...</source>
-        <translation>Επαλήθευση αθροίσματος ελέγχου...</translation>
+        <translation type="vanished">Επαλήθευση αθροίσματος ελέγχου...</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+58"/>
-        <location line="+68"/>
         <source>Checksum saved to database.</source>
-        <translation>Το άθροισμα ελέγχου αποθηκεύτηκε στη βάση δεδομένων.</translation>
+        <translation type="vanished">Το άθροισμα ελέγχου αποθηκεύτηκε στη βάση δεδομένων.</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Checksums match.</source>
-        <translation>Τα αθροίσματα ελέγχου ταιριάζουν.</translation>
+        <translation type="vanished">Τα αθροίσματα ελέγχου ταιριάζουν.</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location line="+122"/>
         <source>Copy to Clipboard</source>
-        <translation>Αντιγραφή στο πρόχειρο</translation>
+        <translation type="vanished">Αντιγραφή στο πρόχειρο</translation>
     </message>
     <message>
-        <location line="-100"/>
         <source>Checksums do not match.</source>
-        <translation>Τα αθροίσματα ελέγχου δεν ταιριάζουν.</translation>
+        <translation type="vanished">Τα αθροίσματα ελέγχου δεν ταιριάζουν.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Expected:</source>
-        <translation>Αναμενόμενο:</translation>
+        <translation type="vanished">Αναμενόμενο:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Actual:</source>
-        <translation>Πραγματικό:</translation>
+        <translation type="vanished">Πραγματικό:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Update Checksum</source>
-        <translation>Ενημέρωση αθροίσματος ελέγχου</translation>
+        <translation type="vanished">Ενημέρωση αθροίσματος ελέγχου</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>File not found:</source>
-        <translation>Το αρχείο δεν βρέθηκε:</translation>
+        <translation type="vanished">Το αρχείο δεν βρέθηκε:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Calculating checksum...</source>
-        <translation>Υπολογισμός αθροίσματος ελέγχου...</translation>
+        <translation type="vanished">Υπολογισμός αθροίσματος ελέγχου...</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Checksum calculation failed.</source>
-        <translation>Ο υπολογισμός του αθροίσματος ελέγχου απέτυχε.</translation>
+        <translation type="vanished">Ο υπολογισμός του αθροίσματος ελέγχου απέτυχε.</translation>
     </message>
     <message>
         <source>Invalid database hostname.</source>
         <translation type="vanished">Μη έγκυρο όνομα κεντρικού υπολογιστή βάσης δεδομένων.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+124"/>
         <source>Invalid hostname.</source>
-        <translation>Μη έγκυρο όνομα κεντρικού υπολογιστή.</translation>
+        <translation type="vanished">Μη έγκυρο όνομα κεντρικού υπολογιστή.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only local or private network allowed.</source>
-        <translation>Επιτρέπεται μόνο τοπικό ή ιδιωτικό δίκτυο.</translation>
+        <translation type="vanished">Επιτρέπεται μόνο τοπικό ή ιδιωτικό δίκτυο.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Valid:</source>
-        <translation>Έγκυρο:</translation>
+        <translation type="vanished">Έγκυρο:</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Private network connection</source>
-        <translation>Σύνδεση ιδιωτικού δικτύου</translation>
+        <translation type="vanished">Σύνδεση ιδιωτικού δικτύου</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your data will be sent to this network database.</source>
-        <translation>Τα δεδομένα σας θα σταλούν σε αυτή τη βάση δεδομένων δικτύου.</translation>
+        <translation type="vanished">Τα δεδομένα σας θα σταλούν σε αυτή τη βάση δεδομένων δικτύου.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1987"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+1"/>
         <source>Continue?</source>
-        <translation>Συνέχεια;</translation>
+        <translation type="vanished">Συνέχεια;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>Αυτή η συλλογή δημιουργήθηκε με Katalog έκδοση %1, η οποία δεν υποστηρίζεται πλέον.&lt;br/&gt;&lt;br/&gt;Για να τη μετατρέψετε, ανοίξτε την πρώτα με Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Επιλέξτε διαφορετικό φάκελο συλλογής.</translation>
+        <translation type="vanished">Αυτή η συλλογή δημιουργήθηκε με Katalog έκδοση %1, η οποία δεν υποστηρίζεται πλέον.&lt;br/&gt;&lt;br/&gt;Για να τη μετατρέψετε, ανοίξτε την πρώτα με Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Επιλέξτε διαφορετικό φάκελο συλλογής.</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2085,104 +2030,68 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Αθροίσματα ελέγχου υπολογίστηκαν</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5542"/>
-        <location line="+737"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1324"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+141"/>
         <location filename="../core/search.cpp" line="+251"/>
         <source>Checksum</source>
         <translation>Άθροισμα ελέγχου</translation>
     </message>
     <message>
+        <location line="+1"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Checksum Date</source>
         <translation>Ημερομηνία αθροίσματος ελέγχου</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
         <source>Within selected device</source>
-        <translation>Εντός της επιλεγμένης συσκευής</translation>
+        <translation type="vanished">Εντός της επιλεγμένης συσκευής</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Compare two devices</source>
-        <translation>Σύγκριση δύο συσκευών</translation>
+        <translation type="vanished">Σύγκριση δύο συσκευών</translation>
     </message>
     <message>
-        <location line="+170"/>
-        <location line="+521"/>
         <source>compared to</source>
-        <translation>σε σύγκριση με</translation>
+        <translation type="vanished">σε σύγκριση με</translation>
     </message>
     <message>
-        <location line="-208"/>
         <source>and</source>
-        <translation>και</translation>
+        <translation type="vanished">και</translation>
     </message>
     <message>
-        <location line="+2778"/>
-        <location line="+2135"/>
         <source>Include files checksum</source>
-        <translation>Συμπερίληψη αθροίσματος ελέγχου αρχείων</translation>
+        <translation type="vanished">Συμπερίληψη αθροίσματος ελέγχου αρχείων</translation>
     </message>
     <message>
-        <location line="-202"/>
         <source>Stop the cataloging (no data will be saved)</source>
-        <translation>Διακοπή της καταλογογράφησης (δεν θα αποθηκευτούν δεδομένα)</translation>
+        <translation type="vanished">Διακοπή της καταλογογράφησης (δεν θα αποθηκευτούν δεδομένα)</translation>
     </message>
     <message>
-        <location line="+1254"/>
-        <location line="+52"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+95"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+448"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+409"/>
-        <location line="+176"/>
-        <location line="+154"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+38"/>
-        <location line="+30"/>
         <source>Backup</source>
-        <translation>Αντίγραφο ασφαλείας</translation>
+        <translation type="vanished">Αντίγραφο ασφαλείας</translation>
     </message>
     <message>
-        <location line="-867"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-128"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+68"/>
         <source>Archive</source>
-        <translation>Αρχείο</translation>
+        <translation type="vanished">Αρχείο</translation>
     </message>
     <message>
-        <location line="-851"/>
         <source>Generate Profile</source>
-        <translation>Δημιουργία προφίλ</translation>
+        <translation type="vanished">Δημιουργία προφίλ</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Only selected</source>
-        <translation>Μόνο επιλεγμένα</translation>
+        <translation type="vanished">Μόνο επιλεγμένα</translation>
     </message>
     <message>
         <source>Copy file checksum</source>
         <translation type="vanished">Αντιγραφή αθροίσματος ελέγχου αρχείου</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+295"/>
-        <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>Δεν βρέθηκαν σύνδεσμοι αντιγράφων ασφαλείας.</translation>
+        <translation type="vanished">Δεν βρέθηκαν σύνδεσμοι αντιγράφων ασφαλείας.</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>Το προφίλ αντιγράφου ασφαλείας δημιουργήθηκε.</translation>
+        <translation type="vanished">Το προφίλ αντιγράφου ασφαλείας δημιουργήθηκε.</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2242,37 +2151,25 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Ευρετηριασμένο</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+313"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-210"/>
+        <location line="-210"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+441"/>
         <source>File Types Updated</source>
         <translation>Τύποι αρχείων ενημερώθηκαν</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-170"/>
+        <location line="-170"/>
         <location line="+157"/>
         <source>Counted</source>
         <translation>Μετρημένο</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-802"/>
         <location filename="../core/searchprogressmanager.cpp" line="+85"/>
         <source>Paused</source>
         <translation>Σε παύση</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+922"/>
-        <location line="+4"/>
-        <location line="+30"/>
-        <location line="+54"/>
-        <location line="+25"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1434"/>
-        <location line="+23"/>
         <location line="+27"/>
-        <location line="+21"/>
-        <location filename="../core/searchprogressmanager.cpp" line="+27"/>
         <location line="+24"/>
         <location line="+18"/>
         <location line="+34"/>
@@ -2280,16 +2177,6 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Αξιολογημένο</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-105"/>
-        <location line="+436"/>
-        <location line="+128"/>
-        <location line="+101"/>
-        <location line="+135"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-37"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-49"/>
-        <location line="+48"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+285"/>
-        <location line="+36"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-107"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+166"/>
         <location filename="../core/searchprogressmanager.cpp" line="-13"/>
@@ -2297,169 +2184,121 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Ολοκληρωμένο</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+361"/>
         <source>Used Space</source>
-        <translation>Χρησιμοποιούμενος χώρος</translation>
+        <translation type="vanished">Χρησιμοποιούμενος χώρος</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-345"/>
-        <location line="+109"/>
-        <location line="+101"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-76"/>
+        <location line="-76"/>
         <source>Cancelled</source>
         <translation>Ακυρώθηκε</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location line="+21"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="+18"/>
+        <location line="+18"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+38"/>
         <source>Loaded</source>
         <translation>Φορτωμένο</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+429"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-23"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-71"/>
-        <location line="+54"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-89"/>
-        <location line="+15"/>
-        <location line="+64"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-24"/>
+        <location line="-24"/>
         <location filename="../core/searchprogressmanager.cpp" line="-98"/>
         <source>In Progress</source>
         <translation>Σε εξέλιξη</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-127"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-36"/>
+        <location line="-36"/>
         <source>Stopped</source>
         <translation>Σταμάτησε</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+410"/>
         <source>MIME Verification Complete</source>
-        <translation>Επαλήθευση MIME ολοκληρώθηκε</translation>
+        <translation type="vanished">Επαλήθευση MIME ολοκληρώθηκε</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Open Report</source>
-        <translation>Άνοιγμα αναφοράς</translation>
+        <translation type="vanished">Άνοιγμα αναφοράς</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-431"/>
         <source>Hidden</source>
-        <translation>Κρυφό</translation>
+        <translation type="vanished">Κρυφό</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Metadata</source>
-        <translation>Μεταδεδομένα</translation>
+        <translation type="vanished">Μεταδεδομένα</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5645"/>
         <source>File metadata</source>
-        <translation>Μεταδεδομένα αρχείου</translation>
+        <translation type="vanished">Μεταδεδομένα αρχείου</translation>
     </message>
     <message>
-        <location line="+279"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+274"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-6"/>
         <location filename="../core/search.cpp" line="-9"/>
         <source>Height</source>
         <translation>Ύψος</translation>
     </message>
     <message>
-        <location line="+169"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-1"/>
+        <location line="-1"/>
         <location filename="../core/search.cpp" line="-1"/>
         <source>Width</source>
         <translation>Πλάτος</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Duration</source>
         <translation>Διάρκεια</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+73"/>
         <source>HH:mm:ss</source>
-        <translation>HH:mm:ss</translation>
+        <translation type="vanished">HH:mm:ss</translation>
     </message>
     <message>
-        <location line="+1592"/>
-        <location line="+2076"/>
         <source>Include files metadata</source>
-        <translation>Συμπερίληψη μεταδεδομένων αρχείων</translation>
+        <translation type="vanished">Συμπερίληψη μεταδεδομένων αρχείων</translation>
     </message>
     <message>
-        <location line="-1301"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Detect actual MIME types and identify mismatches (long process)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Εντοπισμός πραγματικών τύπων MIME και αναγνώριση αναντιστοιχιών (μακρά διαδικασία)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Εντοπισμός πραγματικών τύπων MIME και αναγνώριση αναντιστοιχιών (μακρά διαδικασία)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Verify MIME types</source>
-        <translation>Επαλήθευση τύπων MIME</translation>
+        <translation type="vanished">Επαλήθευση τύπων MIME</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+502"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Other</source>
-        <translation>Άλλο</translation>
+        <translation type="vanished">Άλλο</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+12"/>
-        <location line="+34"/>
-        <location line="+8"/>
-        <location line="+15"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+697"/>
-        <location line="+1"/>
         <source>None</source>
-        <translation>Κανένα</translation>
+        <translation type="vanished">Κανένα</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-658"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-957"/>
         <source>Show extended metadata (JSON)</source>
-        <translation>Εμφάνιση εκτεταμένων μεταδεδομένων (JSON)</translation>
+        <translation type="vanished">Εμφάνιση εκτεταμένων μεταδεδομένων (JSON)</translation>
     </message>
     <message>
-        <location line="+655"/>
+        <location line="-3"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>MIME Type</source>
         <translation>Τύπος MIME</translation>
     </message>
     <message>
-        <location line="+4"/>
         <location filename="../core/search.cpp" line="+4"/>
         <source>Video Width</source>
         <translation>Πλάτος βίντεο</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Video Height</source>
         <translation>Ύψος βίντεο</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Audio Duration</source>
         <translation>Διάρκεια ήχου</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+4"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Artist</source>
         <translation>Καλλιτέχνης</translation>
@@ -2477,81 +2316,60 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Τίτλος</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-250"/>
-        <location line="+8"/>
         <source>Copy JSON</source>
-        <translation>Αντιγραφή JSON</translation>
+        <translation type="vanished">Αντιγραφή JSON</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-47"/>
-        <location line="+16"/>
-        <location line="+32"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-3"/>
         <source>Copied</source>
-        <translation>Αντιγράφηκε</translation>
+        <translation type="vanished">Αντιγράφηκε</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+8"/>
         <source>Close</source>
-        <translation>Κλείσιμο</translation>
+        <translation type="vanished">Κλείσιμο</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>File Property</source>
-        <translation>Ιδιότητα αρχείου</translation>
+        <translation type="vanished">Ιδιότητα αρχείου</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Value</source>
-        <translation>Τιμή</translation>
+        <translation type="vanished">Τιμή</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
         <source>The folder does not exist. Create it?</source>
-        <translation>Ο φάκελος δεν υπάρχει. Δημιουργία του;</translation>
+        <translation type="vanished">Ο φάκελος δεν υπάρχει. Δημιουργία του;</translation>
     </message>
     <message>
-        <location line="+87"/>
         <source>Invalid Collection Folder</source>
-        <translation>Μη έγκυρος φάκελος συλλογής</translation>
+        <translation type="vanished">Μη έγκυρος φάκελος συλλογής</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;Selected folder: &lt;i&gt;%1&lt;/i&gt;</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Επιλεγμένος φάκελος: &lt;i&gt;%1&lt;/i&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Επιλεγμένος φάκελος: &lt;i&gt;%1&lt;/i&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Για την πρώτη σας συλλογή, επιλέξτε έναν κατάλληλο φάκελο.</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Για την πρώτη σας συλλογή, επιλέξτε έναν κατάλληλο φάκελο.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>Δημιουργία νέας συλλογής εδώ</translation>
+        <translation type="vanished">Δημιουργία νέας συλλογής εδώ</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+9"/>
         <source>Select Different Folder</source>
-        <translation>Επιλογή διαφορετικού φακέλου</translation>
+        <translation type="vanished">Επιλογή διαφορετικού φακέλου</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+9"/>
         <source>Use Application Folder</source>
-        <translation>Χρήση φακέλου εφαρμογής</translation>
+        <translation type="vanished">Χρήση φακέλου εφαρμογής</translation>
     </message>
     <message>
         <source>MIME Type Only</source>
         <translation type="vanished">Μόνο τύπος MIME</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-77"/>
-        <location line="+12"/>
         <source>Media Basic</source>
-        <translation>Μέσα βασικό</translation>
+        <translation type="vanished">Μέσα βασικό</translation>
     </message>
     <message>
         <source>Extended Custom</source>
@@ -2562,63 +2380,45 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Εκτεταμένο πλήρες</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Media Extended</source>
-        <translation>Μέσα εκτεταμένο</translation>
+        <translation type="vanished">Μέσα εκτεταμένο</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Full Extended</source>
-        <translation>Πλήρες εκτεταμένο</translation>
+        <translation type="vanished">Πλήρες εκτεταμένο</translation>
     </message>
     <message>
-        <location filename="../core/device.cpp" line="+784"/>
+        <location filename="../core/device.cpp" line="+806"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
         <translation>Θέλετε να &lt;span style=&apos;color: red&apos;;&gt;διαγράψετε&lt;/span&gt; αυτή τη %1 συσκευή;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+789"/>
-        <location line="+38"/>
         <source>Catalogs updated:&lt;b&gt; %1 &lt;/b&gt;(%2 skipped)</source>
-        <translation>Κατάλογοι ενημερώθηκαν:&lt;b&gt; %1 &lt;/b&gt;(%2 παραλείφθηκαν)</translation>
+        <translation type="vanished">Κατάλογοι ενημερώθηκαν:&lt;b&gt; %1 &lt;/b&gt;(%2 παραλείφθηκαν)</translation>
     </message>
     <message>
-        <location line="-14"/>
         <source>Virtual device updated: </source>
-        <translation>Εικονική συσκευή ενημερώθηκε: </translation>
+        <translation type="vanished">Εικονική συσκευή ενημερώθηκε: </translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1331"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click: Stop immediately (hard stop)&lt;/p&gt;&lt;p&gt;Ctrl+Click: Stop after current catalog (gentle stop)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Κλικ: Διακοπή άμεσα (σκληρή διακοπή)&lt;/p&gt;&lt;p&gt;Ctrl+Κλικ: Διακοπή μετά τον τρέχοντα κατάλογο (ήπια διακοπή)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Κλικ: Διακοπή άμεσα (σκληρή διακοπή)&lt;/p&gt;&lt;p&gt;Ctrl+Κλικ: Διακοπή μετά τον τρέχοντα κατάλογο (ήπια διακοπή)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>The source directory does not exist.</source>
         <translation type="vanished">Ο κατάλογος προέλευσης δεν υπάρχει.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-147"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2917"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-483"/>
-        <location line="+117"/>
-        <location line="+72"/>
-        <location line="+136"/>
-        <location line="+116"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+246"/>
-        <location line="+40"/>
         <source>A device operation is already running.</source>
-        <translation>Μια λειτουργία συσκευής εκτελείται ήδη.</translation>
+        <translation type="vanished">Μια λειτουργία συσκευής εκτελείται ήδη.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1796"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+901"/>
         <source>Operation cancelled</source>
         <translation>Η λειτουργία ακυρώθηκε</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-934"/>
+        <location line="-934"/>
         <source>Invalid storage device</source>
         <translation>Μη έγκυρη συσκευή αποθήκευσης</translation>
     </message>
@@ -2648,31 +2448,14 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Διακοπή μετά την ολοκλήρωση του τρέχοντα καταλόγου...</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-81"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
-        <translation>Ο φάκελος προέλευσης δεν περιέχει κανένα αρχείο.&lt;br/&gt;Αυτό μπορεί να σημαίνει ότι η προέλευση είναι κενή ή ότι η συσκευή δεν είναι προσαρτημένη σε αυτόν τον φάκελο.&lt;br/&gt;Θέλετε να το αποθηκεύσετε ούτως ή άλλως (ο κατάλογος θα είναι κενός);</translation>
+        <translation type="vanished">Ο φάκελος προέλευσης δεν περιέχει κανένα αρχείο.&lt;br/&gt;Αυτό μπορεί να σημαίνει ότι η προέλευση είναι κενή ή ότι η συσκευή δεν είναι προσαρτημένη σε αυτόν τον φάκελο.&lt;br/&gt;Θέλετε να το αποθηκεύσετε ούτως ή άλλως (ο κατάλογος θα είναι κενός);</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5498"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+867"/>
-        <location line="+6"/>
         <source>Katalog</source>
-        <translation>Katalog</translation>
+        <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location line="+667"/>
-        <location line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-94"/>
-        <location line="+37"/>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-434"/>
-        <location line="+20"/>
-        <location line="+30"/>
-        <location line="+150"/>
-        <location line="+53"/>
-        <location line="+316"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-1"/>
         <location line="+53"/>
         <location line="+45"/>
@@ -2680,308 +2463,184 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Αναζήτηση</translation>
     </message>
     <message>
-        <location line="-357"/>
         <source>Search for files or folders</source>
-        <translation>Αναζήτηση αρχείων ή φακέλων</translation>
+        <translation type="vanished">Αναζήτηση αρχείων ή φακέλων</translation>
     </message>
     <message>
-        <location line="+3110"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+165"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Text</source>
-        <translation>Κείμενο</translation>
+        <translation type="vanished">Κείμενο</translation>
     </message>
     <message>
-        <location line="-2844"/>
         <source>Paste the text from the clipboard</source>
-        <translation>Επικόλληση κειμένου από το πρόχειρο</translation>
+        <translation type="vanished">Επικόλληση κειμένου από το πρόχειρο</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Get the text from the clipboard</source>
-        <translation>Λήψη κειμένου από το πρόχειρο</translation>
+        <translation type="vanished">Λήψη κειμένου από το πρόχειρο</translation>
     </message>
     <message>
-        <location line="+82"/>
-        <location line="+31"/>
         <source>Launch the search of files.</source>
-        <translation>Εκκίνηση αναζήτησης αρχείων.</translation>
+        <translation type="vanished">Εκκίνηση αναζήτησης αρχείων.</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>with</source>
-        <translation>με</translation>
+        <translation type="vanished">με</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+368"/>
         <source>All Words</source>
-        <translation>Όλες οι λέξεις</translation>
+        <translation type="vanished">Όλες οι λέξεις</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Exact Phrase</source>
-        <translation>Ακριβής φράση</translation>
+        <translation type="vanished">Ακριβής φράση</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Begins With</source>
-        <translation>Αρχίζει με</translation>
+        <translation type="vanished">Αρχίζει με</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Any Word</source>
-        <translation>Οποιαδήποτε λέξη</translation>
+        <translation type="vanished">Οποιαδήποτε λέξη</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>in</source>
-        <translation>σε</translation>
+        <translation type="vanished">σε</translation>
     </message>
     <message>
-        <location line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>Ονόματα αρχείων ή διαδρομές φακέλων</translation>
+        <translation type="vanished">Ονόματα αρχείων ή διαδρομές φακέλων</translation>
     </message>
     <message>
-        <location line="-5"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-5"/>
-        <location line="+4"/>
-        <location line="+1015"/>
         <source>File names only</source>
-        <translation>Μόνο ονόματα αρχείων</translation>
+        <translation type="vanished">Μόνο ονόματα αρχείων</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>Μόνο διαδρομή φακέλου</translation>
+        <translation type="vanished">Μόνο διαδρομή φακέλου</translation>
     </message>
     <message>
-        <location line="+3328"/>
         <source>Choose to only show folders as results</source>
-        <translation>Επιλογή εμφάνισης μόνο φακέλων στα αποτελέσματα</translation>
+        <translation type="vanished">Επιλογή εμφάνισης μόνο φακέλων στα αποτελέσματα</translation>
     </message>
     <message>
-        <location line="-3902"/>
         <source>Reset all criteria to default values, and clear previous results.</source>
-        <translation>Επαναφορά όλων των κριτηρίων στις προεπιλεγμένες τιμές και εκκαθάριση προηγούμενων αποτελεσμάτων.</translation>
+        <translation type="vanished">Επαναφορά όλων των κριτηρίων στις προεπιλεγμένες τιμές και εκκαθάριση προηγούμενων αποτελεσμάτων.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+4545"/>
         <source>Reset</source>
-        <translation>Επαναφορά</translation>
+        <translation type="vanished">Επαναφορά</translation>
     </message>
     <message>
-        <location line="+5672"/>
         <source>Port</source>
-        <translation>Θύρα</translation>
+        <translation type="vanished">Θύρα</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2498"/>
         <source>Password</source>
-        <translation>Κωδικός πρόσβασης</translation>
+        <translation type="vanished">Κωδικός πρόσβασης</translation>
     </message>
     <message>
-        <location line="-583"/>
         <source>Database File Path</source>
-        <translation>Διαδρομή αρχείου βάσης δεδομένων</translation>
+        <translation type="vanished">Διαδρομή αρχείου βάσης δεδομένων</translation>
     </message>
     <message>
-        <location line="+429"/>
-        <location line="+748"/>
         <source>Data mode</source>
-        <translation>Λειτουργία δεδομένων</translation>
+        <translation type="vanished">Λειτουργία δεδομένων</translation>
     </message>
     <message>
-        <location line="-735"/>
-        <location line="+743"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+332"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-266"/>
         <source>File</source>
-        <translation>Αρχείο</translation>
+        <translation type="vanished">Αρχείο</translation>
     </message>
     <message>
-        <location line="-9783"/>
-        <location line="+652"/>
-        <location line="+709"/>
-        <location line="+725"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-53"/>
-        <location line="+143"/>
-        <location line="+384"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-31"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-244"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-10"/>
         <location filename="../core/search.cpp" line="-18"/>
         <source>Size</source>
         <translation>Μέγεθος</translation>
     </message>
     <message>
-        <location line="-3679"/>
-        <location line="+5261"/>
         <source>Device tree</source>
-        <translation>Δέντρο συσκευών</translation>
+        <translation type="vanished">Δέντρο συσκευών</translation>
     </message>
     <message>
-        <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>Επαναφόρτωση όλων των δεδομένων της συλλογής</translation>
+        <translation type="vanished">Επαναφόρτωση όλων των δεδομένων της συλλογής</translation>
     </message>
     <message>
-        <location line="+1277"/>
-        <location line="+346"/>
-        <location line="+1774"/>
-        <location line="+169"/>
-        <location line="+220"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="vanished">&gt;</translation>
     </message>
     <message>
-        <location line="-2459"/>
         <source>File size unit for minimum value</source>
-        <translation>Μονάδα μεγέθους αρχείου για ελάχιστη τιμή</translation>
+        <translation type="vanished">Μονάδα μεγέθους αρχείου για ελάχιστη τιμή</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location line="+328"/>
-        <location line="+1773"/>
-        <location line="+169"/>
-        <location line="+227"/>
         <source>&lt;</source>
-        <translation>&lt;</translation>
+        <translation type="vanished">&lt;</translation>
     </message>
     <message>
-        <location line="-2450"/>
         <source>File size unit for maximum value</source>
-        <translation>Μονάδα μεγέθους αρχείου για μέγιστη τιμή</translation>
+        <translation type="vanished">Μονάδα μεγέθους αρχείου για μέγιστη τιμή</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+4277"/>
-        <location line="+3820"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-95"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1530"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
         <source>Type</source>
-        <translation>Τύπος</translation>
+        <translation type="vanished">Τύπος</translation>
     </message>
     <message>
-        <location line="-8066"/>
         <source>Select the type of files</source>
-        <translation>Επιλογή τύπου αρχείων</translation>
+        <translation type="vanished">Επιλογή τύπου αρχείων</translation>
     </message>
     <message>
-        <location line="+5192"/>
-        <location line="+2915"/>
         <source>Folders</source>
-        <translation>Φάκελοι</translation>
+        <translation type="vanished">Φάκελοι</translation>
     </message>
     <message>
-        <location line="-2631"/>
         <source>and all subfolders</source>
-        <translation>και όλοι οι υποφάκελοι</translation>
+        <translation type="vanished">και όλοι οι υποφάκελοι</translation>
     </message>
     <message>
-        <location line="+1069"/>
         <source>Global Parameters</source>
-        <translation>Γενικές παράμετροι</translation>
+        <translation type="vanished">Γενικές παράμετροι</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>Excluded from all catalogs</source>
-        <translation>Εξαιρεμένο από όλους τους καταλόγους</translation>
+        <translation type="vanished">Εξαιρεμένο από όλους τους καταλόγους</translation>
     </message>
     <message>
-        <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>Σύνδεσμοι αντιγράφου ασφαλείας &amp; αρχείου για συσκευή</translation>
+        <translation type="vanished">Σύνδεσμοι αντιγράφου ασφαλείας &amp; αρχείου για συσκευή</translation>
     </message>
     <message>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-6"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-33"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+91"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+964"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+108"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+9"/>
-        <location line="+1"/>
-        <location line="+62"/>
-        <location line="+2"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1110"/>
-        <location line="+1"/>
         <source>All</source>
-        <translation>Όλα</translation>
+        <translation type="vanished">Όλα</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-129"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Audio</source>
-        <translation>Ήχος</translation>
+        <translation type="vanished">Ήχος</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Image</source>
-        <translation>Εικόνα</translation>
+        <translation type="vanished">Εικόνα</translation>
     </message>
     <message>
-        <location line="-28"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Video</source>
-        <translation>Βίντεο</translation>
+        <translation type="vanished">Βίντεο</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4563"/>
         <source>only list folders in results</source>
-        <translation>εμφάνιση μόνο φακέλων στα αποτελέσματα</translation>
+        <translation type="vanished">εμφάνιση μόνο φακέλων στα αποτελέσματα</translation>
     </message>
     <message>
-        <location line="+354"/>
-        <location line="+3"/>
         <source>Define which batch process to execute on all results</source>
-        <translation>Ορισμός διεργασίας μαζικής επεξεργασίας για όλα τα αποτελέσματα</translation>
+        <translation type="vanished">Ορισμός διεργασίας μαζικής επεξεργασίας για όλα τα αποτελέσματα</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+300"/>
         <source>Export Results</source>
-        <translation>Εξαγωγή αποτελεσμάτων</translation>
+        <translation type="vanished">Εξαγωγή αποτελεσμάτων</translation>
     </message>
     <message>
-        <location line="-221"/>
         <source>Show/Hide Catalogs with results</source>
-        <translation>Εμφάνιση/Απόκρυψη καταλόγων με αποτελέσματα</translation>
+        <translation type="vanished">Εμφάνιση/Απόκρυψη καταλόγων με αποτελέσματα</translation>
     </message>
     <message>
-        <location line="+101"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+473"/>
-        <location line="+50"/>
-        <location line="+24"/>
-        <location line="+24"/>
-        <location line="+33"/>
-        <location line="+21"/>
-        <location line="+25"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-80"/>
         <location line="+69"/>
         <location line="+32"/>
@@ -2989,91 +2648,34 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Αρχεία που βρέθηκαν</translation>
     </message>
     <message>
-        <location line="+24"/>
-        <location line="+46"/>
-        <location line="+647"/>
-        <location line="+38"/>
-        <location line="+26"/>
-        <location line="+26"/>
-        <location line="+978"/>
-        <location line="+35"/>
-        <location line="+35"/>
-        <location line="+472"/>
-        <location line="+90"/>
-        <location line="+50"/>
-        <location line="+1957"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+169"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="vanished">0</translation>
     </message>
     <message>
-        <location line="-3120"/>
-        <location line="+347"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-16"/>
         <source>Catalogs</source>
-        <translation>Κατάλογοι</translation>
+        <translation type="vanished">Κατάλογοι</translation>
     </message>
     <message>
-        <location line="-312"/>
-        <location line="+2154"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-30"/>
         <source>Total File Size</source>
-        <translation>Συνολικό μέγεθος αρχείων</translation>
+        <translation type="vanished">Συνολικό μέγεθος αρχείων</translation>
     </message>
     <message>
-        <location line="-2119"/>
         <source>Total Number of Files</source>
-        <translation>Συνολικός αριθμός αρχείων</translation>
+        <translation type="vanished">Συνολικός αριθμός αρχείων</translation>
     </message>
     <message>
-        <location line="-1201"/>
         <source>All active</source>
-        <translation>Όλα ενεργά</translation>
+        <translation type="vanished">Όλα ενεργά</translation>
     </message>
     <message>
-        <location line="+1289"/>
-        <location line="+4718"/>
-        <location line="+55"/>
-        <location line="+10"/>
         <source>Import</source>
-        <translation>Εισαγωγή</translation>
+        <translation type="vanished">Εισαγωγή</translation>
     </message>
     <message>
-        <location line="-4455"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-425"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-327"/>
-        <location line="+21"/>
-        <location line="+18"/>
-        <location line="+18"/>
-        <location line="+14"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-166"/>
         <source>Explore</source>
-        <translation>Εξερεύνηση</translation>
+        <translation type="vanished">Εξερεύνηση</translation>
     </message>
     <message>
-        <location line="-1801"/>
-        <location line="+991"/>
-        <location line="+5272"/>
-        <location line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-269"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-27"/>
-        <location line="+119"/>
-        <location line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-102"/>
-        <location line="+36"/>
-        <location line="+40"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3082,45 +2684,22 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Ενημέρωση</translation>
     </message>
     <message>
-        <location line="-1197"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-149"/>
-        <location line="+103"/>
-        <location line="+71"/>
         <source>Edit</source>
-        <translation>Επεξεργασία</translation>
+        <translation type="vanished">Επεξεργασία</translation>
     </message>
     <message>
-        <location line="-5394"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1166"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+44"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+68"/>
         <source>Delete</source>
-        <translation>Διαγραφή</translation>
+        <translation type="vanished">Διαγραφή</translation>
     </message>
     <message>
-        <location line="+2112"/>
         <source>Explore a catalog</source>
-        <translation>Εξερεύνηση καταλόγου</translation>
+        <translation type="vanished">Εξερεύνηση καταλόγου</translation>
     </message>
     <message>
-        <location line="-7034"/>
-        <location line="+7387"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+6"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+255"/>
         <source>Catalog</source>
-        <translation>Κατάλογος</translation>
+        <translation type="vanished">Κατάλογος</translation>
     </message>
     <message>
-        <location line="+799"/>
-        <location line="+3263"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+733"/>
-        <location line="+143"/>
-        <location line="+297"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-938"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="+6"/>
         <source>Path</source>
         <translation>Διαδρομή</translation>
@@ -3130,133 +2709,96 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Κατάλογοι</translation>
     </message>
     <message>
-        <location line="-11137"/>
-        <location line="+11324"/>
         <source>Show/Hide Filters</source>
-        <translation>Εμφάνιση/Απόκρυψη φίλτρων</translation>
+        <translation type="vanished">Εμφάνιση/Απόκρυψη φίλτρων</translation>
     </message>
     <message>
-        <location line="-11704"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1140"/>
         <source>Virtual</source>
-        <translation>Εικονική</translation>
+        <translation type="vanished">Εικονική</translation>
     </message>
     <message>
-        <location line="+157"/>
-        <location line="+25"/>
-        <location line="+6650"/>
-        <location line="+25"/>
         <source>Expand 1 level, 2 levels, or collapse</source>
-        <translation>Επέκταση 1 επίπεδο, 2 επίπεδα ή σύμπτυξη</translation>
+        <translation type="vanished">Επέκταση 1 επίπεδο, 2 επίπεδα ή σύμπτυξη</translation>
     </message>
     <message>
-        <location line="-6611"/>
         <source>Search in file catalogs</source>
-        <translation>Αναζήτηση σε καταλόγους αρχείων</translation>
+        <translation type="vanished">Αναζήτηση σε καταλόγους αρχείων</translation>
     </message>
     <message>
-        <location line="+36"/>
         <source>Search in connected drives</source>
-        <translation>Αναζήτηση σε συνδεδεμένους δίσκους</translation>
+        <translation type="vanished">Αναζήτηση σε συνδεδεμένους δίσκους</translation>
     </message>
     <message>
-        <location line="+124"/>
         <source>Selection</source>
-        <translation>Επιλογή</translation>
+        <translation type="vanished">Επιλογή</translation>
     </message>
     <message>
-        <location line="+32"/>
         <source>Reset all filters</source>
-        <translation>Επαναφορά όλων των φίλτρων</translation>
+        <translation type="vanished">Επαναφορά όλων των φίλτρων</translation>
     </message>
     <message>
-        <location line="+197"/>
         <source>Show/Hide search criteria</source>
-        <translation>Εμφάνιση/Απόκρυψη κριτηρίων αναζήτησης</translation>
+        <translation type="vanished">Εμφάνιση/Απόκρυψη κριτηρίων αναζήτησης</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>Search criteria</source>
-        <translation>Κριτήρια αναζήτησης</translation>
+        <translation type="vanished">Κριτήρια αναζήτησης</translation>
     </message>
     <message>
         <source>Use the Text criteria in the Search</source>
         <translation type="vanished">Χρησιμοποιήστε τα κριτήρια κειμένου στην Αναζήτηση</translation>
     </message>
     <message>
-        <location line="+98"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-448"/>
         <source>File name</source>
-        <translation>Όνομα αρχείου</translation>
+        <translation type="vanished">Όνομα αρχείου</translation>
     </message>
     <message>
-        <location line="+120"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
-        <translation>Καθαρισμός κειμένου αναζήτησης από χαρακτήρες όπως _ - . ,</translation>
+        <translation type="vanished">Καθαρισμός κειμένου αναζήτησης από χαρακτήρες όπως _ - . ,</translation>
     </message>
     <message>
-        <location line="+78"/>
-        <location line="+4443"/>
-        <location line="+2463"/>
         <source>Stop</source>
-        <translation>Διακοπή</translation>
+        <translation type="vanished">Διακοπή</translation>
     </message>
     <message>
-        <location line="-6733"/>
-        <location line="+3"/>
         <source>Define how the search text should be used.</source>
-        <translation>Ορισμός τρόπου χρήσης του κειμένου αναζήτησης.</translation>
+        <translation type="vanished">Ορισμός τρόπου χρήσης του κειμένου αναζήτησης.</translation>
     </message>
     <message>
-        <location line="+117"/>
-        <location line="+1555"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>Ορισμός αν το κείμενο αναζήτησης θα χρησιμοποιηθεί μόνο σε ονόματα αρχείων, ή διαδρομές φακέλων, ή και στα δύο.</translation>
+        <translation type="vanished">Ορισμός αν το κείμενο αναζήτησης θα χρησιμοποιηθεί μόνο σε ονόματα αρχείων, ή διαδρομές φακέλων, ή και στα δύο.</translation>
     </message>
     <message>
-        <location line="-2047"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The results should match exactly the text (sensitive to capitalization of letters)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Τα αποτελέσματα πρέπει να ταιριάζουν ακριβώς με το κείμενο (ευαίσθητο στα κεφαλαία γράμματα)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Τα αποτελέσματα πρέπει να ταιριάζουν ακριβώς με το κείμενο (ευαίσθητο στα κεφαλαία γράμματα)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>case sensitive</source>
-        <translation>διάκριση πεζών-κεφαλαίων</translation>
+        <translation type="vanished">διάκριση πεζών-κεφαλαίων</translation>
     </message>
     <message>
-        <location line="+70"/>
         <source>exclude</source>
-        <translation>εξαίρεση</translation>
+        <translation type="vanished">εξαίρεση</translation>
     </message>
     <message>
-        <location line="+152"/>
         <source>File criteria</source>
-        <translation>Κριτήρια αρχείου</translation>
+        <translation type="vanished">Κριτήρια αρχείου</translation>
     </message>
     <message>
-        <location line="+695"/>
-        <location line="+706"/>
         <source>Choose to search duplicates based on the next criteria</source>
-        <translation>Επιλογή αναζήτησης διπλότυπων βάσει των επόμενων κριτηρίων</translation>
+        <translation type="vanished">Επιλογή αναζήτησης διπλότυπων βάσει των επόμενων κριτηρίων</translation>
     </message>
     <message>
-        <location line="-703"/>
         <source>Duplicates on</source>
-        <translation>Διπλότυπα σε</translation>
+        <translation type="vanished">Διπλότυπα σε</translation>
     </message>
     <message>
-        <location line="+95"/>
-        <location line="+709"/>
         <source>Date Modified</source>
-        <translation>Ημερομηνία τροποποίησης</translation>
+        <translation type="vanished">Ημερομηνία τροποποίησης</translation>
     </message>
     <message>
-        <location line="-98"/>
         <source>Differences on</source>
-        <translation>Διαφορές στις</translation>
+        <translation type="vanished">Διαφορές στις</translation>
     </message>
     <message>
         <source>Catalog 1</source>
@@ -3267,301 +2809,206 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Κατάλογος2</translation>
     </message>
     <message>
-        <location line="+1496"/>
         <source>Folder criteria</source>
-        <translation>Κριτήρια φακέλου</translation>
+        <translation type="vanished">Κριτήρια φακέλου</translation>
     </message>
     <message>
-        <location line="+175"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Επιλογή χρήσης ετικετών για φιλτράρισμα αποτελεσμάτων</translation>
+        <translation type="vanished">Επιλογή χρήσης ετικετών για φιλτράρισμα αποτελεσμάτων</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+395"/>
         <source>Tag</source>
-        <translation>Ετικέτα</translation>
+        <translation type="vanished">Ετικέτα</translation>
     </message>
     <message>
-        <location line="+147"/>
         <source>View more statitics about the results</source>
-        <translation>Προβολή περισσότερων στατιστικών για τα αποτελέσματα</translation>
+        <translation type="vanished">Προβολή περισσότερων στατιστικών για τα αποτελέσματα</translation>
     </message>
     <message>
-        <location line="+140"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-469"/>
         <source>Select...</source>
-        <translation>Επιλογή...</translation>
+        <translation type="vanished">Επιλογή...</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+29"/>
         <source>Rename (KRename)</source>
-        <translation>Μετονομασία (KRename)</translation>
+        <translation type="vanished">Μετονομασία (KRename)</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-729"/>
-        <location line="+735"/>
         <source>Move to Trash</source>
-        <translation>Μετακίνηση στα απορρίμματα</translation>
+        <translation type="vanished">Μετακίνηση στα απορρίμματα</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Run process on all results</source>
-        <translation>Εκτέλεση διεργασίας σε όλα τα αποτελέσματα</translation>
+        <translation type="vanished">Εκτέλεση διεργασίας σε όλα τα αποτελέσματα</translation>
     </message>
     <message>
-        <location line="+139"/>
         <source>Show/Hide search history</source>
-        <translation>Εμφάνιση/Απόκρυψη ιστορικού αναζήτησης</translation>
+        <translation type="vanished">Εμφάνιση/Απόκρυψη ιστορικού αναζήτησης</translation>
     </message>
     <message>
-        <location line="+31"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1343"/>
-        <location line="+13"/>
         <source>Search history</source>
-        <translation>Ιστορικό αναζήτησης</translation>
+        <translation type="vanished">Ιστορικό αναζήτησης</translation>
     </message>
     <message>
-        <location line="+199"/>
         <source>Catalogs list</source>
-        <translation>Λίστα καταλόγων</translation>
+        <translation type="vanished">Λίστα καταλόγων</translation>
     </message>
     <message>
-        <location line="+61"/>
         <source>Snapshot</source>
-        <translation>Στιγμιότυπο</translation>
+        <translation type="vanished">Στιγμιότυπο</translation>
     </message>
     <message>
-        <location line="+175"/>
         <source>Used</source>
-        <translation>Χρησιμοποιημένος</translation>
+        <translation type="vanished">Χρησιμοποιημένος</translation>
     </message>
     <message>
-        <location line="+150"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+634"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Device Type</source>
-        <translation>Τύπος συσκευής</translation>
+        <translation type="vanished">Τύπος συσκευής</translation>
     </message>
     <message>
-        <location line="+101"/>
         <source>The change will be applied only when Saving</source>
-        <translation>Η αλλαγή θα εφαρμοστεί μόνο κατά την αποθήκευση</translation>
+        <translation type="vanished">Η αλλαγή θα εφαρμοστεί μόνο κατά την αποθήκευση</translation>
     </message>
     <message>
         <source>Include Hidden Files</source>
         <translation type="vanished">Συμπερίληψη κρυφών αρχείων</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1017"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+862"/>
-        <location line="+594"/>
-        <location line="+14"/>
-        <location line="+20"/>
         <source>Include Metadata</source>
-        <translation>Συμπερίληψη μεταδεδομένων</translation>
+        <translation type="vanished">Συμπερίληψη μεταδεδομένων</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+150"/>
         <source>is full device</source>
-        <translation>είναι πλήρης συσκευή</translation>
+        <translation type="vanished">είναι πλήρης συσκευή</translation>
     </message>
     <message>
-        <location line="+156"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-980"/>
         <source>Storage ID</source>
-        <translation>ID αποθήκευσης</translation>
+        <translation type="vanished">ID αποθήκευσης</translation>
     </message>
     <message>
-        <location line="+38"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+16"/>
         <source>Comment 1</source>
-        <translation>Σχόλιο 1</translation>
+        <translation type="vanished">Σχόλιο 1</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 2</source>
-        <translation>Σχόλιο 2</translation>
+        <translation type="vanished">Σχόλιο 2</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 3</source>
-        <translation>Σχόλιο 3</translation>
+        <translation type="vanished">Σχόλιο 3</translation>
     </message>
     <message>
-        <location line="-965"/>
-        <location line="+991"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update the selected catalog&apos;s files, if the device is available&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ενημέρωση αρχείων του επιλεγμένου καταλόγου, αν η συσκευή είναι διαθέσιμη&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ενημέρωση αρχείων του επιλεγμένου καταλόγου, αν η συσκευή είναι διαθέσιμη&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+115"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-6"/>
         <source>Brand</source>
-        <translation>Μάρκα</translation>
+        <translation type="vanished">Μάρκα</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Model</source>
-        <translation>Μοντέλο</translation>
+        <translation type="vanished">Μοντέλο</translation>
     </message>
     <message>
-        <location line="+129"/>
         <source>Save</source>
-        <translation>Αποθήκευση</translation>
+        <translation type="vanished">Αποθήκευση</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location line="+3286"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1171"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+340"/>
-        <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-114"/>
-        <location line="+107"/>
-        <location line="+9"/>
-        <location line="+127"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-318"/>
-        <location line="+18"/>
-        <location line="+49"/>
         <source>Cancel</source>
-        <translation>Ακύρωση</translation>
+        <translation type="vanished">Ακύρωση</translation>
     </message>
     <message>
-        <location line="-4375"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update all the catalogs that are active, if the device is available.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ενημέρωση όλων των καταλόγων που είναι ενεργοί, αν η συσκευή είναι διαθέσιμη.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ενημέρωση όλων των καταλόγων που είναι ενεργοί, αν η συσκευή είναι διαθέσιμη.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-4718"/>
-        <location line="+832"/>
-        <location line="+1963"/>
-        <location line="+937"/>
         <source>Use the criteria in the Search</source>
-        <translation>Χρήση κριτηρίων αναζήτησης</translation>
+        <translation type="vanished">Χρήση κριτηρίων αναζήτησης</translation>
     </message>
     <message>
-        <location line="-3672"/>
         <source>Clear the search text</source>
-        <translation>Εκκαθάριση κειμένου αναζήτησης</translation>
+        <translation type="vanished">Εκκαθάριση κειμένου αναζήτησης</translation>
     </message>
     <message>
-        <location line="+341"/>
         <source>Regex</source>
-        <translation>Regex</translation>
+        <translation type="vanished">Regex</translation>
     </message>
     <message>
-        <location line="+4071"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1947"/>
         <source>Keep last 10</source>
-        <translation>Διατήρηση τελευταίων 10</translation>
+        <translation type="vanished">Διατήρηση τελευταίων 10</translation>
     </message>
     <message>
         <source>Excluded folders from this catalog</source>
         <translation type="vanished">Εξαιρεμένοι φάκελοι από αυτόν τον κατάλογο</translation>
     </message>
     <message>
-        <location line="+3290"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>Διαδρομή φακέλου ή μοτίβο προς εξαίρεση</translation>
+        <translation type="vanished">Διαδρομή φακέλου ή μοτίβο προς εξαίρεση</translation>
     </message>
     <message>
-        <location line="-2445"/>
-        <location line="+2083"/>
-        <location line="+393"/>
         <source>Add</source>
-        <translation>Προσθήκη</translation>
+        <translation type="vanished">Προσθήκη</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2083"/>
         <source>Exclude folders or files</source>
-        <translation>Εξαίρεση φακέλων ή αρχείων</translation>
+        <translation type="vanished">Εξαίρεση φακέλων ή αρχείων</translation>
     </message>
     <message>
-        <location line="-1358"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Import a list of volumes from VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Εισαγωγή λίστας τόμων από VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Εισαγωγή λίστας τόμων από VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>&lt;&lt;</source>
-        <translation>&lt;&lt;</translation>
+        <translation type="vanished">&lt;&lt;</translation>
     </message>
     <message>
-        <location line="+79"/>
         <source>Display the *Physical Group* and its related Devices.</source>
-        <translation>Εμφάνιση της *Φυσικής ομάδας* και των σχετικών συσκευών.</translation>
+        <translation type="vanished">Εμφάνιση της *Φυσικής ομάδας* και των σχετικών συσκευών.</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Virtual Groups* and their related Devices.</source>
-        <translation>Εμφάνιση των *Εικονικών ομάδων* και των σχετικών συσκευών.</translation>
+        <translation type="vanished">Εμφάνιση των *Εικονικών ομάδων* και των σχετικών συσκευών.</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Storage* devices (if unticked, the Catalogs would be hidden too).</source>
-        <translation>Εμφάνιση των συσκευών *Αποθήκευσης* (αν δεν είναι επιλεγμένο, οι κατάλογοι θα είναι κρυφοί επίσης).</translation>
+        <translation type="vanished">Εμφάνιση των συσκευών *Αποθήκευσης* (αν δεν είναι επιλεγμένο, οι κατάλογοι θα είναι κρυφοί επίσης).</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>Display the *Catalog* devices.</source>
-        <translation>Εμφάνιση των συσκευών *Καταλόγου*.</translation>
+        <translation type="vanished">Εμφάνιση των συσκευών *Καταλόγου*.</translation>
     </message>
     <message>
-        <location line="+68"/>
         <source>Create and insert a new Virtual Group device at the top of the hierarchy, and open the Edit panel.</source>
-        <translation>Δημιουργία και εισαγωγή νέας συσκευής εικονικής ομάδας στην κορυφή της ιεραρχίας και άνοιγμα του πάνελ επεξεργασίας.</translation>
+        <translation type="vanished">Δημιουργία και εισαγωγή νέας συσκευής εικονικής ομάδας στην κορυφή της ιεραρχίας και άνοιγμα του πάνελ επεξεργασίας.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create and insert a new Virtual device under the selected device in the hierarchy, and open the Edit panel.</source>
-        <translation>Δημιουργία και εισαγωγή νέας εικονικής συσκευής κάτω από την επιλεγμένη συσκευή στην ιεραρχία και άνοιγμα του πάνελ επεξεργασίας.</translation>
+        <translation type="vanished">Δημιουργία και εισαγωγή νέας εικονικής συσκευής κάτω από την επιλεγμένη συσκευή στην ιεραρχία και άνοιγμα του πάνελ επεξεργασίας.</translation>
     </message>
     <message>
-        <location line="+210"/>
-        <location line="+1559"/>
-        <location line="+845"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
-        <location line="+94"/>
-        <location line="+38"/>
         <source>Number of Files</source>
-        <translation>Αριθμός αρχείων</translation>
+        <translation type="vanished">Αριθμός αρχείων</translation>
     </message>
     <message>
-        <location line="-2301"/>
         <source>Click to open the file</source>
-        <translation>Κλικ για άνοιγμα του αρχείου</translation>
+        <translation type="vanished">Κλικ για άνοιγμα του αρχείου</translation>
     </message>
     <message>
-        <location line="+37"/>
         <source>Display folders</source>
-        <translation>Εμφάνιση φακέλων</translation>
+        <translation type="vanished">Εμφάνιση φακέλων</translation>
     </message>
     <message>
         <source>Directory</source>
         <translation type="vanished">Κατάλογος</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Order folders first</source>
-        <translation>Ταξινόμηση φακέλων πρώτα</translation>
+        <translation type="vanished">Ταξινόμηση φακέλων πρώτα</translation>
     </message>
     <message>
         <source>and all sub-folders</source>
         <translation type="vanished">και όλοι οι υποφάκελοι</translation>
     </message>
     <message>
-        <location line="+131"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-245"/>
-        <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3569,29 +3016,24 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Δημιουργία</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Create a catalog</source>
-        <translation>Δημιουργία καταλόγου</translation>
+        <translation type="vanished">Δημιουργία καταλόγου</translation>
     </message>
     <message>
-        <location line="+367"/>
         <source>2- </source>
-        <translation>2- </translation>
+        <translation type="vanished">2- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select Content options</source>
-        <translation>Επιλογή ρυθμίσεων περιεχομένου</translation>
+        <translation type="vanished">Επιλογή ρυθμίσεων περιεχομένου</translation>
     </message>
     <message>
-        <location line="+2140"/>
         <source>Include empty</source>
-        <translation>Συμπερίληψη κενών</translation>
+        <translation type="vanished">Συμπερίληψη κενών</translation>
     </message>
     <message>
-        <location line="+1345"/>
         <source>Images folder</source>
-        <translation>Φάκελος εικόνων</translation>
+        <translation type="vanished">Φάκελος εικόνων</translation>
     </message>
     <message>
         <source>include File Type</source>
@@ -3602,15 +3044,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Άλλες επιλογές</translation>
     </message>
     <message>
-        <location line="-5401"/>
-        <location line="+2073"/>
         <source>Include Hidden files</source>
-        <translation>Συμπερίληψη κρυφών αρχείων</translation>
+        <translation type="vanished">Συμπερίληψη κρυφών αρχείων</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Follow symbolic links</source>
-        <translation>Ακολουθία συμβολικών συνδέσμων</translation>
+        <translation type="vanished">Ακολουθία συμβολικών συνδέσμων</translation>
     </message>
     <message>
         <source>Directories to exclude from catalogs</source>
@@ -3621,637 +3060,454 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Προσθήκη καταλόγου προς εξαίρεση</translation>
     </message>
     <message>
-        <location line="-498"/>
         <source>3- </source>
-        <translation>3- </translation>
+        <translation type="vanished">3- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Define &amp; Create catalog</source>
-        <translation>Ορισμός &amp; Δημιουργία καταλόγου</translation>
+        <translation type="vanished">Ορισμός &amp; Δημιουργία καταλόγου</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>Select Storage</source>
-        <translation>Επιλογή αποθήκευσης</translation>
+        <translation type="vanished">Επιλογή αποθήκευσης</translation>
     </message>
     <message>
-        <location line="+25"/>
         <source>Add a new storage device</source>
-        <translation>Προσθήκη νέας συσκευής αποθήκευσης</translation>
+        <translation type="vanished">Προσθήκη νέας συσκευής αποθήκευσης</translation>
     </message>
     <message>
-        <location line="+1156"/>
         <source>Graphic Start Date</source>
-        <translation>Ημερομηνία έναρξης γραφικών</translation>
+        <translation type="vanished">Ημερομηνία έναρξης γραφικών</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>Select date</source>
-        <translation>Επιλογή ημερομηνίας</translation>
+        <translation type="vanished">Επιλογή ημερομηνίας</translation>
     </message>
     <message>
-        <location line="+2496"/>
         <source>Language &amp; Theme</source>
-        <translation>Γλώσσα &amp; Θέμα</translation>
+        <translation type="vanished">Γλώσσα &amp; Θέμα</translation>
     </message>
     <message>
-        <location line="-5686"/>
-        <location line="+2007"/>
         <source>Add Storage</source>
-        <translation>Προσθήκη αποθήκευσης</translation>
+        <translation type="vanished">Προσθήκη αποθήκευσης</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Enter the Name of the new catalog</source>
-        <translation>Εισαγωγή ονόματος του νέου καταλόγου</translation>
+        <translation type="vanished">Εισαγωγή ονόματος του νέου καταλόγου</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>NewCatalog</source>
-        <translation>Νέος κατάλογος</translation>
+        <translation type="vanished">Νέος κατάλογος</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Enter a name for your new catalog</source>
-        <translation>Εισαγωγή ονόματος για τον νέο κατάλογό σας</translation>
+        <translation type="vanished">Εισαγωγή ονόματος για τον νέο κατάλογό σας</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+2224"/>
         <source>Generate</source>
-        <translation>Δημιουργία</translation>
+        <translation type="vanished">Δημιουργία</translation>
     </message>
     <message>
-        <location line="-2182"/>
         <source>Launch the cataloging and save it to a file</source>
-        <translation>Εκκίνηση καταλογογράφησης και αποθήκευση σε αρχείο</translation>
+        <translation type="vanished">Εκκίνηση καταλογογράφησης και αποθήκευση σε αρχείο</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Create Catalog</source>
-        <translation>Δημιουργία καταλόγου</translation>
+        <translation type="vanished">Δημιουργία καταλόγου</translation>
     </message>
     <message>
-        <location line="+357"/>
         <source>1- </source>
-        <translation>1- </translation>
+        <translation type="vanished">1- </translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select Source path</source>
-        <translation>Επιλογή διαδρομής πηγής</translation>
+        <translation type="vanished">Επιλογή διαδρομής πηγής</translation>
     </message>
     <message>
-        <location line="-1328"/>
         <source>Tree options</source>
-        <translation>Επιλογές δέντρου</translation>
+        <translation type="vanished">Επιλογές δέντρου</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Physical Group</source>
-        <translation>Φυσική ομάδα</translation>
+        <translation type="vanished">Φυσική ομάδα</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Virtual Groups</source>
-        <translation>Εικονικές ομάδες</translation>
+        <translation type="vanished">Εικονικές ομάδες</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Insert Virtual Group</source>
-        <translation>Εισαγωγή εικονικής ομάδας</translation>
+        <translation type="vanished">Εισαγωγή εικονικής ομάδας</translation>
     </message>
     <message>
-        <location line="-1656"/>
         <source>View</source>
-        <translation>Προβολή</translation>
+        <translation type="vanished">Προβολή</translation>
     </message>
     <message>
-        <location line="-19"/>
         <source>Storage list</source>
-        <translation>Λίστα αποθήκευσης</translation>
+        <translation type="vanished">Λίστα αποθήκευσης</translation>
     </message>
     <message>
-        <location line="+558"/>
         <source>Catalog fields</source>
-        <translation>Πεδία καταλόγου</translation>
+        <translation type="vanished">Πεδία καταλόγου</translation>
     </message>
     <message>
-        <location line="+434"/>
-        <location line="+28"/>
         <source>Free Space</source>
-        <translation>Ελεύθερος χώρος</translation>
+        <translation type="vanished">Ελεύθερος χώρος</translation>
     </message>
     <message>
-        <location line="-242"/>
         <source>Device Picture</source>
-        <translation>Εικόνα συσκευής</translation>
+        <translation type="vanished">Εικόνα συσκευής</translation>
     </message>
     <message>
-        <location line="-694"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>Καταγραφή τιμών όλων των συσκευών για στατιστικά στη πλήρη συλλογή.</translation>
+        <translation type="vanished">Καταγραφή τιμών όλων των συσκευών για στατιστικά στη πλήρη συλλογή.</translation>
     </message>
     <message>
-        <location line="+839"/>
         <source>Storage fields</source>
-        <translation>Πεδία αποθήκευσης</translation>
+        <translation type="vanished">Πεδία αποθήκευσης</translation>
     </message>
     <message>
-        <location line="+5007"/>
         <source>Katalog Colors</source>
         <extracomment>With some custom colors, for desktop light or dark theme.</extracomment>
         <translatorcomment>Με ορισμένα προσαρμοσμένα χρώματα, για ανοιχτό ή σκούρο θέμα επιφάνειας εργασίας.</translatorcomment>
-        <translation>Χρώματα του Katalog</translation>
+        <translation type="vanished">Χρώματα του Katalog</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>Keep records of files and size for Statistics</source>
-        <translation>Διατήρηση αρχείων αρχείων και μεγέθους για στατιστικά στοιχεία</translation>
+        <translation type="vanished">Διατήρηση αρχείων αρχείων και μεγέθους για στατιστικά στοιχεία</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Icons</source>
-        <translation>Εικονίδια</translation>
+        <translation type="vanished">Εικονίδια</translation>
     </message>
     <message>
-        <location line="-20"/>
         <source>Use bigger icon size</source>
-        <translation>Χρήση μεγαλύτερου μεγέθους εικονιδίων</translation>
+        <translation type="vanished">Χρήση μεγαλύτερου μεγέθους εικονιδίων</translation>
     </message>
     <message>
-        <location line="-649"/>
         <source>Load last catalog to Explore</source>
-        <translation>Φόρτωση τελευταίου καταλόγου για εξερεύνηση</translation>
+        <translation type="vanished">Φόρτωση τελευταίου καταλόγου για εξερεύνηση</translation>
     </message>
     <message>
-        <location line="+279"/>
         <source>Database Name</source>
-        <translation>Όνομα βάσης δεδομένων</translation>
+        <translation type="vanished">Όνομα βάσης δεδομένων</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>User Name</source>
-        <translation>Όνομα χρήστη</translation>
+        <translation type="vanished">Όνομα χρήστη</translation>
     </message>
     <message>
-        <location line="-16"/>
         <source>Host Name</source>
-        <translation>Όνομα κεντρικού υπολογιστή</translation>
+        <translation type="vanished">Όνομα κεντρικού υπολογιστή</translation>
     </message>
     <message>
-        <location line="-473"/>
         <source>Create a new database file</source>
-        <translation>Δημιουργία νέου αρχείου βάσης δεδομένων</translation>
+        <translation type="vanished">Δημιουργία νέου αρχείου βάσης δεδομένων</translation>
     </message>
     <message>
-        <location line="+366"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+1"/>
         <source>Hosted</source>
-        <translation>Φιλοξενούμενη</translation>
+        <translation type="vanished">Φιλοξενούμενη</translation>
     </message>
     <message>
-        <location line="-41"/>
         <source>Data management</source>
-        <translation>Διαχείριση δεδομένων</translation>
+        <translation type="vanished">Διαχείριση δεδομένων</translation>
     </message>
     <message>
-        <location line="-10400"/>
-        <location line="+5740"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
         <source>Select the path</source>
-        <translation>Επιλογή διαδρομής</translation>
+        <translation type="vanished">Επιλογή διαδρομής</translation>
     </message>
     <message>
-        <location line="-8248"/>
-        <location line="+5540"/>
-        <location line="+200"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
-        <location line="+479"/>
-        <location line="+2377"/>
-        <location line="+89"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-65"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-83"/>
-        <location line="+214"/>
-        <location line="+5"/>
         <source>Select</source>
-        <translation>Επιλογή</translation>
+        <translation type="vanished">Επιλογή</translation>
     </message>
     <message>
-        <location line="-11478"/>
-        <location line="+6893"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+310"/>
-        <location line="+2658"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+15"/>
-        <location line="+2"/>
         <source>Storage</source>
-        <translation>Αποθήκευση</translation>
+        <translation type="vanished">Αποθήκευση</translation>
     </message>
     <message>
-        <location line="+3464"/>
         <source>New</source>
-        <translation>Νέο</translation>
+        <translation type="vanished">Νέο</translation>
     </message>
     <message>
-        <location line="-5119"/>
-        <location line="+261"/>
         <source>Devices</source>
-        <translation>Συσκευές</translation>
+        <translation type="vanished">Συσκευές</translation>
     </message>
     <message>
-        <location line="+38"/>
-        <location line="+722"/>
-        <location line="+28"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+0"/>
         <source>Total Space</source>
-        <translation>Συνολικός χώρος</translation>
+        <translation type="vanished">Συνολικός χώρος</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>%</source>
-        <translation>%</translation>
+        <translation type="vanished">%</translation>
     </message>
     <message>
-        <location line="+3018"/>
-        <location line="+287"/>
         <source>Reload</source>
-        <translation>Επαναφόρτωση</translation>
+        <translation type="vanished">Επαναφόρτωση</translation>
     </message>
     <message>
-        <location line="-363"/>
         <source>Statistics</source>
-        <translation>Στατιστικά</translation>
+        <translation type="vanished">Στατιστικά</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>View collection statistics</source>
-        <translation>Προβολή στατιστικών συλλογής</translation>
+        <translation type="vanished">Προβολή στατιστικών συλλογής</translation>
     </message>
     <message>
-        <location line="+150"/>
         <source>Type of data</source>
-        <translation>Τύπος δεδομένων</translation>
+        <translation type="vanished">Τύπος δεδομένων</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select the type of data</source>
-        <translation>Επιλογή τύπου δεδομένων</translation>
+        <translation type="vanished">Επιλογή τύπου δεδομένων</translation>
     </message>
     <message>
-        <location line="-115"/>
         <source>Edit the file storing all records</source>
-        <translation>Επεξεργασία αρχείου που αποθηκεύει όλες τις εγγραφές</translation>
+        <translation type="vanished">Επεξεργασία αρχείου που αποθηκεύει όλες τις εγγραφές</translation>
     </message>
     <message>
-        <location line="-1642"/>
         <source>Add Virtual</source>
-        <translation>Προσθήκη εικονικής</translation>
+        <translation type="vanished">Προσθήκη εικονικής</translation>
     </message>
     <message>
-        <location line="-1698"/>
         <source>Edit List</source>
-        <translation>Επεξεργασία λίστας</translation>
+        <translation type="vanished">Επεξεργασία λίστας</translation>
     </message>
     <message>
-        <location line="+123"/>
-        <location line="+4290"/>
         <source>Full Table</source>
-        <translation>Πλήρης πίνακας</translation>
+        <translation type="vanished">Πλήρης πίνακας</translation>
     </message>
     <message>
-        <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+528"/>
         <source>Device Name</source>
-        <translation>Όνομα συσκευής</translation>
+        <translation type="vanished">Όνομα συσκευής</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Parent name (ID)</source>
-        <translation>Όνομα γονέα (ID)</translation>
+        <translation type="vanished">Όνομα γονέα (ID)</translation>
     </message>
     <message>
-        <location line="-26"/>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1"/>
         <source>Device ID</source>
-        <translation>ID συσκευής</translation>
+        <translation type="vanished">ID συσκευής</translation>
     </message>
     <message>
-        <location line="+2877"/>
         <source>Edit Statistics</source>
-        <translation>Επεξεργασία στατιστικών</translation>
+        <translation type="vanished">Επεξεργασία στατιστικών</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Reload the file storing all records</source>
-        <translation>Επαναφόρτωση αρχείου που αποθηκεύει όλες τις εγγραφές</translation>
+        <translation type="vanished">Επαναφόρτωση αρχείου που αποθηκεύει όλες τις εγγραφές</translation>
     </message>
     <message>
-        <location line="+126"/>
         <source>Display each value</source>
-        <translation>Εμφάνιση κάθε τιμής</translation>
+        <translation type="vanished">Εμφάνιση κάθε τιμής</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>Tags</source>
-        <translation>Ετικέτες</translation>
+        <translation type="vanished">Ετικέτες</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Προσθήκη ετικετών σε φακέλους για αναζήτηση και στατιστικά</translation>
+        <translation type="vanished">Προσθήκη ετικετών σε φακέλους για αναζήτηση και στατιστικά</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Προσθήκη ετικέτας σε αυτόν τον φάκελο</translation>
+        <translation type="vanished">Προσθήκη ετικέτας σε αυτόν τον φάκελο</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Προσθήκη ετικέτας στον φάκελο</translation>
+        <translation type="vanished">Προσθήκη ετικέτας στον φάκελο</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Τρέχοντες φάκελοι και ετικέτες</translation>
+        <translation type="vanished">Τρέχοντες φάκελοι και ετικέτες</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Επιλογή ετικέτας</translation>
+        <translation type="vanished">Επιλογή ετικέτας</translation>
     </message>
     <message>
-        <location line="+20"/>
-        <location line="+24"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-144"/>
         <source>Select a folder</source>
-        <translation>Επιλογή φακέλου</translation>
+        <translation type="vanished">Επιλογή φακέλου</translation>
     </message>
     <message>
-        <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Υπάρχουσες ετικέτες</translation>
+        <translation type="vanished">Υπάρχουσες ετικέτες</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Επαναφόρτωση αρχείου που αποθηκεύει τις ετικέτες</translation>
+        <translation type="vanished">Επαναφόρτωση αρχείου που αποθηκεύει τις ετικέτες</translation>
     </message>
     <message>
-        <location line="+1017"/>
         <source>Link name</source>
-        <translation>Όνομα συνδέσμου</translation>
+        <translation type="vanished">Όνομα συνδέσμου</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Create link</source>
-        <translation>Δημιουργία συνδέσμου</translation>
+        <translation type="vanished">Δημιουργία συνδέσμου</translation>
     </message>
     <message>
-        <location line="-595"/>
         <source>Catalog Links</source>
-        <translation>Σύνδεσμοι καταλόγου</translation>
+        <translation type="vanished">Σύνδεσμοι καταλόγου</translation>
     </message>
     <message>
-        <location line="-3461"/>
-        <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>Διαδρομή ή όνομα προς εξαίρεση</translation>
+        <translation type="vanished">Διαδρομή ή όνομα προς εξαίρεση</translation>
     </message>
     <message>
-        <location line="+1139"/>
         <source>Linked</source>
-        <translation>Συνδεδεμένο</translation>
+        <translation type="vanished">Συνδεδεμένο</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Unlinked</source>
-        <translation>Μη συνδεδεμένο</translation>
+        <translation type="vanished">Μη συνδεδεμένο</translation>
     </message>
     <message>
-        <location line="+161"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-41"/>
-        <location line="+8"/>
-        <location line="+7"/>
-        <location line="+3"/>
-        <location line="+31"/>
-        <location line="+7"/>
-        <location line="+10"/>
-        <location line="+7"/>
-        <location line="+5"/>
         <source>Export</source>
-        <translation>Εξαγωγή</translation>
+        <translation type="vanished">Εξαγωγή</translation>
     </message>
     <message>
-        <location line="+297"/>
         <source>Update catalogs</source>
-        <translation>Ενημέρωση καταλόγων</translation>
+        <translation type="vanished">Ενημέρωση καταλόγων</translation>
     </message>
     <message>
         <source>Replicate directories</source>
         <translation type="vanished">Αντιγραφή καταλόγων</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
-        <location line="+1272"/>
-        <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>Προεπισκόπηση αντιγράφου ασφαλείας</translation>
+        <translation type="vanished">Προεπισκόπηση αντιγράφου ασφαλείας</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1293"/>
-        <location line="+283"/>
-        <location line="+993"/>
-        <location line="+14"/>
         <source>Run Backup</source>
-        <translation>Εκτέλεση αντιγράφου ασφαλείας</translation>
+        <translation type="vanished">Εκτέλεση αντιγράφου ασφαλείας</translation>
     </message>
     <message>
-        <location line="+76"/>
-        <location line="+53"/>
         <source>Load Catalogs</source>
-        <translation>Φόρτωση καταλόγων</translation>
+        <translation type="vanished">Φόρτωση καταλόγων</translation>
     </message>
     <message>
-        <location line="-37"/>
-        <location line="+53"/>
         <source>without links</source>
-        <translation>χωρίς συνδέσμους</translation>
+        <translation type="vanished">χωρίς συνδέσμους</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Strict copy</source>
-        <translation>Αυστηρή αντιγραφή</translation>
+        <translation type="vanished">Αυστηρή αντιγραφή</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Scan source drive directly</source>
-        <translation>Σάρωση μονάδας δίσκου προέλευσης απευθείας</translation>
+        <translation type="vanished">Σάρωση μονάδας δίσκου προέλευσης απευθείας</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-78"/>
         <source>On conflict</source>
-        <translation>Σε σύγκρουση</translation>
+        <translation type="vanished">Σε σύγκρουση</translation>
     </message>
     <message>
-        <location line="+11"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2419"/>
-        <location line="+1658"/>
         <source>Skip</source>
-        <translation>Παράλειψη</translation>
+        <translation type="vanished">Παράλειψη</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Rename oldest</source>
-        <translation>Μετονομασία παλαιότερου</translation>
+        <translation type="vanished">Μετονομασία παλαιότερου</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+486"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-362"/>
         <source>Settings</source>
-        <translation>Ρυθμίσεις</translation>
+        <translation type="vanished">Ρυθμίσεις</translation>
     </message>
     <message>
-        <location line="+521"/>
-        <location line="+29"/>
         <source>Version</source>
-        <translation>Έκδοση</translation>
+        <translation type="vanished">Έκδοση</translation>
     </message>
     <message>
-        <location line="+29"/>
         <source>Release Notes</source>
-        <translation>Σημειώσεις έκδοσης</translation>
+        <translation type="vanished">Σημειώσεις έκδοσης</translation>
     </message>
     <message>
-        <location line="-437"/>
-        <location line="+57"/>
         <source>(Changing requires to restart)</source>
-        <translation>(Η αλλαγή απαιτεί επανεκκίνηση)</translation>
+        <translation type="vanished">(Η αλλαγή απαιτεί επανεκκίνηση)</translation>
     </message>
     <message>
-        <location line="-371"/>
         <source>Data mode &quot;Memory&quot;</source>
-        <translation>Λειτουργία δεδομένων &quot;Μνήμη&quot;</translation>
+        <translation type="vanished">Λειτουργία δεδομένων &quot;Μνήμη&quot;</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Select and read folder</source>
-        <translation>Επιλογή και ανάγνωση φακέλου</translation>
+        <translation type="vanished">Επιλογή και ανάγνωση φακέλου</translation>
     </message>
     <message>
-        <location line="+132"/>
         <source>Preload last catalogs</source>
-        <translation>Προφόρτωση τελευταίων καταλόγων</translation>
+        <translation type="vanished">Προφόρτωση τελευταίων καταλόγων</translation>
     </message>
     <message>
-        <location line="-13"/>
         <source>Start up</source>
-        <translation>Εκκίνηση</translation>
+        <translation type="vanished">Εκκίνηση</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>Back up</source>
-        <translation>Αντίγραφο ασφαλείας</translation>
+        <translation type="vanished">Αντίγραφο ασφαλείας</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Data mode &quot;SQLite local file&quot;</source>
-        <translation>Λειτουργία δεδομένων &quot;SQLite τοπικό αρχείο&quot;</translation>
+        <translation type="vanished">Λειτουργία δεδομένων &quot;SQLite τοπικό αρχείο&quot;</translation>
     </message>
     <message>
-        <location line="-3473"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>Εφαρμογή επιλογών στο δέντρο συσκευών επιλογής.</translation>
+        <translation type="vanished">Εφαρμογή επιλογών στο δέντρο συσκευών επιλογής.</translation>
     </message>
     <message>
-        <location line="+772"/>
         <source>Catalog Parameters</source>
-        <translation>Παράμετροι καταλόγου</translation>
+        <translation type="vanished">Παράμετροι καταλόγου</translation>
     </message>
     <message>
-        <location line="+141"/>
         <source>catalog is for the full device</source>
-        <translation>Ο κατάλογος αφορά την πλήρη συσκευή</translation>
+        <translation type="vanished">Ο κατάλογος αφορά την πλήρη συσκευή</translation>
     </message>
     <message>
-        <location line="+57"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>Δημιουργήστε ένα όνομα καταλόγου με βάση τη διαδρομή.</translation>
+        <translation type="vanished">Δημιουργήστε ένα όνομα καταλόγου με βάση τη διαδρομή.</translation>
     </message>
     <message>
-        <location line="+523"/>
         <source>Type of source</source>
-        <translation>Τύπος πηγής</translation>
+        <translation type="vanished">Τύπος πηγής</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Local drive</source>
-        <translation>Τοπικός δίσκος</translation>
+        <translation type="vanished">Τοπικός δίσκος</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Samba share</source>
-        <translation>Κοινόχρηστος φάκελος Samba</translation>
+        <translation type="vanished">Κοινόχρηστος φάκελος Samba</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>IP address</source>
-        <translation>Διεύθυνση IP</translation>
+        <translation type="vanished">Διεύθυνση IP</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>Username</source>
-        <translation>Όνομα χρήστη</translation>
+        <translation type="vanished">Όνομα χρήστη</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Connection settings</source>
-        <translation>Ρυθμίσεις σύνδεσης</translation>
+        <translation type="vanished">Ρυθμίσεις σύνδεσης</translation>
     </message>
     <message>
-        <location line="-101"/>
         <source>Verify connection</source>
-        <translation>Επαλήθευση σύνδεσης</translation>
+        <translation type="vanished">Επαλήθευση σύνδεσης</translation>
     </message>
     <message>
-        <location line="+387"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1109"/>
-        <location line="+347"/>
-        <location line="+764"/>
         <source>Source</source>
-        <translation>Πηγή</translation>
+        <translation type="vanished">Πηγή</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>all records</source>
-        <translation>όλες οι εγγραφές</translation>
+        <translation type="vanished">όλες οι εγγραφές</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-71"/>
         <source>updates only</source>
-        <translation>μόνο ενημερώσεις</translation>
+        <translation type="vanished">μόνο ενημερώσεις</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>snapshots only</source>
-        <translation>μόνο στιγμιότυπα</translation>
+        <translation type="vanished">μόνο στιγμιότυπα</translation>
     </message>
     <message>
         <source>BackUp</source>
@@ -4262,404 +3518,284 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Σύνδεσμοι αντιγράφων ασφαλείας για συσκευή</translation>
     </message>
     <message>
-        <location line="-5967"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
-        <location line="+5743"/>
         <source>Device</source>
-        <translation>Συσκευή</translation>
+        <translation type="vanished">Συσκευή</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reload links and refresh statistics for the selected device.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Επαναφόρτωση συνδέσμων και ανανέωση στατιστικών για την επιλεγμένη συσκευή.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Επαναφόρτωση συνδέσμων και ανανέωση στατιστικών για την επιλεγμένη συσκευή.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Delete selected</source>
         <translation type="vanished">Διαγραφή επιλεγμένων</translation>
     </message>
     <message>
-        <location line="+265"/>
         <source>Create new link</source>
-        <translation>Δημιουργία νέου συνδέσμου</translation>
+        <translation type="vanished">Δημιουργία νέου συνδέσμου</translation>
     </message>
     <message>
-        <location line="-193"/>
         <source>Coverage</source>
-        <translation>Κάλυψη</translation>
+        <translation type="vanished">Κάλυψη</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>as Source</source>
-        <translation>ως πηγή</translation>
+        <translation type="vanished">ως πηγή</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>as Target</source>
-        <translation>ως προορισμός</translation>
+        <translation type="vanished">ως προορισμός</translation>
     </message>
     <message>
-        <location line="+660"/>
         <source>Select Source catalog</source>
-        <translation>Επιλογή καταλόγου πηγής</translation>
+        <translation type="vanished">Επιλογή καταλόγου πηγής</translation>
     </message>
     <message>
         <source>Load Source Catalogs</source>
         <translation type="vanished">Φόρτωση καταλόγων πηγής</translation>
     </message>
     <message>
-        <location line="+53"/>
         <source>Select Target catalog</source>
-        <translation>Επιλογή καταλόγου προορισμού</translation>
+        <translation type="vanished">Επιλογή καταλόγου προορισμού</translation>
     </message>
     <message>
         <source>Load Target Catalogs</source>
         <translation type="vanished">Φόρτωση καταλόγων προορισμού</translation>
     </message>
     <message>
-        <location line="+218"/>
         <source>Open Settings file</source>
-        <translation>Άνοιγμα αρχείου ρυθμίσεων</translation>
+        <translation type="vanished">Άνοιγμα αρχείου ρυθμίσεων</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>File list display</source>
-        <translation>Εμφάνιση λίστας αρχείων</translation>
+        <translation type="vanished">Εμφάνιση λίστας αρχείων</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>If enabled, the sorting will respect case sensitive sorting, so as to have this order AA, AB, AC, Aa, Ab, Ac</source>
-        <translation>Αν ενεργοποιηθεί, η ταξινόμηση θα σέβεται τη διάκριση πεζών-κεφαλαίων, ώστε να έχουμε αυτή τη σειρά: AA, AB, AC, Aa, Ab, Ac</translation>
+        <translation type="vanished">Αν ενεργοποιηθεί, η ταξινόμηση θα σέβεται τη διάκριση πεζών-κεφαλαίων, ώστε να έχουμε αυτή τη σειρά: AA, AB, AC, Aa, Ab, Ac</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>File sorting is Case Sensitive</source>
-        <translation>Η ταξινόμηση αρχείων κάνει διάκριση πεζών-κεφαλαίων</translation>
+        <translation type="vanished">Η ταξινόμηση αρχείων κάνει διάκριση πεζών-κεφαλαίων</translation>
     </message>
     <message>
-        <location line="+815"/>
         <source>About</source>
-        <translation>Σχετικά</translation>
+        <translation type="vanished">Σχετικά</translation>
     </message>
     <message>
-        <location line="+65"/>
         <source>Documentation</source>
-        <translation>Τεκμηρίωση</translation>
+        <translation type="vanished">Τεκμηρίωση</translation>
     </message>
     <message>
-        <location line="+60"/>
         <source>Verify if a new version of Katalog is available when starting the app.</source>
-        <translation>Έλεγχος αν είναι διαθέσιμη νέα έκδοση του Katalog κατά την εκκίνηση της εφαρμογής.</translation>
+        <translation type="vanished">Έλεγχος αν είναι διαθέσιμη νέα έκδοση του Katalog κατά την εκκίνηση της εφαρμογής.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Check at start up</source>
-        <translation>Έλεγχος κατά την εκκίνηση</translation>
+        <translation type="vanished">Έλεγχος κατά την εκκίνηση</translation>
     </message>
     <message>
-        <location line="-893"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>Τα δεδομένα της συλλογής αποθηκεύονται σε αρχείο SQLite .db.</translation>
+        <translation type="vanished">Τα δεδομένα της συλλογής αποθηκεύονται σε αρχείο SQLite .db.</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+184"/>
         <source>Apply</source>
-        <translation>Εφαρμογή</translation>
+        <translation type="vanished">Εφαρμογή</translation>
     </message>
     <message>
-        <location line="-154"/>
         <source>Select and open database file</source>
-        <translation>Επιλογή και άνοιγμα αρχείου βάσης δεδομένων</translation>
+        <translation type="vanished">Επιλογή και άνοιγμα αρχείου βάσης δεδομένων</translation>
     </message>
     <message>
-        <location line="+219"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>Εξαγωγή για μετατροπή και άνοιγμα της συλλογής σε λειτουργία &quot;Αρχείο&quot;.</translation>
+        <translation type="vanished">Εξαγωγή για μετατροπή και άνοιγμα της συλλογής σε λειτουργία &quot;Αρχείο&quot;.</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+545"/>
         <source>Export to Memory mode (csv)</source>
-        <translation>Εξαγωγή σε λειτουργία μνήμης (csv)</translation>
+        <translation type="vanished">Εξαγωγή σε λειτουργία μνήμης (csv)</translation>
     </message>
     <message>
-        <location line="-485"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>Τα δεδομένα της συλλογής αποθηκεύονται σε αρχεία .idx ή .csv τοπικά στον υπολογιστή.</translation>
+        <translation type="vanished">Τα δεδομένα της συλλογής αποθηκεύονται σε αρχεία .idx ή .csv τοπικά στον υπολογιστή.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>The database is in Memory only (RAM).</source>
-        <translation>Η βάση δεδομένων είναι μόνο στη μνήμη (RAM).</translation>
+        <translation type="vanished">Η βάση δεδομένων είναι μόνο στη μνήμη (RAM).</translation>
     </message>
     <message>
-        <location line="+98"/>
-        <location line="+364"/>
         <source>Export to SQLite file</source>
-        <translation>Εξαγωγή σε αρχείο SQLite</translation>
+        <translation type="vanished">Εξαγωγή σε αρχείο SQLite</translation>
     </message>
     <message>
-        <location line="-293"/>
-        <location line="+23"/>
         <source>Preload last selected catalogs at start-up to accelerate next search</source>
-        <translation>Προφόρτωση τελευταίων επιλεγμένων καταλόγων κατά την εκκίνηση για επιτάχυνση της επόμενης αναζήτησης</translation>
+        <translation type="vanished">Προφόρτωση τελευταίων επιλεγμένων καταλόγων κατά την εκκίνηση για επιτάχυνση της επόμενης αναζήτησης</translation>
     </message>
     <message>
-        <location line="-39"/>
         <source>Always keep one back of each catalog</source>
-        <translation>Διατήρηση πάντα ενός αντιγράφου ασφαλείας κάθε καταλόγου</translation>
+        <translation type="vanished">Διατήρηση πάντα ενός αντιγράφου ασφαλείας κάθε καταλόγου</translation>
     </message>
     <message>
-        <location line="-836"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1203"/>
         <source>Replicate folders</source>
-        <translation>Αντιγραφή φακέλων</translation>
+        <translation type="vanished">Αντιγραφή φακέλων</translation>
     </message>
     <message>
-        <location line="+839"/>
         <source>Auto-backup catalogs</source>
-        <translation>Αυτόματο αντίγραφο ασφαλείας καταλόγων</translation>
+        <translation type="vanished">Αυτόματο αντίγραφο ασφαλείας καταλόγων</translation>
     </message>
     <message>
-        <location line="+114"/>
-        <location line="+753"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="-2"/>
         <source>Memory</source>
-        <translation>Μνήμη</translation>
+        <translation type="vanished">Μνήμη</translation>
     </message>
     <message>
-        <location line="-685"/>
         <source>Data mode &quot;Hosted database&quot;</source>
-        <translation>Λειτουργία δεδομένων &quot;Φιλοξενούμενη βάση δεδομένων&quot;</translation>
+        <translation type="vanished">Λειτουργία δεδομένων &quot;Φιλοξενούμενη βάση δεδομένων&quot;</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>Τα δεδομένα της συλλογής αποθηκεύονται σε βάση δεδομένων που φιλοξενείται σε τοπικό ή απομακρυσμένο διακομιστή.</translation>
+        <translation type="vanished">Τα δεδομένα της συλλογής αποθηκεύονται σε βάση δεδομένων που φιλοξενείται σε τοπικό ή απομακρυσμένο διακομιστή.</translation>
     </message>
     <message>
-        <location line="+163"/>
         <source>Apply and restart</source>
-        <translation>Εφαρμογή και επανεκκίνηση</translation>
+        <translation type="vanished">Εφαρμογή και επανεκκίνηση</translation>
     </message>
     <message>
-        <location line="+264"/>
         <source>Select a theme</source>
-        <translation>Επιλογή θέματος</translation>
+        <translation type="vanished">Επιλογή θέματος</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Desktop Theme</source>
         <extracomment>Using desktop theme</extracomment>
-        <translation>Θέμα επιφάνειας εργασίας</translation>
+        <translation type="vanished">Θέμα επιφάνειας εργασίας</translation>
     </message>
     <message>
-        <location line="-17"/>
         <source>Theme</source>
-        <translation>Θέμα</translation>
+        <translation type="vanished">Θέμα</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>(requires to restart)</source>
-        <translation>(απαιτεί επανεκκίνηση)</translation>
+        <translation type="vanished">(απαιτεί επανεκκίνηση)</translation>
     </message>
     <message>
-        <location line="-7"/>
         <source>Language</source>
-        <translation>Γλώσσα</translation>
+        <translation type="vanished">Γλώσσα</translation>
     </message>
     <message>
-        <location line="-831"/>
         <source>Collection folder</source>
-        <translation>Φάκελος συλλογής</translation>
+        <translation type="vanished">Φάκελος συλλογής</translation>
     </message>
     <message>
-        <location line="-144"/>
-        <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>Επιλογή διαφορετικού φακέλου συλλογής</translation>
+        <translation type="vanished">Επιλογή διαφορετικού φακέλου συλλογής</translation>
     </message>
     <message>
-        <location line="-349"/>
         <source>Other Settings</source>
-        <translation>Άλλες ρυθμίσεις</translation>
+        <translation type="vanished">Άλλες ρυθμίσεις</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location line="+152"/>
-        <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>Άνοιγμα φακέλου συλλογής</translation>
+        <translation type="vanished">Άνοιγμα φακέλου συλλογής</translation>
     </message>
     <message>
-        <location line="-336"/>
         <source>Open</source>
-        <translation>Άνοιγμα</translation>
+        <translation type="vanished">Άνοιγμα</translation>
     </message>
     <message>
-        <location line="-1259"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-677"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+480"/>
         <source>Open file</source>
-        <translation>Άνοιγμα αρχείου</translation>
+        <translation type="vanished">Άνοιγμα αρχείου</translation>
     </message>
     <message>
-        <location line="+1598"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-211"/>
-        <location line="+103"/>
-        <location line="+71"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
-        <location line="+109"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+42"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Open folder</source>
-        <translation>Άνοιγμα φακέλου</translation>
+        <translation type="vanished">Άνοιγμα φακέλου</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-141"/>
         <source>Tag this folder</source>
-        <translation>Προσθήκη ετικέτας σε αυτόν τον φάκελο</translation>
+        <translation type="vanished">Προσθήκη ετικέτας σε αυτόν τον φάκελο</translation>
     </message>
     <message>
-        <location line="+79"/>
-        <location line="+68"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+64"/>
         <source>Copy folder path</source>
-        <translation>Αντιγραφή διαδρομής φακέλου</translation>
+        <translation type="vanished">Αντιγραφή διαδρομής φακέλου</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Αντιγραφή απόλυτης διαδρομής αρχείου</translation>
+        <translation type="vanished">Αντιγραφή απόλυτης διαδρομής αρχείου</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name with extension</source>
-        <translation>Αντιγραφή ονόματος αρχείου με επέκταση</translation>
+        <translation type="vanished">Αντιγραφή ονόματος αρχείου με επέκταση</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name without extension</source>
-        <translation>Αντιγραφή ονόματος αρχείου χωρίς επέκταση</translation>
+        <translation type="vanished">Αντιγραφή ονόματος αρχείου χωρίς επέκταση</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>Move file to Trash</source>
-        <translation>Μετακίνηση αρχείου στα απορρίμματα</translation>
+        <translation type="vanished">Μετακίνηση αρχείου στα απορρίμματα</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+39"/>
         <source>Delete file</source>
-        <translation>Διαγραφή αρχείου</translation>
+        <translation type="vanished">Διαγραφή αρχείου</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Copy folder name</source>
-        <translation>Αντιγραφή ονόματος φακέλου</translation>
+        <translation type="vanished">Αντιγραφή ονόματος φακέλου</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Move folder to Trash</source>
-        <translation>Μετακίνηση φακέλου στα απορρίμματα</translation>
+        <translation type="vanished">Μετακίνηση φακέλου στα απορρίμματα</translation>
     </message>
     <message>
-        <location line="+115"/>
-        <location line="+33"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-601"/>
-        <location line="+739"/>
-        <location line="+64"/>
-        <location line="+536"/>
-        <location line="+39"/>
         <source>Confirmation</source>
-        <translation>Επιβεβαίωση</translation>
+        <translation type="vanished">Επιβεβαίωση</translation>
     </message>
     <message>
-        <location line="-32"/>
         <source>Move
 %1
 to the trash?</source>
-        <translation>Μετακίνηση
+        <translation type="vanished">Μετακίνηση
 %1
 στα απορρίμματα;</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+3"/>
-        <location line="+35"/>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-627"/>
-        <location line="+64"/>
         <source>Warning</source>
-        <translation>Προειδοποίηση</translation>
+        <translation type="vanished">Προειδοποίηση</translation>
     </message>
     <message>
-        <location line="-41"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-67"/>
         <source>Moved to trash:&lt;br/&gt;</source>
-        <translation>Μετακινήθηκε στα απορρίμματα:&lt;br/&gt;</translation>
+        <translation type="vanished">Μετακινήθηκε στα απορρίμματα:&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Move to trash failed.</source>
-        <translation>Αποτυχία μετακίνησης στα απορρίμματα.</translation>
+        <translation type="vanished">Αποτυχία μετακίνησης στα απορρίμματα.</translation>
     </message>
     <message>
-        <location line="+27"/>
         <source>&lt;span style=&apos;color:red;&apos;&gt;DELETE&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</source>
-        <translation>&lt;span style=&apos;color:red;&apos;&gt;ΔΙΑΓΡΑΦΗ&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;;</translation>
+        <translation type="vanished">&lt;span style=&apos;color:red;&apos;&gt;ΔΙΑΓΡΑΦΗ&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;;</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+61"/>
         <source>Deleted.</source>
-        <translation>Διαγράφηκε.</translation>
+        <translation type="vanished">Διαγράφηκε.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Failed to delete.</source>
-        <translation>Αποτυχία διαγραφής.</translation>
+        <translation type="vanished">Αποτυχία διαγραφής.</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>The selected catalog contains more than %1 files.&lt;br/&gt;It may take several minutes to open.&lt;br/&gt;Continue?</source>
-        <translation>Ο επιλεγμένος κατάλογος περιέχει περισσότερα από %1 αρχεία.&lt;br/&gt;Μπορεί να χρειαστούν αρκετά λεπτά για να ανοίξει.&lt;br/&gt;Συνέχεια;</translation>
+        <translation type="vanished">Ο επιλεγμένος κατάλογος περιέχει περισσότερα από %1 αρχεία.&lt;br/&gt;Μπορεί να χρειαστούν αρκετά λεπτά για να ανοίξει.&lt;br/&gt;Συνέχεια;</translation>
     </message>
     <message>
-        <location line="+356"/>
         <location filename="../core/search.cpp" line="-1"/>
         <source>orderValue</source>
         <translation>τιμή ταξινόμησης</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-8214"/>
-        <location line="+709"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1294"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-6"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-654"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/device.cpp" line="+2"/>
         <location filename="../core/search.cpp" line="-6"/>
         <source>Name</source>
         <translation>Όνομα</translation>
     </message>
     <message>
-        <location line="-999"/>
-        <location line="+9046"/>
-        <location line="+53"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+921"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+95"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Date</source>
         <translation>Ημερομηνία</translation>
@@ -4677,207 +3813,146 @@ to the trash?</source>
         <translation type="vanished">Επιλογή καταλόγου προς εξαίρεση</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the folder to be cataloged in this new catalog</source>
-        <translation>Επιλογή φακέλου που θα καταλογογραφηθεί σε αυτόν τον νέο κατάλογο</translation>
+        <translation type="vanished">Επιλογή φακέλου που θα καταλογογραφηθεί σε αυτόν τον νέο κατάλογο</translation>
     </message>
     <message>
-        <location line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
         <source>Select the folder to exclude</source>
-        <translation>Επιλογή φακέλου προς εξαίρεση</translation>
+        <translation type="vanished">Επιλογή φακέλου προς εξαίρεση</translation>
     </message>
     <message>
-        <location line="-77"/>
-        <location line="+103"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+35"/>
         <source>Remove</source>
-        <translation>Αφαίρεση</translation>
+        <translation type="vanished">Αφαίρεση</translation>
     </message>
     <message>
-        <location line="+48"/>
         <source>Provide a name for this new catalog.&lt;br/&gt;</source>
-        <translation>Δώστε ένα όνομα για αυτόν τον νέο κατάλογο.&lt;br/&gt;</translation>
+        <translation type="vanished">Δώστε ένα όνομα για αυτόν τον νέο κατάλογο.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>Παρέχετε μια διαδρομή για αυτόν τον νέο κατάλογο.&lt;br/&gt;</translation>
+        <translation type="vanished">Παρέχετε μια διαδρομή για αυτόν τον νέο κατάλογο.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>Επιλέξτε έναν χώρο αποθήκευσης για αυτόν τον νέο κατάλογο.&lt;br/&gt;(Πίνακας επιλογής στα αριστερά και αναπτυσσόμενη λίστα)</translation>
+        <translation type="vanished">Επιλέξτε έναν χώρο αποθήκευσης για αυτόν τον νέο κατάλογο.&lt;br/&gt;(Πίνακας επιλογής στα αριστερά και αναπτυσσόμενη λίστα)</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>The source folder does not exist.</source>
-        <translation>Ο φάκελος προέλευσης δεν υπάρχει.</translation>
+        <translation type="vanished">Ο φάκελος προέλευσης δεν υπάρχει.</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>Υπάρχει ήδη ένας κατάλογος με αυτό το όνομα:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">Υπάρχει ήδη ένας κατάλογος με αυτό το όνομα:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2678"/>
         <source>Choose a different name and try again.</source>
-        <translation>Επιλέξτε ένα διαφορετικό όνομα και δοκιμάστε ξανά.</translation>
+        <translation type="vanished">Επιλέξτε ένα διαφορετικό όνομα και δοκιμάστε ξανά.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Καλώς ορίσατε στο Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Φαίνεται ότι αυτή είναι η πρώτη εκτέλεση.&lt;br/&gt;&lt;br/&gt;Έχουν εφαρμοστεί οι ακόλουθες ρυθμίσεις:&lt;br/&gt; - Γλώσσα: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Θέμα: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Μπορείτε να τις αλλάξετε στην καρτέλα %3.</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Καλώς ορίσατε στο Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Φαίνεται ότι αυτή είναι η πρώτη εκτέλεση.&lt;br/&gt;&lt;br/&gt;Έχουν εφαρμοστεί οι ακόλουθες ρυθμίσεις:&lt;br/&gt; - Γλώσσα: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Θέμα: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Μπορείτε να τις αλλάξετε στην καρτέλα %3.</translation>
     </message>
     <message>
         <source>&lt;br/&gt;&lt;br/&gt;On the next screen, pick an existing Collection folder or create a new one.</source>
         <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Στην επόμενη οθόνη, επιλέξτε έναν υπάρχοντα φάκελο Συλλογής ή δημιουργήστε έναν νέο.</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Open existing...</source>
-        <translation>Άνοιγμα υπάρχοντος...</translation>
+        <translation type="vanished">Άνοιγμα υπάρχοντος...</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Create new...</source>
-        <translation>Δημιουργία νέου...</translation>
+        <translation type="vanished">Δημιουργία νέου...</translation>
     </message>
     <message>
         <source>Select the directory for this collection</source>
         <translation type="vanished">Επιλογή καταλόγου για αυτή τη συλλογή</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-19"/>
         <source>Select the folder for this collection</source>
-        <translation>Επιλογή φακέλου για αυτή τη συλλογή</translation>
+        <translation type="vanished">Επιλογή φακέλου για αυτή τη συλλογή</translation>
     </message>
     <message>
-        <location line="+75"/>
-        <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>Επιλέξτε ή δημιουργήστε αρχείο βάσης δεδομένων για αυτή τη συλλογή</translation>
+        <translation type="vanished">Επιλέξτε ή δημιουργήστε αρχείο βάσης δεδομένων για αυτή τη συλλογή</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+6"/>
         <source>Database files (*.db)</source>
-        <translation>Αρχεία βάσης δεδομένων (*.db)</translation>
+        <translation type="vanished">Αρχεία βάσης δεδομένων (*.db)</translation>
     </message>
     <message>
-        <location line="+36"/>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
-        <translation>Αποτυχία ανοίγματος αρχείου βάσης δεδομένων: %1</translation>
+        <translation type="vanished">Αποτυχία ανοίγματος αρχείου βάσης δεδομένων: %1</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;br/&gt;&lt;b&gt;Ready to create a file catalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Έτοιμοι για δημιουργία καταλόγου αρχείων:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Έτοιμοι για δημιουργία καταλόγου αρχείων:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Επιλέξτε μια ολόκληρη μονάδα δίσκου ή φάκελο, &lt;br/&gt;2- επιλέξτε επιλογές και &lt;br/&gt;3- κάντε κλικ στην επιλογή &apos;Δημιουργία&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Επιλέξτε μια ολόκληρη μονάδα δίσκου ή φάκελο, &lt;br/&gt;2- επιλέξτε επιλογές και &lt;br/&gt;3- κάντε κλικ στην επιλογή &apos;Δημιουργία&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation type="vanished">1- Επιλέξτε μια ολόκληρη μονάδα δίσκου ή κατάλογο, &lt;br/&gt;2- επιλέξτε επιλογές και &lt;br/&gt;3- κάντε κλικ στην επιλογή &apos;Δημιουργία&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+264"/>
         <source>This is version: v%1 &lt;br/&gt;&lt;br/&gt;A new version is available: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Find the list of new features in the &lt;a href=&apos;%3&apos;&gt;Release Notes&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Do you want to download it?</source>
-        <translation>Αυτή είναι η έκδοση: v%1 &lt;br/&gt;&lt;br/&gt;Είναι διαθέσιμη νέα έκδοση: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Δείτε τη λίστα των νέων δυνατοτήτων στις &lt;a href=&apos;%3&apos;&gt;Σημειώσεις έκδοσης&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Θέλετε να τη λάβετε;</translation>
+        <translation type="vanished">Αυτή είναι η έκδοση: v%1 &lt;br/&gt;&lt;br/&gt;Είναι διαθέσιμη νέα έκδοση: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Δείτε τη λίστα των νέων δυνατοτήτων στις &lt;a href=&apos;%3&apos;&gt;Σημειώσεις έκδοσης&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Θέλετε να τη λάβετε;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6274"/>
-        <location line="+2406"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+444"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total Size</source>
-        <translation>Συνολικό μέγεθος</translation>
+        <translation type="vanished">Συνολικό μέγεθος</translation>
     </message>
     <message>
-        <location line="-1440"/>
-        <location line="+1610"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+742"/>
         <source>Source Path</source>
-        <translation>Διαδρομή πηγής</translation>
+        <translation type="vanished">Διαδρομή πηγής</translation>
     </message>
     <message>
-        <location line="-1526"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-725"/>
-        <location line="+694"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+9"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+7"/>
         <source>File Type</source>
         <translation>Τύπος αρχείου</translation>
     </message>
     <message>
-        <location line="+3612"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1206"/>
-        <location line="+7"/>
         <source>File Size</source>
-        <translation>Μέγεθος αρχείου</translation>
+        <translation type="vanished">Μέγεθος αρχείου</translation>
     </message>
     <message>
-        <location line="-3065"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>Επιγραφή</translation>
+        <translation type="vanished">Επιγραφή</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>FileSystem</source>
-        <translation>Σύστημα αρχείων</translation>
+        <translation type="vanished">Σύστημα αρχείων</translation>
     </message>
     <message>
-        <location line="+2741"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+4"/>
         <source>Total</source>
-        <translation>Σύνολο</translation>
+        <translation type="vanished">Σύνολο</translation>
     </message>
     <message>
-        <location line="-3611"/>
         <source>Free</source>
-        <translation>Ελεύθερος</translation>
+        <translation type="vanished">Ελεύθερος</translation>
     </message>
     <message>
-        <location line="+804"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+3"/>
         <source>Serial Number</source>
-        <translation>Σειριακός αριθμός</translation>
+        <translation type="vanished">Σειριακός αριθμός</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Build Date</source>
-        <translation>Ημερομηνία κατασκευής</translation>
+        <translation type="vanished">Ημερομηνία κατασκευής</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1316"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>Ο κατάλογος είναι ήδη ανατεθειμένος σε αυτή την εικονική συσκευή.</translation>
+        <translation type="vanished">Ο κατάλογος είναι ήδη ανατεθειμένος σε αυτή την εικονική συσκευή.</translation>
     </message>
     <message>
-        <location line="+37"/>
         <source>Do you want to unassign this catalog from this virtual device?</source>
-        <translation>Θέλετε να αφαιρέσετε την ανάθεση αυτού του καταλόγου από αυτή την εικονική συσκευή;</translation>
+        <translation type="vanished">Θέλετε να αφαιρέσετε την ανάθεση αυτού του καταλόγου από αυτή την εικονική συσκευή;</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>Deletion failed</source>
-        <translation>Αποτυχία διαγραφής</translation>
+        <translation type="vanished">Αποτυχία διαγραφής</translation>
     </message>
     <message>
         <source>This catalog has no immediate sub-directories to split by.</source>
@@ -4894,52 +3969,42 @@ This operation cannot be undone.</source>
 Αυτή η λειτουργία δεν μπορεί να αναιρεθεί.</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
-        <translation>Ο διαχωρισμός απέτυχε: δεν δημιουργήθηκαν κατάλογοι.</translation>
+        <translation type="vanished">Ο διαχωρισμός απέτυχε: δεν δημιουργήθηκαν κατάλογοι.</translation>
     </message>
     <message>
-        <location line="-23"/>
         <source>Verify file types before splitting?</source>
-        <translation>Επαλήθευση τύπων αρχείων πριν από τον διαχωρισμό;</translation>
+        <translation type="vanished">Επαλήθευση τύπων αρχείων πριν από τον διαχωρισμό;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File types in the catalog may be based on file extensions only. Running a verification reads each file from disk and ensures the split uses accurate types. The device must be connected.</source>
-        <translation>Οι τύποι αρχείων στον κατάλογο μπορεί να βασίζονται μόνο σε επεκτάσεις αρχείων. Η εκτέλεση επαλήθευσης διαβάζει κάθε αρχείο από τον δίσκο και διασφαλίζει ότι ο διαχωρισμός χρησιμοποιεί ακριβείς τύπους. Η συσκευή πρέπει να είναι συνδεδεμένη.</translation>
+        <translation type="vanished">Οι τύποι αρχείων στον κατάλογο μπορεί να βασίζονται μόνο σε επεκτάσεις αρχείων. Η εκτέλεση επαλήθευσης διαβάζει κάθε αρχείο από τον δίσκο και διασφαλίζει ότι ο διαχωρισμός χρησιμοποιεί ακριβείς τύπους. Η συσκευή πρέπει να είναι συνδεδεμένη.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Verify then Split</source>
-        <translation>Επαλήθευση και διαχωρισμός</translation>
+        <translation type="vanished">Επαλήθευση και διαχωρισμός</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Split without verifying</source>
-        <translation>Διαχωρισμός χωρίς επαλήθευση</translation>
+        <translation type="vanished">Διαχωρισμός χωρίς επαλήθευση</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>The device must be connected to verify file types.</source>
-        <translation>Η συσκευή πρέπει να είναι συνδεδεμένη για επαλήθευση τύπων αρχείων.</translation>
+        <translation type="vanished">Η συσκευή πρέπει να είναι συνδεδεμένη για επαλήθευση τύπων αρχείων.</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>MIME verification failed: %1
 Split was not performed.</source>
-        <translation>Η επαλήθευση MIME απέτυχε: %1
+        <translation type="vanished">Η επαλήθευση MIME απέτυχε: %1
 Ο διαχωρισμός δεν πραγματοποιήθηκε.</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;Ένα στιγμιότυπο αυτής της συλλογής καταγράφηκε:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Κατάλογοι&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Αριθμός αρχείων: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (προστέθηκαν: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Συνολικό μέγεθος αρχείων: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (προστέθηκε: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Αποθήκευση&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ελεύθερος χώρος αποθήκευσης: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (προστέθηκε: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Συνολικός χώρος αποθήκευσης: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (προστέθηκε: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;Ένα στιγμιότυπο αυτής της συλλογής καταγράφηκε:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Κατάλογοι&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Αριθμός αρχείων: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (προστέθηκαν: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Συνολικό μέγεθος αρχείων: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (προστέθηκε: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Αποθήκευση&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ελεύθερος χώρος αποθήκευσης: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (προστέθηκε: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Συνολικός χώρος αποθήκευσης: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (προστέθηκε: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+328"/>
         <source>There is already a Catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>Υπάρχει ήδη κατάλογος με αυτό το όνομα:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">Υπάρχει ήδη κατάλογος με αυτό το όνομα:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
         <source>There is already a Storage with this ID.&lt;b&gt;</source>
@@ -4950,322 +4015,213 @@ Split was not performed.</source>
         <translation type="vanished">Επιλέξτε διαφορετικό ID και δοκιμάστε ξανά.</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>A Catalog in the Physical group can only be set under a Storage or this group. Select a Storage in this group.&lt;br/&gt;&lt;br/&gt;To use this catalog under a device in a virtual group, use the Assign command.&lt;b&gt;</source>
-        <translation>Ένας κατάλογος στη φυσική ομάδα μπορεί να τοποθετηθεί μόνο κάτω από μια αποθήκευση ή αυτή την ομάδα. Επιλέξτε μια αποθήκευση σε αυτή την ομάδα.&lt;br/&gt;&lt;br/&gt;Για να χρησιμοποιήσετε αυτόν τον κατάλογο κάτω από μια συσκευή σε εικονική ομάδα, χρησιμοποιήστε την εντολή Ανάθεση.&lt;b&gt;</translation>
+        <translation type="vanished">Ένας κατάλογος στη φυσική ομάδα μπορεί να τοποθετηθεί μόνο κάτω από μια αποθήκευση ή αυτή την ομάδα. Επιλέξτε μια αποθήκευση σε αυτή την ομάδα.&lt;br/&gt;&lt;br/&gt;Για να χρησιμοποιήσετε αυτόν τον κατάλογο κάτω από μια συσκευή σε εικονική ομάδα, χρησιμοποιήστε την εντολή Ανάθεση.&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>Η διαδρομή αποθήκευσης άλλαξε.</translation>
+        <translation type="vanished">Η διαδρομή αποθήκευσης άλλαξε.</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+1658"/>
         <source>Old path:</source>
-        <translation>Παλιά διαδρομή:</translation>
+        <translation type="vanished">Παλιά διαδρομή:</translation>
     </message>
     <message>
-        <location line="-1657"/>
-        <location line="+1658"/>
         <source>New path:</source>
-        <translation>Νέα διαδρομή:</translation>
+        <translation type="vanished">Νέα διαδρομή:</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>How should the catalog indexes be updated?</source>
-        <translation>Πώς πρέπει να ενημερωθούν τα ευρετήρια του καταλόγου;</translation>
+        <translation type="vanished">Πώς πρέπει να ενημερωθούν τα ευρετήρια του καταλόγου;</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>Αντικατάσταση ρίζας διαδρομής</translation>
+        <translation type="vanished">Αντικατάσταση ρίζας διαδρομής</translation>
     </message>
     <message>
         <source>Full re-scan</source>
         <translation type="vanished">Πλήρης επανασάρωση</translation>
     </message>
     <message>
-        <location line="-1591"/>
         <source>Another storage already uses this ID.</source>
-        <translation>Μια άλλη αποθήκευση χρησιμοποιεί ήδη αυτό το ID.</translation>
+        <translation type="vanished">Μια άλλη αποθήκευση χρησιμοποιεί ήδη αυτό το ID.</translation>
     </message>
     <message>
-        <location line="+303"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Parent ID</source>
-        <translation>ID γονέα</translation>
+        <translation type="vanished">ID γονέα</translation>
     </message>
     <message>
-        <location line="-2240"/>
         <source>External ID</source>
-        <translation>Εξωτερικό ID</translation>
+        <translation type="vanished">Εξωτερικό ID</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Number of files</source>
-        <translation>Αριθμός αρχείων</translation>
+        <translation type="vanished">Αριθμός αρχείων</translation>
     </message>
     <message>
-        <location line="-493"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Used space</source>
-        <translation>Χρησιμοποιημένος χώρος</translation>
+        <translation type="vanished">Χρησιμοποιημένος χώρος</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Free space</source>
-        <translation>Ελεύθερος χώρος</translation>
+        <translation type="vanished">Ελεύθερος χώρος</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total space</source>
-        <translation>Συνολικός χώρος</translation>
+        <translation type="vanished">Συνολικός χώρος</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Date updated</source>
-        <translation>Ημερομηνία ενημέρωσης</translation>
+        <translation type="vanished">Ημερομηνία ενημέρωσης</translation>
     </message>
     <message>
-        <location line="-493"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Group ID</source>
-        <translation>ID ομάδας</translation>
+        <translation type="vanished">ID ομάδας</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="-4"/>
         <source>Catalog ID</source>
         <translation>ID καταλόγου</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Parent storage</source>
-        <translation>Γονική αποθήκευση</translation>
+        <translation type="vanished">Γονική αποθήκευση</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Fulldevice</source>
-        <translation>Πλήρης συσκευή</translation>
+        <translation type="vanished">Πλήρης συσκευή</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Loaded</source>
-        <translation>Ημερομηνία φόρτωσης</translation>
+        <translation type="vanished">Ημερομηνία φόρτωσης</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>App Version</source>
-        <translation>Έκδοση εφαρμογής</translation>
+        <translation type="vanished">Έκδοση εφαρμογής</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Path</source>
-        <translation>Διαδρομή αρχείου</translation>
+        <translation type="vanished">Διαδρομή αρχείου</translation>
     </message>
     <message>
-        <location line="+275"/>
         <source>Indexing - Start: %1 | End: %2 | Duration: %3</source>
-        <translation>Ευρετηρίαση - Έναρξη: %1 | Λήξη: %2 | Διάρκεια: %3</translation>
+        <translation type="vanished">Ευρετηρίαση - Έναρξη: %1 | Λήξη: %2 | Διάρκεια: %3</translation>
     </message>
     <message>
-        <location line="+407"/>
         <source>Save changes to the definition of the catalog?&lt;br/&gt;</source>
-        <translation>Αποθήκευση αλλαγών στον ορισμό του καταλόγου;&lt;br/&gt;</translation>
+        <translation type="vanished">Αποθήκευση αλλαγών στον ορισμό του καταλόγου;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>field</source>
-        <translation>πεδίο</translation>
+        <translation type="vanished">πεδίο</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>previous value</source>
-        <translation>προηγούμενη τιμή</translation>
+        <translation type="vanished">προηγούμενη τιμή</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>new value</source>
-        <translation>νέα τιμή</translation>
+        <translation type="vanished">νέα τιμή</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Include Hidden</source>
-        <translation>Συμπερίληψη κρυφών</translation>
+        <translation type="vanished">Συμπερίληψη κρυφών</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Is Full Device</source>
-        <translation>Είναι πλήρης συσκευή</translation>
+        <translation type="vanished">Είναι πλήρης συσκευή</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>(The catalog must be updated to reflect these changes)</source>
-        <translation>(Ο κατάλογος πρέπει να ενημερωθεί για να αντικατοπτρίσει αυτές τις αλλαγές)</translation>
+        <translation type="vanished">(Ο κατάλογος πρέπει να ενημερωθεί για να αντικατοπτρίσει αυτές τις αλλαγές)</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>The catalog source path changed.</source>
-        <translation>Η διαδρομή πηγής του καταλόγου άλλαξε.</translation>
+        <translation type="vanished">Η διαδρομή πηγής του καταλόγου άλλαξε.</translation>
     </message>
     <message>
-        <location line="-1650"/>
-        <location line="+1658"/>
         <source>Full re-index</source>
-        <translation>Πλήρης επανευρετηρίαση</translation>
+        <translation type="vanished">Πλήρης επανευρετηρίαση</translation>
     </message>
     <message>
-        <location line="-2249"/>
         <source>This catalog has no immediate subfolders to split by.</source>
-        <translation>Αυτός ο κατάλογος δεν έχει άμεσους υποφακέλους για διαχωρισμό.</translation>
+        <translation type="vanished">Αυτός ο κατάλογος δεν έχει άμεσους υποφακέλους για διαχωρισμό.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Διαχωρισμός καταλόγου &quot;%1&quot;;
+        <translation type="vanished">Διαχωρισμός καταλόγου &quot;%1&quot;;
 
 Αυτό θα δημιουργήσει %2 νέους καταλόγους (έναν ανά υποφάκελο συν έναν για τα αρχεία ρίζας) και θα αφαιρέσει το πρωτότυπο.
 Αυτή η λειτουργία δεν μπορεί να αναιρεθεί.</translation>
     </message>
     <message>
-        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
-        <translation>Ενημέρωση του περιεχομένου του καταλόγου με τα νέα κριτήρια;
+        <translation type="vanished">Ενημέρωση του περιεχομένου του καταλόγου με τα νέα κριτήρια;
 </translation>
     </message>
     <message>
-        <location line="+86"/>
         <source>Select the csv file to be imported</source>
-        <translation>Επιλέξτε το αρχείο csv προς εισαγωγή</translation>
+        <translation type="vanished">Επιλέξτε το αρχείο csv προς εισαγωγή</translation>
     </message>
     <message>
-        <location line="+17"/>
-        <location line="+90"/>
         <source>No catalog found.</source>
-        <translation>Δε βρέθηκε κατάλογος.</translation>
+        <translation type="vanished">Δε βρέθηκε κατάλογος.</translation>
     </message>
     <message>
-        <location line="-76"/>
         <source>A file was found, but could not be loaded</source>
-        <translation>Βρέθηκε αρχείο, αλλά δεν μπόρεσε να φορτωθεί</translation>
+        <translation type="vanished">Βρέθηκε αρχείο, αλλά δεν μπόρεσε να φορτωθεί</translation>
     </message>
     <message>
-        <location line="+449"/>
         <source>Catalog updated: </source>
-        <translation>Κατάλογος ενημερώθηκε: </translation>
+        <translation type="vanished">Κατάλογος ενημερώθηκε: </translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+22"/>
-        <location line="+17"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Path: </source>
-        <translation>Διαδρομή: </translation>
+        <translation type="vanished">Διαδρομή: </translation>
     </message>
     <message>
-        <location line="-100"/>
-        <location line="+39"/>
         <source>Number of files: </source>
-        <translation>Αριθμός αρχείων: </translation>
+        <translation type="vanished">Αριθμός αρχείων: </translation>
     </message>
     <message>
-        <location line="-39"/>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+37"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+24"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+19"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+64"/>
-        <location line="+1"/>
-        <location line="+1"/>
         <source>(added: </source>
-        <translation>(προστέθηκαν: </translation>
+        <translation type="vanished">(προστέθηκαν: </translation>
     </message>
     <message>
-        <location line="-171"/>
-        <location line="+39"/>
         <source>Total file size: </source>
-        <translation>Συνολικό μέγεθος αρχείων: </translation>
+        <translation type="vanished">Συνολικό μέγεθος αρχείων: </translation>
     </message>
     <message>
-        <location line="-27"/>
-        <location line="+39"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Storage updated: </source>
-        <translation>Αποθήκευση ενημερώθηκε: </translation>
+        <translation type="vanished">Αποθήκευση ενημερώθηκε: </translation>
     </message>
     <message>
-        <location line="-81"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Used Space: </source>
-        <translation>Χρησιμοποιημένος χώρος: </translation>
+        <translation type="vanished">Χρησιμοποιημένος χώρος: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Free Space: </source>
-        <translation>Ελεύθερος χώρος: </translation>
+        <translation type="vanished">Ελεύθερος χώρος: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Total Space: </source>
-        <translation>Συνολικός χώρος: </translation>
+        <translation type="vanished">Συνολικός χώρος: </translation>
     </message>
     <message>
-        <location line="-137"/>
         <source>Catalog created: </source>
-        <translation>Κατάλογος δημιουργήθηκε: </translation>
+        <translation type="vanished">Κατάλογος δημιουργήθηκε: </translation>
     </message>
     <message>
-        <location line="+77"/>
         <source>&lt;table&gt;&lt;br/&gt;Selected active catalogs from &lt;b&gt;%1&lt;/b&gt; are updated.&amp;nbsp;&lt;br/&gt;</source>
-        <translation>&lt;table&gt;&lt;br/&gt;Οι επιλεγμένοι ενεργοί κατάλογοι από το &lt;b&gt;%1&lt;/b&gt; ενημερώθηκαν.&amp;nbsp;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;br/&gt;Οι επιλεγμένοι ενεργοί κατάλογοι από το &lt;b&gt;%1&lt;/b&gt; ενημερώθηκαν.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+480"/>
         <source>Do you want the summary of updates for each catalog?</source>
-        <translation>Θέλετε περίληψη των ενημερώσεων για κάθε κατάλογο;</translation>
+        <translation type="vanished">Θέλετε περίληψη των ενημερώσεων για κάθε κατάλογο;</translation>
     </message>
     <message>
         <source>Upgraded collection to v2.0.</source>
@@ -5280,366 +4236,249 @@ This operation cannot be undone.</source>
         <translation type="vanished">Κατάλογος με αποτελέσματα</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+58"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+6"/>
-        <location line="+399"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+66"/>
         <source>Catalogs with results</source>
-        <translation>Κατάλογοι με αποτελέσματα</translation>
+        <translation type="vanished">Κατάλογοι με αποτελέσματα</translation>
     </message>
     <message>
-        <location line="+71"/>
         <source>Some changes in the Storage device list have not been saved.&lt;br/&gt;Save and exit, discard and exit, or cancel exit?</source>
-        <translation>Κάποιες αλλαγές στη λίστα συσκευών αποθήκευσης δεν έχουν αποθηκευτεί.&lt;br/&gt;Αποθήκευση και έξοδος, απόρριψη και έξοδος, ή ακύρωση εξόδου;</translation>
+        <translation type="vanished">Κάποιες αλλαγές στη λίστα συσκευών αποθήκευσης δεν έχουν αποθηκευτεί.&lt;br/&gt;Αποθήκευση και έξοδος, απόρριψη και έξοδος, ή ακύρωση εξόδου;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>Αποθήκευση: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ο φάκελος πηγής δεν περιέχει κανένα αρχείο:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Αυτό μπορεί να σημαίνει ότι η συσκευή δεν είναι προσαρτημένη σε αυτόν τον φάκελο,&lt;br/&gt;ή ο φάκελος είναι απλώς κενός.&lt;br/&gt;&lt;br/&gt;Αναγκαστική προσπάθεια λήψης τιμών ούτως ή άλλως;</translation>
+        <translation type="vanished">Αποθήκευση: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ο φάκελος πηγής δεν περιέχει κανένα αρχείο:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Αυτό μπορεί να σημαίνει ότι η συσκευή δεν είναι προσαρτημένη σε αυτόν τον φάκελο,&lt;br/&gt;ή ο φάκελος είναι απλώς κενός.&lt;br/&gt;&lt;br/&gt;Αναγκαστική προσπάθεια λήψης τιμών ούτως ή άλλως;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="-29"/>
         <source>It seems this catalog was not correctly imported or has an old format.&lt;br/&gt;Edit it and make sure it has the following first 2 lines:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copy/paste these lines at the beginning of the file and modify the values after the &gt;:&lt;br/&gt;- the catalogSourcePath is the folder to catalog the files from.&lt;br/&gt;- the catalogFileCount number does not matter as much, it can be updated.&lt;br/&gt;</source>
-        <translation>Φαίνεται ότι αυτός ο κατάλογος δεν εισήχθη σωστά ή έχει παλιά μορφή.&lt;br/&gt;Επεξεργαστείτε τον και βεβαιωθείτε ότι έχει τις ακόλουθες πρώτες 2 γραμμές:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Αντιγράψτε/επικολλήστε αυτές τις γραμμές στην αρχή του αρχείου και τροποποιήστε τις τιμές μετά το &gt;:&lt;br/&gt;- το catalogSourcePath είναι ο φάκελος από τον οποίο θα καταλογογραφηθούν τα αρχεία.&lt;br/&gt;- ο αριθμός catalogFileCount δεν έχει τόση σημασία, μπορεί να ενημερωθεί.&lt;br/&gt;</translation>
+        <translation type="vanished">Φαίνεται ότι αυτός ο κατάλογος δεν εισήχθη σωστά ή έχει παλιά μορφή.&lt;br/&gt;Επεξεργαστείτε τον και βεβαιωθείτε ότι έχει τις ακόλουθες πρώτες 2 γραμμές:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Αντιγράψτε/επικολλήστε αυτές τις γραμμές στην αρχή του αρχείου και τροποποιήστε τις τιμές μετά το &gt;:&lt;br/&gt;- το catalogSourcePath είναι ο φάκελος από τον οποίο θα καταλογογραφηθούν τα αρχεία.&lt;br/&gt;- ο αριθμός catalogFileCount δεν έχει τόση σημασία, μπορεί να ενημερωθεί.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+53"/>
         <source>Select a catalog first (some info is missing).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</source>
-        <translation>Επιλέξτε πρώτα έναν κατάλογο (λείπουν κάποιες πληροφορίες).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
+        <translation type="vanished">Επιλέξτε πρώτα έναν κατάλογο (λείπουν κάποιες πληροφορίες).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>Ο κατάλογος &lt;b&gt;%1&lt;/b&gt; δεν μπορεί να ενημερωθεί.&lt;br/&gt;&lt;br/&gt; Ο φάκελος πηγής δεν βρέθηκε.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Πιθανοί λόγοι:&lt;br/&gt;    - η συσκευή δεν είναι συνδεδεμένη και προσαρτημένη,&lt;br/&gt;    - ο φάκελος πηγής μετακινήθηκε ή μετονομάστηκε,&lt;br/&gt;    - ο φάκελος πηγής που εισήχθη είναι εσφαλμένος.</translation>
+        <translation type="vanished">Ο κατάλογος &lt;b&gt;%1&lt;/b&gt; δεν μπορεί να ενημερωθεί.&lt;br/&gt;&lt;br/&gt; Ο φάκελος πηγής δεν βρέθηκε.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Πιθανοί λόγοι:&lt;br/&gt;    - η συσκευή δεν είναι συνδεδεμένη και προσαρτημένη,&lt;br/&gt;    - ο φάκελος πηγής μετακινήθηκε ή μετονομάστηκε,&lt;br/&gt;    - ο φάκελος πηγής που εισήχθη είναι εσφαλμένος.</translation>
     </message>
     <message>
-        <location line="+14"/>
-        <location line="+87"/>
         <source>Could not open file.</source>
-        <translation>Δεν ήταν δυνατό το άνοιγμα του αρχείου.</translation>
+        <translation type="vanished">Δεν ήταν δυνατό το άνοιγμα του αρχείου.</translation>
     </message>
     <message>
-        <location line="-12"/>
         <source>Error opening output file.</source>
-        <translation>Σφάλμα ανοίγματος αρχείου εξόδου.</translation>
+        <translation type="vanished">Σφάλμα ανοίγματος αρχείου εξόδου.</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>Επιλέξτε κατάλογο με έγκυρη διαδρομή.</translation>
+        <translation type="vanished">Επιλέξτε κατάλογο με έγκυρη διαδρομή.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-17"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1995"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <location filename="../core/device.cpp" line="-1"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mapping Name</source>
-        <translation>Όνομα αντιστοίχισης</translation>
+        <translation type="vanished">Όνομα αντιστοίχισης</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Source ID</source>
-        <translation>ID πηγής</translation>
+        <translation type="vanished">ID πηγής</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2242"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Active</source>
-        <translation>Ενεργό</translation>
+        <translation type="vanished">Ενεργό</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+160"/>
         <source>Files</source>
-        <translation>Αρχεία</translation>
+        <translation type="vanished">Αρχεία</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+7"/>
         <source>Date Updated</source>
-        <translation>Ημερομηνία ενημέρωσης</translation>
+        <translation type="vanished">Ημερομηνία ενημέρωσης</translation>
     </message>
     <message>
-        <location line="-6"/>
         <source>Target ID</source>
-        <translation>ID προορισμού</translation>
+        <translation type="vanished">ID προορισμού</translation>
     </message>
     <message>
-        <location line="-1116"/>
-        <location line="+347"/>
-        <location line="+770"/>
         <source>Target</source>
-        <translation>Προορισμός</translation>
+        <translation type="vanished">Προορισμός</translation>
     </message>
     <message>
-        <location line="-1221"/>
-        <location line="+1290"/>
         <source>Run Archive</source>
-        <translation>Εκτέλεση αρχειοθέτησης</translation>
+        <translation type="vanished">Εκτέλεση αρχειοθέτησης</translation>
     </message>
     <message>
-        <location line="-1285"/>
-        <location line="+1288"/>
         <source>Preview Archive</source>
-        <translation>Προεπισκόπηση αρχείου</translation>
+        <translation type="vanished">Προεπισκόπηση αρχείου</translation>
     </message>
     <message>
-        <location line="-1273"/>
         <source>Invert (swap source and target)</source>
-        <translation>Αντιστροφή (εναλλαγή πηγής και προορισμού)</translation>
+        <translation type="vanished">Αντιστροφή (εναλλαγή πηγής και προορισμού)</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+114"/>
-        <location line="+236"/>
-        <location line="+467"/>
         <source>Select a mapping first.</source>
-        <translation>Επιλέξτε πρώτα έναν σύνδεσμο.</translation>
+        <translation type="vanished">Επιλέξτε πρώτα έναν σύνδεσμο.</translation>
     </message>
     <message>
-        <location line="-795"/>
-        <location line="+111"/>
-        <location line="+236"/>
         <source>Both source and target must be Catalog devices.</source>
-        <translation>Η πηγή και ο προορισμός πρέπει να είναι συσκευές καταλόγου.</translation>
+        <translation type="vanished">Η πηγή και ο προορισμός πρέπει να είναι συσκευές καταλόγου.</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+65"/>
         <source>Replicate</source>
-        <translation>Αντιγραφή</translation>
+        <translation type="vanished">Αντιγραφή</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location line="+347"/>
         <source>%1 not available</source>
-        <translation>%1 δεν είναι διαθέσιμο</translation>
+        <translation type="vanished">%1 δεν είναι διαθέσιμο</translation>
     </message>
     <message>
-        <location line="-336"/>
-        <location line="+93"/>
-        <location line="+255"/>
         <source>A catalog update is already in progress. Please wait and try again.</source>
-        <translation>Μια ενημέρωση καταλόγου βρίσκεται ήδη σε εξέλιξη. Περιμένετε και δοκιμάστε ξανά.</translation>
+        <translation type="vanished">Μια ενημέρωση καταλόγου βρίσκεται ήδη σε εξέλιξη. Περιμένετε και δοκιμάστε ξανά.</translation>
     </message>
     <message>
-        <location line="-293"/>
         <source>Created</source>
-        <translation>Δημιουργήθηκε</translation>
+        <translation type="vanished">Δημιουργήθηκε</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Already existing</source>
-        <translation>Ήδη υπάρχον</translation>
+        <translation type="vanished">Ήδη υπάρχον</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+666"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-361"/>
-        <location line="+47"/>
         <source>Errors</source>
-        <translation>Σφάλματα</translation>
+        <translation type="vanished">Σφάλματα</translation>
     </message>
     <message>
-        <location line="-232"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Move</source>
-        <translation>Μετακίνηση</translation>
+        <translation type="vanished">Μετακίνηση</translation>
     </message>
     <message>
-        <location line="-326"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Copy</source>
-        <translation>Αντιγραφή</translation>
+        <translation type="vanished">Αντιγραφή</translation>
     </message>
     <message>
-        <location line="-325"/>
-        <location line="+254"/>
         <source>Already in target</source>
-        <translation>Ήδη στον προορισμό</translation>
+        <translation type="vanished">Ήδη στον προορισμό</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+8"/>
         <source>%1s</source>
-        <translation>%1s</translation>
+        <translation type="vanished">%1s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1m %2s</source>
-        <translation>%1m %2s</translation>
+        <translation type="vanished">%1m %2s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1h %2m</source>
-        <translation>%1h %2m</translation>
+        <translation type="vanished">%1h %2m</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>Moving</source>
-        <translation>Μετακίνηση</translation>
+        <translation type="vanished">Μετακίνηση</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Copying</source>
-        <translation>Αντιγραφή</translation>
+        <translation type="vanished">Αντιγραφή</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+1"/>
         <source>%1</source>
-        <translation>%1</translation>
+        <translation type="vanished">%1</translation>
     </message>
     <message>
-        <location line="+74"/>
-        <location line="+143"/>
         <source>Status</source>
-        <translation>Κατάσταση</translation>
+        <translation type="vanished">Κατάσταση</translation>
     </message>
     <message>
-        <location line="-128"/>
         <source>Moved</source>
-        <translation>Μετακινήθηκε</translation>
+        <translation type="vanished">Μετακινήθηκε</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location line="+33"/>
         <source>Archived</source>
-        <translation>Αρχειοθετήθηκε</translation>
+        <translation type="vanished">Αρχειοθετήθηκε</translation>
     </message>
     <message>
-        <location line="-25"/>
-        <location line="+132"/>
         <source>Conflict</source>
-        <translation>Σύγκρουση</translation>
+        <translation type="vanished">Σύγκρουση</translation>
     </message>
     <message>
-        <location line="-124"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-173"/>
-        <location line="+64"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+73"/>
-        <location line="+35"/>
         <source>Error</source>
-        <translation>Σφάλμα</translation>
+        <translation type="vanished">Σφάλμα</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Report</source>
-        <translation>Αναφορά</translation>
+        <translation type="vanished">Αναφορά</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location line="+23"/>
         <source>Conflicts</source>
-        <translation>Συγκρούσεις</translation>
+        <translation type="vanished">Συγκρούσεις</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
-        <translation>Ανεπαρκής χώρος δίσκου - Απαιτείται: %1, Διαθέσιμο: %2, Λείπει: %3</translation>
+        <translation type="vanished">Ανεπαρκής χώρος δίσκου - Απαιτείται: %1, Διαθέσιμο: %2, Λείπει: %3</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Low target space: %1 remaining after operation</source>
-        <translation>Λίγος χώρος στον προορισμό: %1 απομένει μετά την ενέργεια</translation>
+        <translation type="vanished">Λίγος χώρος στον προορισμό: %1 απομένει μετά την ενέργεια</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>File Name</source>
-        <translation>Όνομα αρχείου</translation>
+        <translation type="vanished">Όνομα αρχείου</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source> — source &amp; target offline</source>
-        <translation> — πηγή &amp; προορισμός εκτός σύνδεσης</translation>
+        <translation type="vanished"> — πηγή &amp; προορισμός εκτός σύνδεσης</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — source offline</source>
-        <translation> — πηγή εκτός σύνδεσης</translation>
+        <translation type="vanished"> — πηγή εκτός σύνδεσης</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — target offline</source>
-        <translation> — προορισμός εκτός σύνδεσης</translation>
+        <translation type="vanished"> — προορισμός εκτός σύνδεσης</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Preview</source>
-        <translation>Προεπισκόπηση</translation>
+        <translation type="vanished">Προεπισκόπηση</translation>
     </message>
     <message>
-        <location line="+247"/>
         <source>Copy mode</source>
-        <translation>Λειτουργία αντιγραφής</translation>
+        <translation type="vanished">Λειτουργία αντιγραφής</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Source mode</source>
-        <translation>Λειτουργία πηγής</translation>
+        <translation type="vanished">Λειτουργία πηγής</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Size Diff.</source>
-        <translation>Διαφ. μεγέθους</translation>
+        <translation type="vanished">Διαφ. μεγέθους</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Size Diff.(%)</source>
-        <translation>Διαφ. μεγέθους (%)</translation>
+        <translation type="vanished">Διαφ. μεγέθους (%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.</source>
-        <translation>Διαφ. αρχείων</translation>
+        <translation type="vanished">Διαφ. αρχείων</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.(%)</source>
-        <translation>Διαφ. αρχείων (%)</translation>
+        <translation type="vanished">Διαφ. αρχείων (%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Diff.</source>
-        <translation>Διαφ. ημερομηνίας</translation>
+        <translation type="vanished">Διαφ. ημερομηνίας</translation>
     </message>
     <message>
-        <location line="+70"/>
         <source>Parent Device</source>
-        <translation>Γονική συσκευή</translation>
+        <translation type="vanished">Γονική συσκευή</translation>
     </message>
     <message>
-        <location line="+168"/>
         <source>Select a source catalog first.</source>
-        <translation>Επιλέξτε πρώτα έναν κατάλογο πηγής.</translation>
+        <translation type="vanished">Επιλέξτε πρώτα έναν κατάλογο πηγής.</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Select a target catalog first.</source>
-        <translation>Επιλέξτε πρώτα έναν κατάλογο προορισμού.</translation>
+        <translation type="vanished">Επιλέξτε πρώτα έναν κατάλογο προορισμού.</translation>
     </message>
     <message>
         <source>Populate the lists first (One or both device lists are empty).</source>
@@ -5662,164 +4501,125 @@ This operation cannot be undone.</source>
         <translation type="vanished">Κενό ID συσκευής.</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Provide a mapping name.</source>
-        <translation>Παρέχετε όνομα αντιστοίχισης.</translation>
+        <translation type="vanished">Παρέχετε όνομα αντιστοίχισης.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
-        <translation>Επιλέξτε διαφορετική πηγή ή προορισμό (μια συσκευή δεν πρέπει να αντιστοιχίζεται στον εαυτό της).</translation>
+        <translation type="vanished">Επιλέξτε διαφορετική πηγή ή προορισμό (μια συσκευή δεν πρέπει να αντιστοιχίζεται στον εαυτό της).</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-580"/>
         <source>Virtual Group</source>
-        <translation>Εικονική ομάδα</translation>
+        <translation type="vanished">Εικονική ομάδα</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>A Virtual device can only be added to another virtual device.&lt;br/&gt;</source>
-        <translation>Μια εικονική συσκευή μπορεί να προστεθεί μόνο σε άλλη εικονική συσκευή.&lt;br/&gt;</translation>
+        <translation type="vanished">Μια εικονική συσκευή μπορεί να προστεθεί μόνο σε άλλη εικονική συσκευή.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+271"/>
-        <location line="+90"/>
         <source>Filelight</source>
-        <translation>Filelight</translation>
+        <translation type="vanished">Filelight</translation>
     </message>
     <message>
         <source>Split catalog by sub-directory</source>
         <translation type="vanished">Διαχωρισμός καταλόγου ανά υποκατάλογο</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by subfolder</source>
-        <translation>Διαχωρισμός καταλόγου ανά υποφάκελο</translation>
+        <translation type="vanished">Διαχωρισμός καταλόγου ανά υποφάκελο</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Split catalog by file type</source>
-        <translation>Διαχωρισμός καταλόγου ανά τύπο αρχείου</translation>
+        <translation type="vanished">Διαχωρισμός καταλόγου ανά τύπο αρχείου</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Unassign this catalog</source>
-        <translation>Αφαίρεση ανάθεσης αυτού του καταλόγου</translation>
+        <translation type="vanished">Αφαίρεση ανάθεσης αυτού του καταλόγου</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Delete this catalog</source>
-        <translation>Διαγραφή αυτού του καταλόγου</translation>
+        <translation type="vanished">Διαγραφή αυτού του καταλόγου</translation>
     </message>
     <message>
-        <location line="+66"/>
         <source>Unassign this storage</source>
-        <translation>Αφαίρεση ανάθεσης αυτής της αποθήκευσης</translation>
+        <translation type="vanished">Αφαίρεση ανάθεσης αυτής της αποθήκευσης</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Delete this storage</source>
-        <translation>Διαγραφή αυτής της αποθήκευσης</translation>
+        <translation type="vanished">Διαγραφή αυτής της αποθήκευσης</translation>
     </message>
     <message>
-        <location line="+55"/>
         <source>Add Virtual device</source>
-        <translation>Προσθήκη εικονικής συσκευής</translation>
+        <translation type="vanished">Προσθήκη εικονικής συσκευής</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Add Storage device</source>
-        <translation>Προσθήκη συσκευής αποθήκευσης</translation>
+        <translation type="vanished">Προσθήκη συσκευής αποθήκευσης</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Assign selected catalog</source>
-        <translation>Ανάθεση επιλεγμένου καταλόγου</translation>
+        <translation type="vanished">Ανάθεση επιλεγμένου καταλόγου</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>This Group is necessary to host Storage and Catalogs.&lt;br/&gt;It cannot be deleted.</source>
-        <translation>Αυτή η ομάδα είναι απαραίτητη για τη φιλοξενία αποθήκευσης και καταλόγων.&lt;br/&gt;Δεν μπορεί να διαγραφεί.</translation>
+        <translation type="vanished">Αυτή η ομάδα είναι απαραίτητη για τη φιλοξενία αποθήκευσης και καταλόγων.&lt;br/&gt;Δεν μπορεί να διαγραφεί.</translation>
     </message>
     <message>
-        <location line="+207"/>
         <source>MIME verification completed successfully.&lt;br/&gt;No mismatches found between file extensions and actual content.</source>
-        <translation>Η επαλήθευση MIME ολοκληρώθηκε με επιτυχία.&lt;br/&gt;Δεν βρέθηκαν ασυμφωνίες μεταξύ επεκτάσεων αρχείων και πραγματικού περιεχομένου.</translation>
+        <translation type="vanished">Η επαλήθευση MIME ολοκληρώθηκε με επιτυχία.&lt;br/&gt;Δεν βρέθηκαν ασυμφωνίες μεταξύ επεκτάσεων αρχείων και πραγματικού περιεχομένου.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>MIME verification completed.&lt;br/&gt;%1 mismatch(es) found between file extensions and actual content.&lt;br/&gt;&lt;br/&gt;Report saved to:&lt;br/&gt;%2</source>
-        <translation>Η επαλήθευση MIME ολοκληρώθηκε.&lt;br/&gt;Βρέθηκαν %1 ασυμφωνία(ες) μεταξύ επεκτάσεων αρχείων και πραγματικού περιεχομένου.&lt;br/&gt;&lt;br/&gt;Η αναφορά αποθηκεύτηκε στο:&lt;br/&gt;%2</translation>
+        <translation type="vanished">Η επαλήθευση MIME ολοκληρώθηκε.&lt;br/&gt;Βρέθηκαν %1 ασυμφωνία(ες) μεταξύ επεκτάσεων αρχείων και πραγματικού περιεχομένου.&lt;br/&gt;&lt;br/&gt;Η αναφορά αποθηκεύτηκε στο:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
-        <translation>Η επαλήθευση MIME απέτυχε:&lt;br/&gt;%1</translation>
+        <translation type="vanished">Η επαλήθευση MIME απέτυχε:&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-644"/>
-        <location line="+322"/>
         <source>Search Error</source>
-        <translation>Σφάλμα αναζήτησης</translation>
+        <translation type="vanished">Σφάλμα αναζήτησης</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+952"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/search.cpp" line="-2"/>
         <source>Folder</source>
         <translation>Φάκελος</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Όνομα καταλόγου</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1194"/>
-        <location line="+999"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+150"/>
-        <location line="+42"/>
         <source>Pause</source>
-        <translation>Παύση</translation>
+        <translation type="vanished">Παύση</translation>
     </message>
     <message>
-        <location line="-992"/>
-        <location line="+992"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-28"/>
-        <location line="+30"/>
         <source>Resume</source>
-        <translation>Συνέχεια</translation>
+        <translation type="vanished">Συνέχεια</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-19"/>
         <source>Searching...</source>
-        <translation>Αναζήτηση...</translation>
+        <translation type="vanished">Αναζήτηση...</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Start a new search</source>
-        <translation>Έναρξη νέας αναζήτησης</translation>
+        <translation type="vanished">Έναρξη νέας αναζήτησης</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Pause the current search</source>
-        <translation>Παύση τρέχουσας αναζήτησης</translation>
+        <translation type="vanished">Παύση τρέχουσας αναζήτησης</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Resume the paused search</source>
-        <translation>Συνέχεια της αναζήτησης σε παύση</translation>
+        <translation type="vanished">Συνέχεια της αναζήτησης σε παύση</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Stop the current search</source>
-        <translation>Διακοπή τρέχουσας αναζήτησης</translation>
+        <translation type="vanished">Διακοπή τρέχουσας αναζήτησης</translation>
     </message>
     <message>
-        <location line="+232"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
         <location filename="../core/searchprogressmanager.cpp" line="-101"/>
         <location line="+69"/>
@@ -5828,412 +4628,316 @@ This operation cannot be undone.</source>
         <translation>Φάκελοι που βρέθηκαν</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>Duplicates found</source>
-        <translation>Διπλότυπα που βρέθηκαν</translation>
+        <translation type="vanished">Διπλότυπα που βρέθηκαν</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Differences found</source>
-        <translation>Διαφορές που βρέθηκαν</translation>
+        <translation type="vanished">Διαφορές που βρέθηκαν</translation>
     </message>
     <message>
-        <location line="+205"/>
         <source>No search results available.</source>
-        <translation>Δεν είναι διαθέσιμα αποτελέσματα αναζήτησης.</translation>
+        <translation type="vanished">Δεν είναι διαθέσιμα αποτελέσματα αναζήτησης.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Folders Found Statistics</source>
-        <translation>Στατιστικά φακέλων που βρέθηκαν</translation>
+        <translation type="vanished">Στατιστικά φακέλων που βρέθηκαν</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Files Found Statistics</source>
-        <translation>Στατιστικά αρχείων που βρέθηκαν</translation>
+        <translation type="vanished">Στατιστικά αρχείων που βρέθηκαν</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Catalogs processed: %1 of %2</source>
-        <translation>Κατάλογοι που επεξεργάστηκαν: %1 από %2</translation>
+        <translation type="vanished">Κατάλογοι που επεξεργάστηκαν: %1 από %2</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>Interrupted Search, incomplete results</source>
-        <translation>Διακομμένη αναζήτηση, ημιτελή αποτελέσματα</translation>
+        <translation type="vanished">Διακομμένη αναζήτηση, ημιτελή αποτελέσματα</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+11"/>
         <source>&lt;tr&gt;&lt;td&gt;Files processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Αρχεία που επεξεργάστηκαν: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;Αρχεία που επεξεργάστηκαν: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="-5"/>
         <source>&lt;tr&gt;&lt;td&gt;Percentage processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Ποσοστό που επεξεργάστηκε: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;Ποσοστό που επεξεργάστηκε: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Folders found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Φάκελοι που βρέθηκαν:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;Φάκελοι που βρέθηκαν:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Files found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Αρχεία που βρέθηκαν:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;Αρχεία που βρέθηκαν:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total size:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Average size: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Συνολικό μέγεθος:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ελάχιστο μέγεθος:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Μέγιστο μέγεθος:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Μέσο μέγεθος: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ελάχιστη ημερομηνία:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Μέγιστη ημερομηνία:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Συνολικό μέγεθος:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ελάχιστο μέγεθος:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Μέγιστο μέγεθος:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Μέσο μέγεθος: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ελάχιστη ημερομηνία:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Μέγιστη ημερομηνία:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>Search completed | Files found: %1</source>
-        <translation>Αναζήτηση ολοκληρώθηκε | Αρχεία που βρέθηκαν: %1</translation>
+        <translation type="vanished">Αναζήτηση ολοκληρώθηκε | Αρχεία που βρέθηκαν: %1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1007"/>
         <source>Explore folder</source>
-        <translation>Εξερεύνηση φακέλου</translation>
+        <translation type="vanished">Εξερεύνηση φακέλου</translation>
     </message>
     <message>
-        <location line="+250"/>
-        <location line="+600"/>
         <source>MOVE</source>
-        <translation>ΜΕΤΑΚΙΝΗΣΗ</translation>
+        <translation type="vanished">ΜΕΤΑΚΙΝΗΣΗ</translation>
     </message>
     <message>
-        <location line="-599"/>
         <source>Move this file to the trash?</source>
-        <translation>Μετακίνηση αυτού του αρχείου στα απορρίμματα;</translation>
+        <translation type="vanished">Μετακίνηση αυτού του αρχείου στα απορρίμματα;</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <location line="+64"/>
         <source>Information</source>
-        <translation>Πληροφορίες</translation>
+        <translation type="vanished">Πληροφορίες</translation>
     </message>
     <message>
-        <location line="-54"/>
         <source>Moving a folder to Trash is not available.</source>
-        <translation>Η μετακίνηση φακέλου στα απορρίμματα δεν είναι διαθέσιμη.</translation>
+        <translation type="vanished">Η μετακίνηση φακέλου στα απορρίμματα δεν είναι διαθέσιμη.</translation>
     </message>
     <message>
-        <location line="-770"/>
-        <location line="+13"/>
-        <location line="+803"/>
-        <location line="+575"/>
         <source>DELETE</source>
-        <translation>ΔΙΑΓΡΑΦΗ</translation>
+        <translation type="vanished">ΔΙΑΓΡΑΦΗ</translation>
     </message>
     <message>
-        <location line="-574"/>
         <source>Delete this file?</source>
-        <translation>Διαγραφή αυτού του αρχείου;</translation>
+        <translation type="vanished">Διαγραφή αυτού του αρχείου;</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Deleting a folder is not available.</source>
-        <translation>Η διαγραφή φακέλου δεν είναι διαθέσιμη.</translation>
+        <translation type="vanished">Η διαγραφή φακέλου δεν είναι διαθέσιμη.</translation>
     </message>
     <message>
-        <location line="+46"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-131"/>
         <source>TiB</source>
-        <translation>TiB</translation>
+        <translation type="vanished">TiB</translation>
     </message>
     <message>
-        <location line="-10"/>
-        <location line="+11"/>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+4"/>
         <source>GiB</source>
-        <translation>GiB</translation>
+        <translation type="vanished">GiB</translation>
     </message>
     <message>
-        <location line="-45"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+4"/>
         <source>MiB</source>
-        <translation>MiB</translation>
+        <translation type="vanished">MiB</translation>
     </message>
     <message>
-        <location line="-10"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+4"/>
         <source>KiB</source>
-        <translation>KiB</translation>
+        <translation type="vanished">KiB</translation>
     </message>
     <message>
-        <location line="-10"/>
-        <location line="+11"/>
-        <location line="+30"/>
         <source>Bytes</source>
-        <translation>Bytes</translation>
+        <translation type="vanished">Bytes</translation>
     </message>
     <message>
-        <location line="+385"/>
         <source>Select first a process to be applied to all results below.</source>
-        <translation>Επιλέξτε πρώτα μια διεργασία που θα εφαρμοστεί σε όλα τα παρακάτω αποτελέσματα.</translation>
+        <translation type="vanished">Επιλέξτε πρώτα μια διεργασία που θα εφαρμοστεί σε όλα τα παρακάτω αποτελέσματα.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1042"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+15"/>
         <source>Results exported to the collection folder:</source>
-        <translation>Αποτελέσματα εξήχθησαν στον φάκελο συλλογής:</translation>
+        <translation type="vanished">Αποτελέσματα εξήχθησαν στον φάκελο συλλογής:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Results exported a new Catalog:</source>
-        <translation>Αποτελέσματα εξήχθησαν σε νέο κατάλογο:</translation>
+        <translation type="vanished">Αποτελέσματα εξήχθησαν σε νέο κατάλογο:</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Move all %1 files (%2) from these results to trash?</source>
-        <translation>Μετακίνηση όλων των %1 αρχείων (%2) από αυτά τα αποτελέσματα στα απορρίμματα;</translation>
+        <translation type="vanished">Μετακίνηση όλων των %1 αρχείων (%2) από αυτά τα αποτελέσματα στα απορρίμματα;</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Problem moving file: </source>
-        <translation>Πρόβλημα μετακίνησης αρχείου: </translation>
+        <translation type="vanished">Πρόβλημα μετακίνησης αρχείου: </translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>%1 files were moved to trash, out of %2 files from the results.</source>
-        <translation>%1 αρχεία μετακινήθηκαν στα απορρίμματα, από τα %2 αρχεία των αποτελεσμάτων.</translation>
+        <translation type="vanished">%1 αρχεία μετακινήθηκαν στα απορρίμματα, από τα %2 αρχεία των αποτελεσμάτων.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Moving a list of folders to Trash is not available.</source>
-        <translation>Η μετακίνηση λίστας φακέλων στα απορρίμματα δεν είναι διαθέσιμη.</translation>
+        <translation type="vanished">Η μετακίνηση λίστας φακέλων στα απορρίμματα δεν είναι διαθέσιμη.</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Delete permanently all %1 files (%2) from these results?</source>
-        <translation>Οριστική διαγραφή όλων των %1 αρχείων (%2) από αυτά τα αποτελέσματα;</translation>
+        <translation type="vanished">Οριστική διαγραφή όλων των %1 αρχείων (%2) από αυτά τα αποτελέσματα;</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>%1 files were deleted, out of %2 files from the results.</source>
-        <translation>%1 αρχεία διαγράφηκαν, από τα %2 αρχεία των αποτελεσμάτων.</translation>
+        <translation type="vanished">%1 αρχεία διαγράφηκαν, από τα %2 αρχεία των αποτελεσμάτων.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Deleting a list of folders is not available.</source>
-        <translation>Η διαγραφή λίστας φακέλων δεν είναι διαθέσιμη.</translation>
+        <translation type="vanished">Η διαγραφή λίστας φακέλων δεν είναι διαθέσιμη.</translation>
     </message>
     <message>
-        <location line="+47"/>
         <source>Matched</source>
-        <translation>Ταιριάζουν</translation>
+        <translation type="vanished">Ταιριάζουν</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mismatched</source>
-        <translation>Δεν ταιριάζουν</translation>
+        <translation type="vanished">Δεν ταιριάζουν</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Calculated</source>
-        <translation>Υπολογίστηκαν</translation>
+        <translation type="vanished">Υπολογίστηκαν</translation>
     </message>
     <message>
-        <location line="+46"/>
         <source>Updated</source>
-        <translation>Ενημερώθηκαν</translation>
+        <translation type="vanished">Ενημερώθηκαν</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skipped</source>
-        <translation>Παραλείφθηκαν</translation>
+        <translation type="vanished">Παραλείφθηκαν</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Create a catalog from these results?&lt;br/&gt;- Yes: create a &lt;b&gt;Catalog&lt;/b&gt; to store the results and use it to refine your search,&lt;br/&gt;- No:  export results to a &lt;b&gt;csv file&lt;/b&gt;.</source>
-        <translation>Δημιουργία καταλόγου από αυτά τα αποτελέσματα;&lt;br/&gt;- Ναι: δημιουργία &lt;b&gt;καταλόγου&lt;/b&gt; για αποθήκευση των αποτελεσμάτων και χρήση του για βελτίωση της αναζήτησής σας,&lt;br/&gt;- Όχι:  εξαγωγή αποτελεσμάτων σε &lt;b&gt;αρχείο csv&lt;/b&gt;.</translation>
+        <translation type="vanished">Δημιουργία καταλόγου από αυτά τα αποτελέσματα;&lt;br/&gt;- Ναι: δημιουργία &lt;b&gt;καταλόγου&lt;/b&gt; για αποθήκευση των αποτελεσμάτων και χρήση του για βελτίωση της αναζήτησής σας,&lt;br/&gt;- Όχι:  εξαγωγή αποτελεσμάτων σε &lt;b&gt;αρχείο csv&lt;/b&gt;.</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>search_results</source>
-        <translation>αποτελέσματα_αναζήτησης</translation>
+        <translation type="vanished">αποτελέσματα_αναζήτησης</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Search Results</source>
-        <translation>Αποτελέσματα αναζήτησης</translation>
+        <translation type="vanished">Αποτελέσματα αναζήτησης</translation>
     </message>
     <message>
-        <location line="+204"/>
         <source>Text Phrase selected</source>
-        <translation>Επιλεγμένη φράση κειμένου</translation>
+        <translation type="vanished">Επιλεγμένη φράση κειμένου</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Phrase</source>
-        <translation>Φράση κειμένου</translation>
+        <translation type="vanished">Φράση κειμένου</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Criteria</source>
-        <translation>Κριτήρια κειμένου</translation>
+        <translation type="vanished">Κριτήρια κειμένου</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Search In</source>
-        <translation>Αναζήτηση κειμένου σε</translation>
+        <translation type="vanished">Αναζήτηση κειμένου σε</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Case Sensitive</source>
-        <translation>Διάκριση πεζών-κεφαλαίων</translation>
+        <translation type="vanished">Διάκριση πεζών-κεφαλαίων</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Exclude</source>
-        <translation>Εξαίρεση κειμένου</translation>
+        <translation type="vanished">Εξαίρεση κειμένου</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Criteria selected</source>
-        <translation>Επιλεγμένα κριτήρια αρχείου</translation>
+        <translation type="vanished">Επιλεγμένα κριτήρια αρχείου</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Type selected</source>
-        <translation>Επιλεγμένος τύπος αρχείου</translation>
+        <translation type="vanished">Επιλεγμένος τύπος αρχείου</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>File Size selected</source>
-        <translation>Επιλεγμένο μέγεθος αρχείου</translation>
+        <translation type="vanished">Επιλεγμένο μέγεθος αρχείου</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min</source>
-        <translation>Ελάχιστο μέγεθος αρχείου</translation>
+        <translation type="vanished">Ελάχιστο μέγεθος αρχείου</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min Unit</source>
-        <translation>Μονάδα ελάχιστου μεγέθους αρχείου</translation>
+        <translation type="vanished">Μονάδα ελάχιστου μεγέθους αρχείου</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max</source>
-        <translation>Μέγιστο μέγεθος αρχείου</translation>
+        <translation type="vanished">Μέγιστο μέγεθος αρχείου</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max Unit</source>
-        <translation>Μονάδα μέγιστου μεγέθους αρχείου</translation>
+        <translation type="vanished">Μονάδα μέγιστου μεγέθους αρχείου</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified selected</source>
-        <translation>Επιλεγμένη ημερομηνία τροποποίησης</translation>
+        <translation type="vanished">Επιλεγμένη ημερομηνία τροποποίησης</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Min</source>
-        <translation>Ελάχιστη ημερομηνία τροποποίησης</translation>
+        <translation type="vanished">Ελάχιστη ημερομηνία τροποποίησης</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Max</source>
-        <translation>Μέγιστη ημερομηνία τροποποίησης</translation>
+        <translation type="vanished">Μέγιστη ημερομηνία τροποποίησης</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates selected</source>
-        <translation>Επιλεγμένα διπλότυπα</translation>
+        <translation type="vanished">Επιλεγμένα διπλότυπα</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>Όνομα διπλότυπων</translation>
+        <translation type="vanished">Όνομα διπλότυπων</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>Μέγεθος διπλότυπων</translation>
+        <translation type="vanished">Μέγεθος διπλότυπων</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>Ημερομηνία τροποποίησης διπλότυπων</translation>
+        <translation type="vanished">Ημερομηνία τροποποίησης διπλότυπων</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences selected</source>
-        <translation>Επιλεγμένες διαφορές</translation>
+        <translation type="vanished">Επιλεγμένες διαφορές</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Name</source>
-        <translation>Όνομα διαφορών</translation>
+        <translation type="vanished">Όνομα διαφορών</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Size</source>
-        <translation>Μέγεθος διαφορών</translation>
+        <translation type="vanished">Μέγεθος διαφορών</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Date Modified</source>
-        <translation>Ημερομηνία τροποποίησης διαφορών</translation>
+        <translation type="vanished">Ημερομηνία τροποποίησης διαφορών</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Catalogs</source>
-        <translation>Κατάλογοι διαφορών</translation>
+        <translation type="vanished">Κατάλογοι διαφορών</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Folders selected</source>
-        <translation>Επιλεγμένοι φάκελοι</translation>
+        <translation type="vanished">Επιλεγμένοι φάκελοι</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Show Folders</source>
-        <translation>Εμφάνιση φακέλων</translation>
+        <translation type="vanished">Εμφάνιση φακέλων</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Επιλεγμένη ετικέτα</translation>
+        <translation type="vanished">Επιλεγμένη ετικέτα</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Selected Location</source>
-        <translation>Επιλεγμένη τοποθεσία</translation>
+        <translation type="vanished">Επιλεγμένη τοποθεσία</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Storage</source>
-        <translation>Επιλεγμένη αποθήκευση</translation>
+        <translation type="vanished">Επιλεγμένη αποθήκευση</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Catalog</source>
-        <translation>Επιλεγμένος κατάλογος</translation>
+        <translation type="vanished">Επιλεγμένος κατάλογος</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Catalog selected</source>
-        <translation>Επιλεγμένος κατάλογος αναζήτησης</translation>
+        <translation type="vanished">Επιλεγμένος κατάλογος αναζήτησης</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Folder selected</source>
-        <translation>Επιλεγμένος φάκελος αναζήτησης</translation>
+        <translation type="vanished">Επιλεγμένος φάκελος αναζήτησης</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Folder</source>
-        <translation>Επιλεγμένος φάκελος</translation>
+        <translation type="vanished">Επιλεγμένος φάκελος</translation>
     </message>
     <message>
         <source>Search Directory selected</source>
@@ -6244,23 +4948,20 @@ This operation cannot be undone.</source>
         <translation type="vanished">Επιλεγμένος κατάλογος</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Device ID List</source>
-        <translation>Λίστα επιλεγμένων ID συσκευής</translation>
+        <translation type="vanished">Λίστα επιλεγμένων ID συσκευής</translation>
     </message>
     <message>
         <source>The directory does not exist. Create it?</source>
         <translation type="vanished">Ο κατάλογος δεν υπάρχει. Δημιουργία του;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-131"/>
         <source>The database file does not exist. Create it?</source>
-        <translation>Το αρχείο βάσης δεδομένων δεν υπάρχει. Δημιουργία του;</translation>
+        <translation type="vanished">Το αρχείο βάσης δεδομένων δεν υπάρχει. Δημιουργία του;</translation>
     </message>
     <message>
-        <location line="+101"/>
         <source>Select the database to create and open:</source>
-        <translation>Επιλογή βάσης δεδομένων για δημιουργία και άνοιγμα:</translation>
+        <translation type="vanished">Επιλογή βάσης δεδομένων για δημιουργία και άνοιγμα:</translation>
     </message>
     <message>
         <source>Collection Upgrade Required</source>
@@ -6311,24 +5012,20 @@ This operation cannot be undone.</source>
         <translation type="vanished">Έξοδος από την εφαρμογή</translation>
     </message>
     <message>
-        <location line="+244"/>
         <source>Select the database to open:</source>
-        <translation>Επιλογή βάσης δεδομένων για άνοιγμα:</translation>
+        <translation type="vanished">Επιλογή βάσης δεδομένων για άνοιγμα:</translation>
     </message>
     <message>
-        <location line="+32"/>
         <source> Physical Group</source>
-        <translation> Φυσική ομάδα</translation>
+        <translation type="vanished"> Φυσική ομάδα</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Virtual device</source>
-        <translation>Εικονική συσκευή</translation>
+        <translation type="vanished">Εικονική συσκευή</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Local disk</source>
-        <translation>Τοπικός δίσκος</translation>
+        <translation type="vanished">Τοπικός δίσκος</translation>
     </message>
     <message>
         <source>Select the directory and file name for his export.</source>
@@ -6359,67 +5056,46 @@ This operation cannot be undone.</source>
         <translation type="vanished">Αποτυχία εξαγωγής: %1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-80"/>
         <source>All device records</source>
-        <translation>Όλες οι εγγραφές συσκευών</translation>
+        <translation type="vanished">Όλες οι εγγραφές συσκευών</translation>
     </message>
     <message>
-        <location line="+187"/>
         <source>of</source>
-        <translation>από</translation>
+        <translation type="vanished">από</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Αφαίρεση αυτής της ετικέτας</translation>
+        <translation type="vanished">Αφαίρεση αυτής της ετικέτας</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-80"/>
         <source>Strict</source>
-        <translation>Αυστηρό</translation>
+        <translation type="vanished">Αυστηρό</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Unique</source>
-        <translation>Μοναδικό</translation>
+        <translation type="vanished">Μοναδικό</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Drive</source>
-        <translation>Μονάδα δίσκου</translation>
+        <translation type="vanished">Μονάδα δίσκου</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-177"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+38"/>
-        <location line="+9"/>
         <source>Collection Import</source>
-        <translation>Εισαγωγή συλλογής</translation>
+        <translation type="vanished">Εισαγωγή συλλογής</translation>
     </message>
     <message>
-        <location line="-129"/>
         <source>Schema version mismatch. Import cancelled. (%1)</source>
-        <translation>Αναντιστοιχία έκδοσης σχήματος. Η εισαγωγή ακυρώθηκε. (%1)</translation>
+        <translation type="vanished">Αναντιστοιχία έκδοσης σχήματος. Η εισαγωγή ακυρώθηκε. (%1)</translation>
     </message>
     <message>
-        <location line="+58"/>
         <location filename="../core/collectionimporter.cpp" line="-803"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Δεν είναι ανοιχτή καμία πηγαία συλλογή.</translation>
     </message>
     <message>
-        <location line="+88"/>
-        <location line="+10"/>
-        <location line="+8"/>
         <source>Collection Update</source>
-        <translation>Ενημέρωση συλλογής</translation>
+        <translation type="vanished">Ενημέρωση συλλογής</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -7222,7 +5898,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageCreateForm</name>
     <message>
-        <location filename="../qt_quick/PageCreateForm.qml" line="+221"/>
+        <location filename="../qt_quick/PageCreateForm.qml" line="+222"/>
         <location line="+47"/>
         <source>All</source>
         <translation>Όλα</translation>
@@ -7238,7 +5914,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Ήχος</translation>
     </message>
     <message>
-        <location line="-199"/>
+        <location line="-200"/>
         <source>Provide a name for this new catalog.</source>
         <translation>Δώστε ένα όνομα για αυτόν τον νέο κατάλογο.</translation>
     </message>
@@ -7271,18 +5947,18 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+6"/>
-        <location line="+156"/>
+        <location line="+157"/>
         <location line="+81"/>
         <source>Select the path</source>
         <translation>Επιλογή διαδρομής</translation>
     </message>
     <message>
-        <location line="-229"/>
+        <location line="-230"/>
         <source>Storage</source>
         <translation>Αποθήκευση</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Catalog name</source>
         <translation>Όνομα καταλόγου</translation>
     </message>
@@ -7462,12 +6138,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+4"/>
-        <location line="+364"/>
+        <location line="+365"/>
         <source>Type</source>
         <translation>Τύπος</translation>
     </message>
     <message>
-        <location line="-302"/>
+        <location line="-303"/>
         <source>Name</source>
         <translation>Όνομα</translation>
     </message>
@@ -7477,7 +6153,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Γονική συσκευή</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+22"/>
         <source>Comment</source>
         <translation>Σχόλιο</translation>
     </message>
@@ -7964,7 +6640,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+151"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+154"/>
         <source>Update</source>
         <translation>Ενημέρωση</translation>
     </message>
@@ -8059,7 +6735,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Αρχειοθέτηση</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
         <source>Delete this catalog</source>
         <translation>Διαγραφή αυτού του καταλόγου</translation>
     </message>
@@ -8074,7 +6750,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Διαγραφή</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-189"/>
         <source>files</source>
         <translation>αρχεία</translation>
     </message>
@@ -8094,7 +6770,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>σύνολο</translation>
     </message>
     <message>
-        <location line="+309"/>
+        <location line="+311"/>
         <source>Expand</source>
         <translation>Ανάπτυξη</translation>
     </message>
@@ -8538,7 +7214,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4273"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4303"/>
         <source>Exact Phrase</source>
         <translation>Ακριβής φράση</translation>
     </message>
@@ -9233,7 +7909,7 @@ Errors: %3</source>
 <context>
     <name>PageSelectionDelegate</name>
     <message>
-        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+69"/>
+        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+72"/>
         <source>Search</source>
         <translation>Αναζήτηση</translation>
     </message>

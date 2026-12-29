@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+120"/>
         <location line="+14"/>
-        <location line="+5577"/>
+        <location line="+5607"/>
         <source>Search</source>
         <translation>検索</translation>
     </message>
     <message>
-        <location line="-5707"/>
+        <location line="-5737"/>
         <source>Stopped</source>
         <translation>停止</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+106"/>
-        <location line="+3931"/>
+        <location line="+3959"/>
         <source>Evaluated</source>
         <translation>評価済み</translation>
     </message>
     <message>
-        <location line="-4059"/>
+        <location line="-4087"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+105"/>
@@ -46,13 +46,13 @@
         <location line="+7"/>
         <location line="+91"/>
         <location line="+2675"/>
-        <location line="+764"/>
+        <location line="+804"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+429"/>
+        <location line="+417"/>
         <location line="+33"/>
         <location line="+83"/>
-        <location line="+567"/>
+        <location line="+569"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -68,8 +68,8 @@
         <translation>進行中</translation>
     </message>
     <message>
-        <location line="-5578"/>
-        <location line="+4645"/>
+        <location line="-5608"/>
+        <location line="+4675"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>完了</translation>
     </message>
     <message>
-        <location line="-5117"/>
+        <location line="-5147"/>
         <source>Empty database path provided</source>
         <translation>空のデータベースパスが指定されました</translation>
     </message>
@@ -131,8 +131,8 @@
         <location line="+352"/>
         <location line="+4"/>
         <location line="+67"/>
-        <location line="+1458"/>
-        <location line="+1164"/>
+        <location line="+1493"/>
+        <location line="+1157"/>
         <source>Search Results</source>
         <translation>検索結果</translation>
     </message>
@@ -141,7 +141,7 @@
         <translation type="vanished">結果のコピー</translation>
     </message>
     <message>
-        <location line="-2196"/>
+        <location line="-2224"/>
         <source>Case sensitive</source>
         <translation>大文字と小文字を区別する</translation>
     </message>
@@ -177,12 +177,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3189"/>
+        <location line="+3219"/>
         <source>Size</source>
         <translation>サイズ</translation>
     </message>
     <message>
-        <location line="-3188"/>
+        <location line="-3218"/>
         <source>Date</source>
         <translation>日付</translation>
     </message>
@@ -264,13 +264,13 @@
         <translation>一部はアーカイブされています。表示するには&lt;b&gt;アーカイブ済みを表示&lt;/b&gt;をオンにします。</translation>
     </message>
     <message>
-        <location line="+1191"/>
+        <location line="+1219"/>
         <location line="+25"/>
         <source>Failed to duplicate device.</source>
         <translation>デバイスを複製できませんでした。</translation>
     </message>
     <message>
-        <location line="+1895"/>
+        <location line="+1897"/>
         <source>Catalog Archive</source>
         <translation>カタログのアーカイブ</translation>
     </message>
@@ -284,7 +284,7 @@
         <translation type="vanished">ソースディレクトリが存在しません。</translation>
     </message>
     <message>
-        <location line="-3337"/>
+        <location line="-3367"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -296,20 +296,20 @@ Choose a different name and try again.</source>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1320"/>
+        <location line="+1348"/>
         <location line="+111"/>
-        <location line="+550"/>
+        <location line="+552"/>
         <source>A device operation is already running.</source>
         <translation>デバイス操作が既に実行中です。</translation>
     </message>
     <message>
-        <location line="-1893"/>
-        <location line="+789"/>
+        <location line="-1923"/>
+        <location line="+829"/>
         <source>Create</source>
         <translation>作成</translation>
     </message>
     <message>
-        <location line="-682"/>
+        <location line="-722"/>
         <source>Catalog creation was stopped.</source>
         <translation>カタログの作成が停止されました。</translation>
     </message>
@@ -319,23 +319,23 @@ Choose a different name and try again.</source>
         <translation>選択したデバイスはサブデバイスがある間は削除できません。</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+150"/>
         <source>Deletion cancelled.</source>
         <translation>削除を取り消しました。</translation>
     </message>
     <message>
         <location line="+25"/>
-        <location line="+2875"/>
+        <location line="+2870"/>
         <source>Deletion failed</source>
         <translation>削除に失敗しました</translation>
     </message>
     <message>
-        <location line="-2720"/>
+        <location line="-2713"/>
         <source>Virtual</source>
         <translation>仮想</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+41"/>
         <source>Storage</source>
         <translation>ストレージ</translation>
     </message>
@@ -345,13 +345,13 @@ Choose a different name and try again.</source>
         <translation>エラー: %1</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="+242"/>
         <location line="+46"/>
         <source>Update</source>
         <translation>更新</translation>
     </message>
     <message>
-        <location line="+260"/>
+        <location line="+248"/>
         <source>The selected device is not a catalog.</source>
         <translation>選択したデバイスはカタログではありません。</translation>
     </message>
@@ -496,7 +496,7 @@ Choose a different name.</source>
         <translation type="vanished">このIDのストレージはすでに存在します。別のIDを選んでください。</translation>
     </message>
     <message>
-        <location line="+203"/>
+        <location line="+205"/>
         <source>Selected device is not a catalog</source>
         <translation>選択したデバイスはカタログではありません</translation>
     </message>
@@ -565,29 +565,29 @@ Choose a different name.</source>
         <translation>キャンセル済み</translation>
     </message>
     <message>
-        <location line="-4458"/>
-        <location line="+4344"/>
+        <location line="-4488"/>
+        <location line="+4374"/>
         <source>Results Backup</source>
         <translation>結果のバックアップ</translation>
     </message>
     <message>
-        <location line="-4344"/>
-        <location line="+4343"/>
+        <location line="-4374"/>
+        <location line="+4373"/>
         <source>Results Archive</source>
         <translation>結果のアーカイブ</translation>
     </message>
     <message>
-        <location line="-3343"/>
+        <location line="-3373"/>
         <source>The source folder does not exist.</source>
         <translation>ソースフォルダが存在しません。</translation>
     </message>
     <message>
-        <location line="+1758"/>
+        <location line="+1786"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>サブフォルダを含める: %1 → %2</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="+242"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>探索</translation>
@@ -1135,19 +1135,16 @@ Choose a different name.</source>
 <context>
     <name>ExploreTreeModel</name>
     <message>
-        <location filename="../qt_widgets/exploretreemodel.cpp" line="+39"/>
         <source>Folder</source>
-        <translation>フォルダ</translation>
+        <translation type="vanished">フォルダ</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>No of items</source>
-        <translation>アイテム数</translation>
+        <translation type="vanished">アイテム数</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Full path</source>
-        <translation>フルパス</translation>
+        <translation type="vanished">フルパス</translation>
     </message>
 </context>
 <context>
@@ -1164,30 +1161,30 @@ Choose a different name.</source>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+145"/>
+        <location line="+150"/>
         <source>Yes</source>
         <translation>はい</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-497"/>
         <location line="+107"/>
         <location line="+250"/>
-        <location line="+958"/>
+        <location line="+963"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location line="-1593"/>
+        <location line="-1598"/>
         <location line="+116"/>
         <location line="+116"/>
         <location line="+179"/>
-        <location line="+200"/>
+        <location line="+207"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location line="-544"/>
+        <location line="-551"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Katalogへようこそ！&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;初回実行のようです。&lt;br/&gt;&lt;br/&gt;以下の設定が適用されました：&lt;br/&gt; - 言語: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - テーマ: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;これらは%3ページで変更できます。</translation>
     </message>
@@ -1234,42 +1231,42 @@ Choose a different name.</source>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+957"/>
+        <location line="+962"/>
         <source>Selection</source>
         <translation>選択</translation>
     </message>
     <message>
-        <location line="-947"/>
-        <location line="+1361"/>
+        <location line="-952"/>
+        <location line="+1366"/>
         <source>Devices</source>
         <translation>デバイス</translation>
     </message>
     <message>
-        <location line="-1356"/>
-        <location line="+1457"/>
+        <location line="-1361"/>
+        <location line="+1462"/>
         <source>Explore</source>
         <translation>探索</translation>
     </message>
     <message>
-        <location line="-1447"/>
-        <location line="+1768"/>
+        <location line="-1452"/>
+        <location line="+1773"/>
         <source>Backup</source>
         <translation>バックアップ</translation>
     </message>
     <message>
-        <location line="-1763"/>
-        <location line="+1720"/>
+        <location line="-1768"/>
+        <location line="+1725"/>
         <source>Statistics</source>
         <translation>統計</translation>
     </message>
     <message>
-        <location line="-1715"/>
-        <location line="+1737"/>
+        <location line="-1720"/>
+        <location line="+1742"/>
         <source>Tags</source>
         <translation>タグ</translation>
     </message>
     <message>
-        <location line="-1724"/>
+        <location line="-1729"/>
         <source>Documentation</source>
         <translation>ドキュメンテーション</translation>
     </message>
@@ -1369,12 +1366,12 @@ Choose a different name.</source>
         <location line="+96"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+144"/>
+        <location line="+149"/>
         <source>No</source>
         <translation>いいえ</translation>
     </message>
     <message>
-        <location line="-461"/>
+        <location line="-466"/>
         <source>Do you want to &lt;b&gt;archive&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>この%1デバイスを&lt;b&gt;アーカイブ&lt;/b&gt;しますか？&lt;br/&gt;&lt;br/&gt;名前: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1498,13 +1495,13 @@ Choose a different name.</source>
         <translation>カタログが作成されました: </translation>
     </message>
     <message>
-        <location line="-16"/>
-        <location line="+17"/>
+        <location line="-15"/>
+        <location line="+16"/>
         <source>Path: </source>
         <translation>パス: </translation>
     </message>
     <message>
-        <location line="-28"/>
+        <location line="-27"/>
         <source>Number of files: </source>
         <translation>ファイル数: </translation>
     </message>
@@ -1539,12 +1536,12 @@ Choose a different name.</source>
         <translation>総容量: </translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+18"/>
         <source>Virtual device updated: </source>
         <translation>仮想デバイスが更新されました： </translation>
     </message>
     <message>
-        <location line="-31"/>
+        <location line="-30"/>
         <source>Catalogs updated:</source>
         <translation>更新されたカタログ:</translation>
     </message>
@@ -1554,12 +1551,12 @@ Choose a different name.</source>
         <translation>スキップ</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+36"/>
         <source>Selected active catalogs are updated.</source>
         <translation>選択したアクティブなカタログが更新されます。</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+56"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1583,14 +1580,14 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>すべてのファイルを同じターゲットフォルダに配置</translation>
     </message>
     <message>
-        <location line="-1956"/>
-        <location line="+1193"/>
+        <location line="-1961"/>
+        <location line="+1198"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>検索</translation>
     </message>
     <message>
-        <location line="-1021"/>
+        <location line="-1026"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Katalog 3 へようこそ。ニュース、質問、フィードバックはプロジェクトのディスカッションで共有されています:</translation>
     </message>
@@ -1600,7 +1597,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>1- ドライブまたはフォルダ全体を選択、&lt;br/&gt;2- オプションを選択、&lt;br/&gt;3- &apos;作成&apos;をクリック&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+672"/>
+        <location line="+677"/>
         <source>Name</source>
         <translation>名前</translation>
     </message>
@@ -1761,8 +1758,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>カタログの作成に失敗しました: </translation>
     </message>
     <message>
-        <location line="-1602"/>
-        <location line="+1586"/>
+        <location line="-1607"/>
+        <location line="+1591"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>作成</translation>
@@ -1878,200 +1875,148 @@ Do you want to save it anyway (the catalog would be empty)?</source>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2347"/>
         <source>Include Checksum</source>
-        <translation>チェックサムを含める</translation>
+        <translation type="vanished">チェックサムを含める</translation>
     </message>
     <message>
-        <location line="+525"/>
-        <location line="+46"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1121"/>
-        <location line="+544"/>
-        <location line="+15"/>
-        <location line="+22"/>
         <source>Verify Checksums</source>
-        <translation>チェックサムを検証</translation>
+        <translation type="vanished">チェックサムを検証</translation>
     </message>
     <message>
-        <location line="-45"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+76"/>
-        <location line="+7"/>
         <source>Loading</source>
-        <translation>読み込み中</translation>
+        <translation type="vanished">読み込み中</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>files</source>
-        <translation>ファイル</translation>
+        <translation type="vanished">ファイル</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>No checksums to verify.</source>
-        <translation>検証するチェックサムがありません。</translation>
+        <translation type="vanished">検証するチェックサムがありません。</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Verify checksums for %1 files?</source>
-        <translation>%1 個のファイルのチェックサムを検証しますか?</translation>
+        <translation type="vanished">%1 個のファイルのチェックサムを検証しますか?</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Verifying</source>
-        <translation>検証中</translation>
+        <translation type="vanished">検証中</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location line="+5"/>
         <source>Verified:</source>
-        <translation>検証済み:</translation>
+        <translation type="vanished">検証済み:</translation>
     </message>
     <message>
-        <location line="-4"/>
         <source>All checksums match.</source>
-        <translation>すべてのチェックサムが一致しました。</translation>
+        <translation type="vanished">すべてのチェックサムが一致しました。</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Mismatches:</source>
-        <translation>不一致:</translation>
+        <translation type="vanished">不一致:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Missing:</source>
-        <translation>欠損:</translation>
+        <translation type="vanished">欠損:</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Mismatched files:</source>
-        <translation>不一致ファイル:</translation>
+        <translation type="vanished">不一致ファイル:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Missing files:</source>
-        <translation>欠損ファイル:</translation>
+        <translation type="vanished">欠損ファイル:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+8123"/>
         <source>Include File Type</source>
-        <translation>ファイルタイプを含める</translation>
+        <translation type="vanished">ファイルタイプを含める</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+254"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-864"/>
         <source>Copy Checksum</source>
-        <translation>チェックサムをコピー</translation>
+        <translation type="vanished">チェックサムをコピー</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-8"/>
         <source>Calculate Checksum</source>
-        <translation>チェックサムを計算</translation>
+        <translation type="vanished">チェックサムを計算</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+13"/>
         <source>Verify Checksum</source>
-        <translation>チェックサムを検証</translation>
+        <translation type="vanished">チェックサムを検証</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1246"/>
         <source>Verifying checksum...</source>
-        <translation>チェックサム検証中...</translation>
+        <translation type="vanished">チェックサム検証中...</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+58"/>
-        <location line="+68"/>
         <source>Checksum saved to database.</source>
-        <translation>チェックサムがデータベースに保存されました。</translation>
+        <translation type="vanished">チェックサムがデータベースに保存されました。</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Checksums match.</source>
-        <translation>チェックサムが一致しました。</translation>
+        <translation type="vanished">チェックサムが一致しました。</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location line="+122"/>
         <source>Copy to Clipboard</source>
-        <translation>クリップボードにコピー</translation>
+        <translation type="vanished">クリップボードにコピー</translation>
     </message>
     <message>
-        <location line="-100"/>
         <source>Checksums do not match.</source>
-        <translation>チェックサムが一致しません。</translation>
+        <translation type="vanished">チェックサムが一致しません。</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Expected:</source>
-        <translation>期待値:</translation>
+        <translation type="vanished">期待値:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Actual:</source>
-        <translation>実際:</translation>
+        <translation type="vanished">実際:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Update Checksum</source>
-        <translation>チェックサムを更新</translation>
+        <translation type="vanished">チェックサムを更新</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>File not found:</source>
-        <translation>ファイルが見つかりません:</translation>
+        <translation type="vanished">ファイルが見つかりません:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Calculating checksum...</source>
-        <translation>チェックサム計算中...</translation>
+        <translation type="vanished">チェックサム計算中...</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Checksum calculation failed.</source>
-        <translation>チェックサムの計算に失敗しました。</translation>
+        <translation type="vanished">チェックサムの計算に失敗しました。</translation>
     </message>
     <message>
         <source>Invalid database hostname.</source>
         <translation type="vanished">データベースのホスト名が無効です。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+124"/>
         <source>Invalid hostname.</source>
-        <translation>ホスト名が無効です。</translation>
+        <translation type="vanished">ホスト名が無効です。</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only local or private network allowed.</source>
-        <translation>ローカルまたはプライベートネットワークのみ許可されています。</translation>
+        <translation type="vanished">ローカルまたはプライベートネットワークのみ許可されています。</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Valid:</source>
-        <translation>有効:</translation>
+        <translation type="vanished">有効:</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Private network connection</source>
-        <translation>プライベートネットワーク接続</translation>
+        <translation type="vanished">プライベートネットワーク接続</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your data will be sent to this network database.</source>
-        <translation>データはこのネットワークデータベースに送信されます。</translation>
+        <translation type="vanished">データはこのネットワークデータベースに送信されます。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1987"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+1"/>
         <source>Continue?</source>
-        <translation>続行しますか?</translation>
+        <translation type="vanished">続行しますか?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>このコレクションは Katalog バージョン %1 で作成されましたが、このバージョンはサポートされなくなりました。&lt;br/&gt;&lt;br/&gt;変換するには、まず Katalog 2.10 で開いてください。&lt;br/&gt;&lt;br/&gt;別のコレクションフォルダーを選択してください。</translation>
+        <translation type="vanished">このコレクションは Katalog バージョン %1 で作成されましたが、このバージョンはサポートされなくなりました。&lt;br/&gt;&lt;br/&gt;変換するには、まず Katalog 2.10 で開いてください。&lt;br/&gt;&lt;br/&gt;別のコレクションフォルダーを選択してください。</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2085,104 +2030,68 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>チェックサムが計算されました</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5542"/>
-        <location line="+737"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1324"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+141"/>
         <location filename="../core/search.cpp" line="+251"/>
         <source>Checksum</source>
         <translation>チェックサム</translation>
     </message>
     <message>
+        <location line="+1"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Checksum Date</source>
         <translation>チェックサムの日付</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
         <source>Within selected device</source>
-        <translation>選択したデバイス内</translation>
+        <translation type="vanished">選択したデバイス内</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Compare two devices</source>
-        <translation>2つのデバイスを比較</translation>
+        <translation type="vanished">2つのデバイスを比較</translation>
     </message>
     <message>
-        <location line="+170"/>
-        <location line="+521"/>
         <source>compared to</source>
-        <translation>と比較して</translation>
+        <translation type="vanished">と比較して</translation>
     </message>
     <message>
-        <location line="-208"/>
         <source>and</source>
-        <translation>および</translation>
+        <translation type="vanished">および</translation>
     </message>
     <message>
-        <location line="+2778"/>
-        <location line="+2135"/>
         <source>Include files checksum</source>
-        <translation>ファイルのチェックサムを含める</translation>
+        <translation type="vanished">ファイルのチェックサムを含める</translation>
     </message>
     <message>
-        <location line="-202"/>
         <source>Stop the cataloging (no data will be saved)</source>
-        <translation>カタログ化を停止（データは保存されません）</translation>
+        <translation type="vanished">カタログ化を停止（データは保存されません）</translation>
     </message>
     <message>
-        <location line="+1254"/>
-        <location line="+52"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+95"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+448"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+409"/>
-        <location line="+176"/>
-        <location line="+154"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+38"/>
-        <location line="+30"/>
         <source>Backup</source>
-        <translation>バックアップ</translation>
+        <translation type="vanished">バックアップ</translation>
     </message>
     <message>
-        <location line="-867"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-128"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+68"/>
         <source>Archive</source>
-        <translation>アーカイブ</translation>
+        <translation type="vanished">アーカイブ</translation>
     </message>
     <message>
-        <location line="-851"/>
         <source>Generate Profile</source>
-        <translation>プロファイルを生成</translation>
+        <translation type="vanished">プロファイルを生成</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Only selected</source>
-        <translation>選択されたもののみ</translation>
+        <translation type="vanished">選択されたもののみ</translation>
     </message>
     <message>
         <source>Copy file checksum</source>
         <translation type="vanished">ファイルのチェックサムをコピー</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+295"/>
-        <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>バックアップリンクが見つかりません。</translation>
+        <translation type="vanished">バックアップリンクが見つかりません。</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>バックアッププロファイルが作成されました。</translation>
+        <translation type="vanished">バックアッププロファイルが作成されました。</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2242,37 +2151,25 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>インデックス化済み</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+313"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-210"/>
+        <location line="-210"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+441"/>
         <source>File Types Updated</source>
         <translation>ファイルタイプが更新されました</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-170"/>
+        <location line="-170"/>
         <location line="+157"/>
         <source>Counted</source>
         <translation>カウント済み</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-802"/>
         <location filename="../core/searchprogressmanager.cpp" line="+85"/>
         <source>Paused</source>
         <translation>一時停止</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+922"/>
-        <location line="+4"/>
-        <location line="+30"/>
-        <location line="+54"/>
-        <location line="+25"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1434"/>
-        <location line="+23"/>
         <location line="+27"/>
-        <location line="+21"/>
-        <location filename="../core/searchprogressmanager.cpp" line="+27"/>
         <location line="+24"/>
         <location line="+18"/>
         <location line="+34"/>
@@ -2280,16 +2177,6 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>評価済み</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-105"/>
-        <location line="+436"/>
-        <location line="+128"/>
-        <location line="+101"/>
-        <location line="+135"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-37"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-49"/>
-        <location line="+48"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+285"/>
-        <location line="+36"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-107"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+166"/>
         <location filename="../core/searchprogressmanager.cpp" line="-13"/>
@@ -2297,169 +2184,121 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>完了</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+361"/>
         <source>Used Space</source>
-        <translation>使用済みスペース</translation>
+        <translation type="vanished">使用済みスペース</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-345"/>
-        <location line="+109"/>
-        <location line="+101"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-76"/>
+        <location line="-76"/>
         <source>Cancelled</source>
         <translation>キャンセル済み</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location line="+21"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="+18"/>
+        <location line="+18"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+38"/>
         <source>Loaded</source>
         <translation>読み込み済み</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+429"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-23"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-71"/>
-        <location line="+54"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-89"/>
-        <location line="+15"/>
-        <location line="+64"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-24"/>
+        <location line="-24"/>
         <location filename="../core/searchprogressmanager.cpp" line="-98"/>
         <source>In Progress</source>
         <translation>進行中</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-127"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-36"/>
+        <location line="-36"/>
         <source>Stopped</source>
         <translation>停止</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+410"/>
         <source>MIME Verification Complete</source>
-        <translation>MIME検証完了</translation>
+        <translation type="vanished">MIME検証完了</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Open Report</source>
-        <translation>レポートを開く</translation>
+        <translation type="vanished">レポートを開く</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-431"/>
         <source>Hidden</source>
-        <translation>非表示</translation>
+        <translation type="vanished">非表示</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Metadata</source>
-        <translation>メタデータ</translation>
+        <translation type="vanished">メタデータ</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5645"/>
         <source>File metadata</source>
-        <translation>ファイルメタデータ</translation>
+        <translation type="vanished">ファイルメタデータ</translation>
     </message>
     <message>
-        <location line="+279"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+274"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-6"/>
         <location filename="../core/search.cpp" line="-9"/>
         <source>Height</source>
         <translation>高さ</translation>
     </message>
     <message>
-        <location line="+169"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-1"/>
+        <location line="-1"/>
         <location filename="../core/search.cpp" line="-1"/>
         <source>Width</source>
         <translation>幅</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Duration</source>
         <translation>長さ</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+73"/>
         <source>HH:mm:ss</source>
-        <translation>HH:mm:ss</translation>
+        <translation type="vanished">HH:mm:ss</translation>
     </message>
     <message>
-        <location line="+1592"/>
-        <location line="+2076"/>
         <source>Include files metadata</source>
-        <translation>ファイルメタデータを含める</translation>
+        <translation type="vanished">ファイルメタデータを含める</translation>
     </message>
     <message>
-        <location line="-1301"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Detect actual MIME types and identify mismatches (long process)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;実際のMIMEタイプを検出し、不一致を識別します（長い処理）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;実際のMIMEタイプを検出し、不一致を識別します（長い処理）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Verify MIME types</source>
-        <translation>MIMEタイプを検証</translation>
+        <translation type="vanished">MIMEタイプを検証</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+502"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Other</source>
-        <translation>その他</translation>
+        <translation type="vanished">その他</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+12"/>
-        <location line="+34"/>
-        <location line="+8"/>
-        <location line="+15"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+697"/>
-        <location line="+1"/>
         <source>None</source>
-        <translation>なし</translation>
+        <translation type="vanished">なし</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-658"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-957"/>
         <source>Show extended metadata (JSON)</source>
-        <translation>拡張メタデータを表示（JSON）</translation>
+        <translation type="vanished">拡張メタデータを表示（JSON）</translation>
     </message>
     <message>
-        <location line="+655"/>
+        <location line="-3"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>MIME Type</source>
         <translation>MIMEタイプ</translation>
     </message>
     <message>
-        <location line="+4"/>
         <location filename="../core/search.cpp" line="+4"/>
         <source>Video Width</source>
         <translation>動画の幅</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Video Height</source>
         <translation>動画の高さ</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Audio Duration</source>
         <translation>オーディオの長さ</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+4"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Artist</source>
         <translation>アーティスト</translation>
@@ -2477,81 +2316,60 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>タイトル</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-250"/>
-        <location line="+8"/>
         <source>Copy JSON</source>
-        <translation>JSONをコピー</translation>
+        <translation type="vanished">JSONをコピー</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-47"/>
-        <location line="+16"/>
-        <location line="+32"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-3"/>
         <source>Copied</source>
-        <translation>コピーしました</translation>
+        <translation type="vanished">コピーしました</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+8"/>
         <source>Close</source>
-        <translation>閉じる</translation>
+        <translation type="vanished">閉じる</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>File Property</source>
-        <translation>ファイルプロパティ</translation>
+        <translation type="vanished">ファイルプロパティ</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Value</source>
-        <translation>値</translation>
+        <translation type="vanished">値</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
         <source>The folder does not exist. Create it?</source>
-        <translation>フォルダが存在しません。作成しますか？</translation>
+        <translation type="vanished">フォルダが存在しません。作成しますか？</translation>
     </message>
     <message>
-        <location line="+87"/>
         <source>Invalid Collection Folder</source>
-        <translation>無効なコレクションフォルダ</translation>
+        <translation type="vanished">無効なコレクションフォルダ</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;Selected folder: &lt;i&gt;%1&lt;/i&gt;</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;選択されたフォルダ: &lt;i&gt;%1&lt;/i&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;選択されたフォルダ: &lt;i&gt;%1&lt;/i&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;最初のコレクションには、適切なフォルダを選択してください。</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;最初のコレクションには、適切なフォルダを選択してください。</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>ここに新しいコレクションを作成</translation>
+        <translation type="vanished">ここに新しいコレクションを作成</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+9"/>
         <source>Select Different Folder</source>
-        <translation>別のフォルダを選択</translation>
+        <translation type="vanished">別のフォルダを選択</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+9"/>
         <source>Use Application Folder</source>
-        <translation>アプリケーションフォルダを使用</translation>
+        <translation type="vanished">アプリケーションフォルダを使用</translation>
     </message>
     <message>
         <source>MIME Type Only</source>
         <translation type="vanished">MIMEタイプのみ</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-77"/>
-        <location line="+12"/>
         <source>Media Basic</source>
-        <translation>メディア基本</translation>
+        <translation type="vanished">メディア基本</translation>
     </message>
     <message>
         <source>Extended Custom</source>
@@ -2562,69 +2380,49 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">拡張完全</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Media Extended</source>
-        <translation>メディア拡張</translation>
+        <translation type="vanished">メディア拡張</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Full Extended</source>
-        <translation>完全拡張</translation>
+        <translation type="vanished">完全拡張</translation>
     </message>
     <message>
-        <location filename="../core/device.cpp" line="+784"/>
+        <location filename="../core/device.cpp" line="+806"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
         <translation>この%1デバイスを&lt;span style=&apos;color: red&apos;;&gt;削除&lt;/span&gt;しますか？</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+789"/>
-        <location line="+38"/>
         <source>Catalogs updated:&lt;b&gt; %1 &lt;/b&gt;(%2 skipped)</source>
-        <translation>カタログが更新されました：&lt;b&gt; %1 &lt;/b&gt;（%2 スキップ）</translation>
+        <translation type="vanished">カタログが更新されました：&lt;b&gt; %1 &lt;/b&gt;（%2 スキップ）</translation>
     </message>
     <message>
-        <location line="-14"/>
         <source>Virtual device updated: </source>
-        <translation>仮想デバイスが更新されました： </translation>
+        <translation type="vanished">仮想デバイスが更新されました： </translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1331"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click: Stop immediately (hard stop)&lt;/p&gt;&lt;p&gt;Ctrl+Click: Stop after current catalog (gentle stop)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;クリック：即座に停止（強制停止）&lt;/p&gt;&lt;p&gt;Ctrl+クリック：現在のカタログ後に停止（穏やかな停止）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;クリック：即座に停止（強制停止）&lt;/p&gt;&lt;p&gt;Ctrl+クリック：現在のカタログ後に停止（穏やかな停止）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>The source directory does not exist.</source>
         <translation type="vanished">ソースディレクトリが存在しません。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
-        <translation>ソースフォルダにファイルがありません。&lt;br/&gt;これは、ソースが空であるか、デバイスがこのフォルダにマウントされていないことを意味している可能性があります。&lt;br/&gt;それでも保存しますか（カタログは空になります）？</translation>
+        <translation type="vanished">ソースフォルダにファイルがありません。&lt;br/&gt;これは、ソースが空であるか、デバイスがこのフォルダにマウントされていないことを意味している可能性があります。&lt;br/&gt;それでも保存しますか（カタログは空になります）？</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+81"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2917"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-483"/>
-        <location line="+117"/>
-        <location line="+72"/>
-        <location line="+136"/>
-        <location line="+116"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+246"/>
-        <location line="+40"/>
         <source>A device operation is already running.</source>
-        <translation>デバイス操作が既に実行中です。</translation>
+        <translation type="vanished">デバイス操作が既に実行中です。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1796"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+901"/>
         <source>Operation cancelled</source>
         <translation>操作がキャンセルされました</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-934"/>
+        <location line="-934"/>
         <source>Invalid storage device</source>
         <translation>無効なストレージデバイス</translation>
     </message>
@@ -2654,25 +2452,10 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>現在のカタログ完了後に停止しています...</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5498"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+867"/>
-        <location line="+6"/>
         <source>Katalog</source>
-        <translation>Katalog</translation>
+        <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location line="+667"/>
-        <location line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-94"/>
-        <location line="+37"/>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-434"/>
-        <location line="+20"/>
-        <location line="+30"/>
-        <location line="+150"/>
-        <location line="+53"/>
-        <location line="+316"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-1"/>
         <location line="+53"/>
         <location line="+45"/>
@@ -2680,302 +2463,180 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>検索</translation>
     </message>
     <message>
-        <location line="-357"/>
         <source>Search for files or folders</source>
-        <translation>ファイルまたはフォルダを検索</translation>
+        <translation type="vanished">ファイルまたはフォルダを検索</translation>
     </message>
     <message>
-        <location line="+3110"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+84"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Text</source>
-        <translation>テキスト</translation>
+        <translation type="vanished">テキスト</translation>
     </message>
     <message>
-        <location line="-2844"/>
         <source>Paste the text from the clipboard</source>
-        <translation>クリップボードからテキストを貼り付け</translation>
+        <translation type="vanished">クリップボードからテキストを貼り付け</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Get the text from the clipboard</source>
-        <translation>クリップボードからテキストを取得</translation>
+        <translation type="vanished">クリップボードからテキストを取得</translation>
     </message>
     <message>
-        <location line="+82"/>
-        <location line="+31"/>
         <source>Launch the search of files.</source>
-        <translation>ファイル検索を開始します。</translation>
+        <translation type="vanished">ファイル検索を開始します。</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>with</source>
-        <translation>条件</translation>
+        <translation type="vanished">条件</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+368"/>
         <source>All Words</source>
-        <translation>すべての単語</translation>
+        <translation type="vanished">すべての単語</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Exact Phrase</source>
-        <translation>完全一致</translation>
+        <translation type="vanished">完全一致</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Begins With</source>
-        <translation>で始まる</translation>
+        <translation type="vanished">で始まる</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Any Word</source>
-        <translation>いずれかの単語</translation>
+        <translation type="vanished">いずれかの単語</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>in</source>
-        <translation>対象</translation>
+        <translation type="vanished">対象</translation>
     </message>
     <message>
-        <location line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>ファイル名またはフォルダパス</translation>
+        <translation type="vanished">ファイル名またはフォルダパス</translation>
     </message>
     <message>
-        <location line="-5"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-5"/>
-        <location line="+4"/>
-        <location line="+1015"/>
         <source>File names only</source>
-        <translation>ファイル名のみ</translation>
+        <translation type="vanished">ファイル名のみ</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>フォルダパスのみ</translation>
+        <translation type="vanished">フォルダパスのみ</translation>
     </message>
     <message>
-        <location line="+3328"/>
         <source>Choose to only show folders as results</source>
-        <translation>フォルダのみを結果として表示</translation>
+        <translation type="vanished">フォルダのみを結果として表示</translation>
     </message>
     <message>
-        <location line="-3902"/>
         <source>Reset all criteria to default values, and clear previous results.</source>
-        <translation>すべての条件をデフォルト値にリセットし、以前の結果をクリアします。</translation>
+        <translation type="vanished">すべての条件をデフォルト値にリセットし、以前の結果をクリアします。</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+4545"/>
         <source>Reset</source>
-        <translation>リセット</translation>
+        <translation type="vanished">リセット</translation>
     </message>
     <message>
-        <location line="+5672"/>
         <source>Port</source>
-        <translation>ポート</translation>
+        <translation type="vanished">ポート</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2498"/>
         <source>Password</source>
-        <translation>パスワード</translation>
+        <translation type="vanished">パスワード</translation>
     </message>
     <message>
-        <location line="-583"/>
         <source>Database File Path</source>
-        <translation>データベースファイルパス</translation>
+        <translation type="vanished">データベースファイルパス</translation>
     </message>
     <message>
-        <location line="+429"/>
-        <location line="+748"/>
         <source>Data mode</source>
-        <translation>データモード</translation>
+        <translation type="vanished">データモード</translation>
     </message>
     <message>
-        <location line="-735"/>
-        <location line="+743"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+332"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-266"/>
         <source>File</source>
-        <translation>ファイル</translation>
+        <translation type="vanished">ファイル</translation>
     </message>
     <message>
-        <location line="-9783"/>
-        <location line="+652"/>
-        <location line="+709"/>
-        <location line="+725"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-53"/>
-        <location line="+143"/>
-        <location line="+384"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-31"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-244"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-10"/>
         <location filename="../core/search.cpp" line="-18"/>
         <source>Size</source>
         <translation>サイズ</translation>
     </message>
     <message>
-        <location line="-3679"/>
-        <location line="+5261"/>
         <source>Device tree</source>
-        <translation>デバイスツリー</translation>
+        <translation type="vanished">デバイスツリー</translation>
     </message>
     <message>
-        <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>すべてのコレクションデータを再読み込み</translation>
+        <translation type="vanished">すべてのコレクションデータを再読み込み</translation>
     </message>
     <message>
-        <location line="+1277"/>
-        <location line="+346"/>
-        <location line="+1774"/>
-        <location line="+169"/>
-        <location line="+220"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="vanished">&gt;</translation>
     </message>
     <message>
-        <location line="-2459"/>
         <source>File size unit for minimum value</source>
-        <translation>最小値のファイルサイズ単位</translation>
+        <translation type="vanished">最小値のファイルサイズ単位</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location line="+328"/>
-        <location line="+1773"/>
-        <location line="+169"/>
-        <location line="+227"/>
         <source>&lt;</source>
-        <translation>&lt;</translation>
+        <translation type="vanished">&lt;</translation>
     </message>
     <message>
-        <location line="-2450"/>
         <source>File size unit for maximum value</source>
-        <translation>最大値のファイルサイズ単位</translation>
+        <translation type="vanished">最大値のファイルサイズ単位</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+4277"/>
-        <location line="+3820"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-95"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1530"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
         <source>Type</source>
-        <translation>タイプ</translation>
+        <translation type="vanished">タイプ</translation>
     </message>
     <message>
-        <location line="-8066"/>
         <source>Select the type of files</source>
-        <translation>ファイルタイプを選択</translation>
+        <translation type="vanished">ファイルタイプを選択</translation>
     </message>
     <message>
-        <location line="+5622"/>
         <source>Catalog Parameters</source>
-        <translation>カタログパラメーター</translation>
+        <translation type="vanished">カタログパラメーター</translation>
     </message>
     <message>
-        <location line="+923"/>
         <source>Global Parameters</source>
-        <translation>グローバルパラメーター</translation>
+        <translation type="vanished">グローバルパラメーター</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>Excluded from all catalogs</source>
-        <translation>すべてのカタログから除外</translation>
+        <translation type="vanished">すべてのカタログから除外</translation>
     </message>
     <message>
-        <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>デバイスのバックアップ &amp; アーカイブリンク</translation>
+        <translation type="vanished">デバイスのバックアップ &amp; アーカイブリンク</translation>
     </message>
     <message>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-6"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-33"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+91"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+964"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+108"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+9"/>
-        <location line="+1"/>
-        <location line="+62"/>
-        <location line="+2"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1110"/>
-        <location line="+1"/>
         <source>All</source>
-        <translation>すべて</translation>
+        <translation type="vanished">すべて</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-129"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Audio</source>
-        <translation>オーディオ</translation>
+        <translation type="vanished">オーディオ</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Image</source>
-        <translation>画像</translation>
+        <translation type="vanished">画像</translation>
     </message>
     <message>
-        <location line="-28"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Video</source>
-        <translation>ビデオ</translation>
+        <translation type="vanished">ビデオ</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4563"/>
         <source>only list folders in results</source>
-        <translation>結果にフォルダのみを表示</translation>
+        <translation type="vanished">結果にフォルダのみを表示</translation>
     </message>
     <message>
-        <location line="+354"/>
-        <location line="+3"/>
         <source>Define which batch process to execute on all results</source>
-        <translation>すべての結果に対して実行するバッチプロセスを定義</translation>
+        <translation type="vanished">すべての結果に対して実行するバッチプロセスを定義</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+300"/>
         <source>Export Results</source>
-        <translation>結果をエクスポート</translation>
+        <translation type="vanished">結果をエクスポート</translation>
     </message>
     <message>
-        <location line="-221"/>
         <source>Show/Hide Catalogs with results</source>
-        <translation>結果を含むカタログを表示/非表示</translation>
+        <translation type="vanished">結果を含むカタログを表示/非表示</translation>
     </message>
     <message>
-        <location line="+101"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+473"/>
-        <location line="+50"/>
-        <location line="+24"/>
-        <location line="+24"/>
-        <location line="+33"/>
-        <location line="+21"/>
-        <location line="+25"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-80"/>
         <location line="+69"/>
         <location line="+32"/>
@@ -2983,91 +2644,34 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>見つかったファイル</translation>
     </message>
     <message>
-        <location line="+24"/>
-        <location line="+46"/>
-        <location line="+647"/>
-        <location line="+38"/>
-        <location line="+26"/>
-        <location line="+26"/>
-        <location line="+978"/>
-        <location line="+35"/>
-        <location line="+35"/>
-        <location line="+472"/>
-        <location line="+90"/>
-        <location line="+50"/>
-        <location line="+1957"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+169"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="vanished">0</translation>
     </message>
     <message>
-        <location line="-3120"/>
-        <location line="+347"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-16"/>
         <source>Catalogs</source>
-        <translation>カタログ</translation>
+        <translation type="vanished">カタログ</translation>
     </message>
     <message>
-        <location line="-312"/>
-        <location line="+2154"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-30"/>
         <source>Total File Size</source>
-        <translation>総ファイルサイズ</translation>
+        <translation type="vanished">総ファイルサイズ</translation>
     </message>
     <message>
-        <location line="-2119"/>
         <source>Total Number of Files</source>
-        <translation>総ファイル数</translation>
+        <translation type="vanished">総ファイル数</translation>
     </message>
     <message>
-        <location line="-1201"/>
         <source>All active</source>
-        <translation>すべてアクティブ</translation>
+        <translation type="vanished">すべてアクティブ</translation>
     </message>
     <message>
-        <location line="+1289"/>
-        <location line="+4718"/>
-        <location line="+55"/>
-        <location line="+10"/>
         <source>Import</source>
-        <translation>インポート</translation>
+        <translation type="vanished">インポート</translation>
     </message>
     <message>
-        <location line="-4455"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-425"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-327"/>
-        <location line="+21"/>
-        <location line="+18"/>
-        <location line="+18"/>
-        <location line="+14"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-166"/>
         <source>Explore</source>
-        <translation>探索</translation>
+        <translation type="vanished">探索</translation>
     </message>
     <message>
-        <location line="-1801"/>
-        <location line="+991"/>
-        <location line="+5272"/>
-        <location line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-269"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-27"/>
-        <location line="+119"/>
-        <location line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-102"/>
-        <location line="+36"/>
-        <location line="+40"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3076,45 +2680,22 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>更新</translation>
     </message>
     <message>
-        <location line="-1197"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-149"/>
-        <location line="+103"/>
-        <location line="+71"/>
         <source>Edit</source>
-        <translation>編集</translation>
+        <translation type="vanished">編集</translation>
     </message>
     <message>
-        <location line="-5394"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1166"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+44"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+68"/>
         <source>Delete</source>
-        <translation>削除</translation>
+        <translation type="vanished">削除</translation>
     </message>
     <message>
-        <location line="+2112"/>
         <source>Explore a catalog</source>
-        <translation>カタログを探索</translation>
+        <translation type="vanished">カタログを探索</translation>
     </message>
     <message>
-        <location line="-7034"/>
-        <location line="+7387"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+6"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+255"/>
         <source>Catalog</source>
-        <translation>カタログ</translation>
+        <translation type="vanished">カタログ</translation>
     </message>
     <message>
-        <location line="+799"/>
-        <location line="+3263"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+733"/>
-        <location line="+143"/>
-        <location line="+297"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-938"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="+6"/>
         <source>Path</source>
         <translation>パス</translation>
@@ -3124,199 +2705,138 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">ディレクトリ</translation>
     </message>
     <message>
-        <location line="-11137"/>
-        <location line="+11324"/>
         <source>Show/Hide Filters</source>
-        <translation>フィルタを表示/非表示</translation>
+        <translation type="vanished">フィルタを表示/非表示</translation>
     </message>
     <message>
-        <location line="-11704"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1140"/>
         <source>Virtual</source>
-        <translation>仮想</translation>
+        <translation type="vanished">仮想</translation>
     </message>
     <message>
-        <location line="+761"/>
-        <location line="+832"/>
-        <location line="+1963"/>
-        <location line="+937"/>
         <source>Use the criteria in the Search</source>
-        <translation>検索条件を使用</translation>
+        <translation type="vanished">検索条件を使用</translation>
     </message>
     <message>
-        <location line="-3672"/>
         <source>Clear the search text</source>
-        <translation>検索テキストをクリア</translation>
+        <translation type="vanished">検索テキストをクリア</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location line="+4443"/>
-        <location line="+2463"/>
         <source>Stop</source>
-        <translation>停止</translation>
+        <translation type="vanished">停止</translation>
     </message>
     <message>
-        <location line="-6706"/>
         <source>Regex</source>
-        <translation>正規表現</translation>
+        <translation type="vanished">正規表現</translation>
     </message>
     <message>
-        <location line="+3799"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-74"/>
         <source>Select...</source>
-        <translation>選択...</translation>
+        <translation type="vanished">選択...</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+29"/>
         <source>Rename (KRename)</source>
-        <translation>名前変更 (KRename)</translation>
+        <translation type="vanished">名前変更 (KRename)</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-729"/>
-        <location line="+735"/>
         <source>Move to Trash</source>
-        <translation>ゴミ箱に移動</translation>
+        <translation type="vanished">ゴミ箱に移動</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Run process on all results</source>
-        <translation>すべての結果でプロセスを実行</translation>
+        <translation type="vanished">すべての結果でプロセスを実行</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1330"/>
         <source>Keep last 10</source>
-        <translation>最後の10件を保持</translation>
+        <translation type="vanished">最後の10件を保持</translation>
     </message>
     <message>
-        <location line="+146"/>
         <source>Catalogs list</source>
-        <translation>カタログリスト</translation>
+        <translation type="vanished">カタログリスト</translation>
     </message>
     <message>
-        <location line="+505"/>
         <source>The change will be applied only when Saving</source>
-        <translation>変更は保存時にのみ適用されます</translation>
+        <translation type="vanished">変更は保存時にのみ適用されます</translation>
     </message>
     <message>
         <source>Excluded folders from this catalog</source>
         <translation type="vanished">このカタログから除外されたフォルダー</translation>
     </message>
     <message>
-        <location line="+2639"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>除外するフォルダーパスまたはパターン</translation>
+        <translation type="vanished">除外するフォルダーパスまたはパターン</translation>
     </message>
     <message>
-        <location line="-2445"/>
-        <location line="+2083"/>
-        <location line="+393"/>
         <source>Add</source>
-        <translation>追加</translation>
+        <translation type="vanished">追加</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2083"/>
         <source>Exclude folders or files</source>
-        <translation>フォルダまたはファイルを除外</translation>
+        <translation type="vanished">フォルダまたはファイルを除外</translation>
     </message>
     <message>
-        <location line="-1898"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+894"/>
         <source>Comment 1</source>
-        <translation>コメント 1</translation>
+        <translation type="vanished">コメント 1</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 2</source>
-        <translation>コメント 2</translation>
+        <translation type="vanished">コメント 2</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 3</source>
-        <translation>コメント 3</translation>
+        <translation type="vanished">コメント 3</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-6"/>
         <source>Brand</source>
-        <translation>ブランド</translation>
+        <translation type="vanished">ブランド</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Model</source>
-        <translation>モデル</translation>
+        <translation type="vanished">モデル</translation>
     </message>
     <message>
-        <location line="+396"/>
         <source>&lt;&lt;</source>
-        <translation>&lt;&lt;</translation>
+        <translation type="vanished">&lt;&lt;</translation>
     </message>
     <message>
-        <location line="+79"/>
         <source>Display the *Physical Group* and its related Devices.</source>
-        <translation>*物理グループ*と関連するデバイスを表示します。</translation>
+        <translation type="vanished">*物理グループ*と関連するデバイスを表示します。</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Virtual Groups* and their related Devices.</source>
-        <translation>*仮想グループ*と関連するデバイスを表示します。</translation>
+        <translation type="vanished">*仮想グループ*と関連するデバイスを表示します。</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Storage* devices (if unticked, the Catalogs would be hidden too).</source>
-        <translation>*ストレージ*デバイスを表示します（チェックを外すとカタログも非表示になります）。</translation>
+        <translation type="vanished">*ストレージ*デバイスを表示します（チェックを外すとカタログも非表示になります）。</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>Display the *Catalog* devices.</source>
-        <translation>*カタログ*デバイスを表示します。</translation>
+        <translation type="vanished">*カタログ*デバイスを表示します。</translation>
     </message>
     <message>
-        <location line="+68"/>
         <source>Create and insert a new Virtual Group device at the top of the hierarchy, and open the Edit panel.</source>
-        <translation>階層の最上位に新しい仮想グループデバイスを作成・挿入し、編集パネルを開きます。</translation>
+        <translation type="vanished">階層の最上位に新しい仮想グループデバイスを作成・挿入し、編集パネルを開きます。</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create and insert a new Virtual device under the selected device in the hierarchy, and open the Edit panel.</source>
-        <translation>階層内の選択したデバイスの下に新しい仮想デバイスを作成・挿入し、編集パネルを開きます。</translation>
+        <translation type="vanished">階層内の選択したデバイスの下に新しい仮想デバイスを作成・挿入し、編集パネルを開きます。</translation>
     </message>
     <message>
-        <location line="+120"/>
-        <location line="+2915"/>
         <source>Folders</source>
-        <translation>フォルダ</translation>
+        <translation type="vanished">フォルダ</translation>
     </message>
     <message>
-        <location line="-2825"/>
-        <location line="+1559"/>
-        <location line="+845"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
-        <location line="+94"/>
-        <location line="+38"/>
         <source>Number of Files</source>
-        <translation>ファイル数</translation>
+        <translation type="vanished">ファイル数</translation>
     </message>
     <message>
-        <location line="-2301"/>
         <source>Click to open the file</source>
-        <translation>クリックしてファイルを開く</translation>
+        <translation type="vanished">クリックしてファイルを開く</translation>
     </message>
     <message>
-        <location line="+91"/>
         <source>and all subfolders</source>
-        <translation>およびすべてのサブフォルダ</translation>
+        <translation type="vanished">およびすべてのサブフォルダ</translation>
     </message>
     <message>
-        <location line="+118"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
-        <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3324,35 +2844,28 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>作成</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Create a catalog</source>
-        <translation>カタログを作成</translation>
+        <translation type="vanished">カタログを作成</translation>
     </message>
     <message>
-        <location line="+367"/>
         <source>2- </source>
-        <translation>2- </translation>
+        <translation type="vanished">2- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select Content options</source>
-        <translation>コンテンツオプションを選択</translation>
+        <translation type="vanished">コンテンツオプションを選択</translation>
     </message>
     <message>
-        <location line="+1863"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
         <source>Replicate folders</source>
-        <translation>フォルダを複製</translation>
+        <translation type="vanished">フォルダを複製</translation>
     </message>
     <message>
-        <location line="+277"/>
         <source>Include empty</source>
-        <translation>空のものを含める</translation>
+        <translation type="vanished">空のものを含める</translation>
     </message>
     <message>
-        <location line="+1345"/>
         <source>Images folder</source>
-        <translation>画像フォルダー</translation>
+        <translation type="vanished">画像フォルダー</translation>
     </message>
     <message>
         <source>include File Type</source>
@@ -3371,570 +2884,404 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">除外するディレクトリを追加</translation>
     </message>
     <message>
-        <location line="-3806"/>
         <source>3- </source>
-        <translation>3- </translation>
+        <translation type="vanished">3- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Define &amp; Create catalog</source>
-        <translation>カタログを定義・作成</translation>
+        <translation type="vanished">カタログを定義・作成</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>Select Storage</source>
-        <translation>ストレージを選択</translation>
+        <translation type="vanished">ストレージを選択</translation>
     </message>
     <message>
-        <location line="+25"/>
         <source>Add a new storage device</source>
-        <translation>新しいストレージデバイスを追加</translation>
+        <translation type="vanished">新しいストレージデバイスを追加</translation>
     </message>
     <message>
-        <location line="-2004"/>
-        <location line="+2007"/>
         <source>Add Storage</source>
-        <translation>ストレージを追加</translation>
+        <translation type="vanished">ストレージを追加</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Enter the Name of the new catalog</source>
-        <translation>新しいカタログの名前を入力</translation>
+        <translation type="vanished">新しいカタログの名前を入力</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>NewCatalog</source>
-        <translation>新しいカタログ</translation>
+        <translation type="vanished">新しいカタログ</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Enter a name for your new catalog</source>
-        <translation>新しいカタログの名前を入力してください</translation>
+        <translation type="vanished">新しいカタログの名前を入力してください</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+2224"/>
         <source>Generate</source>
-        <translation>生成</translation>
+        <translation type="vanished">生成</translation>
     </message>
     <message>
-        <location line="-2182"/>
         <source>Launch the cataloging and save it to a file</source>
-        <translation>カタログ化を開始してファイルに保存</translation>
+        <translation type="vanished">カタログ化を開始してファイルに保存</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Create Catalog</source>
-        <translation>カタログを作成</translation>
+        <translation type="vanished">カタログを作成</translation>
     </message>
     <message>
-        <location line="+357"/>
         <source>1- </source>
-        <translation>1- </translation>
+        <translation type="vanished">1- </translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select Source path</source>
-        <translation>ソースパスを選択</translation>
+        <translation type="vanished">ソースパスを選択</translation>
     </message>
     <message>
-        <location line="-1328"/>
         <source>Tree options</source>
-        <translation>ツリーオプション</translation>
+        <translation type="vanished">ツリーオプション</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Physical Group</source>
-        <translation>物理グループ</translation>
+        <translation type="vanished">物理グループ</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Virtual Groups</source>
-        <translation>仮想グループ</translation>
+        <translation type="vanished">仮想グループ</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Insert Virtual Group</source>
-        <translation>仮想グループを挿入</translation>
+        <translation type="vanished">仮想グループを挿入</translation>
     </message>
     <message>
-        <location line="-1656"/>
         <source>View</source>
-        <translation>表示</translation>
+        <translation type="vanished">表示</translation>
     </message>
     <message>
-        <location line="-19"/>
         <source>Storage list</source>
-        <translation>ストレージリスト</translation>
+        <translation type="vanished">ストレージリスト</translation>
     </message>
     <message>
-        <location line="+558"/>
         <source>Catalog fields</source>
-        <translation>カタログフィールド</translation>
+        <translation type="vanished">カタログフィールド</translation>
     </message>
     <message>
-        <location line="+434"/>
-        <location line="+28"/>
         <source>Free Space</source>
-        <translation>空き容量</translation>
+        <translation type="vanished">空き容量</translation>
     </message>
     <message>
-        <location line="-242"/>
         <source>Device Picture</source>
-        <translation>デバイス画像</translation>
+        <translation type="vanished">デバイス画像</translation>
     </message>
     <message>
-        <location line="-694"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>コレクション全体の統計のため、すべてのデバイスの値を記録します。</translation>
+        <translation type="vanished">コレクション全体の統計のため、すべてのデバイスの値を記録します。</translation>
     </message>
     <message>
-        <location line="+839"/>
         <source>Storage fields</source>
-        <translation>ストレージフィールド</translation>
+        <translation type="vanished">ストレージフィールド</translation>
     </message>
     <message>
-        <location line="+5051"/>
         <source>Icons</source>
-        <translation>アイコン</translation>
+        <translation type="vanished">アイコン</translation>
     </message>
     <message>
-        <location line="-20"/>
         <source>Use bigger icon size</source>
-        <translation>大きなアイコンサイズを使用</translation>
+        <translation type="vanished">大きなアイコンサイズを使用</translation>
     </message>
     <message>
-        <location line="-649"/>
         <source>Load last catalog to Explore</source>
-        <translation>最後のカタログを読み込んで探索</translation>
+        <translation type="vanished">最後のカタログを読み込んで探索</translation>
     </message>
     <message>
-        <location line="+279"/>
         <source>Database Name</source>
-        <translation>データベース名</translation>
+        <translation type="vanished">データベース名</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>User Name</source>
-        <translation>ユーザー名</translation>
+        <translation type="vanished">ユーザー名</translation>
     </message>
     <message>
-        <location line="-16"/>
         <source>Host Name</source>
-        <translation>ホスト名</translation>
+        <translation type="vanished">ホスト名</translation>
     </message>
     <message>
-        <location line="-473"/>
         <source>Create a new database file</source>
-        <translation>新しいデータベースファイルを作成</translation>
+        <translation type="vanished">新しいデータベースファイルを作成</translation>
     </message>
     <message>
-        <location line="+366"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+1"/>
         <source>Hosted</source>
-        <translation>ホスト型</translation>
+        <translation type="vanished">ホスト型</translation>
     </message>
     <message>
-        <location line="-41"/>
         <source>Data management</source>
-        <translation>データ管理</translation>
+        <translation type="vanished">データ管理</translation>
     </message>
     <message>
-        <location line="-10400"/>
-        <location line="+5740"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
         <source>Select the path</source>
-        <translation>パスを選択</translation>
+        <translation type="vanished">パスを選択</translation>
     </message>
     <message>
-        <location line="-8248"/>
-        <location line="+5540"/>
-        <location line="+200"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
-        <location line="+479"/>
-        <location line="+2377"/>
-        <location line="+89"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-65"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-334"/>
-        <location line="+214"/>
-        <location line="+5"/>
         <source>Select</source>
-        <translation>選択</translation>
+        <translation type="vanished">選択</translation>
     </message>
     <message>
-        <location line="-11478"/>
-        <location line="+6893"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-861"/>
-        <location line="+2658"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+15"/>
-        <location line="+2"/>
         <source>Storage</source>
-        <translation>ストレージ</translation>
+        <translation type="vanished">ストレージ</translation>
     </message>
     <message>
-        <location line="+3464"/>
         <source>New</source>
-        <translation>新規</translation>
+        <translation type="vanished">新規</translation>
     </message>
     <message>
-        <location line="-5119"/>
-        <location line="+261"/>
         <source>Devices</source>
-        <translation>デバイス</translation>
+        <translation type="vanished">デバイス</translation>
     </message>
     <message>
-        <location line="+38"/>
-        <location line="+722"/>
-        <location line="+28"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+0"/>
         <source>Total Space</source>
-        <translation>総容量</translation>
+        <translation type="vanished">総容量</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>%</source>
-        <translation>%</translation>
+        <translation type="vanished">%</translation>
     </message>
     <message>
-        <location line="+3018"/>
-        <location line="+287"/>
         <source>Reload</source>
-        <translation>再読み込み</translation>
+        <translation type="vanished">再読み込み</translation>
     </message>
     <message>
-        <location line="-363"/>
         <source>Statistics</source>
-        <translation>統計</translation>
+        <translation type="vanished">統計</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>View collection statistics</source>
-        <translation>コレクション統計を表示</translation>
+        <translation type="vanished">コレクション統計を表示</translation>
     </message>
     <message>
-        <location line="+150"/>
         <source>Type of data</source>
-        <translation>データタイプ</translation>
+        <translation type="vanished">データタイプ</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select the type of data</source>
-        <translation>データタイプを選択</translation>
+        <translation type="vanished">データタイプを選択</translation>
     </message>
     <message>
-        <location line="-115"/>
         <source>Edit the file storing all records</source>
-        <translation>すべてのレコードを保存するファイルを編集</translation>
+        <translation type="vanished">すべてのレコードを保存するファイルを編集</translation>
     </message>
     <message>
-        <location line="-1642"/>
         <source>Add Virtual</source>
-        <translation>仮想を追加</translation>
+        <translation type="vanished">仮想を追加</translation>
     </message>
     <message>
-        <location line="-1698"/>
         <source>Edit List</source>
-        <translation>リストを編集</translation>
+        <translation type="vanished">リストを編集</translation>
     </message>
     <message>
-        <location line="+123"/>
-        <location line="+4290"/>
         <source>Full Table</source>
-        <translation>全テーブル</translation>
+        <translation type="vanished">全テーブル</translation>
     </message>
     <message>
-        <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
-        <translation>デバイス名</translation>
+        <translation type="vanished">デバイス名</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Parent name (ID)</source>
-        <translation>親名 (ID)</translation>
+        <translation type="vanished">親名 (ID)</translation>
     </message>
     <message>
-        <location line="-26"/>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1"/>
         <source>Device ID</source>
-        <translation>デバイスID</translation>
+        <translation type="vanished">デバイスID</translation>
     </message>
     <message>
-        <location line="+2877"/>
         <source>Edit Statistics</source>
-        <translation>統計を編集</translation>
+        <translation type="vanished">統計を編集</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Reload the file storing all records</source>
-        <translation>すべてのレコードを保存するファイルを再読み込み</translation>
+        <translation type="vanished">すべてのレコードを保存するファイルを再読み込み</translation>
     </message>
     <message>
-        <location line="+126"/>
         <source>Display each value</source>
-        <translation>各値を表示</translation>
+        <translation type="vanished">各値を表示</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>Tags</source>
-        <translation>タグ</translation>
+        <translation type="vanished">タグ</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>検索と統計のためのフォルダタグ</translation>
+        <translation type="vanished">検索と統計のためのフォルダタグ</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>このフォルダにタグを追加</translation>
+        <translation type="vanished">このフォルダにタグを追加</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>フォルダにタグを付ける</translation>
+        <translation type="vanished">フォルダにタグを付ける</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>現在のフォルダとタグ</translation>
+        <translation type="vanished">現在のフォルダとタグ</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Select a tag</source>
-        <translation>タグを選択</translation>
+        <translation type="vanished">タグを選択</translation>
     </message>
     <message>
-        <location line="+20"/>
-        <location line="+24"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-144"/>
         <source>Select a folder</source>
-        <translation>フォルダを選択</translation>
+        <translation type="vanished">フォルダを選択</translation>
     </message>
     <message>
-        <location line="-107"/>
         <source>Existing tags</source>
-        <translation>既存のタグ</translation>
+        <translation type="vanished">既存のタグ</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>タグを保存するファイルを再読み込み</translation>
+        <translation type="vanished">タグを保存するファイルを再読み込み</translation>
     </message>
     <message>
-        <location line="+1017"/>
         <source>Link name</source>
-        <translation>リンク名</translation>
+        <translation type="vanished">リンク名</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Create link</source>
-        <translation>リンクを作成</translation>
+        <translation type="vanished">リンクを作成</translation>
     </message>
     <message>
-        <location line="-595"/>
         <source>Catalog Links</source>
-        <translation>カタログリンク</translation>
+        <translation type="vanished">カタログリンク</translation>
     </message>
     <message>
-        <location line="-3461"/>
-        <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>除外するパスまたは名前</translation>
+        <translation type="vanished">除外するパスまたは名前</translation>
     </message>
     <message>
-        <location line="+1139"/>
         <source>Linked</source>
-        <translation>リンク済み</translation>
+        <translation type="vanished">リンク済み</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Unlinked</source>
-        <translation>リンクなし</translation>
+        <translation type="vanished">リンクなし</translation>
     </message>
     <message>
-        <location line="+161"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-41"/>
-        <location line="+8"/>
-        <location line="+7"/>
-        <location line="+3"/>
-        <location line="+31"/>
-        <location line="+7"/>
-        <location line="+10"/>
-        <location line="+7"/>
-        <location line="+5"/>
         <source>Export</source>
-        <translation>エクスポート</translation>
+        <translation type="vanished">エクスポート</translation>
     </message>
     <message>
-        <location line="+297"/>
         <source>Update catalogs</source>
-        <translation>カタログを更新</translation>
+        <translation type="vanished">カタログを更新</translation>
     </message>
     <message>
         <source>Replicate directories</source>
         <translation type="vanished">ディレクトリを複製</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
-        <location line="+1272"/>
-        <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>バックアップのプレビュー</translation>
+        <translation type="vanished">バックアップのプレビュー</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1293"/>
-        <location line="+283"/>
-        <location line="+993"/>
-        <location line="+14"/>
         <source>Run Backup</source>
-        <translation>バックアップを実行</translation>
+        <translation type="vanished">バックアップを実行</translation>
     </message>
     <message>
-        <location line="+76"/>
-        <location line="+53"/>
         <source>Load Catalogs</source>
-        <translation>カタログを読み込み</translation>
+        <translation type="vanished">カタログを読み込み</translation>
     </message>
     <message>
-        <location line="-37"/>
-        <location line="+53"/>
         <source>without links</source>
-        <translation>リンクなし</translation>
+        <translation type="vanished">リンクなし</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Strict copy</source>
-        <translation>厳密なコピー</translation>
+        <translation type="vanished">厳密なコピー</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Scan source drive directly</source>
-        <translation>ソースドライブを直接スキャン</translation>
+        <translation type="vanished">ソースドライブを直接スキャン</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-78"/>
         <source>On conflict</source>
-        <translation>競合時</translation>
+        <translation type="vanished">競合時</translation>
     </message>
     <message>
-        <location line="+11"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2419"/>
-        <location line="+1658"/>
         <source>Skip</source>
-        <translation>スキップ</translation>
+        <translation type="vanished">スキップ</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Rename oldest</source>
-        <translation>最も古いものを名前変更</translation>
+        <translation type="vanished">最も古いものを名前変更</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+486"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-362"/>
         <source>Settings</source>
-        <translation>設定</translation>
+        <translation type="vanished">設定</translation>
     </message>
     <message>
-        <location line="+521"/>
-        <location line="+29"/>
         <source>Version</source>
-        <translation>バージョン</translation>
+        <translation type="vanished">バージョン</translation>
     </message>
     <message>
-        <location line="+29"/>
         <source>Release Notes</source>
-        <translation>リリースノート</translation>
+        <translation type="vanished">リリースノート</translation>
     </message>
     <message>
-        <location line="-437"/>
-        <location line="+57"/>
         <source>(Changing requires to restart)</source>
-        <translation>（変更には再起動が必要です）</translation>
+        <translation type="vanished">（変更には再起動が必要です）</translation>
     </message>
     <message>
-        <location line="-371"/>
         <source>Data mode &quot;Memory&quot;</source>
-        <translation>データモード &quot;メモリ&quot;</translation>
+        <translation type="vanished">データモード &quot;メモリ&quot;</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Select and read folder</source>
-        <translation>フォルダを選択して読み込み</translation>
+        <translation type="vanished">フォルダを選択して読み込み</translation>
     </message>
     <message>
-        <location line="+132"/>
         <source>Preload last catalogs</source>
-        <translation>最後のカタログをプリロード</translation>
+        <translation type="vanished">最後のカタログをプリロード</translation>
     </message>
     <message>
-        <location line="-13"/>
         <source>Start up</source>
-        <translation>起動</translation>
+        <translation type="vanished">起動</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>Back up</source>
-        <translation>バックアップ</translation>
+        <translation type="vanished">バックアップ</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Data mode &quot;SQLite local file&quot;</source>
-        <translation>データモード &quot;SQLiteローカルファイル&quot;</translation>
+        <translation type="vanished">データモード &quot;SQLiteローカルファイル&quot;</translation>
     </message>
     <message>
-        <location line="-3473"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>選択デバイスツリーにオプションを適用します。</translation>
+        <translation type="vanished">選択デバイスツリーにオプションを適用します。</translation>
     </message>
     <message>
-        <location line="+1493"/>
         <source>Type of source</source>
-        <translation>ソースタイプ</translation>
+        <translation type="vanished">ソースタイプ</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Local drive</source>
-        <translation>ローカルドライブ</translation>
+        <translation type="vanished">ローカルドライブ</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Samba share</source>
-        <translation>Samba共有</translation>
+        <translation type="vanished">Samba共有</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>IP address</source>
-        <translation>IPアドレス</translation>
+        <translation type="vanished">IPアドレス</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>Username</source>
-        <translation>ユーザー名</translation>
+        <translation type="vanished">ユーザー名</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Connection settings</source>
-        <translation>接続設定</translation>
+        <translation type="vanished">接続設定</translation>
     </message>
     <message>
-        <location line="-101"/>
         <source>Verify connection</source>
-        <translation>接続を確認</translation>
+        <translation type="vanished">接続を確認</translation>
     </message>
     <message>
         <source>BackUp</source>
@@ -3945,19 +3292,16 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">デバイスのバックアップリンク</translation>
     </message>
     <message>
-        <location line="+811"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reload links and refresh statistics for the selected device.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;選択したデバイスのリンクを再読み込みし、統計を更新します。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;選択したデバイスのリンクを再読み込みし、統計を更新します。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+265"/>
         <source>Create new link</source>
-        <translation>新しいリンクを作成</translation>
+        <translation type="vanished">新しいリンクを作成</translation>
     </message>
     <message>
-        <location line="-193"/>
         <source>Coverage</source>
-        <translation>カバレッジ</translation>
+        <translation type="vanished">カバレッジ</translation>
     </message>
     <message>
         <source>Load Source Catalogs</source>
@@ -3968,193 +3312,131 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">ターゲットカタログを読み込み</translation>
     </message>
     <message>
-        <location line="+1021"/>
         <source>File list display</source>
-        <translation>ファイルリスト表示</translation>
+        <translation type="vanished">ファイルリスト表示</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>If enabled, the sorting will respect case sensitive sorting, so as to have this order AA, AB, AC, Aa, Ab, Ac</source>
-        <translation>有効にすると、大文字小文字を区別したソートが適用され、AA、AB、AC、Aa、Ab、Acの順序になります</translation>
+        <translation type="vanished">有効にすると、大文字小文字を区別したソートが適用され、AA、AB、AC、Aa、Ab、Acの順序になります</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>File sorting is Case Sensitive</source>
-        <translation>ファイルソートは大文字小文字を区別</translation>
+        <translation type="vanished">ファイルソートは大文字小文字を区別</translation>
     </message>
     <message>
-        <location line="+880"/>
         <source>Documentation</source>
-        <translation>ドキュメンテーション</translation>
+        <translation type="vanished">ドキュメンテーション</translation>
     </message>
     <message>
-        <location line="-830"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>コレクションデータはSQLite .dbファイルに保存されます。</translation>
+        <translation type="vanished">コレクションデータはSQLite .dbファイルに保存されます。</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+184"/>
         <source>Apply</source>
-        <translation>適用</translation>
+        <translation type="vanished">適用</translation>
     </message>
     <message>
-        <location line="-154"/>
         <source>Select and open database file</source>
-        <translation>データベースファイルを選択して開く</translation>
+        <translation type="vanished">データベースファイルを選択して開く</translation>
     </message>
     <message>
-        <location line="+219"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>エクスポートして「ファイル」モードでコレクションを開きます。</translation>
+        <translation type="vanished">エクスポートして「ファイル」モードでコレクションを開きます。</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+545"/>
         <source>Export to Memory mode (csv)</source>
-        <translation>メモリモードにエクスポート (csv)</translation>
+        <translation type="vanished">メモリモードにエクスポート (csv)</translation>
     </message>
     <message>
-        <location line="-374"/>
-        <location line="+364"/>
         <source>Export to SQLite file</source>
-        <translation>SQLiteファイルにエクスポート</translation>
+        <translation type="vanished">SQLiteファイルにエクスポート</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Data mode &quot;Hosted database&quot;</source>
-        <translation>データモード &quot;ホスト型データベース&quot;</translation>
+        <translation type="vanished">データモード &quot;ホスト型データベース&quot;</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>コレクションデータは、ローカルまたはリモートサーバーでホストされているデータベースに保存されます。</translation>
+        <translation type="vanished">コレクションデータは、ローカルまたはリモートサーバーでホストされているデータベースに保存されます。</translation>
     </message>
     <message>
-        <location line="+163"/>
         <source>Apply and restart</source>
-        <translation>適用して再起動</translation>
+        <translation type="vanished">適用して再起動</translation>
     </message>
     <message>
-        <location line="+264"/>
         <source>Select a theme</source>
-        <translation>テーマを選択</translation>
+        <translation type="vanished">テーマを選択</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Desktop Theme</source>
         <extracomment>Using desktop theme</extracomment>
-        <translation>デスクトップテーマ</translation>
+        <translation type="vanished">デスクトップテーマ</translation>
     </message>
     <message>
-        <location line="-17"/>
         <source>Theme</source>
-        <translation>テーマ</translation>
+        <translation type="vanished">テーマ</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>(requires to restart)</source>
-        <translation>（再起動が必要です）</translation>
+        <translation type="vanished">（再起動が必要です）</translation>
     </message>
     <message>
-        <location line="-7"/>
         <source>Language</source>
-        <translation>言語</translation>
+        <translation type="vanished">言語</translation>
     </message>
     <message>
-        <location line="-831"/>
         <source>Collection folder</source>
-        <translation>コレクションフォルダ</translation>
+        <translation type="vanished">コレクションフォルダ</translation>
     </message>
     <message>
-        <location line="-144"/>
-        <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>別のコレクションフォルダを選択</translation>
+        <translation type="vanished">別のコレクションフォルダを選択</translation>
     </message>
     <message>
-        <location line="-349"/>
         <source>Other Settings</source>
-        <translation>その他の設定</translation>
+        <translation type="vanished">その他の設定</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location line="+152"/>
-        <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>コレクションフォルダを開く</translation>
+        <translation type="vanished">コレクションフォルダを開く</translation>
     </message>
     <message>
-        <location line="-336"/>
         <source>Open</source>
-        <translation>開く</translation>
+        <translation type="vanished">開く</translation>
     </message>
     <message>
-        <location line="-1259"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-677"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+480"/>
         <source>Open file</source>
-        <translation>ファイルを開く</translation>
+        <translation type="vanished">ファイルを開く</translation>
     </message>
     <message>
-        <location line="+1598"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-211"/>
-        <location line="+103"/>
-        <location line="+71"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
-        <location line="+109"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+42"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Open folder</source>
-        <translation>フォルダを開く</translation>
+        <translation type="vanished">フォルダを開く</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-62"/>
-        <location line="+68"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+64"/>
         <source>Copy folder path</source>
-        <translation>フォルダパスをコピー</translation>
+        <translation type="vanished">フォルダパスをコピー</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>ファイルの絶対パスをコピー</translation>
+        <translation type="vanished">ファイルの絶対パスをコピー</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name with extension</source>
-        <translation>拡張子付きファイル名をコピー</translation>
+        <translation type="vanished">拡張子付きファイル名をコピー</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name without extension</source>
-        <translation>拡張子なしファイル名をコピー</translation>
+        <translation type="vanished">拡張子なしファイル名をコピー</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-8214"/>
-        <location line="+709"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1294"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+607"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-654"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/device.cpp" line="+2"/>
         <location filename="../core/search.cpp" line="-7"/>
         <source>Name</source>
         <translation>名前</translation>
     </message>
     <message>
-        <location line="-999"/>
-        <location line="+9046"/>
-        <location line="+53"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1174"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+20"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Date</source>
         <translation>日付</translation>
@@ -4168,87 +3450,58 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">このコレクションのディレクトリを選択</translation>
     </message>
     <message>
-        <location line="-6274"/>
-        <location line="+2406"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total Size</source>
-        <translation>総サイズ</translation>
+        <translation type="vanished">総サイズ</translation>
     </message>
     <message>
-        <location line="-1440"/>
-        <location line="+1610"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+742"/>
         <source>Source Path</source>
-        <translation>ソースパス</translation>
+        <translation type="vanished">ソースパス</translation>
     </message>
     <message>
-        <location line="-1526"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-725"/>
-        <location line="+694"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+9"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+7"/>
         <source>File Type</source>
         <translation>ファイルタイプ</translation>
     </message>
     <message>
-        <location line="+3612"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+5"/>
-        <location line="+7"/>
         <source>File Size</source>
-        <translation>ファイルサイズ</translation>
+        <translation type="vanished">ファイルサイズ</translation>
     </message>
     <message>
-        <location line="-3065"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>ラベル</translation>
+        <translation type="vanished">ラベル</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>FileSystem</source>
-        <translation>ファイルシステム</translation>
+        <translation type="vanished">ファイルシステム</translation>
     </message>
     <message>
-        <location line="+2741"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+4"/>
         <source>Total</source>
-        <translation>合計</translation>
+        <translation type="vanished">合計</translation>
     </message>
     <message>
-        <location line="-3611"/>
         <source>Free</source>
-        <translation>空き</translation>
+        <translation type="vanished">空き</translation>
     </message>
     <message>
-        <location line="+804"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+3"/>
         <source>Serial Number</source>
-        <translation>シリアル番号</translation>
+        <translation type="vanished">シリアル番号</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Build Date</source>
-        <translation>ビルド日</translation>
+        <translation type="vanished">ビルド日</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1316"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>このカタログは既にこの仮想デバイスに割り当てられています。</translation>
+        <translation type="vanished">このカタログは既にこの仮想デバイスに割り当てられています。</translation>
     </message>
     <message>
-        <location line="+37"/>
         <source>Do you want to unassign this catalog from this virtual device?</source>
-        <translation>この仮想デバイスからこのカタログの割り当てを解除しますか？</translation>
+        <translation type="vanished">この仮想デバイスからこのカタログの割り当てを解除しますか？</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>Deletion failed</source>
-        <translation>削除に失敗しました</translation>
+        <translation type="vanished">削除に失敗しました</translation>
     </message>
     <message>
         <source>This catalog has no immediate sub-directories to split by.</source>
@@ -4265,52 +3518,42 @@ This operation cannot be undone.</source>
 この操作は元に戻せません。</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
-        <translation>分割に失敗しました：カタログが作成されませんでした。</translation>
+        <translation type="vanished">分割に失敗しました：カタログが作成されませんでした。</translation>
     </message>
     <message>
-        <location line="-23"/>
         <source>Verify file types before splitting?</source>
-        <translation>分割前にファイルタイプを確認しますか？</translation>
+        <translation type="vanished">分割前にファイルタイプを確認しますか？</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File types in the catalog may be based on file extensions only. Running a verification reads each file from disk and ensures the split uses accurate types. The device must be connected.</source>
-        <translation>カタログのファイルタイプはファイル拡張子のみに基づいている場合があります。確認を実行するとディスクから各ファイルを読み取り、分割が正確なタイプを使用することを保証します。デバイスが接続されている必要があります。</translation>
+        <translation type="vanished">カタログのファイルタイプはファイル拡張子のみに基づいている場合があります。確認を実行するとディスクから各ファイルを読み取り、分割が正確なタイプを使用することを保証します。デバイスが接続されている必要があります。</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Verify then Split</source>
-        <translation>確認して分割</translation>
+        <translation type="vanished">確認して分割</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Split without verifying</source>
-        <translation>確認せずに分割</translation>
+        <translation type="vanished">確認せずに分割</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>The device must be connected to verify file types.</source>
-        <translation>ファイルタイプを確認するにはデバイスが接続されている必要があります。</translation>
+        <translation type="vanished">ファイルタイプを確認するにはデバイスが接続されている必要があります。</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>MIME verification failed: %1
 Split was not performed.</source>
-        <translation>MIME確認に失敗しました：%1
+        <translation type="vanished">MIME確認に失敗しました：%1
 分割は実行されませんでした。</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;このコレクションのスナップショットが記録されました：&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;カタログ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;ファイル数: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (追加: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;総ファイルサイズ: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (追加: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;ストレージ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;ストレージ空き容量: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (追加: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;ストレージ総容量: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (追加: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;このコレクションのスナップショットが記録されました：&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;カタログ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;ファイル数: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (追加: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;総ファイルサイズ: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (追加: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;ストレージ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;ストレージ空き容量: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (追加: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;ストレージ総容量: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (追加: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+328"/>
         <source>There is already a Catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>この名前のカタログは既に存在します：&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">この名前のカタログは既に存在します：&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
         <source>There is already a Storage with this ID.&lt;b&gt;</source>
@@ -4321,315 +3564,209 @@ Split was not performed.</source>
         <translation type="vanished">別のIDを選択してもう一度お試しください。</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>A Catalog in the Physical group can only be set under a Storage or this group. Select a Storage in this group.&lt;br/&gt;&lt;br/&gt;To use this catalog under a device in a virtual group, use the Assign command.&lt;b&gt;</source>
-        <translation>物理グループのカタログは、ストレージまたはこのグループ下にのみ設定できます。このグループのストレージを選択してください。&lt;br/&gt;&lt;br/&gt;仮想グループのデバイス下でこのカタログを使用するには、割り当てコマンドを使用してください。&lt;b&gt;</translation>
+        <translation type="vanished">物理グループのカタログは、ストレージまたはこのグループ下にのみ設定できます。このグループのストレージを選択してください。&lt;br/&gt;&lt;br/&gt;仮想グループのデバイス下でこのカタログを使用するには、割り当てコマンドを使用してください。&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>ストレージパスが変更されました。</translation>
+        <translation type="vanished">ストレージパスが変更されました。</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+1658"/>
         <source>Old path:</source>
-        <translation>旧パス：</translation>
+        <translation type="vanished">旧パス：</translation>
     </message>
     <message>
-        <location line="-1657"/>
-        <location line="+1658"/>
         <source>New path:</source>
-        <translation>新パス：</translation>
+        <translation type="vanished">新パス：</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>How should the catalog indexes be updated?</source>
-        <translation>カタログインデックスはどのように更新すべきですか？</translation>
+        <translation type="vanished">カタログインデックスはどのように更新すべきですか？</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>パスルートを置換</translation>
+        <translation type="vanished">パスルートを置換</translation>
     </message>
     <message>
         <source>Full re-scan</source>
         <translation type="vanished">完全再スキャン</translation>
     </message>
     <message>
-        <location line="-1591"/>
         <source>Another storage already uses this ID.</source>
-        <translation>このIDは既に別のストレージで使用されています。</translation>
+        <translation type="vanished">このIDは既に別のストレージで使用されています。</translation>
     </message>
     <message>
-        <location line="+303"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Parent ID</source>
-        <translation>親ID</translation>
+        <translation type="vanished">親ID</translation>
     </message>
     <message>
-        <location line="-2240"/>
         <source>External ID</source>
-        <translation>外部ID</translation>
+        <translation type="vanished">外部ID</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Number of files</source>
-        <translation>ファイル数</translation>
+        <translation type="vanished">ファイル数</translation>
     </message>
     <message>
-        <location line="-492"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Free space</source>
-        <translation>空き容量</translation>
+        <translation type="vanished">空き容量</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total space</source>
-        <translation>総容量</translation>
+        <translation type="vanished">総容量</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Date updated</source>
-        <translation>更新日</translation>
+        <translation type="vanished">更新日</translation>
     </message>
     <message>
-        <location line="-493"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Group ID</source>
-        <translation>グループID</translation>
+        <translation type="vanished">グループID</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="-4"/>
         <source>Catalog ID</source>
         <translation>カタログID</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Parent storage</source>
-        <translation>親ストレージ</translation>
+        <translation type="vanished">親ストレージ</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Fulldevice</source>
-        <translation>フルデバイス</translation>
+        <translation type="vanished">フルデバイス</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Loaded</source>
-        <translation>読み込み日</translation>
+        <translation type="vanished">読み込み日</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>App Version</source>
-        <translation>アプリバージョン</translation>
+        <translation type="vanished">アプリバージョン</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Path</source>
-        <translation>ファイルパス</translation>
+        <translation type="vanished">ファイルパス</translation>
     </message>
     <message>
-        <location line="+275"/>
         <source>Indexing - Start: %1 | End: %2 | Duration: %3</source>
-        <translation>インデックス作成 - 開始: %1 | 終了: %2 | 所要時間: %3</translation>
+        <translation type="vanished">インデックス作成 - 開始: %1 | 終了: %2 | 所要時間: %3</translation>
     </message>
     <message>
-        <location line="+407"/>
         <source>Save changes to the definition of the catalog?&lt;br/&gt;</source>
-        <translation>カタログの定義への変更を保存しますか？&lt;br/&gt;</translation>
+        <translation type="vanished">カタログの定義への変更を保存しますか？&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>field</source>
-        <translation>フィールド</translation>
+        <translation type="vanished">フィールド</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>previous value</source>
-        <translation>前の値</translation>
+        <translation type="vanished">前の値</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>new value</source>
-        <translation>新しい値</translation>
+        <translation type="vanished">新しい値</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Include Hidden</source>
-        <translation>隠しファイルを含める</translation>
+        <translation type="vanished">隠しファイルを含める</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Is Full Device</source>
-        <translation>フルデバイスです</translation>
+        <translation type="vanished">フルデバイスです</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>(The catalog must be updated to reflect these changes)</source>
-        <translation>（これらの変更を反映するにはカタログを更新する必要があります）</translation>
+        <translation type="vanished">（これらの変更を反映するにはカタログを更新する必要があります）</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>The catalog source path changed.</source>
-        <translation>カタログのソースパスが変更されました。</translation>
+        <translation type="vanished">カタログのソースパスが変更されました。</translation>
     </message>
     <message>
-        <location line="-1650"/>
-        <location line="+1658"/>
         <source>Full re-index</source>
-        <translation>完全再インデックス</translation>
+        <translation type="vanished">完全再インデックス</translation>
     </message>
     <message>
-        <location line="-2249"/>
         <source>This catalog has no immediate subfolders to split by.</source>
-        <translation>このカタログには分割するための直接のサブフォルダがありません。</translation>
+        <translation type="vanished">このカタログには分割するための直接のサブフォルダがありません。</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>カタログ &quot;%1&quot; を分割しますか？
+        <translation type="vanished">カタログ &quot;%1&quot; を分割しますか？
 
 これにより %2 個の新しいカタログ（サブフォルダごとに1つとルートファイル用に1つ）が作成され、元のカタログが削除されます。
 この操作は元に戻せません。</translation>
     </message>
     <message>
-        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
-        <translation>新しい条件でカタログ内容を更新しますか？
+        <translation type="vanished">新しい条件でカタログ内容を更新しますか？
 </translation>
     </message>
     <message>
-        <location line="+86"/>
         <source>Select the csv file to be imported</source>
-        <translation>インポートするcsvファイルを選択</translation>
+        <translation type="vanished">インポートするcsvファイルを選択</translation>
     </message>
     <message>
-        <location line="+17"/>
-        <location line="+90"/>
         <source>No catalog found.</source>
-        <translation>カタログが見つかりません。</translation>
+        <translation type="vanished">カタログが見つかりません。</translation>
     </message>
     <message>
-        <location line="-76"/>
         <source>A file was found, but could not be loaded</source>
-        <translation>ファイルが見つかりましたが、読み込めませんでした</translation>
+        <translation type="vanished">ファイルが見つかりましたが、読み込めませんでした</translation>
     </message>
     <message>
-        <location line="+449"/>
         <source>Catalog updated: </source>
-        <translation>カタログが更新されました: </translation>
+        <translation type="vanished">カタログが更新されました: </translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+22"/>
-        <location line="+17"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Path: </source>
-        <translation>パス: </translation>
+        <translation type="vanished">パス: </translation>
     </message>
     <message>
-        <location line="-100"/>
-        <location line="+39"/>
         <source>Number of files: </source>
-        <translation>ファイル数: </translation>
+        <translation type="vanished">ファイル数: </translation>
     </message>
     <message>
-        <location line="-39"/>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+37"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+24"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+19"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+64"/>
-        <location line="+1"/>
-        <location line="+1"/>
         <source>(added: </source>
-        <translation>（追加: </translation>
+        <translation type="vanished">（追加: </translation>
     </message>
     <message>
-        <location line="-171"/>
-        <location line="+39"/>
         <source>Total file size: </source>
-        <translation>総ファイルサイズ: </translation>
+        <translation type="vanished">総ファイルサイズ: </translation>
     </message>
     <message>
-        <location line="-27"/>
-        <location line="+39"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Storage updated: </source>
-        <translation>ストレージが更新されました: </translation>
+        <translation type="vanished">ストレージが更新されました: </translation>
     </message>
     <message>
-        <location line="-81"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Used Space: </source>
-        <translation>使用容量: </translation>
+        <translation type="vanished">使用容量: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Free Space: </source>
-        <translation>空き容量: </translation>
+        <translation type="vanished">空き容量: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Total Space: </source>
-        <translation>総容量: </translation>
+        <translation type="vanished">総容量: </translation>
     </message>
     <message>
-        <location line="-137"/>
         <source>Catalog created: </source>
-        <translation>カタログが作成されました: </translation>
+        <translation type="vanished">カタログが作成されました: </translation>
     </message>
     <message>
-        <location line="+77"/>
         <source>&lt;table&gt;&lt;br/&gt;Selected active catalogs from &lt;b&gt;%1&lt;/b&gt; are updated.&amp;nbsp;&lt;br/&gt;</source>
-        <translation>&lt;table&gt;&lt;br/&gt;&lt;b&gt;%1&lt;/b&gt;から選択されたアクティブなカタログが更新されました。&amp;nbsp;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;br/&gt;&lt;b&gt;%1&lt;/b&gt;から選択されたアクティブなカタログが更新されました。&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
-        <translation>各カタログの更新概要を表示しますか？</translation>
+        <translation type="vanished">各カタログの更新概要を表示しますか？</translation>
     </message>
     <message>
         <source>Upgraded collection to v2.0.</source>
@@ -4640,414 +3777,312 @@ This operation cannot be undone.</source>
         <translation type="vanished">選択したデバイスはカタログである必要があります。別のデバイスIDで試してください</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1990"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Used space</source>
-        <translation>使用容量</translation>
+        <translation type="vanished">使用容量</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-199"/>
         <source>All device records</source>
-        <translation>すべてのデバイスレコード</translation>
+        <translation type="vanished">すべてのデバイスレコード</translation>
     </message>
     <message>
-        <location line="+187"/>
         <source>of</source>
-        <translation>/</translation>
+        <translation type="vanished">/</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5212"/>
-        <location line="+1555"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>検索テキストをファイル名のみ、フォルダパスのみ、または両方で検索するかを定義します。</translation>
+        <translation type="vanished">検索テキストをファイル名のみ、フォルダパスのみ、または両方で検索するかを定義します。</translation>
     </message>
     <message>
-        <location line="-2283"/>
-        <location line="+3"/>
         <source>Define how the search text should be used.</source>
-        <translation>検索テキストの使用方法を定義します。</translation>
+        <translation type="vanished">検索テキストの使用方法を定義します。</translation>
     </message>
     <message>
-        <location line="+4886"/>
-        <location line="+2073"/>
         <source>Include Hidden files</source>
-        <translation>隠しファイルを含める</translation>
+        <translation type="vanished">隠しファイルを含める</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Follow symbolic links</source>
-        <translation>シンボリックリンクを追跡</translation>
+        <translation type="vanished">シンボリックリンクを追跡</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>パスに基づいてカタログ名を生成します。</translation>
+        <translation type="vanished">パスに基づいてカタログ名を生成します。</translation>
     </message>
     <message>
-        <location line="-7348"/>
         <source>Reset all filters</source>
-        <translation>すべてのフィルタをリセット</translation>
+        <translation type="vanished">すべてのフィルタをリセット</translation>
     </message>
     <message>
-        <location line="+10629"/>
         <source>About</source>
-        <translation>このアプリについて</translation>
+        <translation type="vanished">このアプリについて</translation>
     </message>
     <message>
-        <location line="-425"/>
         <source>Auto-backup catalogs</source>
-        <translation>カタログの自動バックアップ</translation>
+        <translation type="vanished">カタログの自動バックアップ</translation>
     </message>
     <message>
-        <location line="+662"/>
         <source>Keep records of files and size for Statistics</source>
-        <translation>統計用にファイルとサイズの記録を保持</translation>
+        <translation type="vanished">統計用にファイルとサイズの記録を保持</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-876"/>
-        <location line="+11"/>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-115"/>
         <source>GiB</source>
-        <translation>GiB</translation>
+        <translation type="vanished">GiB</translation>
     </message>
     <message>
-        <location line="-44"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+8"/>
         <source>KiB</source>
-        <translation>KiB</translation>
+        <translation type="vanished">KiB</translation>
     </message>
     <message>
-        <location line="-12"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>MiB</source>
-        <translation>MiB</translation>
+        <translation type="vanished">MiB</translation>
     </message>
     <message>
-        <location line="-391"/>
         <source>Explore folder</source>
-        <translation>フォルダを探索</translation>
+        <translation type="vanished">フォルダを探索</translation>
     </message>
     <message>
-        <location line="+250"/>
-        <location line="+600"/>
         <source>MOVE</source>
-        <translation>移動</translation>
+        <translation type="vanished">移動</translation>
     </message>
     <message>
-        <location line="-599"/>
         <source>Move this file to the trash?</source>
-        <translation>このファイルをゴミ箱に移動しますか？</translation>
+        <translation type="vanished">このファイルをゴミ箱に移動しますか？</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <location line="+64"/>
         <source>Information</source>
-        <translation>情報</translation>
+        <translation type="vanished">情報</translation>
     </message>
     <message>
-        <location line="-54"/>
         <source>Moving a folder to Trash is not available.</source>
-        <translation>フォルダをゴミ箱に移動することはできません。</translation>
+        <translation type="vanished">フォルダをゴミ箱に移動することはできません。</translation>
     </message>
     <message>
-        <location line="-770"/>
-        <location line="+13"/>
-        <location line="+803"/>
-        <location line="+575"/>
         <source>DELETE</source>
-        <translation>削除</translation>
+        <translation type="vanished">削除</translation>
     </message>
     <message>
-        <location line="-574"/>
         <source>Delete this file?</source>
-        <translation>このファイルを削除しますか？</translation>
+        <translation type="vanished">このファイルを削除しますか？</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Deleting a folder is not available.</source>
-        <translation>フォルダの削除はできません。</translation>
+        <translation type="vanished">フォルダの削除はできません。</translation>
     </message>
     <message>
-        <location line="+46"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-8"/>
         <source>TiB</source>
-        <translation>TiB</translation>
+        <translation type="vanished">TiB</translation>
     </message>
     <message>
-        <location line="-7"/>
-        <location line="+11"/>
-        <location line="+30"/>
         <source>Bytes</source>
-        <translation>バイト</translation>
+        <translation type="vanished">バイト</translation>
     </message>
     <message>
-        <location line="+385"/>
         <source>Select first a process to be applied to all results below.</source>
-        <translation>最初に以下のすべての結果に適用するプロセスを選択してください。</translation>
+        <translation type="vanished">最初に以下のすべての結果に適用するプロセスを選択してください。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-977"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+15"/>
         <source>Results exported to the collection folder:</source>
-        <translation>結果をコレクションフォルダにエクスポートしました：</translation>
+        <translation type="vanished">結果をコレクションフォルダにエクスポートしました：</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Results exported a new Catalog:</source>
-        <translation>結果を新しいカタログにエクスポートしました：</translation>
+        <translation type="vanished">結果を新しいカタログにエクスポートしました：</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Move all %1 files (%2) from these results to trash?</source>
-        <translation>これらの結果からすべての %1 ファイル (%2) をゴミ箱に移動しますか？</translation>
+        <translation type="vanished">これらの結果からすべての %1 ファイル (%2) をゴミ箱に移動しますか？</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Problem moving file: </source>
-        <translation>ファイル移動の問題: </translation>
+        <translation type="vanished">ファイル移動の問題: </translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>%1 files were moved to trash, out of %2 files from the results.</source>
-        <translation>結果から %2 ファイル中 %1 ファイルがゴミ箱に移動されました。</translation>
+        <translation type="vanished">結果から %2 ファイル中 %1 ファイルがゴミ箱に移動されました。</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Moving a list of folders to Trash is not available.</source>
-        <translation>フォルダのリストをゴミ箱に移動することはできません。</translation>
+        <translation type="vanished">フォルダのリストをゴミ箱に移動することはできません。</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Delete permanently all %1 files (%2) from these results?</source>
-        <translation>これらの結果からすべての %1 ファイル (%2) を完全に削除しますか？</translation>
+        <translation type="vanished">これらの結果からすべての %1 ファイル (%2) を完全に削除しますか？</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>%1 files were deleted, out of %2 files from the results.</source>
-        <translation>結果から %2 ファイル中 %1 ファイルが削除されました。</translation>
+        <translation type="vanished">結果から %2 ファイル中 %1 ファイルが削除されました。</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Deleting a list of folders is not available.</source>
-        <translation>フォルダのリストを削除することはできません。</translation>
+        <translation type="vanished">フォルダのリストを削除することはできません。</translation>
     </message>
     <message>
-        <location line="+47"/>
         <source>Matched</source>
-        <translation>一致</translation>
+        <translation type="vanished">一致</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mismatched</source>
-        <translation>不一致</translation>
+        <translation type="vanished">不一致</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Calculated</source>
-        <translation>計算済み</translation>
+        <translation type="vanished">計算済み</translation>
     </message>
     <message>
-        <location line="+46"/>
         <source>Updated</source>
-        <translation>更新済み</translation>
+        <translation type="vanished">更新済み</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skipped</source>
-        <translation>スキップ</translation>
+        <translation type="vanished">スキップ</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Create a catalog from these results?&lt;br/&gt;- Yes: create a &lt;b&gt;Catalog&lt;/b&gt; to store the results and use it to refine your search,&lt;br/&gt;- No:  export results to a &lt;b&gt;csv file&lt;/b&gt;.</source>
-        <translation>これらの結果からカタログを作成しますか？&lt;br/&gt;- はい：結果を保存し、検索を絞り込むために&lt;b&gt;カタログ&lt;/b&gt;を作成します&lt;br/&gt;- いいえ：結果を&lt;b&gt;csvファイル&lt;/b&gt;にエクスポートします。</translation>
+        <translation type="vanished">これらの結果からカタログを作成しますか？&lt;br/&gt;- はい：結果を保存し、検索を絞り込むために&lt;b&gt;カタログ&lt;/b&gt;を作成します&lt;br/&gt;- いいえ：結果を&lt;b&gt;csvファイル&lt;/b&gt;にエクスポートします。</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>search_results</source>
-        <translation>検索結果</translation>
+        <translation type="vanished">検索結果</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Search Results</source>
-        <translation>検索結果</translation>
+        <translation type="vanished">検索結果</translation>
     </message>
     <message>
-        <location line="+204"/>
         <source>Text Phrase selected</source>
-        <translation>テキストフレーズが選択されました</translation>
+        <translation type="vanished">テキストフレーズが選択されました</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Phrase</source>
-        <translation>テキストフレーズ</translation>
+        <translation type="vanished">テキストフレーズ</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Criteria</source>
-        <translation>テキスト条件</translation>
+        <translation type="vanished">テキスト条件</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Search In</source>
-        <translation>テキスト検索対象</translation>
+        <translation type="vanished">テキスト検索対象</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Case Sensitive</source>
-        <translation>大文字小文字を区別</translation>
+        <translation type="vanished">大文字小文字を区別</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Exclude</source>
-        <translation>テキスト除外</translation>
+        <translation type="vanished">テキスト除外</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Criteria selected</source>
-        <translation>ファイル条件が選択されました</translation>
+        <translation type="vanished">ファイル条件が選択されました</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Type selected</source>
-        <translation>ファイルタイプが選択されました</translation>
+        <translation type="vanished">ファイルタイプが選択されました</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>File Size selected</source>
-        <translation>ファイルサイズが選択されました</translation>
+        <translation type="vanished">ファイルサイズが選択されました</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min</source>
-        <translation>ファイルサイズ最小</translation>
+        <translation type="vanished">ファイルサイズ最小</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min Unit</source>
-        <translation>ファイルサイズ最小単位</translation>
+        <translation type="vanished">ファイルサイズ最小単位</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max</source>
-        <translation>ファイルサイズ最大</translation>
+        <translation type="vanished">ファイルサイズ最大</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max Unit</source>
-        <translation>ファイルサイズ最大単位</translation>
+        <translation type="vanished">ファイルサイズ最大単位</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified selected</source>
-        <translation>更新日が選択されました</translation>
+        <translation type="vanished">更新日が選択されました</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Min</source>
-        <translation>更新日最小</translation>
+        <translation type="vanished">更新日最小</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Max</source>
-        <translation>更新日最大</translation>
+        <translation type="vanished">更新日最大</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates selected</source>
-        <translation>重複が選択されました</translation>
+        <translation type="vanished">重複が選択されました</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>重複名前</translation>
+        <translation type="vanished">重複名前</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>重複サイズ</translation>
+        <translation type="vanished">重複サイズ</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>重複更新日</translation>
+        <translation type="vanished">重複更新日</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences selected</source>
-        <translation>差異が選択されました</translation>
+        <translation type="vanished">差異が選択されました</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Name</source>
-        <translation>差異名前</translation>
+        <translation type="vanished">差異名前</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Size</source>
-        <translation>差異サイズ</translation>
+        <translation type="vanished">差異サイズ</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Date Modified</source>
-        <translation>差異更新日</translation>
+        <translation type="vanished">差異更新日</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Catalogs</source>
-        <translation>差異カタログ</translation>
+        <translation type="vanished">差異カタログ</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Folders selected</source>
-        <translation>フォルダが選択されました</translation>
+        <translation type="vanished">フォルダが選択されました</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Show Folders</source>
-        <translation>フォルダを表示</translation>
+        <translation type="vanished">フォルダを表示</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Tag selected</source>
-        <translation>タグが選択されました</translation>
+        <translation type="vanished">タグが選択されました</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Selected Location</source>
-        <translation>選択された場所</translation>
+        <translation type="vanished">選択された場所</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Storage</source>
-        <translation>選択されたストレージ</translation>
+        <translation type="vanished">選択されたストレージ</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Catalog</source>
-        <translation>選択されたカタログ</translation>
+        <translation type="vanished">選択されたカタログ</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Catalog selected</source>
-        <translation>検索カタログが選択されました</translation>
+        <translation type="vanished">検索カタログが選択されました</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Folder selected</source>
-        <translation>検索フォルダが選択されました</translation>
+        <translation type="vanished">検索フォルダが選択されました</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Folder</source>
-        <translation>選択されたフォルダ</translation>
+        <translation type="vanished">選択されたフォルダ</translation>
     </message>
     <message>
         <source>Search Directory selected</source>
@@ -5058,19 +4093,16 @@ This operation cannot be undone.</source>
         <translation type="vanished">選択されたディレクトリ</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Device ID List</source>
-        <translation>選択されたデバイスIDリスト</translation>
+        <translation type="vanished">選択されたデバイスIDリスト</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-665"/>
         <source>Always keep one back of each catalog</source>
-        <translation>各カタログのバックアップを常に1つ保持</translation>
+        <translation type="vanished">各カタログのバックアップを常に1つ保持</translation>
     </message>
     <message>
-        <location line="-5024"/>
         <source>Used</source>
-        <translation>使用済み</translation>
+        <translation type="vanished">使用済み</translation>
     </message>
     <message>
         <source>Remove this directory</source>
@@ -5081,519 +4113,369 @@ This operation cannot be undone.</source>
         <translation type="vanished">除外するディレクトリを選択</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the folder to be cataloged in this new catalog</source>
-        <translation>この新しいカタログでカタログ化するフォルダを選択</translation>
+        <translation type="vanished">この新しいカタログでカタログ化するフォルダを選択</translation>
     </message>
     <message>
-        <location line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
         <source>Select the folder to exclude</source>
-        <translation>除外するフォルダを選択</translation>
+        <translation type="vanished">除外するフォルダを選択</translation>
     </message>
     <message>
-        <location line="-77"/>
-        <location line="+103"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+35"/>
         <source>Remove</source>
-        <translation>削除</translation>
+        <translation type="vanished">削除</translation>
     </message>
     <message>
-        <location line="+48"/>
         <source>Provide a name for this new catalog.&lt;br/&gt;</source>
-        <translation>この新しいカタログの名前を入力してください。&lt;br/&gt;</translation>
+        <translation type="vanished">この新しいカタログの名前を入力してください。&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>この新しいカタログのパスを入力してください。&lt;br/&gt;</translation>
+        <translation type="vanished">この新しいカタログのパスを入力してください。&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>この新しいカタログのストレージを選択してください。&lt;br/&gt;（左側の選択パネルとドロップダウンリスト）</translation>
+        <translation type="vanished">この新しいカタログのストレージを選択してください。&lt;br/&gt;（左側の選択パネルとドロップダウンリスト）</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>The source folder does not exist.</source>
-        <translation>ソースフォルダが存在しません。</translation>
+        <translation type="vanished">ソースフォルダが存在しません。</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>この名前のカタログは既に存在します：&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">この名前のカタログは既に存在します：&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-940"/>
         <source>Choose a different name and try again.</source>
-        <translation>別の名前を選択してもう一度お試しください。</translation>
+        <translation type="vanished">別の名前を選択してもう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+5580"/>
         <source>Check at start up</source>
-        <translation>起動時に確認</translation>
+        <translation type="vanished">起動時に確認</translation>
     </message>
     <message>
         <source>Include Hidden Files</source>
         <translation type="vanished">隠しファイルを含める</translation>
     </message>
     <message>
-        <location line="-4643"/>
         <source>Save</source>
-        <translation>保存</translation>
+        <translation type="vanished">保存</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Katalogへようこそ！&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;初回実行のようです。&lt;br/&gt;&lt;br/&gt;以下の設定が適用されました：&lt;br/&gt; - 言語: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - テーマ: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;これらは%3タブで変更できます。</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Katalogへようこそ！&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;初回実行のようです。&lt;br/&gt;&lt;br/&gt;以下の設定が適用されました：&lt;br/&gt; - 言語: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - テーマ: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;これらは%3タブで変更できます。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1112"/>
         <source>Snapshot</source>
-        <translation>スナップショット</translation>
+        <translation type="vanished">スナップショット</translation>
     </message>
     <message>
-        <location line="+3285"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-144"/>
-        <location line="+347"/>
-        <location line="+764"/>
         <source>Source</source>
-        <translation>ソース</translation>
+        <translation type="vanished">ソース</translation>
     </message>
     <message>
-        <location line="-3246"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update all the catalogs that are active, if the device is available.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;デバイスが利用可能な場合、アクティブなすべてのカタログを更新します。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;デバイスが利用可能な場合、アクティブなすべてのカタログを更新します。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1289"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Import a list of volumes from VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;VVVからボリュームリストをインポートします&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;VVVからボリュームリストをインポートします&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-200"/>
-        <location line="+3286"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
-        <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
-        <location line="+107"/>
-        <location line="+9"/>
-        <location line="+127"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-96"/>
-        <location line="+18"/>
-        <location line="+49"/>
         <source>Cancel</source>
-        <translation>キャンセル</translation>
+        <translation type="vanished">キャンセル</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+441"/>
         <source>This is version: v%1 &lt;br/&gt;&lt;br/&gt;A new version is available: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Find the list of new features in the &lt;a href=&apos;%3&apos;&gt;Release Notes&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Do you want to download it?</source>
-        <translation>現在のバージョン: v%1 &lt;br/&gt;&lt;br/&gt;新しいバージョンが利用可能です: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; 新機能のリストは&lt;a href=&apos;%3&apos;&gt;リリースノート&lt;/a&gt;をご覧ください&lt;br/&gt;&lt;br/&gt;ダウンロードしますか？</translation>
+        <translation type="vanished">現在のバージョン: v%1 &lt;br/&gt;&lt;br/&gt;新しいバージョンが利用可能です: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; 新機能のリストは&lt;a href=&apos;%3&apos;&gt;リリースノート&lt;/a&gt;をご覧ください&lt;br/&gt;&lt;br/&gt;ダウンロードしますか？</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-3664"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1158"/>
         <source>Storage ID</source>
-        <translation>ストレージID</translation>
+        <translation type="vanished">ストレージID</translation>
     </message>
     <message>
-        <location line="-895"/>
-        <location line="+991"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update the selected catalog&apos;s files, if the device is available&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;デバイスが利用可能な場合、選択したカタログのファイルを更新します&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;デバイスが利用可能な場合、選択したカタログのファイルを更新します&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Directory</source>
         <translation type="vanished">ディレクトリ</translation>
     </message>
     <message>
-        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
-        <translation>検索テキストから _ - . , などの文字を削除</translation>
+        <translation type="vanished">検索テキストから _ - . , などの文字を削除</translation>
     </message>
     <message>
-        <location line="+1410"/>
         <source>Duplicates on</source>
-        <translation>重複条件</translation>
+        <translation type="vanished">重複条件</translation>
     </message>
     <message>
-        <location line="+95"/>
-        <location line="+709"/>
         <source>Date Modified</source>
-        <translation>更新日</translation>
+        <translation type="vanished">更新日</translation>
     </message>
     <message>
-        <location line="+8094"/>
         <source>Verify if a new version of Katalog is available when starting the app.</source>
-        <translation>アプリ起動時にKatalogの新しいバージョンが利用可能かを確認します。</translation>
+        <translation type="vanished">アプリ起動時にKatalogの新しいバージョンが利用可能かを確認します。</translation>
     </message>
     <message>
-        <location line="-6043"/>
         <source>Show/Hide search history</source>
-        <translation>検索履歴を表示/非表示</translation>
+        <translation type="vanished">検索履歴を表示/非表示</translation>
     </message>
     <message>
-        <location line="-4483"/>
         <source>Search criteria</source>
-        <translation>検索条件</translation>
+        <translation type="vanished">検索条件</translation>
     </message>
     <message>
-        <location line="+4008"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>タグ</translation>
+        <translation type="vanished">タグ</translation>
     </message>
     <message>
-        <location line="+147"/>
         <source>View more statitics about the results</source>
-        <translation>結果の詳細統計を表示</translation>
+        <translation type="vanished">結果の詳細統計を表示</translation>
     </message>
     <message>
-        <location line="+359"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1777"/>
-        <location line="+13"/>
         <source>Search history</source>
-        <translation>検索履歴</translation>
+        <translation type="vanished">検索履歴</translation>
     </message>
     <message>
         <source>&lt;br/&gt;&lt;br/&gt;On the next screen, pick an existing Collection folder or create a new one.</source>
         <translation type="vanished">&lt;br/&gt;&lt;br/&gt;次の画面で、既存のコレクションフォルダを選択するか、新しく作成してください。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-434"/>
         <source>Open existing...</source>
-        <translation>既存を開く...</translation>
+        <translation type="vanished">既存を開く...</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Create new...</source>
-        <translation>新規作成...</translation>
+        <translation type="vanished">新規作成...</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
         <source>Select the folder for this collection</source>
-        <translation>このコレクションのフォルダを選択</translation>
+        <translation type="vanished">このコレクションのフォルダを選択</translation>
     </message>
     <message>
-        <location line="+75"/>
-        <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>このコレクションのデータベースファイルを選択または作成</translation>
+        <translation type="vanished">このコレクションのデータベースファイルを選択または作成</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+6"/>
         <source>Database files (*.db)</source>
-        <translation>データベースファイル (*.db)</translation>
+        <translation type="vanished">データベースファイル (*.db)</translation>
     </message>
     <message>
-        <location line="+36"/>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
-        <translation>データベースファイルを開けませんでした：%1</translation>
+        <translation type="vanished">データベースファイルを開けませんでした：%1</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;br/&gt;&lt;b&gt;Ready to create a file catalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;&lt;b&gt;ファイルカタログを作成する準備ができました：&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;ファイルカタログを作成する準備ができました：&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- ドライブまたはフォルダ全体を選択、&lt;br/&gt;2- オプションを選択、&lt;br/&gt;3- &apos;作成&apos;をクリック&lt;br/&gt;</translation>
+        <translation type="vanished">1- ドライブまたはフォルダ全体を選択、&lt;br/&gt;2- オプションを選択、&lt;br/&gt;3- &apos;作成&apos;をクリック&lt;br/&gt;</translation>
     </message>
     <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation type="vanished">1- ドライブまたはディレクトリ全体を選択、&lt;br/&gt;2- オプションを選択、&lt;br/&gt;3- &apos;作成&apos;をクリック&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
         <source>Show/Hide search criteria</source>
-        <translation>検索条件を表示/非表示</translation>
+        <translation type="vanished">検索条件を表示/非表示</translation>
     </message>
     <message>
-        <location line="-353"/>
         <source>Search in connected drives</source>
-        <translation>接続されたドライブを検索</translation>
+        <translation type="vanished">接続されたドライブを検索</translation>
     </message>
     <message>
-        <location line="-36"/>
         <source>Search in file catalogs</source>
-        <translation>ファイルカタログを検索</translation>
+        <translation type="vanished">ファイルカタログを検索</translation>
     </message>
     <message>
-        <location line="+1198"/>
         <source>exclude</source>
-        <translation>除外</translation>
+        <translation type="vanished">除外</translation>
     </message>
     <message>
-        <location line="+4590"/>
         <source>is full device</source>
-        <translation>フルデバイス</translation>
+        <translation type="vanished">フルデバイス</translation>
     </message>
     <message>
-        <location line="+1695"/>
         <source>catalog is for the full device</source>
-        <translation>カタログはフルデバイス用</translation>
+        <translation type="vanished">カタログはフルデバイス用</translation>
     </message>
     <message>
-        <location line="-5438"/>
-        <location line="+706"/>
         <source>Choose to search duplicates based on the next criteria</source>
-        <translation>次の条件に基づいて重複を検索することを選択</translation>
+        <translation type="vanished">次の条件に基づいて重複を検索することを選択</translation>
     </message>
     <message>
-        <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>タグを使用して結果をフィルタリングすることを選択</translation>
+        <translation type="vanished">タグを使用して結果をフィルタリングすることを選択</translation>
     </message>
     <message>
-        <location line="-3297"/>
         <source>case sensitive</source>
-        <translation>大文字小文字を区別</translation>
+        <translation type="vanished">大文字小文字を区別</translation>
     </message>
     <message>
-        <location line="-3"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The results should match exactly the text (sensitive to capitalization of letters)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;結果はテキストと完全に一致する必要があります（文字の大文字小文字を区別）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;結果はテキストと完全に一致する必要があります（文字の大文字小文字を区別）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+9284"/>
-        <location line="+23"/>
         <source>Preload last selected catalogs at start-up to accelerate next search</source>
-        <translation>次の検索を高速化するため、起動時に最後に選択したカタログをプリロード</translation>
+        <translation type="vanished">次の検索を高速化するため、起動時に最後に選択したカタログをプリロード</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
-        <translation>ファイルをゴミ箱に移動</translation>
+        <translation type="vanished">ファイルをゴミ箱に移動</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location line="+33"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-2"/>
-        <location line="+739"/>
-        <location line="+64"/>
-        <location line="+536"/>
-        <location line="+39"/>
         <source>Confirmation</source>
-        <translation>確認</translation>
+        <translation type="vanished">確認</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+3"/>
-        <location line="+35"/>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-627"/>
-        <location line="+64"/>
         <source>Warning</source>
-        <translation>警告</translation>
+        <translation type="vanished">警告</translation>
     </message>
     <message>
-        <location line="-41"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-67"/>
         <source>Moved to trash:&lt;br/&gt;</source>
-        <translation>ゴミ箱に移動しました：&lt;br/&gt;</translation>
+        <translation type="vanished">ゴミ箱に移動しました：&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Move to trash failed.</source>
-        <translation>ゴミ箱への移動に失敗しました。</translation>
+        <translation type="vanished">ゴミ箱への移動に失敗しました。</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+61"/>
         <source>Deleted.</source>
-        <translation>削除しました。</translation>
+        <translation type="vanished">削除しました。</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Failed to delete.</source>
-        <translation>削除に失敗しました。</translation>
+        <translation type="vanished">削除に失敗しました。</translation>
     </message>
     <message>
-        <location line="-182"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-214"/>
         <source>Delete file</source>
-        <translation>ファイルを削除</translation>
+        <translation type="vanished">ファイルを削除</translation>
     </message>
     <message>
-        <location line="+138"/>
         <source>Move
 %1
 to the trash?</source>
-        <translation>%1
+        <translation type="vanished">%1
 をゴミ箱に移動しますか？</translation>
     </message>
     <message>
-        <location line="+33"/>
         <source>&lt;span style=&apos;color:red;&apos;&gt;DELETE&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</source>
-        <translation>&lt;span style=&apos;color:red;&apos;&gt;削除&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
+        <translation type="vanished">&lt;span style=&apos;color:red;&apos;&gt;削除&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
     </message>
     <message>
-        <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>このフォルダにタグを付ける</translation>
+        <translation type="vanished">このフォルダにタグを付ける</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
         <source>Selection</source>
-        <translation>選択</translation>
+        <translation type="vanished">選択</translation>
     </message>
     <message>
-        <location line="-249"/>
-        <location line="+25"/>
-        <location line="+6650"/>
-        <location line="+25"/>
         <source>Expand 1 level, 2 levels, or collapse</source>
-        <translation>1レベル、2レベル展開、または折りたたみ</translation>
+        <translation type="vanished">1レベル、2レベル展開、または折りたたみ</translation>
     </message>
     <message>
-        <location line="+1885"/>
         <source>all records</source>
-        <translation>すべてのレコード</translation>
+        <translation type="vanished">すべてのレコード</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+36"/>
         <source>updates only</source>
-        <translation>更新のみ</translation>
+        <translation type="vanished">更新のみ</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>snapshots only</source>
-        <translation>スナップショットのみ</translation>
+        <translation type="vanished">スナップショットのみ</translation>
     </message>
     <message>
-        <location line="-5967"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
-        <location line="+5743"/>
         <source>Device</source>
-        <translation>デバイス</translation>
+        <translation type="vanished">デバイス</translation>
     </message>
     <message>
         <source>Delete selected</source>
         <translation type="vanished">選択を削除</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>as Source</source>
-        <translation>ソースとして</translation>
+        <translation type="vanished">ソースとして</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>as Target</source>
-        <translation>ターゲットとして</translation>
+        <translation type="vanished">ターゲットとして</translation>
     </message>
     <message>
-        <location line="+660"/>
         <source>Select Source catalog</source>
-        <translation>ソースカタログを選択</translation>
+        <translation type="vanished">ソースカタログを選択</translation>
     </message>
     <message>
-        <location line="+53"/>
         <source>Select Target catalog</source>
-        <translation>ターゲットカタログを選択</translation>
+        <translation type="vanished">ターゲットカタログを選択</translation>
     </message>
     <message>
-        <location line="+522"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>コレクションデータは、コンピューターにローカルで .idx または .csv ファイルに保存されます。</translation>
+        <translation type="vanished">コレクションデータは、コンピューターにローカルで .idx または .csv ファイルに保存されます。</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>The database is in Memory only (RAM).</source>
-        <translation>データベースはメモリ（RAM）のみです。</translation>
+        <translation type="vanished">データベースはメモリ（RAM）のみです。</translation>
     </message>
     <message>
-        <location line="+797"/>
         <source>Katalog Colors</source>
         <extracomment>With some custom colors, for desktop light or dark theme.</extracomment>
-        <translation>Katalog カラー</translation>
+        <translation type="vanished">Katalog カラー</translation>
     </message>
     <message>
-        <location line="+107"/>
         <source>Language &amp; Theme</source>
-        <translation>言語とテーマ</translation>
+        <translation type="vanished">言語とテーマ</translation>
     </message>
     <message>
-        <location line="-1221"/>
         <source>Open Settings file</source>
-        <translation>設定ファイルを開く</translation>
+        <translation type="vanished">設定ファイルを開く</translation>
     </message>
     <message>
-        <location line="-2781"/>
         <source>Display folders</source>
-        <translation>フォルダを表示</translation>
+        <translation type="vanished">フォルダを表示</translation>
     </message>
     <message>
         <source>and all sub-folders</source>
         <translation type="vanished">およびすべてのサブフォルダ</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Order folders first</source>
-        <translation>フォルダを最初に並べる</translation>
+        <translation type="vanished">フォルダを最初に並べる</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+151"/>
         <source>Copy folder name</source>
-        <translation>フォルダ名をコピー</translation>
+        <translation type="vanished">フォルダ名をコピー</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Move folder to Trash</source>
-        <translation>フォルダをゴミ箱に移動</translation>
+        <translation type="vanished">フォルダをゴミ箱に移動</translation>
     </message>
     <message>
-        <location line="+547"/>
-        <location filename="../core/search.cpp" line="+1"/>
+        <location line="+1"/>
         <source>orderValue</source>
         <translation>並び順値</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1664"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-244"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Device Type</source>
-        <translation>デバイスタイプ</translation>
+        <translation type="vanished">デバイスタイプ</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-356"/>
         <source>The selected catalog contains more than %1 files.&lt;br/&gt;It may take several minutes to open.&lt;br/&gt;Continue?</source>
-        <translation>選択したカタログには %1 個以上のファイルが含まれています。&lt;br/&gt;開くのに数分かかる場合があります。&lt;br/&gt;続行しますか？</translation>
+        <translation type="vanished">選択したカタログには %1 個以上のファイルが含まれています。&lt;br/&gt;開くのに数分かかる場合があります。&lt;br/&gt;続行しますか？</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+4973"/>
-        <location line="+753"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="-2"/>
         <source>Memory</source>
-        <translation>メモリ</translation>
+        <translation type="vanished">メモリ</translation>
     </message>
     <message>
         <source>Use the Text criteria in the Search</source>
         <translation type="vanished">検索でテキスト条件を使用</translation>
     </message>
     <message>
-        <location line="-8509"/>
         <source>Differences on</source>
-        <translation>差異条件</translation>
+        <translation type="vanished">差異条件</translation>
     </message>
     <message>
         <source>Catalog 1</source>
@@ -5604,53 +4486,40 @@ to the trash?</source>
         <translation type="vanished">カタログ2</translation>
     </message>
     <message>
-        <location line="-2236"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-439"/>
         <source>File name</source>
-        <translation>ファイル名</translation>
+        <translation type="vanished">ファイル名</translation>
     </message>
     <message>
-        <location line="+832"/>
         <source>File criteria</source>
-        <translation>ファイル条件</translation>
+        <translation type="vanished">ファイル条件</translation>
     </message>
     <message>
-        <location line="+2900"/>
         <source>Folder criteria</source>
-        <translation>フォルダ条件</translation>
+        <translation type="vanished">フォルダ条件</translation>
     </message>
     <message>
-        <location line="+4368"/>
         <source>Graphic Start Date</source>
-        <translation>グラフィック開始日</translation>
+        <translation type="vanished">グラフィック開始日</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>Select date</source>
-        <translation>日付を選択</translation>
+        <translation type="vanished">日付を選択</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1017"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+263"/>
-        <location line="+594"/>
-        <location line="+14"/>
-        <location line="+20"/>
         <source>Include Metadata</source>
-        <translation>メタデータを含める</translation>
+        <translation type="vanished">メタデータを含める</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+272"/>
         <source>Local disk</source>
-        <translation>ローカルディスク</translation>
+        <translation type="vanished">ローカルディスク</translation>
     </message>
     <message>
         <source>The directory does not exist. Create it?</source>
         <translation type="vanished">ディレクトリが存在しません。作成しますか？</translation>
     </message>
     <message>
-        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
-        <translation>データベースファイルが存在しません。作成しますか？</translation>
+        <translation type="vanished">データベースファイルが存在しません。作成しますか？</translation>
     </message>
     <message>
         <source>Collection Upgrade Required</source>
@@ -5701,358 +4570,245 @@ to the trash?</source>
         <translation type="vanished">アプリケーションを終了</translation>
     </message>
     <message>
-        <location line="+345"/>
         <source>Select the database to open:</source>
-        <translation>開くデータベースを選択：</translation>
+        <translation type="vanished">開くデータベースを選択：</translation>
     </message>
     <message>
-        <location line="-244"/>
         <source>Select the database to create and open:</source>
-        <translation>作成して開くデータベースを選択：</translation>
+        <translation type="vanished">作成して開くデータベースを選択：</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+58"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+6"/>
-        <location line="+399"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+319"/>
         <source>Catalogs with results</source>
-        <translation>結果を含むカタログ</translation>
+        <translation type="vanished">結果を含むカタログ</translation>
     </message>
     <message>
-        <location line="+71"/>
         <source>Some changes in the Storage device list have not been saved.&lt;br/&gt;Save and exit, discard and exit, or cancel exit?</source>
-        <translation>ストレージデバイスリストの一部の変更が保存されていません。&lt;br/&gt;保存して終了、破棄して終了、または終了をキャンセルしますか？</translation>
+        <translation type="vanished">ストレージデバイスリストの一部の変更が保存されていません。&lt;br/&gt;保存して終了、破棄して終了、または終了をキャンセルしますか？</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+276"/>
         <source> Physical Group</source>
-        <translation> 物理グループ</translation>
+        <translation type="vanished"> 物理グループ</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Virtual device</source>
-        <translation>仮想デバイス</translation>
+        <translation type="vanished">仮想デバイス</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>このタグを削除</translation>
+        <translation type="vanished">このタグを削除</translation>
     </message>
     <message>
         <source>Catalog with results</source>
         <translation type="vanished">結果を含むカタログ</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+432"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1222"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <location filename="../core/device.cpp" line="-1"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mapping Name</source>
-        <translation>マッピング名</translation>
+        <translation type="vanished">マッピング名</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Source ID</source>
-        <translation>ソースID</translation>
+        <translation type="vanished">ソースID</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2242"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Active</source>
-        <translation>アクティブ</translation>
+        <translation type="vanished">アクティブ</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+189"/>
         <source>Files</source>
-        <translation>ファイル</translation>
+        <translation type="vanished">ファイル</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+7"/>
         <source>Date Updated</source>
-        <translation>更新日</translation>
+        <translation type="vanished">更新日</translation>
     </message>
     <message>
-        <location line="-6"/>
         <source>Target ID</source>
-        <translation>ターゲットID</translation>
+        <translation type="vanished">ターゲットID</translation>
     </message>
     <message>
-        <location line="-1116"/>
-        <location line="+347"/>
-        <location line="+770"/>
         <source>Target</source>
-        <translation>ターゲット</translation>
+        <translation type="vanished">ターゲット</translation>
     </message>
     <message>
-        <location line="-1221"/>
-        <location line="+1290"/>
         <source>Run Archive</source>
-        <translation>アーカイブを実行</translation>
+        <translation type="vanished">アーカイブを実行</translation>
     </message>
     <message>
-        <location line="-1285"/>
-        <location line="+1288"/>
         <source>Preview Archive</source>
-        <translation>アーカイブのプレビュー</translation>
+        <translation type="vanished">アーカイブのプレビュー</translation>
     </message>
     <message>
-        <location line="-1273"/>
         <source>Invert (swap source and target)</source>
-        <translation>反転（ソースとターゲットを入替え）</translation>
+        <translation type="vanished">反転（ソースとターゲットを入替え）</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+114"/>
-        <location line="+236"/>
-        <location line="+467"/>
         <source>Select a mapping first.</source>
-        <translation>最初にリンクを選択してください。</translation>
+        <translation type="vanished">最初にリンクを選択してください。</translation>
     </message>
     <message>
-        <location line="-795"/>
-        <location line="+111"/>
-        <location line="+236"/>
         <source>Both source and target must be Catalog devices.</source>
-        <translation>ソースとターゲットはどちらもカタログデバイスである必要があります。</translation>
+        <translation type="vanished">ソースとターゲットはどちらもカタログデバイスである必要があります。</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+65"/>
         <source>Replicate</source>
-        <translation>複製</translation>
+        <translation type="vanished">複製</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location line="+347"/>
         <source>%1 not available</source>
-        <translation>%1 は利用できません</translation>
+        <translation type="vanished">%1 は利用できません</translation>
     </message>
     <message>
-        <location line="-336"/>
-        <location line="+93"/>
-        <location line="+255"/>
         <source>A catalog update is already in progress. Please wait and try again.</source>
-        <translation>カタログの更新がすでに進行中です。しばらく待ってから再試行してください。</translation>
+        <translation type="vanished">カタログの更新がすでに進行中です。しばらく待ってから再試行してください。</translation>
     </message>
     <message>
-        <location line="-293"/>
         <source>Created</source>
-        <translation>作成済み</translation>
+        <translation type="vanished">作成済み</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Already existing</source>
-        <translation>既に存在</translation>
+        <translation type="vanished">既に存在</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+666"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-361"/>
-        <location line="+47"/>
         <source>Errors</source>
-        <translation>エラー</translation>
+        <translation type="vanished">エラー</translation>
     </message>
     <message>
-        <location line="-232"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Move</source>
-        <translation>移動</translation>
+        <translation type="vanished">移動</translation>
     </message>
     <message>
-        <location line="-326"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Copy</source>
-        <translation>コピー</translation>
+        <translation type="vanished">コピー</translation>
     </message>
     <message>
-        <location line="-325"/>
-        <location line="+254"/>
         <source>Already in target</source>
-        <translation>ターゲットに既に存在</translation>
+        <translation type="vanished">ターゲットに既に存在</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+8"/>
         <source>%1s</source>
-        <translation>%1秒</translation>
+        <translation type="vanished">%1秒</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1m %2s</source>
-        <translation>%1分 %2秒</translation>
+        <translation type="vanished">%1分 %2秒</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1h %2m</source>
-        <translation>%1時間 %2分</translation>
+        <translation type="vanished">%1時間 %2分</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>Moving</source>
-        <translation>移動中</translation>
+        <translation type="vanished">移動中</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Copying</source>
-        <translation>コピー中</translation>
+        <translation type="vanished">コピー中</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+1"/>
         <source>%1</source>
-        <translation>%1</translation>
+        <translation type="vanished">%1</translation>
     </message>
     <message>
-        <location line="+74"/>
-        <location line="+143"/>
         <source>Status</source>
-        <translation>ステータス</translation>
+        <translation type="vanished">ステータス</translation>
     </message>
     <message>
-        <location line="-128"/>
         <source>Moved</source>
-        <translation>移動済み</translation>
+        <translation type="vanished">移動済み</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location line="+33"/>
         <source>Archived</source>
-        <translation>アーカイブ済み</translation>
+        <translation type="vanished">アーカイブ済み</translation>
     </message>
     <message>
-        <location line="-25"/>
-        <location line="+132"/>
         <source>Conflict</source>
-        <translation>競合</translation>
+        <translation type="vanished">競合</translation>
     </message>
     <message>
-        <location line="-124"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-173"/>
-        <location line="+64"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+73"/>
-        <location line="+35"/>
         <source>Error</source>
-        <translation>エラー</translation>
+        <translation type="vanished">エラー</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Report</source>
-        <translation>レポート</translation>
+        <translation type="vanished">レポート</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location line="+23"/>
         <source>Conflicts</source>
-        <translation>競合</translation>
+        <translation type="vanished">競合</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
-        <translation>ディスク容量不足 - 必要: %1、利用可能: %2、不足: %3</translation>
+        <translation type="vanished">ディスク容量不足 - 必要: %1、利用可能: %2、不足: %3</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Low target space: %1 remaining after operation</source>
-        <translation>ターゲットの空き容量が少ない: 操作後 %1 残り</translation>
+        <translation type="vanished">ターゲットの空き容量が少ない: 操作後 %1 残り</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>File Name</source>
-        <translation>ファイル名</translation>
+        <translation type="vanished">ファイル名</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source> — source &amp; target offline</source>
-        <translation> — ソース &amp; ターゲットはオフライン</translation>
+        <translation type="vanished"> — ソース &amp; ターゲットはオフライン</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — source offline</source>
-        <translation> — ソースはオフライン</translation>
+        <translation type="vanished"> — ソースはオフライン</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — target offline</source>
-        <translation> — ターゲットはオフライン</translation>
+        <translation type="vanished"> — ターゲットはオフライン</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Preview</source>
-        <translation>プレビュー</translation>
+        <translation type="vanished">プレビュー</translation>
     </message>
     <message>
-        <location line="+247"/>
         <source>Copy mode</source>
-        <translation>コピーモード</translation>
+        <translation type="vanished">コピーモード</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Source mode</source>
-        <translation>ソースモード</translation>
+        <translation type="vanished">ソースモード</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Size Diff.</source>
-        <translation>サイズ差</translation>
+        <translation type="vanished">サイズ差</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Size Diff.(%)</source>
-        <translation>サイズ差(%)</translation>
+        <translation type="vanished">サイズ差(%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.</source>
-        <translation>ファイル差</translation>
+        <translation type="vanished">ファイル差</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.(%)</source>
-        <translation>ファイル差(%)</translation>
+        <translation type="vanished">ファイル差(%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Diff.</source>
-        <translation>日付差</translation>
+        <translation type="vanished">日付差</translation>
     </message>
     <message>
-        <location line="+70"/>
         <source>Parent Device</source>
-        <translation>親デバイス</translation>
+        <translation type="vanished">親デバイス</translation>
     </message>
     <message>
-        <location line="+168"/>
         <source>Select a source catalog first.</source>
-        <translation>最初にソースカタログを選択してください。</translation>
+        <translation type="vanished">最初にソースカタログを選択してください。</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Select a target catalog first.</source>
-        <translation>最初にターゲットカタログを選択してください。</translation>
+        <translation type="vanished">最初にターゲットカタログを選択してください。</translation>
     </message>
     <message>
         <source>Populate the lists first (One or both device lists are empty).</source>
@@ -6075,164 +4831,125 @@ to the trash?</source>
         <translation type="vanished">空のデバイスIDです。</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Provide a mapping name.</source>
-        <translation>マッピング名を入力してください。</translation>
+        <translation type="vanished">マッピング名を入力してください。</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
-        <translation>別のソースまたはターゲットを選択してください（デバイスは自分自身にマッピングできません）。</translation>
+        <translation type="vanished">別のソースまたはターゲットを選択してください（デバイスは自分自身にマッピングできません）。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-100"/>
         <source>Virtual Group</source>
-        <translation>仮想グループ</translation>
+        <translation type="vanished">仮想グループ</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>A Virtual device can only be added to another virtual device.&lt;br/&gt;</source>
-        <translation>仮想デバイスは他の仮想デバイスにのみ追加できます。&lt;br/&gt;</translation>
+        <translation type="vanished">仮想デバイスは他の仮想デバイスにのみ追加できます。&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+271"/>
-        <location line="+90"/>
         <source>Filelight</source>
-        <translation>Filelight</translation>
+        <translation type="vanished">Filelight</translation>
     </message>
     <message>
         <source>Split catalog by sub-directory</source>
         <translation type="vanished">サブディレクトリでカタログを分割</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by subfolder</source>
-        <translation>サブフォルダでカタログを分割</translation>
+        <translation type="vanished">サブフォルダでカタログを分割</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Split catalog by file type</source>
-        <translation>ファイルタイプでカタログを分割</translation>
+        <translation type="vanished">ファイルタイプでカタログを分割</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Unassign this catalog</source>
-        <translation>このカタログの割り当てを解除</translation>
+        <translation type="vanished">このカタログの割り当てを解除</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Delete this catalog</source>
-        <translation>このカタログを削除</translation>
+        <translation type="vanished">このカタログを削除</translation>
     </message>
     <message>
-        <location line="+66"/>
         <source>Unassign this storage</source>
-        <translation>このストレージの割り当てを解除</translation>
+        <translation type="vanished">このストレージの割り当てを解除</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Delete this storage</source>
-        <translation>このストレージを削除</translation>
+        <translation type="vanished">このストレージを削除</translation>
     </message>
     <message>
-        <location line="+55"/>
         <source>Add Virtual device</source>
-        <translation>仮想デバイスを追加</translation>
+        <translation type="vanished">仮想デバイスを追加</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Add Storage device</source>
-        <translation>ストレージデバイスを追加</translation>
+        <translation type="vanished">ストレージデバイスを追加</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Assign selected catalog</source>
-        <translation>選択したカタログを割り当て</translation>
+        <translation type="vanished">選択したカタログを割り当て</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>This Group is necessary to host Storage and Catalogs.&lt;br/&gt;It cannot be deleted.</source>
-        <translation>このグループはストレージとカタログをホストするために必要です。&lt;br/&gt;削除できません。</translation>
+        <translation type="vanished">このグループはストレージとカタログをホストするために必要です。&lt;br/&gt;削除できません。</translation>
     </message>
     <message>
-        <location line="+207"/>
         <source>MIME verification completed successfully.&lt;br/&gt;No mismatches found between file extensions and actual content.</source>
-        <translation>MIME検証が正常に完了しました。&lt;br/&gt;ファイル拡張子と実際のコンテンツの間に不一致は見つかりませんでした。</translation>
+        <translation type="vanished">MIME検証が正常に完了しました。&lt;br/&gt;ファイル拡張子と実際のコンテンツの間に不一致は見つかりませんでした。</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>MIME verification completed.&lt;br/&gt;%1 mismatch(es) found between file extensions and actual content.&lt;br/&gt;&lt;br/&gt;Report saved to:&lt;br/&gt;%2</source>
-        <translation>MIME検証が完了しました。&lt;br/&gt;ファイル拡張子と実際のコンテンツの間に%1件の不一致が見つかりました。&lt;br/&gt;&lt;br/&gt;レポートの保存先：&lt;br/&gt;%2</translation>
+        <translation type="vanished">MIME検証が完了しました。&lt;br/&gt;ファイル拡張子と実際のコンテンツの間に%1件の不一致が見つかりました。&lt;br/&gt;&lt;br/&gt;レポートの保存先：&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
-        <translation>MIME検証に失敗しました：&lt;br/&gt;%1</translation>
+        <translation type="vanished">MIME検証に失敗しました：&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-644"/>
-        <location line="+322"/>
         <source>Search Error</source>
-        <translation>検索エラー</translation>
+        <translation type="vanished">検索エラー</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>フォルダ</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>カタログ名</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1194"/>
-        <location line="+999"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+150"/>
-        <location line="+42"/>
         <source>Pause</source>
-        <translation>一時停止</translation>
+        <translation type="vanished">一時停止</translation>
     </message>
     <message>
-        <location line="-992"/>
-        <location line="+992"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-28"/>
-        <location line="+30"/>
         <source>Resume</source>
-        <translation>再開</translation>
+        <translation type="vanished">再開</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-19"/>
         <source>Searching...</source>
-        <translation>検索中...</translation>
+        <translation type="vanished">検索中...</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Start a new search</source>
-        <translation>新しい検索を開始</translation>
+        <translation type="vanished">新しい検索を開始</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Pause the current search</source>
-        <translation>現在の検索を一時停止</translation>
+        <translation type="vanished">現在の検索を一時停止</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Resume the paused search</source>
-        <translation>一時停止した検索を再開</translation>
+        <translation type="vanished">一時停止した検索を再開</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Stop the current search</source>
-        <translation>現在の検索を停止</translation>
+        <translation type="vanished">現在の検索を停止</translation>
     </message>
     <message>
-        <location line="+232"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
         <location filename="../core/searchprogressmanager.cpp" line="-101"/>
         <location line="+69"/>
@@ -6241,70 +4958,56 @@ to the trash?</source>
         <translation>見つかったフォルダ</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>Duplicates found</source>
-        <translation>見つかった重複</translation>
+        <translation type="vanished">見つかった重複</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Differences found</source>
-        <translation>見つかった差異</translation>
+        <translation type="vanished">見つかった差異</translation>
     </message>
     <message>
-        <location line="+205"/>
         <source>No search results available.</source>
-        <translation>検索結果がありません。</translation>
+        <translation type="vanished">検索結果がありません。</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Folders Found Statistics</source>
-        <translation>見つかったフォルダの統計</translation>
+        <translation type="vanished">見つかったフォルダの統計</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Files Found Statistics</source>
-        <translation>見つかったファイルの統計</translation>
+        <translation type="vanished">見つかったファイルの統計</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Catalogs processed: %1 of %2</source>
-        <translation>処理されたカタログ: %1 / %2</translation>
+        <translation type="vanished">処理されたカタログ: %1 / %2</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>Interrupted Search, incomplete results</source>
-        <translation>中断された検索、不完全な結果</translation>
+        <translation type="vanished">中断された検索、不完全な結果</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+11"/>
         <source>&lt;tr&gt;&lt;td&gt;Files processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;処理されたファイル: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;処理されたファイル: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="-5"/>
         <source>&lt;tr&gt;&lt;td&gt;Percentage processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;処理率: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;処理率: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Folders found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;見つかったフォルダ:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;見つかったフォルダ:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Files found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;見つかったファイル:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;見つかったファイル:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total size:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Average size: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;総サイズ:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最小サイズ:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最大サイズ:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;平均サイズ: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最小日付:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最大日付:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;総サイズ:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最小サイズ:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最大サイズ:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;平均サイズ: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最小日付:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;最大日付:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>Search completed | Files found: %1</source>
-        <translation>検索完了 | 見つかったファイル: %1</translation>
+        <translation type="vanished">検索完了 | 見つかったファイル: %1</translation>
     </message>
     <message>
         <source>Select the directory and file name for his export.</source>
@@ -6335,89 +5038,62 @@ to the trash?</source>
         <translation type="vanished">エクスポートに失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="-29"/>
         <source>It seems this catalog was not correctly imported or has an old format.&lt;br/&gt;Edit it and make sure it has the following first 2 lines:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copy/paste these lines at the beginning of the file and modify the values after the &gt;:&lt;br/&gt;- the catalogSourcePath is the folder to catalog the files from.&lt;br/&gt;- the catalogFileCount number does not matter as much, it can be updated.&lt;br/&gt;</source>
-        <translation>このカタログは正しくインポートされていないか、古い形式のようです。&lt;br/&gt;編集して、最初の2行が以下のようになっていることを確認してください：&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/フォルダパス&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;これらの行をファイルの先頭にコピー/貼り付けし、&gt;の後の値を変更してください：&lt;br/&gt;- catalogSourcePathはファイルをカタログ化するフォルダです。&lt;br/&gt;- catalogFileCountの数字はそれほど重要ではなく、更新できます。&lt;br/&gt;</translation>
+        <translation type="vanished">このカタログは正しくインポートされていないか、古い形式のようです。&lt;br/&gt;編集して、最初の2行が以下のようになっていることを確認してください：&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/フォルダパス&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;これらの行をファイルの先頭にコピー/貼り付けし、&gt;の後の値を変更してください：&lt;br/&gt;- catalogSourcePathはファイルをカタログ化するフォルダです。&lt;br/&gt;- catalogFileCountの数字はそれほど重要ではなく、更新できます。&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+53"/>
         <source>Select a catalog first (some info is missing).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</source>
-        <translation>最初にカタログを選択してください（一部の情報が不足しています）。&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
+        <translation type="vanished">最初にカタログを選択してください（一部の情報が不足しています）。&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>カタログ &lt;b&gt;%1&lt;/b&gt; を更新できません。&lt;br/&gt;&lt;br/&gt; ソースフォルダが見つかりませんでした。&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; 考えられる理由：&lt;br/&gt;    - デバイスが接続されてマウントされていない&lt;br/&gt;    - ソースフォルダが移動または名前変更された&lt;br/&gt;    - 入力されたソースフォルダが正しくない</translation>
+        <translation type="vanished">カタログ &lt;b&gt;%1&lt;/b&gt; を更新できません。&lt;br/&gt;&lt;br/&gt; ソースフォルダが見つかりませんでした。&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; 考えられる理由：&lt;br/&gt;    - デバイスが接続されてマウントされていない&lt;br/&gt;    - ソースフォルダが移動または名前変更された&lt;br/&gt;    - 入力されたソースフォルダが正しくない</translation>
     </message>
     <message>
-        <location line="+14"/>
-        <location line="+87"/>
         <source>Could not open file.</source>
-        <translation>ファイルを開けませんでした。</translation>
+        <translation type="vanished">ファイルを開けませんでした。</translation>
     </message>
     <message>
-        <location line="-12"/>
         <source>Error opening output file.</source>
-        <translation>出力ファイルを開くときにエラーが発生しました。</translation>
+        <translation type="vanished">出力ファイルを開くときにエラーが発生しました。</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>有効なパスを持つカタログを選択してください。</translation>
+        <translation type="vanished">有効なパスを持つカタログを選択してください。</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>ストレージ: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;ソースフォルダにファイルが含まれていません：&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;これはデバイスがこのフォルダにマウントされていないか、&lt;br/&gt;フォルダが単に空であることを意味する可能性があります。&lt;br/&gt;&lt;br/&gt;とにかく値を取得しようとしますか？</translation>
+        <translation type="vanished">ストレージ: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;ソースフォルダにファイルが含まれていません：&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;これはデバイスがこのフォルダにマウントされていないか、&lt;br/&gt;フォルダが単に空であることを意味する可能性があります。&lt;br/&gt;&lt;br/&gt;とにかく値を取得しようとしますか？</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+184"/>
         <source>Strict</source>
-        <translation>厳密</translation>
+        <translation type="vanished">厳密</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Unique</source>
-        <translation>一意</translation>
+        <translation type="vanished">一意</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Drive</source>
-        <translation>ドライブ</translation>
+        <translation type="vanished">ドライブ</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-177"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+38"/>
-        <location line="+9"/>
         <source>Collection Import</source>
-        <translation>コレクションのインポート</translation>
+        <translation type="vanished">コレクションのインポート</translation>
     </message>
     <message>
-        <location line="-129"/>
         <source>Schema version mismatch. Import cancelled. (%1)</source>
-        <translation>スキーマバージョンの不一致。インポートがキャンセルされました。(%1)</translation>
+        <translation type="vanished">スキーマバージョンの不一致。インポートがキャンセルされました。(%1)</translation>
     </message>
     <message>
-        <location line="+58"/>
         <location filename="../core/collectionimporter.cpp" line="-803"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>ソースコレクションが開いていません。</translation>
     </message>
     <message>
-        <location line="+88"/>
-        <location line="+10"/>
-        <location line="+8"/>
         <source>Collection Update</source>
-        <translation>コレクションの更新</translation>
+        <translation type="vanished">コレクションの更新</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -7220,7 +5896,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageCreateForm</name>
     <message>
-        <location filename="../qt_quick/PageCreateForm.qml" line="+221"/>
+        <location filename="../qt_quick/PageCreateForm.qml" line="+222"/>
         <location line="+47"/>
         <source>All</source>
         <translation>すべて</translation>
@@ -7236,7 +5912,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>オーディオ</translation>
     </message>
     <message>
-        <location line="-199"/>
+        <location line="-200"/>
         <source>Provide a name for this new catalog.</source>
         <translation>この新しいカタログの名前を入力してください。</translation>
     </message>
@@ -7269,18 +5945,18 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+6"/>
-        <location line="+156"/>
+        <location line="+157"/>
         <location line="+81"/>
         <source>Select the path</source>
         <translation>パスを選択</translation>
     </message>
     <message>
-        <location line="-229"/>
+        <location line="-230"/>
         <source>Storage</source>
         <translation>ストレージ</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Catalog name</source>
         <translation>カタログ名</translation>
     </message>
@@ -7460,12 +6136,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+4"/>
-        <location line="+364"/>
+        <location line="+365"/>
         <source>Type</source>
         <translation>タイプ</translation>
     </message>
     <message>
-        <location line="-302"/>
+        <location line="-303"/>
         <source>Name</source>
         <translation>名前</translation>
     </message>
@@ -7475,7 +6151,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>親デバイス</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+22"/>
         <source>Comment</source>
         <translation>コメント</translation>
     </message>
@@ -7962,7 +6638,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+151"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+154"/>
         <source>Update</source>
         <translation>更新</translation>
     </message>
@@ -8057,7 +6733,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>アーカイブする</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
         <source>Delete this catalog</source>
         <translation>このカタログを削除</translation>
     </message>
@@ -8072,7 +6748,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>削除</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-189"/>
         <source>files</source>
         <translation>ファイル</translation>
     </message>
@@ -8092,7 +6768,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>合計</translation>
     </message>
     <message>
-        <location line="+309"/>
+        <location line="+311"/>
         <source>Expand</source>
         <translation>展開</translation>
     </message>
@@ -8536,7 +7212,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4273"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4303"/>
         <source>Exact Phrase</source>
         <translation>完全一致</translation>
     </message>
@@ -9231,7 +7907,7 @@ Errors: %3</source>
 <context>
     <name>PageSelectionDelegate</name>
     <message>
-        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+69"/>
+        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+72"/>
         <source>Search</source>
         <translation>検索</translation>
     </message>

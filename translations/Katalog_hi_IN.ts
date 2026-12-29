@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+120"/>
         <location line="+14"/>
-        <location line="+5577"/>
+        <location line="+5607"/>
         <source>Search</source>
         <translation>खोज</translation>
     </message>
     <message>
-        <location line="-5707"/>
+        <location line="-5737"/>
         <source>Stopped</source>
         <translation>रोका गया</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+106"/>
-        <location line="+3931"/>
+        <location line="+3959"/>
         <source>Evaluated</source>
         <translation>मूल्यांकन किया गया</translation>
     </message>
     <message>
-        <location line="-4059"/>
+        <location line="-4087"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+105"/>
@@ -46,13 +46,13 @@
         <location line="+7"/>
         <location line="+91"/>
         <location line="+2675"/>
-        <location line="+764"/>
+        <location line="+804"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+429"/>
+        <location line="+417"/>
         <location line="+33"/>
         <location line="+83"/>
-        <location line="+567"/>
+        <location line="+569"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -68,8 +68,8 @@
         <translation>प्रगति में</translation>
     </message>
     <message>
-        <location line="-5578"/>
-        <location line="+4645"/>
+        <location line="-5608"/>
+        <location line="+4675"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>पूर्ण हुआ</translation>
     </message>
     <message>
-        <location line="-5117"/>
+        <location line="-5147"/>
         <source>Empty database path provided</source>
         <translation>रिक्त डेटाबेस पथ प्रदान किया गया</translation>
     </message>
@@ -131,8 +131,8 @@
         <location line="+352"/>
         <location line="+4"/>
         <location line="+67"/>
-        <location line="+1458"/>
-        <location line="+1164"/>
+        <location line="+1493"/>
+        <location line="+1157"/>
         <source>Search Results</source>
         <translation>खोज परिणाम</translation>
     </message>
@@ -141,7 +141,7 @@
         <translation type="vanished">परिणामों की कॉपी</translation>
     </message>
     <message>
-        <location line="-2196"/>
+        <location line="-2224"/>
         <source>Case sensitive</source>
         <translation>केस संवेदनशील</translation>
     </message>
@@ -177,12 +177,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3189"/>
+        <location line="+3219"/>
         <source>Size</source>
         <translation>आकार</translation>
     </message>
     <message>
-        <location line="-3188"/>
+        <location line="-3218"/>
         <source>Date</source>
         <translation>दिनांक</translation>
     </message>
@@ -264,13 +264,13 @@
         <translation>उनमें से कुछ संग्रहित हैं। उन्हें देखने के लिए &lt;b&gt;संग्रहित दिखाएँ&lt;/b&gt; चालू करें।</translation>
     </message>
     <message>
-        <location line="+1191"/>
+        <location line="+1219"/>
         <location line="+25"/>
         <source>Failed to duplicate device.</source>
         <translation>उपकरण को डुप्लिकेट करने में विफल।</translation>
     </message>
     <message>
-        <location line="+1895"/>
+        <location line="+1897"/>
         <source>Catalog Archive</source>
         <translation>कैटलॉग आर्काइव</translation>
     </message>
@@ -284,7 +284,7 @@
         <translation type="vanished">स्रोत डायरेक्टरी मौजूद नहीं है।</translation>
     </message>
     <message>
-        <location line="-3337"/>
+        <location line="-3367"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -296,20 +296,20 @@ Choose a different name and try again.</source>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1320"/>
+        <location line="+1348"/>
         <location line="+111"/>
-        <location line="+550"/>
+        <location line="+552"/>
         <source>A device operation is already running.</source>
         <translation>एक उपकरण ऑपरेशन पहले से ही चल रहा है।</translation>
     </message>
     <message>
-        <location line="-1893"/>
-        <location line="+789"/>
+        <location line="-1923"/>
+        <location line="+829"/>
         <source>Create</source>
         <translation>बनाएं</translation>
     </message>
     <message>
-        <location line="-682"/>
+        <location line="-722"/>
         <source>Catalog creation was stopped.</source>
         <translation>कैटलॉग निर्माण रोक दिया गया।</translation>
     </message>
@@ -319,23 +319,23 @@ Choose a different name and try again.</source>
         <translation>चयनित उपकरण को तब तक हटाया नहीं जा सकता जब तक इसमें उप-उपकरण हैं।</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+150"/>
         <source>Deletion cancelled.</source>
         <translation>हटाना रद्द किया गया।</translation>
     </message>
     <message>
         <location line="+25"/>
-        <location line="+2875"/>
+        <location line="+2870"/>
         <source>Deletion failed</source>
         <translation>डिलीट असफल</translation>
     </message>
     <message>
-        <location line="-2720"/>
+        <location line="-2713"/>
         <source>Virtual</source>
         <translation>वर्चुअल</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+41"/>
         <source>Storage</source>
         <translation>स्टोरेज</translation>
     </message>
@@ -345,13 +345,13 @@ Choose a different name and try again.</source>
         <translation>त्रुटि: %1</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="+242"/>
         <location line="+46"/>
         <source>Update</source>
         <translation>अपडेट</translation>
     </message>
     <message>
-        <location line="+260"/>
+        <location line="+248"/>
         <source>The selected device is not a catalog.</source>
         <translation>चयनित उपकरण कैटलॉग नहीं है।</translation>
     </message>
@@ -496,7 +496,7 @@ Choose a different name.</source>
         <translation type="vanished">इस ID के साथ एक स्टोरेज पहले से मौजूद है। कोई दूसरा ID चुनें।</translation>
     </message>
     <message>
-        <location line="+203"/>
+        <location line="+205"/>
         <source>Selected device is not a catalog</source>
         <translation>चयनित उपकरण कैटलॉग नहीं है</translation>
     </message>
@@ -565,29 +565,29 @@ Choose a different name.</source>
         <translation>रद्द किया गया</translation>
     </message>
     <message>
-        <location line="-4458"/>
-        <location line="+4344"/>
+        <location line="-4488"/>
+        <location line="+4374"/>
         <source>Results Backup</source>
         <translation>परिणाम बैकअप</translation>
     </message>
     <message>
-        <location line="-4344"/>
-        <location line="+4343"/>
+        <location line="-4374"/>
+        <location line="+4373"/>
         <source>Results Archive</source>
         <translation>परिणाम आर्काइव</translation>
     </message>
     <message>
-        <location line="-3343"/>
+        <location line="-3373"/>
         <source>The source folder does not exist.</source>
         <translation>स्रोत फ़ोल्डर मौजूद नहीं है।</translation>
     </message>
     <message>
-        <location line="+1758"/>
+        <location line="+1786"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>उप-फ़ोल्डर शामिल करें: %1 → %2</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="+242"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>अन्वेषण</translation>
@@ -1135,19 +1135,16 @@ Choose a different name.</source>
 <context>
     <name>ExploreTreeModel</name>
     <message>
-        <location filename="../qt_widgets/exploretreemodel.cpp" line="+39"/>
         <source>Folder</source>
-        <translation>फ़ोल्डर</translation>
+        <translation type="vanished">फ़ोल्डर</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>No of items</source>
-        <translation>आइटम की संख्या</translation>
+        <translation type="vanished">आइटम की संख्या</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Full path</source>
-        <translation>पूरा पथ</translation>
+        <translation type="vanished">पूरा पथ</translation>
     </message>
 </context>
 <context>
@@ -1164,30 +1161,30 @@ Choose a different name.</source>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+145"/>
+        <location line="+150"/>
         <source>Yes</source>
         <translation>हाँ</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-497"/>
         <location line="+107"/>
         <location line="+250"/>
-        <location line="+958"/>
+        <location line="+963"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>रद्द करें</translation>
     </message>
     <message>
-        <location line="-1593"/>
+        <location line="-1598"/>
         <location line="+116"/>
         <location line="+116"/>
         <location line="+179"/>
-        <location line="+200"/>
+        <location line="+207"/>
         <source>OK</source>
         <translation>ठीक है</translation>
     </message>
     <message>
-        <location line="-544"/>
+        <location line="-551"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Katalog में आपका स्वागत है!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;यह पहली बार चलाया जा रहा है।&lt;br/&gt;&lt;br/&gt;निम्नलिखित सेटिंग्स लागू की गई हैं:&lt;br/&gt; - भाषा: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - थीम: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;आप इन्हें पृष्ठ %3 पर बदल सकते हैं।</translation>
     </message>
@@ -1234,42 +1231,42 @@ Choose a different name.</source>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+957"/>
+        <location line="+962"/>
         <source>Selection</source>
         <translation>चयन</translation>
     </message>
     <message>
-        <location line="-947"/>
-        <location line="+1361"/>
+        <location line="-952"/>
+        <location line="+1366"/>
         <source>Devices</source>
         <translation>उपकरण</translation>
     </message>
     <message>
-        <location line="-1356"/>
-        <location line="+1457"/>
+        <location line="-1361"/>
+        <location line="+1462"/>
         <source>Explore</source>
         <translation>अन्वेषण</translation>
     </message>
     <message>
-        <location line="-1447"/>
-        <location line="+1768"/>
+        <location line="-1452"/>
+        <location line="+1773"/>
         <source>Backup</source>
         <translation>बैकअप</translation>
     </message>
     <message>
-        <location line="-1763"/>
-        <location line="+1720"/>
+        <location line="-1768"/>
+        <location line="+1725"/>
         <source>Statistics</source>
         <translation>आंकड़े</translation>
     </message>
     <message>
-        <location line="-1715"/>
-        <location line="+1737"/>
+        <location line="-1720"/>
+        <location line="+1742"/>
         <source>Tags</source>
         <translation>टैग्स</translation>
     </message>
     <message>
-        <location line="-1724"/>
+        <location line="-1729"/>
         <source>Documentation</source>
         <translation>दस्तावेज़</translation>
     </message>
@@ -1369,12 +1366,12 @@ Choose a different name.</source>
         <location line="+96"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+144"/>
+        <location line="+149"/>
         <source>No</source>
         <translation>नहीं</translation>
     </message>
     <message>
-        <location line="-461"/>
+        <location line="-466"/>
         <source>Do you want to &lt;b&gt;archive&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>क्या आप इस %1 उपकरण को &lt;b&gt;संग्रहित करना&lt;/b&gt; चाहते हैं?&lt;br/&gt;&lt;br/&gt;नाम: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1498,13 +1495,13 @@ Choose a different name.</source>
         <translation>कैटलॉग बनाया गया: </translation>
     </message>
     <message>
-        <location line="-16"/>
-        <location line="+17"/>
+        <location line="-15"/>
+        <location line="+16"/>
         <source>Path: </source>
         <translation>पथ: </translation>
     </message>
     <message>
-        <location line="-28"/>
+        <location line="-27"/>
         <source>Number of files: </source>
         <translation>फ़ाइलों की संख्या: </translation>
     </message>
@@ -1539,12 +1536,12 @@ Choose a different name.</source>
         <translation>कुल स्थान: </translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+18"/>
         <source>Virtual device updated: </source>
         <translation>वर्चुअल उपकरण अपडेट किया गया: </translation>
     </message>
     <message>
-        <location line="-31"/>
+        <location line="-30"/>
         <source>Catalogs updated:</source>
         <translation>अपडेट किए गए कैटलॉग:</translation>
     </message>
@@ -1554,12 +1551,12 @@ Choose a different name.</source>
         <translation>छोड़े गए</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+36"/>
         <source>Selected active catalogs are updated.</source>
         <translation>चयनित सक्रिय कैटलॉग अपडेट किए जाते हैं।</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+56"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1583,14 +1580,14 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>सभी फ़ाइलें एक ही लक्ष्य फ़ोल्डर में</translation>
     </message>
     <message>
-        <location line="-1956"/>
-        <location line="+1193"/>
+        <location line="-1961"/>
+        <location line="+1198"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>खोज</translation>
     </message>
     <message>
-        <location line="-1021"/>
+        <location line="-1026"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Katalog 3 में आपका स्वागत है। समाचार, प्रश्न और प्रतिक्रिया प्रोजेक्ट की चर्चाओं में साझा किए जाते हैं:</translation>
     </message>
@@ -1600,7 +1597,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>1- एक पूरी ड्राइव या फ़ोल्डर चुनें, &lt;br/&gt;2- विकल्प चुनें, और &lt;br/&gt;3- &apos;बनाएं&apos; पर क्लिक करें&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+672"/>
+        <location line="+677"/>
         <source>Name</source>
         <translation>नाम</translation>
     </message>
@@ -1761,8 +1758,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>कैटलॉग बनाना विफल: </translation>
     </message>
     <message>
-        <location line="-1602"/>
-        <location line="+1586"/>
+        <location line="-1607"/>
+        <location line="+1591"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>बनाएं</translation>
@@ -1878,200 +1875,148 @@ Do you want to save it anyway (the catalog would be empty)?</source>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2347"/>
         <source>Include Checksum</source>
-        <translation>चेकसम शामिल करें</translation>
+        <translation type="vanished">चेकसम शामिल करें</translation>
     </message>
     <message>
-        <location line="+525"/>
-        <location line="+46"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1121"/>
-        <location line="+544"/>
-        <location line="+15"/>
-        <location line="+22"/>
         <source>Verify Checksums</source>
-        <translation>चेकसम सत्यापित करें</translation>
+        <translation type="vanished">चेकसम सत्यापित करें</translation>
     </message>
     <message>
-        <location line="-45"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+76"/>
-        <location line="+7"/>
         <source>Loading</source>
-        <translation>लोड हो रहा है</translation>
+        <translation type="vanished">लोड हो रहा है</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>files</source>
-        <translation>फ़ाइलें</translation>
+        <translation type="vanished">फ़ाइलें</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>No checksums to verify.</source>
-        <translation>सत्यापित करने के लिए कोई चेकसम नहीं।</translation>
+        <translation type="vanished">सत्यापित करने के लिए कोई चेकसम नहीं।</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Verify checksums for %1 files?</source>
-        <translation>%1 फ़ाइलों के लिए चेकसम सत्यापित करें?</translation>
+        <translation type="vanished">%1 फ़ाइलों के लिए चेकसम सत्यापित करें?</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Verifying</source>
-        <translation>सत्यापन हो रहा है</translation>
+        <translation type="vanished">सत्यापन हो रहा है</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location line="+5"/>
         <source>Verified:</source>
-        <translation>सत्यापित:</translation>
+        <translation type="vanished">सत्यापित:</translation>
     </message>
     <message>
-        <location line="-4"/>
         <source>All checksums match.</source>
-        <translation>सभी चेकसम मेल खाते हैं।</translation>
+        <translation type="vanished">सभी चेकसम मेल खाते हैं।</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Mismatches:</source>
-        <translation>बेमेल:</translation>
+        <translation type="vanished">बेमेल:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Missing:</source>
-        <translation>गुम:</translation>
+        <translation type="vanished">गुम:</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Mismatched files:</source>
-        <translation>बेमेल फ़ाइलें:</translation>
+        <translation type="vanished">बेमेल फ़ाइलें:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Missing files:</source>
-        <translation>गुम फ़ाइलें:</translation>
+        <translation type="vanished">गुम फ़ाइलें:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+8123"/>
         <source>Include File Type</source>
-        <translation>फ़ाइल प्रकार शामिल करें</translation>
+        <translation type="vanished">फ़ाइल प्रकार शामिल करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+254"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-864"/>
         <source>Copy Checksum</source>
-        <translation>चेकसम कॉपी करें</translation>
+        <translation type="vanished">चेकसम कॉपी करें</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-8"/>
         <source>Calculate Checksum</source>
-        <translation>चेकसम गणना करें</translation>
+        <translation type="vanished">चेकसम गणना करें</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+13"/>
         <source>Verify Checksum</source>
-        <translation>चेकसम सत्यापित करें</translation>
+        <translation type="vanished">चेकसम सत्यापित करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1246"/>
         <source>Verifying checksum...</source>
-        <translation>चेकसम सत्यापित हो रहा है...</translation>
+        <translation type="vanished">चेकसम सत्यापित हो रहा है...</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+58"/>
-        <location line="+68"/>
         <source>Checksum saved to database.</source>
-        <translation>चेकसम डेटाबेस में सहेजा गया।</translation>
+        <translation type="vanished">चेकसम डेटाबेस में सहेजा गया।</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Checksums match.</source>
-        <translation>चेकसम मेल खाते हैं।</translation>
+        <translation type="vanished">चेकसम मेल खाते हैं।</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location line="+122"/>
         <source>Copy to Clipboard</source>
-        <translation>क्लिपबोर्ड पर कॉपी करें</translation>
+        <translation type="vanished">क्लिपबोर्ड पर कॉपी करें</translation>
     </message>
     <message>
-        <location line="-100"/>
         <source>Checksums do not match.</source>
-        <translation>चेकसम मेल नहीं खाते।</translation>
+        <translation type="vanished">चेकसम मेल नहीं खाते।</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Expected:</source>
-        <translation>अपेक्षित:</translation>
+        <translation type="vanished">अपेक्षित:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Actual:</source>
-        <translation>वास्तविक:</translation>
+        <translation type="vanished">वास्तविक:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Update Checksum</source>
-        <translation>चेकसम अपडेट करें</translation>
+        <translation type="vanished">चेकसम अपडेट करें</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>File not found:</source>
-        <translation>फ़ाइल नहीं मिली:</translation>
+        <translation type="vanished">फ़ाइल नहीं मिली:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Calculating checksum...</source>
-        <translation>चेकसम गणना हो रही है...</translation>
+        <translation type="vanished">चेकसम गणना हो रही है...</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Checksum calculation failed.</source>
-        <translation>चेकसम गणना विफल रही।</translation>
+        <translation type="vanished">चेकसम गणना विफल रही।</translation>
     </message>
     <message>
         <source>Invalid database hostname.</source>
         <translation type="vanished">अमान्य डेटाबेस होस्टनाम।</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+124"/>
         <source>Invalid hostname.</source>
-        <translation>अमान्य होस्टनाम।</translation>
+        <translation type="vanished">अमान्य होस्टनाम।</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only local or private network allowed.</source>
-        <translation>केवल स्थानीय या निजी नेटवर्क की अनुमति है।</translation>
+        <translation type="vanished">केवल स्थानीय या निजी नेटवर्क की अनुमति है।</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Valid:</source>
-        <translation>मान्य:</translation>
+        <translation type="vanished">मान्य:</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Private network connection</source>
-        <translation>निजी नेटवर्क कनेक्शन</translation>
+        <translation type="vanished">निजी नेटवर्क कनेक्शन</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your data will be sent to this network database.</source>
-        <translation>आपका डेटा इस नेटवर्क डेटाबेस में भेजा जाएगा।</translation>
+        <translation type="vanished">आपका डेटा इस नेटवर्क डेटाबेस में भेजा जाएगा।</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1987"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+1"/>
         <source>Continue?</source>
-        <translation>जारी रखें?</translation>
+        <translation type="vanished">जारी रखें?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>यह संग्रह Katalog संस्करण %1 के साथ बनाया गया था, जो अब समर्थित नहीं है।&lt;br/&gt;&lt;br/&gt;इसे परिवर्तित करने के लिए, पहले इसे Katalog 2.10 के साथ खोलें।&lt;br/&gt;&lt;br/&gt;कृपया कोई भिन्न संग्रह फ़ोल्डर चुनें।</translation>
+        <translation type="vanished">यह संग्रह Katalog संस्करण %1 के साथ बनाया गया था, जो अब समर्थित नहीं है।&lt;br/&gt;&lt;br/&gt;इसे परिवर्तित करने के लिए, पहले इसे Katalog 2.10 के साथ खोलें।&lt;br/&gt;&lt;br/&gt;कृपया कोई भिन्न संग्रह फ़ोल्डर चुनें।</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2085,104 +2030,68 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>चेकसम की गणना की गई</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5542"/>
-        <location line="+737"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1324"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+141"/>
         <location filename="../core/search.cpp" line="+251"/>
         <source>Checksum</source>
         <translation>चेकसम</translation>
     </message>
     <message>
+        <location line="+1"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Checksum Date</source>
         <translation>चेकसम तिथि</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
         <source>Within selected device</source>
-        <translation>चयनित उपकरण के भीतर</translation>
+        <translation type="vanished">चयनित उपकरण के भीतर</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Compare two devices</source>
-        <translation>दो उपकरण की तुलना करें</translation>
+        <translation type="vanished">दो उपकरण की तुलना करें</translation>
     </message>
     <message>
-        <location line="+170"/>
-        <location line="+521"/>
         <source>compared to</source>
-        <translation>की तुलना में</translation>
+        <translation type="vanished">की तुलना में</translation>
     </message>
     <message>
-        <location line="-208"/>
         <source>and</source>
-        <translation>और</translation>
+        <translation type="vanished">और</translation>
     </message>
     <message>
-        <location line="+2778"/>
-        <location line="+2135"/>
         <source>Include files checksum</source>
-        <translation>फ़ाइलों का चेकसम शामिल करें</translation>
+        <translation type="vanished">फ़ाइलों का चेकसम शामिल करें</translation>
     </message>
     <message>
-        <location line="-202"/>
         <source>Stop the cataloging (no data will be saved)</source>
-        <translation>कैटलॉगिंग बंद करें (कोई डेटा सहेजा नहीं जाएगा)</translation>
+        <translation type="vanished">कैटलॉगिंग बंद करें (कोई डेटा सहेजा नहीं जाएगा)</translation>
     </message>
     <message>
-        <location line="+1254"/>
-        <location line="+52"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+95"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+448"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+409"/>
-        <location line="+176"/>
-        <location line="+154"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+38"/>
-        <location line="+30"/>
         <source>Backup</source>
-        <translation>बैकअप</translation>
+        <translation type="vanished">बैकअप</translation>
     </message>
     <message>
-        <location line="-867"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-128"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+68"/>
         <source>Archive</source>
-        <translation>आर्काइव</translation>
+        <translation type="vanished">आर्काइव</translation>
     </message>
     <message>
-        <location line="-851"/>
         <source>Generate Profile</source>
-        <translation>प्रोफ़ाइल जनरेट करें</translation>
+        <translation type="vanished">प्रोफ़ाइल जनरेट करें</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Only selected</source>
-        <translation>केवल चयनित</translation>
+        <translation type="vanished">केवल चयनित</translation>
     </message>
     <message>
         <source>Copy file checksum</source>
         <translation type="vanished">फ़ाइल चेकसम कॉपी करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+295"/>
-        <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>कोई बैकअप लिंक नहीं मिला।</translation>
+        <translation type="vanished">कोई बैकअप लिंक नहीं मिला।</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>बैकअप प्रोफ़ाइल बनाई गई।</translation>
+        <translation type="vanished">बैकअप प्रोफ़ाइल बनाई गई।</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2242,37 +2151,25 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>अनुक्रमित</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+313"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-210"/>
+        <location line="-210"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+441"/>
         <source>File Types Updated</source>
         <translation>फ़ाइल प्रकार अपडेट किए गए</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-170"/>
+        <location line="-170"/>
         <location line="+157"/>
         <source>Counted</source>
         <translation>गिना गया</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-802"/>
         <location filename="../core/searchprogressmanager.cpp" line="+85"/>
         <source>Paused</source>
         <translation>रोका गया</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+922"/>
-        <location line="+4"/>
-        <location line="+30"/>
-        <location line="+54"/>
-        <location line="+25"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1434"/>
-        <location line="+23"/>
         <location line="+27"/>
-        <location line="+21"/>
-        <location filename="../core/searchprogressmanager.cpp" line="+27"/>
         <location line="+24"/>
         <location line="+18"/>
         <location line="+34"/>
@@ -2280,16 +2177,6 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>मूल्यांकन किया गया</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-105"/>
-        <location line="+436"/>
-        <location line="+128"/>
-        <location line="+101"/>
-        <location line="+135"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-37"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-49"/>
-        <location line="+48"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+285"/>
-        <location line="+36"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-107"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+166"/>
         <location filename="../core/searchprogressmanager.cpp" line="-13"/>
@@ -2297,169 +2184,121 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>पूर्ण हुआ</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+361"/>
         <source>Used Space</source>
-        <translation>उपयोग की गई जगह</translation>
+        <translation type="vanished">उपयोग की गई जगह</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-345"/>
-        <location line="+109"/>
-        <location line="+101"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-76"/>
+        <location line="-76"/>
         <source>Cancelled</source>
         <translation>रद्द किया गया</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location line="+21"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="+18"/>
+        <location line="+18"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+38"/>
         <source>Loaded</source>
         <translation>लोड किया गया</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+429"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-23"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-71"/>
-        <location line="+54"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-89"/>
-        <location line="+15"/>
-        <location line="+64"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-24"/>
+        <location line="-24"/>
         <location filename="../core/searchprogressmanager.cpp" line="-98"/>
         <source>In Progress</source>
         <translation>प्रगति में</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-127"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-36"/>
+        <location line="-36"/>
         <source>Stopped</source>
         <translation>रोका गया</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+410"/>
         <source>MIME Verification Complete</source>
-        <translation>MIME सत्यापन पूर्ण</translation>
+        <translation type="vanished">MIME सत्यापन पूर्ण</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Open Report</source>
-        <translation>रिपोर्ट खोलें</translation>
+        <translation type="vanished">रिपोर्ट खोलें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-431"/>
         <source>Hidden</source>
-        <translation>छुपा हुआ</translation>
+        <translation type="vanished">छुपा हुआ</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Metadata</source>
-        <translation>मेटाडेटा</translation>
+        <translation type="vanished">मेटाडेटा</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5645"/>
         <source>File metadata</source>
-        <translation>फ़ाइल मेटाडेटा</translation>
+        <translation type="vanished">फ़ाइल मेटाडेटा</translation>
     </message>
     <message>
-        <location line="+279"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+274"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-6"/>
         <location filename="../core/search.cpp" line="-9"/>
         <source>Height</source>
         <translation>ऊंचाई</translation>
     </message>
     <message>
-        <location line="+169"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-1"/>
+        <location line="-1"/>
         <location filename="../core/search.cpp" line="-1"/>
         <source>Width</source>
         <translation>चौड़ाई</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Duration</source>
         <translation>अवधि</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+73"/>
         <source>HH:mm:ss</source>
-        <translation>HH:mm:ss</translation>
+        <translation type="vanished">HH:mm:ss</translation>
     </message>
     <message>
-        <location line="+1592"/>
-        <location line="+2076"/>
         <source>Include files metadata</source>
-        <translation>फ़ाइल मेटाडेटा शामिल करें</translation>
+        <translation type="vanished">फ़ाइल मेटाडेटा शामिल करें</translation>
     </message>
     <message>
-        <location line="-1301"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Detect actual MIME types and identify mismatches (long process)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;वास्तविक MIME प्रकारों का पता लगाएं और बेमेल की पहचान करें (लंबी प्रक्रिया)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;वास्तविक MIME प्रकारों का पता लगाएं और बेमेल की पहचान करें (लंबी प्रक्रिया)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Verify MIME types</source>
-        <translation>MIME प्रकारों को सत्यापित करें</translation>
+        <translation type="vanished">MIME प्रकारों को सत्यापित करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+502"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Other</source>
-        <translation>अन्य</translation>
+        <translation type="vanished">अन्य</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+12"/>
-        <location line="+34"/>
-        <location line="+8"/>
-        <location line="+15"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+697"/>
-        <location line="+1"/>
         <source>None</source>
-        <translation>कोई नहीं</translation>
+        <translation type="vanished">कोई नहीं</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-658"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-957"/>
         <source>Show extended metadata (JSON)</source>
-        <translation>विस्तारित मेटाडेटा दिखाएं (JSON)</translation>
+        <translation type="vanished">विस्तारित मेटाडेटा दिखाएं (JSON)</translation>
     </message>
     <message>
-        <location line="+655"/>
+        <location line="-3"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>MIME Type</source>
         <translation>MIME प्रकार</translation>
     </message>
     <message>
-        <location line="+4"/>
         <location filename="../core/search.cpp" line="+4"/>
         <source>Video Width</source>
         <translation>वीडियो चौड़ाई</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Video Height</source>
         <translation>वीडियो ऊंचाई</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Audio Duration</source>
         <translation>ऑडियो अवधि</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+4"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Artist</source>
         <translation>कलाकार</translation>
@@ -2477,81 +2316,60 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>शीर्षक</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-250"/>
-        <location line="+8"/>
         <source>Copy JSON</source>
-        <translation>JSON कॉपी करें</translation>
+        <translation type="vanished">JSON कॉपी करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-47"/>
-        <location line="+16"/>
-        <location line="+32"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-3"/>
         <source>Copied</source>
-        <translation>कॉपी किया गया</translation>
+        <translation type="vanished">कॉपी किया गया</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+8"/>
         <source>Close</source>
-        <translation>बंद करें</translation>
+        <translation type="vanished">बंद करें</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>File Property</source>
-        <translation>फ़ाइल गुण</translation>
+        <translation type="vanished">फ़ाइल गुण</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Value</source>
-        <translation>मान</translation>
+        <translation type="vanished">मान</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
         <source>The folder does not exist. Create it?</source>
-        <translation>फ़ोल्डर मौजूद नहीं है। इसे बनाएं?</translation>
+        <translation type="vanished">फ़ोल्डर मौजूद नहीं है। इसे बनाएं?</translation>
     </message>
     <message>
-        <location line="+87"/>
         <source>Invalid Collection Folder</source>
-        <translation>अमान्य संग्रह फ़ोल्डर</translation>
+        <translation type="vanished">अमान्य संग्रह फ़ोल्डर</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;Selected folder: &lt;i&gt;%1&lt;/i&gt;</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;चयनित फ़ोल्डर: &lt;i&gt;%1&lt;/i&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;चयनित फ़ोल्डर: &lt;i&gt;%1&lt;/i&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;अपने पहले संग्रह के लिए, कृपया उपयुक्त फ़ोल्डर चुनें।</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;अपने पहले संग्रह के लिए, कृपया उपयुक्त फ़ोल्डर चुनें।</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>यहाँ नया संग्रह बनाएं</translation>
+        <translation type="vanished">यहाँ नया संग्रह बनाएं</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+9"/>
         <source>Select Different Folder</source>
-        <translation>भिन्न फ़ोल्डर चुनें</translation>
+        <translation type="vanished">भिन्न फ़ोल्डर चुनें</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+9"/>
         <source>Use Application Folder</source>
-        <translation>एप्लिकेशन फ़ोल्डर का उपयोग करें</translation>
+        <translation type="vanished">एप्लिकेशन फ़ोल्डर का उपयोग करें</translation>
     </message>
     <message>
         <source>MIME Type Only</source>
         <translation type="vanished">केवल MIME प्रकार</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-77"/>
-        <location line="+12"/>
         <source>Media Basic</source>
-        <translation>मीडिया बुनियादी</translation>
+        <translation type="vanished">मीडिया बुनियादी</translation>
     </message>
     <message>
         <source>Extended Custom</source>
@@ -2562,69 +2380,49 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">विस्तारित पूर्ण</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Media Extended</source>
-        <translation>मीडिया विस्तारित</translation>
+        <translation type="vanished">मीडिया विस्तारित</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Full Extended</source>
-        <translation>पूर्ण विस्तारित</translation>
+        <translation type="vanished">पूर्ण विस्तारित</translation>
     </message>
     <message>
-        <location filename="../core/device.cpp" line="+784"/>
+        <location filename="../core/device.cpp" line="+806"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
         <translation>क्या आप इस %1 उपकरण को &lt;span style=&apos;color: red&apos;;&gt;डिलीट&lt;/span&gt; करना चाहते हैं?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+789"/>
-        <location line="+38"/>
         <source>Catalogs updated:&lt;b&gt; %1 &lt;/b&gt;(%2 skipped)</source>
-        <translation>कैटलॉग अपडेट किए गए:&lt;b&gt; %1 &lt;/b&gt;(%2 छोड़े गए)</translation>
+        <translation type="vanished">कैटलॉग अपडेट किए गए:&lt;b&gt; %1 &lt;/b&gt;(%2 छोड़े गए)</translation>
     </message>
     <message>
-        <location line="-14"/>
         <source>Virtual device updated: </source>
-        <translation>वर्चुअल उपकरण अपडेट किया गया: </translation>
+        <translation type="vanished">वर्चुअल उपकरण अपडेट किया गया: </translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1331"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click: Stop immediately (hard stop)&lt;/p&gt;&lt;p&gt;Ctrl+Click: Stop after current catalog (gentle stop)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;क्लिक: तुरंत रोकें (हार्ड स्टॉप)&lt;/p&gt;&lt;p&gt;Ctrl+क्लिक: वर्तमान कैटलॉग के बाद रोकें (जेंटल स्टॉप)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;क्लिक: तुरंत रोकें (हार्ड स्टॉप)&lt;/p&gt;&lt;p&gt;Ctrl+क्लिक: वर्तमान कैटलॉग के बाद रोकें (जेंटल स्टॉप)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>The source directory does not exist.</source>
         <translation type="vanished">स्रोत डायरेक्टरी मौजूद नहीं है।</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
-        <translation>स्रोत फ़ोल्डर में कोई फ़ाइल नहीं है।&lt;br/&gt;इसका मतलब यह हो सकता है कि स्रोत खाली है या उपकरण इस फ़ोल्डर में माउंट नहीं है।&lt;br/&gt;क्या आप इसे वैसे भी सेव करना चाहते हैं (कैटलॉग खाली होगा)？</translation>
+        <translation type="vanished">स्रोत फ़ोल्डर में कोई फ़ाइल नहीं है।&lt;br/&gt;इसका मतलब यह हो सकता है कि स्रोत खाली है या उपकरण इस फ़ोल्डर में माउंट नहीं है।&lt;br/&gt;क्या आप इसे वैसे भी सेव करना चाहते हैं (कैटलॉग खाली होगा)？</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+81"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2917"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-483"/>
-        <location line="+117"/>
-        <location line="+72"/>
-        <location line="+136"/>
-        <location line="+116"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+246"/>
-        <location line="+40"/>
         <source>A device operation is already running.</source>
-        <translation>एक उपकरण ऑपरेशन पहले से ही चल रहा है।</translation>
+        <translation type="vanished">एक उपकरण ऑपरेशन पहले से ही चल रहा है।</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1796"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+901"/>
         <source>Operation cancelled</source>
         <translation>ऑपरेशन रद्द किया गया</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-934"/>
+        <location line="-934"/>
         <source>Invalid storage device</source>
         <translation>अमान्य स्टोरेज उपकरण</translation>
     </message>
@@ -2654,25 +2452,10 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>वर्तमान कैटलॉग पूरा होने के बाद रुक रहा है...</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5498"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+867"/>
-        <location line="+6"/>
         <source>Katalog</source>
-        <translation>Katalog</translation>
+        <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location line="+667"/>
-        <location line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-94"/>
-        <location line="+37"/>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-434"/>
-        <location line="+20"/>
-        <location line="+30"/>
-        <location line="+150"/>
-        <location line="+53"/>
-        <location line="+316"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-1"/>
         <location line="+53"/>
         <location line="+45"/>
@@ -2680,302 +2463,180 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>खोज</translation>
     </message>
     <message>
-        <location line="-357"/>
         <source>Search for files or folders</source>
-        <translation>फ़ाइलों या फ़ोल्डरों को खोजें</translation>
+        <translation type="vanished">फ़ाइलों या फ़ोल्डरों को खोजें</translation>
     </message>
     <message>
-        <location line="+3110"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+84"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Text</source>
-        <translation>टेक्स्ट</translation>
+        <translation type="vanished">टेक्स्ट</translation>
     </message>
     <message>
-        <location line="-2844"/>
         <source>Paste the text from the clipboard</source>
-        <translation>क्लिपबोर्ड से टेक्स्ट पेस्ट करें</translation>
+        <translation type="vanished">क्लिपबोर्ड से टेक्स्ट पेस्ट करें</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Get the text from the clipboard</source>
-        <translation>क्लिपबोर्ड से टेक्स्ट प्राप्त करें</translation>
+        <translation type="vanished">क्लिपबोर्ड से टेक्स्ट प्राप्त करें</translation>
     </message>
     <message>
-        <location line="+82"/>
-        <location line="+31"/>
         <source>Launch the search of files.</source>
-        <translation>फ़ाइलों की खोज शुरू करें।</translation>
+        <translation type="vanished">फ़ाइलों की खोज शुरू करें।</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>with</source>
-        <translation>के साथ</translation>
+        <translation type="vanished">के साथ</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+368"/>
         <source>All Words</source>
-        <translation>सभी शब्द</translation>
+        <translation type="vanished">सभी शब्द</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Exact Phrase</source>
-        <translation>सटीक वाक्य</translation>
+        <translation type="vanished">सटीक वाक्य</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Begins With</source>
-        <translation>से शुरू होता है</translation>
+        <translation type="vanished">से शुरू होता है</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Any Word</source>
-        <translation>कोई भी शब्द</translation>
+        <translation type="vanished">कोई भी शब्द</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>in</source>
-        <translation>में</translation>
+        <translation type="vanished">में</translation>
     </message>
     <message>
-        <location line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>फ़ाइल नाम या फ़ोल्डर पथ</translation>
+        <translation type="vanished">फ़ाइल नाम या फ़ोल्डर पथ</translation>
     </message>
     <message>
-        <location line="-5"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-5"/>
-        <location line="+4"/>
-        <location line="+1015"/>
         <source>File names only</source>
-        <translation>केवल फ़ाइल नाम</translation>
+        <translation type="vanished">केवल फ़ाइल नाम</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>केवल फ़ोल्डर पथ</translation>
+        <translation type="vanished">केवल फ़ोल्डर पथ</translation>
     </message>
     <message>
-        <location line="+3328"/>
         <source>Choose to only show folders as results</source>
-        <translation>परिणाम के रूप में केवल फ़ोल्डर दिखाना चुनें</translation>
+        <translation type="vanished">परिणाम के रूप में केवल फ़ोल्डर दिखाना चुनें</translation>
     </message>
     <message>
-        <location line="-3902"/>
         <source>Reset all criteria to default values, and clear previous results.</source>
-        <translation>सभी मानदंडों को डिफ़ॉल्ट मानों पर रीसेट करें और पिछले परिणाम साफ़ करें।</translation>
+        <translation type="vanished">सभी मानदंडों को डिफ़ॉल्ट मानों पर रीसेट करें और पिछले परिणाम साफ़ करें।</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+4545"/>
         <source>Reset</source>
-        <translation>रीसेट</translation>
+        <translation type="vanished">रीसेट</translation>
     </message>
     <message>
-        <location line="+5672"/>
         <source>Port</source>
-        <translation>पोर्ट</translation>
+        <translation type="vanished">पोर्ट</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2498"/>
         <source>Password</source>
-        <translation>पासवर्ड</translation>
+        <translation type="vanished">पासवर्ड</translation>
     </message>
     <message>
-        <location line="-583"/>
         <source>Database File Path</source>
-        <translation>डेटाबेस फ़ाइल पथ</translation>
+        <translation type="vanished">डेटाबेस फ़ाइल पथ</translation>
     </message>
     <message>
-        <location line="+429"/>
-        <location line="+748"/>
         <source>Data mode</source>
-        <translation>डेटा मोड</translation>
+        <translation type="vanished">डेटा मोड</translation>
     </message>
     <message>
-        <location line="-735"/>
-        <location line="+743"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+332"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-266"/>
         <source>File</source>
-        <translation>फ़ाइल</translation>
+        <translation type="vanished">फ़ाइल</translation>
     </message>
     <message>
-        <location line="-9783"/>
-        <location line="+652"/>
-        <location line="+709"/>
-        <location line="+725"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-53"/>
-        <location line="+143"/>
-        <location line="+384"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-31"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-244"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-10"/>
         <location filename="../core/search.cpp" line="-18"/>
         <source>Size</source>
         <translation>आकार</translation>
     </message>
     <message>
-        <location line="-3679"/>
-        <location line="+5261"/>
         <source>Device tree</source>
-        <translation>उपकरण ट्री</translation>
+        <translation type="vanished">उपकरण ट्री</translation>
     </message>
     <message>
-        <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>सभी संग्रह डेटा को पुनः लोड करें</translation>
+        <translation type="vanished">सभी संग्रह डेटा को पुनः लोड करें</translation>
     </message>
     <message>
-        <location line="+1277"/>
-        <location line="+346"/>
-        <location line="+1774"/>
-        <location line="+169"/>
-        <location line="+220"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="vanished">&gt;</translation>
     </message>
     <message>
-        <location line="-2459"/>
         <source>File size unit for minimum value</source>
-        <translation>न्यूनतम मान के लिए फ़ाइल आकार इकाई</translation>
+        <translation type="vanished">न्यूनतम मान के लिए फ़ाइल आकार इकाई</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location line="+328"/>
-        <location line="+1773"/>
-        <location line="+169"/>
-        <location line="+227"/>
         <source>&lt;</source>
-        <translation>&lt;</translation>
+        <translation type="vanished">&lt;</translation>
     </message>
     <message>
-        <location line="-2450"/>
         <source>File size unit for maximum value</source>
-        <translation>अधिकतम मान के लिए फ़ाइल आकार इकाई</translation>
+        <translation type="vanished">अधिकतम मान के लिए फ़ाइल आकार इकाई</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+4277"/>
-        <location line="+3820"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-95"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1530"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
         <source>Type</source>
-        <translation>प्रकार</translation>
+        <translation type="vanished">प्रकार</translation>
     </message>
     <message>
-        <location line="-8066"/>
         <source>Select the type of files</source>
-        <translation>फ़ाइलों का प्रकार चुनें</translation>
+        <translation type="vanished">फ़ाइलों का प्रकार चुनें</translation>
     </message>
     <message>
-        <location line="+5622"/>
         <source>Catalog Parameters</source>
-        <translation>कैटलॉग पैरामीटर</translation>
+        <translation type="vanished">कैटलॉग पैरामीटर</translation>
     </message>
     <message>
-        <location line="+923"/>
         <source>Global Parameters</source>
-        <translation>वैश्विक पैरामीटर</translation>
+        <translation type="vanished">वैश्विक पैरामीटर</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>Excluded from all catalogs</source>
-        <translation>सभी कैटलॉग से बाहर किया गया</translation>
+        <translation type="vanished">सभी कैटलॉग से बाहर किया गया</translation>
     </message>
     <message>
-        <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>उपकरण के लिए बैकअप &amp; आर्काइव लिंक</translation>
+        <translation type="vanished">उपकरण के लिए बैकअप &amp; आर्काइव लिंक</translation>
     </message>
     <message>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-6"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-33"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+91"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+964"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+108"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+9"/>
-        <location line="+1"/>
-        <location line="+62"/>
-        <location line="+2"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1110"/>
-        <location line="+1"/>
         <source>All</source>
-        <translation>सभी</translation>
+        <translation type="vanished">सभी</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-129"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Audio</source>
-        <translation>ऑडियो</translation>
+        <translation type="vanished">ऑडियो</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Image</source>
-        <translation>छवि</translation>
+        <translation type="vanished">छवि</translation>
     </message>
     <message>
-        <location line="-28"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Video</source>
-        <translation>वीडियो</translation>
+        <translation type="vanished">वीडियो</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4563"/>
         <source>only list folders in results</source>
-        <translation>परिणामों में केवल फ़ोल्डर सूची</translation>
+        <translation type="vanished">परिणामों में केवल फ़ोल्डर सूची</translation>
     </message>
     <message>
-        <location line="+354"/>
-        <location line="+3"/>
         <source>Define which batch process to execute on all results</source>
-        <translation>सभी परिणामों पर कौन सी बैच प्रक्रिया निष्पादित करना है इसे परिभाषित करें</translation>
+        <translation type="vanished">सभी परिणामों पर कौन सी बैच प्रक्रिया निष्पादित करना है इसे परिभाषित करें</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+300"/>
         <source>Export Results</source>
-        <translation>परिणाम निर्यात करें</translation>
+        <translation type="vanished">परिणाम निर्यात करें</translation>
     </message>
     <message>
-        <location line="-221"/>
         <source>Show/Hide Catalogs with results</source>
-        <translation>परिणामों के साथ कैटलॉग दिखाएं/छुपाएं</translation>
+        <translation type="vanished">परिणामों के साथ कैटलॉग दिखाएं/छुपाएं</translation>
     </message>
     <message>
-        <location line="+101"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+473"/>
-        <location line="+50"/>
-        <location line="+24"/>
-        <location line="+24"/>
-        <location line="+33"/>
-        <location line="+21"/>
-        <location line="+25"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-80"/>
         <location line="+69"/>
         <location line="+32"/>
@@ -2983,91 +2644,34 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>फ़ाइलें मिलीं</translation>
     </message>
     <message>
-        <location line="+24"/>
-        <location line="+46"/>
-        <location line="+647"/>
-        <location line="+38"/>
-        <location line="+26"/>
-        <location line="+26"/>
-        <location line="+978"/>
-        <location line="+35"/>
-        <location line="+35"/>
-        <location line="+472"/>
-        <location line="+90"/>
-        <location line="+50"/>
-        <location line="+1957"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+169"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="vanished">0</translation>
     </message>
     <message>
-        <location line="-3120"/>
-        <location line="+347"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-16"/>
         <source>Catalogs</source>
-        <translation>कैटलॉग</translation>
+        <translation type="vanished">कैटलॉग</translation>
     </message>
     <message>
-        <location line="-312"/>
-        <location line="+2154"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-30"/>
         <source>Total File Size</source>
-        <translation>कुल फ़ाइल आकार</translation>
+        <translation type="vanished">कुल फ़ाइल आकार</translation>
     </message>
     <message>
-        <location line="-2119"/>
         <source>Total Number of Files</source>
-        <translation>फ़ाइलों की कुल संख्या</translation>
+        <translation type="vanished">फ़ाइलों की कुल संख्या</translation>
     </message>
     <message>
-        <location line="-1201"/>
         <source>All active</source>
-        <translation>सभी सक्रिय</translation>
+        <translation type="vanished">सभी सक्रिय</translation>
     </message>
     <message>
-        <location line="+1289"/>
-        <location line="+4718"/>
-        <location line="+55"/>
-        <location line="+10"/>
         <source>Import</source>
-        <translation>आयात</translation>
+        <translation type="vanished">आयात</translation>
     </message>
     <message>
-        <location line="-4455"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-425"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-327"/>
-        <location line="+21"/>
-        <location line="+18"/>
-        <location line="+18"/>
-        <location line="+14"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-166"/>
         <source>Explore</source>
-        <translation>अन्वेषण</translation>
+        <translation type="vanished">अन्वेषण</translation>
     </message>
     <message>
-        <location line="-1801"/>
-        <location line="+991"/>
-        <location line="+5272"/>
-        <location line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-269"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-27"/>
-        <location line="+119"/>
-        <location line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-102"/>
-        <location line="+36"/>
-        <location line="+40"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3076,45 +2680,22 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>अपडेट</translation>
     </message>
     <message>
-        <location line="-1197"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-149"/>
-        <location line="+103"/>
-        <location line="+71"/>
         <source>Edit</source>
-        <translation>संपादन</translation>
+        <translation type="vanished">संपादन</translation>
     </message>
     <message>
-        <location line="-5394"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1166"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+44"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+68"/>
         <source>Delete</source>
-        <translation>डिलीट</translation>
+        <translation type="vanished">डिलीट</translation>
     </message>
     <message>
-        <location line="+2112"/>
         <source>Explore a catalog</source>
-        <translation>एक कैटलॉग का अन्वेषण करें</translation>
+        <translation type="vanished">एक कैटलॉग का अन्वेषण करें</translation>
     </message>
     <message>
-        <location line="-7034"/>
-        <location line="+7387"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+6"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+255"/>
         <source>Catalog</source>
-        <translation>कैटलॉग</translation>
+        <translation type="vanished">कैटलॉग</translation>
     </message>
     <message>
-        <location line="+799"/>
-        <location line="+3263"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+733"/>
-        <location line="+143"/>
-        <location line="+297"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-938"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="+6"/>
         <source>Path</source>
         <translation>पथ</translation>
@@ -3124,199 +2705,138 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">डायरेक्टरियां</translation>
     </message>
     <message>
-        <location line="-11137"/>
-        <location line="+11324"/>
         <source>Show/Hide Filters</source>
-        <translation>फ़िल्टर दिखाएं/छुपाएं</translation>
+        <translation type="vanished">फ़िल्टर दिखाएं/छुपाएं</translation>
     </message>
     <message>
-        <location line="-11704"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1140"/>
         <source>Virtual</source>
-        <translation>वर्चुअल</translation>
+        <translation type="vanished">वर्चुअल</translation>
     </message>
     <message>
-        <location line="+761"/>
-        <location line="+832"/>
-        <location line="+1963"/>
-        <location line="+937"/>
         <source>Use the criteria in the Search</source>
-        <translation>खोज के मानदंड उपयोग करें</translation>
+        <translation type="vanished">खोज के मानदंड उपयोग करें</translation>
     </message>
     <message>
-        <location line="-3672"/>
         <source>Clear the search text</source>
-        <translation>खोज पाठ साफ़ करें</translation>
+        <translation type="vanished">खोज पाठ साफ़ करें</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location line="+4443"/>
-        <location line="+2463"/>
         <source>Stop</source>
-        <translation>रोकें</translation>
+        <translation type="vanished">रोकें</translation>
     </message>
     <message>
-        <location line="-6706"/>
         <source>Regex</source>
-        <translation>Regex</translation>
+        <translation type="vanished">Regex</translation>
     </message>
     <message>
-        <location line="+3799"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-74"/>
         <source>Select...</source>
-        <translation>चुनें...</translation>
+        <translation type="vanished">चुनें...</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+29"/>
         <source>Rename (KRename)</source>
-        <translation>नाम बदलें (KRename)</translation>
+        <translation type="vanished">नाम बदलें (KRename)</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-729"/>
-        <location line="+735"/>
         <source>Move to Trash</source>
-        <translation>ट्रैश में भेजें</translation>
+        <translation type="vanished">ट्रैश में भेजें</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Run process on all results</source>
-        <translation>सभी परिणामों पर प्रक्रिया चलाएं</translation>
+        <translation type="vanished">सभी परिणामों पर प्रक्रिया चलाएं</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1330"/>
         <source>Keep last 10</source>
-        <translation>अंतिम 10 रखें</translation>
+        <translation type="vanished">अंतिम 10 रखें</translation>
     </message>
     <message>
-        <location line="+146"/>
         <source>Catalogs list</source>
-        <translation>कैटलॉग सूची</translation>
+        <translation type="vanished">कैटलॉग सूची</translation>
     </message>
     <message>
-        <location line="+505"/>
         <source>The change will be applied only when Saving</source>
-        <translation>परिवर्तन केवल सेव करते समय लागू होगा</translation>
+        <translation type="vanished">परिवर्तन केवल सेव करते समय लागू होगा</translation>
     </message>
     <message>
         <source>Excluded folders from this catalog</source>
         <translation type="vanished">इस कैटलॉग से बाहर किए गए फ़ोल्डर</translation>
     </message>
     <message>
-        <location line="+2639"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>बाहर करने के लिए फ़ोल्डर पथ या पैटर्न</translation>
+        <translation type="vanished">बाहर करने के लिए फ़ोल्डर पथ या पैटर्न</translation>
     </message>
     <message>
-        <location line="-2445"/>
-        <location line="+2083"/>
-        <location line="+393"/>
         <source>Add</source>
-        <translation>जोड़ें</translation>
+        <translation type="vanished">जोड़ें</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2083"/>
         <source>Exclude folders or files</source>
-        <translation>फ़ोल्डर या फ़ाइलें बाहर रखें</translation>
+        <translation type="vanished">फ़ोल्डर या फ़ाइलें बाहर रखें</translation>
     </message>
     <message>
-        <location line="-1898"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+894"/>
         <source>Comment 1</source>
-        <translation>टिप्पणी 1</translation>
+        <translation type="vanished">टिप्पणी 1</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 2</source>
-        <translation>टिप्पणी 2</translation>
+        <translation type="vanished">टिप्पणी 2</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 3</source>
-        <translation>टिप्पणी 3</translation>
+        <translation type="vanished">टिप्पणी 3</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-6"/>
         <source>Brand</source>
-        <translation>ब्रांड</translation>
+        <translation type="vanished">ब्रांड</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Model</source>
-        <translation>मॉडल</translation>
+        <translation type="vanished">मॉडल</translation>
     </message>
     <message>
-        <location line="+396"/>
         <source>&lt;&lt;</source>
-        <translation>&lt;&lt;</translation>
+        <translation type="vanished">&lt;&lt;</translation>
     </message>
     <message>
-        <location line="+79"/>
         <source>Display the *Physical Group* and its related Devices.</source>
-        <translation>*फिजिकल ग्रुप* और इसके संबंधित उपकरण दिखाएं।</translation>
+        <translation type="vanished">*फिजिकल ग्रुप* और इसके संबंधित उपकरण दिखाएं।</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Virtual Groups* and their related Devices.</source>
-        <translation>*वर्चुअल ग्रुप्स* और इनके संबंधित उपकरण दिखाएं।</translation>
+        <translation type="vanished">*वर्चुअल ग्रुप्स* और इनके संबंधित उपकरण दिखाएं।</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Storage* devices (if unticked, the Catalogs would be hidden too).</source>
-        <translation>*स्टोरेज* उपकरण दिखाएं (यदि अनचेक है, तो कैटलॉग भी छुप जाएंगे)।</translation>
+        <translation type="vanished">*स्टोरेज* उपकरण दिखाएं (यदि अनचेक है, तो कैटलॉग भी छुप जाएंगे)।</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>Display the *Catalog* devices.</source>
-        <translation>*कैटलॉग* उपकरण दिखाएं।</translation>
+        <translation type="vanished">*कैटलॉग* उपकरण दिखाएं।</translation>
     </message>
     <message>
-        <location line="+68"/>
         <source>Create and insert a new Virtual Group device at the top of the hierarchy, and open the Edit panel.</source>
-        <translation>पदानुक्रम के शीर्ष पर एक नया वर्चुअल ग्रुप उपकरण बनाएं और डालें, और संपादन पैनल खोलें।</translation>
+        <translation type="vanished">पदानुक्रम के शीर्ष पर एक नया वर्चुअल ग्रुप उपकरण बनाएं और डालें, और संपादन पैनल खोलें।</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create and insert a new Virtual device under the selected device in the hierarchy, and open the Edit panel.</source>
-        <translation>पदानुक्रम में चयनित उपकरण के तहत एक नया वर्चुअल उपकरण बनाएं और डालें, और संपादन पैनल खोलें।</translation>
+        <translation type="vanished">पदानुक्रम में चयनित उपकरण के तहत एक नया वर्चुअल उपकरण बनाएं और डालें, और संपादन पैनल खोलें।</translation>
     </message>
     <message>
-        <location line="+120"/>
-        <location line="+2915"/>
         <source>Folders</source>
-        <translation>फ़ोल्डर</translation>
+        <translation type="vanished">फ़ोल्डर</translation>
     </message>
     <message>
-        <location line="-2825"/>
-        <location line="+1559"/>
-        <location line="+845"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
-        <location line="+94"/>
-        <location line="+38"/>
         <source>Number of Files</source>
-        <translation>फ़ाइलों की संख्या</translation>
+        <translation type="vanished">फ़ाइलों की संख्या</translation>
     </message>
     <message>
-        <location line="-2301"/>
         <source>Click to open the file</source>
-        <translation>फ़ाइल खोलने के लिए क्लिक करें</translation>
+        <translation type="vanished">फ़ाइल खोलने के लिए क्लिक करें</translation>
     </message>
     <message>
-        <location line="+91"/>
         <source>and all subfolders</source>
-        <translation>और सभी उप-फ़ोल्डर</translation>
+        <translation type="vanished">और सभी उप-फ़ोल्डर</translation>
     </message>
     <message>
-        <location line="+118"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
-        <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3324,35 +2844,28 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>बनाएं</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Create a catalog</source>
-        <translation>एक कैटलॉग बनाएं</translation>
+        <translation type="vanished">एक कैटलॉग बनाएं</translation>
     </message>
     <message>
-        <location line="+367"/>
         <source>2- </source>
-        <translation>2- </translation>
+        <translation type="vanished">2- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select Content options</source>
-        <translation>कंटेंट विकल्प चुनें</translation>
+        <translation type="vanished">कंटेंट विकल्प चुनें</translation>
     </message>
     <message>
-        <location line="+1863"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
         <source>Replicate folders</source>
-        <translation>फ़ोल्डर प्रतिलिपि करें</translation>
+        <translation type="vanished">फ़ोल्डर प्रतिलिपि करें</translation>
     </message>
     <message>
-        <location line="+277"/>
         <source>Include empty</source>
-        <translation>खाली शामिल करें</translation>
+        <translation type="vanished">खाली शामिल करें</translation>
     </message>
     <message>
-        <location line="+1345"/>
         <source>Images folder</source>
-        <translation>चित्र फ़ोल्डर</translation>
+        <translation type="vanished">चित्र फ़ोल्डर</translation>
     </message>
     <message>
         <source>include File Type</source>
@@ -3371,570 +2884,404 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">बाहर करने के लिए डायरेक्टरी जोड़ें</translation>
     </message>
     <message>
-        <location line="-3806"/>
         <source>3- </source>
-        <translation>3- </translation>
+        <translation type="vanished">3- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Define &amp; Create catalog</source>
-        <translation>परिभाषित और बनाएं कैटलॉग</translation>
+        <translation type="vanished">परिभाषित और बनाएं कैटलॉग</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>Select Storage</source>
-        <translation>स्टोरेज चुनें</translation>
+        <translation type="vanished">स्टोरेज चुनें</translation>
     </message>
     <message>
-        <location line="+25"/>
         <source>Add a new storage device</source>
-        <translation>नया स्टोरेज उपकरण जोड़ें</translation>
+        <translation type="vanished">नया स्टोरेज उपकरण जोड़ें</translation>
     </message>
     <message>
-        <location line="-2004"/>
-        <location line="+2007"/>
         <source>Add Storage</source>
-        <translation>स्टोरेज जोड़ें</translation>
+        <translation type="vanished">स्टोरेज जोड़ें</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Enter the Name of the new catalog</source>
-        <translation>नए कैटलॉग का नाम दर्ज करें</translation>
+        <translation type="vanished">नए कैटलॉग का नाम दर्ज करें</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>NewCatalog</source>
-        <translation>नया कैटलॉग</translation>
+        <translation type="vanished">नया कैटलॉग</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Enter a name for your new catalog</source>
-        <translation>अपने नए कैटलॉग के लिए एक नाम दर्ज करें</translation>
+        <translation type="vanished">अपने नए कैटलॉग के लिए एक नाम दर्ज करें</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+2224"/>
         <source>Generate</source>
-        <translation>जेनरेट करें</translation>
+        <translation type="vanished">जेनरेट करें</translation>
     </message>
     <message>
-        <location line="-2182"/>
         <source>Launch the cataloging and save it to a file</source>
-        <translation>कैटलॉगिंग शुरू करें और इसे फ़ाइल में सेव करें</translation>
+        <translation type="vanished">कैटलॉगिंग शुरू करें और इसे फ़ाइल में सेव करें</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Create Catalog</source>
-        <translation>कैटलॉग बनाएं</translation>
+        <translation type="vanished">कैटलॉग बनाएं</translation>
     </message>
     <message>
-        <location line="+357"/>
         <source>1- </source>
-        <translation>1- </translation>
+        <translation type="vanished">1- </translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select Source path</source>
-        <translation>सोर्स पथ चुनें</translation>
+        <translation type="vanished">सोर्स पथ चुनें</translation>
     </message>
     <message>
-        <location line="-1328"/>
         <source>Tree options</source>
-        <translation>ट्री विकल्प</translation>
+        <translation type="vanished">ट्री विकल्प</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Physical Group</source>
-        <translation>फिजिकल ग्रुप</translation>
+        <translation type="vanished">फिजिकल ग्रुप</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Virtual Groups</source>
-        <translation>वर्चुअल ग्रुप्स</translation>
+        <translation type="vanished">वर्चुअल ग्रुप्स</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Insert Virtual Group</source>
-        <translation>वर्चुअल ग्रुप डालें</translation>
+        <translation type="vanished">वर्चुअल ग्रुप डालें</translation>
     </message>
     <message>
-        <location line="-1656"/>
         <source>View</source>
-        <translation>दृश्य</translation>
+        <translation type="vanished">दृश्य</translation>
     </message>
     <message>
-        <location line="-19"/>
         <source>Storage list</source>
-        <translation>स्टोरेज सूची</translation>
+        <translation type="vanished">स्टोरेज सूची</translation>
     </message>
     <message>
-        <location line="+558"/>
         <source>Catalog fields</source>
-        <translation>कैटलॉग फ़ील्ड</translation>
+        <translation type="vanished">कैटलॉग फ़ील्ड</translation>
     </message>
     <message>
-        <location line="+434"/>
-        <location line="+28"/>
         <source>Free Space</source>
-        <translation>मुक्त स्थान</translation>
+        <translation type="vanished">मुक्त स्थान</translation>
     </message>
     <message>
-        <location line="-242"/>
         <source>Device Picture</source>
-        <translation>उपकरण चित्र</translation>
+        <translation type="vanished">उपकरण चित्र</translation>
     </message>
     <message>
-        <location line="-694"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>पूर्ण संग्रह पर आंकड़ों के लिए सभी उपकरणों के मानों को रिकॉर्ड करें।</translation>
+        <translation type="vanished">पूर्ण संग्रह पर आंकड़ों के लिए सभी उपकरणों के मानों को रिकॉर्ड करें।</translation>
     </message>
     <message>
-        <location line="+839"/>
         <source>Storage fields</source>
-        <translation>स्टोरेज फ़ील्ड</translation>
+        <translation type="vanished">स्टोरेज फ़ील्ड</translation>
     </message>
     <message>
-        <location line="+5051"/>
         <source>Icons</source>
-        <translation>आइकन</translation>
+        <translation type="vanished">आइकन</translation>
     </message>
     <message>
-        <location line="-20"/>
         <source>Use bigger icon size</source>
-        <translation>बड़ा आइकन आकार उपयोग करें</translation>
+        <translation type="vanished">बड़ा आइकन आकार उपयोग करें</translation>
     </message>
     <message>
-        <location line="-649"/>
         <source>Load last catalog to Explore</source>
-        <translation>अन्वेषण के लिए अंतिम कैटलॉग लोड करें</translation>
+        <translation type="vanished">अन्वेषण के लिए अंतिम कैटलॉग लोड करें</translation>
     </message>
     <message>
-        <location line="+279"/>
         <source>Database Name</source>
-        <translation>डेटाबेस नाम</translation>
+        <translation type="vanished">डेटाबेस नाम</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>User Name</source>
-        <translation>उपयोगकर्ता नाम</translation>
+        <translation type="vanished">उपयोगकर्ता नाम</translation>
     </message>
     <message>
-        <location line="-16"/>
         <source>Host Name</source>
-        <translation>होस्ट नाम</translation>
+        <translation type="vanished">होस्ट नाम</translation>
     </message>
     <message>
-        <location line="-473"/>
         <source>Create a new database file</source>
-        <translation>नई डेटाबेस फ़ाइल बनाएं</translation>
+        <translation type="vanished">नई डेटाबेस फ़ाइल बनाएं</translation>
     </message>
     <message>
-        <location line="+366"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+1"/>
         <source>Hosted</source>
-        <translation>होस्ट किया गया</translation>
+        <translation type="vanished">होस्ट किया गया</translation>
     </message>
     <message>
-        <location line="-41"/>
         <source>Data management</source>
-        <translation>डेटा प्रबंधन</translation>
+        <translation type="vanished">डेटा प्रबंधन</translation>
     </message>
     <message>
-        <location line="-10400"/>
-        <location line="+5740"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
         <source>Select the path</source>
-        <translation>पथ चुनें</translation>
+        <translation type="vanished">पथ चुनें</translation>
     </message>
     <message>
-        <location line="-8248"/>
-        <location line="+5540"/>
-        <location line="+200"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
-        <location line="+479"/>
-        <location line="+2377"/>
-        <location line="+89"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-65"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-334"/>
-        <location line="+214"/>
-        <location line="+5"/>
         <source>Select</source>
-        <translation>चुनें</translation>
+        <translation type="vanished">चुनें</translation>
     </message>
     <message>
-        <location line="-11478"/>
-        <location line="+6893"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-861"/>
-        <location line="+2658"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+15"/>
-        <location line="+2"/>
         <source>Storage</source>
-        <translation>स्टोरेज</translation>
+        <translation type="vanished">स्टोरेज</translation>
     </message>
     <message>
-        <location line="+3464"/>
         <source>New</source>
-        <translation>नया</translation>
+        <translation type="vanished">नया</translation>
     </message>
     <message>
-        <location line="-5119"/>
-        <location line="+261"/>
         <source>Devices</source>
-        <translation>उपकरण</translation>
+        <translation type="vanished">उपकरण</translation>
     </message>
     <message>
-        <location line="+38"/>
-        <location line="+722"/>
-        <location line="+28"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+0"/>
         <source>Total Space</source>
-        <translation>कुल स्थान</translation>
+        <translation type="vanished">कुल स्थान</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>%</source>
-        <translation>%</translation>
+        <translation type="vanished">%</translation>
     </message>
     <message>
-        <location line="+3018"/>
-        <location line="+287"/>
         <source>Reload</source>
-        <translation>पुनः लोड</translation>
+        <translation type="vanished">पुनः लोड</translation>
     </message>
     <message>
-        <location line="-363"/>
         <source>Statistics</source>
-        <translation>आंकड़े</translation>
+        <translation type="vanished">आंकड़े</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>View collection statistics</source>
-        <translation>संग्रह आंकड़े देखें</translation>
+        <translation type="vanished">संग्रह आंकड़े देखें</translation>
     </message>
     <message>
-        <location line="+150"/>
         <source>Type of data</source>
-        <translation>डेटा का प्रकार</translation>
+        <translation type="vanished">डेटा का प्रकार</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select the type of data</source>
-        <translation>डेटा का प्रकार चुनें</translation>
+        <translation type="vanished">डेटा का प्रकार चुनें</translation>
     </message>
     <message>
-        <location line="-115"/>
         <source>Edit the file storing all records</source>
-        <translation>सभी रिकॉर्ड संग्रहीत करने वाली फ़ाइल को संपादित करें</translation>
+        <translation type="vanished">सभी रिकॉर्ड संग्रहीत करने वाली फ़ाइल को संपादित करें</translation>
     </message>
     <message>
-        <location line="-1642"/>
         <source>Add Virtual</source>
-        <translation>वर्चुअल जोड़ें</translation>
+        <translation type="vanished">वर्चुअल जोड़ें</translation>
     </message>
     <message>
-        <location line="-1698"/>
         <source>Edit List</source>
-        <translation>सूची संपादित करें</translation>
+        <translation type="vanished">सूची संपादित करें</translation>
     </message>
     <message>
-        <location line="+123"/>
-        <location line="+4290"/>
         <source>Full Table</source>
-        <translation>पूर्ण तालिका</translation>
+        <translation type="vanished">पूर्ण तालिका</translation>
     </message>
     <message>
-        <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
-        <translation>उपकरण नाम</translation>
+        <translation type="vanished">उपकरण नाम</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Parent name (ID)</source>
-        <translation>पैरेंट नाम (ID)</translation>
+        <translation type="vanished">पैरेंट नाम (ID)</translation>
     </message>
     <message>
-        <location line="-26"/>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1"/>
         <source>Device ID</source>
-        <translation>उपकरण ID</translation>
+        <translation type="vanished">उपकरण ID</translation>
     </message>
     <message>
-        <location line="+2877"/>
         <source>Edit Statistics</source>
-        <translation>आंकड़े संपादित करें</translation>
+        <translation type="vanished">आंकड़े संपादित करें</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Reload the file storing all records</source>
-        <translation>सभी रिकॉर्ड संग्रहीत करने वाली फ़ाइल को पुनः लोड करें</translation>
+        <translation type="vanished">सभी रिकॉर्ड संग्रहीत करने वाली फ़ाइल को पुनः लोड करें</translation>
     </message>
     <message>
-        <location line="+126"/>
         <source>Display each value</source>
-        <translation>प्रत्येक मान प्रदर्शित करें</translation>
+        <translation type="vanished">प्रत्येक मान प्रदर्शित करें</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>Tags</source>
-        <translation>टैग्स</translation>
+        <translation type="vanished">टैग्स</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>खोज और आंकड़ों के लिए फ़ोल्डर टैग करें</translation>
+        <translation type="vanished">खोज और आंकड़ों के लिए फ़ोल्डर टैग करें</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>इस फ़ोल्डर में टैग जोड़ें</translation>
+        <translation type="vanished">इस फ़ोल्डर में टैग जोड़ें</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>फ़ोल्डर को टैग करें</translation>
+        <translation type="vanished">फ़ोल्डर को टैग करें</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>वर्तमान फ़ोल्डर और टैग्स</translation>
+        <translation type="vanished">वर्तमान फ़ोल्डर और टैग्स</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Select a tag</source>
-        <translation>एक टैग चुनें</translation>
+        <translation type="vanished">एक टैग चुनें</translation>
     </message>
     <message>
-        <location line="+20"/>
-        <location line="+24"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-144"/>
         <source>Select a folder</source>
-        <translation>एक फ़ोल्डर चुनें</translation>
+        <translation type="vanished">एक फ़ोल्डर चुनें</translation>
     </message>
     <message>
-        <location line="-107"/>
         <source>Existing tags</source>
-        <translation>मौजूदा टैग्स</translation>
+        <translation type="vanished">मौजूदा टैग्स</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>टैग्स संग्रहीत करने वाली फ़ाइल को पुनः लोड करें</translation>
+        <translation type="vanished">टैग्स संग्रहीत करने वाली फ़ाइल को पुनः लोड करें</translation>
     </message>
     <message>
-        <location line="+1017"/>
         <source>Link name</source>
-        <translation>लिंक नाम</translation>
+        <translation type="vanished">लिंक नाम</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Create link</source>
-        <translation>लिंक बनाएं</translation>
+        <translation type="vanished">लिंक बनाएं</translation>
     </message>
     <message>
-        <location line="-595"/>
         <source>Catalog Links</source>
-        <translation>कैटलॉग लिंक्स</translation>
+        <translation type="vanished">कैटलॉग लिंक्स</translation>
     </message>
     <message>
-        <location line="-3461"/>
-        <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>बाहर रखने के लिए पथ या नाम</translation>
+        <translation type="vanished">बाहर रखने के लिए पथ या नाम</translation>
     </message>
     <message>
-        <location line="+1139"/>
         <source>Linked</source>
-        <translation>लिंक्ड</translation>
+        <translation type="vanished">लिंक्ड</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Unlinked</source>
-        <translation>अनलिंक्ड</translation>
+        <translation type="vanished">अनलिंक्ड</translation>
     </message>
     <message>
-        <location line="+161"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-41"/>
-        <location line="+8"/>
-        <location line="+7"/>
-        <location line="+3"/>
-        <location line="+31"/>
-        <location line="+7"/>
-        <location line="+10"/>
-        <location line="+7"/>
-        <location line="+5"/>
         <source>Export</source>
-        <translation>निर्यात</translation>
+        <translation type="vanished">निर्यात</translation>
     </message>
     <message>
-        <location line="+297"/>
         <source>Update catalogs</source>
-        <translation>कैटलॉग अपडेट करें</translation>
+        <translation type="vanished">कैटलॉग अपडेट करें</translation>
     </message>
     <message>
         <source>Replicate directories</source>
         <translation type="vanished">निर्देशिकाएँ प्रतिलिपि करें</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
-        <location line="+1272"/>
-        <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>बैकअप पूर्वावलोकन</translation>
+        <translation type="vanished">बैकअप पूर्वावलोकन</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1293"/>
-        <location line="+283"/>
-        <location line="+993"/>
-        <location line="+14"/>
         <source>Run Backup</source>
-        <translation>बैकअप चलाएँ</translation>
+        <translation type="vanished">बैकअप चलाएँ</translation>
     </message>
     <message>
-        <location line="+76"/>
-        <location line="+53"/>
         <source>Load Catalogs</source>
-        <translation>कैटलॉग लोड करें</translation>
+        <translation type="vanished">कैटलॉग लोड करें</translation>
     </message>
     <message>
-        <location line="-37"/>
-        <location line="+53"/>
         <source>without links</source>
-        <translation>लिंक्स के बिना</translation>
+        <translation type="vanished">लिंक्स के बिना</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Strict copy</source>
-        <translation>सख्त प्रतिलिपि</translation>
+        <translation type="vanished">सख्त प्रतिलिपि</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Scan source drive directly</source>
-        <translation>स्रोत ड्राइव को सीधे स्कैन करें</translation>
+        <translation type="vanished">स्रोत ड्राइव को सीधे स्कैन करें</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-78"/>
         <source>On conflict</source>
-        <translation>विरोध पर</translation>
+        <translation type="vanished">विरोध पर</translation>
     </message>
     <message>
-        <location line="+11"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2419"/>
-        <location line="+1658"/>
         <source>Skip</source>
-        <translation>छोड़ें</translation>
+        <translation type="vanished">छोड़ें</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Rename oldest</source>
-        <translation>सबसे पुराने का नाम बदलें</translation>
+        <translation type="vanished">सबसे पुराने का नाम बदलें</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+486"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-362"/>
         <source>Settings</source>
-        <translation>सेटिंग्स</translation>
+        <translation type="vanished">सेटिंग्स</translation>
     </message>
     <message>
-        <location line="+521"/>
-        <location line="+29"/>
         <source>Version</source>
-        <translation>संस्करण</translation>
+        <translation type="vanished">संस्करण</translation>
     </message>
     <message>
-        <location line="+29"/>
         <source>Release Notes</source>
-        <translation>रिलीज़ नोट्स</translation>
+        <translation type="vanished">रिलीज़ नोट्स</translation>
     </message>
     <message>
-        <location line="-437"/>
-        <location line="+57"/>
         <source>(Changing requires to restart)</source>
-        <translation>(बदलाव के लिए पुनः आरंभ की आवश्यकता)</translation>
+        <translation type="vanished">(बदलाव के लिए पुनः आरंभ की आवश्यकता)</translation>
     </message>
     <message>
-        <location line="-371"/>
         <source>Data mode &quot;Memory&quot;</source>
-        <translation>डेटा मोड &quot;मेमोरी&quot;</translation>
+        <translation type="vanished">डेटा मोड &quot;मेमोरी&quot;</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Select and read folder</source>
-        <translation>फ़ोल्डर चुनें और पढ़ें</translation>
+        <translation type="vanished">फ़ोल्डर चुनें और पढ़ें</translation>
     </message>
     <message>
-        <location line="+132"/>
         <source>Preload last catalogs</source>
-        <translation>अंतिम कैटलॉग प्रीलोड करें</translation>
+        <translation type="vanished">अंतिम कैटलॉग प्रीलोड करें</translation>
     </message>
     <message>
-        <location line="-13"/>
         <source>Start up</source>
-        <translation>स्टार्ट अप</translation>
+        <translation type="vanished">स्टार्ट अप</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>Back up</source>
-        <translation>बैकअप</translation>
+        <translation type="vanished">बैकअप</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Data mode &quot;SQLite local file&quot;</source>
-        <translation>डेटा मोड &quot;SQLite स्थानीय फ़ाइल&quot;</translation>
+        <translation type="vanished">डेटा मोड &quot;SQLite स्थानीय फ़ाइल&quot;</translation>
     </message>
     <message>
-        <location line="-3473"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>चयन उपकरण ट्री पर विकल्प लागू करें।</translation>
+        <translation type="vanished">चयन उपकरण ट्री पर विकल्प लागू करें।</translation>
     </message>
     <message>
-        <location line="+1493"/>
         <source>Type of source</source>
-        <translation>सोर्स का प्रकार</translation>
+        <translation type="vanished">सोर्स का प्रकार</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Local drive</source>
-        <translation>स्थानीय ड्राइव</translation>
+        <translation type="vanished">स्थानीय ड्राइव</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Samba share</source>
-        <translation>सांबा शेयर</translation>
+        <translation type="vanished">सांबा शेयर</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>IP address</source>
-        <translation>IP पता</translation>
+        <translation type="vanished">IP पता</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>Username</source>
-        <translation>उपयोगकर्ता नाम</translation>
+        <translation type="vanished">उपयोगकर्ता नाम</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Connection settings</source>
-        <translation>कनेक्शन सेटिंग्स</translation>
+        <translation type="vanished">कनेक्शन सेटिंग्स</translation>
     </message>
     <message>
-        <location line="-101"/>
         <source>Verify connection</source>
-        <translation>कनेक्शन सत्यापित करें</translation>
+        <translation type="vanished">कनेक्शन सत्यापित करें</translation>
     </message>
     <message>
         <source>BackUp</source>
@@ -3945,19 +3292,16 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">डिवाइस के लिए बैकअप लिंक्स</translation>
     </message>
     <message>
-        <location line="+811"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reload links and refresh statistics for the selected device.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;चयनित उपकरण के लिए लिंक्स को पुनः लोड करें और आंकड़े रीफ्रेश करें।&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;चयनित उपकरण के लिए लिंक्स को पुनः लोड करें और आंकड़े रीफ्रेश करें।&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+265"/>
         <source>Create new link</source>
-        <translation>नया लिंक बनाएं</translation>
+        <translation type="vanished">नया लिंक बनाएं</translation>
     </message>
     <message>
-        <location line="-193"/>
         <source>Coverage</source>
-        <translation>कवरेज</translation>
+        <translation type="vanished">कवरेज</translation>
     </message>
     <message>
         <source>Load Source Catalogs</source>
@@ -3968,193 +3312,131 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">टार्गेट कैटलॉग लोड करें</translation>
     </message>
     <message>
-        <location line="+1021"/>
         <source>File list display</source>
-        <translation>फ़ाइल सूची प्रदर्शन</translation>
+        <translation type="vanished">फ़ाइल सूची प्रदर्शन</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>If enabled, the sorting will respect case sensitive sorting, so as to have this order AA, AB, AC, Aa, Ab, Ac</source>
-        <translation>यदि सक्षम है, तो सॉर्टिंग केस सेंसिटिव सॉर्टिंग का सम्मान करेगी, जैसे AA, AB, AC, Aa, Ab, Ac क्रम में</translation>
+        <translation type="vanished">यदि सक्षम है, तो सॉर्टिंग केस सेंसिटिव सॉर्टिंग का सम्मान करेगी, जैसे AA, AB, AC, Aa, Ab, Ac क्रम में</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>File sorting is Case Sensitive</source>
-        <translation>फ़ाइल सॉर्टिंग केस सेंसिटिव है</translation>
+        <translation type="vanished">फ़ाइल सॉर्टिंग केस सेंसिटिव है</translation>
     </message>
     <message>
-        <location line="+880"/>
         <source>Documentation</source>
-        <translation>दस्तावेज़</translation>
+        <translation type="vanished">दस्तावेज़</translation>
     </message>
     <message>
-        <location line="-830"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>संग्रह डेटा एक SQLite .db फ़ाइल में सेव किया जाता है।</translation>
+        <translation type="vanished">संग्रह डेटा एक SQLite .db फ़ाइल में सेव किया जाता है।</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+184"/>
         <source>Apply</source>
-        <translation>लागू करें</translation>
+        <translation type="vanished">लागू करें</translation>
     </message>
     <message>
-        <location line="-154"/>
         <source>Select and open database file</source>
-        <translation>डेटाबेस फ़ाइल चुनें और खोलें</translation>
+        <translation type="vanished">डेटाबेस फ़ाइल चुनें और खोलें</translation>
     </message>
     <message>
-        <location line="+219"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>&quot;फ़ाइल&quot; मोड में संग्रह को कनवर्ट और खोलने के लिए निर्यात करें।</translation>
+        <translation type="vanished">&quot;फ़ाइल&quot; मोड में संग्रह को कनवर्ट और खोलने के लिए निर्यात करें।</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+545"/>
         <source>Export to Memory mode (csv)</source>
-        <translation>मेमोरी मोड में निर्यात (csv)</translation>
+        <translation type="vanished">मेमोरी मोड में निर्यात (csv)</translation>
     </message>
     <message>
-        <location line="-374"/>
-        <location line="+364"/>
         <source>Export to SQLite file</source>
-        <translation>SQLite फ़ाइल में निर्यात</translation>
+        <translation type="vanished">SQLite फ़ाइल में निर्यात</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Data mode &quot;Hosted database&quot;</source>
-        <translation>डेटा मोड &quot;होस्ट किया गया डेटाबेस&quot;</translation>
+        <translation type="vanished">डेटा मोड &quot;होस्ट किया गया डेटाबेस&quot;</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>संग्रह डेटा स्थानीय या रिमोट सर्वर पर होस्ट किए गए डेटाबेस में सेव किया जाता है।</translation>
+        <translation type="vanished">संग्रह डेटा स्थानीय या रिमोट सर्वर पर होस्ट किए गए डेटाबेस में सेव किया जाता है।</translation>
     </message>
     <message>
-        <location line="+163"/>
         <source>Apply and restart</source>
-        <translation>लागू करें और पुनः आरंभ करें</translation>
+        <translation type="vanished">लागू करें और पुनः आरंभ करें</translation>
     </message>
     <message>
-        <location line="+264"/>
         <source>Select a theme</source>
-        <translation>एक थीम चुनें</translation>
+        <translation type="vanished">एक थीम चुनें</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Desktop Theme</source>
         <extracomment>Using desktop theme</extracomment>
-        <translation>डेस्कटॉप थीम</translation>
+        <translation type="vanished">डेस्कटॉप थीम</translation>
     </message>
     <message>
-        <location line="-17"/>
         <source>Theme</source>
-        <translation>थीम</translation>
+        <translation type="vanished">थीम</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>(requires to restart)</source>
-        <translation>(पुनः आरंभ की आवश्यकता)</translation>
+        <translation type="vanished">(पुनः आरंभ की आवश्यकता)</translation>
     </message>
     <message>
-        <location line="-7"/>
         <source>Language</source>
-        <translation>भाषा</translation>
+        <translation type="vanished">भाषा</translation>
     </message>
     <message>
-        <location line="-831"/>
         <source>Collection folder</source>
-        <translation>संग्रह फ़ोल्डर</translation>
+        <translation type="vanished">संग्रह फ़ोल्डर</translation>
     </message>
     <message>
-        <location line="-144"/>
-        <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>एक अलग संग्रह फ़ोल्डर चुनें</translation>
+        <translation type="vanished">एक अलग संग्रह फ़ोल्डर चुनें</translation>
     </message>
     <message>
-        <location line="-349"/>
         <source>Other Settings</source>
-        <translation>अन्य सेटिंग्स</translation>
+        <translation type="vanished">अन्य सेटिंग्स</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location line="+152"/>
-        <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>संग्रह फ़ोल्डर खोलें</translation>
+        <translation type="vanished">संग्रह फ़ोल्डर खोलें</translation>
     </message>
     <message>
-        <location line="-336"/>
         <source>Open</source>
-        <translation>खोलें</translation>
+        <translation type="vanished">खोलें</translation>
     </message>
     <message>
-        <location line="-1259"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-677"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+480"/>
         <source>Open file</source>
-        <translation>फ़ाइल खोलें</translation>
+        <translation type="vanished">फ़ाइल खोलें</translation>
     </message>
     <message>
-        <location line="+1598"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-211"/>
-        <location line="+103"/>
-        <location line="+71"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
-        <location line="+109"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+42"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Open folder</source>
-        <translation>फ़ोल्डर खोलें</translation>
+        <translation type="vanished">फ़ोल्डर खोलें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-62"/>
-        <location line="+68"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+64"/>
         <source>Copy folder path</source>
-        <translation>फ़ोल्डर पथ कॉपी करें</translation>
+        <translation type="vanished">फ़ोल्डर पथ कॉपी करें</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>फ़ाइल का पूर्ण पथ कॉपी करें</translation>
+        <translation type="vanished">फ़ाइल का पूर्ण पथ कॉपी करें</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name with extension</source>
-        <translation>एक्सटेंशन के साथ फ़ाइल नाम कॉपी करें</translation>
+        <translation type="vanished">एक्सटेंशन के साथ फ़ाइल नाम कॉपी करें</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name without extension</source>
-        <translation>एक्सटेंशन के बिना फ़ाइल नाम कॉपी करें</translation>
+        <translation type="vanished">एक्सटेंशन के बिना फ़ाइल नाम कॉपी करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-8214"/>
-        <location line="+709"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1294"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+607"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-654"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/device.cpp" line="+2"/>
         <location filename="../core/search.cpp" line="-7"/>
         <source>Name</source>
         <translation>नाम</translation>
     </message>
     <message>
-        <location line="-999"/>
-        <location line="+9046"/>
-        <location line="+53"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1174"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+20"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Date</source>
         <translation>दिनांक</translation>
@@ -4168,87 +3450,58 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">इस संग्रह के लिए डायरेक्टरी चुनें</translation>
     </message>
     <message>
-        <location line="-6274"/>
-        <location line="+2406"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total Size</source>
-        <translation>कुल आकार</translation>
+        <translation type="vanished">कुल आकार</translation>
     </message>
     <message>
-        <location line="-1440"/>
-        <location line="+1610"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+742"/>
         <source>Source Path</source>
-        <translation>सोर्स पथ</translation>
+        <translation type="vanished">सोर्स पथ</translation>
     </message>
     <message>
-        <location line="-1526"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-725"/>
-        <location line="+694"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+9"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+7"/>
         <source>File Type</source>
         <translation>फ़ाइल प्रकार</translation>
     </message>
     <message>
-        <location line="+3612"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+5"/>
-        <location line="+7"/>
         <source>File Size</source>
-        <translation>फ़ाइल आकार</translation>
+        <translation type="vanished">फ़ाइल आकार</translation>
     </message>
     <message>
-        <location line="-3065"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>लेबल</translation>
+        <translation type="vanished">लेबल</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>FileSystem</source>
-        <translation>फ़ाइल सिस्टम</translation>
+        <translation type="vanished">फ़ाइल सिस्टम</translation>
     </message>
     <message>
-        <location line="+2741"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+4"/>
         <source>Total</source>
-        <translation>कुल</translation>
+        <translation type="vanished">कुल</translation>
     </message>
     <message>
-        <location line="-3611"/>
         <source>Free</source>
-        <translation>मुक्त</translation>
+        <translation type="vanished">मुक्त</translation>
     </message>
     <message>
-        <location line="+804"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+3"/>
         <source>Serial Number</source>
-        <translation>सीरियल नंबर</translation>
+        <translation type="vanished">सीरियल नंबर</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Build Date</source>
-        <translation>निर्माण दिनांक</translation>
+        <translation type="vanished">निर्माण दिनांक</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1316"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>कैटलॉग पहले से ही इस वर्चुअल उपकरण को असाइन किया गया है।</translation>
+        <translation type="vanished">कैटलॉग पहले से ही इस वर्चुअल उपकरण को असाइन किया गया है।</translation>
     </message>
     <message>
-        <location line="+37"/>
         <source>Do you want to unassign this catalog from this virtual device?</source>
-        <translation>क्या आप इस कैटलॉग को इस वर्चुअल उपकरण से अनासाइन करना चाहते हैं?</translation>
+        <translation type="vanished">क्या आप इस कैटलॉग को इस वर्चुअल उपकरण से अनासाइन करना चाहते हैं?</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>Deletion failed</source>
-        <translation>डिलीट असफल</translation>
+        <translation type="vanished">डिलीट असफल</translation>
     </message>
     <message>
         <source>This catalog has no immediate sub-directories to split by.</source>
@@ -4265,52 +3518,42 @@ This operation cannot be undone.</source>
 इस ऑपरेशन को पूर्ववत नहीं किया जा सकता।</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
-        <translation>विभाजन विफल: कोई कैटलॉग नहीं बनाया गया।</translation>
+        <translation type="vanished">विभाजन विफल: कोई कैटलॉग नहीं बनाया गया।</translation>
     </message>
     <message>
-        <location line="-23"/>
         <source>Verify file types before splitting?</source>
-        <translation>विभाजन से पहले फ़ाइल प्रकार सत्यापित करें?</translation>
+        <translation type="vanished">विभाजन से पहले फ़ाइल प्रकार सत्यापित करें?</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File types in the catalog may be based on file extensions only. Running a verification reads each file from disk and ensures the split uses accurate types. The device must be connected.</source>
-        <translation>कैटलॉग में फ़ाइल प्रकार केवल फ़ाइल एक्सटेंशन पर आधारित हो सकते हैं। सत्यापन चलाने से प्रत्येक फ़ाइल डिस्क से पढ़ी जाती है और यह सुनिश्चित होता है कि विभाजन सटीक प्रकारों का उपयोग करता है। उपकरण कनेक्टेड होना चाहिए।</translation>
+        <translation type="vanished">कैटलॉग में फ़ाइल प्रकार केवल फ़ाइल एक्सटेंशन पर आधारित हो सकते हैं। सत्यापन चलाने से प्रत्येक फ़ाइल डिस्क से पढ़ी जाती है और यह सुनिश्चित होता है कि विभाजन सटीक प्रकारों का उपयोग करता है। उपकरण कनेक्टेड होना चाहिए।</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Verify then Split</source>
-        <translation>सत्यापित करें और विभाजित करें</translation>
+        <translation type="vanished">सत्यापित करें और विभाजित करें</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Split without verifying</source>
-        <translation>सत्यापन के बिना विभाजित करें</translation>
+        <translation type="vanished">सत्यापन के बिना विभाजित करें</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>The device must be connected to verify file types.</source>
-        <translation>फ़ाइल प्रकार सत्यापित करने के लिए उपकरण कनेक्टेड होना चाहिए।</translation>
+        <translation type="vanished">फ़ाइल प्रकार सत्यापित करने के लिए उपकरण कनेक्टेड होना चाहिए।</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>MIME verification failed: %1
 Split was not performed.</source>
-        <translation>MIME सत्यापन विफल: %1
+        <translation type="vanished">MIME सत्यापन विफल: %1
 विभाजन नहीं किया गया।</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;इस संग्रह का एक स्नैपशॉट रिकॉर्ड किया गया:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;कैटलॉग&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;फ़ाइलों की संख्या: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (जोड़ा गया: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;कुल फ़ाइल आकार: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (जोड़ा गया: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;स्टोरेज&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;स्टोरेज मुक्त स्थान: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (जोड़ा गया: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;स्टोरेज कुल स्थान: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (जोड़ा गया: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;इस संग्रह का एक स्नैपशॉट रिकॉर्ड किया गया:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;कैटलॉग&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;फ़ाइलों की संख्या: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (जोड़ा गया: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;कुल फ़ाइल आकार: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (जोड़ा गया: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;स्टोरेज&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;स्टोरेज मुक्त स्थान: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (जोड़ा गया: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;स्टोरेज कुल स्थान: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (जोड़ा गया: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+328"/>
         <source>There is already a Catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>इस नाम के साथ पहले से ही एक कैटलॉग है:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">इस नाम के साथ पहले से ही एक कैटलॉग है:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
         <source>There is already a Storage with this ID.&lt;b&gt;</source>
@@ -4321,315 +3564,209 @@ Split was not performed.</source>
         <translation type="vanished">एक अलग ID चुनें और फिर से कोशिश करें।</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>A Catalog in the Physical group can only be set under a Storage or this group. Select a Storage in this group.&lt;br/&gt;&lt;br/&gt;To use this catalog under a device in a virtual group, use the Assign command.&lt;b&gt;</source>
-        <translation>फिजिकल ग्रुप में एक कैटलॉग केवल एक स्टोरेज या इस ग्रुप के तहत सेट किया जा सकता है। इस ग्रुप में एक स्टोरेज चुनें।&lt;br/&gt;&lt;br/&gt;इस कैटलॉग को वर्चुअल ग्रुप में किसी उपकरण के तहत उपयोग करने के लिए, असाइन कमांड का उपयोग करें।&lt;b&gt;</translation>
+        <translation type="vanished">फिजिकल ग्रुप में एक कैटलॉग केवल एक स्टोरेज या इस ग्रुप के तहत सेट किया जा सकता है। इस ग्रुप में एक स्टोरेज चुनें।&lt;br/&gt;&lt;br/&gt;इस कैटलॉग को वर्चुअल ग्रुप में किसी उपकरण के तहत उपयोग करने के लिए, असाइन कमांड का उपयोग करें।&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>स्टोरेज पथ बदल गया है।</translation>
+        <translation type="vanished">स्टोरेज पथ बदल गया है।</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+1658"/>
         <source>Old path:</source>
-        <translation>पुराना पथ:</translation>
+        <translation type="vanished">पुराना पथ:</translation>
     </message>
     <message>
-        <location line="-1657"/>
-        <location line="+1658"/>
         <source>New path:</source>
-        <translation>नया पथ:</translation>
+        <translation type="vanished">नया पथ:</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>How should the catalog indexes be updated?</source>
-        <translation>कैटलॉग अनुक्रमणिका को कैसे अपडेट किया जाना चाहिए?</translation>
+        <translation type="vanished">कैटलॉग अनुक्रमणिका को कैसे अपडेट किया जाना चाहिए?</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>पथ मूल बदलें</translation>
+        <translation type="vanished">पथ मूल बदलें</translation>
     </message>
     <message>
         <source>Full re-scan</source>
         <translation type="vanished">पूर्ण पुनः स्कैन</translation>
     </message>
     <message>
-        <location line="-1591"/>
         <source>Another storage already uses this ID.</source>
-        <translation>एक अन्य स्टोरेज पहले से ही इस ID का उपयोग कर रहा है।</translation>
+        <translation type="vanished">एक अन्य स्टोरेज पहले से ही इस ID का उपयोग कर रहा है।</translation>
     </message>
     <message>
-        <location line="+303"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Parent ID</source>
-        <translation>पैरेंट ID</translation>
+        <translation type="vanished">पैरेंट ID</translation>
     </message>
     <message>
-        <location line="-2240"/>
         <source>External ID</source>
-        <translation>बाहरी ID</translation>
+        <translation type="vanished">बाहरी ID</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Number of files</source>
-        <translation>फ़ाइलों की संख्या</translation>
+        <translation type="vanished">फ़ाइलों की संख्या</translation>
     </message>
     <message>
-        <location line="-492"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Free space</source>
-        <translation>मुक्त स्थान</translation>
+        <translation type="vanished">मुक्त स्थान</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total space</source>
-        <translation>कुल स्थान</translation>
+        <translation type="vanished">कुल स्थान</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Date updated</source>
-        <translation>अपडेट दिनांक</translation>
+        <translation type="vanished">अपडेट दिनांक</translation>
     </message>
     <message>
-        <location line="-493"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Group ID</source>
-        <translation>ग्रुप ID</translation>
+        <translation type="vanished">ग्रुप ID</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="-4"/>
         <source>Catalog ID</source>
         <translation>कैटलॉग ID</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Parent storage</source>
-        <translation>पैरेंट स्टोरेज</translation>
+        <translation type="vanished">पैरेंट स्टोरेज</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Fulldevice</source>
-        <translation>पूर्ण उपकरण</translation>
+        <translation type="vanished">पूर्ण उपकरण</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Loaded</source>
-        <translation>लोड दिनांक</translation>
+        <translation type="vanished">लोड दिनांक</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>App Version</source>
-        <translation>ऐप संस्करण</translation>
+        <translation type="vanished">ऐप संस्करण</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Path</source>
-        <translation>फ़ाइल पथ</translation>
+        <translation type="vanished">फ़ाइल पथ</translation>
     </message>
     <message>
-        <location line="+275"/>
         <source>Indexing - Start: %1 | End: %2 | Duration: %3</source>
-        <translation>अनुक्रमण - प्रारंभ: %1 | अंत: %2 | अवधि: %3</translation>
+        <translation type="vanished">अनुक्रमण - प्रारंभ: %1 | अंत: %2 | अवधि: %3</translation>
     </message>
     <message>
-        <location line="+407"/>
         <source>Save changes to the definition of the catalog?&lt;br/&gt;</source>
-        <translation>कैटलॉग की परिभाषा में परिवर्तन सेव करें?&lt;br/&gt;</translation>
+        <translation type="vanished">कैटलॉग की परिभाषा में परिवर्तन सेव करें?&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>field</source>
-        <translation>फ़ील्ड</translation>
+        <translation type="vanished">फ़ील्ड</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>previous value</source>
-        <translation>पिछला मान</translation>
+        <translation type="vanished">पिछला मान</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>new value</source>
-        <translation>नया मान</translation>
+        <translation type="vanished">नया मान</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Include Hidden</source>
-        <translation>छुपी हुई शामिल करें</translation>
+        <translation type="vanished">छुपी हुई शामिल करें</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Is Full Device</source>
-        <translation>पूर्ण उपकरण है</translation>
+        <translation type="vanished">पूर्ण उपकरण है</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>(The catalog must be updated to reflect these changes)</source>
-        <translation>(इन परिवर्तनों को प्रतिबिंबित करने के लिए कैटलॉग को अपडेट करना होगा)</translation>
+        <translation type="vanished">(इन परिवर्तनों को प्रतिबिंबित करने के लिए कैटलॉग को अपडेट करना होगा)</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>The catalog source path changed.</source>
-        <translation>कैटलॉग स्रोत पथ बदल गया है।</translation>
+        <translation type="vanished">कैटलॉग स्रोत पथ बदल गया है।</translation>
     </message>
     <message>
-        <location line="-1650"/>
-        <location line="+1658"/>
         <source>Full re-index</source>
-        <translation>पूर्ण पुनः अनुक्रमण</translation>
+        <translation type="vanished">पूर्ण पुनः अनुक्रमण</translation>
     </message>
     <message>
-        <location line="-2249"/>
         <source>This catalog has no immediate subfolders to split by.</source>
-        <translation>इस कैटलॉग में विभाजन के लिए कोई तत्काल उप-फ़ोल्डर नहीं हैं।</translation>
+        <translation type="vanished">इस कैटलॉग में विभाजन के लिए कोई तत्काल उप-फ़ोल्डर नहीं हैं।</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>कैटलॉग &quot;%1&quot; विभाजित करें?
+        <translation type="vanished">कैटलॉग &quot;%1&quot; विभाजित करें?
 
 इससे %2 नए कैटलॉग बनेंगे (प्रत्येक उप-फ़ोल्डर के लिए एक और मूल फ़ाइलों के लिए एक) और मूल हटा दिया जाएगा।
 इस ऑपरेशन को पूर्ववत नहीं किया जा सकता।</translation>
     </message>
     <message>
-        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
-        <translation>नए मानदंडों के साथ कैटलॉग सामग्री अपडेट करें?
+        <translation type="vanished">नए मानदंडों के साथ कैटलॉग सामग्री अपडेट करें?
 </translation>
     </message>
     <message>
-        <location line="+86"/>
         <source>Select the csv file to be imported</source>
-        <translation>आयात की जाने वाली csv फ़ाइल चुनें</translation>
+        <translation type="vanished">आयात की जाने वाली csv फ़ाइल चुनें</translation>
     </message>
     <message>
-        <location line="+17"/>
-        <location line="+90"/>
         <source>No catalog found.</source>
-        <translation>कोई कैटलॉग नहीं मिला।</translation>
+        <translation type="vanished">कोई कैटलॉग नहीं मिला।</translation>
     </message>
     <message>
-        <location line="-76"/>
         <source>A file was found, but could not be loaded</source>
-        <translation>एक फ़ाइल मिली, लेकिन लोड नहीं हो सकी</translation>
+        <translation type="vanished">एक फ़ाइल मिली, लेकिन लोड नहीं हो सकी</translation>
     </message>
     <message>
-        <location line="+449"/>
         <source>Catalog updated: </source>
-        <translation>कैटलॉग अपडेट किया गया: </translation>
+        <translation type="vanished">कैटलॉग अपडेट किया गया: </translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+22"/>
-        <location line="+17"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Path: </source>
-        <translation>पथ: </translation>
+        <translation type="vanished">पथ: </translation>
     </message>
     <message>
-        <location line="-100"/>
-        <location line="+39"/>
         <source>Number of files: </source>
-        <translation>फ़ाइलों की संख्या: </translation>
+        <translation type="vanished">फ़ाइलों की संख्या: </translation>
     </message>
     <message>
-        <location line="-39"/>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+37"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+24"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+19"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+64"/>
-        <location line="+1"/>
-        <location line="+1"/>
         <source>(added: </source>
-        <translation>(जोड़ा गया: </translation>
+        <translation type="vanished">(जोड़ा गया: </translation>
     </message>
     <message>
-        <location line="-171"/>
-        <location line="+39"/>
         <source>Total file size: </source>
-        <translation>कुल फ़ाइल आकार: </translation>
+        <translation type="vanished">कुल फ़ाइल आकार: </translation>
     </message>
     <message>
-        <location line="-27"/>
-        <location line="+39"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Storage updated: </source>
-        <translation>स्टोरेज अपडेट किया गया: </translation>
+        <translation type="vanished">स्टोरेज अपडेट किया गया: </translation>
     </message>
     <message>
-        <location line="-81"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Used Space: </source>
-        <translation>उपयोग किया गया स्थान: </translation>
+        <translation type="vanished">उपयोग किया गया स्थान: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Free Space: </source>
-        <translation>मुक्त स्थान: </translation>
+        <translation type="vanished">मुक्त स्थान: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Total Space: </source>
-        <translation>कुल स्थान: </translation>
+        <translation type="vanished">कुल स्थान: </translation>
     </message>
     <message>
-        <location line="-137"/>
         <source>Catalog created: </source>
-        <translation>कैटलॉग बनाया गया: </translation>
+        <translation type="vanished">कैटलॉग बनाया गया: </translation>
     </message>
     <message>
-        <location line="+77"/>
         <source>&lt;table&gt;&lt;br/&gt;Selected active catalogs from &lt;b&gt;%1&lt;/b&gt; are updated.&amp;nbsp;&lt;br/&gt;</source>
-        <translation>&lt;table&gt;&lt;br/&gt;&lt;b&gt;%1&lt;/b&gt; से चयनित सक्रिय कैटलॉग अपडेट किए गए हैं।&amp;nbsp;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;br/&gt;&lt;b&gt;%1&lt;/b&gt; से चयनित सक्रिय कैटलॉग अपडेट किए गए हैं।&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
-        <translation>क्या आप प्रत्येक कैटलॉग के लिए अपडेट का सारांश चाहते हैं?</translation>
+        <translation type="vanished">क्या आप प्रत्येक कैटलॉग के लिए अपडेट का सारांश चाहते हैं?</translation>
     </message>
     <message>
         <source>Upgraded collection to v2.0.</source>
@@ -4640,414 +3777,312 @@ This operation cannot be undone.</source>
         <translation type="vanished">चयनित डिवाइस एक कैटलॉग होना चाहिए। एक अलग डिवाइस ID के साथ कोशिश करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1990"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Used space</source>
-        <translation>उपयोग किया गया स्थान</translation>
+        <translation type="vanished">उपयोग किया गया स्थान</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-199"/>
         <source>All device records</source>
-        <translation>सभी उपकरण रिकॉर्ड</translation>
+        <translation type="vanished">सभी उपकरण रिकॉर्ड</translation>
     </message>
     <message>
-        <location line="+187"/>
         <source>of</source>
-        <translation>का</translation>
+        <translation type="vanished">का</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5212"/>
-        <location line="+1555"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>परिभाषित करें कि खोज टेक्स्ट का उपयोग केवल फ़ाइल नामों, या फ़ोल्डर पथों, या दोनों में देखने के लिए किया जाना चाहिए।</translation>
+        <translation type="vanished">परिभाषित करें कि खोज टेक्स्ट का उपयोग केवल फ़ाइल नामों, या फ़ोल्डर पथों, या दोनों में देखने के लिए किया जाना चाहिए।</translation>
     </message>
     <message>
-        <location line="-2283"/>
-        <location line="+3"/>
         <source>Define how the search text should be used.</source>
-        <translation>परिभाषित करें कि खोज टेक्स्ट का उपयोग कैसे किया जाना चाहिए।</translation>
+        <translation type="vanished">परिभाषित करें कि खोज टेक्स्ट का उपयोग कैसे किया जाना चाहिए।</translation>
     </message>
     <message>
-        <location line="+4886"/>
-        <location line="+2073"/>
         <source>Include Hidden files</source>
-        <translation>छुपी हुई फ़ाइलें शामिल करें</translation>
+        <translation type="vanished">छुपी हुई फ़ाइलें शामिल करें</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Follow symbolic links</source>
-        <translation>प्रतीकात्मक लिंक्स का अनुसरण करें</translation>
+        <translation type="vanished">प्रतीकात्मक लिंक्स का अनुसरण करें</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>पथ के आधार पर कैटलॉग नाम जेनरेट करें।</translation>
+        <translation type="vanished">पथ के आधार पर कैटलॉग नाम जेनरेट करें।</translation>
     </message>
     <message>
-        <location line="-7348"/>
         <source>Reset all filters</source>
-        <translation>सभी फ़िल्टर रीसेट करें</translation>
+        <translation type="vanished">सभी फ़िल्टर रीसेट करें</translation>
     </message>
     <message>
-        <location line="+10629"/>
         <source>About</source>
-        <translation>के बारे में</translation>
+        <translation type="vanished">के बारे में</translation>
     </message>
     <message>
-        <location line="-425"/>
         <source>Auto-backup catalogs</source>
-        <translation>ऑटो-बैकअप कैटलॉग</translation>
+        <translation type="vanished">ऑटो-बैकअप कैटलॉग</translation>
     </message>
     <message>
-        <location line="+662"/>
         <source>Keep records of files and size for Statistics</source>
-        <translation>आंकड़ों के लिए फ़ाइलों और आकार के रिकॉर्ड रखें</translation>
+        <translation type="vanished">आंकड़ों के लिए फ़ाइलों और आकार के रिकॉर्ड रखें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-876"/>
-        <location line="+11"/>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-115"/>
         <source>GiB</source>
-        <translation>GiB</translation>
+        <translation type="vanished">GiB</translation>
     </message>
     <message>
-        <location line="-44"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+8"/>
         <source>KiB</source>
-        <translation>KiB</translation>
+        <translation type="vanished">KiB</translation>
     </message>
     <message>
-        <location line="-12"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>MiB</source>
-        <translation>MiB</translation>
+        <translation type="vanished">MiB</translation>
     </message>
     <message>
-        <location line="-391"/>
         <source>Explore folder</source>
-        <translation>फ़ोल्डर अन्वेषण</translation>
+        <translation type="vanished">फ़ोल्डर अन्वेषण</translation>
     </message>
     <message>
-        <location line="+250"/>
-        <location line="+600"/>
         <source>MOVE</source>
-        <translation>स्थानांतरित करें</translation>
+        <translation type="vanished">स्थानांतरित करें</translation>
     </message>
     <message>
-        <location line="-599"/>
         <source>Move this file to the trash?</source>
-        <translation>इस फ़ाइल को ट्रैश में भेजें?</translation>
+        <translation type="vanished">इस फ़ाइल को ट्रैश में भेजें?</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <location line="+64"/>
         <source>Information</source>
-        <translation>जानकारी</translation>
+        <translation type="vanished">जानकारी</translation>
     </message>
     <message>
-        <location line="-54"/>
         <source>Moving a folder to Trash is not available.</source>
-        <translation>फ़ोल्डर को ट्रैश में भेजना उपलब्ध नहीं है।</translation>
+        <translation type="vanished">फ़ोल्डर को ट्रैश में भेजना उपलब्ध नहीं है।</translation>
     </message>
     <message>
-        <location line="-770"/>
-        <location line="+13"/>
-        <location line="+803"/>
-        <location line="+575"/>
         <source>DELETE</source>
-        <translation>डिलीट करें</translation>
+        <translation type="vanished">डिलीट करें</translation>
     </message>
     <message>
-        <location line="-574"/>
         <source>Delete this file?</source>
-        <translation>इस फ़ाइल को डिलीट करें?</translation>
+        <translation type="vanished">इस फ़ाइल को डिलीट करें?</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Deleting a folder is not available.</source>
-        <translation>फ़ोल्डर को डिलीट करना उपलब्ध नहीं है।</translation>
+        <translation type="vanished">फ़ोल्डर को डिलीट करना उपलब्ध नहीं है।</translation>
     </message>
     <message>
-        <location line="+46"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-8"/>
         <source>TiB</source>
-        <translation>TiB</translation>
+        <translation type="vanished">TiB</translation>
     </message>
     <message>
-        <location line="-7"/>
-        <location line="+11"/>
-        <location line="+30"/>
         <source>Bytes</source>
-        <translation>बाइट्स</translation>
+        <translation type="vanished">बाइट्स</translation>
     </message>
     <message>
-        <location line="+385"/>
         <source>Select first a process to be applied to all results below.</source>
-        <translation>पहले नीचे दिए गए सभी परिणामों पर लागू होने वाली प्रक्रिया चुनें।</translation>
+        <translation type="vanished">पहले नीचे दिए गए सभी परिणामों पर लागू होने वाली प्रक्रिया चुनें।</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-977"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+15"/>
         <source>Results exported to the collection folder:</source>
-        <translation>परिणाम संग्रह फ़ोल्डर में निर्यात किए गए:</translation>
+        <translation type="vanished">परिणाम संग्रह फ़ोल्डर में निर्यात किए गए:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Results exported a new Catalog:</source>
-        <translation>परिणाम एक नए कैटलॉग में निर्यात किए गए:</translation>
+        <translation type="vanished">परिणाम एक नए कैटलॉग में निर्यात किए गए:</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Move all %1 files (%2) from these results to trash?</source>
-        <translation>इन परिणामों से सभी %1 फ़ाइलें (%2) को ट्रैश में भेजें?</translation>
+        <translation type="vanished">इन परिणामों से सभी %1 फ़ाइलें (%2) को ट्रैश में भेजें?</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Problem moving file: </source>
-        <translation>फ़ाइल स्थानांतरित करने में समस्या: </translation>
+        <translation type="vanished">फ़ाइल स्थानांतरित करने में समस्या: </translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>%1 files were moved to trash, out of %2 files from the results.</source>
-        <translation>परिणामों की %2 फ़ाइलों में से %1 फ़ाइलें ट्रैश में भेजी गईं।</translation>
+        <translation type="vanished">परिणामों की %2 फ़ाइलों में से %1 फ़ाइलें ट्रैश में भेजी गईं।</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Moving a list of folders to Trash is not available.</source>
-        <translation>फ़ोल्डर की सूची को ट्रैश में भेजना उपलब्ध नहीं है।</translation>
+        <translation type="vanished">फ़ोल्डर की सूची को ट्रैश में भेजना उपलब्ध नहीं है।</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Delete permanently all %1 files (%2) from these results?</source>
-        <translation>इन परिणामों से सभी %1 फ़ाइलें (%2) को स्थायी रूप से डिलीट करें?</translation>
+        <translation type="vanished">इन परिणामों से सभी %1 फ़ाइलें (%2) को स्थायी रूप से डिलीट करें?</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>%1 files were deleted, out of %2 files from the results.</source>
-        <translation>परिणामों की %2 फ़ाइलों में से %1 फ़ाइलें डिलीट की गईं।</translation>
+        <translation type="vanished">परिणामों की %2 फ़ाइलों में से %1 फ़ाइलें डिलीट की गईं।</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Deleting a list of folders is not available.</source>
-        <translation>फ़ोल्डर की सूची को डिलीट करना उपलब्ध नहीं है।</translation>
+        <translation type="vanished">फ़ोल्डर की सूची को डिलीट करना उपलब्ध नहीं है।</translation>
     </message>
     <message>
-        <location line="+47"/>
         <source>Matched</source>
-        <translation>मेल खाए</translation>
+        <translation type="vanished">मेल खाए</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mismatched</source>
-        <translation>मेल नहीं खाए</translation>
+        <translation type="vanished">मेल नहीं खाए</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Calculated</source>
-        <translation>गणना की गई</translation>
+        <translation type="vanished">गणना की गई</translation>
     </message>
     <message>
-        <location line="+46"/>
         <source>Updated</source>
-        <translation>अपडेट किए गए</translation>
+        <translation type="vanished">अपडेट किए गए</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skipped</source>
-        <translation>छोड़े गए</translation>
+        <translation type="vanished">छोड़े गए</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Create a catalog from these results?&lt;br/&gt;- Yes: create a &lt;b&gt;Catalog&lt;/b&gt; to store the results and use it to refine your search,&lt;br/&gt;- No:  export results to a &lt;b&gt;csv file&lt;/b&gt;.</source>
-        <translation>इन परिणामों से एक कैटलॉग बनाएं?&lt;br/&gt;- हाँ: परिणामों को संग्रहीत करने के लिए एक &lt;b&gt;कैटलॉग&lt;/b&gt; बनाएं और इसे अपनी खोज को परिष्कृत करने के लिए उपयोग करें,&lt;br/&gt;- नहीं: परिणामों को &lt;b&gt;csv फ़ाइल&lt;/b&gt; में निर्यात करें।</translation>
+        <translation type="vanished">इन परिणामों से एक कैटलॉग बनाएं?&lt;br/&gt;- हाँ: परिणामों को संग्रहीत करने के लिए एक &lt;b&gt;कैटलॉग&lt;/b&gt; बनाएं और इसे अपनी खोज को परिष्कृत करने के लिए उपयोग करें,&lt;br/&gt;- नहीं: परिणामों को &lt;b&gt;csv फ़ाइल&lt;/b&gt; में निर्यात करें।</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>search_results</source>
-        <translation>खोज_परिणाम</translation>
+        <translation type="vanished">खोज_परिणाम</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Search Results</source>
-        <translation>खोज परिणाम</translation>
+        <translation type="vanished">खोज परिणाम</translation>
     </message>
     <message>
-        <location line="+204"/>
         <source>Text Phrase selected</source>
-        <translation>टेक्स्ट वाक्य चयनित</translation>
+        <translation type="vanished">टेक्स्ट वाक्य चयनित</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Phrase</source>
-        <translation>टेक्स्ट वाक्य</translation>
+        <translation type="vanished">टेक्स्ट वाक्य</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Criteria</source>
-        <translation>टेक्स्ट मानदंड</translation>
+        <translation type="vanished">टेक्स्ट मानदंड</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Search In</source>
-        <translation>टेक्स्ट खोज में</translation>
+        <translation type="vanished">टेक्स्ट खोज में</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Case Sensitive</source>
-        <translation>केस सेंसिटिव</translation>
+        <translation type="vanished">केस सेंसिटिव</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Exclude</source>
-        <translation>टेक्स्ट बाहर करें</translation>
+        <translation type="vanished">टेक्स्ट बाहर करें</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Criteria selected</source>
-        <translation>फ़ाइल मानदंड चयनित</translation>
+        <translation type="vanished">फ़ाइल मानदंड चयनित</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Type selected</source>
-        <translation>फ़ाइल प्रकार चयनित</translation>
+        <translation type="vanished">फ़ाइल प्रकार चयनित</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>File Size selected</source>
-        <translation>फ़ाइल आकार चयनित</translation>
+        <translation type="vanished">फ़ाइल आकार चयनित</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min</source>
-        <translation>फ़ाइल आकार न्यूनतम</translation>
+        <translation type="vanished">फ़ाइल आकार न्यूनतम</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min Unit</source>
-        <translation>फ़ाइल आकार न्यूनतम इकाई</translation>
+        <translation type="vanished">फ़ाइल आकार न्यूनतम इकाई</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max</source>
-        <translation>फ़ाइल आकार अधिकतम</translation>
+        <translation type="vanished">फ़ाइल आकार अधिकतम</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max Unit</source>
-        <translation>फ़ाइल आकार अधिकतम इकाई</translation>
+        <translation type="vanished">फ़ाइल आकार अधिकतम इकाई</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified selected</source>
-        <translation>संशोधित दिनांक चयनित</translation>
+        <translation type="vanished">संशोधित दिनांक चयनित</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Min</source>
-        <translation>संशोधित दिनांक न्यूनतम</translation>
+        <translation type="vanished">संशोधित दिनांक न्यूनतम</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Max</source>
-        <translation>संशोधित दिनांक अधिकतम</translation>
+        <translation type="vanished">संशोधित दिनांक अधिकतम</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates selected</source>
-        <translation>डुप्लिकेट चयनित</translation>
+        <translation type="vanished">डुप्लिकेट चयनित</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>डुप्लिकेट नाम</translation>
+        <translation type="vanished">डुप्लिकेट नाम</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>डुप्लिकेट आकार</translation>
+        <translation type="vanished">डुप्लिकेट आकार</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>डुप्लिकेट संशोधित दिनांक</translation>
+        <translation type="vanished">डुप्लिकेट संशोधित दिनांक</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences selected</source>
-        <translation>अंतर चयनित</translation>
+        <translation type="vanished">अंतर चयनित</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Name</source>
-        <translation>अंतर नाम</translation>
+        <translation type="vanished">अंतर नाम</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Size</source>
-        <translation>अंतर आकार</translation>
+        <translation type="vanished">अंतर आकार</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Date Modified</source>
-        <translation>अंतर संशोधित दिनांक</translation>
+        <translation type="vanished">अंतर संशोधित दिनांक</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Catalogs</source>
-        <translation>अंतर कैटलॉग</translation>
+        <translation type="vanished">अंतर कैटलॉग</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Folders selected</source>
-        <translation>फ़ोल्डर चयनित</translation>
+        <translation type="vanished">फ़ोल्डर चयनित</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Show Folders</source>
-        <translation>फ़ोल्डर दिखाएं</translation>
+        <translation type="vanished">फ़ोल्डर दिखाएं</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Tag selected</source>
-        <translation>टैग चयनित</translation>
+        <translation type="vanished">टैग चयनित</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Selected Location</source>
-        <translation>चयनित स्थान</translation>
+        <translation type="vanished">चयनित स्थान</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Storage</source>
-        <translation>चयनित स्टोरेज</translation>
+        <translation type="vanished">चयनित स्टोरेज</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Catalog</source>
-        <translation>चयनित कैटलॉग</translation>
+        <translation type="vanished">चयनित कैटलॉग</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Catalog selected</source>
-        <translation>खोज कैटलॉग चयनित</translation>
+        <translation type="vanished">खोज कैटलॉग चयनित</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Folder selected</source>
-        <translation>खोज फ़ोल्डर चयनित</translation>
+        <translation type="vanished">खोज फ़ोल्डर चयनित</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Folder</source>
-        <translation>चयनित फ़ोल्डर</translation>
+        <translation type="vanished">चयनित फ़ोल्डर</translation>
     </message>
     <message>
         <source>Search Directory selected</source>
@@ -5058,19 +4093,16 @@ This operation cannot be undone.</source>
         <translation type="vanished">चयनित डायरेक्टरी</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Device ID List</source>
-        <translation>चयनित उपकरण ID सूची</translation>
+        <translation type="vanished">चयनित उपकरण ID सूची</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-665"/>
         <source>Always keep one back of each catalog</source>
-        <translation>हमेशा प्रत्येक कैटलॉग का एक बैकअप रखें</translation>
+        <translation type="vanished">हमेशा प्रत्येक कैटलॉग का एक बैकअप रखें</translation>
     </message>
     <message>
-        <location line="-5024"/>
         <source>Used</source>
-        <translation>उपयोग किया गया</translation>
+        <translation type="vanished">उपयोग किया गया</translation>
     </message>
     <message>
         <source>Remove this directory</source>
@@ -5081,519 +4113,369 @@ This operation cannot be undone.</source>
         <translation type="vanished">बाहर करने के लिए निर्देशिका चुनें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the folder to be cataloged in this new catalog</source>
-        <translation>इस नए कैटलॉग में कैटलॉग किया जाने वाला फ़ोल्डर चुनें</translation>
+        <translation type="vanished">इस नए कैटलॉग में कैटलॉग किया जाने वाला फ़ोल्डर चुनें</translation>
     </message>
     <message>
-        <location line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
         <source>Select the folder to exclude</source>
-        <translation>बाहर करने के लिए फ़ोल्डर चुनें</translation>
+        <translation type="vanished">बाहर करने के लिए फ़ोल्डर चुनें</translation>
     </message>
     <message>
-        <location line="-77"/>
-        <location line="+103"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+35"/>
         <source>Remove</source>
-        <translation>हटाएँ</translation>
+        <translation type="vanished">हटाएँ</translation>
     </message>
     <message>
-        <location line="+48"/>
         <source>Provide a name for this new catalog.&lt;br/&gt;</source>
-        <translation>इस नए कैटलॉग के लिए एक नाम प्रदान करें।&lt;br/&gt;</translation>
+        <translation type="vanished">इस नए कैटलॉग के लिए एक नाम प्रदान करें।&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>इस नए कैटलॉग के लिए एक पथ प्रदान करें।&lt;br/&gt;</translation>
+        <translation type="vanished">इस नए कैटलॉग के लिए एक पथ प्रदान करें।&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>इस नए कैटलॉग के लिए एक स्टोरेज चुनें।&lt;br/&gt;(बाएं पैनल और ड्रॉपडाउन सूची में चयन)</translation>
+        <translation type="vanished">इस नए कैटलॉग के लिए एक स्टोरेज चुनें।&lt;br/&gt;(बाएं पैनल और ड्रॉपडाउन सूची में चयन)</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>The source folder does not exist.</source>
-        <translation>स्रोत फ़ोल्डर मौजूद नहीं है।</translation>
+        <translation type="vanished">स्रोत फ़ोल्डर मौजूद नहीं है।</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>इस नाम के साथ पहले से ही एक कैटलॉग है:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">इस नाम के साथ पहले से ही एक कैटलॉग है:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-940"/>
         <source>Choose a different name and try again.</source>
-        <translation>एक अलग नाम चुनें और फिर से कोशिश करें।</translation>
+        <translation type="vanished">एक अलग नाम चुनें और फिर से कोशिश करें।</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+5580"/>
         <source>Check at start up</source>
-        <translation>स्टार्ट अप पर जांचें</translation>
+        <translation type="vanished">स्टार्ट अप पर जांचें</translation>
     </message>
     <message>
         <source>Include Hidden Files</source>
         <translation type="vanished">छुपी हुई फ़ाइलें शामिल करें</translation>
     </message>
     <message>
-        <location line="-4643"/>
         <source>Save</source>
-        <translation>सेव करें</translation>
+        <translation type="vanished">सेव करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Katalog में आपका स्वागत है!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;यह पहली बार चलाया जा रहा है।&lt;br/&gt;&lt;br/&gt;निम्नलिखित सेटिंग्स लागू की गई हैं:&lt;br/&gt; - भाषा: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - थीम: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;आप इन्हें टैब %3 में बदल सकते हैं।</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Katalog में आपका स्वागत है!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;यह पहली बार चलाया जा रहा है।&lt;br/&gt;&lt;br/&gt;निम्नलिखित सेटिंग्स लागू की गई हैं:&lt;br/&gt; - भाषा: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - थीम: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;आप इन्हें टैब %3 में बदल सकते हैं।</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1112"/>
         <source>Snapshot</source>
-        <translation>स्नैपशॉट</translation>
+        <translation type="vanished">स्नैपशॉट</translation>
     </message>
     <message>
-        <location line="+3285"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-144"/>
-        <location line="+347"/>
-        <location line="+764"/>
         <source>Source</source>
-        <translation>स्रोत</translation>
+        <translation type="vanished">स्रोत</translation>
     </message>
     <message>
-        <location line="-3246"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update all the catalogs that are active, if the device is available.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;यदि उपकरण उपलब्ध है तो सभी सक्रिय कैटलॉग को अपडेट करें।&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;यदि उपकरण उपलब्ध है तो सभी सक्रिय कैटलॉग को अपडेट करें।&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1289"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Import a list of volumes from VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;VVV से वॉल्यूम की सूची आयात करें&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;VVV से वॉल्यूम की सूची आयात करें&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-200"/>
-        <location line="+3286"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
-        <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
-        <location line="+107"/>
-        <location line="+9"/>
-        <location line="+127"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-96"/>
-        <location line="+18"/>
-        <location line="+49"/>
         <source>Cancel</source>
-        <translation>रद्द करें</translation>
+        <translation type="vanished">रद्द करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+441"/>
         <source>This is version: v%1 &lt;br/&gt;&lt;br/&gt;A new version is available: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Find the list of new features in the &lt;a href=&apos;%3&apos;&gt;Release Notes&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Do you want to download it?</source>
-        <translation>यह संस्करण है: v%1 &lt;br/&gt;&lt;br/&gt;एक नया संस्करण उपलब्ध है: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; नई सुविधाओं की सूची &lt;a href=&apos;%3&apos;&gt;रिलीज़ नोट्स&lt;/a&gt; में देखें&lt;br/&gt;&lt;br/&gt;क्या आप इसे डाउनलोड करना चाहते हैं?</translation>
+        <translation type="vanished">यह संस्करण है: v%1 &lt;br/&gt;&lt;br/&gt;एक नया संस्करण उपलब्ध है: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; नई सुविधाओं की सूची &lt;a href=&apos;%3&apos;&gt;रिलीज़ नोट्स&lt;/a&gt; में देखें&lt;br/&gt;&lt;br/&gt;क्या आप इसे डाउनलोड करना चाहते हैं?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-3664"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1158"/>
         <source>Storage ID</source>
-        <translation>स्टोरेज ID</translation>
+        <translation type="vanished">स्टोरेज ID</translation>
     </message>
     <message>
-        <location line="-895"/>
-        <location line="+991"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update the selected catalog&apos;s files, if the device is available&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;यदि उपकरण उपलब्ध है तो चयनित कैटलॉग की फ़ाइलें अपडेट करें&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;यदि उपकरण उपलब्ध है तो चयनित कैटलॉग की फ़ाइलें अपडेट करें&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Directory</source>
         <translation type="vanished">डायरेक्टरी</translation>
     </message>
     <message>
-        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
-        <translation>खोज टेक्स्ट को _ - . , जैसे वर्णों से साफ़ करें</translation>
+        <translation type="vanished">खोज टेक्स्ट को _ - . , जैसे वर्णों से साफ़ करें</translation>
     </message>
     <message>
-        <location line="+1410"/>
         <source>Duplicates on</source>
-        <translation>डुप्लिकेट पर</translation>
+        <translation type="vanished">डुप्लिकेट पर</translation>
     </message>
     <message>
-        <location line="+95"/>
-        <location line="+709"/>
         <source>Date Modified</source>
-        <translation>संशोधित दिनांक</translation>
+        <translation type="vanished">संशोधित दिनांक</translation>
     </message>
     <message>
-        <location line="+8094"/>
         <source>Verify if a new version of Katalog is available when starting the app.</source>
-        <translation>ऐप शुरू करते समय सत्यापित करें कि Katalog का नया संस्करण उपलब्ध है।</translation>
+        <translation type="vanished">ऐप शुरू करते समय सत्यापित करें कि Katalog का नया संस्करण उपलब्ध है।</translation>
     </message>
     <message>
-        <location line="-6043"/>
         <source>Show/Hide search history</source>
-        <translation>खोज इतिहास दिखाएं/छुपाएं</translation>
+        <translation type="vanished">खोज इतिहास दिखाएं/छुपाएं</translation>
     </message>
     <message>
-        <location line="-4483"/>
         <source>Search criteria</source>
-        <translation>खोज मानदंड</translation>
+        <translation type="vanished">खोज मानदंड</translation>
     </message>
     <message>
-        <location line="+4008"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>टैग</translation>
+        <translation type="vanished">टैग</translation>
     </message>
     <message>
-        <location line="+147"/>
         <source>View more statitics about the results</source>
-        <translation>परिणामों के बारे में अधिक आंकड़े देखें</translation>
+        <translation type="vanished">परिणामों के बारे में अधिक आंकड़े देखें</translation>
     </message>
     <message>
-        <location line="+359"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1777"/>
-        <location line="+13"/>
         <source>Search history</source>
-        <translation>खोज इतिहास</translation>
+        <translation type="vanished">खोज इतिहास</translation>
     </message>
     <message>
         <source>&lt;br/&gt;&lt;br/&gt;On the next screen, pick an existing Collection folder or create a new one.</source>
         <translation type="vanished">&lt;br/&gt;&lt;br/&gt;अगली स्क्रीन पर, एक मौजूदा संग्रह फ़ोल्डर चुनें या नया बनाएं।</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-434"/>
         <source>Open existing...</source>
-        <translation>मौजूदा खोलें...</translation>
+        <translation type="vanished">मौजूदा खोलें...</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Create new...</source>
-        <translation>नया बनाएं...</translation>
+        <translation type="vanished">नया बनाएं...</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
         <source>Select the folder for this collection</source>
-        <translation>इस संग्रह के लिए फ़ोल्डर चुनें</translation>
+        <translation type="vanished">इस संग्रह के लिए फ़ोल्डर चुनें</translation>
     </message>
     <message>
-        <location line="+75"/>
-        <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>इस संग्रह के लिए डेटाबेस फ़ाइल चुनें या बनाएं</translation>
+        <translation type="vanished">इस संग्रह के लिए डेटाबेस फ़ाइल चुनें या बनाएं</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+6"/>
         <source>Database files (*.db)</source>
-        <translation>डेटाबेस फ़ाइलें (*.db)</translation>
+        <translation type="vanished">डेटाबेस फ़ाइलें (*.db)</translation>
     </message>
     <message>
-        <location line="+36"/>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
-        <translation>डेटाबेस फ़ाइल खोलने में विफल: %1</translation>
+        <translation type="vanished">डेटाबेस फ़ाइल खोलने में विफल: %1</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;br/&gt;&lt;b&gt;Ready to create a file catalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;&lt;b&gt;फ़ाइल कैटलॉग बनाने के लिए तैयार:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;फ़ाइल कैटलॉग बनाने के लिए तैयार:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- एक पूरी ड्राइव या फ़ोल्डर चुनें, &lt;br/&gt;2- विकल्प चुनें, और &lt;br/&gt;3- &apos;बनाएं&apos; पर क्लिक करें&lt;br/&gt;</translation>
+        <translation type="vanished">1- एक पूरी ड्राइव या फ़ोल्डर चुनें, &lt;br/&gt;2- विकल्प चुनें, और &lt;br/&gt;3- &apos;बनाएं&apos; पर क्लिक करें&lt;br/&gt;</translation>
     </message>
     <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation type="vanished">1- एक पूरी ड्राइव या डायरेक्टरी चुनें, &lt;br/&gt;2- विकल्प चुनें, और &lt;br/&gt;3- &apos;बनाएं&apos; पर क्लिक करें&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
         <source>Show/Hide search criteria</source>
-        <translation>खोज मानदंड दिखाएं/छुपाएं</translation>
+        <translation type="vanished">खोज मानदंड दिखाएं/छुपाएं</translation>
     </message>
     <message>
-        <location line="-353"/>
         <source>Search in connected drives</source>
-        <translation>कनेक्टेड ड्राइव में खोजें</translation>
+        <translation type="vanished">कनेक्टेड ड्राइव में खोजें</translation>
     </message>
     <message>
-        <location line="-36"/>
         <source>Search in file catalogs</source>
-        <translation>फ़ाइल कैटलॉग में खोजें</translation>
+        <translation type="vanished">फ़ाइल कैटलॉग में खोजें</translation>
     </message>
     <message>
-        <location line="+1198"/>
         <source>exclude</source>
-        <translation>बाहर करें</translation>
+        <translation type="vanished">बाहर करें</translation>
     </message>
     <message>
-        <location line="+4590"/>
         <source>is full device</source>
-        <translation>पूर्ण उपकरण है</translation>
+        <translation type="vanished">पूर्ण उपकरण है</translation>
     </message>
     <message>
-        <location line="+1695"/>
         <source>catalog is for the full device</source>
-        <translation>कैटलॉग पूर्ण उपकरण के लिए है</translation>
+        <translation type="vanished">कैटलॉग पूर्ण उपकरण के लिए है</translation>
     </message>
     <message>
-        <location line="-5438"/>
-        <location line="+706"/>
         <source>Choose to search duplicates based on the next criteria</source>
-        <translation>अगले मानदंडों के आधार पर डुप्लिकेट खोजने के लिए चुनें</translation>
+        <translation type="vanished">अगले मानदंडों के आधार पर डुप्लिकेट खोजने के लिए चुनें</translation>
     </message>
     <message>
-        <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>परिणामों को फ़िल्टर करने के लिए टैग्स का उपयोग करने के लिए चुनें</translation>
+        <translation type="vanished">परिणामों को फ़िल्टर करने के लिए टैग्स का उपयोग करने के लिए चुनें</translation>
     </message>
     <message>
-        <location line="-3297"/>
         <source>case sensitive</source>
-        <translation>केस सेंसिटिव</translation>
+        <translation type="vanished">केस सेंसिटिव</translation>
     </message>
     <message>
-        <location line="-3"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The results should match exactly the text (sensitive to capitalization of letters)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;परिणामों को सटीक रूप से टेक्स्ट से मेल खाना चाहिए (अक्षरों के बड़े-छोटे अक्षरों के लिए संवेदनशील)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;परिणामों को सटीक रूप से टेक्स्ट से मेल खाना चाहिए (अक्षरों के बड़े-छोटे अक्षरों के लिए संवेदनशील)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+9284"/>
-        <location line="+23"/>
         <source>Preload last selected catalogs at start-up to accelerate next search</source>
-        <translation>अगली खोज को तेज़ करने के लिए स्टार्ट-अप पर अंतिम चयनित कैटलॉग प्रीलोड करें</translation>
+        <translation type="vanished">अगली खोज को तेज़ करने के लिए स्टार्ट-अप पर अंतिम चयनित कैटलॉग प्रीलोड करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
-        <translation>फ़ाइल को ट्रैश में भेजें</translation>
+        <translation type="vanished">फ़ाइल को ट्रैश में भेजें</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location line="+33"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-2"/>
-        <location line="+739"/>
-        <location line="+64"/>
-        <location line="+536"/>
-        <location line="+39"/>
         <source>Confirmation</source>
-        <translation>पुष्टि</translation>
+        <translation type="vanished">पुष्टि</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+3"/>
-        <location line="+35"/>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-627"/>
-        <location line="+64"/>
         <source>Warning</source>
-        <translation>चेतावनी</translation>
+        <translation type="vanished">चेतावनी</translation>
     </message>
     <message>
-        <location line="-41"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-67"/>
         <source>Moved to trash:&lt;br/&gt;</source>
-        <translation>ट्रैश में भेजा गया:&lt;br/&gt;</translation>
+        <translation type="vanished">ट्रैश में भेजा गया:&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Move to trash failed.</source>
-        <translation>ट्रैश में भेजना असफल।</translation>
+        <translation type="vanished">ट्रैश में भेजना असफल।</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+61"/>
         <source>Deleted.</source>
-        <translation>डिलीट हो गया।</translation>
+        <translation type="vanished">डिलीट हो गया।</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Failed to delete.</source>
-        <translation>डिलीट करने में असफल।</translation>
+        <translation type="vanished">डिलीट करने में असफल।</translation>
     </message>
     <message>
-        <location line="-182"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-214"/>
         <source>Delete file</source>
-        <translation>फ़ाइल डिलीट करें</translation>
+        <translation type="vanished">फ़ाइल डिलीट करें</translation>
     </message>
     <message>
-        <location line="+138"/>
         <source>Move
 %1
 to the trash?</source>
-        <translation>%1
+        <translation type="vanished">%1
 को ट्रैश में भेजें?</translation>
     </message>
     <message>
-        <location line="+33"/>
         <source>&lt;span style=&apos;color:red;&apos;&gt;DELETE&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</source>
-        <translation>&lt;span style=&apos;color:red;&apos;&gt;डिलीट&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
+        <translation type="vanished">&lt;span style=&apos;color:red;&apos;&gt;डिलीट&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
     </message>
     <message>
-        <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>इस फ़ोल्डर को टैग करें</translation>
+        <translation type="vanished">इस फ़ोल्डर को टैग करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
         <source>Selection</source>
-        <translation>चयन</translation>
+        <translation type="vanished">चयन</translation>
     </message>
     <message>
-        <location line="-249"/>
-        <location line="+25"/>
-        <location line="+6650"/>
-        <location line="+25"/>
         <source>Expand 1 level, 2 levels, or collapse</source>
-        <translation>1 स्तर, 2 स्तर विस्तार करें, या संकुचित करें</translation>
+        <translation type="vanished">1 स्तर, 2 स्तर विस्तार करें, या संकुचित करें</translation>
     </message>
     <message>
-        <location line="+1885"/>
         <source>all records</source>
-        <translation>सभी रिकॉर्ड</translation>
+        <translation type="vanished">सभी रिकॉर्ड</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+36"/>
         <source>updates only</source>
-        <translation>केवल अपडेट</translation>
+        <translation type="vanished">केवल अपडेट</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>snapshots only</source>
-        <translation>केवल स्नैपशॉट</translation>
+        <translation type="vanished">केवल स्नैपशॉट</translation>
     </message>
     <message>
-        <location line="-5967"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
-        <location line="+5743"/>
         <source>Device</source>
-        <translation>उपकरण</translation>
+        <translation type="vanished">उपकरण</translation>
     </message>
     <message>
         <source>Delete selected</source>
         <translation type="vanished">चयनित को डिलीट करें</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>as Source</source>
-        <translation>स्रोत के रूप में</translation>
+        <translation type="vanished">स्रोत के रूप में</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>as Target</source>
-        <translation>लक्ष्य के रूप में</translation>
+        <translation type="vanished">लक्ष्य के रूप में</translation>
     </message>
     <message>
-        <location line="+660"/>
         <source>Select Source catalog</source>
-        <translation>स्रोत कैटलॉग चुनें</translation>
+        <translation type="vanished">स्रोत कैटलॉग चुनें</translation>
     </message>
     <message>
-        <location line="+53"/>
         <source>Select Target catalog</source>
-        <translation>लक्ष्य कैटलॉग चुनें</translation>
+        <translation type="vanished">लक्ष्य कैटलॉग चुनें</translation>
     </message>
     <message>
-        <location line="+522"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>संग्रह डेटा कंप्यूटर पर स्थानीय रूप से .idx या .csv फ़ाइलों में सेव किया जाता है।</translation>
+        <translation type="vanished">संग्रह डेटा कंप्यूटर पर स्थानीय रूप से .idx या .csv फ़ाइलों में सेव किया जाता है।</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>The database is in Memory only (RAM).</source>
-        <translation>डेटाबेस केवल मेमोरी (RAM) में है।</translation>
+        <translation type="vanished">डेटाबेस केवल मेमोरी (RAM) में है।</translation>
     </message>
     <message>
-        <location line="+797"/>
         <source>Katalog Colors</source>
         <extracomment>With some custom colors, for desktop light or dark theme.</extracomment>
-        <translation>Katalog रंग</translation>
+        <translation type="vanished">Katalog रंग</translation>
     </message>
     <message>
-        <location line="+107"/>
         <source>Language &amp; Theme</source>
-        <translation>भाषा और थीम</translation>
+        <translation type="vanished">भाषा और थीम</translation>
     </message>
     <message>
-        <location line="-1221"/>
         <source>Open Settings file</source>
-        <translation>सेटिंग्स फ़ाइल खोलें</translation>
+        <translation type="vanished">सेटिंग्स फ़ाइल खोलें</translation>
     </message>
     <message>
-        <location line="-2781"/>
         <source>Display folders</source>
-        <translation>फ़ोल्डर प्रदर्शित करें</translation>
+        <translation type="vanished">फ़ोल्डर प्रदर्शित करें</translation>
     </message>
     <message>
         <source>and all sub-folders</source>
         <translation type="vanished">और सभी उप-फ़ोल्डर</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Order folders first</source>
-        <translation>पहले फ़ोल्डर क्रम में</translation>
+        <translation type="vanished">पहले फ़ोल्डर क्रम में</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+151"/>
         <source>Copy folder name</source>
-        <translation>फ़ोल्डर नाम कॉपी करें</translation>
+        <translation type="vanished">फ़ोल्डर नाम कॉपी करें</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Move folder to Trash</source>
-        <translation>फ़ोल्डर को ट्रैश में भेजें</translation>
+        <translation type="vanished">फ़ोल्डर को ट्रैश में भेजें</translation>
     </message>
     <message>
-        <location line="+547"/>
-        <location filename="../core/search.cpp" line="+1"/>
+        <location line="+1"/>
         <source>orderValue</source>
         <translation>क्रम मान</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1664"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-244"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Device Type</source>
-        <translation>उपकरण प्रकार</translation>
+        <translation type="vanished">उपकरण प्रकार</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-356"/>
         <source>The selected catalog contains more than %1 files.&lt;br/&gt;It may take several minutes to open.&lt;br/&gt;Continue?</source>
-        <translation>चयनित कैटलॉग में %1 से अधिक फ़ाइलें हैं।&lt;br/&gt;इसे खोलने में कई मिनट लग सकते हैं।&lt;br/&gt;जारी रखें?</translation>
+        <translation type="vanished">चयनित कैटलॉग में %1 से अधिक फ़ाइलें हैं।&lt;br/&gt;इसे खोलने में कई मिनट लग सकते हैं।&lt;br/&gt;जारी रखें?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+4973"/>
-        <location line="+753"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="-2"/>
         <source>Memory</source>
-        <translation>मेमोरी</translation>
+        <translation type="vanished">मेमोरी</translation>
     </message>
     <message>
         <source>Use the Text criteria in the Search</source>
         <translation type="vanished">खोज में टेक्स्ट मानदंड का उपयोग करें</translation>
     </message>
     <message>
-        <location line="-8509"/>
         <source>Differences on</source>
-        <translation>अंतर पर</translation>
+        <translation type="vanished">अंतर पर</translation>
     </message>
     <message>
         <source>Catalog 1</source>
@@ -5604,53 +4486,40 @@ to the trash?</source>
         <translation type="vanished">कैटलॉग 2</translation>
     </message>
     <message>
-        <location line="-2236"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-439"/>
         <source>File name</source>
-        <translation>फ़ाइल नाम</translation>
+        <translation type="vanished">फ़ाइल नाम</translation>
     </message>
     <message>
-        <location line="+832"/>
         <source>File criteria</source>
-        <translation>फ़ाइल मानदंड</translation>
+        <translation type="vanished">फ़ाइल मानदंड</translation>
     </message>
     <message>
-        <location line="+2900"/>
         <source>Folder criteria</source>
-        <translation>फ़ोल्डर मानदंड</translation>
+        <translation type="vanished">फ़ोल्डर मानदंड</translation>
     </message>
     <message>
-        <location line="+4368"/>
         <source>Graphic Start Date</source>
-        <translation>ग्राफिक प्रारंभ दिनांक</translation>
+        <translation type="vanished">ग्राफिक प्रारंभ दिनांक</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>Select date</source>
-        <translation>दिनांक चुनें</translation>
+        <translation type="vanished">दिनांक चुनें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1017"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+263"/>
-        <location line="+594"/>
-        <location line="+14"/>
-        <location line="+20"/>
         <source>Include Metadata</source>
-        <translation>मेटाडेटा शामिल करें</translation>
+        <translation type="vanished">मेटाडेटा शामिल करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+272"/>
         <source>Local disk</source>
-        <translation>स्थानीय डिस्क</translation>
+        <translation type="vanished">स्थानीय डिस्क</translation>
     </message>
     <message>
         <source>The directory does not exist. Create it?</source>
         <translation type="vanished">डायरेक्टरी मौजूद नहीं है। इसे बनाएं?</translation>
     </message>
     <message>
-        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
-        <translation>डेटाबेस फ़ाइल मौजूद नहीं है। इसे बनाएं?</translation>
+        <translation type="vanished">डेटाबेस फ़ाइल मौजूद नहीं है। इसे बनाएं?</translation>
     </message>
     <message>
         <source>Collection Upgrade Required</source>
@@ -5701,358 +4570,245 @@ to the trash?</source>
         <translation type="vanished">एप्लिकेशन बंद करें</translation>
     </message>
     <message>
-        <location line="+345"/>
         <source>Select the database to open:</source>
-        <translation>खोलने के लिए डेटाबेस चुनें:</translation>
+        <translation type="vanished">खोलने के लिए डेटाबेस चुनें:</translation>
     </message>
     <message>
-        <location line="-244"/>
         <source>Select the database to create and open:</source>
-        <translation>बनाने और खोलने के लिए डेटाबेस चुनें:</translation>
+        <translation type="vanished">बनाने और खोलने के लिए डेटाबेस चुनें:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+58"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+6"/>
-        <location line="+399"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+319"/>
         <source>Catalogs with results</source>
-        <translation>परिणामों के साथ कैटलॉग</translation>
+        <translation type="vanished">परिणामों के साथ कैटलॉग</translation>
     </message>
     <message>
-        <location line="+71"/>
         <source>Some changes in the Storage device list have not been saved.&lt;br/&gt;Save and exit, discard and exit, or cancel exit?</source>
-        <translation>स्टोरेज उपकरण सूची में कुछ परिवर्तन सेव नहीं किए गए हैं।&lt;br/&gt;सेव करके बाहर निकलें, छोड़कर बाहर निकलें, या बाहर निकलना रद्द करें?</translation>
+        <translation type="vanished">स्टोरेज उपकरण सूची में कुछ परिवर्तन सेव नहीं किए गए हैं।&lt;br/&gt;सेव करके बाहर निकलें, छोड़कर बाहर निकलें, या बाहर निकलना रद्द करें?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+276"/>
         <source> Physical Group</source>
-        <translation> फिजिकल ग्रुप</translation>
+        <translation type="vanished"> फिजिकल ग्रुप</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Virtual device</source>
-        <translation>वर्चुअल उपकरण</translation>
+        <translation type="vanished">वर्चुअल उपकरण</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>इस टैग को हटाएं</translation>
+        <translation type="vanished">इस टैग को हटाएं</translation>
     </message>
     <message>
         <source>Catalog with results</source>
         <translation type="vanished">परिणामों के साथ कैटलॉग</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+432"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1222"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <location filename="../core/device.cpp" line="-1"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mapping Name</source>
-        <translation>मैपिंग नाम</translation>
+        <translation type="vanished">मैपिंग नाम</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Source ID</source>
-        <translation>स्रोत ID</translation>
+        <translation type="vanished">स्रोत ID</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2242"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Active</source>
-        <translation>सक्रिय</translation>
+        <translation type="vanished">सक्रिय</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+189"/>
         <source>Files</source>
-        <translation>फ़ाइलें</translation>
+        <translation type="vanished">फ़ाइलें</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+7"/>
         <source>Date Updated</source>
-        <translation>अपडेट दिनांक</translation>
+        <translation type="vanished">अपडेट दिनांक</translation>
     </message>
     <message>
-        <location line="-6"/>
         <source>Target ID</source>
-        <translation>लक्ष्य ID</translation>
+        <translation type="vanished">लक्ष्य ID</translation>
     </message>
     <message>
-        <location line="-1116"/>
-        <location line="+347"/>
-        <location line="+770"/>
         <source>Target</source>
-        <translation>लक्ष्य</translation>
+        <translation type="vanished">लक्ष्य</translation>
     </message>
     <message>
-        <location line="-1221"/>
-        <location line="+1290"/>
         <source>Run Archive</source>
-        <translation>आर्काइव चलाएँ</translation>
+        <translation type="vanished">आर्काइव चलाएँ</translation>
     </message>
     <message>
-        <location line="-1285"/>
-        <location line="+1288"/>
         <source>Preview Archive</source>
-        <translation>आर्काइव पूर्वावलोकन</translation>
+        <translation type="vanished">आर्काइव पूर्वावलोकन</translation>
     </message>
     <message>
-        <location line="-1273"/>
         <source>Invert (swap source and target)</source>
-        <translation>पलटें (स्रोत और लक्ष्य बदलें)</translation>
+        <translation type="vanished">पलटें (स्रोत और लक्ष्य बदलें)</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+114"/>
-        <location line="+236"/>
-        <location line="+467"/>
         <source>Select a mapping first.</source>
-        <translation>पहले एक लिंक चुनें।</translation>
+        <translation type="vanished">पहले एक लिंक चुनें।</translation>
     </message>
     <message>
-        <location line="-795"/>
-        <location line="+111"/>
-        <location line="+236"/>
         <source>Both source and target must be Catalog devices.</source>
-        <translation>स्रोत और लक्ष्य दोनों कैटलॉग उपकरण होने चाहिए।</translation>
+        <translation type="vanished">स्रोत और लक्ष्य दोनों कैटलॉग उपकरण होने चाहिए।</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+65"/>
         <source>Replicate</source>
-        <translation>प्रतिलिपि बनाएँ</translation>
+        <translation type="vanished">प्रतिलिपि बनाएँ</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location line="+347"/>
         <source>%1 not available</source>
-        <translation>%1 उपलब्ध नहीं</translation>
+        <translation type="vanished">%1 उपलब्ध नहीं</translation>
     </message>
     <message>
-        <location line="-336"/>
-        <location line="+93"/>
-        <location line="+255"/>
         <source>A catalog update is already in progress. Please wait and try again.</source>
-        <translation>कैटलॉग अपडेट पहले से चल रहा है। कृपया प्रतीक्षा करें और पुनः प्रयास करें।</translation>
+        <translation type="vanished">कैटलॉग अपडेट पहले से चल रहा है। कृपया प्रतीक्षा करें और पुनः प्रयास करें।</translation>
     </message>
     <message>
-        <location line="-293"/>
         <source>Created</source>
-        <translation>बनाया गया</translation>
+        <translation type="vanished">बनाया गया</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Already existing</source>
-        <translation>पहले से मौजूद</translation>
+        <translation type="vanished">पहले से मौजूद</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+666"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-361"/>
-        <location line="+47"/>
         <source>Errors</source>
-        <translation>त्रुटियाँ</translation>
+        <translation type="vanished">त्रुटियाँ</translation>
     </message>
     <message>
-        <location line="-232"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Move</source>
-        <translation>स्थानांतरित करें</translation>
+        <translation type="vanished">स्थानांतरित करें</translation>
     </message>
     <message>
-        <location line="-326"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Copy</source>
-        <translation>कॉपी करें</translation>
+        <translation type="vanished">कॉपी करें</translation>
     </message>
     <message>
-        <location line="-325"/>
-        <location line="+254"/>
         <source>Already in target</source>
-        <translation>पहले से लक्ष्य में</translation>
+        <translation type="vanished">पहले से लक्ष्य में</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+8"/>
         <source>%1s</source>
-        <translation>%1s</translation>
+        <translation type="vanished">%1s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1m %2s</source>
-        <translation>%1m %2s</translation>
+        <translation type="vanished">%1m %2s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1h %2m</source>
-        <translation>%1h %2m</translation>
+        <translation type="vanished">%1h %2m</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>Moving</source>
-        <translation>स्थानांतरण</translation>
+        <translation type="vanished">स्थानांतरण</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Copying</source>
-        <translation>प्रतिलिपि</translation>
+        <translation type="vanished">प्रतिलिपि</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+1"/>
         <source>%1</source>
-        <translation>%1</translation>
+        <translation type="vanished">%1</translation>
     </message>
     <message>
-        <location line="+74"/>
-        <location line="+143"/>
         <source>Status</source>
-        <translation>स्थिति</translation>
+        <translation type="vanished">स्थिति</translation>
     </message>
     <message>
-        <location line="-128"/>
         <source>Moved</source>
-        <translation>स्थानांतरित</translation>
+        <translation type="vanished">स्थानांतरित</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location line="+33"/>
         <source>Archived</source>
-        <translation>आर्काइव किया गया</translation>
+        <translation type="vanished">आर्काइव किया गया</translation>
     </message>
     <message>
-        <location line="-25"/>
-        <location line="+132"/>
         <source>Conflict</source>
-        <translation>विरोध</translation>
+        <translation type="vanished">विरोध</translation>
     </message>
     <message>
-        <location line="-124"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-173"/>
-        <location line="+64"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+73"/>
-        <location line="+35"/>
         <source>Error</source>
-        <translation>त्रुटि</translation>
+        <translation type="vanished">त्रुटि</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Report</source>
-        <translation>रिपोर्ट</translation>
+        <translation type="vanished">रिपोर्ट</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location line="+23"/>
         <source>Conflicts</source>
-        <translation>विरोध</translation>
+        <translation type="vanished">विरोध</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
-        <translation>अपर्याप्त डिस्क स्थान - आवश्यक: %1, उपलब्ध: %2, कमी: %3</translation>
+        <translation type="vanished">अपर्याप्त डिस्क स्थान - आवश्यक: %1, उपलब्ध: %2, कमी: %3</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Low target space: %1 remaining after operation</source>
-        <translation>लक्ष्य में कम स्थान: ऑपरेशन के बाद %1 शेष</translation>
+        <translation type="vanished">लक्ष्य में कम स्थान: ऑपरेशन के बाद %1 शेष</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>File Name</source>
-        <translation>फ़ाइल नाम</translation>
+        <translation type="vanished">फ़ाइल नाम</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source> — source &amp; target offline</source>
-        <translation> — स्रोत &amp; लक्ष्य ऑफ़लाइन</translation>
+        <translation type="vanished"> — स्रोत &amp; लक्ष्य ऑफ़लाइन</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — source offline</source>
-        <translation> — स्रोत ऑफ़लाइन</translation>
+        <translation type="vanished"> — स्रोत ऑफ़लाइन</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — target offline</source>
-        <translation> — लक्ष्य ऑफ़लाइन</translation>
+        <translation type="vanished"> — लक्ष्य ऑफ़लाइन</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Preview</source>
-        <translation>पूर्वावलोकन</translation>
+        <translation type="vanished">पूर्वावलोकन</translation>
     </message>
     <message>
-        <location line="+247"/>
         <source>Copy mode</source>
-        <translation>कॉपी मोड</translation>
+        <translation type="vanished">कॉपी मोड</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Source mode</source>
-        <translation>स्रोत मोड</translation>
+        <translation type="vanished">स्रोत मोड</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Size Diff.</source>
-        <translation>आकार अंतर</translation>
+        <translation type="vanished">आकार अंतर</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Size Diff.(%)</source>
-        <translation>आकार अंतर (%)</translation>
+        <translation type="vanished">आकार अंतर (%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.</source>
-        <translation>फ़ाइल अंतर</translation>
+        <translation type="vanished">फ़ाइल अंतर</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.(%)</source>
-        <translation>फ़ाइल अंतर (%)</translation>
+        <translation type="vanished">फ़ाइल अंतर (%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Diff.</source>
-        <translation>दिनांक अंतर</translation>
+        <translation type="vanished">दिनांक अंतर</translation>
     </message>
     <message>
-        <location line="+70"/>
         <source>Parent Device</source>
-        <translation>पैरेंट उपकरण</translation>
+        <translation type="vanished">पैरेंट उपकरण</translation>
     </message>
     <message>
-        <location line="+168"/>
         <source>Select a source catalog first.</source>
-        <translation>पहले स्रोत कैटलॉग चुनें।</translation>
+        <translation type="vanished">पहले स्रोत कैटलॉग चुनें।</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Select a target catalog first.</source>
-        <translation>पहले लक्ष्य कैटलॉग चुनें।</translation>
+        <translation type="vanished">पहले लक्ष्य कैटलॉग चुनें।</translation>
     </message>
     <message>
         <source>Populate the lists first (One or both device lists are empty).</source>
@@ -6075,164 +4831,125 @@ to the trash?</source>
         <translation type="vanished">खाली डिवाइस ID।</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Provide a mapping name.</source>
-        <translation>मैपिंग नाम प्रदान करें।</translation>
+        <translation type="vanished">मैपिंग नाम प्रदान करें।</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
-        <translation>एक अलग स्रोत या लक्ष्य चुनें (एक उपकरण को अपने आप पर मैप नहीं किया जा सकता)।</translation>
+        <translation type="vanished">एक अलग स्रोत या लक्ष्य चुनें (एक उपकरण को अपने आप पर मैप नहीं किया जा सकता)।</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-100"/>
         <source>Virtual Group</source>
-        <translation>वर्चुअल ग्रुप</translation>
+        <translation type="vanished">वर्चुअल ग्रुप</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>A Virtual device can only be added to another virtual device.&lt;br/&gt;</source>
-        <translation>एक वर्चुअल उपकरण केवल दूसरे वर्चुअल उपकरण में जोड़ा जा सकता है।&lt;br/&gt;</translation>
+        <translation type="vanished">एक वर्चुअल उपकरण केवल दूसरे वर्चुअल उपकरण में जोड़ा जा सकता है।&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+271"/>
-        <location line="+90"/>
         <source>Filelight</source>
-        <translation>फाइललाइट</translation>
+        <translation type="vanished">फाइललाइट</translation>
     </message>
     <message>
         <source>Split catalog by sub-directory</source>
         <translation type="vanished">उप-निर्देशिका द्वारा कैटलॉग विभाजित करें</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by subfolder</source>
-        <translation>उप-फ़ोल्डर द्वारा कैटलॉग विभाजित करें</translation>
+        <translation type="vanished">उप-फ़ोल्डर द्वारा कैटलॉग विभाजित करें</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Split catalog by file type</source>
-        <translation>फ़ाइल प्रकार द्वारा कैटलॉग विभाजित करें</translation>
+        <translation type="vanished">फ़ाइल प्रकार द्वारा कैटलॉग विभाजित करें</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Unassign this catalog</source>
-        <translation>इस कैटलॉग को अनासाइन करें</translation>
+        <translation type="vanished">इस कैटलॉग को अनासाइन करें</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Delete this catalog</source>
-        <translation>इस कैटलॉग को डिलीट करें</translation>
+        <translation type="vanished">इस कैटलॉग को डिलीट करें</translation>
     </message>
     <message>
-        <location line="+66"/>
         <source>Unassign this storage</source>
-        <translation>इस स्टोरेज को अनासाइन करें</translation>
+        <translation type="vanished">इस स्टोरेज को अनासाइन करें</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Delete this storage</source>
-        <translation>इस स्टोरेज को डिलीट करें</translation>
+        <translation type="vanished">इस स्टोरेज को डिलीट करें</translation>
     </message>
     <message>
-        <location line="+55"/>
         <source>Add Virtual device</source>
-        <translation>वर्चुअल उपकरण जोड़ें</translation>
+        <translation type="vanished">वर्चुअल उपकरण जोड़ें</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Add Storage device</source>
-        <translation>स्टोरेज उपकरण जोड़ें</translation>
+        <translation type="vanished">स्टोरेज उपकरण जोड़ें</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Assign selected catalog</source>
-        <translation>चयनित कैटलॉग असाइन करें</translation>
+        <translation type="vanished">चयनित कैटलॉग असाइन करें</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>This Group is necessary to host Storage and Catalogs.&lt;br/&gt;It cannot be deleted.</source>
-        <translation>यह ग्रुप स्टोरेज और कैटलॉग होस्ट करने के लिए आवश्यक है।&lt;br/&gt;इसे डिलीट नहीं किया जा सकता।</translation>
+        <translation type="vanished">यह ग्रुप स्टोरेज और कैटलॉग होस्ट करने के लिए आवश्यक है।&lt;br/&gt;इसे डिलीट नहीं किया जा सकता।</translation>
     </message>
     <message>
-        <location line="+207"/>
         <source>MIME verification completed successfully.&lt;br/&gt;No mismatches found between file extensions and actual content.</source>
-        <translation>MIME सत्यापन सफलतापूर्वक पूर्ण हुआ।&lt;br/&gt;फ़ाइल एक्सटेंशन और वास्तविक सामग्री के बीच कोई बेमेल नहीं मिला।</translation>
+        <translation type="vanished">MIME सत्यापन सफलतापूर्वक पूर्ण हुआ।&lt;br/&gt;फ़ाइल एक्सटेंशन और वास्तविक सामग्री के बीच कोई बेमेल नहीं मिला।</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>MIME verification completed.&lt;br/&gt;%1 mismatch(es) found between file extensions and actual content.&lt;br/&gt;&lt;br/&gt;Report saved to:&lt;br/&gt;%2</source>
-        <translation>MIME सत्यापन पूर्ण हुआ।&lt;br/&gt;फ़ाइल एक्सटेंशन और वास्तविक सामग्री के बीच %1 बेमेल मिले।&lt;br/&gt;&lt;br/&gt;रिपोर्ट यहाँ सहेजी गई:&lt;br/&gt;%2</translation>
+        <translation type="vanished">MIME सत्यापन पूर्ण हुआ।&lt;br/&gt;फ़ाइल एक्सटेंशन और वास्तविक सामग्री के बीच %1 बेमेल मिले।&lt;br/&gt;&lt;br/&gt;रिपोर्ट यहाँ सहेजी गई:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
-        <translation>MIME सत्यापन विफल:&lt;br/&gt;%1</translation>
+        <translation type="vanished">MIME सत्यापन विफल:&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-644"/>
-        <location line="+322"/>
         <source>Search Error</source>
-        <translation>खोज त्रुटि</translation>
+        <translation type="vanished">खोज त्रुटि</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>फ़ोल्डर</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>कैटलॉग नाम</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1194"/>
-        <location line="+999"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+150"/>
-        <location line="+42"/>
         <source>Pause</source>
-        <translation>रोकें</translation>
+        <translation type="vanished">रोकें</translation>
     </message>
     <message>
-        <location line="-992"/>
-        <location line="+992"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-28"/>
-        <location line="+30"/>
         <source>Resume</source>
-        <translation>फिर से शुरू करें</translation>
+        <translation type="vanished">फिर से शुरू करें</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-19"/>
         <source>Searching...</source>
-        <translation>खोजा जा रहा है...</translation>
+        <translation type="vanished">खोजा जा रहा है...</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Start a new search</source>
-        <translation>नई खोज शुरू करें</translation>
+        <translation type="vanished">नई खोज शुरू करें</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Pause the current search</source>
-        <translation>वर्तमान खोज रोकें</translation>
+        <translation type="vanished">वर्तमान खोज रोकें</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Resume the paused search</source>
-        <translation>रोकी गई खोज फिर से शुरू करें</translation>
+        <translation type="vanished">रोकी गई खोज फिर से शुरू करें</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Stop the current search</source>
-        <translation>वर्तमान खोज बंद करें</translation>
+        <translation type="vanished">वर्तमान खोज बंद करें</translation>
     </message>
     <message>
-        <location line="+232"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
         <location filename="../core/searchprogressmanager.cpp" line="-101"/>
         <location line="+69"/>
@@ -6241,70 +4958,56 @@ to the trash?</source>
         <translation>फ़ोल्डर मिले</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>Duplicates found</source>
-        <translation>डुप्लिकेट मिले</translation>
+        <translation type="vanished">डुप्लिकेट मिले</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Differences found</source>
-        <translation>अंतर मिले</translation>
+        <translation type="vanished">अंतर मिले</translation>
     </message>
     <message>
-        <location line="+205"/>
         <source>No search results available.</source>
-        <translation>कोई खोज परिणाम उपलब्ध नहीं।</translation>
+        <translation type="vanished">कोई खोज परिणाम उपलब्ध नहीं।</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Folders Found Statistics</source>
-        <translation>फ़ोल्डर मिले आंकड़े</translation>
+        <translation type="vanished">फ़ोल्डर मिले आंकड़े</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Files Found Statistics</source>
-        <translation>फ़ाइलें मिले आंकड़े</translation>
+        <translation type="vanished">फ़ाइलें मिले आंकड़े</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Catalogs processed: %1 of %2</source>
-        <translation>कैटलॉग प्रोसेस किए गए: %1 का %2</translation>
+        <translation type="vanished">कैटलॉग प्रोसेस किए गए: %1 का %2</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>Interrupted Search, incomplete results</source>
-        <translation>बाधित खोज, अपूर्ण परिणाम</translation>
+        <translation type="vanished">बाधित खोज, अपूर्ण परिणाम</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+11"/>
         <source>&lt;tr&gt;&lt;td&gt;Files processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;फ़ाइलें प्रोसेस की गईं: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;फ़ाइलें प्रोसेस की गईं: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="-5"/>
         <source>&lt;tr&gt;&lt;td&gt;Percentage processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;प्रोसेस प्रतिशत: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;प्रोसेस प्रतिशत: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Folders found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;फ़ोल्डर मिले:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;फ़ोल्डर मिले:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Files found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;फ़ाइलें मिलीं:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;फ़ाइलें मिलीं:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total size:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Average size: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;कुल आकार:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;न्यूनतम आकार:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;अधिकतम आकार:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;औसत आकार: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;न्यूनतम दिनांक:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;अधिकतम दिनांक:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;कुल आकार:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;न्यूनतम आकार:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;अधिकतम आकार:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;औसत आकार: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;न्यूनतम दिनांक:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;अधिकतम दिनांक:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>Search completed | Files found: %1</source>
-        <translation>खोज पूर्ण | फ़ाइलें मिलीं: %1</translation>
+        <translation type="vanished">खोज पूर्ण | फ़ाइलें मिलीं: %1</translation>
     </message>
     <message>
         <source>Select the directory and file name for his export.</source>
@@ -6335,89 +5038,62 @@ to the trash?</source>
         <translation type="vanished">निर्यात असफल: %1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="-29"/>
         <source>It seems this catalog was not correctly imported or has an old format.&lt;br/&gt;Edit it and make sure it has the following first 2 lines:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copy/paste these lines at the beginning of the file and modify the values after the &gt;:&lt;br/&gt;- the catalogSourcePath is the folder to catalog the files from.&lt;br/&gt;- the catalogFileCount number does not matter as much, it can be updated.&lt;br/&gt;</source>
-        <translation>ऐसा लगता है कि यह कैटलॉग सही तरीके से आयात नहीं किया गया या पुराना प्रारूप है।&lt;br/&gt;इसे संपादित करें और सुनिश्चित करें कि इसमें निम्नलिखित पहली 2 लाइनें हैं:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;इन लाइनों को फ़ाइल की शुरुआत में कॉपी/पेस्ट करें और &gt; के बाद के मानों को संशोधित करें:&lt;br/&gt;- catalogSourcePath वह फ़ोल्डर है जहाँ से फ़ाइलों को कैटलॉग करना है।&lt;br/&gt;- catalogFileCount संख्या उतनी महत्वपूर्ण नहीं है, इसे अपडेट किया जा सकता है।&lt;br/&gt;</translation>
+        <translation type="vanished">ऐसा लगता है कि यह कैटलॉग सही तरीके से आयात नहीं किया गया या पुराना प्रारूप है।&lt;br/&gt;इसे संपादित करें और सुनिश्चित करें कि इसमें निम्नलिखित पहली 2 लाइनें हैं:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;इन लाइनों को फ़ाइल की शुरुआत में कॉपी/पेस्ट करें और &gt; के बाद के मानों को संशोधित करें:&lt;br/&gt;- catalogSourcePath वह फ़ोल्डर है जहाँ से फ़ाइलों को कैटलॉग करना है।&lt;br/&gt;- catalogFileCount संख्या उतनी महत्वपूर्ण नहीं है, इसे अपडेट किया जा सकता है।&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+53"/>
         <source>Select a catalog first (some info is missing).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</source>
-        <translation>पहले एक कैटलॉग चुनें (कुछ जानकारी गुम है)।&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
+        <translation type="vanished">पहले एक कैटलॉग चुनें (कुछ जानकारी गुम है)।&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>कैटलॉग &lt;b&gt;%1&lt;/b&gt; को अपडेट नहीं किया जा सकता।&lt;br/&gt;&lt;br/&gt; स्रोत फ़ोल्डर नहीं मिला।&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; संभावित कारण:&lt;br/&gt;    - उपकरण कनेक्ट और माउंट नहीं है,&lt;br/&gt;    - स्रोत फ़ोल्डर स्थानांतरित या नाम बदला गया है,&lt;br/&gt;    - दर्ज किया गया स्रोत फ़ोल्डर गलत है।</translation>
+        <translation type="vanished">कैटलॉग &lt;b&gt;%1&lt;/b&gt; को अपडेट नहीं किया जा सकता।&lt;br/&gt;&lt;br/&gt; स्रोत फ़ोल्डर नहीं मिला।&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; संभावित कारण:&lt;br/&gt;    - उपकरण कनेक्ट और माउंट नहीं है,&lt;br/&gt;    - स्रोत फ़ोल्डर स्थानांतरित या नाम बदला गया है,&lt;br/&gt;    - दर्ज किया गया स्रोत फ़ोल्डर गलत है।</translation>
     </message>
     <message>
-        <location line="+14"/>
-        <location line="+87"/>
         <source>Could not open file.</source>
-        <translation>फ़ाइल नहीं खोली जा सकी।</translation>
+        <translation type="vanished">फ़ाइल नहीं खोली जा सकी।</translation>
     </message>
     <message>
-        <location line="-12"/>
         <source>Error opening output file.</source>
-        <translation>आउटपुट फ़ाइल खोलने में त्रुटि।</translation>
+        <translation type="vanished">आउटपुट फ़ाइल खोलने में त्रुटि।</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>एक वैध पथ के साथ कैटलॉग चुनें।</translation>
+        <translation type="vanished">एक वैध पथ के साथ कैटलॉग चुनें।</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>स्टोरेज: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;स्रोत फ़ोल्डर में कोई फ़ाइल नहीं है:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;इसका मतलब यह हो सकता है कि उपकरण इस फ़ोल्डर में माउंट नहीं है,&lt;br/&gt;या फ़ोल्डर बस खाली है।&lt;br/&gt;&lt;br/&gt;वैसे भी मान प्राप्त करने की कोशिश करें?</translation>
+        <translation type="vanished">स्टोरेज: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;स्रोत फ़ोल्डर में कोई फ़ाइल नहीं है:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;इसका मतलब यह हो सकता है कि उपकरण इस फ़ोल्डर में माउंट नहीं है,&lt;br/&gt;या फ़ोल्डर बस खाली है।&lt;br/&gt;&lt;br/&gt;वैसे भी मान प्राप्त करने की कोशिश करें?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+184"/>
         <source>Strict</source>
-        <translation>सख्त</translation>
+        <translation type="vanished">सख्त</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Unique</source>
-        <translation>अद्वितीय</translation>
+        <translation type="vanished">अद्वितीय</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Drive</source>
-        <translation>ड्राइव</translation>
+        <translation type="vanished">ड्राइव</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-177"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+38"/>
-        <location line="+9"/>
         <source>Collection Import</source>
-        <translation>संग्रह आयात</translation>
+        <translation type="vanished">संग्रह आयात</translation>
     </message>
     <message>
-        <location line="-129"/>
         <source>Schema version mismatch. Import cancelled. (%1)</source>
-        <translation>स्कीमा संस्करण बेमेल। आयात रद्द। (%1)</translation>
+        <translation type="vanished">स्कीमा संस्करण बेमेल। आयात रद्द। (%1)</translation>
     </message>
     <message>
-        <location line="+58"/>
         <location filename="../core/collectionimporter.cpp" line="-803"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>कोई स्रोत संग्रह खुला नहीं है।</translation>
     </message>
     <message>
-        <location line="+88"/>
-        <location line="+10"/>
-        <location line="+8"/>
         <source>Collection Update</source>
-        <translation>संग्रह अपडेट</translation>
+        <translation type="vanished">संग्रह अपडेट</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -7220,7 +5896,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageCreateForm</name>
     <message>
-        <location filename="../qt_quick/PageCreateForm.qml" line="+221"/>
+        <location filename="../qt_quick/PageCreateForm.qml" line="+222"/>
         <location line="+47"/>
         <source>All</source>
         <translation>सभी</translation>
@@ -7236,7 +5912,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>ऑडियो</translation>
     </message>
     <message>
-        <location line="-199"/>
+        <location line="-200"/>
         <source>Provide a name for this new catalog.</source>
         <translation>इस नए कैटलॉग के लिए एक नाम दें।</translation>
     </message>
@@ -7269,18 +5945,18 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+6"/>
-        <location line="+156"/>
+        <location line="+157"/>
         <location line="+81"/>
         <source>Select the path</source>
         <translation>पथ चुनें</translation>
     </message>
     <message>
-        <location line="-229"/>
+        <location line="-230"/>
         <source>Storage</source>
         <translation>स्टोरेज</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Catalog name</source>
         <translation>कैटलॉग नाम</translation>
     </message>
@@ -7460,12 +6136,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+4"/>
-        <location line="+364"/>
+        <location line="+365"/>
         <source>Type</source>
         <translation>प्रकार</translation>
     </message>
     <message>
-        <location line="-302"/>
+        <location line="-303"/>
         <source>Name</source>
         <translation>नाम</translation>
     </message>
@@ -7475,7 +6151,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>मूल उपकरण</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+22"/>
         <source>Comment</source>
         <translation>टिप्पणी</translation>
     </message>
@@ -7962,7 +6638,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+151"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+154"/>
         <source>Update</source>
         <translation>अपडेट</translation>
     </message>
@@ -8057,7 +6733,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>संग्रहित करें</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
         <source>Delete this catalog</source>
         <translation>इस कैटलॉग को डिलीट करें</translation>
     </message>
@@ -8072,7 +6748,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>डिलीट</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-189"/>
         <source>files</source>
         <translation>फ़ाइलें</translation>
     </message>
@@ -8092,7 +6768,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>कुल</translation>
     </message>
     <message>
-        <location line="+309"/>
+        <location line="+311"/>
         <source>Expand</source>
         <translation>विस्तृत करें</translation>
     </message>
@@ -8536,7 +7212,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4273"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4303"/>
         <source>Exact Phrase</source>
         <translation>सटीक वाक्य</translation>
     </message>
@@ -9231,7 +7907,7 @@ Errors: %3</source>
 <context>
     <name>PageSelectionDelegate</name>
     <message>
-        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+69"/>
+        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+72"/>
         <source>Search</source>
         <translation>खोज</translation>
     </message>

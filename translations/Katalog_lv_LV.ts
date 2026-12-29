@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+120"/>
         <location line="+14"/>
-        <location line="+5577"/>
+        <location line="+5607"/>
         <source>Search</source>
         <translation>Meklēt</translation>
     </message>
     <message>
-        <location line="-5707"/>
+        <location line="-5737"/>
         <source>Stopped</source>
         <translation>Apstādināts</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+106"/>
-        <location line="+3931"/>
+        <location line="+3959"/>
         <source>Evaluated</source>
         <translation>Novērtēts</translation>
     </message>
     <message>
-        <location line="-4059"/>
+        <location line="-4087"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+105"/>
@@ -46,13 +46,13 @@
         <location line="+7"/>
         <location line="+91"/>
         <location line="+2675"/>
-        <location line="+764"/>
+        <location line="+804"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+429"/>
+        <location line="+417"/>
         <location line="+33"/>
         <location line="+83"/>
-        <location line="+567"/>
+        <location line="+569"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -68,8 +68,8 @@
         <translation>Procesā</translation>
     </message>
     <message>
-        <location line="-5578"/>
-        <location line="+4645"/>
+        <location line="-5608"/>
+        <location line="+4675"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Pabeigts</translation>
     </message>
     <message>
-        <location line="-5117"/>
+        <location line="-5147"/>
         <source>Empty database path provided</source>
         <translation>Norādīts tukšs datubāzes ceļš</translation>
     </message>
@@ -131,8 +131,8 @@
         <location line="+352"/>
         <location line="+4"/>
         <location line="+67"/>
-        <location line="+1458"/>
-        <location line="+1164"/>
+        <location line="+1493"/>
+        <location line="+1157"/>
         <source>Search Results</source>
         <translation>Meklēšanas rezultāti</translation>
     </message>
@@ -141,7 +141,7 @@
         <translation type="vanished">Rezultātu kopija</translation>
     </message>
     <message>
-        <location line="-2196"/>
+        <location line="-2224"/>
         <source>Case sensitive</source>
         <translation>Reģistrjutīgs</translation>
     </message>
@@ -177,12 +177,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3189"/>
+        <location line="+3219"/>
         <source>Size</source>
         <translation>Izmērs</translation>
     </message>
     <message>
-        <location line="-3188"/>
+        <location line="-3218"/>
         <source>Date</source>
         <translation>Datums</translation>
     </message>
@@ -264,13 +264,13 @@
         <translation>Dažas no tām ir arhivētas. Ieslēdziet &lt;b&gt;Rādīt arhivētās&lt;/b&gt;, lai tās redzētu.</translation>
     </message>
     <message>
-        <location line="+1191"/>
+        <location line="+1219"/>
         <location line="+25"/>
         <source>Failed to duplicate device.</source>
         <translation>Neizdevās dublēt ierīci.</translation>
     </message>
     <message>
-        <location line="+1895"/>
+        <location line="+1897"/>
         <source>Catalog Archive</source>
         <translation>Kataloga arhīvs</translation>
     </message>
@@ -284,7 +284,7 @@
         <translation type="vanished">Avota direktorija nepastāv.</translation>
     </message>
     <message>
-        <location line="-3337"/>
+        <location line="-3367"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -296,20 +296,20 @@ Izvēlieties citu nosaukumu un mēģiniet vēlreiz.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1320"/>
+        <location line="+1348"/>
         <location line="+111"/>
-        <location line="+550"/>
+        <location line="+552"/>
         <source>A device operation is already running.</source>
         <translation>Ierīces darbība jau darbojas.</translation>
     </message>
     <message>
-        <location line="-1893"/>
-        <location line="+789"/>
+        <location line="-1923"/>
+        <location line="+829"/>
         <source>Create</source>
         <translation>Izveidot</translation>
     </message>
     <message>
-        <location line="-682"/>
+        <location line="-722"/>
         <source>Catalog creation was stopped.</source>
         <translation>Kataloga izveide tika apturēta.</translation>
     </message>
@@ -319,23 +319,23 @@ Izvēlieties citu nosaukumu un mēģiniet vēlreiz.</translation>
         <translation>Atlasīto ierīci nevar dzēst, kamēr tai ir apakšierīces.</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+150"/>
         <source>Deletion cancelled.</source>
         <translation>Dzēšana atcelta.</translation>
     </message>
     <message>
         <location line="+25"/>
-        <location line="+2875"/>
+        <location line="+2870"/>
         <source>Deletion failed</source>
         <translation>Dzēšana neizdevās</translation>
     </message>
     <message>
-        <location line="-2720"/>
+        <location line="-2713"/>
         <source>Virtual</source>
         <translation>Virtuāls</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+41"/>
         <source>Storage</source>
         <translation>Krātuve</translation>
     </message>
@@ -345,13 +345,13 @@ Izvēlieties citu nosaukumu un mēģiniet vēlreiz.</translation>
         <translation>Kļūda: %1</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="+242"/>
         <location line="+46"/>
         <source>Update</source>
         <translation>Atjaunināt</translation>
     </message>
     <message>
-        <location line="+260"/>
+        <location line="+248"/>
         <source>The selected device is not a catalog.</source>
         <translation>Atlasītā ierīce nav katalogs.</translation>
     </message>
@@ -496,7 +496,7 @@ Izvēlieties citu nosaukumu.</translation>
         <translation type="vanished">Krātuve ar šādu ID jau pastāv. Izvēlieties citu ID.</translation>
     </message>
     <message>
-        <location line="+203"/>
+        <location line="+205"/>
         <source>Selected device is not a catalog</source>
         <translation>Atlasītā ierīce nav katalogs</translation>
     </message>
@@ -565,29 +565,29 @@ Izvēlieties citu nosaukumu.</translation>
         <translation>Atcelts</translation>
     </message>
     <message>
-        <location line="-4458"/>
-        <location line="+4344"/>
+        <location line="-4488"/>
+        <location line="+4374"/>
         <source>Results Backup</source>
         <translation>Rezultātu dublējumkopija</translation>
     </message>
     <message>
-        <location line="-4344"/>
-        <location line="+4343"/>
+        <location line="-4374"/>
+        <location line="+4373"/>
         <source>Results Archive</source>
         <translation>Rezultātu arhīvs</translation>
     </message>
     <message>
-        <location line="-3343"/>
+        <location line="-3373"/>
         <source>The source folder does not exist.</source>
         <translation>Avota mape nepastāv.</translation>
     </message>
     <message>
-        <location line="+1758"/>
+        <location line="+1786"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Iekļaut apakšmapes: %1 → %2</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="+242"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Pārlūkot</translation>
@@ -1135,19 +1135,16 @@ Izvēlieties citu nosaukumu.</translation>
 <context>
     <name>ExploreTreeModel</name>
     <message>
-        <location filename="../qt_widgets/exploretreemodel.cpp" line="+39"/>
         <source>Folder</source>
-        <translation>Mape</translation>
+        <translation type="vanished">Mape</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>No of items</source>
-        <translation>Vienību skaits</translation>
+        <translation type="vanished">Vienību skaits</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Full path</source>
-        <translation>Pilns ceļš</translation>
+        <translation type="vanished">Pilns ceļš</translation>
     </message>
 </context>
 <context>
@@ -1164,30 +1161,30 @@ Izvēlieties citu nosaukumu.</translation>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+145"/>
+        <location line="+150"/>
         <source>Yes</source>
         <translation>Jā</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-497"/>
         <location line="+107"/>
         <location line="+250"/>
-        <location line="+958"/>
+        <location line="+963"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Atcelt</translation>
     </message>
     <message>
-        <location line="-1593"/>
+        <location line="-1598"/>
         <location line="+116"/>
         <location line="+116"/>
         <location line="+179"/>
-        <location line="+200"/>
+        <location line="+207"/>
         <source>OK</source>
         <translation>Labi</translation>
     </message>
     <message>
-        <location line="-544"/>
+        <location line="-551"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Laipni lūdzam Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Šķiet, ka šī ir pirmā palaišana.&lt;br/&gt;&lt;br/&gt;Tika piemēroti šādi iestatījumi:&lt;br/&gt; - Valoda: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tēma: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Jūs varat tos mainīt lapā %3.</translation>
     </message>
@@ -1234,42 +1231,42 @@ Izvēlieties citu nosaukumu.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+957"/>
+        <location line="+962"/>
         <source>Selection</source>
         <translation>Atlase</translation>
     </message>
     <message>
-        <location line="-947"/>
-        <location line="+1361"/>
+        <location line="-952"/>
+        <location line="+1366"/>
         <source>Devices</source>
         <translation>Ierīces</translation>
     </message>
     <message>
-        <location line="-1356"/>
-        <location line="+1457"/>
+        <location line="-1361"/>
+        <location line="+1462"/>
         <source>Explore</source>
         <translation>Pārlūkot</translation>
     </message>
     <message>
-        <location line="-1447"/>
-        <location line="+1768"/>
+        <location line="-1452"/>
+        <location line="+1773"/>
         <source>Backup</source>
         <translation>Dublējumkopija</translation>
     </message>
     <message>
-        <location line="-1763"/>
-        <location line="+1720"/>
+        <location line="-1768"/>
+        <location line="+1725"/>
         <source>Statistics</source>
         <translation>Statistika</translation>
     </message>
     <message>
-        <location line="-1715"/>
-        <location line="+1737"/>
+        <location line="-1720"/>
+        <location line="+1742"/>
         <source>Tags</source>
         <translation>Birkas</translation>
     </message>
     <message>
-        <location line="-1724"/>
+        <location line="-1729"/>
         <source>Documentation</source>
         <translation>Dokumentācija</translation>
     </message>
@@ -1369,12 +1366,12 @@ Izvēlieties citu nosaukumu.</translation>
         <location line="+96"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+144"/>
+        <location line="+149"/>
         <source>No</source>
         <translation>Nē</translation>
     </message>
     <message>
-        <location line="-461"/>
+        <location line="-466"/>
         <source>Do you want to &lt;b&gt;archive&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Vai vēlaties &lt;b&gt;arhivēt&lt;/b&gt; šo %1 ierīci?&lt;br/&gt;&lt;br/&gt;Nosaukums: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1498,13 +1495,13 @@ Izvēlieties citu nosaukumu.</translation>
         <translation>Katalogs izveidots: </translation>
     </message>
     <message>
-        <location line="-16"/>
-        <location line="+17"/>
+        <location line="-15"/>
+        <location line="+16"/>
         <source>Path: </source>
         <translation>Ceļš: </translation>
     </message>
     <message>
-        <location line="-28"/>
+        <location line="-27"/>
         <source>Number of files: </source>
         <translation>Failu skaits: </translation>
     </message>
@@ -1539,12 +1536,12 @@ Izvēlieties citu nosaukumu.</translation>
         <translation>Kopējā vieta: </translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+18"/>
         <source>Virtual device updated: </source>
         <translation>Virtuālā ierīce atjaunināta: </translation>
     </message>
     <message>
-        <location line="-31"/>
+        <location line="-30"/>
         <source>Catalogs updated:</source>
         <translation>Atjauninātie katalogi:</translation>
     </message>
@@ -1554,12 +1551,12 @@ Izvēlieties citu nosaukumu.</translation>
         <translation>izlaists</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+36"/>
         <source>Selected active catalogs are updated.</source>
         <translation>Atlasītie aktīvie katalogi tiek atjaunināti.</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+56"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1583,14 +1580,14 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Visi faili vienā un tajā pašā mērķa mapē</translation>
     </message>
     <message>
-        <location line="-1956"/>
-        <location line="+1193"/>
+        <location line="-1961"/>
+        <location line="+1198"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>Meklēt</translation>
     </message>
     <message>
-        <location line="-1021"/>
+        <location line="-1026"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Laipni lūdzam Katalog 3. Jaunumi, jautājumi un atsauksmes tiek kopīgoti projekta diskusijās:</translation>
     </message>
@@ -1600,7 +1597,7 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>1- Izvēlieties veselu disku vai mapi, &lt;br/&gt;2- izvēlieties opcijas, un &lt;br/&gt;3- noklikšķiniet &apos;Izveidot&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+672"/>
+        <location line="+677"/>
         <source>Name</source>
         <translation>Nosaukums</translation>
     </message>
@@ -1761,8 +1758,8 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Neizdevās izveidot katalogu: </translation>
     </message>
     <message>
-        <location line="-1602"/>
-        <location line="+1586"/>
+        <location line="-1607"/>
+        <location line="+1591"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Izveidot</translation>
@@ -1878,200 +1875,148 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2347"/>
         <source>Include Checksum</source>
-        <translation>Iekļaut kontrolsummu</translation>
+        <translation type="vanished">Iekļaut kontrolsummu</translation>
     </message>
     <message>
-        <location line="+525"/>
-        <location line="+46"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1121"/>
-        <location line="+544"/>
-        <location line="+15"/>
-        <location line="+22"/>
         <source>Verify Checksums</source>
-        <translation>Pārbaudīt kontrolsummas</translation>
+        <translation type="vanished">Pārbaudīt kontrolsummas</translation>
     </message>
     <message>
-        <location line="-45"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+76"/>
-        <location line="+7"/>
         <source>Loading</source>
-        <translation>Ielādē</translation>
+        <translation type="vanished">Ielādē</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>files</source>
-        <translation>faili</translation>
+        <translation type="vanished">faili</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>No checksums to verify.</source>
-        <translation>Nav kontrolsummu pārbaudei.</translation>
+        <translation type="vanished">Nav kontrolsummu pārbaudei.</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Verify checksums for %1 files?</source>
-        <translation>Pārbaudīt kontrolsummas %1 failiem?</translation>
+        <translation type="vanished">Pārbaudīt kontrolsummas %1 failiem?</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Verifying</source>
-        <translation>Pārbauda</translation>
+        <translation type="vanished">Pārbauda</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location line="+5"/>
         <source>Verified:</source>
-        <translation>Pārbaudīts:</translation>
+        <translation type="vanished">Pārbaudīts:</translation>
     </message>
     <message>
-        <location line="-4"/>
         <source>All checksums match.</source>
-        <translation>Visas kontrolsummas sakrīt.</translation>
+        <translation type="vanished">Visas kontrolsummas sakrīt.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Mismatches:</source>
-        <translation>Nesakritības:</translation>
+        <translation type="vanished">Nesakritības:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Missing:</source>
-        <translation>Trūkst:</translation>
+        <translation type="vanished">Trūkst:</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Mismatched files:</source>
-        <translation>Nesakrītošie faili:</translation>
+        <translation type="vanished">Nesakrītošie faili:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Missing files:</source>
-        <translation>Trūkstošie faili:</translation>
+        <translation type="vanished">Trūkstošie faili:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+8123"/>
         <source>Include File Type</source>
-        <translation>Iekļaut faila tipu</translation>
+        <translation type="vanished">Iekļaut faila tipu</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+254"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-864"/>
         <source>Copy Checksum</source>
-        <translation>Kopēt kontrolsummu</translation>
+        <translation type="vanished">Kopēt kontrolsummu</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-8"/>
         <source>Calculate Checksum</source>
-        <translation>Aprēķināt kontrolsummu</translation>
+        <translation type="vanished">Aprēķināt kontrolsummu</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+13"/>
         <source>Verify Checksum</source>
-        <translation>Pārbaudīt kontrolsummu</translation>
+        <translation type="vanished">Pārbaudīt kontrolsummu</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1246"/>
         <source>Verifying checksum...</source>
-        <translation>Pārbauda kontrolsummu...</translation>
+        <translation type="vanished">Pārbauda kontrolsummu...</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+58"/>
-        <location line="+68"/>
         <source>Checksum saved to database.</source>
-        <translation>Kontrolsumma saglabāta datubāzē.</translation>
+        <translation type="vanished">Kontrolsumma saglabāta datubāzē.</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Checksums match.</source>
-        <translation>Kontrolsummas sakrīt.</translation>
+        <translation type="vanished">Kontrolsummas sakrīt.</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location line="+122"/>
         <source>Copy to Clipboard</source>
-        <translation>Kopēt starpliktuvē</translation>
+        <translation type="vanished">Kopēt starpliktuvē</translation>
     </message>
     <message>
-        <location line="-100"/>
         <source>Checksums do not match.</source>
-        <translation>Kontrolsummas nesakrīt.</translation>
+        <translation type="vanished">Kontrolsummas nesakrīt.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Expected:</source>
-        <translation>Sagaidāmais:</translation>
+        <translation type="vanished">Sagaidāmais:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Actual:</source>
-        <translation>Faktiskais:</translation>
+        <translation type="vanished">Faktiskais:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Update Checksum</source>
-        <translation>Atjaunināt kontrolsummu</translation>
+        <translation type="vanished">Atjaunināt kontrolsummu</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>File not found:</source>
-        <translation>Fails nav atrasts:</translation>
+        <translation type="vanished">Fails nav atrasts:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Calculating checksum...</source>
-        <translation>Aprēķina kontrolsummu...</translation>
+        <translation type="vanished">Aprēķina kontrolsummu...</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Checksum calculation failed.</source>
-        <translation>Kontrolsummas aprēķins neizdevās.</translation>
+        <translation type="vanished">Kontrolsummas aprēķins neizdevās.</translation>
     </message>
     <message>
         <source>Invalid database hostname.</source>
         <translation type="vanished">Nederīgs datubāzes resursdatora nosaukums.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+124"/>
         <source>Invalid hostname.</source>
-        <translation>Nederīgs resursdatora nosaukums.</translation>
+        <translation type="vanished">Nederīgs resursdatora nosaukums.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only local or private network allowed.</source>
-        <translation>Atļauts tikai vietējais vai privātais tīkls.</translation>
+        <translation type="vanished">Atļauts tikai vietējais vai privātais tīkls.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Valid:</source>
-        <translation>Derīgs:</translation>
+        <translation type="vanished">Derīgs:</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Private network connection</source>
-        <translation>Privātā tīkla savienojums</translation>
+        <translation type="vanished">Privātā tīkla savienojums</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your data will be sent to this network database.</source>
-        <translation>Jūsu dati tiks nosūtīti uz šo tīkla datubāzi.</translation>
+        <translation type="vanished">Jūsu dati tiks nosūtīti uz šo tīkla datubāzi.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1987"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+1"/>
         <source>Continue?</source>
-        <translation>Turpināt?</translation>
+        <translation type="vanished">Turpināt?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>Šī kolekcija tika izveidota ar Katalog versiju %1, kas vairs netiek atbalstīta.&lt;br/&gt;&lt;br/&gt;Lai to pārveidotu, vispirms atveriet to ar Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Lūdzu, atlasiet citu kolekcijas mapi.</translation>
+        <translation type="vanished">Šī kolekcija tika izveidota ar Katalog versiju %1, kas vairs netiek atbalstīta.&lt;br/&gt;&lt;br/&gt;Lai to pārveidotu, vispirms atveriet to ar Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Lūdzu, atlasiet citu kolekcijas mapi.</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2085,104 +2030,68 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Kontrolsummas aprēķinātas</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5542"/>
-        <location line="+737"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1324"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+141"/>
         <location filename="../core/search.cpp" line="+251"/>
         <source>Checksum</source>
         <translation>Kontrolsumma</translation>
     </message>
     <message>
+        <location line="+1"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Checksum Date</source>
         <translation>Kontrolsummas datums</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
         <source>Within selected device</source>
-        <translation>Izvēlētajā ierīcē</translation>
+        <translation type="vanished">Izvēlētajā ierīcē</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Compare two devices</source>
-        <translation>Salīdzināt divas ierīces</translation>
+        <translation type="vanished">Salīdzināt divas ierīces</translation>
     </message>
     <message>
-        <location line="+170"/>
-        <location line="+521"/>
         <source>compared to</source>
-        <translation>salīdzinot ar</translation>
+        <translation type="vanished">salīdzinot ar</translation>
     </message>
     <message>
-        <location line="-208"/>
         <source>and</source>
-        <translation>un</translation>
+        <translation type="vanished">un</translation>
     </message>
     <message>
-        <location line="+2778"/>
-        <location line="+2135"/>
         <source>Include files checksum</source>
-        <translation>Iekļaut failu kontrolsummas</translation>
+        <translation type="vanished">Iekļaut failu kontrolsummas</translation>
     </message>
     <message>
-        <location line="-202"/>
         <source>Stop the cataloging (no data will be saved)</source>
-        <translation>Apturēt katalogizēšanu (dati netiks saglabāti)</translation>
+        <translation type="vanished">Apturēt katalogizēšanu (dati netiks saglabāti)</translation>
     </message>
     <message>
-        <location line="+1254"/>
-        <location line="+52"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+95"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+448"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+409"/>
-        <location line="+176"/>
-        <location line="+154"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+38"/>
-        <location line="+30"/>
         <source>Backup</source>
-        <translation>Dublējumkopija</translation>
+        <translation type="vanished">Dublējumkopija</translation>
     </message>
     <message>
-        <location line="-867"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-128"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+68"/>
         <source>Archive</source>
-        <translation>Arhīvs</translation>
+        <translation type="vanished">Arhīvs</translation>
     </message>
     <message>
-        <location line="-851"/>
         <source>Generate Profile</source>
-        <translation>Ģenerēt profilu</translation>
+        <translation type="vanished">Ģenerēt profilu</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Only selected</source>
-        <translation>Tikai izvēlētie</translation>
+        <translation type="vanished">Tikai izvēlētie</translation>
     </message>
     <message>
         <source>Copy file checksum</source>
         <translation type="vanished">Kopēt faila kontrolsummu</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+295"/>
-        <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>Nav atrasta dublējumkopiju saišu.</translation>
+        <translation type="vanished">Nav atrasta dublējumkopiju saišu.</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>Dublējumkopijas profils izveidots.</translation>
+        <translation type="vanished">Dublējumkopijas profils izveidots.</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2242,37 +2151,25 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Indeksēts</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+313"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-210"/>
+        <location line="-210"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+441"/>
         <source>File Types Updated</source>
         <translation>Failu tipi atjaunināti</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-170"/>
+        <location line="-170"/>
         <location line="+157"/>
         <source>Counted</source>
         <translation>Saskaitīts</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-802"/>
         <location filename="../core/searchprogressmanager.cpp" line="+85"/>
         <source>Paused</source>
         <translation>Apturēts</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+922"/>
-        <location line="+4"/>
-        <location line="+30"/>
-        <location line="+54"/>
-        <location line="+25"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1434"/>
-        <location line="+23"/>
         <location line="+27"/>
-        <location line="+21"/>
-        <location filename="../core/searchprogressmanager.cpp" line="+27"/>
         <location line="+24"/>
         <location line="+18"/>
         <location line="+34"/>
@@ -2280,16 +2177,6 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Novērtēts</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-105"/>
-        <location line="+436"/>
-        <location line="+128"/>
-        <location line="+101"/>
-        <location line="+135"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-37"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-49"/>
-        <location line="+48"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+285"/>
-        <location line="+36"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-107"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+166"/>
         <location filename="../core/searchprogressmanager.cpp" line="-13"/>
@@ -2297,169 +2184,121 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Pabeigts</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+361"/>
         <source>Used Space</source>
-        <translation>Izmantotā vieta</translation>
+        <translation type="vanished">Izmantotā vieta</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-345"/>
-        <location line="+109"/>
-        <location line="+101"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-76"/>
+        <location line="-76"/>
         <source>Cancelled</source>
         <translation>Atcelts</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location line="+21"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="+18"/>
+        <location line="+18"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+38"/>
         <source>Loaded</source>
         <translation>Ielādēts</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+429"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-23"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-71"/>
-        <location line="+54"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-89"/>
-        <location line="+15"/>
-        <location line="+64"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-24"/>
+        <location line="-24"/>
         <location filename="../core/searchprogressmanager.cpp" line="-98"/>
         <source>In Progress</source>
         <translation>Procesā</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-127"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-36"/>
+        <location line="-36"/>
         <source>Stopped</source>
         <translation>Apstādināts</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+410"/>
         <source>MIME Verification Complete</source>
-        <translation>MIME pārbaude pabeigta</translation>
+        <translation type="vanished">MIME pārbaude pabeigta</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Open Report</source>
-        <translation>Atvērt ziņojumu</translation>
+        <translation type="vanished">Atvērt ziņojumu</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-431"/>
         <source>Hidden</source>
-        <translation>Slēpts</translation>
+        <translation type="vanished">Slēpts</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Metadata</source>
-        <translation>Metadati</translation>
+        <translation type="vanished">Metadati</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5645"/>
         <source>File metadata</source>
-        <translation>Faila metadati</translation>
+        <translation type="vanished">Faila metadati</translation>
     </message>
     <message>
-        <location line="+279"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+274"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-6"/>
         <location filename="../core/search.cpp" line="-9"/>
         <source>Height</source>
         <translation>Augstums</translation>
     </message>
     <message>
-        <location line="+169"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-1"/>
+        <location line="-1"/>
         <location filename="../core/search.cpp" line="-1"/>
         <source>Width</source>
         <translation>Platums</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Duration</source>
         <translation>Ilgums</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+73"/>
         <source>HH:mm:ss</source>
-        <translation>HH:mm:ss</translation>
+        <translation type="vanished">HH:mm:ss</translation>
     </message>
     <message>
-        <location line="+1592"/>
-        <location line="+2076"/>
         <source>Include files metadata</source>
-        <translation>Iekļaut failu metadatus</translation>
+        <translation type="vanished">Iekļaut failu metadatus</translation>
     </message>
     <message>
-        <location line="-1301"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Detect actual MIME types and identify mismatches (long process)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Noteikt faktiskos MIME tipus un identificēt neatbilstības (ilgs process)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Noteikt faktiskos MIME tipus un identificēt neatbilstības (ilgs process)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Verify MIME types</source>
-        <translation>Pārbaudīt MIME tipus</translation>
+        <translation type="vanished">Pārbaudīt MIME tipus</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+502"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Other</source>
-        <translation>Cits</translation>
+        <translation type="vanished">Cits</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+12"/>
-        <location line="+34"/>
-        <location line="+8"/>
-        <location line="+15"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+697"/>
-        <location line="+1"/>
         <source>None</source>
-        <translation>Nav</translation>
+        <translation type="vanished">Nav</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-658"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-957"/>
         <source>Show extended metadata (JSON)</source>
-        <translation>Rādīt paplašinātos metadatus (JSON)</translation>
+        <translation type="vanished">Rādīt paplašinātos metadatus (JSON)</translation>
     </message>
     <message>
-        <location line="+655"/>
+        <location line="-3"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>MIME Type</source>
         <translation>MIME tips</translation>
     </message>
     <message>
-        <location line="+4"/>
         <location filename="../core/search.cpp" line="+4"/>
         <source>Video Width</source>
         <translation>Video platums</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Video Height</source>
         <translation>Video augstums</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Audio Duration</source>
         <translation>Audio ilgums</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+4"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Artist</source>
         <translation>Izpildītājs</translation>
@@ -2477,81 +2316,60 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Nosaukums</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-250"/>
-        <location line="+8"/>
         <source>Copy JSON</source>
-        <translation>Kopēt JSON</translation>
+        <translation type="vanished">Kopēt JSON</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-47"/>
-        <location line="+16"/>
-        <location line="+32"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-3"/>
         <source>Copied</source>
-        <translation>Nokopēts</translation>
+        <translation type="vanished">Nokopēts</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+8"/>
         <source>Close</source>
-        <translation>Aizvērt</translation>
+        <translation type="vanished">Aizvērt</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>File Property</source>
-        <translation>Faila īpašība</translation>
+        <translation type="vanished">Faila īpašība</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Value</source>
-        <translation>Vērtība</translation>
+        <translation type="vanished">Vērtība</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
         <source>The folder does not exist. Create it?</source>
-        <translation>Mape neeksistē. Izveidot to?</translation>
+        <translation type="vanished">Mape neeksistē. Izveidot to?</translation>
     </message>
     <message>
-        <location line="+87"/>
         <source>Invalid Collection Folder</source>
-        <translation>Nederīga kolekcijas mape</translation>
+        <translation type="vanished">Nederīga kolekcijas mape</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;Selected folder: &lt;i&gt;%1&lt;/i&gt;</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Izvēlētā mape: &lt;i&gt;%1&lt;/i&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Izvēlētā mape: &lt;i&gt;%1&lt;/i&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Savai pirmajai kolekcijai, lūdzu, izvēlieties piemērotu mapi.</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Savai pirmajai kolekcijai, lūdzu, izvēlieties piemērotu mapi.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>Izveidot jaunu kolekciju šeit</translation>
+        <translation type="vanished">Izveidot jaunu kolekciju šeit</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+9"/>
         <source>Select Different Folder</source>
-        <translation>Izvēlēties citu mapi</translation>
+        <translation type="vanished">Izvēlēties citu mapi</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+9"/>
         <source>Use Application Folder</source>
-        <translation>Lietot lietojumprogrammas mapi</translation>
+        <translation type="vanished">Lietot lietojumprogrammas mapi</translation>
     </message>
     <message>
         <source>MIME Type Only</source>
         <translation type="vanished">Tikai MIME tips</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-77"/>
-        <location line="+12"/>
         <source>Media Basic</source>
-        <translation>Medija pamata</translation>
+        <translation type="vanished">Medija pamata</translation>
     </message>
     <message>
         <source>Extended Custom</source>
@@ -2562,69 +2380,49 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation type="vanished">Paplašināts pilns</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Media Extended</source>
-        <translation>Medija paplašināts</translation>
+        <translation type="vanished">Medija paplašināts</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Full Extended</source>
-        <translation>Pilns paplašināts</translation>
+        <translation type="vanished">Pilns paplašināts</translation>
     </message>
     <message>
-        <location filename="../core/device.cpp" line="+784"/>
+        <location filename="../core/device.cpp" line="+806"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
         <translation>Vai vēlaties &lt;span style=&apos;color: red&apos;;&gt;dzēst&lt;/span&gt; šo %1 ierīci?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+789"/>
-        <location line="+38"/>
         <source>Catalogs updated:&lt;b&gt; %1 &lt;/b&gt;(%2 skipped)</source>
-        <translation>Katalogi atjaunināti:&lt;b&gt; %1 &lt;/b&gt;(%2 izlaisti)</translation>
+        <translation type="vanished">Katalogi atjaunināti:&lt;b&gt; %1 &lt;/b&gt;(%2 izlaisti)</translation>
     </message>
     <message>
-        <location line="-14"/>
         <source>Virtual device updated: </source>
-        <translation>Virtuālā ierīce atjaunināta: </translation>
+        <translation type="vanished">Virtuālā ierīce atjaunināta: </translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1331"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click: Stop immediately (hard stop)&lt;/p&gt;&lt;p&gt;Ctrl+Click: Stop after current catalog (gentle stop)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Noklikšķināt: Apturēt nekavējoties (ciets apstādināšana)&lt;/p&gt;&lt;p&gt;Ctrl+Noklikšķināt: Apturēt pēc pašreizējā kataloga (maiga apstādināšana)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Noklikšķināt: Apturēt nekavējoties (ciets apstādināšana)&lt;/p&gt;&lt;p&gt;Ctrl+Noklikšķināt: Apturēt pēc pašreizējā kataloga (maiga apstādināšana)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>The source directory does not exist.</source>
         <translation type="vanished">Avota direktorija nepastāv.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
-        <translation>Avota mape nesatur nevienu failu.&lt;br/&gt;Tas varētu nozīmēt, ka avots ir tukšs vai ierīce nav piemontēta šai mapei.&lt;br/&gt;Vai vēlaties to saglabāt tik un tā (katalogs būs tukšs)?</translation>
+        <translation type="vanished">Avota mape nesatur nevienu failu.&lt;br/&gt;Tas varētu nozīmēt, ka avots ir tukšs vai ierīce nav piemontēta šai mapei.&lt;br/&gt;Vai vēlaties to saglabāt tik un tā (katalogs būs tukšs)?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+81"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2917"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-483"/>
-        <location line="+117"/>
-        <location line="+72"/>
-        <location line="+136"/>
-        <location line="+116"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+246"/>
-        <location line="+40"/>
         <source>A device operation is already running.</source>
-        <translation>Ierīces darbība jau darbojas.</translation>
+        <translation type="vanished">Ierīces darbība jau darbojas.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1796"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+901"/>
         <source>Operation cancelled</source>
         <translation>Darbība atcelta</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-934"/>
+        <location line="-934"/>
         <source>Invalid storage device</source>
         <translation>Nederīga krātuves ierīce</translation>
     </message>
@@ -2654,25 +2452,10 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Apstājas pēc pašreizējā kataloga pabeigšanas...</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5498"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+867"/>
-        <location line="+6"/>
         <source>Katalog</source>
-        <translation>Katalogs</translation>
+        <translation type="vanished">Katalogs</translation>
     </message>
     <message>
-        <location line="+667"/>
-        <location line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-94"/>
-        <location line="+37"/>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-434"/>
-        <location line="+20"/>
-        <location line="+30"/>
-        <location line="+150"/>
-        <location line="+53"/>
-        <location line="+316"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-1"/>
         <location line="+53"/>
         <location line="+45"/>
@@ -2680,302 +2463,180 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Meklēt</translation>
     </message>
     <message>
-        <location line="-357"/>
         <source>Search for files or folders</source>
-        <translation>Meklēt failus vai mapes</translation>
+        <translation type="vanished">Meklēt failus vai mapes</translation>
     </message>
     <message>
-        <location line="+3110"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+84"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Text</source>
-        <translation>Teksts</translation>
+        <translation type="vanished">Teksts</translation>
     </message>
     <message>
-        <location line="-2844"/>
         <source>Paste the text from the clipboard</source>
-        <translation>Ielīmēt tekstu no starpliktuves</translation>
+        <translation type="vanished">Ielīmēt tekstu no starpliktuves</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Get the text from the clipboard</source>
-        <translation>Iegūt tekstu no starpliktuves</translation>
+        <translation type="vanished">Iegūt tekstu no starpliktuves</translation>
     </message>
     <message>
-        <location line="+82"/>
-        <location line="+31"/>
         <source>Launch the search of files.</source>
-        <translation>Sākt failu meklēšanu.</translation>
+        <translation type="vanished">Sākt failu meklēšanu.</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>with</source>
-        <translation>ar</translation>
+        <translation type="vanished">ar</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+368"/>
         <source>All Words</source>
-        <translation>Visi vārdi</translation>
+        <translation type="vanished">Visi vārdi</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Exact Phrase</source>
-        <translation>Precīza frāze</translation>
+        <translation type="vanished">Precīza frāze</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Begins With</source>
-        <translation>Sākas ar</translation>
+        <translation type="vanished">Sākas ar</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Any Word</source>
-        <translation>Jebkurš vārds</translation>
+        <translation type="vanished">Jebkurš vārds</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>in</source>
-        <translation>iekš</translation>
+        <translation type="vanished">iekš</translation>
     </message>
     <message>
-        <location line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>Failu nosaukumi vai mapju ceļi</translation>
+        <translation type="vanished">Failu nosaukumi vai mapju ceļi</translation>
     </message>
     <message>
-        <location line="-5"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-5"/>
-        <location line="+4"/>
-        <location line="+1015"/>
         <source>File names only</source>
-        <translation>Tikai failu nosaukumi</translation>
+        <translation type="vanished">Tikai failu nosaukumi</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>Tikai mapju ceļš</translation>
+        <translation type="vanished">Tikai mapju ceļš</translation>
     </message>
     <message>
-        <location line="+3328"/>
         <source>Choose to only show folders as results</source>
-        <translation>Izvēlēties rādīt tikai mapes rezultātos</translation>
+        <translation type="vanished">Izvēlēties rādīt tikai mapes rezultātos</translation>
     </message>
     <message>
-        <location line="-3902"/>
         <source>Reset all criteria to default values, and clear previous results.</source>
-        <translation>Atiestatīt visus kritērijus uz noklusētajām vērtībām un notīrīt iepriekšējos rezultātus.</translation>
+        <translation type="vanished">Atiestatīt visus kritērijus uz noklusētajām vērtībām un notīrīt iepriekšējos rezultātus.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+4545"/>
         <source>Reset</source>
-        <translation>Atiestatīt</translation>
+        <translation type="vanished">Atiestatīt</translation>
     </message>
     <message>
-        <location line="+5672"/>
         <source>Port</source>
-        <translation>Ports</translation>
+        <translation type="vanished">Ports</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2498"/>
         <source>Password</source>
-        <translation>Parole</translation>
+        <translation type="vanished">Parole</translation>
     </message>
     <message>
-        <location line="-583"/>
         <source>Database File Path</source>
-        <translation>Datubāzes faila ceļš</translation>
+        <translation type="vanished">Datubāzes faila ceļš</translation>
     </message>
     <message>
-        <location line="+429"/>
-        <location line="+748"/>
         <source>Data mode</source>
-        <translation>Datu režīms</translation>
+        <translation type="vanished">Datu režīms</translation>
     </message>
     <message>
-        <location line="-735"/>
-        <location line="+743"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+332"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-266"/>
         <source>File</source>
-        <translation>Fails</translation>
+        <translation type="vanished">Fails</translation>
     </message>
     <message>
-        <location line="-9783"/>
-        <location line="+652"/>
-        <location line="+709"/>
-        <location line="+725"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-53"/>
-        <location line="+143"/>
-        <location line="+384"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-31"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-244"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-10"/>
         <location filename="../core/search.cpp" line="-18"/>
         <source>Size</source>
         <translation>Izmērs</translation>
     </message>
     <message>
-        <location line="-3679"/>
-        <location line="+5261"/>
         <source>Device tree</source>
-        <translation>Ierīču koks</translation>
+        <translation type="vanished">Ierīču koks</translation>
     </message>
     <message>
-        <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>Pārlādēt visus kolekcijas datus</translation>
+        <translation type="vanished">Pārlādēt visus kolekcijas datus</translation>
     </message>
     <message>
-        <location line="+1277"/>
-        <location line="+346"/>
-        <location line="+1774"/>
-        <location line="+169"/>
-        <location line="+220"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="vanished">&gt;</translation>
     </message>
     <message>
-        <location line="-2459"/>
         <source>File size unit for minimum value</source>
-        <translation>Faila izmēra mērvienība minimālajai vērtībai</translation>
+        <translation type="vanished">Faila izmēra mērvienība minimālajai vērtībai</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location line="+328"/>
-        <location line="+1773"/>
-        <location line="+169"/>
-        <location line="+227"/>
         <source>&lt;</source>
-        <translation>&lt;</translation>
+        <translation type="vanished">&lt;</translation>
     </message>
     <message>
-        <location line="-2450"/>
         <source>File size unit for maximum value</source>
-        <translation>Faila izmēra mērvienība maksimālajai vērtībai</translation>
+        <translation type="vanished">Faila izmēra mērvienība maksimālajai vērtībai</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+4277"/>
-        <location line="+3820"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-95"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1530"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
         <source>Type</source>
-        <translation>Tips</translation>
+        <translation type="vanished">Tips</translation>
     </message>
     <message>
-        <location line="-8066"/>
         <source>Select the type of files</source>
-        <translation>Izvēlieties failu tipu</translation>
+        <translation type="vanished">Izvēlieties failu tipu</translation>
     </message>
     <message>
-        <location line="+5622"/>
         <source>Catalog Parameters</source>
-        <translation>Kataloga parametri</translation>
+        <translation type="vanished">Kataloga parametri</translation>
     </message>
     <message>
-        <location line="+923"/>
         <source>Global Parameters</source>
-        <translation>Globālie parametri</translation>
+        <translation type="vanished">Globālie parametri</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>Excluded from all catalogs</source>
-        <translation>Izslēgts no visiem katalogiem</translation>
+        <translation type="vanished">Izslēgts no visiem katalogiem</translation>
     </message>
     <message>
-        <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>Dublējumkopiju un arhīva saites ierīcei</translation>
+        <translation type="vanished">Dublējumkopiju un arhīva saites ierīcei</translation>
     </message>
     <message>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-6"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-33"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+91"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+964"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+108"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+9"/>
-        <location line="+1"/>
-        <location line="+62"/>
-        <location line="+2"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1110"/>
-        <location line="+1"/>
         <source>All</source>
-        <translation>Visi</translation>
+        <translation type="vanished">Visi</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-129"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Audio</source>
-        <translation>Audio</translation>
+        <translation type="vanished">Audio</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Image</source>
-        <translation>Attēls</translation>
+        <translation type="vanished">Attēls</translation>
     </message>
     <message>
-        <location line="-28"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Video</source>
-        <translation>Video</translation>
+        <translation type="vanished">Video</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4563"/>
         <source>only list folders in results</source>
-        <translation>rezultātos uzrādīt tikai mapes</translation>
+        <translation type="vanished">rezultātos uzrādīt tikai mapes</translation>
     </message>
     <message>
-        <location line="+354"/>
-        <location line="+3"/>
         <source>Define which batch process to execute on all results</source>
-        <translation>Definējiet, kuru pakešveida procesu izpildīt visiem rezultātiem</translation>
+        <translation type="vanished">Definējiet, kuru pakešveida procesu izpildīt visiem rezultātiem</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+300"/>
         <source>Export Results</source>
-        <translation>Eksportēt rezultātus</translation>
+        <translation type="vanished">Eksportēt rezultātus</translation>
     </message>
     <message>
-        <location line="-221"/>
         <source>Show/Hide Catalogs with results</source>
-        <translation>Rādīt/Slēpt katalogus ar rezultātiem</translation>
+        <translation type="vanished">Rādīt/Slēpt katalogus ar rezultātiem</translation>
     </message>
     <message>
-        <location line="+101"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+473"/>
-        <location line="+50"/>
-        <location line="+24"/>
-        <location line="+24"/>
-        <location line="+33"/>
-        <location line="+21"/>
-        <location line="+25"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-80"/>
         <location line="+69"/>
         <location line="+32"/>
@@ -2983,91 +2644,34 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Atrasti faili</translation>
     </message>
     <message>
-        <location line="+24"/>
-        <location line="+46"/>
-        <location line="+647"/>
-        <location line="+38"/>
-        <location line="+26"/>
-        <location line="+26"/>
-        <location line="+978"/>
-        <location line="+35"/>
-        <location line="+35"/>
-        <location line="+472"/>
-        <location line="+90"/>
-        <location line="+50"/>
-        <location line="+1957"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+169"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="vanished">0</translation>
     </message>
     <message>
-        <location line="-3120"/>
-        <location line="+347"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-16"/>
         <source>Catalogs</source>
-        <translation>Katalogi</translation>
+        <translation type="vanished">Katalogi</translation>
     </message>
     <message>
-        <location line="-312"/>
-        <location line="+2154"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-30"/>
         <source>Total File Size</source>
-        <translation>Kopējais failu izmērs</translation>
+        <translation type="vanished">Kopējais failu izmērs</translation>
     </message>
     <message>
-        <location line="-2119"/>
         <source>Total Number of Files</source>
-        <translation>Kopējais failu skaits</translation>
+        <translation type="vanished">Kopējais failu skaits</translation>
     </message>
     <message>
-        <location line="-1201"/>
         <source>All active</source>
-        <translation>Visi aktīvie</translation>
+        <translation type="vanished">Visi aktīvie</translation>
     </message>
     <message>
-        <location line="+1289"/>
-        <location line="+4718"/>
-        <location line="+55"/>
-        <location line="+10"/>
         <source>Import</source>
-        <translation>Importēt</translation>
+        <translation type="vanished">Importēt</translation>
     </message>
     <message>
-        <location line="-4455"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-425"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-327"/>
-        <location line="+21"/>
-        <location line="+18"/>
-        <location line="+18"/>
-        <location line="+14"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-166"/>
         <source>Explore</source>
-        <translation>Pārlūkot</translation>
+        <translation type="vanished">Pārlūkot</translation>
     </message>
     <message>
-        <location line="-1801"/>
-        <location line="+991"/>
-        <location line="+5272"/>
-        <location line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-269"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-27"/>
-        <location line="+119"/>
-        <location line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-102"/>
-        <location line="+36"/>
-        <location line="+40"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3076,45 +2680,22 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Atjaunināt</translation>
     </message>
     <message>
-        <location line="-1197"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-149"/>
-        <location line="+103"/>
-        <location line="+71"/>
         <source>Edit</source>
-        <translation>Rediģēt</translation>
+        <translation type="vanished">Rediģēt</translation>
     </message>
     <message>
-        <location line="-5394"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1166"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+44"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+68"/>
         <source>Delete</source>
-        <translation>Dzēst</translation>
+        <translation type="vanished">Dzēst</translation>
     </message>
     <message>
-        <location line="+2112"/>
         <source>Explore a catalog</source>
-        <translation>Pārlūkot katalogu</translation>
+        <translation type="vanished">Pārlūkot katalogu</translation>
     </message>
     <message>
-        <location line="-7034"/>
-        <location line="+7387"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+6"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+255"/>
         <source>Catalog</source>
-        <translation>Katalogs</translation>
+        <translation type="vanished">Katalogs</translation>
     </message>
     <message>
-        <location line="+799"/>
-        <location line="+3263"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+733"/>
-        <location line="+143"/>
-        <location line="+297"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-938"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="+6"/>
         <source>Path</source>
         <translation>Ceļš</translation>
@@ -3124,199 +2705,138 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation type="vanished">Direktorijas</translation>
     </message>
     <message>
-        <location line="-11137"/>
-        <location line="+11324"/>
         <source>Show/Hide Filters</source>
-        <translation>Rādīt/Slēpt filtrus</translation>
+        <translation type="vanished">Rādīt/Slēpt filtrus</translation>
     </message>
     <message>
-        <location line="-11704"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1140"/>
         <source>Virtual</source>
-        <translation>Virtuāls</translation>
+        <translation type="vanished">Virtuāls</translation>
     </message>
     <message>
-        <location line="+761"/>
-        <location line="+832"/>
-        <location line="+1963"/>
-        <location line="+937"/>
         <source>Use the criteria in the Search</source>
-        <translation>Izmantot meklēšanas kritērijus</translation>
+        <translation type="vanished">Izmantot meklēšanas kritērijus</translation>
     </message>
     <message>
-        <location line="-3672"/>
         <source>Clear the search text</source>
-        <translation>Notīrīt meklēšanas tekstu</translation>
+        <translation type="vanished">Notīrīt meklēšanas tekstu</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location line="+4443"/>
-        <location line="+2463"/>
         <source>Stop</source>
-        <translation>Apturēt</translation>
+        <translation type="vanished">Apturēt</translation>
     </message>
     <message>
-        <location line="-6706"/>
         <source>Regex</source>
-        <translation>Regex</translation>
+        <translation type="vanished">Regex</translation>
     </message>
     <message>
-        <location line="+3799"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-74"/>
         <source>Select...</source>
-        <translation>Izvēlēties...</translation>
+        <translation type="vanished">Izvēlēties...</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+29"/>
         <source>Rename (KRename)</source>
-        <translation>Pārdēvēt (KRename)</translation>
+        <translation type="vanished">Pārdēvēt (KRename)</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-729"/>
-        <location line="+735"/>
         <source>Move to Trash</source>
-        <translation>Pārvietot uz miskasti</translation>
+        <translation type="vanished">Pārvietot uz miskasti</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Run process on all results</source>
-        <translation>Palaist procesu visiem rezultātiem</translation>
+        <translation type="vanished">Palaist procesu visiem rezultātiem</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1330"/>
         <source>Keep last 10</source>
-        <translation>Saglabāt pēdējos 10</translation>
+        <translation type="vanished">Saglabāt pēdējos 10</translation>
     </message>
     <message>
-        <location line="+146"/>
         <source>Catalogs list</source>
-        <translation>Katalogu saraksts</translation>
+        <translation type="vanished">Katalogu saraksts</translation>
     </message>
     <message>
-        <location line="+505"/>
         <source>The change will be applied only when Saving</source>
-        <translation>Izmaiņas tiks piemērotas tikai saglabājot</translation>
+        <translation type="vanished">Izmaiņas tiks piemērotas tikai saglabājot</translation>
     </message>
     <message>
         <source>Excluded folders from this catalog</source>
         <translation type="vanished">No šī kataloga izslēgtās mapes</translation>
     </message>
     <message>
-        <location line="+2639"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>Mapes ceļš vai modelis izslēgšanai</translation>
+        <translation type="vanished">Mapes ceļš vai modelis izslēgšanai</translation>
     </message>
     <message>
-        <location line="-2445"/>
-        <location line="+2083"/>
-        <location line="+393"/>
         <source>Add</source>
-        <translation>Pievienot</translation>
+        <translation type="vanished">Pievienot</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2083"/>
         <source>Exclude folders or files</source>
-        <translation>Izslēgt mapes vai failus</translation>
+        <translation type="vanished">Izslēgt mapes vai failus</translation>
     </message>
     <message>
-        <location line="-1898"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+894"/>
         <source>Comment 1</source>
-        <translation>Komentārs 1</translation>
+        <translation type="vanished">Komentārs 1</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 2</source>
-        <translation>Komentārs 2</translation>
+        <translation type="vanished">Komentārs 2</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 3</source>
-        <translation>Komentārs 3</translation>
+        <translation type="vanished">Komentārs 3</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-6"/>
         <source>Brand</source>
-        <translation>Zīmols</translation>
+        <translation type="vanished">Zīmols</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Model</source>
-        <translation>Modelis</translation>
+        <translation type="vanished">Modelis</translation>
     </message>
     <message>
-        <location line="+396"/>
         <source>&lt;&lt;</source>
-        <translation>&lt;&lt;</translation>
+        <translation type="vanished">&lt;&lt;</translation>
     </message>
     <message>
-        <location line="+79"/>
         <source>Display the *Physical Group* and its related Devices.</source>
-        <translation>Attēlot *Fizisko grupu* un ar to saistītās ierīces.</translation>
+        <translation type="vanished">Attēlot *Fizisko grupu* un ar to saistītās ierīces.</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Virtual Groups* and their related Devices.</source>
-        <translation>Attēlot *Virtuālās grupas* un ar tām saistītās ierīces.</translation>
+        <translation type="vanished">Attēlot *Virtuālās grupas* un ar tām saistītās ierīces.</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Storage* devices (if unticked, the Catalogs would be hidden too).</source>
-        <translation>Attēlot *Krātuves* ierīces (ja nav atzīmēts, katalogi arī tiks paslēpti).</translation>
+        <translation type="vanished">Attēlot *Krātuves* ierīces (ja nav atzīmēts, katalogi arī tiks paslēpti).</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>Display the *Catalog* devices.</source>
-        <translation>Attēlot *Katalogu* ierīces.</translation>
+        <translation type="vanished">Attēlot *Katalogu* ierīces.</translation>
     </message>
     <message>
-        <location line="+68"/>
         <source>Create and insert a new Virtual Group device at the top of the hierarchy, and open the Edit panel.</source>
-        <translation>Izveidot un ievietot jaunu Virtuālās grupas ierīci hierarhijas augšpusē un atvērt rediģēšanas paneli.</translation>
+        <translation type="vanished">Izveidot un ievietot jaunu Virtuālās grupas ierīci hierarhijas augšpusē un atvērt rediģēšanas paneli.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create and insert a new Virtual device under the selected device in the hierarchy, and open the Edit panel.</source>
-        <translation>Izveidot un ievietot jaunu Virtuālo ierīci zem izvēlētās ierīces hierarhijā un atvērt rediģēšanas paneli.</translation>
+        <translation type="vanished">Izveidot un ievietot jaunu Virtuālo ierīci zem izvēlētās ierīces hierarhijā un atvērt rediģēšanas paneli.</translation>
     </message>
     <message>
-        <location line="+120"/>
-        <location line="+2915"/>
         <source>Folders</source>
-        <translation>Mapes</translation>
+        <translation type="vanished">Mapes</translation>
     </message>
     <message>
-        <location line="-2825"/>
-        <location line="+1559"/>
-        <location line="+845"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
-        <location line="+94"/>
-        <location line="+38"/>
         <source>Number of Files</source>
-        <translation>Failu skaits</translation>
+        <translation type="vanished">Failu skaits</translation>
     </message>
     <message>
-        <location line="-2301"/>
         <source>Click to open the file</source>
-        <translation>Noklikšķiniet, lai atvērtu failu</translation>
+        <translation type="vanished">Noklikšķiniet, lai atvērtu failu</translation>
     </message>
     <message>
-        <location line="+91"/>
         <source>and all subfolders</source>
-        <translation>un visas apakšmapes</translation>
+        <translation type="vanished">un visas apakšmapes</translation>
     </message>
     <message>
-        <location line="+118"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
-        <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3324,35 +2844,28 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Izveidot</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Create a catalog</source>
-        <translation>Izveidot katalogu</translation>
+        <translation type="vanished">Izveidot katalogu</translation>
     </message>
     <message>
-        <location line="+367"/>
         <source>2- </source>
-        <translation>2- </translation>
+        <translation type="vanished">2- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select Content options</source>
-        <translation>Izvēlēties satura opcijas</translation>
+        <translation type="vanished">Izvēlēties satura opcijas</translation>
     </message>
     <message>
-        <location line="+1863"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
         <source>Replicate folders</source>
-        <translation>Replicēt mapes</translation>
+        <translation type="vanished">Replicēt mapes</translation>
     </message>
     <message>
-        <location line="+277"/>
         <source>Include empty</source>
-        <translation>Iekļaut tukšās</translation>
+        <translation type="vanished">Iekļaut tukšās</translation>
     </message>
     <message>
-        <location line="+1345"/>
         <source>Images folder</source>
-        <translation>Attēlu mape</translation>
+        <translation type="vanished">Attēlu mape</translation>
     </message>
     <message>
         <source>include File Type</source>
@@ -3371,570 +2884,404 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation type="vanished">Pievienot direktoriju izslēgšanai</translation>
     </message>
     <message>
-        <location line="-3806"/>
         <source>3- </source>
-        <translation>3- </translation>
+        <translation type="vanished">3- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Define &amp; Create catalog</source>
-        <translation>Definēt &amp; Izveidot katalogu</translation>
+        <translation type="vanished">Definēt &amp; Izveidot katalogu</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>Select Storage</source>
-        <translation>Izvēlēties krātuvi</translation>
+        <translation type="vanished">Izvēlēties krātuvi</translation>
     </message>
     <message>
-        <location line="+25"/>
         <source>Add a new storage device</source>
-        <translation>Pievienot jaunu krātuves ierīci</translation>
+        <translation type="vanished">Pievienot jaunu krātuves ierīci</translation>
     </message>
     <message>
-        <location line="-2004"/>
-        <location line="+2007"/>
         <source>Add Storage</source>
-        <translation>Pievienot krātuvi</translation>
+        <translation type="vanished">Pievienot krātuvi</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Enter the Name of the new catalog</source>
-        <translation>Ievadiet jaunā kataloga nosaukumu</translation>
+        <translation type="vanished">Ievadiet jaunā kataloga nosaukumu</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>NewCatalog</source>
-        <translation>JaunaisKatalogs</translation>
+        <translation type="vanished">JaunaisKatalogs</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Enter a name for your new catalog</source>
-        <translation>Ievadiet sava jaunā kataloga nosaukumu</translation>
+        <translation type="vanished">Ievadiet sava jaunā kataloga nosaukumu</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+2224"/>
         <source>Generate</source>
-        <translation>Ģenerēt</translation>
+        <translation type="vanished">Ģenerēt</translation>
     </message>
     <message>
-        <location line="-2182"/>
         <source>Launch the cataloging and save it to a file</source>
-        <translation>Sākt katalogizāciju un saglabāt to failā</translation>
+        <translation type="vanished">Sākt katalogizāciju un saglabāt to failā</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Create Catalog</source>
-        <translation>Izveidot katalogu</translation>
+        <translation type="vanished">Izveidot katalogu</translation>
     </message>
     <message>
-        <location line="+357"/>
         <source>1- </source>
-        <translation>1- </translation>
+        <translation type="vanished">1- </translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select Source path</source>
-        <translation>Izvēlēties avota ceļu</translation>
+        <translation type="vanished">Izvēlēties avota ceļu</translation>
     </message>
     <message>
-        <location line="-1328"/>
         <source>Tree options</source>
-        <translation>Koka opcijas</translation>
+        <translation type="vanished">Koka opcijas</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Physical Group</source>
-        <translation>Fiziskā grupa</translation>
+        <translation type="vanished">Fiziskā grupa</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Virtual Groups</source>
-        <translation>Virtuālās grupas</translation>
+        <translation type="vanished">Virtuālās grupas</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Insert Virtual Group</source>
-        <translation>Ievietot virtuālo grupu</translation>
+        <translation type="vanished">Ievietot virtuālo grupu</translation>
     </message>
     <message>
-        <location line="-1656"/>
         <source>View</source>
-        <translation>Skatīt</translation>
+        <translation type="vanished">Skatīt</translation>
     </message>
     <message>
-        <location line="-19"/>
         <source>Storage list</source>
-        <translation>Krātuvju saraksts</translation>
+        <translation type="vanished">Krātuvju saraksts</translation>
     </message>
     <message>
-        <location line="+558"/>
         <source>Catalog fields</source>
-        <translation>Kataloga lauki</translation>
+        <translation type="vanished">Kataloga lauki</translation>
     </message>
     <message>
-        <location line="+434"/>
-        <location line="+28"/>
         <source>Free Space</source>
-        <translation>Brīvā vieta</translation>
+        <translation type="vanished">Brīvā vieta</translation>
     </message>
     <message>
-        <location line="-242"/>
         <source>Device Picture</source>
-        <translation>Ierīces attēls</translation>
+        <translation type="vanished">Ierīces attēls</translation>
     </message>
     <message>
-        <location line="-694"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>Ierakstīt visu ierīču vērtības statistikai par visu kolekciju.</translation>
+        <translation type="vanished">Ierakstīt visu ierīču vērtības statistikai par visu kolekciju.</translation>
     </message>
     <message>
-        <location line="+839"/>
         <source>Storage fields</source>
-        <translation>Krātuves lauki</translation>
+        <translation type="vanished">Krātuves lauki</translation>
     </message>
     <message>
-        <location line="+5051"/>
         <source>Icons</source>
-        <translation>Ikonas</translation>
+        <translation type="vanished">Ikonas</translation>
     </message>
     <message>
-        <location line="-20"/>
         <source>Use bigger icon size</source>
-        <translation>Izmantot lielāku ikonu izmēru</translation>
+        <translation type="vanished">Izmantot lielāku ikonu izmēru</translation>
     </message>
     <message>
-        <location line="-649"/>
         <source>Load last catalog to Explore</source>
-        <translation>Ielādēt pēdējo katalogu pārlūkošanai</translation>
+        <translation type="vanished">Ielādēt pēdējo katalogu pārlūkošanai</translation>
     </message>
     <message>
-        <location line="+279"/>
         <source>Database Name</source>
-        <translation>Datubāzes nosaukums</translation>
+        <translation type="vanished">Datubāzes nosaukums</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>User Name</source>
-        <translation>Lietotāja vārds</translation>
+        <translation type="vanished">Lietotāja vārds</translation>
     </message>
     <message>
-        <location line="-16"/>
         <source>Host Name</source>
-        <translation>Saimniekdatora nosaukums</translation>
+        <translation type="vanished">Saimniekdatora nosaukums</translation>
     </message>
     <message>
-        <location line="-473"/>
         <source>Create a new database file</source>
-        <translation>Izveidot jaunu datubāzes failu</translation>
+        <translation type="vanished">Izveidot jaunu datubāzes failu</translation>
     </message>
     <message>
-        <location line="+366"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+1"/>
         <source>Hosted</source>
-        <translation>Uz servera</translation>
+        <translation type="vanished">Uz servera</translation>
     </message>
     <message>
-        <location line="-41"/>
         <source>Data management</source>
-        <translation>Datu pārvaldība</translation>
+        <translation type="vanished">Datu pārvaldība</translation>
     </message>
     <message>
-        <location line="-10400"/>
-        <location line="+5740"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
         <source>Select the path</source>
-        <translation>Izvēlēties ceļu</translation>
+        <translation type="vanished">Izvēlēties ceļu</translation>
     </message>
     <message>
-        <location line="-8248"/>
-        <location line="+5540"/>
-        <location line="+200"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
-        <location line="+479"/>
-        <location line="+2377"/>
-        <location line="+89"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-65"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-334"/>
-        <location line="+214"/>
-        <location line="+5"/>
         <source>Select</source>
-        <translation>Izvēlēties</translation>
+        <translation type="vanished">Izvēlēties</translation>
     </message>
     <message>
-        <location line="-11478"/>
-        <location line="+6893"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-861"/>
-        <location line="+2658"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+15"/>
-        <location line="+2"/>
         <source>Storage</source>
-        <translation>Krātuve</translation>
+        <translation type="vanished">Krātuve</translation>
     </message>
     <message>
-        <location line="+3464"/>
         <source>New</source>
-        <translation>Jauns</translation>
+        <translation type="vanished">Jauns</translation>
     </message>
     <message>
-        <location line="-5119"/>
-        <location line="+261"/>
         <source>Devices</source>
-        <translation>Ierīces</translation>
+        <translation type="vanished">Ierīces</translation>
     </message>
     <message>
-        <location line="+38"/>
-        <location line="+722"/>
-        <location line="+28"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+0"/>
         <source>Total Space</source>
-        <translation>Kopējā vieta</translation>
+        <translation type="vanished">Kopējā vieta</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>%</source>
-        <translation>%</translation>
+        <translation type="vanished">%</translation>
     </message>
     <message>
-        <location line="+3018"/>
-        <location line="+287"/>
         <source>Reload</source>
-        <translation>Pārlādēt</translation>
+        <translation type="vanished">Pārlādēt</translation>
     </message>
     <message>
-        <location line="-363"/>
         <source>Statistics</source>
-        <translation>Statistika</translation>
+        <translation type="vanished">Statistika</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>View collection statistics</source>
-        <translation>Skatīt kolekcijas statistiku</translation>
+        <translation type="vanished">Skatīt kolekcijas statistiku</translation>
     </message>
     <message>
-        <location line="+150"/>
         <source>Type of data</source>
-        <translation>Datu tips</translation>
+        <translation type="vanished">Datu tips</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select the type of data</source>
-        <translation>Izvēlēties datu tipu</translation>
+        <translation type="vanished">Izvēlēties datu tipu</translation>
     </message>
     <message>
-        <location line="-115"/>
         <source>Edit the file storing all records</source>
-        <translation>Rediģēt failu, kurā glabājas visi ieraksti</translation>
+        <translation type="vanished">Rediģēt failu, kurā glabājas visi ieraksti</translation>
     </message>
     <message>
-        <location line="-1642"/>
         <source>Add Virtual</source>
-        <translation>Pievienot virtuālo</translation>
+        <translation type="vanished">Pievienot virtuālo</translation>
     </message>
     <message>
-        <location line="-1698"/>
         <source>Edit List</source>
-        <translation>Rediģēt sarakstu</translation>
+        <translation type="vanished">Rediģēt sarakstu</translation>
     </message>
     <message>
-        <location line="+123"/>
-        <location line="+4290"/>
         <source>Full Table</source>
-        <translation>Pilna tabula</translation>
+        <translation type="vanished">Pilna tabula</translation>
     </message>
     <message>
-        <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
-        <translation>Ierīces nosaukums</translation>
+        <translation type="vanished">Ierīces nosaukums</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Parent name (ID)</source>
-        <translation>Vecāka nosaukums (ID)</translation>
+        <translation type="vanished">Vecāka nosaukums (ID)</translation>
     </message>
     <message>
-        <location line="-26"/>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1"/>
         <source>Device ID</source>
-        <translation>Ierīces ID</translation>
+        <translation type="vanished">Ierīces ID</translation>
     </message>
     <message>
-        <location line="+2877"/>
         <source>Edit Statistics</source>
-        <translation>Rediģēt statistiku</translation>
+        <translation type="vanished">Rediģēt statistiku</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Reload the file storing all records</source>
-        <translation>Pārlādēt failu, kurā glabājas visi ieraksti</translation>
+        <translation type="vanished">Pārlādēt failu, kurā glabājas visi ieraksti</translation>
     </message>
     <message>
-        <location line="+126"/>
         <source>Display each value</source>
-        <translation>Attēlot katru vērtību</translation>
+        <translation type="vanished">Attēlot katru vērtību</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>Tags</source>
-        <translation>Birkas</translation>
+        <translation type="vanished">Birkas</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Pievienot mapēm birkas meklēšanai un statistikai</translation>
+        <translation type="vanished">Pievienot mapēm birkas meklēšanai un statistikai</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Pievienot birku šai mapei</translation>
+        <translation type="vanished">Pievienot birku šai mapei</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Pievienot mapei birku</translation>
+        <translation type="vanished">Pievienot mapei birku</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Pašreizējās mapes un birkas</translation>
+        <translation type="vanished">Pašreizējās mapes un birkas</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Izvēlēties birku</translation>
+        <translation type="vanished">Izvēlēties birku</translation>
     </message>
     <message>
-        <location line="+20"/>
-        <location line="+24"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-144"/>
         <source>Select a folder</source>
-        <translation>Izvēlēties mapi</translation>
+        <translation type="vanished">Izvēlēties mapi</translation>
     </message>
     <message>
-        <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Esošās birkas</translation>
+        <translation type="vanished">Esošās birkas</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Pārlādēt failu, kurā glabājas birkas</translation>
+        <translation type="vanished">Pārlādēt failu, kurā glabājas birkas</translation>
     </message>
     <message>
-        <location line="+1017"/>
         <source>Link name</source>
-        <translation>Saites nosaukums</translation>
+        <translation type="vanished">Saites nosaukums</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Create link</source>
-        <translation>Izveidot saiti</translation>
+        <translation type="vanished">Izveidot saiti</translation>
     </message>
     <message>
-        <location line="-595"/>
         <source>Catalog Links</source>
-        <translation>Katalogu saites</translation>
+        <translation type="vanished">Katalogu saites</translation>
     </message>
     <message>
-        <location line="-3461"/>
-        <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>Izslēdzamais ceļš vai nosaukums</translation>
+        <translation type="vanished">Izslēdzamais ceļš vai nosaukums</translation>
     </message>
     <message>
-        <location line="+1139"/>
         <source>Linked</source>
-        <translation>Saistīts</translation>
+        <translation type="vanished">Saistīts</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Unlinked</source>
-        <translation>Nesaistīts</translation>
+        <translation type="vanished">Nesaistīts</translation>
     </message>
     <message>
-        <location line="+161"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-41"/>
-        <location line="+8"/>
-        <location line="+7"/>
-        <location line="+3"/>
-        <location line="+31"/>
-        <location line="+7"/>
-        <location line="+10"/>
-        <location line="+7"/>
-        <location line="+5"/>
         <source>Export</source>
-        <translation>Eksportēt</translation>
+        <translation type="vanished">Eksportēt</translation>
     </message>
     <message>
-        <location line="+297"/>
         <source>Update catalogs</source>
-        <translation>Atjaunināt katalogus</translation>
+        <translation type="vanished">Atjaunināt katalogus</translation>
     </message>
     <message>
         <source>Replicate directories</source>
         <translation type="vanished">Replicēt direktorijas</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
-        <location line="+1272"/>
-        <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>Dublējumkopijas priekšskatījums</translation>
+        <translation type="vanished">Dublējumkopijas priekšskatījums</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1293"/>
-        <location line="+283"/>
-        <location line="+993"/>
-        <location line="+14"/>
         <source>Run Backup</source>
-        <translation>Izveidot dublējumkopiju</translation>
+        <translation type="vanished">Izveidot dublējumkopiju</translation>
     </message>
     <message>
-        <location line="+76"/>
-        <location line="+53"/>
         <source>Load Catalogs</source>
-        <translation>Ielādēt katalogus</translation>
+        <translation type="vanished">Ielādēt katalogus</translation>
     </message>
     <message>
-        <location line="-37"/>
-        <location line="+53"/>
         <source>without links</source>
-        <translation>bez saitēm</translation>
+        <translation type="vanished">bez saitēm</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Strict copy</source>
-        <translation>Stingra kopēšana</translation>
+        <translation type="vanished">Stingra kopēšana</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Scan source drive directly</source>
-        <translation>Skenēt avota disku tieši</translation>
+        <translation type="vanished">Skenēt avota disku tieši</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-78"/>
         <source>On conflict</source>
-        <translation>Konflikta gadījumā</translation>
+        <translation type="vanished">Konflikta gadījumā</translation>
     </message>
     <message>
-        <location line="+11"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2419"/>
-        <location line="+1658"/>
         <source>Skip</source>
-        <translation>Izlaist</translation>
+        <translation type="vanished">Izlaist</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Rename oldest</source>
-        <translation>Pārdēvēt vecāko</translation>
+        <translation type="vanished">Pārdēvēt vecāko</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+486"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-362"/>
         <source>Settings</source>
-        <translation>Iestatījumi</translation>
+        <translation type="vanished">Iestatījumi</translation>
     </message>
     <message>
-        <location line="+521"/>
-        <location line="+29"/>
         <source>Version</source>
-        <translation>Versija</translation>
+        <translation type="vanished">Versija</translation>
     </message>
     <message>
-        <location line="+29"/>
         <source>Release Notes</source>
-        <translation>Laidiena piezīmes</translation>
+        <translation type="vanished">Laidiena piezīmes</translation>
     </message>
     <message>
-        <location line="-437"/>
-        <location line="+57"/>
         <source>(Changing requires to restart)</source>
-        <translation>(Izmaiņas prasa restartēšanu)</translation>
+        <translation type="vanished">(Izmaiņas prasa restartēšanu)</translation>
     </message>
     <message>
-        <location line="-371"/>
         <source>Data mode &quot;Memory&quot;</source>
-        <translation>Datu režīms &quot;Atmiņa&quot;</translation>
+        <translation type="vanished">Datu režīms &quot;Atmiņa&quot;</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Select and read folder</source>
-        <translation>Izvēlēties un nolasīt mapi</translation>
+        <translation type="vanished">Izvēlēties un nolasīt mapi</translation>
     </message>
     <message>
-        <location line="+132"/>
         <source>Preload last catalogs</source>
-        <translation>Iepriekš ielādēt pēdējos katalogus</translation>
+        <translation type="vanished">Iepriekš ielādēt pēdējos katalogus</translation>
     </message>
     <message>
-        <location line="-13"/>
         <source>Start up</source>
-        <translation>Startēšana</translation>
+        <translation type="vanished">Startēšana</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>Back up</source>
-        <translation>Dublējumkopija</translation>
+        <translation type="vanished">Dublējumkopija</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Data mode &quot;SQLite local file&quot;</source>
-        <translation>Datu režīms &quot;SQLite lokālais fails&quot;</translation>
+        <translation type="vanished">Datu režīms &quot;SQLite lokālais fails&quot;</translation>
     </message>
     <message>
-        <location line="-3473"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>Piemērot opcijas ierīču atlases kokam.</translation>
+        <translation type="vanished">Piemērot opcijas ierīču atlases kokam.</translation>
     </message>
     <message>
-        <location line="+1493"/>
         <source>Type of source</source>
-        <translation>Avota tips</translation>
+        <translation type="vanished">Avota tips</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Local drive</source>
-        <translation>Lokālais disks</translation>
+        <translation type="vanished">Lokālais disks</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Samba share</source>
-        <translation>Samba koplietošana</translation>
+        <translation type="vanished">Samba koplietošana</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>IP address</source>
-        <translation>IP adrese</translation>
+        <translation type="vanished">IP adrese</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>Username</source>
-        <translation>Lietotājvārds</translation>
+        <translation type="vanished">Lietotājvārds</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Connection settings</source>
-        <translation>Savienojuma iestatījumi</translation>
+        <translation type="vanished">Savienojuma iestatījumi</translation>
     </message>
     <message>
-        <location line="-101"/>
         <source>Verify connection</source>
-        <translation>Pārbaudīt savienojumu</translation>
+        <translation type="vanished">Pārbaudīt savienojumu</translation>
     </message>
     <message>
         <source>BackUp</source>
@@ -3945,19 +3292,16 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation type="vanished">Dublēšanas saites ierīcei</translation>
     </message>
     <message>
-        <location line="+811"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reload links and refresh statistics for the selected device.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pārlādēt saites un atsvaidzināt statistiku izvēlētajai ierīcei.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pārlādēt saites un atsvaidzināt statistiku izvēlētajai ierīcei.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+265"/>
         <source>Create new link</source>
-        <translation>Izveidot jaunu saiti</translation>
+        <translation type="vanished">Izveidot jaunu saiti</translation>
     </message>
     <message>
-        <location line="-193"/>
         <source>Coverage</source>
-        <translation>Pārklājums</translation>
+        <translation type="vanished">Pārklājums</translation>
     </message>
     <message>
         <source>Load Source Catalogs</source>
@@ -3968,193 +3312,131 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation type="vanished">Ielādēt mērķa katalogus</translation>
     </message>
     <message>
-        <location line="+1021"/>
         <source>File list display</source>
-        <translation>Failu saraksta attēlošana</translation>
+        <translation type="vanished">Failu saraksta attēlošana</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>If enabled, the sorting will respect case sensitive sorting, so as to have this order AA, AB, AC, Aa, Ab, Ac</source>
-        <translation>Ja iespējots, kārtošana ievēros reģistrjutīgu kārtošanu, lai būtu šāda secība AA, AB, AC, Aa, Ab, Ac</translation>
+        <translation type="vanished">Ja iespējots, kārtošana ievēros reģistrjutīgu kārtošanu, lai būtu šāda secība AA, AB, AC, Aa, Ab, Ac</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>File sorting is Case Sensitive</source>
-        <translation>Failu kārtošana ir reģistrjutīga</translation>
+        <translation type="vanished">Failu kārtošana ir reģistrjutīga</translation>
     </message>
     <message>
-        <location line="+880"/>
         <source>Documentation</source>
-        <translation>Dokumentācija</translation>
+        <translation type="vanished">Dokumentācija</translation>
     </message>
     <message>
-        <location line="-830"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>Kolekcijas dati tiek saglabāti SQLite .db failā.</translation>
+        <translation type="vanished">Kolekcijas dati tiek saglabāti SQLite .db failā.</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+184"/>
         <source>Apply</source>
-        <translation>Piemērot</translation>
+        <translation type="vanished">Piemērot</translation>
     </message>
     <message>
-        <location line="-154"/>
         <source>Select and open database file</source>
-        <translation>Izvēlēties un atvērt datubāzes failu</translation>
+        <translation type="vanished">Izvēlēties un atvērt datubāzes failu</translation>
     </message>
     <message>
-        <location line="+219"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>Eksportēt, lai konvertētu un atvērtu kolekciju &quot;Faila&quot; režīmā.</translation>
+        <translation type="vanished">Eksportēt, lai konvertētu un atvērtu kolekciju &quot;Faila&quot; režīmā.</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+545"/>
         <source>Export to Memory mode (csv)</source>
-        <translation>Eksportēt uz atmiņas režīmu (csv)</translation>
+        <translation type="vanished">Eksportēt uz atmiņas režīmu (csv)</translation>
     </message>
     <message>
-        <location line="-374"/>
-        <location line="+364"/>
         <source>Export to SQLite file</source>
-        <translation>Eksportēt uz SQLite failu</translation>
+        <translation type="vanished">Eksportēt uz SQLite failu</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Data mode &quot;Hosted database&quot;</source>
-        <translation>Datu režīms &quot;Servera datubāze&quot;</translation>
+        <translation type="vanished">Datu režīms &quot;Servera datubāze&quot;</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>Kolekcijas dati tiek saglabāti datubāzē, kas atrodas lokālā vai attālināta serverī.</translation>
+        <translation type="vanished">Kolekcijas dati tiek saglabāti datubāzē, kas atrodas lokālā vai attālināta serverī.</translation>
     </message>
     <message>
-        <location line="+163"/>
         <source>Apply and restart</source>
-        <translation>Piemērot un restartēt</translation>
+        <translation type="vanished">Piemērot un restartēt</translation>
     </message>
     <message>
-        <location line="+264"/>
         <source>Select a theme</source>
-        <translation>Izvēlēties tēmu</translation>
+        <translation type="vanished">Izvēlēties tēmu</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Desktop Theme</source>
         <extracomment>Using desktop theme</extracomment>
-        <translation>Darbvirsmas tēma</translation>
+        <translation type="vanished">Darbvirsmas tēma</translation>
     </message>
     <message>
-        <location line="-17"/>
         <source>Theme</source>
-        <translation>Tēma</translation>
+        <translation type="vanished">Tēma</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>(requires to restart)</source>
-        <translation>(nepieciešams restartēt)</translation>
+        <translation type="vanished">(nepieciešams restartēt)</translation>
     </message>
     <message>
-        <location line="-7"/>
         <source>Language</source>
-        <translation>Valoda</translation>
+        <translation type="vanished">Valoda</translation>
     </message>
     <message>
-        <location line="-831"/>
         <source>Collection folder</source>
-        <translation>Kolekcijas mape</translation>
+        <translation type="vanished">Kolekcijas mape</translation>
     </message>
     <message>
-        <location line="-144"/>
-        <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>Izvēlēties citu kolekcijas mapi</translation>
+        <translation type="vanished">Izvēlēties citu kolekcijas mapi</translation>
     </message>
     <message>
-        <location line="-349"/>
         <source>Other Settings</source>
-        <translation>Citi iestatījumi</translation>
+        <translation type="vanished">Citi iestatījumi</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location line="+152"/>
-        <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>Atvērt kolekcijas mapi</translation>
+        <translation type="vanished">Atvērt kolekcijas mapi</translation>
     </message>
     <message>
-        <location line="-336"/>
         <source>Open</source>
-        <translation>Atvērt</translation>
+        <translation type="vanished">Atvērt</translation>
     </message>
     <message>
-        <location line="-1259"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-677"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+480"/>
         <source>Open file</source>
-        <translation>Atvērt failu</translation>
+        <translation type="vanished">Atvērt failu</translation>
     </message>
     <message>
-        <location line="+1598"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-211"/>
-        <location line="+103"/>
-        <location line="+71"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
-        <location line="+109"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+42"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Open folder</source>
-        <translation>Atvērt mapi</translation>
+        <translation type="vanished">Atvērt mapi</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-62"/>
-        <location line="+68"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+64"/>
         <source>Copy folder path</source>
-        <translation>Kopēt mapes ceļu</translation>
+        <translation type="vanished">Kopēt mapes ceļu</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Kopēt faila absolūto ceļu</translation>
+        <translation type="vanished">Kopēt faila absolūto ceļu</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name with extension</source>
-        <translation>Kopēt faila nosaukumu ar paplašinājumu</translation>
+        <translation type="vanished">Kopēt faila nosaukumu ar paplašinājumu</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name without extension</source>
-        <translation>Kopēt faila nosaukumu bez paplašinājuma</translation>
+        <translation type="vanished">Kopēt faila nosaukumu bez paplašinājuma</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-8214"/>
-        <location line="+709"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1294"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+607"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-654"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/device.cpp" line="+2"/>
         <location filename="../core/search.cpp" line="-7"/>
         <source>Name</source>
         <translation>Nosaukums</translation>
     </message>
     <message>
-        <location line="-999"/>
-        <location line="+9046"/>
-        <location line="+53"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1174"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+20"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Date</source>
         <translation>Datums</translation>
@@ -4168,87 +3450,58 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation type="vanished">Izvēlēties direktoriju šai kolekcijai</translation>
     </message>
     <message>
-        <location line="-6274"/>
-        <location line="+2406"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total Size</source>
-        <translation>Kopējais izmērs</translation>
+        <translation type="vanished">Kopējais izmērs</translation>
     </message>
     <message>
-        <location line="-1440"/>
-        <location line="+1610"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+742"/>
         <source>Source Path</source>
-        <translation>Avota ceļš</translation>
+        <translation type="vanished">Avota ceļš</translation>
     </message>
     <message>
-        <location line="-1526"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-725"/>
-        <location line="+694"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+9"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+7"/>
         <source>File Type</source>
         <translation>Faila tips</translation>
     </message>
     <message>
-        <location line="+3612"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+5"/>
-        <location line="+7"/>
         <source>File Size</source>
-        <translation>Faila izmērs</translation>
+        <translation type="vanished">Faila izmērs</translation>
     </message>
     <message>
-        <location line="-3065"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>Etiķete</translation>
+        <translation type="vanished">Etiķete</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>FileSystem</source>
-        <translation>Failu sistēma</translation>
+        <translation type="vanished">Failu sistēma</translation>
     </message>
     <message>
-        <location line="+2741"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+4"/>
         <source>Total</source>
-        <translation>Kopā</translation>
+        <translation type="vanished">Kopā</translation>
     </message>
     <message>
-        <location line="-3611"/>
         <source>Free</source>
-        <translation>Brīvs</translation>
+        <translation type="vanished">Brīvs</translation>
     </message>
     <message>
-        <location line="+804"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+3"/>
         <source>Serial Number</source>
-        <translation>Sērijas numurs</translation>
+        <translation type="vanished">Sērijas numurs</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Build Date</source>
-        <translation>Ražošanas datums</translation>
+        <translation type="vanished">Ražošanas datums</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1316"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>Katalogs jau ir piešķirts šai virtuālajai ierīcei.</translation>
+        <translation type="vanished">Katalogs jau ir piešķirts šai virtuālajai ierīcei.</translation>
     </message>
     <message>
-        <location line="+37"/>
         <source>Do you want to unassign this catalog from this virtual device?</source>
-        <translation>Vai vēlaties atcelt šī kataloga piešķiršanu šai virtuālajai ierīcei?</translation>
+        <translation type="vanished">Vai vēlaties atcelt šī kataloga piešķiršanu šai virtuālajai ierīcei?</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>Deletion failed</source>
-        <translation>Dzēšana neizdevās</translation>
+        <translation type="vanished">Dzēšana neizdevās</translation>
     </message>
     <message>
         <source>This catalog has no immediate sub-directories to split by.</source>
@@ -4265,52 +3518,42 @@ Tas izveidos %2 jaunus katalogus (vienu katrai apakšdirektorijai plus vienu sak
 Šo darbību nevar atsaukt.</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
-        <translation>Sadalīšana neizdevās: neviens katalogs netika izveidots.</translation>
+        <translation type="vanished">Sadalīšana neizdevās: neviens katalogs netika izveidots.</translation>
     </message>
     <message>
-        <location line="-23"/>
         <source>Verify file types before splitting?</source>
-        <translation>Pārbaudīt failu tipus pirms sadalīšanas?</translation>
+        <translation type="vanished">Pārbaudīt failu tipus pirms sadalīšanas?</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File types in the catalog may be based on file extensions only. Running a verification reads each file from disk and ensures the split uses accurate types. The device must be connected.</source>
-        <translation>Kataloga failu tipi var būt balstīti tikai uz failu paplašinājumiem. Pārbaudes palaišana nolasa katru failu no diska un nodrošina, ka sadalīšana izmanto precīzus tipus. Ierīcei jābūt pievienotai.</translation>
+        <translation type="vanished">Kataloga failu tipi var būt balstīti tikai uz failu paplašinājumiem. Pārbaudes palaišana nolasa katru failu no diska un nodrošina, ka sadalīšana izmanto precīzus tipus. Ierīcei jābūt pievienotai.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Verify then Split</source>
-        <translation>Pārbaudīt un sadalīt</translation>
+        <translation type="vanished">Pārbaudīt un sadalīt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Split without verifying</source>
-        <translation>Sadalīt bez pārbaudes</translation>
+        <translation type="vanished">Sadalīt bez pārbaudes</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>The device must be connected to verify file types.</source>
-        <translation>Lai pārbaudītu failu tipus, ierīcei jābūt pievienotai.</translation>
+        <translation type="vanished">Lai pārbaudītu failu tipus, ierīcei jābūt pievienotai.</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>MIME verification failed: %1
 Split was not performed.</source>
-        <translation>MIME pārbaude neizdevās: %1
+        <translation type="vanished">MIME pārbaude neizdevās: %1
 Sadalīšana netika veikta.</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;Šīs kolekcijas momentuzņēmums tika ierakstīts:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Katalogi&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Failu skaits: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pievienoti: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Kopējais failu izmērs: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pievienoti: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Krātuve&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Krātuves brīvā vieta: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pievienoti: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Krātuves kopējā vieta: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pievienoti: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;Šīs kolekcijas momentuzņēmums tika ierakstīts:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Katalogi&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Failu skaits: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pievienoti: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Kopējais failu izmērs: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pievienoti: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Krātuve&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Krātuves brīvā vieta: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pievienoti: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Krātuves kopējā vieta: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pievienoti: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+328"/>
         <source>There is already a Catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>Jau eksistē katalogs ar šādu nosaukumu:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">Jau eksistē katalogs ar šādu nosaukumu:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
         <source>There is already a Storage with this ID.&lt;b&gt;</source>
@@ -4321,315 +3564,209 @@ Sadalīšana netika veikta.</translation>
         <translation type="vanished">Izvēlieties citu ID un mēģiniet vēlreiz.</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>A Catalog in the Physical group can only be set under a Storage or this group. Select a Storage in this group.&lt;br/&gt;&lt;br/&gt;To use this catalog under a device in a virtual group, use the Assign command.&lt;b&gt;</source>
-        <translation>Katalogu fiziskajā grupā var ievietot tikai zem krātuves vai šīs grupas. Izvēlieties krātuvi šajā grupā.&lt;br/&gt;&lt;br/&gt;Lai izmantotu šo katalogu zem ierīces virtuālajā grupā, izmantojiet piešķiršanas komandu.&lt;b&gt;</translation>
+        <translation type="vanished">Katalogu fiziskajā grupā var ievietot tikai zem krātuves vai šīs grupas. Izvēlieties krātuvi šajā grupā.&lt;br/&gt;&lt;br/&gt;Lai izmantotu šo katalogu zem ierīces virtuālajā grupā, izmantojiet piešķiršanas komandu.&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>Krātuves ceļš ir mainījies.</translation>
+        <translation type="vanished">Krātuves ceļš ir mainījies.</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+1658"/>
         <source>Old path:</source>
-        <translation>Vecais ceļš:</translation>
+        <translation type="vanished">Vecais ceļš:</translation>
     </message>
     <message>
-        <location line="-1657"/>
-        <location line="+1658"/>
         <source>New path:</source>
-        <translation>Jaunais ceļš:</translation>
+        <translation type="vanished">Jaunais ceļš:</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>How should the catalog indexes be updated?</source>
-        <translation>Kā jāatjaunina kataloga indeksi?</translation>
+        <translation type="vanished">Kā jāatjaunina kataloga indeksi?</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>Aizstāt ceļa sakni</translation>
+        <translation type="vanished">Aizstāt ceļa sakni</translation>
     </message>
     <message>
         <source>Full re-scan</source>
         <translation type="vanished">Pilnīga pārskenēšana</translation>
     </message>
     <message>
-        <location line="-1591"/>
         <source>Another storage already uses this ID.</source>
-        <translation>Šo ID jau izmanto cita krātuve.</translation>
+        <translation type="vanished">Šo ID jau izmanto cita krātuve.</translation>
     </message>
     <message>
-        <location line="+303"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Parent ID</source>
-        <translation>Vecāka ID</translation>
+        <translation type="vanished">Vecāka ID</translation>
     </message>
     <message>
-        <location line="-2240"/>
         <source>External ID</source>
-        <translation>Ārējais ID</translation>
+        <translation type="vanished">Ārējais ID</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Number of files</source>
-        <translation>Failu skaits</translation>
+        <translation type="vanished">Failu skaits</translation>
     </message>
     <message>
-        <location line="-492"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Free space</source>
-        <translation>Brīvā vieta</translation>
+        <translation type="vanished">Brīvā vieta</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total space</source>
-        <translation>Kopējā vieta</translation>
+        <translation type="vanished">Kopējā vieta</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Date updated</source>
-        <translation>Atjaunināšanas datums</translation>
+        <translation type="vanished">Atjaunināšanas datums</translation>
     </message>
     <message>
-        <location line="-493"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Group ID</source>
-        <translation>Grupas ID</translation>
+        <translation type="vanished">Grupas ID</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="-4"/>
         <source>Catalog ID</source>
         <translation>Kataloga ID</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Parent storage</source>
-        <translation>Vecāka krātuve</translation>
+        <translation type="vanished">Vecāka krātuve</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Fulldevice</source>
-        <translation>Pilna ierīce</translation>
+        <translation type="vanished">Pilna ierīce</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Loaded</source>
-        <translation>Ielādes datums</translation>
+        <translation type="vanished">Ielādes datums</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>App Version</source>
-        <translation>Lietotnes versija</translation>
+        <translation type="vanished">Lietotnes versija</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Path</source>
-        <translation>Faila ceļš</translation>
+        <translation type="vanished">Faila ceļš</translation>
     </message>
     <message>
-        <location line="+275"/>
         <source>Indexing - Start: %1 | End: %2 | Duration: %3</source>
-        <translation>Indeksēšana - Sākums: %1 | Beigas: %2 | Ilgums: %3</translation>
+        <translation type="vanished">Indeksēšana - Sākums: %1 | Beigas: %2 | Ilgums: %3</translation>
     </message>
     <message>
-        <location line="+407"/>
         <source>Save changes to the definition of the catalog?&lt;br/&gt;</source>
-        <translation>Saglabāt izmaiņas kataloga definīcijā?&lt;br/&gt;</translation>
+        <translation type="vanished">Saglabāt izmaiņas kataloga definīcijā?&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>field</source>
-        <translation>lauks</translation>
+        <translation type="vanished">lauks</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>previous value</source>
-        <translation>iepriekšējā vērtība</translation>
+        <translation type="vanished">iepriekšējā vērtība</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>new value</source>
-        <translation>jaunā vērtība</translation>
+        <translation type="vanished">jaunā vērtība</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Include Hidden</source>
-        <translation>Iekļaut slēptos</translation>
+        <translation type="vanished">Iekļaut slēptos</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Is Full Device</source>
-        <translation>Ir pilna ierīce</translation>
+        <translation type="vanished">Ir pilna ierīce</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>(The catalog must be updated to reflect these changes)</source>
-        <translation>(Katalogs jāatjaunina, lai atspoguļotu šīs izmaiņas)</translation>
+        <translation type="vanished">(Katalogs jāatjaunina, lai atspoguļotu šīs izmaiņas)</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>The catalog source path changed.</source>
-        <translation>Kataloga avota ceļš ir mainījies.</translation>
+        <translation type="vanished">Kataloga avota ceļš ir mainījies.</translation>
     </message>
     <message>
-        <location line="-1650"/>
-        <location line="+1658"/>
         <source>Full re-index</source>
-        <translation>Pilnīga pārindeksēšana</translation>
+        <translation type="vanished">Pilnīga pārindeksēšana</translation>
     </message>
     <message>
-        <location line="-2249"/>
         <source>This catalog has no immediate subfolders to split by.</source>
-        <translation>Šajā katalogā nav tiešu apakšmapju sadalīšanai.</translation>
+        <translation type="vanished">Šajā katalogā nav tiešu apakšmapju sadalīšanai.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Sadalīt katalogu &quot;%1&quot;?
+        <translation type="vanished">Sadalīt katalogu &quot;%1&quot;?
 
 Tas izveidos %2 jaunus katalogus (vienu katrai apakšmapei plus vienu saknes failiem) un noņems oriģinālu.
 Šo darbību nevar atsaukt.</translation>
     </message>
     <message>
-        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
-        <translation>Atjaunināt kataloga saturu ar jaunajiem kritērijiem?
+        <translation type="vanished">Atjaunināt kataloga saturu ar jaunajiem kritērijiem?
 </translation>
     </message>
     <message>
-        <location line="+86"/>
         <source>Select the csv file to be imported</source>
-        <translation>Izvēlēties csv failu importēšanai</translation>
+        <translation type="vanished">Izvēlēties csv failu importēšanai</translation>
     </message>
     <message>
-        <location line="+17"/>
-        <location line="+90"/>
         <source>No catalog found.</source>
-        <translation>Katalogs nav atrasts.</translation>
+        <translation type="vanished">Katalogs nav atrasts.</translation>
     </message>
     <message>
-        <location line="-76"/>
         <source>A file was found, but could not be loaded</source>
-        <translation>Fails tika atrasts, bet nevarēja tikt ielādēts</translation>
+        <translation type="vanished">Fails tika atrasts, bet nevarēja tikt ielādēts</translation>
     </message>
     <message>
-        <location line="+449"/>
         <source>Catalog updated: </source>
-        <translation>Katalogs atjaunināts: </translation>
+        <translation type="vanished">Katalogs atjaunināts: </translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+22"/>
-        <location line="+17"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Path: </source>
-        <translation>Ceļš: </translation>
+        <translation type="vanished">Ceļš: </translation>
     </message>
     <message>
-        <location line="-100"/>
-        <location line="+39"/>
         <source>Number of files: </source>
-        <translation>Failu skaits: </translation>
+        <translation type="vanished">Failu skaits: </translation>
     </message>
     <message>
-        <location line="-39"/>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+37"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+24"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+19"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+64"/>
-        <location line="+1"/>
-        <location line="+1"/>
         <source>(added: </source>
-        <translation>(pievienoti: </translation>
+        <translation type="vanished">(pievienoti: </translation>
     </message>
     <message>
-        <location line="-171"/>
-        <location line="+39"/>
         <source>Total file size: </source>
-        <translation>Kopējais failu izmērs: </translation>
+        <translation type="vanished">Kopējais failu izmērs: </translation>
     </message>
     <message>
-        <location line="-27"/>
-        <location line="+39"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Storage updated: </source>
-        <translation>Krātuve atjaunināta: </translation>
+        <translation type="vanished">Krātuve atjaunināta: </translation>
     </message>
     <message>
-        <location line="-81"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Used Space: </source>
-        <translation>Izmantotā vieta: </translation>
+        <translation type="vanished">Izmantotā vieta: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Free Space: </source>
-        <translation>Brīvā vieta: </translation>
+        <translation type="vanished">Brīvā vieta: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Total Space: </source>
-        <translation>Kopējā vieta: </translation>
+        <translation type="vanished">Kopējā vieta: </translation>
     </message>
     <message>
-        <location line="-137"/>
         <source>Catalog created: </source>
-        <translation>Katalogs izveidots: </translation>
+        <translation type="vanished">Katalogs izveidots: </translation>
     </message>
     <message>
-        <location line="+77"/>
         <source>&lt;table&gt;&lt;br/&gt;Selected active catalogs from &lt;b&gt;%1&lt;/b&gt; are updated.&amp;nbsp;&lt;br/&gt;</source>
-        <translation>&lt;table&gt;&lt;br/&gt;Izvēlētie aktīvie katalogi no &lt;b&gt;%1&lt;/b&gt; tiek atjaunināti.&amp;nbsp;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;br/&gt;Izvēlētie aktīvie katalogi no &lt;b&gt;%1&lt;/b&gt; tiek atjaunināti.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
-        <translation>Vai vēlaties atjauninājumu kopsavilkumu katram katalogam?</translation>
+        <translation type="vanished">Vai vēlaties atjauninājumu kopsavilkumu katram katalogam?</translation>
     </message>
     <message>
         <source>Upgraded collection to v2.0.</source>
@@ -4640,414 +3777,312 @@ Tas izveidos %2 jaunus katalogus (vienu katrai apakšmapei plus vienu saknes fai
         <translation type="vanished">Izvēlētajai ierīcei jābūt katalogam. Mēģiniet ar citu ierīces ID</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1990"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Used space</source>
-        <translation>Izmantotā vieta</translation>
+        <translation type="vanished">Izmantotā vieta</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-199"/>
         <source>All device records</source>
-        <translation>Visu ierīču ieraksti</translation>
+        <translation type="vanished">Visu ierīču ieraksti</translation>
     </message>
     <message>
-        <location line="+187"/>
         <source>of</source>
-        <translation>no</translation>
+        <translation type="vanished">no</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5212"/>
-        <location line="+1555"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>Definējiet, vai meklēšanas teksts jāizmanto tikai failu nosaukumos, vai mapju ceļos, vai abos.</translation>
+        <translation type="vanished">Definējiet, vai meklēšanas teksts jāizmanto tikai failu nosaukumos, vai mapju ceļos, vai abos.</translation>
     </message>
     <message>
-        <location line="-2283"/>
-        <location line="+3"/>
         <source>Define how the search text should be used.</source>
-        <translation>Definējiet, kā jāizmanto meklēšanas teksts.</translation>
+        <translation type="vanished">Definējiet, kā jāizmanto meklēšanas teksts.</translation>
     </message>
     <message>
-        <location line="+4886"/>
-        <location line="+2073"/>
         <source>Include Hidden files</source>
-        <translation>Iekļaut slēptos failus</translation>
+        <translation type="vanished">Iekļaut slēptos failus</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Follow symbolic links</source>
-        <translation>Sekot simboliskajām saitēm</translation>
+        <translation type="vanished">Sekot simboliskajām saitēm</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>Ģenerēt kataloga nosaukumu, balstoties uz ceļu.</translation>
+        <translation type="vanished">Ģenerēt kataloga nosaukumu, balstoties uz ceļu.</translation>
     </message>
     <message>
-        <location line="-7348"/>
         <source>Reset all filters</source>
-        <translation>Atiestatīt visus filtrus</translation>
+        <translation type="vanished">Atiestatīt visus filtrus</translation>
     </message>
     <message>
-        <location line="+10629"/>
         <source>About</source>
-        <translation>Par</translation>
+        <translation type="vanished">Par</translation>
     </message>
     <message>
-        <location line="-425"/>
         <source>Auto-backup catalogs</source>
-        <translation>Automātiskas katalogu dublējumkopijas</translation>
+        <translation type="vanished">Automātiskas katalogu dublējumkopijas</translation>
     </message>
     <message>
-        <location line="+662"/>
         <source>Keep records of files and size for Statistics</source>
-        <translation>Glabāt failu un izmēru ierakstus statistikai</translation>
+        <translation type="vanished">Glabāt failu un izmēru ierakstus statistikai</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-876"/>
-        <location line="+11"/>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-115"/>
         <source>GiB</source>
-        <translation>GiB</translation>
+        <translation type="vanished">GiB</translation>
     </message>
     <message>
-        <location line="-44"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+8"/>
         <source>KiB</source>
-        <translation>KiB</translation>
+        <translation type="vanished">KiB</translation>
     </message>
     <message>
-        <location line="-12"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>MiB</source>
-        <translation>MiB</translation>
+        <translation type="vanished">MiB</translation>
     </message>
     <message>
-        <location line="-391"/>
         <source>Explore folder</source>
-        <translation>Pārlūkot mapi</translation>
+        <translation type="vanished">Pārlūkot mapi</translation>
     </message>
     <message>
-        <location line="+250"/>
-        <location line="+600"/>
         <source>MOVE</source>
-        <translation>PĀRVIETOT</translation>
+        <translation type="vanished">PĀRVIETOT</translation>
     </message>
     <message>
-        <location line="-599"/>
         <source>Move this file to the trash?</source>
-        <translation>Pārvietot šo failu uz miskasti?</translation>
+        <translation type="vanished">Pārvietot šo failu uz miskasti?</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <location line="+64"/>
         <source>Information</source>
-        <translation>Informācija</translation>
+        <translation type="vanished">Informācija</translation>
     </message>
     <message>
-        <location line="-54"/>
         <source>Moving a folder to Trash is not available.</source>
-        <translation>Mapes pārvietošana uz miskasti nav pieejama.</translation>
+        <translation type="vanished">Mapes pārvietošana uz miskasti nav pieejama.</translation>
     </message>
     <message>
-        <location line="-770"/>
-        <location line="+13"/>
-        <location line="+803"/>
-        <location line="+575"/>
         <source>DELETE</source>
-        <translation>DZĒST</translation>
+        <translation type="vanished">DZĒST</translation>
     </message>
     <message>
-        <location line="-574"/>
         <source>Delete this file?</source>
-        <translation>Dzēst šo failu?</translation>
+        <translation type="vanished">Dzēst šo failu?</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Deleting a folder is not available.</source>
-        <translation>Mapes dzēšana nav pieejama.</translation>
+        <translation type="vanished">Mapes dzēšana nav pieejama.</translation>
     </message>
     <message>
-        <location line="+46"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-8"/>
         <source>TiB</source>
-        <translation>TiB</translation>
+        <translation type="vanished">TiB</translation>
     </message>
     <message>
-        <location line="-7"/>
-        <location line="+11"/>
-        <location line="+30"/>
         <source>Bytes</source>
-        <translation>Baiti</translation>
+        <translation type="vanished">Baiti</translation>
     </message>
     <message>
-        <location line="+385"/>
         <source>Select first a process to be applied to all results below.</source>
-        <translation>Vispirms izvēlieties procesu, kas jāpiemēro visiem zemāk esošajiem rezultātiem.</translation>
+        <translation type="vanished">Vispirms izvēlieties procesu, kas jāpiemēro visiem zemāk esošajiem rezultātiem.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-977"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+15"/>
         <source>Results exported to the collection folder:</source>
-        <translation>Rezultāti eksportēti uz kolekcijas mapi:</translation>
+        <translation type="vanished">Rezultāti eksportēti uz kolekcijas mapi:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Results exported a new Catalog:</source>
-        <translation>Rezultāti eksportēti jaunā katalogā:</translation>
+        <translation type="vanished">Rezultāti eksportēti jaunā katalogā:</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Move all %1 files (%2) from these results to trash?</source>
-        <translation>Pārvietot visus %1 failus (%2) no šiem rezultātiem uz miskasti?</translation>
+        <translation type="vanished">Pārvietot visus %1 failus (%2) no šiem rezultātiem uz miskasti?</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Problem moving file: </source>
-        <translation>Problēma pārvietojot failu: </translation>
+        <translation type="vanished">Problēma pārvietojot failu: </translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>%1 files were moved to trash, out of %2 files from the results.</source>
-        <translation>%1 faili tika pārvietoti uz miskasti no %2 failiem rezultātos.</translation>
+        <translation type="vanished">%1 faili tika pārvietoti uz miskasti no %2 failiem rezultātos.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Moving a list of folders to Trash is not available.</source>
-        <translation>Mapju saraksta pārvietošana uz miskasti nav pieejama.</translation>
+        <translation type="vanished">Mapju saraksta pārvietošana uz miskasti nav pieejama.</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Delete permanently all %1 files (%2) from these results?</source>
-        <translation>Neatgriezeniski dzēst visus %1 failus (%2) no šiem rezultātiem?</translation>
+        <translation type="vanished">Neatgriezeniski dzēst visus %1 failus (%2) no šiem rezultātiem?</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>%1 files were deleted, out of %2 files from the results.</source>
-        <translation>%1 faili tika dzēsti no %2 failiem rezultātos.</translation>
+        <translation type="vanished">%1 faili tika dzēsti no %2 failiem rezultātos.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Deleting a list of folders is not available.</source>
-        <translation>Mapju saraksta dzēšana nav pieejama.</translation>
+        <translation type="vanished">Mapju saraksta dzēšana nav pieejama.</translation>
     </message>
     <message>
-        <location line="+47"/>
         <source>Matched</source>
-        <translation>Sakrīt</translation>
+        <translation type="vanished">Sakrīt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mismatched</source>
-        <translation>Nesakrīt</translation>
+        <translation type="vanished">Nesakrīt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Calculated</source>
-        <translation>Aprēķināti</translation>
+        <translation type="vanished">Aprēķināti</translation>
     </message>
     <message>
-        <location line="+46"/>
         <source>Updated</source>
-        <translation>Atjaunināti</translation>
+        <translation type="vanished">Atjaunināti</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skipped</source>
-        <translation>Izlaisti</translation>
+        <translation type="vanished">Izlaisti</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Create a catalog from these results?&lt;br/&gt;- Yes: create a &lt;b&gt;Catalog&lt;/b&gt; to store the results and use it to refine your search,&lt;br/&gt;- No:  export results to a &lt;b&gt;csv file&lt;/b&gt;.</source>
-        <translation>Izveidot katalogu no šiem rezultātiem?&lt;br/&gt;- Jā: izveidot &lt;b&gt;Katalogu&lt;/b&gt; rezultātu glabāšanai un izmantot to meklēšanas precizēšanai,&lt;br/&gt;- Nē: eksportēt rezultātus uz &lt;b&gt;csv failu&lt;/b&gt;.</translation>
+        <translation type="vanished">Izveidot katalogu no šiem rezultātiem?&lt;br/&gt;- Jā: izveidot &lt;b&gt;Katalogu&lt;/b&gt; rezultātu glabāšanai un izmantot to meklēšanas precizēšanai,&lt;br/&gt;- Nē: eksportēt rezultātus uz &lt;b&gt;csv failu&lt;/b&gt;.</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>search_results</source>
-        <translation>meklēšanas_rezultāti</translation>
+        <translation type="vanished">meklēšanas_rezultāti</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Search Results</source>
-        <translation>Meklēšanas rezultāti</translation>
+        <translation type="vanished">Meklēšanas rezultāti</translation>
     </message>
     <message>
-        <location line="+204"/>
         <source>Text Phrase selected</source>
-        <translation>Teksta frāze izvēlēta</translation>
+        <translation type="vanished">Teksta frāze izvēlēta</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Phrase</source>
-        <translation>Teksta frāze</translation>
+        <translation type="vanished">Teksta frāze</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Criteria</source>
-        <translation>Teksta kritērijs</translation>
+        <translation type="vanished">Teksta kritērijs</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Search In</source>
-        <translation>Meklēt tekstā</translation>
+        <translation type="vanished">Meklēt tekstā</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Case Sensitive</source>
-        <translation>Reģistrjutīgs</translation>
+        <translation type="vanished">Reģistrjutīgs</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Exclude</source>
-        <translation>Izslēgt tekstu</translation>
+        <translation type="vanished">Izslēgt tekstu</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Criteria selected</source>
-        <translation>Faila kritērijs izvēlēts</translation>
+        <translation type="vanished">Faila kritērijs izvēlēts</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Type selected</source>
-        <translation>Faila tips izvēlēts</translation>
+        <translation type="vanished">Faila tips izvēlēts</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>File Size selected</source>
-        <translation>Faila izmērs izvēlēts</translation>
+        <translation type="vanished">Faila izmērs izvēlēts</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min</source>
-        <translation>Faila minimālais izmērs</translation>
+        <translation type="vanished">Faila minimālais izmērs</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min Unit</source>
-        <translation>Faila minimālā izmēra vienība</translation>
+        <translation type="vanished">Faila minimālā izmēra vienība</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max</source>
-        <translation>Faila maksimālais izmērs</translation>
+        <translation type="vanished">Faila maksimālais izmērs</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max Unit</source>
-        <translation>Faila maksimālā izmēra vienība</translation>
+        <translation type="vanished">Faila maksimālā izmēra vienība</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified selected</source>
-        <translation>Modificēšanas datums izvēlēts</translation>
+        <translation type="vanished">Modificēšanas datums izvēlēts</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Min</source>
-        <translation>Minimālais modificēšanas datums</translation>
+        <translation type="vanished">Minimālais modificēšanas datums</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Max</source>
-        <translation>Maksimālais modificēšanas datums</translation>
+        <translation type="vanished">Maksimālais modificēšanas datums</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates selected</source>
-        <translation>Dublikāti izvēlēti</translation>
+        <translation type="vanished">Dublikāti izvēlēti</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>Dublikātu nosaukums</translation>
+        <translation type="vanished">Dublikātu nosaukums</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>Dublikātu izmērs</translation>
+        <translation type="vanished">Dublikātu izmērs</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>Dublikātu modificēšanas datums</translation>
+        <translation type="vanished">Dublikātu modificēšanas datums</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences selected</source>
-        <translation>Atšķirības izvēlētas</translation>
+        <translation type="vanished">Atšķirības izvēlētas</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Name</source>
-        <translation>Atšķirību nosaukums</translation>
+        <translation type="vanished">Atšķirību nosaukums</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Size</source>
-        <translation>Atšķirību izmērs</translation>
+        <translation type="vanished">Atšķirību izmērs</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Date Modified</source>
-        <translation>Atšķirību modificēšanas datums</translation>
+        <translation type="vanished">Atšķirību modificēšanas datums</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Catalogs</source>
-        <translation>Atšķirību katalogi</translation>
+        <translation type="vanished">Atšķirību katalogi</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Folders selected</source>
-        <translation>Mapes izvēlētas</translation>
+        <translation type="vanished">Mapes izvēlētas</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Show Folders</source>
-        <translation>Rādīt mapes</translation>
+        <translation type="vanished">Rādīt mapes</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Birka izvēlēta</translation>
+        <translation type="vanished">Birka izvēlēta</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Selected Location</source>
-        <translation>Izvēlētā atrašanās vieta</translation>
+        <translation type="vanished">Izvēlētā atrašanās vieta</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Storage</source>
-        <translation>Izvēlētā krātuve</translation>
+        <translation type="vanished">Izvēlētā krātuve</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Catalog</source>
-        <translation>Izvēlētais katalogs</translation>
+        <translation type="vanished">Izvēlētais katalogs</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Catalog selected</source>
-        <translation>Meklēšanas katalogs izvēlēts</translation>
+        <translation type="vanished">Meklēšanas katalogs izvēlēts</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Folder selected</source>
-        <translation>Meklēšanas mape izvēlēta</translation>
+        <translation type="vanished">Meklēšanas mape izvēlēta</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Folder</source>
-        <translation>Izvēlētā mape</translation>
+        <translation type="vanished">Izvēlētā mape</translation>
     </message>
     <message>
         <source>Search Directory selected</source>
@@ -5058,19 +4093,16 @@ Tas izveidos %2 jaunus katalogus (vienu katrai apakšmapei plus vienu saknes fai
         <translation type="vanished">Izvēlētā direktorija</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Device ID List</source>
-        <translation>Izvēlēto ierīču ID saraksts</translation>
+        <translation type="vanished">Izvēlēto ierīču ID saraksts</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-665"/>
         <source>Always keep one back of each catalog</source>
-        <translation>Vienmēr saglabāt vienu katra kataloga dublējumu</translation>
+        <translation type="vanished">Vienmēr saglabāt vienu katra kataloga dublējumu</translation>
     </message>
     <message>
-        <location line="-5024"/>
         <source>Used</source>
-        <translation>Izmantots</translation>
+        <translation type="vanished">Izmantots</translation>
     </message>
     <message>
         <source>Remove this directory</source>
@@ -5081,520 +4113,370 @@ Tas izveidos %2 jaunus katalogus (vienu katrai apakšmapei plus vienu saknes fai
         <translation type="vanished">Atlasīt izslēdzamo direktoriju</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the folder to be cataloged in this new catalog</source>
-        <translation>Izvēlēties mapi, kas jākatalogizē šajā jaunajā katalogā</translation>
+        <translation type="vanished">Izvēlēties mapi, kas jākatalogizē šajā jaunajā katalogā</translation>
     </message>
     <message>
-        <location line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
         <source>Select the folder to exclude</source>
-        <translation>Atlasīt izslēdzamo mapi</translation>
+        <translation type="vanished">Atlasīt izslēdzamo mapi</translation>
     </message>
     <message>
-        <location line="-77"/>
-        <location line="+103"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+35"/>
         <source>Remove</source>
-        <translation>Noņemt</translation>
+        <translation type="vanished">Noņemt</translation>
     </message>
     <message>
-        <location line="+48"/>
         <source>Provide a name for this new catalog.&lt;br/&gt;</source>
-        <translation>Norādiet nosaukumu šim jaunajam katalogam.&lt;br/&gt;</translation>
+        <translation type="vanished">Norādiet nosaukumu šim jaunajam katalogam.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>Norādiet ceļu šim jaunajam katalogam.&lt;br/&gt;</translation>
+        <translation type="vanished">Norādiet ceļu šim jaunajam katalogam.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>Izvēlēties krātuvi šim jaunajam katalogam.&lt;br/&gt;(Atlases panelis kreisajā pusē un nolaižamais saraksts)</translation>
+        <translation type="vanished">Izvēlēties krātuvi šim jaunajam katalogam.&lt;br/&gt;(Atlases panelis kreisajā pusē un nolaižamais saraksts)</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>The source folder does not exist.</source>
-        <translation>Avota mape nepastāv.</translation>
+        <translation type="vanished">Avota mape nepastāv.</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>Jau eksistē katalogs ar šādu nosaukumu:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">Jau eksistē katalogs ar šādu nosaukumu:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-940"/>
         <source>Choose a different name and try again.</source>
-        <translation>Izvēlieties citu nosaukumu un mēģiniet vēlreiz.</translation>
+        <translation type="vanished">Izvēlieties citu nosaukumu un mēģiniet vēlreiz.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+5580"/>
         <source>Check at start up</source>
-        <translation>Pārbaudīt startēšanas laikā</translation>
+        <translation type="vanished">Pārbaudīt startēšanas laikā</translation>
     </message>
     <message>
         <source>Include Hidden Files</source>
         <translation type="vanished">Iekļaut slēptos failus</translation>
     </message>
     <message>
-        <location line="-4643"/>
         <source>Save</source>
-        <translation>Saglabāt</translation>
+        <translation type="vanished">Saglabāt</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Laipni lūdzam Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Šķiet, ka šī ir pirmā palaišana.&lt;br/&gt;&lt;br/&gt;Tika piemēroti šādi iestatījumi:&lt;br/&gt; - Valoda: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tēma: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Jūs varat tos mainīt cilnē %3.</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Laipni lūdzam Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Šķiet, ka šī ir pirmā palaišana.&lt;br/&gt;&lt;br/&gt;Tika piemēroti šādi iestatījumi:&lt;br/&gt; - Valoda: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tēma: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Jūs varat tos mainīt cilnē %3.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1112"/>
         <source>Snapshot</source>
-        <translation>Momentuzņēmums</translation>
+        <translation type="vanished">Momentuzņēmums</translation>
     </message>
     <message>
-        <location line="+3285"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-144"/>
-        <location line="+347"/>
-        <location line="+764"/>
         <source>Source</source>
-        <translation>Avots</translation>
+        <translation type="vanished">Avots</translation>
     </message>
     <message>
-        <location line="-3246"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update all the catalogs that are active, if the device is available.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Atjaunināt visus aktīvos katalogus, ja ierīce ir pieejama.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Atjaunināt visus aktīvos katalogus, ja ierīce ir pieejama.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1289"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Import a list of volumes from VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Importēt sējumu sarakstu no VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Importēt sējumu sarakstu no VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-200"/>
-        <location line="+3286"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
-        <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
-        <location line="+107"/>
-        <location line="+9"/>
-        <location line="+127"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-96"/>
-        <location line="+18"/>
-        <location line="+49"/>
         <source>Cancel</source>
-        <translation>Atcelt</translation>
+        <translation type="vanished">Atcelt</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+441"/>
         <source>This is version: v%1 &lt;br/&gt;&lt;br/&gt;A new version is available: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Find the list of new features in the &lt;a href=&apos;%3&apos;&gt;Release Notes&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Do you want to download it?</source>
-        <translation>Šī ir versija: v%1 &lt;br/&gt;&lt;br/&gt;Ir pieejama jauna versija: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Atrodiet jauno funkciju sarakstu &lt;a href=&apos;%3&apos;&gt;Laidiena piezīmēs&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Vai vēlaties to lejupielādēt?</translation>
+        <translation type="vanished">Šī ir versija: v%1 &lt;br/&gt;&lt;br/&gt;Ir pieejama jauna versija: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Atrodiet jauno funkciju sarakstu &lt;a href=&apos;%3&apos;&gt;Laidiena piezīmēs&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Vai vēlaties to lejupielādēt?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-3664"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1158"/>
         <source>Storage ID</source>
-        <translation>Krātuves ID</translation>
+        <translation type="vanished">Krātuves ID</translation>
     </message>
     <message>
-        <location line="-895"/>
-        <location line="+991"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update the selected catalog&apos;s files, if the device is available&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Atjaunināt izvēlētā kataloga failus, ja ierīce ir pieejama&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Atjaunināt izvēlētā kataloga failus, ja ierīce ir pieejama&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Directory</source>
         <translation type="vanished">Direktorija</translation>
     </message>
     <message>
-        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
-        <translation>Attīrīt meklēšanas tekstu no rakstzīmēm kā _ - . ,</translation>
+        <translation type="vanished">Attīrīt meklēšanas tekstu no rakstzīmēm kā _ - . ,</translation>
     </message>
     <message>
-        <location line="+1410"/>
         <source>Duplicates on</source>
-        <translation>Dublikāti uz</translation>
+        <translation type="vanished">Dublikāti uz</translation>
     </message>
     <message>
-        <location line="+95"/>
-        <location line="+709"/>
         <source>Date Modified</source>
-        <translation>Modificēšanas datums</translation>
+        <translation type="vanished">Modificēšanas datums</translation>
     </message>
     <message>
-        <location line="+8094"/>
         <source>Verify if a new version of Katalog is available when starting the app.</source>
-        <translation>Pārbaudīt, vai ir pieejama jauna Katalog versija, startējot lietotni.</translation>
+        <translation type="vanished">Pārbaudīt, vai ir pieejama jauna Katalog versija, startējot lietotni.</translation>
     </message>
     <message>
-        <location line="-6043"/>
         <source>Show/Hide search history</source>
-        <translation>Rādīt/Slēpt meklēšanas vēsturi</translation>
+        <translation type="vanished">Rādīt/Slēpt meklēšanas vēsturi</translation>
     </message>
     <message>
-        <location line="-4483"/>
         <source>Search criteria</source>
-        <translation>Meklēšanas kritēriji</translation>
+        <translation type="vanished">Meklēšanas kritēriji</translation>
     </message>
     <message>
-        <location line="+4008"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>Birka</translation>
+        <translation type="vanished">Birka</translation>
     </message>
     <message>
-        <location line="+147"/>
         <source>View more statitics about the results</source>
-        <translation>Skatīt vairāk statistikas par rezultātiem</translation>
+        <translation type="vanished">Skatīt vairāk statistikas par rezultātiem</translation>
     </message>
     <message>
-        <location line="+359"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1777"/>
-        <location line="+13"/>
         <source>Search history</source>
-        <translation>Meklēšanas vēsture</translation>
+        <translation type="vanished">Meklēšanas vēsture</translation>
     </message>
     <message>
         <source>&lt;br/&gt;&lt;br/&gt;On the next screen, pick an existing Collection folder or create a new one.</source>
         <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Nākamajā ekrānā izvēlieties esošu kolekcijas mapi vai izveidojiet jaunu.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-434"/>
         <source>Open existing...</source>
-        <translation>Atvērt esošo...</translation>
+        <translation type="vanished">Atvērt esošo...</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Create new...</source>
-        <translation>Izveidot jaunu...</translation>
+        <translation type="vanished">Izveidot jaunu...</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
         <source>Select the folder for this collection</source>
-        <translation>Izvēlēties mapi šai kolekcijai</translation>
+        <translation type="vanished">Izvēlēties mapi šai kolekcijai</translation>
     </message>
     <message>
-        <location line="+75"/>
-        <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>Atlasīt vai izveidot datu bāzes failu šai kolekcijai</translation>
+        <translation type="vanished">Atlasīt vai izveidot datu bāzes failu šai kolekcijai</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+6"/>
         <source>Database files (*.db)</source>
-        <translation>Datu bāzes faili (*.db)</translation>
+        <translation type="vanished">Datu bāzes faili (*.db)</translation>
     </message>
     <message>
-        <location line="+36"/>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
-        <translation>Neizdevās atvērt datu bāzes failu: %1</translation>
+        <translation type="vanished">Neizdevās atvērt datu bāzes failu: %1</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;br/&gt;&lt;b&gt;Ready to create a file catalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Gatavs izveidot failu katalogu:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Gatavs izveidot failu katalogu:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Izvēlieties veselu disku vai mapi, &lt;br/&gt;2- izvēlieties opcijas, un &lt;br/&gt;3- noklikšķiniet &apos;Izveidot&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Izvēlieties veselu disku vai mapi, &lt;br/&gt;2- izvēlieties opcijas, un &lt;br/&gt;3- noklikšķiniet &apos;Izveidot&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation type="vanished">1- Izvēlieties veselu disku vai direktoriju, &lt;br/&gt;2- izvēlieties opcijas, un &lt;br/&gt;3- noklikšķiniet &apos;Izveidot&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
         <source>Show/Hide search criteria</source>
-        <translation>Rādīt/Slēpt meklēšanas kritērijus</translation>
+        <translation type="vanished">Rādīt/Slēpt meklēšanas kritērijus</translation>
     </message>
     <message>
-        <location line="-353"/>
         <source>Search in connected drives</source>
-        <translation>Meklēt savienotajos diskos</translation>
+        <translation type="vanished">Meklēt savienotajos diskos</translation>
     </message>
     <message>
-        <location line="-36"/>
         <source>Search in file catalogs</source>
-        <translation>Meklēt failu katalogos</translation>
+        <translation type="vanished">Meklēt failu katalogos</translation>
     </message>
     <message>
-        <location line="+1198"/>
         <source>exclude</source>
-        <translation>izslēgt</translation>
+        <translation type="vanished">izslēgt</translation>
     </message>
     <message>
-        <location line="+4590"/>
         <source>is full device</source>
-        <translation>ir pilna ierīce</translation>
+        <translation type="vanished">ir pilna ierīce</translation>
     </message>
     <message>
-        <location line="+1695"/>
         <source>catalog is for the full device</source>
-        <translation>katalogs ir visai ierīcei</translation>
+        <translation type="vanished">katalogs ir visai ierīcei</translation>
     </message>
     <message>
-        <location line="-5438"/>
-        <location line="+706"/>
         <source>Choose to search duplicates based on the next criteria</source>
-        <translation>Izvēlieties meklēt dublikātus, balstoties uz nākamajiem kritērijiem</translation>
+        <translation type="vanished">Izvēlieties meklēt dublikātus, balstoties uz nākamajiem kritērijiem</translation>
     </message>
     <message>
-        <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Izvēlieties izmantot birkas rezultātu filtrēšanai</translation>
+        <translation type="vanished">Izvēlieties izmantot birkas rezultātu filtrēšanai</translation>
     </message>
     <message>
-        <location line="-3297"/>
         <source>case sensitive</source>
-        <translation>reģistrjutīgs</translation>
+        <translation type="vanished">reģistrjutīgs</translation>
     </message>
     <message>
-        <location line="-3"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The results should match exactly the text (sensitive to capitalization of letters)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Rezultātiem jāatbilst precīzi tekstam (jutīgs pret burtu lielo/mazo rakstību)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Rezultātiem jāatbilst precīzi tekstam (jutīgs pret burtu lielo/mazo rakstību)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+9284"/>
-        <location line="+23"/>
         <source>Preload last selected catalogs at start-up to accelerate next search</source>
-        <translation>Iepriekš ielādēt pēdējos izvēlētos katalogus startēšanas laikā, lai paātrinātu nākamo meklēšanu</translation>
+        <translation type="vanished">Iepriekš ielādēt pēdējos izvēlētos katalogus startēšanas laikā, lai paātrinātu nākamo meklēšanu</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
-        <translation>Pārvietot failu uz miskasti</translation>
+        <translation type="vanished">Pārvietot failu uz miskasti</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location line="+33"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-2"/>
-        <location line="+739"/>
-        <location line="+64"/>
-        <location line="+536"/>
-        <location line="+39"/>
         <source>Confirmation</source>
-        <translation>Apstiprinājums</translation>
+        <translation type="vanished">Apstiprinājums</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+3"/>
-        <location line="+35"/>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-627"/>
-        <location line="+64"/>
         <source>Warning</source>
-        <translation>Brīdinājums</translation>
+        <translation type="vanished">Brīdinājums</translation>
     </message>
     <message>
-        <location line="-41"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-67"/>
         <source>Moved to trash:&lt;br/&gt;</source>
-        <translation>Pārvietots uz miskasti:&lt;br/&gt;</translation>
+        <translation type="vanished">Pārvietots uz miskasti:&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Move to trash failed.</source>
-        <translation>Pārvietošana uz miskasti neizdevās.</translation>
+        <translation type="vanished">Pārvietošana uz miskasti neizdevās.</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+61"/>
         <source>Deleted.</source>
-        <translation>Dzēsts.</translation>
+        <translation type="vanished">Dzēsts.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Failed to delete.</source>
-        <translation>Dzēšana neizdevās.</translation>
+        <translation type="vanished">Dzēšana neizdevās.</translation>
     </message>
     <message>
-        <location line="-182"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-214"/>
         <source>Delete file</source>
-        <translation>Dzēst failu</translation>
+        <translation type="vanished">Dzēst failu</translation>
     </message>
     <message>
-        <location line="+138"/>
         <source>Move
 %1
 to the trash?</source>
-        <translation>Pārvietot
+        <translation type="vanished">Pārvietot
 %1
 uz miskasti?</translation>
     </message>
     <message>
-        <location line="+33"/>
         <source>&lt;span style=&apos;color:red;&apos;&gt;DELETE&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</source>
-        <translation>&lt;span style=&apos;color:red;&apos;&gt;DZĒST&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
+        <translation type="vanished">&lt;span style=&apos;color:red;&apos;&gt;DZĒST&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
     </message>
     <message>
-        <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Pievienot šai mapei birku</translation>
+        <translation type="vanished">Pievienot šai mapei birku</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
         <source>Selection</source>
-        <translation>Atlase</translation>
+        <translation type="vanished">Atlase</translation>
     </message>
     <message>
-        <location line="-249"/>
-        <location line="+25"/>
-        <location line="+6650"/>
-        <location line="+25"/>
         <source>Expand 1 level, 2 levels, or collapse</source>
-        <translation>Izvērst 1 līmeni, 2 līmeņus vai sakļaut</translation>
+        <translation type="vanished">Izvērst 1 līmeni, 2 līmeņus vai sakļaut</translation>
     </message>
     <message>
-        <location line="+1885"/>
         <source>all records</source>
-        <translation>visi ieraksti</translation>
+        <translation type="vanished">visi ieraksti</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+36"/>
         <source>updates only</source>
-        <translation>tikai atjauninājumi</translation>
+        <translation type="vanished">tikai atjauninājumi</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>snapshots only</source>
-        <translation>tikai momentuzņēmumi</translation>
+        <translation type="vanished">tikai momentuzņēmumi</translation>
     </message>
     <message>
-        <location line="-5967"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
-        <location line="+5743"/>
         <source>Device</source>
-        <translation>Ierīce</translation>
+        <translation type="vanished">Ierīce</translation>
     </message>
     <message>
         <source>Delete selected</source>
         <translation type="vanished">Dzēst izvēlēto</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>as Source</source>
-        <translation>kā avots</translation>
+        <translation type="vanished">kā avots</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>as Target</source>
-        <translation>kā mērķis</translation>
+        <translation type="vanished">kā mērķis</translation>
     </message>
     <message>
-        <location line="+660"/>
         <source>Select Source catalog</source>
-        <translation>Izvēlēties avota katalogu</translation>
+        <translation type="vanished">Izvēlēties avota katalogu</translation>
     </message>
     <message>
-        <location line="+53"/>
         <source>Select Target catalog</source>
-        <translation>Izvēlēties mērķa katalogu</translation>
+        <translation type="vanished">Izvēlēties mērķa katalogu</translation>
     </message>
     <message>
-        <location line="+522"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>Kolekcijas dati tiek saglabāti .idx vai .csv failos lokāli datorā.</translation>
+        <translation type="vanished">Kolekcijas dati tiek saglabāti .idx vai .csv failos lokāli datorā.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>The database is in Memory only (RAM).</source>
-        <translation>Datubāze ir tikai atmiņā (RAM).</translation>
+        <translation type="vanished">Datubāze ir tikai atmiņā (RAM).</translation>
     </message>
     <message>
-        <location line="+797"/>
         <source>Katalog Colors</source>
         <extracomment>With some custom colors, for desktop light or dark theme.</extracomment>
-        <translation>Katalog krāsas</translation>
+        <translation type="vanished">Katalog krāsas</translation>
     </message>
     <message>
-        <location line="+107"/>
         <source>Language &amp; Theme</source>
-        <translation>Valoda &amp; Tēma</translation>
+        <translation type="vanished">Valoda &amp; Tēma</translation>
     </message>
     <message>
-        <location line="-1221"/>
         <source>Open Settings file</source>
-        <translation>Atvērt iestatījumu failu</translation>
+        <translation type="vanished">Atvērt iestatījumu failu</translation>
     </message>
     <message>
-        <location line="-2781"/>
         <source>Display folders</source>
-        <translation>Attēlot mapes</translation>
+        <translation type="vanished">Attēlot mapes</translation>
     </message>
     <message>
         <source>and all sub-folders</source>
         <translation type="vanished">un visas apakšmapes</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Order folders first</source>
-        <translation>Vispirms kārtot mapes</translation>
+        <translation type="vanished">Vispirms kārtot mapes</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+151"/>
         <source>Copy folder name</source>
-        <translation>Kopēt mapes nosaukumu</translation>
+        <translation type="vanished">Kopēt mapes nosaukumu</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Move folder to Trash</source>
-        <translation>Pārvietot mapi uz miskasti</translation>
+        <translation type="vanished">Pārvietot mapi uz miskasti</translation>
     </message>
     <message>
-        <location line="+547"/>
-        <location filename="../core/search.cpp" line="+1"/>
+        <location line="+1"/>
         <source>orderValue</source>
         <translation>kārtībasVērtība</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1664"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-244"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Device Type</source>
-        <translation>Ierīces tips</translation>
+        <translation type="vanished">Ierīces tips</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-356"/>
         <source>The selected catalog contains more than %1 files.&lt;br/&gt;It may take several minutes to open.&lt;br/&gt;Continue?</source>
-        <translation>Izvēlētajā katalogā ir vairāk nekā %1 faili.&lt;br/&gt;Atvēršana var aizņemt vairākas minūtes.&lt;br/&gt;Turpināt?</translation>
+        <translation type="vanished">Izvēlētajā katalogā ir vairāk nekā %1 faili.&lt;br/&gt;Atvēršana var aizņemt vairākas minūtes.&lt;br/&gt;Turpināt?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+4973"/>
-        <location line="+753"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="-2"/>
         <source>Memory</source>
-        <translation>Atmiņa</translation>
+        <translation type="vanished">Atmiņa</translation>
     </message>
     <message>
         <source>Use the Text criteria in the Search</source>
         <translation type="vanished">Izmantot teksta kritērijus meklēšanā</translation>
     </message>
     <message>
-        <location line="-8509"/>
         <source>Differences on</source>
-        <translation>Atšķirības uz</translation>
+        <translation type="vanished">Atšķirības uz</translation>
     </message>
     <message>
         <source>Catalog 1</source>
@@ -5605,53 +4487,40 @@ uz miskasti?</translation>
         <translation type="vanished">Katalogs2</translation>
     </message>
     <message>
-        <location line="-2236"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-439"/>
         <source>File name</source>
-        <translation>Faila nosaukums</translation>
+        <translation type="vanished">Faila nosaukums</translation>
     </message>
     <message>
-        <location line="+832"/>
         <source>File criteria</source>
-        <translation>Faila kritēriji</translation>
+        <translation type="vanished">Faila kritēriji</translation>
     </message>
     <message>
-        <location line="+2900"/>
         <source>Folder criteria</source>
-        <translation>Mapes kritēriji</translation>
+        <translation type="vanished">Mapes kritēriji</translation>
     </message>
     <message>
-        <location line="+4368"/>
         <source>Graphic Start Date</source>
-        <translation>Grafiska sākuma datums</translation>
+        <translation type="vanished">Grafiska sākuma datums</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>Select date</source>
-        <translation>Izvēlēties datumu</translation>
+        <translation type="vanished">Izvēlēties datumu</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1017"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+263"/>
-        <location line="+594"/>
-        <location line="+14"/>
-        <location line="+20"/>
         <source>Include Metadata</source>
-        <translation>Iekļaut metadatus</translation>
+        <translation type="vanished">Iekļaut metadatus</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+272"/>
         <source>Local disk</source>
-        <translation>Lokālais disks</translation>
+        <translation type="vanished">Lokālais disks</translation>
     </message>
     <message>
         <source>The directory does not exist. Create it?</source>
         <translation type="vanished">Direktorija neeksistē. Izveidot to?</translation>
     </message>
     <message>
-        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
-        <translation>Datubāzes fails neeksistē. Izveidot to?</translation>
+        <translation type="vanished">Datubāzes fails neeksistē. Izveidot to?</translation>
     </message>
     <message>
         <source>Collection Upgrade Required</source>
@@ -5702,358 +4571,245 @@ uz miskasti?</translation>
         <translation type="vanished">Iziet no lietotnes</translation>
     </message>
     <message>
-        <location line="+345"/>
         <source>Select the database to open:</source>
-        <translation>Izvēlēties datubāzi, ko atvērt:</translation>
+        <translation type="vanished">Izvēlēties datubāzi, ko atvērt:</translation>
     </message>
     <message>
-        <location line="-244"/>
         <source>Select the database to create and open:</source>
-        <translation>Izvēlēties datubāzi, ko izveidot un atvērt:</translation>
+        <translation type="vanished">Izvēlēties datubāzi, ko izveidot un atvērt:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+58"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+6"/>
-        <location line="+399"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+319"/>
         <source>Catalogs with results</source>
-        <translation>Katalogi ar rezultātiem</translation>
+        <translation type="vanished">Katalogi ar rezultātiem</translation>
     </message>
     <message>
-        <location line="+71"/>
         <source>Some changes in the Storage device list have not been saved.&lt;br/&gt;Save and exit, discard and exit, or cancel exit?</source>
-        <translation>Dažas izmaiņas krātuves ierīču sarakstā nav saglabātas.&lt;br/&gt;Saglabāt un iziet, atmest un iziet, vai atcelt iziešanu?</translation>
+        <translation type="vanished">Dažas izmaiņas krātuves ierīču sarakstā nav saglabātas.&lt;br/&gt;Saglabāt un iziet, atmest un iziet, vai atcelt iziešanu?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+276"/>
         <source> Physical Group</source>
-        <translation> Fiziskā grupa</translation>
+        <translation type="vanished"> Fiziskā grupa</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Virtual device</source>
-        <translation>Virtuālā ierīce</translation>
+        <translation type="vanished">Virtuālā ierīce</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Noņemt šo birku</translation>
+        <translation type="vanished">Noņemt šo birku</translation>
     </message>
     <message>
         <source>Catalog with results</source>
         <translation type="vanished">Katalogs ar rezultātiem</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+432"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1222"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <location filename="../core/device.cpp" line="-1"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mapping Name</source>
-        <translation>Kartēšanas nosaukums</translation>
+        <translation type="vanished">Kartēšanas nosaukums</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Source ID</source>
-        <translation>Avota ID</translation>
+        <translation type="vanished">Avota ID</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2242"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Active</source>
-        <translation>Aktīvs</translation>
+        <translation type="vanished">Aktīvs</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+189"/>
         <source>Files</source>
-        <translation>Faili</translation>
+        <translation type="vanished">Faili</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+7"/>
         <source>Date Updated</source>
-        <translation>Atjaunināšanas datums</translation>
+        <translation type="vanished">Atjaunināšanas datums</translation>
     </message>
     <message>
-        <location line="-6"/>
         <source>Target ID</source>
-        <translation>Mērķa ID</translation>
+        <translation type="vanished">Mērķa ID</translation>
     </message>
     <message>
-        <location line="-1116"/>
-        <location line="+347"/>
-        <location line="+770"/>
         <source>Target</source>
-        <translation>Mērķis</translation>
+        <translation type="vanished">Mērķis</translation>
     </message>
     <message>
-        <location line="-1221"/>
-        <location line="+1290"/>
         <source>Run Archive</source>
-        <translation>Palaist arhivēšanu</translation>
+        <translation type="vanished">Palaist arhivēšanu</translation>
     </message>
     <message>
-        <location line="-1285"/>
-        <location line="+1288"/>
         <source>Preview Archive</source>
-        <translation>Arhīva priekšskatījums</translation>
+        <translation type="vanished">Arhīva priekšskatījums</translation>
     </message>
     <message>
-        <location line="-1273"/>
         <source>Invert (swap source and target)</source>
-        <translation>Invertēt (nomainīt avotu un mērķi vietām)</translation>
+        <translation type="vanished">Invertēt (nomainīt avotu un mērķi vietām)</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+114"/>
-        <location line="+236"/>
-        <location line="+467"/>
         <source>Select a mapping first.</source>
-        <translation>Vispirms atlasiet saiti.</translation>
+        <translation type="vanished">Vispirms atlasiet saiti.</translation>
     </message>
     <message>
-        <location line="-795"/>
-        <location line="+111"/>
-        <location line="+236"/>
         <source>Both source and target must be Catalog devices.</source>
-        <translation>Gan avotam, gan mērķim jābūt kataloga ierīcēm.</translation>
+        <translation type="vanished">Gan avotam, gan mērķim jābūt kataloga ierīcēm.</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+65"/>
         <source>Replicate</source>
-        <translation>Replicēt</translation>
+        <translation type="vanished">Replicēt</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location line="+347"/>
         <source>%1 not available</source>
-        <translation>%1 nav pieejams</translation>
+        <translation type="vanished">%1 nav pieejams</translation>
     </message>
     <message>
-        <location line="-336"/>
-        <location line="+93"/>
-        <location line="+255"/>
         <source>A catalog update is already in progress. Please wait and try again.</source>
-        <translation>Kataloga atjaunināšana jau notiek. Lūdzu, uzgaidiet un mēģiniet vēlreiz.</translation>
+        <translation type="vanished">Kataloga atjaunināšana jau notiek. Lūdzu, uzgaidiet un mēģiniet vēlreiz.</translation>
     </message>
     <message>
-        <location line="-293"/>
         <source>Created</source>
-        <translation>Izveidots</translation>
+        <translation type="vanished">Izveidots</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Already existing</source>
-        <translation>Jau esošs</translation>
+        <translation type="vanished">Jau esošs</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+666"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-361"/>
-        <location line="+47"/>
         <source>Errors</source>
-        <translation>Kļūdas</translation>
+        <translation type="vanished">Kļūdas</translation>
     </message>
     <message>
-        <location line="-232"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Move</source>
-        <translation>Pārvietot</translation>
+        <translation type="vanished">Pārvietot</translation>
     </message>
     <message>
-        <location line="-326"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Copy</source>
-        <translation>Kopēt</translation>
+        <translation type="vanished">Kopēt</translation>
     </message>
     <message>
-        <location line="-325"/>
-        <location line="+254"/>
         <source>Already in target</source>
-        <translation>Jau mērķī</translation>
+        <translation type="vanished">Jau mērķī</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+8"/>
         <source>%1s</source>
-        <translation>%1s</translation>
+        <translation type="vanished">%1s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1m %2s</source>
-        <translation>%1m %2s</translation>
+        <translation type="vanished">%1m %2s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1h %2m</source>
-        <translation>%1h %2m</translation>
+        <translation type="vanished">%1h %2m</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>Moving</source>
-        <translation>Pārvietošana</translation>
+        <translation type="vanished">Pārvietošana</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Copying</source>
-        <translation>Kopēšana</translation>
+        <translation type="vanished">Kopēšana</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+1"/>
         <source>%1</source>
-        <translation>%1</translation>
+        <translation type="vanished">%1</translation>
     </message>
     <message>
-        <location line="+74"/>
-        <location line="+143"/>
         <source>Status</source>
-        <translation>Statuss</translation>
+        <translation type="vanished">Statuss</translation>
     </message>
     <message>
-        <location line="-128"/>
         <source>Moved</source>
-        <translation>Pārvietots</translation>
+        <translation type="vanished">Pārvietots</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location line="+33"/>
         <source>Archived</source>
-        <translation>Arhivēts</translation>
+        <translation type="vanished">Arhivēts</translation>
     </message>
     <message>
-        <location line="-25"/>
-        <location line="+132"/>
         <source>Conflict</source>
-        <translation>Konflikts</translation>
+        <translation type="vanished">Konflikts</translation>
     </message>
     <message>
-        <location line="-124"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-173"/>
-        <location line="+64"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+73"/>
-        <location line="+35"/>
         <source>Error</source>
-        <translation>Kļūda</translation>
+        <translation type="vanished">Kļūda</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Report</source>
-        <translation>Atskaite</translation>
+        <translation type="vanished">Atskaite</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location line="+23"/>
         <source>Conflicts</source>
-        <translation>Konflikti</translation>
+        <translation type="vanished">Konflikti</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
-        <translation>Nepietiek vietas diskā - Nepieciešams: %1, Pieejams: %2, Trūkst: %3</translation>
+        <translation type="vanished">Nepietiek vietas diskā - Nepieciešams: %1, Pieejams: %2, Trūkst: %3</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Low target space: %1 remaining after operation</source>
-        <translation>Maz vietas mērķī: %1 atliek pēc darbības</translation>
+        <translation type="vanished">Maz vietas mērķī: %1 atliek pēc darbības</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>File Name</source>
-        <translation>Faila nosaukums</translation>
+        <translation type="vanished">Faila nosaukums</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source> — source &amp; target offline</source>
-        <translation> — avots &amp; mērķis bezsaistē</translation>
+        <translation type="vanished"> — avots &amp; mērķis bezsaistē</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — source offline</source>
-        <translation> — avots bezsaistē</translation>
+        <translation type="vanished"> — avots bezsaistē</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — target offline</source>
-        <translation> — mērķis bezsaistē</translation>
+        <translation type="vanished"> — mērķis bezsaistē</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Preview</source>
-        <translation>Priekšskatījums</translation>
+        <translation type="vanished">Priekšskatījums</translation>
     </message>
     <message>
-        <location line="+247"/>
         <source>Copy mode</source>
-        <translation>Kopēšanas režīms</translation>
+        <translation type="vanished">Kopēšanas režīms</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Source mode</source>
-        <translation>Avota režīms</translation>
+        <translation type="vanished">Avota režīms</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Size Diff.</source>
-        <translation>Izmēra atšķ.</translation>
+        <translation type="vanished">Izmēra atšķ.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Size Diff.(%)</source>
-        <translation>Izmēra atšķ.(%)</translation>
+        <translation type="vanished">Izmēra atšķ.(%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.</source>
-        <translation>Failu atšķ.</translation>
+        <translation type="vanished">Failu atšķ.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.(%)</source>
-        <translation>Failu atšķ.(%)</translation>
+        <translation type="vanished">Failu atšķ.(%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Diff.</source>
-        <translation>Datuma atšķ.</translation>
+        <translation type="vanished">Datuma atšķ.</translation>
     </message>
     <message>
-        <location line="+70"/>
         <source>Parent Device</source>
-        <translation>Vecāka ierīce</translation>
+        <translation type="vanished">Vecāka ierīce</translation>
     </message>
     <message>
-        <location line="+168"/>
         <source>Select a source catalog first.</source>
-        <translation>Vispirms atlasiet avota katalogu.</translation>
+        <translation type="vanished">Vispirms atlasiet avota katalogu.</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Select a target catalog first.</source>
-        <translation>Vispirms atlasiet mērķa katalogu.</translation>
+        <translation type="vanished">Vispirms atlasiet mērķa katalogu.</translation>
     </message>
     <message>
         <source>Populate the lists first (One or both device lists are empty).</source>
@@ -6076,164 +4832,125 @@ uz miskasti?</translation>
         <translation type="vanished">Tukšs ierīces ID.</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Provide a mapping name.</source>
-        <translation>Norādiet kartēšanas nosaukumu.</translation>
+        <translation type="vanished">Norādiet kartēšanas nosaukumu.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
-        <translation>Izvēlieties citu avotu vai mērķi (ierīci nedrīkst kartēt uz sevi).</translation>
+        <translation type="vanished">Izvēlieties citu avotu vai mērķi (ierīci nedrīkst kartēt uz sevi).</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-100"/>
         <source>Virtual Group</source>
-        <translation>Virtuālā grupa</translation>
+        <translation type="vanished">Virtuālā grupa</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>A Virtual device can only be added to another virtual device.&lt;br/&gt;</source>
-        <translation>Virtuālo ierīci var pievienot tikai citai virtuālajai ierīcei.&lt;br/&gt;</translation>
+        <translation type="vanished">Virtuālo ierīci var pievienot tikai citai virtuālajai ierīcei.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+271"/>
-        <location line="+90"/>
         <source>Filelight</source>
-        <translation>Filelight</translation>
+        <translation type="vanished">Filelight</translation>
     </message>
     <message>
         <source>Split catalog by sub-directory</source>
         <translation type="vanished">Sadalīt katalogu pēc apakšdirektorijas</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by subfolder</source>
-        <translation>Sadalīt katalogu pēc apakšmapes</translation>
+        <translation type="vanished">Sadalīt katalogu pēc apakšmapes</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Split catalog by file type</source>
-        <translation>Sadalīt katalogu pēc faila tipa</translation>
+        <translation type="vanished">Sadalīt katalogu pēc faila tipa</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Unassign this catalog</source>
-        <translation>Atcelt šī kataloga piešķiršanu</translation>
+        <translation type="vanished">Atcelt šī kataloga piešķiršanu</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Delete this catalog</source>
-        <translation>Dzēst šo katalogu</translation>
+        <translation type="vanished">Dzēst šo katalogu</translation>
     </message>
     <message>
-        <location line="+66"/>
         <source>Unassign this storage</source>
-        <translation>Atcelt šīs krātuves piešķiršanu</translation>
+        <translation type="vanished">Atcelt šīs krātuves piešķiršanu</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Delete this storage</source>
-        <translation>Dzēst šo krātuvi</translation>
+        <translation type="vanished">Dzēst šo krātuvi</translation>
     </message>
     <message>
-        <location line="+55"/>
         <source>Add Virtual device</source>
-        <translation>Pievienot virtuālo ierīci</translation>
+        <translation type="vanished">Pievienot virtuālo ierīci</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Add Storage device</source>
-        <translation>Pievienot krātuves ierīci</translation>
+        <translation type="vanished">Pievienot krātuves ierīci</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Assign selected catalog</source>
-        <translation>Piešķirt izvēlēto katalogu</translation>
+        <translation type="vanished">Piešķirt izvēlēto katalogu</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>This Group is necessary to host Storage and Catalogs.&lt;br/&gt;It cannot be deleted.</source>
-        <translation>Šī grupa ir nepieciešama krātuvju un katalogu izvietošanai.&lt;br/&gt;To nevar dzēst.</translation>
+        <translation type="vanished">Šī grupa ir nepieciešama krātuvju un katalogu izvietošanai.&lt;br/&gt;To nevar dzēst.</translation>
     </message>
     <message>
-        <location line="+207"/>
         <source>MIME verification completed successfully.&lt;br/&gt;No mismatches found between file extensions and actual content.</source>
-        <translation>MIME pārbaude veiksmīgi pabeigta.&lt;br/&gt;Neatbilstības starp failu paplašinājumiem un faktisko saturu nav atrastas.</translation>
+        <translation type="vanished">MIME pārbaude veiksmīgi pabeigta.&lt;br/&gt;Neatbilstības starp failu paplašinājumiem un faktisko saturu nav atrastas.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>MIME verification completed.&lt;br/&gt;%1 mismatch(es) found between file extensions and actual content.&lt;br/&gt;&lt;br/&gt;Report saved to:&lt;br/&gt;%2</source>
-        <translation>MIME pārbaude pabeigta.&lt;br/&gt;Atrastas %1 neatbilstība(-s) starp failu paplašinājumiem un faktisko saturu.&lt;br/&gt;&lt;br/&gt;Ziņojums saglabāts:&lt;br/&gt;%2</translation>
+        <translation type="vanished">MIME pārbaude pabeigta.&lt;br/&gt;Atrastas %1 neatbilstība(-s) starp failu paplašinājumiem un faktisko saturu.&lt;br/&gt;&lt;br/&gt;Ziņojums saglabāts:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
-        <translation>MIME pārbaude neizdevās:&lt;br/&gt;%1</translation>
+        <translation type="vanished">MIME pārbaude neizdevās:&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-644"/>
-        <location line="+322"/>
         <source>Search Error</source>
-        <translation>Meklēšanas kļūda</translation>
+        <translation type="vanished">Meklēšanas kļūda</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Mape</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Kataloga nosaukums</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1194"/>
-        <location line="+999"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+150"/>
-        <location line="+42"/>
         <source>Pause</source>
-        <translation>Pauzēt</translation>
+        <translation type="vanished">Pauzēt</translation>
     </message>
     <message>
-        <location line="-992"/>
-        <location line="+992"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-28"/>
-        <location line="+30"/>
         <source>Resume</source>
-        <translation>Atsākt</translation>
+        <translation type="vanished">Atsākt</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-19"/>
         <source>Searching...</source>
-        <translation>Meklē...</translation>
+        <translation type="vanished">Meklē...</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Start a new search</source>
-        <translation>Sākt jaunu meklēšanu</translation>
+        <translation type="vanished">Sākt jaunu meklēšanu</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Pause the current search</source>
-        <translation>Pauzēt pašreizējo meklēšanu</translation>
+        <translation type="vanished">Pauzēt pašreizējo meklēšanu</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Resume the paused search</source>
-        <translation>Atsākt pauzēto meklēšanu</translation>
+        <translation type="vanished">Atsākt pauzēto meklēšanu</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Stop the current search</source>
-        <translation>Apturēt pašreizējo meklēšanu</translation>
+        <translation type="vanished">Apturēt pašreizējo meklēšanu</translation>
     </message>
     <message>
-        <location line="+232"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
         <location filename="../core/searchprogressmanager.cpp" line="-101"/>
         <location line="+69"/>
@@ -6242,70 +4959,56 @@ uz miskasti?</translation>
         <translation>Atrastas mapes</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>Duplicates found</source>
-        <translation>Atrasti dublikāti</translation>
+        <translation type="vanished">Atrasti dublikāti</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Differences found</source>
-        <translation>Atrastas atšķirības</translation>
+        <translation type="vanished">Atrastas atšķirības</translation>
     </message>
     <message>
-        <location line="+205"/>
         <source>No search results available.</source>
-        <translation>Nav pieejamu meklēšanas rezultātu.</translation>
+        <translation type="vanished">Nav pieejamu meklēšanas rezultātu.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Folders Found Statistics</source>
-        <translation>Atrasto mapju statistika</translation>
+        <translation type="vanished">Atrasto mapju statistika</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Files Found Statistics</source>
-        <translation>Atrasto failu statistika</translation>
+        <translation type="vanished">Atrasto failu statistika</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Catalogs processed: %1 of %2</source>
-        <translation>Apstrādāti katalogi: %1 no %2</translation>
+        <translation type="vanished">Apstrādāti katalogi: %1 no %2</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>Interrupted Search, incomplete results</source>
-        <translation>Pārtraukta meklēšana, nepilnīgi rezultāti</translation>
+        <translation type="vanished">Pārtraukta meklēšana, nepilnīgi rezultāti</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+11"/>
         <source>&lt;tr&gt;&lt;td&gt;Files processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Apstrādāti faili: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;Apstrādāti faili: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="-5"/>
         <source>&lt;tr&gt;&lt;td&gt;Percentage processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Apstrādāts procents: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;Apstrādāts procents: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Folders found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Atrastas mapes:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;Atrastas mapes:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Files found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Atrasti faili:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;Atrasti faili:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total size:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Average size: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Kopējais izmērs:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min izmērs:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max izmērs:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Vidējais izmērs: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min datums:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max datums:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Kopējais izmērs:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min izmērs:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max izmērs:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Vidējais izmērs: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min datums:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max datums:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>Search completed | Files found: %1</source>
-        <translation>Meklēšana pabeigta | Atrasti faili: %1</translation>
+        <translation type="vanished">Meklēšana pabeigta | Atrasti faili: %1</translation>
     </message>
     <message>
         <source>Select the directory and file name for his export.</source>
@@ -6336,89 +5039,62 @@ uz miskasti?</translation>
         <translation type="vanished">Eksports neizdevās: %1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="-29"/>
         <source>It seems this catalog was not correctly imported or has an old format.&lt;br/&gt;Edit it and make sure it has the following first 2 lines:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copy/paste these lines at the beginning of the file and modify the values after the &gt;:&lt;br/&gt;- the catalogSourcePath is the folder to catalog the files from.&lt;br/&gt;- the catalogFileCount number does not matter as much, it can be updated.&lt;br/&gt;</source>
-        <translation>Šķiet, ka šis katalogs netika pareizi importēts vai ir vecā formātā.&lt;br/&gt;Rediģējiet to un pārliecinieties, ka tam ir šādas pirmās 2 rindas:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/mapasceļš&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Kopējiet/ielīmējiet šīs rindas faila sākumā un modificējiet vērtības pēc &gt;:&lt;br/&gt;- catalogSourcePath ir mape, no kuras katalogizēt failus.&lt;br/&gt;- catalogFileCount numurs nav tik svarīgs, to var atjaunināt.&lt;br/&gt;</translation>
+        <translation type="vanished">Šķiet, ka šis katalogs netika pareizi importēts vai ir vecā formātā.&lt;br/&gt;Rediģējiet to un pārliecinieties, ka tam ir šādas pirmās 2 rindas:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/mapasceļš&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Kopējiet/ielīmējiet šīs rindas faila sākumā un modificējiet vērtības pēc &gt;:&lt;br/&gt;- catalogSourcePath ir mape, no kuras katalogizēt failus.&lt;br/&gt;- catalogFileCount numurs nav tik svarīgs, to var atjaunināt.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+53"/>
         <source>Select a catalog first (some info is missing).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</source>
-        <translation>Vispirms izvēlieties katalogu (trūkst dažas informācijas).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
+        <translation type="vanished">Vispirms izvēlieties katalogu (trūkst dažas informācijas).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>Katalogu &lt;b&gt;%1&lt;/b&gt; nevar atjaunināt.&lt;br/&gt;&lt;br/&gt; Avota mape netika atrasta.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Iespējamie iemesli:&lt;br/&gt;    - ierīce nav savienota un pievienota,&lt;br/&gt;    - avota mape tika pārvietota vai pārdēvēta.,&lt;br/&gt;    - ievadītā avota mape ir nepareiza.</translation>
+        <translation type="vanished">Katalogu &lt;b&gt;%1&lt;/b&gt; nevar atjaunināt.&lt;br/&gt;&lt;br/&gt; Avota mape netika atrasta.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Iespējamie iemesli:&lt;br/&gt;    - ierīce nav savienota un pievienota,&lt;br/&gt;    - avota mape tika pārvietota vai pārdēvēta.,&lt;br/&gt;    - ievadītā avota mape ir nepareiza.</translation>
     </message>
     <message>
-        <location line="+14"/>
-        <location line="+87"/>
         <source>Could not open file.</source>
-        <translation>Nevarēja atvērt failu.</translation>
+        <translation type="vanished">Nevarēja atvērt failu.</translation>
     </message>
     <message>
-        <location line="-12"/>
         <source>Error opening output file.</source>
-        <translation>Kļūda atverot izvades failu.</translation>
+        <translation type="vanished">Kļūda atverot izvades failu.</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>Izvēlieties katalogu ar derīgu ceļu.</translation>
+        <translation type="vanished">Izvēlieties katalogu ar derīgu ceļu.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>Krātuve: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Avota mape nesatur nevienu failu:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Tas varētu nozīmēt, ka ierīce nav pievienota šai mapei,&lt;br/&gt;vai mape vienkārši ir tukša.&lt;br/&gt;&lt;br/&gt;Piespiest mēģināt iegūt vērtības tik un tā?</translation>
+        <translation type="vanished">Krātuve: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Avota mape nesatur nevienu failu:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Tas varētu nozīmēt, ka ierīce nav pievienota šai mapei,&lt;br/&gt;vai mape vienkārši ir tukša.&lt;br/&gt;&lt;br/&gt;Piespiest mēģināt iegūt vērtības tik un tā?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+184"/>
         <source>Strict</source>
-        <translation>Stingrs</translation>
+        <translation type="vanished">Stingrs</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Unique</source>
-        <translation>Unikāls</translation>
+        <translation type="vanished">Unikāls</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Drive</source>
-        <translation>Disks</translation>
+        <translation type="vanished">Disks</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-177"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+38"/>
-        <location line="+9"/>
         <source>Collection Import</source>
-        <translation>Importēt kolekciju</translation>
+        <translation type="vanished">Importēt kolekciju</translation>
     </message>
     <message>
-        <location line="-129"/>
         <source>Schema version mismatch. Import cancelled. (%1)</source>
-        <translation>Shēmas versijas neatbilstība. Imports atcelts. (%1)</translation>
+        <translation type="vanished">Shēmas versijas neatbilstība. Imports atcelts. (%1)</translation>
     </message>
     <message>
-        <location line="+58"/>
         <location filename="../core/collectionimporter.cpp" line="-803"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Nav atvērta neviena avota kolekcija.</translation>
     </message>
     <message>
-        <location line="+88"/>
-        <location line="+10"/>
-        <location line="+8"/>
         <source>Collection Update</source>
-        <translation>Atjaunināt kolekciju</translation>
+        <translation type="vanished">Atjaunināt kolekciju</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -7221,7 +5897,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
 <context>
     <name>PageCreateForm</name>
     <message>
-        <location filename="../qt_quick/PageCreateForm.qml" line="+221"/>
+        <location filename="../qt_quick/PageCreateForm.qml" line="+222"/>
         <location line="+47"/>
         <source>All</source>
         <translation>Visi</translation>
@@ -7237,7 +5913,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Audio</translation>
     </message>
     <message>
-        <location line="-199"/>
+        <location line="-200"/>
         <source>Provide a name for this new catalog.</source>
         <translation>Norādiet nosaukumu šim jaunajam katalogam.</translation>
     </message>
@@ -7270,18 +5946,18 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     </message>
     <message>
         <location line="+6"/>
-        <location line="+156"/>
+        <location line="+157"/>
         <location line="+81"/>
         <source>Select the path</source>
         <translation>Izvēlēties ceļu</translation>
     </message>
     <message>
-        <location line="-229"/>
+        <location line="-230"/>
         <source>Storage</source>
         <translation>Krātuve</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Catalog name</source>
         <translation>Kataloga nosaukums</translation>
     </message>
@@ -7461,12 +6137,12 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     </message>
     <message>
         <location line="+4"/>
-        <location line="+364"/>
+        <location line="+365"/>
         <source>Type</source>
         <translation>Tips</translation>
     </message>
     <message>
-        <location line="-302"/>
+        <location line="-303"/>
         <source>Name</source>
         <translation>Nosaukums</translation>
     </message>
@@ -7476,7 +6152,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Vecākierīce</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+22"/>
         <source>Comment</source>
         <translation>Komentārs</translation>
     </message>
@@ -7963,7 +6639,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+151"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+154"/>
         <source>Update</source>
         <translation>Atjaunināt</translation>
     </message>
@@ -8058,7 +6734,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Arhivēt</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
         <source>Delete this catalog</source>
         <translation>Dzēst šo katalogu</translation>
     </message>
@@ -8073,7 +6749,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Dzēst</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-189"/>
         <source>files</source>
         <translation>faili</translation>
     </message>
@@ -8093,7 +6769,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>kopā</translation>
     </message>
     <message>
-        <location line="+309"/>
+        <location line="+311"/>
         <source>Expand</source>
         <translation>Izvērst</translation>
     </message>
@@ -8537,7 +7213,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4273"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4303"/>
         <source>Exact Phrase</source>
         <translation>Precīza frāze</translation>
     </message>
@@ -9232,7 +7908,7 @@ Kļūdas: %3</translation>
 <context>
     <name>PageSelectionDelegate</name>
     <message>
-        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+69"/>
+        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+72"/>
         <source>Search</source>
         <translation>Meklēt</translation>
     </message>

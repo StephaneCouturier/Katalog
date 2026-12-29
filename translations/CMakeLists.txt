@@ -20,6 +20,7 @@ set(K3_QML_FILES
     ${CMAKE_SOURCE_DIR}/qt_quick/appmanager.cpp
     ${CMAKE_SOURCE_DIR}/qt_quick/adapters/devicelistmodel.cpp
     ${CMAKE_SOURCE_DIR}/qt_quick/adapters/devicetablemodel.cpp
+    ${CMAKE_SOURCE_DIR}/qt_quick/adapters/explorefilesmodel.cpp
     ${CMAKE_SOURCE_DIR}/qt_quick/Main.qml
     ${CMAKE_SOURCE_DIR}/qt_quick/PageSearchForm.qml
     ${CMAKE_SOURCE_DIR}/qt_quick/PageSearchResultsForm.qml
@@ -56,15 +57,6 @@ file(GLOB CORE_TR_SOURCES
     ${CMAKE_SOURCE_DIR}/core/*.h
 )
 
-# Katalog 2 sources, scanned until qt_widgets/ is removed (issue #869)
-file(GLOB K2_TR_SOURCES
-    ${CMAKE_SOURCE_DIR}/qt_widgets/*.cpp
-    ${CMAKE_SOURCE_DIR}/qt_widgets/*.h
-    ${CMAKE_SOURCE_DIR}/qt_widgets/*.ui
-    ${CMAKE_SOURCE_DIR}/qt_widgets/widgets/*.cpp
-    ${CMAKE_SOURCE_DIR}/qt_widgets/widgets/*.h
-)
-
 set(TS_FILES
     ${CMAKE_SOURCE_DIR}/translations/Katalog_bg_BG.ts
     ${CMAKE_SOURCE_DIR}/translations/Katalog_cs_CZ.ts
@@ -99,7 +91,7 @@ set(TS_FILES
 
 add_custom_target(translations_lupdate
     COMMAND Qt6::lupdate -extensions cpp,h,ui,qml -locations relative
-            ${K2_TR_SOURCES} ${K3_QML_FILES} ${CORE_TR_SOURCES} -ts ${TS_FILES}
+            ${K3_QML_FILES} ${CORE_TR_SOURCES} -ts ${TS_FILES}
     WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
     COMMENT "Updating the translation source files (.ts)"
     VERBATIM

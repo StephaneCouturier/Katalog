@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+120"/>
         <location line="+14"/>
-        <location line="+5577"/>
+        <location line="+5607"/>
         <source>Search</source>
         <translation>Vyhledávání</translation>
     </message>
     <message>
-        <location line="-5707"/>
+        <location line="-5737"/>
         <source>Stopped</source>
         <translation>Zastaveno</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+106"/>
-        <location line="+3931"/>
+        <location line="+3959"/>
         <source>Evaluated</source>
         <translation>Vyhodnoceno</translation>
     </message>
     <message>
-        <location line="-4059"/>
+        <location line="-4087"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+105"/>
@@ -46,13 +46,13 @@
         <location line="+7"/>
         <location line="+91"/>
         <location line="+2675"/>
-        <location line="+764"/>
+        <location line="+804"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+429"/>
+        <location line="+417"/>
         <location line="+33"/>
         <location line="+83"/>
-        <location line="+567"/>
+        <location line="+569"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -68,8 +68,8 @@
         <translation>Probíhá</translation>
     </message>
     <message>
-        <location line="-5578"/>
-        <location line="+4645"/>
+        <location line="-5608"/>
+        <location line="+4675"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Dokončeno</translation>
     </message>
     <message>
-        <location line="-5117"/>
+        <location line="-5147"/>
         <source>Empty database path provided</source>
         <translation>Byla zadána prázdná cesta k databázi</translation>
     </message>
@@ -131,8 +131,8 @@
         <location line="+352"/>
         <location line="+4"/>
         <location line="+67"/>
-        <location line="+1458"/>
-        <location line="+1164"/>
+        <location line="+1493"/>
+        <location line="+1157"/>
         <source>Search Results</source>
         <translation>Výsledky vyhledávání</translation>
     </message>
@@ -141,7 +141,7 @@
         <translation type="vanished">Kopie výsledků</translation>
     </message>
     <message>
-        <location line="-2196"/>
+        <location line="-2224"/>
         <source>Case sensitive</source>
         <translation>Rozlišovat velikost písmen</translation>
     </message>
@@ -177,12 +177,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3189"/>
+        <location line="+3219"/>
         <source>Size</source>
         <translation>Velikost</translation>
     </message>
     <message>
-        <location line="-3188"/>
+        <location line="-3218"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
@@ -264,13 +264,13 @@
         <translation>Některá z nich jsou archivována. Zapněte &lt;b&gt;Zobrazit archivovaná&lt;/b&gt;, aby se zobrazila.</translation>
     </message>
     <message>
-        <location line="+1191"/>
+        <location line="+1219"/>
         <location line="+25"/>
         <source>Failed to duplicate device.</source>
         <translation>Duplikování zařízení se nezdařilo.</translation>
     </message>
     <message>
-        <location line="+1895"/>
+        <location line="+1897"/>
         <source>Catalog Archive</source>
         <translation>Archiv katalogu</translation>
     </message>
@@ -284,7 +284,7 @@
         <translation type="vanished">Zdrojový adresář neexistuje.</translation>
     </message>
     <message>
-        <location line="-3337"/>
+        <location line="-3367"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -296,20 +296,20 @@ Zvolte jiný název a zkuste to znovu.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1320"/>
+        <location line="+1348"/>
         <location line="+111"/>
-        <location line="+550"/>
+        <location line="+552"/>
         <source>A device operation is already running.</source>
         <translation>Operace zařízení již běží.</translation>
     </message>
     <message>
-        <location line="-1893"/>
-        <location line="+789"/>
+        <location line="-1923"/>
+        <location line="+829"/>
         <source>Create</source>
         <translation>Vytvořit</translation>
     </message>
     <message>
-        <location line="-682"/>
+        <location line="-722"/>
         <source>Catalog creation was stopped.</source>
         <translation>Vytváření katalogu bylo zastaveno.</translation>
     </message>
@@ -319,23 +319,23 @@ Zvolte jiný název a zkuste to znovu.</translation>
         <translation>Vybrané zařízení nelze smazat, dokud má podřízená zařízení.</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+150"/>
         <source>Deletion cancelled.</source>
         <translation>Smazání zrušeno.</translation>
     </message>
     <message>
         <location line="+25"/>
-        <location line="+2875"/>
+        <location line="+2870"/>
         <source>Deletion failed</source>
         <translation>Smazání se nezdařilo</translation>
     </message>
     <message>
-        <location line="-2720"/>
+        <location line="-2713"/>
         <source>Virtual</source>
         <translation>Virtuální</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+41"/>
         <source>Storage</source>
         <translation>Úložiště</translation>
     </message>
@@ -345,13 +345,13 @@ Zvolte jiný název a zkuste to znovu.</translation>
         <translation>Chyba: %1</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="+242"/>
         <location line="+46"/>
         <source>Update</source>
         <translation>Aktualizovat</translation>
     </message>
     <message>
-        <location line="+260"/>
+        <location line="+248"/>
         <source>The selected device is not a catalog.</source>
         <translation>Vybrané zařízení není katalog.</translation>
     </message>
@@ -496,7 +496,7 @@ Zvolte jiný název.</translation>
         <translation type="vanished">Úložiště s tímto ID již existuje. Zvolte jiné ID.</translation>
     </message>
     <message>
-        <location line="+203"/>
+        <location line="+205"/>
         <source>Selected device is not a catalog</source>
         <translation>Vybrané zařízení není katalog</translation>
     </message>
@@ -565,29 +565,29 @@ Zvolte jiný název.</translation>
         <translation>Zrušeno</translation>
     </message>
     <message>
-        <location line="-4458"/>
-        <location line="+4344"/>
+        <location line="-4488"/>
+        <location line="+4374"/>
         <source>Results Backup</source>
         <translation>Záloha výsledků</translation>
     </message>
     <message>
-        <location line="-4344"/>
-        <location line="+4343"/>
+        <location line="-4374"/>
+        <location line="+4373"/>
         <source>Results Archive</source>
         <translation>Archiv výsledků</translation>
     </message>
     <message>
-        <location line="-3343"/>
+        <location line="-3373"/>
         <source>The source folder does not exist.</source>
         <translation>Zdrojová složka neexistuje.</translation>
     </message>
     <message>
-        <location line="+1758"/>
+        <location line="+1786"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Zahrnout podsložky: %1 → %2</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="+242"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Prozkoumat</translation>
@@ -1135,19 +1135,16 @@ Zvolte jiný název.</translation>
 <context>
     <name>ExploreTreeModel</name>
     <message>
-        <location filename="../qt_widgets/exploretreemodel.cpp" line="+39"/>
         <source>Folder</source>
-        <translation>Složka</translation>
+        <translation type="vanished">Složka</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>No of items</source>
-        <translation>Počet položek</translation>
+        <translation type="vanished">Počet položek</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Full path</source>
-        <translation>Celá cesta</translation>
+        <translation type="vanished">Celá cesta</translation>
     </message>
 </context>
 <context>
@@ -1164,30 +1161,30 @@ Zvolte jiný název.</translation>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+145"/>
+        <location line="+150"/>
         <source>Yes</source>
         <translation>Ano</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-497"/>
         <location line="+107"/>
         <location line="+250"/>
-        <location line="+958"/>
+        <location line="+963"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Zrušit</translation>
     </message>
     <message>
-        <location line="-1593"/>
+        <location line="-1598"/>
         <location line="+116"/>
         <location line="+116"/>
         <location line="+179"/>
-        <location line="+200"/>
+        <location line="+207"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location line="-544"/>
+        <location line="-551"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt; &lt;b&gt; Vítejte v Katalogu! &lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Zdá se, že toto je první spuštění. &lt;br/&gt; &lt;br/&gt; Byla použita následující nastavení: &lt;br/&gt; - Jazyk: &lt;b&gt;%1 &lt;/b&gt; &lt;br/&gt; - Téma: &lt;b&gt;%2 &lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Tyto údaje můžete změnit na stránce %3.</translation>
     </message>
@@ -1234,42 +1231,42 @@ Zvolte jiný název.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+957"/>
+        <location line="+962"/>
         <source>Selection</source>
         <translation>Výběr</translation>
     </message>
     <message>
-        <location line="-947"/>
-        <location line="+1361"/>
+        <location line="-952"/>
+        <location line="+1366"/>
         <source>Devices</source>
         <translation>Zařízení</translation>
     </message>
     <message>
-        <location line="-1356"/>
-        <location line="+1457"/>
+        <location line="-1361"/>
+        <location line="+1462"/>
         <source>Explore</source>
         <translation>Prozkoumat</translation>
     </message>
     <message>
-        <location line="-1447"/>
-        <location line="+1768"/>
+        <location line="-1452"/>
+        <location line="+1773"/>
         <source>Backup</source>
         <translation>Záloha</translation>
     </message>
     <message>
-        <location line="-1763"/>
-        <location line="+1720"/>
+        <location line="-1768"/>
+        <location line="+1725"/>
         <source>Statistics</source>
         <translation>Statistika</translation>
     </message>
     <message>
-        <location line="-1715"/>
-        <location line="+1737"/>
+        <location line="-1720"/>
+        <location line="+1742"/>
         <source>Tags</source>
         <translation>Značky</translation>
     </message>
     <message>
-        <location line="-1724"/>
+        <location line="-1729"/>
         <source>Documentation</source>
         <translation>Dokumentace</translation>
     </message>
@@ -1369,12 +1366,12 @@ Zvolte jiný název.</translation>
         <location line="+96"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+144"/>
+        <location line="+149"/>
         <source>No</source>
         <translation>Ne</translation>
     </message>
     <message>
-        <location line="-461"/>
+        <location line="-466"/>
         <source>Do you want to &lt;b&gt;archive&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Chcete &lt;b&gt;archivovat&lt;/b&gt; toto zařízení %1?&lt;br/&gt;&lt;br/&gt;Název: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1498,13 +1495,13 @@ Zvolte jiný název.</translation>
         <translation>Katalog vytvořen: </translation>
     </message>
     <message>
-        <location line="-16"/>
-        <location line="+17"/>
+        <location line="-15"/>
+        <location line="+16"/>
         <source>Path: </source>
         <translation>Cesta: </translation>
     </message>
     <message>
-        <location line="-28"/>
+        <location line="-27"/>
         <source>Number of files: </source>
         <translation>Počet souborů: </translation>
     </message>
@@ -1539,12 +1536,12 @@ Zvolte jiný název.</translation>
         <translation>Celkový prostor: </translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+18"/>
         <source>Virtual device updated: </source>
         <translation>Virtuální zařízení aktualizováno: </translation>
     </message>
     <message>
-        <location line="-31"/>
+        <location line="-30"/>
         <source>Catalogs updated:</source>
         <translation>Aktualizované katalogy:</translation>
     </message>
@@ -1554,12 +1551,12 @@ Zvolte jiný název.</translation>
         <translation>přeskočeno</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+36"/>
         <source>Selected active catalogs are updated.</source>
         <translation>Vybrané aktivní katalogy jsou aktualizovány.</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+56"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1583,14 +1580,14 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation>Všechny soubory ve stejné cílové složce</translation>
     </message>
     <message>
-        <location line="-1956"/>
-        <location line="+1193"/>
+        <location line="-1961"/>
+        <location line="+1198"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>Vyhledávání</translation>
     </message>
     <message>
-        <location line="-1021"/>
+        <location line="-1026"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Vítejte v Katalog 3. Novinky, dotazy a zpětná vazba se sdílejí v diskuzích projektu:</translation>
     </message>
@@ -1600,7 +1597,7 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation>1- Vyberte celou jednotku nebo složku, &lt;br/&gt;2- vyberte možnosti a &lt;br/&gt;3- klikněte na &apos;Vytvořit&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+672"/>
+        <location line="+677"/>
         <source>Name</source>
         <translation>Název</translation>
     </message>
@@ -1761,8 +1758,8 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation>Vytvoření katalogu se nezdařilo: </translation>
     </message>
     <message>
-        <location line="-1602"/>
-        <location line="+1586"/>
+        <location line="-1607"/>
+        <location line="+1591"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Vytvořit</translation>
@@ -1878,200 +1875,148 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2347"/>
         <source>Include Checksum</source>
-        <translation>Zahrnout kontrolní součet</translation>
+        <translation type="vanished">Zahrnout kontrolní součet</translation>
     </message>
     <message>
-        <location line="+525"/>
-        <location line="+46"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1121"/>
-        <location line="+544"/>
-        <location line="+15"/>
-        <location line="+22"/>
         <source>Verify Checksums</source>
-        <translation>Ověřit kontrolní součty</translation>
+        <translation type="vanished">Ověřit kontrolní součty</translation>
     </message>
     <message>
-        <location line="-45"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+76"/>
-        <location line="+7"/>
         <source>Loading</source>
-        <translation>Načítání</translation>
+        <translation type="vanished">Načítání</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>files</source>
-        <translation>soubory</translation>
+        <translation type="vanished">soubory</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>No checksums to verify.</source>
-        <translation>Žádné kontrolní součty k ověření.</translation>
+        <translation type="vanished">Žádné kontrolní součty k ověření.</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Verify checksums for %1 files?</source>
-        <translation>Ověřit kontrolní součty pro %1 souborů?</translation>
+        <translation type="vanished">Ověřit kontrolní součty pro %1 souborů?</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Verifying</source>
-        <translation>Ověřování</translation>
+        <translation type="vanished">Ověřování</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location line="+5"/>
         <source>Verified:</source>
-        <translation>Ověřeno:</translation>
+        <translation type="vanished">Ověřeno:</translation>
     </message>
     <message>
-        <location line="-4"/>
         <source>All checksums match.</source>
-        <translation>Všechny kontrolní součty souhlasí.</translation>
+        <translation type="vanished">Všechny kontrolní součty souhlasí.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Mismatches:</source>
-        <translation>Nesrovnalosti:</translation>
+        <translation type="vanished">Nesrovnalosti:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Missing:</source>
-        <translation>Chybějící:</translation>
+        <translation type="vanished">Chybějící:</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Mismatched files:</source>
-        <translation>Nesouhlasící soubory:</translation>
+        <translation type="vanished">Nesouhlasící soubory:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Missing files:</source>
-        <translation>Chybějící soubory:</translation>
+        <translation type="vanished">Chybějící soubory:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+8123"/>
         <source>Include File Type</source>
-        <translation>Zahrnout typ souboru</translation>
+        <translation type="vanished">Zahrnout typ souboru</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+254"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-864"/>
         <source>Copy Checksum</source>
-        <translation>Kopírovat kontrolní součet</translation>
+        <translation type="vanished">Kopírovat kontrolní součet</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-8"/>
         <source>Calculate Checksum</source>
-        <translation>Vypočítat kontrolní součet</translation>
+        <translation type="vanished">Vypočítat kontrolní součet</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+13"/>
         <source>Verify Checksum</source>
-        <translation>Ověřit kontrolní součet</translation>
+        <translation type="vanished">Ověřit kontrolní součet</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1246"/>
         <source>Verifying checksum...</source>
-        <translation>Ověřování kontrolního součtu...</translation>
+        <translation type="vanished">Ověřování kontrolního součtu...</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+58"/>
-        <location line="+68"/>
         <source>Checksum saved to database.</source>
-        <translation>Kontrolní součet uložen do databáze.</translation>
+        <translation type="vanished">Kontrolní součet uložen do databáze.</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Checksums match.</source>
-        <translation>Kontrolní součty souhlasí.</translation>
+        <translation type="vanished">Kontrolní součty souhlasí.</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location line="+122"/>
         <source>Copy to Clipboard</source>
-        <translation>Kopírovat do schránky</translation>
+        <translation type="vanished">Kopírovat do schránky</translation>
     </message>
     <message>
-        <location line="-100"/>
         <source>Checksums do not match.</source>
-        <translation>Kontrolní součty nesouhlasí.</translation>
+        <translation type="vanished">Kontrolní součty nesouhlasí.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Expected:</source>
-        <translation>Očekáváno:</translation>
+        <translation type="vanished">Očekáváno:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Actual:</source>
-        <translation>Skutečné:</translation>
+        <translation type="vanished">Skutečné:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Update Checksum</source>
-        <translation>Aktualizovat kontrolní součet</translation>
+        <translation type="vanished">Aktualizovat kontrolní součet</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>File not found:</source>
-        <translation>Soubor nenalezen:</translation>
+        <translation type="vanished">Soubor nenalezen:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Calculating checksum...</source>
-        <translation>Výpočet kontrolního součtu...</translation>
+        <translation type="vanished">Výpočet kontrolního součtu...</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Checksum calculation failed.</source>
-        <translation>Výpočet kontrolního součtu selhal.</translation>
+        <translation type="vanished">Výpočet kontrolního součtu selhal.</translation>
     </message>
     <message>
         <source>Invalid database hostname.</source>
         <translation type="vanished">Neplatný název hostitele databáze.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+124"/>
         <source>Invalid hostname.</source>
-        <translation>Neplatný název hostitele.</translation>
+        <translation type="vanished">Neplatný název hostitele.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only local or private network allowed.</source>
-        <translation>Povolena pouze místní nebo soukromá síť.</translation>
+        <translation type="vanished">Povolena pouze místní nebo soukromá síť.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Valid:</source>
-        <translation>Platné:</translation>
+        <translation type="vanished">Platné:</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Private network connection</source>
-        <translation>Připojení k soukromé síti</translation>
+        <translation type="vanished">Připojení k soukromé síti</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your data will be sent to this network database.</source>
-        <translation>Vaše data budou odeslána do této síťové databáze.</translation>
+        <translation type="vanished">Vaše data budou odeslána do této síťové databáze.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1987"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+1"/>
         <source>Continue?</source>
-        <translation>Pokračovat?</translation>
+        <translation type="vanished">Pokračovat?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>Tato sbírka byla vytvořena v Katalog verzi %1, která již není podporována.&lt;br/&gt;&lt;br/&gt;Pro převod ji nejprve otevřete v Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Vyberte prosím jinou složku sbírky.</translation>
+        <translation type="vanished">Tato sbírka byla vytvořena v Katalog verzi %1, která již není podporována.&lt;br/&gt;&lt;br/&gt;Pro převod ji nejprve otevřete v Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Vyberte prosím jinou složku sbírky.</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2085,74 +2030,60 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation>Kontrolní součty vypočítány</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5542"/>
-        <location line="+737"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1324"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+141"/>
         <location filename="../core/search.cpp" line="+251"/>
         <source>Checksum</source>
         <translation>Kontrolní součet</translation>
     </message>
     <message>
+        <location line="+1"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Checksum Date</source>
         <translation>Datum kontrolního součtu</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
         <source>Within selected device</source>
-        <translation>V rámci vybraného zařízení</translation>
+        <translation type="vanished">V rámci vybraného zařízení</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Compare two devices</source>
-        <translation>Porovnat dvě zařízení</translation>
+        <translation type="vanished">Porovnat dvě zařízení</translation>
     </message>
     <message>
-        <location line="+170"/>
-        <location line="+521"/>
         <source>compared to</source>
-        <translation>ve srovnání s</translation>
+        <translation type="vanished">ve srovnání s</translation>
     </message>
     <message>
-        <location line="-208"/>
         <source>and</source>
-        <translation>a</translation>
+        <translation type="vanished">a</translation>
     </message>
     <message>
-        <location line="+2778"/>
-        <location line="+2135"/>
         <source>Include files checksum</source>
-        <translation>Zahrnout kontrolní součty souborů</translation>
+        <translation type="vanished">Zahrnout kontrolní součty souborů</translation>
     </message>
     <message>
-        <location line="-202"/>
         <source>Stop the cataloging (no data will be saved)</source>
-        <translation>Zastavit katalogizaci (žádná data nebudou uložena)</translation>
+        <translation type="vanished">Zastavit katalogizaci (žádná data nebudou uložena)</translation>
     </message>
     <message>
-        <location line="+1332"/>
         <source>Generate Profile</source>
-        <translation>Generovat profil</translation>
+        <translation type="vanished">Generovat profil</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Only selected</source>
-        <translation>Pouze vybrané</translation>
+        <translation type="vanished">Pouze vybrané</translation>
     </message>
     <message>
         <source>Copy file checksum</source>
         <translation type="vanished">Kopírovat kontrolní součet souboru</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1162"/>
-        <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>Nebyly nalezeny žádné záložní odkazy.</translation>
+        <translation type="vanished">Nebyly nalezeny žádné záložní odkazy.</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>Záložní profil vytvořen.</translation>
+        <translation type="vanished">Záložní profil vytvořen.</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2212,37 +2143,25 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation>Indexováno</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+313"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-210"/>
+        <location line="-210"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+441"/>
         <source>File Types Updated</source>
         <translation>Typy souborů aktualizovány</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-170"/>
+        <location line="-170"/>
         <location line="+157"/>
         <source>Counted</source>
         <translation>Spočítáno</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-802"/>
         <location filename="../core/searchprogressmanager.cpp" line="+85"/>
         <source>Paused</source>
         <translation>Pozastaveno</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+922"/>
-        <location line="+4"/>
-        <location line="+30"/>
-        <location line="+54"/>
-        <location line="+25"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1434"/>
-        <location line="+23"/>
         <location line="+27"/>
-        <location line="+21"/>
-        <location filename="../core/searchprogressmanager.cpp" line="+27"/>
         <location line="+24"/>
         <location line="+18"/>
         <location line="+34"/>
@@ -2250,16 +2169,6 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation>Vyhodnoceno</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-105"/>
-        <location line="+436"/>
-        <location line="+128"/>
-        <location line="+101"/>
-        <location line="+135"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-37"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-49"/>
-        <location line="+48"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+285"/>
-        <location line="+36"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-107"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+166"/>
         <location filename="../core/searchprogressmanager.cpp" line="-13"/>
@@ -2267,169 +2176,121 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation>Dokončeno</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+361"/>
         <source>Used Space</source>
-        <translation>Využitý prostor</translation>
+        <translation type="vanished">Využitý prostor</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-345"/>
-        <location line="+109"/>
-        <location line="+101"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-76"/>
+        <location line="-76"/>
         <source>Cancelled</source>
         <translation>Zrušeno</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location line="+21"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="+18"/>
+        <location line="+18"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+38"/>
         <source>Loaded</source>
         <translation>Načteno</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+429"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-23"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-71"/>
-        <location line="+54"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-89"/>
-        <location line="+15"/>
-        <location line="+64"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-24"/>
+        <location line="-24"/>
         <location filename="../core/searchprogressmanager.cpp" line="-98"/>
         <source>In Progress</source>
         <translation>Probíhá</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-127"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-36"/>
+        <location line="-36"/>
         <source>Stopped</source>
         <translation>Zastaveno</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+410"/>
         <source>MIME Verification Complete</source>
-        <translation>Ověření MIME dokončeno</translation>
+        <translation type="vanished">Ověření MIME dokončeno</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Open Report</source>
-        <translation>Otevřít zprávu</translation>
+        <translation type="vanished">Otevřít zprávu</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-431"/>
         <source>Hidden</source>
-        <translation>Skrytý</translation>
+        <translation type="vanished">Skrytý</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Metadata</source>
-        <translation>Metadata</translation>
+        <translation type="vanished">Metadata</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5645"/>
         <source>File metadata</source>
-        <translation>Metadata souboru</translation>
+        <translation type="vanished">Metadata souboru</translation>
     </message>
     <message>
-        <location line="+279"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+274"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-6"/>
         <location filename="../core/search.cpp" line="-9"/>
         <source>Height</source>
         <translation>Výška</translation>
     </message>
     <message>
-        <location line="+169"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-1"/>
+        <location line="-1"/>
         <location filename="../core/search.cpp" line="-1"/>
         <source>Width</source>
         <translation>Šířka</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Duration</source>
         <translation>Délka</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+73"/>
         <source>HH:mm:ss</source>
-        <translation>HH:mm:ss</translation>
+        <translation type="vanished">HH:mm:ss</translation>
     </message>
     <message>
-        <location line="+1592"/>
-        <location line="+2076"/>
         <source>Include files metadata</source>
-        <translation>Zahrnout metadata souborů</translation>
+        <translation type="vanished">Zahrnout metadata souborů</translation>
     </message>
     <message>
-        <location line="-1301"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Detect actual MIME types and identify mismatches (long process)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Detekovat skutečné typy MIME a identifikovat nesrovnalosti (dlouhý proces)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Detekovat skutečné typy MIME a identifikovat nesrovnalosti (dlouhý proces)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Verify MIME types</source>
-        <translation>Ověřit typy MIME</translation>
+        <translation type="vanished">Ověřit typy MIME</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+502"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Other</source>
-        <translation>Jiné</translation>
+        <translation type="vanished">Jiné</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+12"/>
-        <location line="+34"/>
-        <location line="+8"/>
-        <location line="+15"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+697"/>
-        <location line="+1"/>
         <source>None</source>
-        <translation>Žádné</translation>
+        <translation type="vanished">Žádné</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-658"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-957"/>
         <source>Show extended metadata (JSON)</source>
-        <translation>Zobrazit rozšířená metadata (JSON)</translation>
+        <translation type="vanished">Zobrazit rozšířená metadata (JSON)</translation>
     </message>
     <message>
-        <location line="+655"/>
+        <location line="-3"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>MIME Type</source>
         <translation>Typ MIME</translation>
     </message>
     <message>
-        <location line="+4"/>
         <location filename="../core/search.cpp" line="+4"/>
         <source>Video Width</source>
         <translation>Šířka videa</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Video Height</source>
         <translation>Výška videa</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Audio Duration</source>
         <translation>Délka zvuku</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+4"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Artist</source>
         <translation>Umělec</translation>
@@ -2447,81 +2308,60 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation>Název</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-250"/>
-        <location line="+8"/>
         <source>Copy JSON</source>
-        <translation>Kopírovat JSON</translation>
+        <translation type="vanished">Kopírovat JSON</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-47"/>
-        <location line="+16"/>
-        <location line="+32"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-3"/>
         <source>Copied</source>
-        <translation>Zkopírováno</translation>
+        <translation type="vanished">Zkopírováno</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+8"/>
         <source>Close</source>
-        <translation>Zavřít</translation>
+        <translation type="vanished">Zavřít</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>File Property</source>
-        <translation>Vlastnost souboru</translation>
+        <translation type="vanished">Vlastnost souboru</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Value</source>
-        <translation>Hodnota</translation>
+        <translation type="vanished">Hodnota</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
         <source>The folder does not exist. Create it?</source>
-        <translation>Složka neexistuje. Vytvořit ji?</translation>
+        <translation type="vanished">Složka neexistuje. Vytvořit ji?</translation>
     </message>
     <message>
-        <location line="+87"/>
         <source>Invalid Collection Folder</source>
-        <translation>Neplatná složka sbírky</translation>
+        <translation type="vanished">Neplatná složka sbírky</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;Selected folder: &lt;i&gt;%1&lt;/i&gt;</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Vybraná složka: &lt;i&gt;%1&lt;/i&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Vybraná složka: &lt;i&gt;%1&lt;/i&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Pro první sbírku vyberte vhodnou složku.</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Pro první sbírku vyberte vhodnou složku.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>Vytvořit novou sbírku zde</translation>
+        <translation type="vanished">Vytvořit novou sbírku zde</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+9"/>
         <source>Select Different Folder</source>
-        <translation>Vybrat jinou složku</translation>
+        <translation type="vanished">Vybrat jinou složku</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+9"/>
         <source>Use Application Folder</source>
-        <translation>Použít složku aplikace</translation>
+        <translation type="vanished">Použít složku aplikace</translation>
     </message>
     <message>
         <source>MIME Type Only</source>
         <translation type="vanished">Pouze typ MIME</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-77"/>
-        <location line="+12"/>
         <source>Media Basic</source>
-        <translation>Média základní</translation>
+        <translation type="vanished">Média základní</translation>
     </message>
     <message>
         <source>Extended Custom</source>
@@ -2532,69 +2372,49 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation type="vanished">Rozšířené úplné</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Media Extended</source>
-        <translation>Média rozšířené</translation>
+        <translation type="vanished">Média rozšířené</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Full Extended</source>
-        <translation>Úplné rozšířené</translation>
+        <translation type="vanished">Úplné rozšířené</translation>
     </message>
     <message>
-        <location filename="../core/device.cpp" line="+784"/>
+        <location filename="../core/device.cpp" line="+806"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
         <translation>Chcete &lt;span style=&apos;color: red&apos;;&gt;smazat&lt;/span&gt; toto %1 zařízení?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+789"/>
-        <location line="+38"/>
         <source>Catalogs updated:&lt;b&gt; %1 &lt;/b&gt;(%2 skipped)</source>
-        <translation>Katalogy aktualizovány:&lt;b&gt; %1 &lt;/b&gt;(%2 přeskočeno)</translation>
+        <translation type="vanished">Katalogy aktualizovány:&lt;b&gt; %1 &lt;/b&gt;(%2 přeskočeno)</translation>
     </message>
     <message>
-        <location line="-14"/>
         <source>Virtual device updated: </source>
-        <translation>Virtuální zařízení aktualizováno: </translation>
+        <translation type="vanished">Virtuální zařízení aktualizováno: </translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1331"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click: Stop immediately (hard stop)&lt;/p&gt;&lt;p&gt;Ctrl+Click: Stop after current catalog (gentle stop)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klik: Zastavit okamžitě (tvrdé zastavení)&lt;/p&gt;&lt;p&gt;Ctrl+Klik: Zastavit po aktuálním katalogu (jemné zastavení)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klik: Zastavit okamžitě (tvrdé zastavení)&lt;/p&gt;&lt;p&gt;Ctrl+Klik: Zastavit po aktuálním katalogu (jemné zastavení)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>The source directory does not exist.</source>
         <translation type="vanished">Zdrojový adresář neexistuje.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
-        <translation>Zdrojová složka neobsahuje žádný soubor.&lt;br/&gt;To může znamenat, že zdroj je prázdný nebo zařízení není připojeno do této složky.&lt;br/&gt;Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
+        <translation type="vanished">Zdrojová složka neobsahuje žádný soubor.&lt;br/&gt;To může znamenat, že zdroj je prázdný nebo zařízení není připojeno do této složky.&lt;br/&gt;Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+81"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2917"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-483"/>
-        <location line="+117"/>
-        <location line="+72"/>
-        <location line="+136"/>
-        <location line="+116"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+246"/>
-        <location line="+40"/>
         <source>A device operation is already running.</source>
-        <translation>Operace zařízení již běží.</translation>
+        <translation type="vanished">Operace zařízení již běží.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1796"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+901"/>
         <source>Operation cancelled</source>
         <translation>Operace zrušena</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-934"/>
+        <location line="-934"/>
         <source>Invalid storage device</source>
         <translation>Neplatné úložné zařízení</translation>
     </message>
@@ -2624,25 +2444,10 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation>Zastavování po dokončení aktuálního katalogu...</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5498"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+867"/>
-        <location line="+6"/>
         <source>Katalog</source>
-        <translation>Katalog</translation>
+        <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location line="+667"/>
-        <location line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-94"/>
-        <location line="+37"/>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-434"/>
-        <location line="+20"/>
-        <location line="+30"/>
-        <location line="+150"/>
-        <location line="+53"/>
-        <location line="+316"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-1"/>
         <location line="+53"/>
         <location line="+45"/>
@@ -2650,187 +2455,133 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation>Vyhledávání</translation>
     </message>
     <message>
-        <location line="-357"/>
         <source>Search for files or folders</source>
-        <translation>Vyhledejte soubory nebo složky</translation>
+        <translation type="vanished">Vyhledejte soubory nebo složky</translation>
     </message>
     <message>
-        <location line="+3110"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+84"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Text</source>
-        <translation>Text</translation>
+        <translation type="vanished">Text</translation>
     </message>
     <message>
-        <location line="-2844"/>
         <source>Paste the text from the clipboard</source>
-        <translation>Vložte text ze schránky</translation>
+        <translation type="vanished">Vložte text ze schránky</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Get the text from the clipboard</source>
-        <translation>Získejte text ze schránky</translation>
+        <translation type="vanished">Získejte text ze schránky</translation>
     </message>
     <message>
-        <location line="+82"/>
-        <location line="+31"/>
         <source>Launch the search of files.</source>
-        <translation>Spusťte vyhledávání souborů.</translation>
+        <translation type="vanished">Spusťte vyhledávání souborů.</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>with</source>
-        <translation>s</translation>
+        <translation type="vanished">s</translation>
     </message>
     <message>
-        <location line="+25"/>
-        <location line="+3"/>
         <source>Define how the search text should be used.</source>
-        <translation>Definujte, jak má být hledaný text použit.</translation>
+        <translation type="vanished">Definujte, jak má být hledaný text použit.</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+368"/>
         <source>All Words</source>
-        <translation>Všechna slova</translation>
+        <translation type="vanished">Všechna slova</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Exact Phrase</source>
-        <translation>Přesná fráze</translation>
+        <translation type="vanished">Přesná fráze</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Begins With</source>
-        <translation>Začíná s</translation>
+        <translation type="vanished">Začíná s</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Any Word</source>
-        <translation>Jakékoli slovo</translation>
+        <translation type="vanished">Jakékoli slovo</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>in</source>
-        <translation>v</translation>
+        <translation type="vanished">v</translation>
     </message>
     <message>
-        <location line="+25"/>
-        <location line="+1555"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>Určete, zda má být vyhledávaný text použit k vyhledávání pouze v názvech souborů, cestách ke složkám nebo v obou.</translation>
+        <translation type="vanished">Určete, zda má být vyhledávaný text použit k vyhledávání pouze v názvech souborů, cestách ke složkám nebo v obou.</translation>
     </message>
     <message>
-        <location line="-2154"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>Názvy souborů nebo cesty ke složkám</translation>
+        <translation type="vanished">Názvy souborů nebo cesty ke složkám</translation>
     </message>
     <message>
-        <location line="-5"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-5"/>
-        <location line="+4"/>
-        <location line="+1015"/>
         <source>File names only</source>
-        <translation>Pouze názvy souborů</translation>
+        <translation type="vanished">Pouze názvy souborů</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>Pouze cesta ke složce</translation>
+        <translation type="vanished">Pouze cesta ke složce</translation>
     </message>
     <message>
-        <location line="+3328"/>
         <source>Choose to only show folders as results</source>
-        <translation>Vyberte, zda se mají jako výsledky zobrazovat pouze složky</translation>
+        <translation type="vanished">Vyberte, zda se mají jako výsledky zobrazovat pouze složky</translation>
     </message>
     <message>
-        <location line="-3902"/>
         <source>Reset all criteria to default values, and clear previous results.</source>
-        <translation>Resetujte všechna kritéria na výchozí hodnoty a vymažte předchozí výsledky.</translation>
+        <translation type="vanished">Resetujte všechna kritéria na výchozí hodnoty a vymažte předchozí výsledky.</translation>
     </message>
     <message>
-        <location line="-289"/>
         <source>Selection</source>
-        <translation>Výběr</translation>
+        <translation type="vanished">Výběr</translation>
     </message>
     <message>
-        <location line="-249"/>
-        <location line="+25"/>
-        <location line="+6650"/>
-        <location line="+25"/>
         <source>Expand 1 level, 2 levels, or collapse</source>
-        <translation>Rozbalte 1 úroveň, 2 úrovně nebo sbalte</translation>
+        <translation type="vanished">Rozbalte 1 úroveň, 2 úrovně nebo sbalte</translation>
     </message>
     <message>
-        <location line="+4426"/>
         <source>Katalog Colors</source>
         <extracomment>With some custom colors, for desktop light or dark theme.</extracomment>
-        <translation>Barvy Katalogu</translation>
+        <translation type="vanished">Barvy Katalogu</translation>
     </message>
     <message>
-        <location line="-2389"/>
         <source>Select date</source>
-        <translation>Vyberte datum</translation>
+        <translation type="vanished">Vyberte datum</translation>
     </message>
     <message>
-        <location line="+1761"/>
-        <location line="+23"/>
         <source>Preload last selected catalogs at start-up to accelerate next search</source>
-        <translation>Předem načtěte poslední vybrané katalogy při spuštění, abyste urychlili další vyhledávání</translation>
+        <translation type="vanished">Předem načtěte poslední vybrané katalogy při spuštění, abyste urychlili další vyhledávání</translation>
     </message>
     <message>
-        <location line="-509"/>
         <source>Open Settings file</source>
-        <translation>Otevřete soubor Nastavení</translation>
+        <translation type="vanished">Otevřete soubor Nastavení</translation>
     </message>
     <message>
-        <location line="-9471"/>
-        <location line="+4545"/>
         <source>Reset</source>
-        <translation>Resetovat</translation>
+        <translation type="vanished">Resetovat</translation>
     </message>
     <message>
-        <location line="-3869"/>
         <source>case sensitive</source>
-        <translation>citlivý na velká písmena</translation>
+        <translation type="vanished">citlivý na velká písmena</translation>
     </message>
     <message>
-        <location line="+5442"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>Použijte možnosti na strom Výběr zařízení.</translation>
+        <translation type="vanished">Použijte možnosti na strom Výběr zařízení.</translation>
     </message>
     <message>
-        <location line="+1870"/>
         <source>Edit Statistics</source>
-        <translation>Upravit statistiku</translation>
+        <translation type="vanished">Upravit statistiku</translation>
     </message>
     <message>
-        <location line="+56"/>
         <source>all records</source>
-        <translation>všechny záznamy</translation>
+        <translation type="vanished">všechny záznamy</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-69"/>
         <source>updates only</source>
-        <translation>pouze aktualizace</translation>
+        <translation type="vanished">pouze aktualizace</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>snapshots only</source>
-        <translation>pouze snímky</translation>
+        <translation type="vanished">pouze snímky</translation>
     </message>
     <message>
-        <location line="+76"/>
         <source>Display each value</source>
-        <translation>Zobrazte každou hodnotu</translation>
+        <translation type="vanished">Zobrazte každou hodnotu</translation>
     </message>
     <message>
         <source>BackUp</source>
@@ -2845,189 +2596,106 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation type="vanished">Načíst cílové katalogy</translation>
     </message>
     <message>
-        <location line="+1414"/>
         <source>File list display</source>
-        <translation>Zobrazení seznamu souborů</translation>
+        <translation type="vanished">Zobrazení seznamu souborů</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>If enabled, the sorting will respect case sensitive sorting, so as to have this order AA, AB, AC, Aa, Ab, Ac</source>
-        <translation>Je-li povoleno, třídění bude respektovat třídění rozlišující malá a velká písmena, aby bylo toto pořadí AA, AB, AC, Aa, Ab, Ac</translation>
+        <translation type="vanished">Je-li povoleno, třídění bude respektovat třídění rozlišující malá a velká písmena, aby bylo toto pořadí AA, AB, AC, Aa, Ab, Ac</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>File sorting is Case Sensitive</source>
-        <translation>Třídění souborů rozlišuje malá a velká písmena</translation>
+        <translation type="vanished">Třídění souborů rozlišuje malá a velká písmena</translation>
     </message>
     <message>
-        <location line="+880"/>
         <source>Documentation</source>
-        <translation>Dokumentace</translation>
+        <translation type="vanished">Dokumentace</translation>
     </message>
     <message>
-        <location line="-672"/>
         <source>Data mode &quot;Memory&quot;</source>
-        <translation>Datový režim &quot;Paměť&quot;</translation>
+        <translation type="vanished">Datový režim &quot;Paměť&quot;</translation>
     </message>
     <message>
-        <location line="+121"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>Export pro převod a otevření sbírky v režimu &quot;Soubor&quot;.</translation>
+        <translation type="vanished">Export pro převod a otevření sbírky v režimu &quot;Soubor&quot;.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+364"/>
         <source>Export to SQLite file</source>
-        <translation>Export do souboru SQLite</translation>
+        <translation type="vanished">Export do souboru SQLite</translation>
     </message>
     <message>
-        <location line="-200"/>
-        <location line="+748"/>
         <source>Data mode</source>
-        <translation>Datový režim</translation>
+        <translation type="vanished">Datový režim</translation>
     </message>
     <message>
-        <location line="-735"/>
-        <location line="+743"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+332"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-266"/>
         <source>File</source>
-        <translation>Soubor</translation>
+        <translation type="vanished">Soubor</translation>
     </message>
     <message>
-        <location line="-748"/>
-        <location line="+753"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="-1"/>
         <source>Memory</source>
-        <translation>Paměť</translation>
+        <translation type="vanished">Paměť</translation>
     </message>
     <message>
-        <location line="-11381"/>
-        <location line="+5261"/>
         <source>Device tree</source>
-        <translation>Strom zařízení</translation>
+        <translation type="vanished">Strom zařízení</translation>
     </message>
     <message>
-        <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>Znovu načíst všechna data sbírky</translation>
+        <translation type="vanished">Znovu načíst všechna data sbírky</translation>
     </message>
     <message>
         <source>Use the Text criteria in the Search</source>
         <translation type="vanished">Použijte textová kritéria ve vyhledávání</translation>
     </message>
     <message>
-        <location line="+1255"/>
-        <location line="+652"/>
-        <location line="+709"/>
-        <location line="+725"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-53"/>
-        <location line="+143"/>
-        <location line="+384"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-31"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-244"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-10"/>
         <location filename="../core/search.cpp" line="-18"/>
         <source>Size</source>
         <translation>Velikost</translation>
     </message>
     <message>
-        <location line="-2064"/>
-        <location line="+346"/>
-        <location line="+1774"/>
-        <location line="+169"/>
-        <location line="+220"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="vanished">&gt;</translation>
     </message>
     <message>
-        <location line="-2459"/>
         <source>File size unit for minimum value</source>
-        <translation>Jednotka velikosti souboru pro minimální hodnotu</translation>
+        <translation type="vanished">Jednotka velikosti souboru pro minimální hodnotu</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location line="+328"/>
-        <location line="+1773"/>
-        <location line="+169"/>
-        <location line="+227"/>
         <source>&lt;</source>
-        <translation>&lt;</translation>
+        <translation type="vanished">&lt;</translation>
     </message>
     <message>
-        <location line="-2450"/>
         <source>File size unit for maximum value</source>
-        <translation>Jednotka velikosti souboru pro maximální hodnotu</translation>
+        <translation type="vanished">Jednotka velikosti souboru pro maximální hodnotu</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+4277"/>
-        <location line="+3820"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-95"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1530"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
         <source>Type</source>
-        <translation>Typ</translation>
+        <translation type="vanished">Typ</translation>
     </message>
     <message>
-        <location line="-8066"/>
         <source>Select the type of files</source>
-        <translation>Vyberte typ souborů</translation>
+        <translation type="vanished">Vyberte typ souborů</translation>
     </message>
     <message>
-        <location line="+7197"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+447"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-33"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+91"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+964"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+108"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+9"/>
-        <location line="+1"/>
-        <location line="+62"/>
-        <location line="+2"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1110"/>
-        <location line="+1"/>
         <source>All</source>
-        <translation>Všechno</translation>
+        <translation type="vanished">Všechno</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-129"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Audio</source>
-        <translation>Zvuk</translation>
+        <translation type="vanished">Zvuk</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Image</source>
-        <translation>Obraz</translation>
+        <translation type="vanished">Obraz</translation>
     </message>
     <message>
-        <location line="-28"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Video</source>
-        <translation>Video</translation>
+        <translation type="vanished">Video</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-6163"/>
         <source>Differences on</source>
-        <translation>Rozdíly na</translation>
+        <translation type="vanished">Rozdíly na</translation>
     </message>
     <message>
         <source>Catalog 1</source>
@@ -3038,37 +2706,22 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation type="vanished">Katalog 2</translation>
     </message>
     <message>
-        <location line="+1600"/>
         <source>only list folders in results</source>
-        <translation>ve výsledcích zobrazí pouze složky</translation>
+        <translation type="vanished">ve výsledcích zobrazí pouze složky</translation>
     </message>
     <message>
-        <location line="+354"/>
-        <location line="+3"/>
         <source>Define which batch process to execute on all results</source>
-        <translation>Definujte, který dávkový proces se má provést u všech výsledků</translation>
+        <translation type="vanished">Definujte, který dávkový proces se má provést u všech výsledků</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+300"/>
         <source>Export Results</source>
-        <translation>Exportovat výsledky</translation>
+        <translation type="vanished">Exportovat výsledky</translation>
     </message>
     <message>
-        <location line="-221"/>
         <source>Show/Hide Catalogs with results</source>
-        <translation>Zobrazit / skrýt katalogy s výsledky</translation>
+        <translation type="vanished">Zobrazit / skrýt katalogy s výsledky</translation>
     </message>
     <message>
-        <location line="+101"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+473"/>
-        <location line="+50"/>
-        <location line="+24"/>
-        <location line="+24"/>
-        <location line="+33"/>
-        <location line="+21"/>
-        <location line="+25"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-80"/>
         <location line="+69"/>
         <location line="+32"/>
@@ -3076,65 +2729,24 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation>Soubory nalezeny</translation>
     </message>
     <message>
-        <location line="+24"/>
-        <location line="+46"/>
-        <location line="+647"/>
-        <location line="+38"/>
-        <location line="+26"/>
-        <location line="+26"/>
-        <location line="+978"/>
-        <location line="+35"/>
-        <location line="+35"/>
-        <location line="+472"/>
-        <location line="+90"/>
-        <location line="+50"/>
-        <location line="+1957"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+169"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="vanished">0</translation>
     </message>
     <message>
-        <location line="-3120"/>
-        <location line="+347"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+57"/>
         <source>Catalogs</source>
-        <translation>Katalogy</translation>
+        <translation type="vanished">Katalogy</translation>
     </message>
     <message>
-        <location line="-312"/>
-        <location line="+2154"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-30"/>
         <source>Total File Size</source>
-        <translation>Celková velikost souboru</translation>
+        <translation type="vanished">Celková velikost souboru</translation>
     </message>
     <message>
-        <location line="-2119"/>
         <source>Total Number of Files</source>
-        <translation>Celkový počet souborů</translation>
+        <translation type="vanished">Celkový počet souborů</translation>
     </message>
     <message>
-        <location line="+416"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-425"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-327"/>
-        <location line="+21"/>
-        <location line="+18"/>
-        <location line="+18"/>
-        <location line="+14"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-166"/>
         <source>Explore</source>
-        <translation>Prozkoumat</translation>
+        <translation type="vanished">Prozkoumat</translation>
     </message>
     <message>
         <source>Directories to exclude from catalogs</source>
@@ -3145,176 +2757,126 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation type="vanished">Přidejte adresář, který chcete vyloučit</translation>
     </message>
     <message>
-        <location line="+1210"/>
         <source>Type of source</source>
-        <translation>Typ zdroje</translation>
+        <translation type="vanished">Typ zdroje</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Local drive</source>
-        <translation>Místní disk</translation>
+        <translation type="vanished">Místní disk</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Samba share</source>
-        <translation>Samba sdílet</translation>
+        <translation type="vanished">Samba sdílet</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>IP address</source>
-        <translation>IP adresa</translation>
+        <translation type="vanished">IP adresa</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>Username</source>
-        <translation>Uživatelské jméno</translation>
+        <translation type="vanished">Uživatelské jméno</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Connection settings</source>
-        <translation>Nastavení připojení</translation>
+        <translation type="vanished">Nastavení připojení</translation>
     </message>
     <message>
-        <location line="-101"/>
         <source>Verify connection</source>
-        <translation>Ověřte připojení</translation>
+        <translation type="vanished">Ověřte připojení</translation>
     </message>
     <message>
         <source>BackUp links for device</source>
         <translation type="vanished">Záložní odkazy pro zařízení</translation>
     </message>
     <message>
-        <location line="-5553"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
-        <location line="+5743"/>
         <source>Device</source>
-        <translation>Zařízení</translation>
+        <translation type="vanished">Zařízení</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reload links and refresh statistics for the selected device.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Znovu načtěte odkazy a obnovte statistiky pro vybrané zařízení.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Znovu načtěte odkazy a obnovte statistiky pro vybrané zařízení.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Delete selected</source>
         <translation type="vanished">Smazat vybrané</translation>
     </message>
     <message>
-        <location line="+79"/>
         <source>as Source</source>
-        <translation>jako Zdroj</translation>
+        <translation type="vanished">jako Zdroj</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>as Target</source>
-        <translation>jako Cíl</translation>
+        <translation type="vanished">jako Cíl</translation>
     </message>
     <message>
-        <location line="+565"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1198"/>
         <source>Replicate folders</source>
-        <translation>Replikovat složky</translation>
+        <translation type="vanished">Replikovat složky</translation>
     </message>
     <message>
-        <location line="+95"/>
         <source>Select Source catalog</source>
-        <translation>Vyberte Zdrojový katalog</translation>
+        <translation type="vanished">Vyberte Zdrojový katalog</translation>
     </message>
     <message>
-        <location line="+53"/>
         <source>Select Target catalog</source>
-        <translation>Vyberte Cílový katalog</translation>
+        <translation type="vanished">Vyberte Cílový katalog</translation>
     </message>
     <message>
-        <location line="+381"/>
-        <location line="+184"/>
         <source>Apply</source>
-        <translation>Použít</translation>
+        <translation type="vanished">Použít</translation>
     </message>
     <message>
-        <location line="-103"/>
-        <location line="+545"/>
         <source>Export to Memory mode (csv)</source>
-        <translation>Export do režimu paměti (csv)</translation>
+        <translation type="vanished">Export do režimu paměti (csv)</translation>
     </message>
     <message>
-        <location line="-184"/>
-        <location line="+57"/>
         <source>(Changing requires to restart)</source>
-        <translation>(Změna vyžaduje restart)</translation>
+        <translation type="vanished">(Změna vyžaduje restart)</translation>
     </message>
     <message>
-        <location line="-358"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>Data sbírky se ukládají do souborů .idx nebo .csv lokálně v počítači.</translation>
+        <translation type="vanished">Data sbírky se ukládají do souborů .idx nebo .csv lokálně v počítači.</translation>
     </message>
     <message>
-        <location line="-1059"/>
         <source>Create new link</source>
-        <translation>Vytvořit nový odkaz</translation>
+        <translation type="vanished">Vytvořit nový odkaz</translation>
     </message>
     <message>
-        <location line="+1072"/>
         <source>The database is in Memory only (RAM).</source>
-        <translation>Databáze je pouze v paměti (RAM).</translation>
+        <translation type="vanished">Databáze je pouze v paměti (RAM).</translation>
     </message>
     <message>
-        <location line="+63"/>
         <source>Select and read folder</source>
-        <translation>Vyberte a přečtěte si složku</translation>
+        <translation type="vanished">Vyberte a přečtěte si složku</translation>
     </message>
     <message>
-        <location line="+132"/>
         <source>Preload last catalogs</source>
-        <translation>Předem načíst poslední katalogy</translation>
+        <translation type="vanished">Předem načíst poslední katalogy</translation>
     </message>
     <message>
-        <location line="-13"/>
         <source>Start up</source>
-        <translation>Nastartujte</translation>
+        <translation type="vanished">Nastartujte</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>Back up</source>
-        <translation>Záloha</translation>
+        <translation type="vanished">Záloha</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Data mode &quot;SQLite local file&quot;</source>
-        <translation>Datový režim &quot;místní soubor SQLite&quot;</translation>
+        <translation type="vanished">Datový režim &quot;místní soubor SQLite&quot;</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>Data sbírky jsou uložena do souboru SQLite .db.</translation>
+        <translation type="vanished">Data sbírky jsou uložena do souboru SQLite .db.</translation>
     </message>
     <message>
-        <location line="+60"/>
         <source>Select and open database file</source>
-        <translation>Vyberte a otevřete soubor databáze</translation>
+        <translation type="vanished">Vyberte a otevřete soubor databáze</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+15"/>
-        <location line="+103"/>
-        <location line="+71"/>
         <source>Edit</source>
-        <translation>Upravit</translation>
+        <translation type="vanished">Upravit</translation>
     </message>
     <message>
-        <location line="-5086"/>
-        <location line="+991"/>
-        <location line="+5272"/>
-        <location line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-269"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-216"/>
-        <location line="+119"/>
-        <location line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-102"/>
-        <location line="+36"/>
-        <location line="+40"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3323,32 +2885,19 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation>Aktualizovat</translation>
     </message>
     <message>
-        <location line="-6099"/>
         <source>All active</source>
-        <translation>Všechny aktivní</translation>
+        <translation type="vanished">Všechny aktivní</translation>
     </message>
     <message>
-        <location line="-492"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+69"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+68"/>
         <source>Delete</source>
-        <translation>Smazat</translation>
+        <translation type="vanished">Smazat</translation>
     </message>
     <message>
-        <location line="+1781"/>
-        <location line="+4718"/>
-        <location line="+55"/>
-        <location line="+10"/>
         <source>Import</source>
-        <translation>Import</translation>
+        <translation type="vanished">Import</translation>
     </message>
     <message>
-        <location line="-5612"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-431"/>
-        <location line="+694"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+273"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+374"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="+8"/>
         <source>File Type</source>
         <translation>Typ souboru</translation>
@@ -3358,198 +2907,117 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation type="vanished">Zahrnout skryté soubory</translation>
     </message>
     <message>
-        <location line="-5896"/>
-        <location line="+6893"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1816"/>
-        <location line="+2658"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+46"/>
-        <location line="+2"/>
         <source>Storage</source>
-        <translation>Úložiště</translation>
+        <translation type="vanished">Úložiště</translation>
     </message>
     <message>
-        <location line="-387"/>
         <source>Save</source>
-        <translation>Uložit</translation>
+        <translation type="vanished">Uložit</translation>
     </message>
     <message>
-        <location line="-4195"/>
-        <location line="+709"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2055"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-22"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-654"/>
+        <location line="-4"/>
         <location filename="../core/device.cpp" line="+2"/>
         <location filename="../core/search.cpp" line="-9"/>
         <source>Name</source>
         <translation>Název</translation>
     </message>
     <message>
-        <location line="-2738"/>
-        <location line="+5540"/>
-        <location line="+200"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
-        <location line="+479"/>
-        <location line="+2377"/>
-        <location line="+89"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+62"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-334"/>
-        <location line="+214"/>
-        <location line="+5"/>
         <source>Select</source>
-        <translation>Vybrat</translation>
+        <translation type="vanished">Vybrat</translation>
     </message>
     <message>
-        <location line="-5666"/>
-        <location line="+1610"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-997"/>
         <source>Source Path</source>
-        <translation>Cesta zdroje</translation>
+        <translation type="vanished">Cesta zdroje</translation>
     </message>
     <message>
-        <location line="-366"/>
         <source>Explore a catalog</source>
-        <translation>Prozkoumejte katalog</translation>
+        <translation type="vanished">Prozkoumejte katalog</translation>
     </message>
     <message>
-        <location line="-7034"/>
-        <location line="+7387"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+103"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
         <source>Catalog</source>
-        <translation>Katalog</translation>
+        <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location line="+3737"/>
         <source>Verify if a new version of Katalog is available when starting the app.</source>
-        <translation>Při spuštění aplikace ověřte, zda je k dispozici nová verze Katalogu.</translation>
+        <translation type="vanished">Při spuštění aplikace ověřte, zda je k dispozici nová verze Katalogu.</translation>
     </message>
     <message>
-        <location line="-6043"/>
         <source>Show/Hide search history</source>
-        <translation>Zobrazit/skrýt historii vyhledávání</translation>
+        <translation type="vanished">Zobrazit/skrýt historii vyhledávání</translation>
     </message>
     <message>
-        <location line="-4483"/>
         <source>Search criteria</source>
-        <translation>Kritéria vyhledávání</translation>
+        <translation type="vanished">Kritéria vyhledávání</translation>
     </message>
     <message>
-        <location line="-31"/>
         <source>Show/Hide search criteria</source>
-        <translation>Zobrazit/skrýt kritéria vyhledávání</translation>
+        <translation type="vanished">Zobrazit/skrýt kritéria vyhledávání</translation>
     </message>
     <message>
-        <location line="+249"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
-        <translation>Vyčistěte hledaný text od znaků jako _ - . ,</translation>
+        <translation type="vanished">Vyčistěte hledaný text od znaků jako _ - . ,</translation>
     </message>
     <message>
-        <location line="+1410"/>
         <source>Duplicates on</source>
-        <translation>Duplicity zapnuty</translation>
+        <translation type="vanished">Duplicity zapnuty</translation>
     </message>
     <message>
-        <location line="+95"/>
-        <location line="+709"/>
         <source>Date Modified</source>
-        <translation>Datum změny</translation>
+        <translation type="vanished">Datum změny</translation>
     </message>
     <message>
-        <location line="+1576"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+21"/>
         <source>Tag</source>
-        <translation>Značka</translation>
+        <translation type="vanished">Značka</translation>
     </message>
     <message>
-        <location line="+147"/>
         <source>View more statitics about the results</source>
-        <translation>Zobrazit další statistiky o výsledcích</translation>
+        <translation type="vanished">Zobrazit další statistiky o výsledcích</translation>
     </message>
     <message>
-        <location line="+359"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1777"/>
-        <location line="+13"/>
         <source>Search history</source>
-        <translation>Historie vyhledávání</translation>
+        <translation type="vanished">Historie vyhledávání</translation>
     </message>
     <message>
-        <location line="+299"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update all the catalogs that are active, if the device is available.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt; &lt;head/&gt; &lt;body&gt; &lt;p&gt; Aktualizujte všechny aktivní katalogy, pokud je zařízení k dispozici. &lt;/p&gt; &lt;/body&gt; &lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt; &lt;head/&gt; &lt;body&gt; &lt;p&gt; Aktualizujte všechny aktivní katalogy, pokud je zařízení k dispozici. &lt;/p&gt; &lt;/body&gt; &lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1289"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Import a list of volumes from VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt; &lt;head/&gt; &lt;body&gt; &lt;p&gt; Import seznamu svazků z VVV &lt;/p&gt; &lt;/body&gt; &lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt; &lt;head/&gt; &lt;body&gt; &lt;p&gt; Import seznamu svazků z VVV &lt;/p&gt; &lt;/body&gt; &lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-492"/>
         <source>Storage fields</source>
-        <translation>Pole úložiště</translation>
+        <translation type="vanished">Pole úložiště</translation>
     </message>
     <message>
-        <location line="+292"/>
-        <location line="+3286"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2157"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1830"/>
-        <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
-        <location line="+107"/>
-        <location line="+9"/>
-        <location line="+127"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-203"/>
-        <location line="+18"/>
-        <location line="+49"/>
         <source>Cancel</source>
-        <translation>Zrušit</translation>
+        <translation type="vanished">Zrušit</translation>
     </message>
     <message>
-        <location line="-9572"/>
         <source>Search in connected drives</source>
-        <translation>Vyhledávání v připojených jednotkách</translation>
+        <translation type="vanished">Vyhledávání v připojených jednotkách</translation>
     </message>
     <message>
-        <location line="-36"/>
         <source>Search in file catalogs</source>
-        <translation>Vyhledávání v katalozích souborů</translation>
+        <translation type="vanished">Vyhledávání v katalozích souborů</translation>
     </message>
     <message>
-        <location line="+1198"/>
         <source>exclude</source>
-        <translation>vyloučit</translation>
+        <translation type="vanished">vyloučit</translation>
     </message>
     <message>
-        <location line="+847"/>
-        <location line="+706"/>
         <source>Choose to search duplicates based on the next criteria</source>
-        <translation>Zvolte vyhledávání duplicit na základě dalších kritérií</translation>
+        <translation type="vanished">Zvolte vyhledávání duplicit na základě dalších kritérií</translation>
     </message>
     <message>
-        <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Zvolte použití značek k filtrování výsledků</translation>
+        <translation type="vanished">Zvolte použití značek k filtrování výsledků</translation>
     </message>
     <message>
-        <location line="+1363"/>
         <source>is full device</source>
-        <translation>je plné zařízení</translation>
+        <translation type="vanished">je plné zařízení</translation>
     </message>
     <message>
-        <location line="+2220"/>
-        <location line="+3263"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+733"/>
-        <location line="+143"/>
-        <location line="+297"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+925"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="+7"/>
         <source>Path</source>
         <translation>Cesta</translation>
@@ -3559,190 +3027,134 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation type="vanished">Složky</translation>
     </message>
     <message>
-        <location line="-10146"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The results should match exactly the text (sensitive to capitalization of letters)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Výsledky by měly přesně odpovídat textu (citlivé na velká písmena)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Výsledky by měly přesně odpovídat textu (citlivé na velká písmena)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+5877"/>
-        <location line="+1559"/>
-        <location line="+845"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-149"/>
-        <location line="+94"/>
-        <location line="+38"/>
         <source>Number of Files</source>
-        <translation>Počet souborů</translation>
+        <translation type="vanished">Počet souborů</translation>
     </message>
     <message>
-        <location line="-2264"/>
         <source>Display folders</source>
-        <translation>Zobrazit složky</translation>
+        <translation type="vanished">Zobrazit složky</translation>
     </message>
     <message>
         <source>and all sub-folders</source>
         <translation type="vanished">a všechny podsložky</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Order folders first</source>
-        <translation>Řadit složky jako první</translation>
+        <translation type="vanished">Řadit složky jako první</translation>
     </message>
     <message>
-        <location line="-7049"/>
-        <location line="+11324"/>
         <source>Show/Hide Filters</source>
-        <translation>Filter ein-/ausblenden</translation>
+        <translation type="vanished">Filter ein-/ausblenden</translation>
     </message>
     <message>
-        <location line="-11704"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1140"/>
         <source>Virtual</source>
-        <translation>Virtuální</translation>
+        <translation type="vanished">Virtuální</translation>
     </message>
     <message>
-        <location line="+764"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-448"/>
         <source>File name</source>
-        <translation>Název souboru</translation>
+        <translation type="vanished">Název souboru</translation>
     </message>
     <message>
-        <location line="+198"/>
-        <location line="+4443"/>
-        <location line="+2463"/>
         <source>Stop</source>
-        <translation>Zastavit</translation>
+        <translation type="vanished">Zastavit</translation>
     </message>
     <message>
-        <location line="-6272"/>
         <source>File criteria</source>
-        <translation>Kritéria souboru</translation>
+        <translation type="vanished">Kritéria souboru</translation>
     </message>
     <message>
-        <location line="+2900"/>
         <source>Folder criteria</source>
-        <translation>Kritéria složky</translation>
+        <translation type="vanished">Kritéria složky</translation>
     </message>
     <message>
-        <location line="+465"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-652"/>
         <source>Select...</source>
-        <translation>Vybrat...</translation>
+        <translation type="vanished">Vybrat...</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+29"/>
         <source>Rename (KRename)</source>
-        <translation>Přejmenovat (KRename)</translation>
+        <translation type="vanished">Přejmenovat (KRename)</translation>
     </message>
     <message>
-        <location line="+36"/>
         <source>Run process on all results</source>
-        <translation>Spusťte proces u všech výsledků</translation>
+        <translation type="vanished">Spusťte proces u všech výsledků</translation>
     </message>
     <message>
-        <location line="+369"/>
         <source>Catalogs list</source>
-        <translation>Seznam katalogů</translation>
+        <translation type="vanished">Seznam katalogů</translation>
     </message>
     <message>
-        <location line="+505"/>
         <source>The change will be applied only when Saving</source>
-        <translation>Změna se projeví pouze při ukládání</translation>
+        <translation type="vanished">Změna se projeví pouze při ukládání</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1858"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-462"/>
-        <location line="+594"/>
-        <location line="+14"/>
-        <location line="+20"/>
         <source>Include Metadata</source>
-        <translation>Zahrnout metadata</translation>
+        <translation type="vanished">Zahrnout metadata</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+344"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-964"/>
         <source>Comment 1</source>
-        <translation>Komentář 1</translation>
+        <translation type="vanished">Komentář 1</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 2</source>
-        <translation>Komentář 2</translation>
+        <translation type="vanished">Komentář 2</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 3</source>
-        <translation>Komentář 3</translation>
+        <translation type="vanished">Komentář 3</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-6"/>
         <source>Brand</source>
-        <translation>Značka</translation>
+        <translation type="vanished">Značka</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Model</source>
-        <translation>Model</translation>
+        <translation type="vanished">Model</translation>
     </message>
     <message>
-        <location line="+396"/>
         <source>&lt;&lt;</source>
-        <translation>&lt;&lt;</translation>
+        <translation type="vanished">&lt;&lt;</translation>
     </message>
     <message>
-        <location line="+79"/>
         <source>Display the *Physical Group* and its related Devices.</source>
-        <translation>Zobrazte *Fyzickou skupinu* a související Zařízení.</translation>
+        <translation type="vanished">Zobrazte *Fyzickou skupinu* a související Zařízení.</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Virtual Groups* and their related Devices.</source>
-        <translation>Zobrazte *Virtuální skupiny* a související zařízení.</translation>
+        <translation type="vanished">Zobrazte *Virtuální skupiny* a související zařízení.</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Storage* devices (if unticked, the Catalogs would be hidden too).</source>
-        <translation>Zobrazte zařízení *Úložiště* (pokud nebude zaškrtnuto, budou skryty i katalogy).</translation>
+        <translation type="vanished">Zobrazte zařízení *Úložiště* (pokud nebude zaškrtnuto, budou skryty i katalogy).</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>Display the *Catalog* devices.</source>
-        <translation>Zobrazte *Katalog* zařízení.</translation>
+        <translation type="vanished">Zobrazte *Katalog* zařízení.</translation>
     </message>
     <message>
-        <location line="+68"/>
         <source>Create and insert a new Virtual Group device at the top of the hierarchy, and open the Edit panel.</source>
-        <translation>Vytvořte a vložte nové zařízení virtuální skupiny na vrchol hierarchie a otevřete panel Upravit.</translation>
+        <translation type="vanished">Vytvořte a vložte nové zařízení virtuální skupiny na vrchol hierarchie a otevřete panel Upravit.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create and insert a new Virtual device under the selected device in the hierarchy, and open the Edit panel.</source>
-        <translation>Vytvořte a vložte nové virtuální zařízení pod vybrané zařízení v hierarchii a otevřete panel Upravit.</translation>
+        <translation type="vanished">Vytvořte a vložte nové virtuální zařízení pod vybrané zařízení v hierarchii a otevřete panel Upravit.</translation>
     </message>
     <message>
-        <location line="+120"/>
-        <location line="+2915"/>
         <source>Folders</source>
-        <translation>Složky</translation>
+        <translation type="vanished">Složky</translation>
     </message>
     <message>
-        <location line="-2722"/>
         <source>Click to open the file</source>
-        <translation>Kliknutím otevřete soubor</translation>
+        <translation type="vanished">Kliknutím otevřete soubor</translation>
     </message>
     <message>
-        <location line="+91"/>
         <source>and all subfolders</source>
-        <translation>a všechny podsložky</translation>
+        <translation type="vanished">a všechny podsložky</translation>
     </message>
     <message>
-        <location line="+118"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-245"/>
-        <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3750,19 +3162,16 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation>Vytvořit</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Create a catalog</source>
-        <translation>Vytvořte katalog</translation>
+        <translation type="vanished">Vytvořte katalog</translation>
     </message>
     <message>
-        <location line="+367"/>
         <source>2- </source>
-        <translation>2- </translation>
+        <translation type="vanished">2- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select Content options</source>
-        <translation>Vyberte možnosti obsahu</translation>
+        <translation type="vanished">Vyberte možnosti obsahu</translation>
     </message>
     <message>
         <source>include File Type</source>
@@ -3773,1353 +3182,968 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation type="vanished">Jiné možnosti</translation>
     </message>
     <message>
-        <location line="-1916"/>
-        <location line="+2073"/>
         <source>Include Hidden files</source>
-        <translation>Zahrnout skryté soubory</translation>
+        <translation type="vanished">Zahrnout skryté soubory</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Follow symbolic links</source>
-        <translation>Postupujte podle symbolických odkazů</translation>
+        <translation type="vanished">Postupujte podle symbolických odkazů</translation>
     </message>
     <message>
-        <location line="-498"/>
         <source>3- </source>
-        <translation>3- </translation>
+        <translation type="vanished">3- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Define &amp; Create catalog</source>
-        <translation>Definujte a vytvořte katalog</translation>
+        <translation type="vanished">Definujte a vytvořte katalog</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>Select Storage</source>
-        <translation>Vyberte úložiště</translation>
+        <translation type="vanished">Vyberte úložiště</translation>
     </message>
     <message>
-        <location line="+25"/>
         <source>Add a new storage device</source>
-        <translation>Přidejte nové úložné zařízení</translation>
+        <translation type="vanished">Přidejte nové úložné zařízení</translation>
     </message>
     <message>
-        <location line="-2004"/>
-        <location line="+2007"/>
         <source>Add Storage</source>
-        <translation>Přidat úložiště</translation>
+        <translation type="vanished">Přidat úložiště</translation>
     </message>
     <message>
-        <location line="-1653"/>
-        <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>Cesta nebo název k vyloučení</translation>
+        <translation type="vanished">Cesta nebo název k vyloučení</translation>
     </message>
     <message>
-        <location line="-412"/>
         <source>catalog is for the full device</source>
-        <translation>katalog je pro celé zařízení</translation>
+        <translation type="vanished">katalog je pro celé zařízení</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Enter the Name of the new catalog</source>
-        <translation>Zadejte název nového katalogu</translation>
+        <translation type="vanished">Zadejte název nového katalogu</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>NewCatalog</source>
-        <translation>NovýKatalog</translation>
+        <translation type="vanished">NovýKatalog</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Enter a name for your new catalog</source>
-        <translation>Zadejte název svého nového katalogu</translation>
+        <translation type="vanished">Zadejte název svého nového katalogu</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>Vygenerujte název katalogu na základě cesty.</translation>
+        <translation type="vanished">Vygenerujte název katalogu na základě cesty.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+2224"/>
         <source>Generate</source>
-        <translation>Generovat</translation>
+        <translation type="vanished">Generovat</translation>
     </message>
     <message>
-        <location line="-2182"/>
         <source>Launch the cataloging and save it to a file</source>
-        <translation>Spusťte katalogizaci a uložte ji do souboru</translation>
+        <translation type="vanished">Spusťte katalogizaci a uložte ji do souboru</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Create Catalog</source>
-        <translation>Vytvořit katalog</translation>
+        <translation type="vanished">Vytvořit katalog</translation>
     </message>
     <message>
-        <location line="+357"/>
         <source>1- </source>
-        <translation>1- </translation>
+        <translation type="vanished">1- </translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select Source path</source>
-        <translation>Vyberte cestu ke zdroji</translation>
+        <translation type="vanished">Vyberte cestu ke zdroji</translation>
     </message>
     <message>
-        <location line="-1328"/>
         <source>Tree options</source>
-        <translation>Tree options</translation>
+        <translation type="vanished">Tree options</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Physical Group</source>
-        <translation>Fyzická skupina</translation>
+        <translation type="vanished">Fyzická skupina</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Virtual Groups</source>
-        <translation>Virtuální skupiny</translation>
+        <translation type="vanished">Virtuální skupiny</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Insert Virtual Group</source>
-        <translation>Vložit virtuální skupinu</translation>
+        <translation type="vanished">Vložit virtuální skupinu</translation>
     </message>
     <message>
-        <location line="-1656"/>
         <source>View</source>
-        <translation>Pohled</translation>
+        <translation type="vanished">Pohled</translation>
     </message>
     <message>
-        <location line="-19"/>
         <source>Storage list</source>
-        <translation>Seznam úložiště</translation>
+        <translation type="vanished">Seznam úložiště</translation>
     </message>
     <message>
-        <location line="+558"/>
         <source>Catalog fields</source>
-        <translation>Katalogová pole</translation>
+        <translation type="vanished">Katalogová pole</translation>
     </message>
     <message>
-        <location line="+434"/>
-        <location line="+28"/>
         <source>Free Space</source>
-        <translation>Volný prostor</translation>
+        <translation type="vanished">Volný prostor</translation>
     </message>
     <message>
-        <location line="-242"/>
         <source>Device Picture</source>
-        <translation>Obrázek zařízení</translation>
+        <translation type="vanished">Obrázek zařízení</translation>
     </message>
     <message>
-        <location line="+5196"/>
         <source>Icons</source>
-        <translation>Ikony</translation>
+        <translation type="vanished">Ikony</translation>
     </message>
     <message>
-        <location line="-20"/>
         <source>Use bigger icon size</source>
-        <translation>Použijte větší velikost ikony</translation>
+        <translation type="vanished">Použijte větší velikost ikony</translation>
     </message>
     <message>
-        <location line="-649"/>
         <source>Load last catalog to Explore</source>
-        <translation>Načíst poslední katalog a prozkoumat</translation>
+        <translation type="vanished">Načíst poslední katalog a prozkoumat</translation>
     </message>
     <message>
-        <location line="+279"/>
         <source>Database Name</source>
-        <translation>Jméno databáze</translation>
+        <translation type="vanished">Jméno databáze</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>User Name</source>
-        <translation>Uživatelské jméno</translation>
+        <translation type="vanished">Uživatelské jméno</translation>
     </message>
     <message>
-        <location line="-16"/>
         <source>Host Name</source>
-        <translation>Název hostitele</translation>
+        <translation type="vanished">Název hostitele</translation>
     </message>
     <message>
-        <location line="-473"/>
         <source>Create a new database file</source>
-        <translation>Vytvořte nový soubor databáze</translation>
+        <translation type="vanished">Vytvořte nový soubor databáze</translation>
     </message>
     <message>
-        <location line="+366"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+2"/>
         <source>Hosted</source>
-        <translation>Hostováno</translation>
+        <translation type="vanished">Hostováno</translation>
     </message>
     <message>
-        <location line="-41"/>
         <source>Data management</source>
-        <translation>Správa dat</translation>
+        <translation type="vanished">Správa dat</translation>
     </message>
     <message>
-        <location line="-10400"/>
-        <location line="+5740"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
         <source>Select the path</source>
-        <translation>Vyberte cestu</translation>
+        <translation type="vanished">Vyberte cestu</translation>
     </message>
     <message>
-        <location line="+1827"/>
         <source>New</source>
-        <translation>Nový</translation>
+        <translation type="vanished">Nový</translation>
     </message>
     <message>
-        <location line="-4963"/>
         <source>Snapshot</source>
-        <translation>Snímek</translation>
+        <translation type="vanished">Snímek</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-190"/>
-        <location line="+90"/>
         <source>Filelight</source>
-        <translation>Filelight</translation>
+        <translation type="vanished">Filelight</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-156"/>
-        <location line="+261"/>
         <source>Devices</source>
-        <translation>Zařízení</translation>
+        <translation type="vanished">Zařízení</translation>
     </message>
     <message>
-        <location line="+38"/>
-        <location line="+722"/>
-        <location line="+28"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+17"/>
         <source>Total Space</source>
-        <translation>Celkové místo</translation>
+        <translation type="vanished">Celkové místo</translation>
     </message>
     <message>
-        <location line="-718"/>
         <source>Used</source>
-        <translation>Použitý</translation>
+        <translation type="vanished">Použitý</translation>
     </message>
     <message>
-        <location line="+26"/>
         <source>Free</source>
-        <translation>Volný</translation>
+        <translation type="vanished">Volný</translation>
     </message>
     <message>
-        <location line="+46"/>
         <source>%</source>
-        <translation>%</translation>
+        <translation type="vanished">%</translation>
     </message>
     <message>
-        <location line="+3018"/>
-        <location line="+287"/>
         <source>Reload</source>
-        <translation>Znovu načíst</translation>
+        <translation type="vanished">Znovu načíst</translation>
     </message>
     <message>
-        <location line="-3697"/>
-        <location line="+991"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update the selected catalog&apos;s files, if the device is available&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt; &lt;head/&gt; &lt;body&gt; &lt;p&gt; Aktualizujte soubory vybraného katalogu, pokud je zařízení k dispozici &lt;/p&gt; &lt;/body&gt; &lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt; &lt;head/&gt; &lt;body&gt; &lt;p&gt; Aktualizujte soubory vybraného katalogu, pokud je zařízení k dispozici &lt;/p&gt; &lt;/body&gt; &lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+2343"/>
         <source>Statistics</source>
-        <translation>Statistika</translation>
+        <translation type="vanished">Statistika</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>View collection statistics</source>
-        <translation>Zobrazit statistiky sbírky</translation>
+        <translation type="vanished">Zobrazit statistiky sbírky</translation>
     </message>
     <message>
-        <location line="+93"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-672"/>
-        <location line="+347"/>
-        <location line="+764"/>
         <source>Source</source>
-        <translation>Zdroj</translation>
+        <translation type="vanished">Zdroj</translation>
     </message>
     <message>
-        <location line="+57"/>
         <source>Type of data</source>
-        <translation>Typ údajů</translation>
+        <translation type="vanished">Typ údajů</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select the type of data</source>
-        <translation>Vyberte typ dat</translation>
+        <translation type="vanished">Vyberte typ dat</translation>
     </message>
     <message>
-        <location line="-115"/>
         <source>Edit the file storing all records</source>
-        <translation>Upravte soubor obsahující všechny záznamy</translation>
+        <translation type="vanished">Upravte soubor obsahující všechny záznamy</translation>
     </message>
     <message>
-        <location line="-1642"/>
         <source>Add Virtual</source>
-        <translation>Přidat virtuální</translation>
+        <translation type="vanished">Přidat virtuální</translation>
     </message>
     <message>
-        <location line="-1698"/>
         <source>Edit List</source>
-        <translation>Upravit seznam</translation>
+        <translation type="vanished">Upravit seznam</translation>
     </message>
     <message>
-        <location line="+94"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>Zaznamenejte hodnoty všech zařízení pro statistiku celé sbírky.</translation>
+        <translation type="vanished">Zaznamenejte hodnoty všech zařízení pro statistiku celé sbírky.</translation>
     </message>
     <message>
-        <location line="+29"/>
-        <location line="+4290"/>
         <source>Full Table</source>
-        <translation>Celá tabulka</translation>
+        <translation type="vanished">Celá tabulka</translation>
     </message>
     <message>
-        <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+89"/>
         <source>Device Name</source>
-        <translation>Název zařízení</translation>
+        <translation type="vanished">Název zařízení</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Parent name (ID)</source>
-        <translation>Jméno rodiče (ID)</translation>
+        <translation type="vanished">Jméno rodiče (ID)</translation>
     </message>
     <message>
-        <location line="-26"/>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1"/>
         <source>Device ID</source>
-        <translation>ID zařízení</translation>
+        <translation type="vanished">ID zařízení</translation>
     </message>
     <message>
-        <location line="+2893"/>
         <source>Reload the file storing all records</source>
-        <translation>Znovu načtěte soubor s uložením všech záznamů</translation>
+        <translation type="vanished">Znovu načtěte soubor s uložením všech záznamů</translation>
     </message>
     <message>
-        <location line="+162"/>
         <source>Graphic Start Date</source>
-        <translation>Datum zahájení grafiky</translation>
+        <translation type="vanished">Datum zahájení grafiky</translation>
     </message>
     <message>
-        <location line="+61"/>
         <source>Tags</source>
-        <translation>Značky</translation>
+        <translation type="vanished">Značky</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Označit složky značkami pro vyhledávání a statistiky</translation>
+        <translation type="vanished">Označit složky značkami pro vyhledávání a statistiky</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Přidejte značku do této složky</translation>
+        <translation type="vanished">Přidejte značku do této složky</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Označit složku značkou</translation>
+        <translation type="vanished">Označit složku značkou</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Aktuální složky a značky</translation>
+        <translation type="vanished">Aktuální složky a značky</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Vyberte značku</translation>
+        <translation type="vanished">Vyberte značku</translation>
     </message>
     <message>
-        <location line="+20"/>
-        <location line="+24"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-8"/>
         <source>Select a folder</source>
-        <translation>Vyberte složku</translation>
+        <translation type="vanished">Vyberte složku</translation>
     </message>
     <message>
-        <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Stávající značky</translation>
+        <translation type="vanished">Stávající značky</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Znovu načtěte soubor s uloženými značkami</translation>
+        <translation type="vanished">Znovu načtěte soubor s uloženými značkami</translation>
     </message>
     <message>
-        <location line="-8551"/>
         <source>Reset all filters</source>
-        <translation>Resetujte všechny filtry</translation>
+        <translation type="vanished">Resetujte všechny filtry</translation>
     </message>
     <message>
-        <location line="+9708"/>
-        <location line="+486"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-348"/>
         <source>Settings</source>
-        <translation>Nastavení</translation>
+        <translation type="vanished">Nastavení</translation>
     </message>
     <message>
-        <location line="+435"/>
         <source>About</source>
-        <translation>O aplikaci</translation>
+        <translation type="vanished">O aplikaci</translation>
     </message>
     <message>
-        <location line="+86"/>
-        <location line="+29"/>
         <source>Version</source>
-        <translation>Verze</translation>
+        <translation type="vanished">Verze</translation>
     </message>
     <message>
-        <location line="-9115"/>
-        <location line="+9046"/>
-        <location line="+53"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-5"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+244"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+20"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+2"/>
         <location filename="../core/search.cpp" line="-5"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
     <message>
-        <location line="+45"/>
         <source>Release Notes</source>
-        <translation>Poznámky k vydání</translation>
+        <translation type="vanished">Poznámky k vydání</translation>
     </message>
     <message>
-        <location line="+130"/>
         <source>(requires to restart)</source>
-        <translation>(vyžaduje restart)</translation>
+        <translation type="vanished">(vyžaduje restart)</translation>
     </message>
     <message>
-        <location line="-37"/>
         <source>Keep records of files and size for Statistics</source>
-        <translation>Uchovávejte záznamy o velikostech souborů a Statistikách</translation>
+        <translation type="vanished">Uchovávejte záznamy o velikostech souborů a Statistikách</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>Language</source>
-        <translation>Jazyk</translation>
+        <translation type="vanished">Jazyk</translation>
     </message>
     <message>
-        <location line="-695"/>
         <source>Always keep one back of each catalog</source>
-        <translation>Z každého katalogu si vždy nechejte jednu zadní část</translation>
+        <translation type="vanished">Z každého katalogu si vždy nechejte jednu zadní část</translation>
     </message>
     <message>
-        <location line="-633"/>
         <source>Link name</source>
-        <translation>Název odkazu</translation>
+        <translation type="vanished">Název odkazu</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Create link</source>
-        <translation>Vytvořit odkaz</translation>
+        <translation type="vanished">Vytvořit odkaz</translation>
     </message>
     <message>
-        <location line="-595"/>
         <source>Catalog Links</source>
-        <translation>Odkazy na katalog</translation>
+        <translation type="vanished">Odkazy na katalog</translation>
     </message>
     <message>
-        <location line="-8758"/>
-        <location line="+832"/>
-        <location line="+1963"/>
-        <location line="+937"/>
         <source>Use the criteria in the Search</source>
-        <translation>Použít kritéria hledání</translation>
+        <translation type="vanished">Použít kritéria hledání</translation>
     </message>
     <message>
-        <location line="-3672"/>
         <source>Clear the search text</source>
-        <translation>Vymazat text hledání</translation>
+        <translation type="vanished">Vymazat text hledání</translation>
     </message>
     <message>
-        <location line="+341"/>
         <source>Regex</source>
-        <translation>Regex</translation>
+        <translation type="vanished">Regex</translation>
     </message>
     <message>
-        <location line="+4071"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1734"/>
         <source>Keep last 10</source>
-        <translation>Ponechat posledních 10</translation>
+        <translation type="vanished">Ponechat posledních 10</translation>
     </message>
     <message>
         <source>Excluded folders from this catalog</source>
         <translation type="vanished">Vyloučené složky z tohoto katalogu</translation>
     </message>
     <message>
-        <location line="+3290"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>Cesta ke složce nebo vzor k vyloučení</translation>
+        <translation type="vanished">Cesta ke složce nebo vzor k vyloučení</translation>
     </message>
     <message>
-        <location line="-2445"/>
-        <location line="+2083"/>
-        <location line="+393"/>
         <source>Add</source>
-        <translation>Přidat</translation>
+        <translation type="vanished">Přidat</translation>
     </message>
     <message>
-        <location line="-966"/>
         <source>Catalog Parameters</source>
-        <translation>Parametry katalogu</translation>
+        <translation type="vanished">Parametry katalogu</translation>
     </message>
     <message>
-        <location line="+923"/>
         <source>Global Parameters</source>
-        <translation>Globální parametry</translation>
+        <translation type="vanished">Globální parametry</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>Excluded from all catalogs</source>
-        <translation>Vyloučeno ze všech katalogů</translation>
+        <translation type="vanished">Vyloučeno ze všech katalogů</translation>
     </message>
     <message>
-        <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>Záložní &amp; archivní odkazy pro zařízení</translation>
+        <translation type="vanished">Záložní &amp; archivní odkazy pro zařízení</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location line="+52"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="-8"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+349"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1034"/>
-        <location line="+176"/>
-        <location line="+154"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+38"/>
-        <location line="+30"/>
         <source>Backup</source>
-        <translation>Záloha</translation>
+        <translation type="vanished">Záloha</translation>
     </message>
     <message>
-        <location line="-3997"/>
-        <location line="+2083"/>
         <source>Exclude folders or files</source>
-        <translation>Vyloučit složky nebo soubory</translation>
+        <translation type="vanished">Vyloučit složky nebo soubory</translation>
     </message>
     <message>
-        <location line="+1047"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-128"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+68"/>
         <source>Archive</source>
-        <translation>Archiv</translation>
+        <translation type="vanished">Archiv</translation>
     </message>
     <message>
-        <location line="-824"/>
         <source>Coverage</source>
-        <translation>Krytí</translation>
+        <translation type="vanished">Krytí</translation>
     </message>
     <message>
-        <location line="+59"/>
         <source>Linked</source>
-        <translation>Propojeno</translation>
+        <translation type="vanished">Propojeno</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Unlinked</source>
-        <translation>Odpojeno</translation>
+        <translation type="vanished">Odpojeno</translation>
     </message>
     <message>
-        <location line="+161"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-41"/>
-        <location line="+8"/>
-        <location line="+7"/>
-        <location line="+3"/>
-        <location line="+31"/>
-        <location line="+7"/>
-        <location line="+10"/>
-        <location line="+7"/>
-        <location line="+5"/>
         <source>Export</source>
-        <translation>Exportovat</translation>
+        <translation type="vanished">Exportovat</translation>
     </message>
     <message>
-        <location line="+297"/>
         <source>Update catalogs</source>
-        <translation>Aktualizovat katalogy</translation>
+        <translation type="vanished">Aktualizovat katalogy</translation>
     </message>
     <message>
         <source>Replicate directories</source>
         <translation type="vanished">Replikovat adresáře</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-721"/>
-        <location line="+1272"/>
-        <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>Náhled zálohy</translation>
+        <translation type="vanished">Náhled zálohy</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1293"/>
-        <location line="+283"/>
-        <location line="+993"/>
-        <location line="+14"/>
         <source>Run Backup</source>
-        <translation>Spustit zálohu</translation>
+        <translation type="vanished">Spustit zálohu</translation>
     </message>
     <message>
-        <location line="+76"/>
-        <location line="+53"/>
         <source>Load Catalogs</source>
-        <translation>Načíst katalogy</translation>
+        <translation type="vanished">Načíst katalogy</translation>
     </message>
     <message>
-        <location line="-37"/>
-        <location line="+53"/>
         <source>without links</source>
-        <translation>bez odkazů</translation>
+        <translation type="vanished">bez odkazů</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Strict copy</source>
-        <translation>Přesné kopírování</translation>
+        <translation type="vanished">Přesné kopírování</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Scan source drive directly</source>
-        <translation>Skenovat zdrojový disk přímo</translation>
+        <translation type="vanished">Skenovat zdrojový disk přímo</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Include empty</source>
-        <translation>Zahrnout prázdné</translation>
+        <translation type="vanished">Zahrnout prázdné</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-78"/>
         <source>On conflict</source>
-        <translation>Při konfliktu</translation>
+        <translation type="vanished">Při konfliktu</translation>
     </message>
     <message>
-        <location line="+11"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+10"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-622"/>
-        <location line="+1658"/>
         <source>Skip</source>
-        <translation>Přeskočit</translation>
+        <translation type="vanished">Přeskočit</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Rename oldest</source>
-        <translation>Přejmenovat nejstarší</translation>
+        <translation type="vanished">Přejmenovat nejstarší</translation>
     </message>
     <message>
-        <location line="+536"/>
         <source>Auto-backup catalogs</source>
-        <translation>Automatické zálohování katalogů</translation>
+        <translation type="vanished">Automatické zálohování katalogů</translation>
     </message>
     <message>
-        <location line="+182"/>
         <source>Data mode &quot;Hosted database&quot;</source>
-        <translation>Datový režim &quot;Hostovaná databáze&quot;</translation>
+        <translation type="vanished">Datový režim &quot;Hostovaná databáze&quot;</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>Data sbírky se ukládají do databáze hostované na místním nebo vzdáleném serveru.</translation>
+        <translation type="vanished">Data sbírky se ukládají do databáze hostované na místním nebo vzdáleném serveru.</translation>
     </message>
     <message>
-        <location line="+163"/>
         <source>Apply and restart</source>
-        <translation>Použít a restartovat</translation>
+        <translation type="vanished">Použít a restartovat</translation>
     </message>
     <message>
-        <location line="+251"/>
         <source>Theme</source>
-        <translation>Téma</translation>
+        <translation type="vanished">Téma</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Select a theme</source>
-        <translation>Vyberte téma</translation>
+        <translation type="vanished">Vyberte téma</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Desktop Theme</source>
         <extracomment>Using desktop theme</extracomment>
-        <translation>Téma plochy</translation>
+        <translation type="vanished">Téma plochy</translation>
     </message>
     <message>
-        <location line="+112"/>
         <source>Language &amp; Theme</source>
-        <translation>Jazyk a téma</translation>
+        <translation type="vanished">Jazyk a téma</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>Images folder</source>
-        <translation>Složka obrázků</translation>
+        <translation type="vanished">Složka obrázků</translation>
     </message>
     <message>
-        <location line="-1228"/>
         <source>Other Settings</source>
-        <translation>Další nastavení</translation>
+        <translation type="vanished">Další nastavení</translation>
     </message>
     <message>
-        <location line="+998"/>
         <source>Check at start up</source>
-        <translation>Zkontrolujte při spuštění</translation>
+        <translation type="vanished">Zkontrolujte při spuštění</translation>
     </message>
     <message>
-        <location line="-280"/>
         <source>Port</source>
-        <translation>Port</translation>
+        <translation type="vanished">Port</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2498"/>
         <source>Password</source>
-        <translation>Heslo</translation>
+        <translation type="vanished">Heslo</translation>
     </message>
     <message>
-        <location line="-583"/>
         <source>Database File Path</source>
-        <translation>Cesta k souboru databáze</translation>
+        <translation type="vanished">Cesta k souboru databáze</translation>
     </message>
     <message>
-        <location line="+184"/>
         <source>Collection folder</source>
-        <translation>Složka sbírky</translation>
+        <translation type="vanished">Složka sbírky</translation>
     </message>
     <message>
-        <location line="-144"/>
-        <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>Vyberte jinou složku sbírky</translation>
+        <translation type="vanished">Vyberte jinou složku sbírky</translation>
     </message>
     <message>
-        <location line="-317"/>
-        <location line="+152"/>
-        <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>Otevřete složku sbírky</translation>
+        <translation type="vanished">Otevřete složku sbírky</translation>
     </message>
     <message>
-        <location line="-336"/>
         <source>Open</source>
-        <translation>Otevřít</translation>
+        <translation type="vanished">Otevřít</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-365"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt; &lt;b&gt; Vítejte v Katalogu! &lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Zdá se, že toto je první spuštění. &lt;br/&gt; &lt;br/&gt; Byla použita následující nastavení: &lt;br/&gt; - Jazyk: &lt;b&gt;%1 &lt;/b&gt; &lt;br/&gt; - Téma: &lt;b&gt;%2 &lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Tyto údaje můžete změnit na kartě%3.</translation>
+        <translation type="vanished">&lt;br/&gt; &lt;b&gt; Vítejte v Katalogu! &lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Zdá se, že toto je první spuštění. &lt;br/&gt; &lt;br/&gt; Byla použita následující nastavení: &lt;br/&gt; - Jazyk: &lt;b&gt;%1 &lt;/b&gt; &lt;br/&gt; - Téma: &lt;b&gt;%2 &lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Tyto údaje můžete změnit na kartě%3.</translation>
     </message>
     <message>
         <source>&lt;br/&gt;&lt;br/&gt;On the next screen, pick an existing Collection folder or create a new one.</source>
         <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Na další obrazovce vyberte existující složku kolekce nebo vytvořte novou.</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Open existing...</source>
-        <translation>Otevřít existující...</translation>
+        <translation type="vanished">Otevřít existující...</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Create new...</source>
-        <translation>Vytvořit nový...</translation>
+        <translation type="vanished">Vytvořit nový...</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-84"/>
         <source>Select the folder for this collection</source>
-        <translation>Vyberte složku pro tuto sbírku</translation>
+        <translation type="vanished">Vyberte složku pro tuto sbírku</translation>
     </message>
     <message>
-        <location line="+75"/>
-        <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>Vybrat nebo vytvořit soubor databáze pro tuto sbírku</translation>
+        <translation type="vanished">Vybrat nebo vytvořit soubor databáze pro tuto sbírku</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+6"/>
         <source>Database files (*.db)</source>
-        <translation>Soubory databáze (*.db)</translation>
+        <translation type="vanished">Soubory databáze (*.db)</translation>
     </message>
     <message>
-        <location line="+36"/>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
-        <translation>Nepodařilo se otevřít soubor databáze: %1</translation>
+        <translation type="vanished">Nepodařilo se otevřít soubor databáze: %1</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;br/&gt;&lt;b&gt;Ready to create a file catalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Připraveno k vytvoření katalogu souborů:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Připraveno k vytvoření katalogu souborů:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Vyberte celou jednotku nebo složku, &lt;br/&gt;2- vyberte možnosti a &lt;br/&gt;3- klikněte na &apos;Vytvořit&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Vyberte celou jednotku nebo složku, &lt;br/&gt;2- vyberte možnosti a &lt;br/&gt;3- klikněte na &apos;Vytvořit&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation type="vanished">1- Vyberte celou jednotku nebo adresář, &lt;br/&gt;2- vyberte možnosti a &lt;br/&gt;3- klikněte na &apos;Vytvořit&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+264"/>
         <source>This is version: v%1 &lt;br/&gt;&lt;br/&gt;A new version is available: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Find the list of new features in the &lt;a href=&apos;%3&apos;&gt;Release Notes&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Do you want to download it?</source>
-        <translation>Toto je verze: v%1 &lt;br/&gt; &lt;br/&gt; K dispozici je nová verze: &lt;b&gt; v%2 &lt;/b&gt; &lt;br/&gt; Seznam nových funkcí najdete v &lt;a href = &apos;%3 &apos;&gt; Poznámky k vydání &lt;/a&gt; &lt;br/&gt; &lt;br/&gt; Chcete si jej stáhnout?</translation>
+        <translation type="vanished">Toto je verze: v%1 &lt;br/&gt; &lt;br/&gt; K dispozici je nová verze: &lt;b&gt; v%2 &lt;/b&gt; &lt;br/&gt; Seznam nových funkcí najdete v &lt;a href = &apos;%3 &apos;&gt; Poznámky k vydání &lt;/a&gt; &lt;br/&gt; &lt;br/&gt; Chcete si jej stáhnout?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+870"/>
-        <location line="+11"/>
-        <location line="+30"/>
         <source>Bytes</source>
-        <translation>Bajty</translation>
+        <translation type="vanished">Bajty</translation>
     </message>
     <message>
-        <location line="-44"/>
-        <location line="+11"/>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-123"/>
         <source>GiB</source>
-        <translation>GiB</translation>
+        <translation type="vanished">GiB</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-965"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+398"/>
         <source>Results exported to the collection folder:</source>
-        <translation>Výsledky exportované do složky sbírky:</translation>
+        <translation type="vanished">Výsledky exportované do složky sbírky:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1259"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-672"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-831"/>
         <source>Open file</source>
-        <translation>Otevřít soubor</translation>
+        <translation type="vanished">Otevřít soubor</translation>
     </message>
     <message>
-        <location line="+1598"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-111"/>
-        <location line="+103"/>
-        <location line="+71"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
-        <location line="+109"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+42"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Open folder</source>
-        <translation>Otevřít složku</translation>
+        <translation type="vanished">Otevřít složku</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Explore folder</source>
-        <translation>Prozkoumat složku</translation>
+        <translation type="vanished">Prozkoumat složku</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-62"/>
-        <location line="+68"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+60"/>
         <source>Copy folder path</source>
-        <translation>Kopírovat cestu ke složce</translation>
+        <translation type="vanished">Kopírovat cestu ke složce</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Kopírovat absolutní cestu k souboru</translation>
+        <translation type="vanished">Kopírovat absolutní cestu k souboru</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name with extension</source>
-        <translation>Kopírovat název souboru s příponou</translation>
+        <translation type="vanished">Kopírovat název souboru s příponou</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name without extension</source>
-        <translation>Kopírovat název souboru bez přípony</translation>
+        <translation type="vanished">Kopírovat název souboru bez přípony</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5589"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+35"/>
-        <location line="+735"/>
         <source>Move to Trash</source>
-        <translation>Přesunout do koše</translation>
+        <translation type="vanished">Přesunout do koše</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+44"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-731"/>
         <source>Delete file</source>
-        <translation>Smazat soubor</translation>
+        <translation type="vanished">Smazat soubor</translation>
     </message>
     <message>
-        <location line="+137"/>
-        <location line="+33"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-601"/>
-        <location line="+739"/>
-        <location line="+64"/>
-        <location line="+536"/>
-        <location line="+39"/>
         <source>Confirmation</source>
-        <translation>potvrzení</translation>
+        <translation type="vanished">potvrzení</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Catalog Name</source>
         <translation>Název katalogu</translation>
     </message>
     <message>
-        <location line="-232"/>
-        <location line="+322"/>
         <source>Search Error</source>
-        <translation>Chyba vyhledávání</translation>
+        <translation type="vanished">Chyba vyhledávání</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+43"/>
-        <location line="+999"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+60"/>
-        <location line="+42"/>
         <source>Pause</source>
-        <translation>Pauza</translation>
+        <translation type="vanished">Pauza</translation>
     </message>
     <message>
-        <location line="-992"/>
-        <location line="+992"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-28"/>
-        <location line="+30"/>
         <source>Resume</source>
-        <translation>Obnovit</translation>
+        <translation type="vanished">Obnovit</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-19"/>
         <source>Searching...</source>
-        <translation>Hledání...</translation>
+        <translation type="vanished">Hledání...</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Start a new search</source>
-        <translation>Spusťte nové vyhledávání</translation>
+        <translation type="vanished">Spusťte nové vyhledávání</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Pause the current search</source>
-        <translation>Pozastavit aktuální vyhledávání</translation>
+        <translation type="vanished">Pozastavit aktuální vyhledávání</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Resume the paused search</source>
-        <translation>Obnovte pozastavené vyhledávání</translation>
+        <translation type="vanished">Obnovte pozastavené vyhledávání</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Stop the current search</source>
-        <translation>Zastavit aktuální vyhledávání</translation>
+        <translation type="vanished">Zastavit aktuální vyhledávání</translation>
     </message>
     <message>
-        <location line="+273"/>
         <source>Differences found</source>
-        <translation>Nalezené rozdíly</translation>
+        <translation type="vanished">Nalezené rozdíly</translation>
     </message>
     <message>
-        <location line="+321"/>
         <source>Search completed | Files found: %1</source>
-        <translation>Hledání dokončeno | Nalezené soubory: %1</translation>
+        <translation type="vanished">Hledání dokončeno | Nalezené soubory: %1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-80"/>
         <source>Select first a process to be applied to all results below.</source>
-        <translation>Nejprve vyberte proces, který se použije na všechny výsledky níže.</translation>
+        <translation type="vanished">Nejprve vyberte proces, který se použije na všechny výsledky níže.</translation>
     </message>
     <message>
-        <location line="+43"/>
         <source>Move all %1 files (%2) from these results to trash?</source>
-        <translation>Přesunout všechny soubory %1 (%2) z těchto výsledků do koše?</translation>
+        <translation type="vanished">Přesunout všechny soubory %1 (%2) z těchto výsledků do koše?</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Problem moving file: </source>
-        <translation>Problém s přesunem souboru: </translation>
+        <translation type="vanished">Problém s přesunem souboru: </translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>Delete permanently all %1 files (%2) from these results?</source>
-        <translation>Smazat trvale všechny soubory %1 (%2) z těchto výsledků?</translation>
+        <translation type="vanished">Smazat trvale všechny soubory %1 (%2) z těchto výsledků?</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Deleting a list of folders is not available.</source>
-        <translation>Smazání seznamu složek není k dispozici.</translation>
+        <translation type="vanished">Smazání seznamu složek není k dispozici.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-29"/>
-        <location line="+3"/>
-        <location line="+35"/>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-649"/>
-        <location line="+64"/>
         <source>Warning</source>
-        <translation>Varování</translation>
+        <translation type="vanished">Varování</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-116"/>
         <source>No search results available.</source>
-        <translation>Nejsou k dispozici žádné výsledky vyhledávání.</translation>
+        <translation type="vanished">Nejsou k dispozici žádné výsledky vyhledávání.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Folders Found Statistics</source>
-        <translation>Statistiky nalezených složek</translation>
+        <translation type="vanished">Statistiky nalezených složek</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Files Found Statistics</source>
-        <translation>Statistika nalezených souborů</translation>
+        <translation type="vanished">Statistika nalezených souborů</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Catalogs processed: %1 of %2</source>
-        <translation>Zpracované katalogy: %1 z %2</translation>
+        <translation type="vanished">Zpracované katalogy: %1 z %2</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>Interrupted Search, incomplete results</source>
-        <translation>Přerušené vyhledávání, neúplné výsledky</translation>
+        <translation type="vanished">Přerušené vyhledávání, neúplné výsledky</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+11"/>
         <source>&lt;tr&gt;&lt;td&gt;Files processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Zpracované soubory: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;Zpracované soubory: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="-5"/>
         <source>&lt;tr&gt;&lt;td&gt;Percentage processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Procento zpracovaných: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;Procento zpracovaných: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Folders found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Nalezené složky: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;Nalezené složky: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Files found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Nalezené soubory: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;Nalezené soubory: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total size:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Average size: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Celková velikost:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Minimální velikost: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maximální velikost: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Průměrná velikost: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt; &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Minimální datum: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maximální datum: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Celková velikost:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Minimální velikost: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maximální velikost: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Průměrná velikost: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt; &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Minimální datum: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maximální datum: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-75"/>
-        <location line="+600"/>
         <source>MOVE</source>
-        <translation>PŘESUNOUT</translation>
+        <translation type="vanished">PŘESUNOUT</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-41"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-592"/>
         <source>Moved to trash:&lt;br/&gt;</source>
-        <translation>Přesunuto do koše:&lt;br/&gt;</translation>
+        <translation type="vanished">Přesunuto do koše:&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+0"/>
-        <location line="+64"/>
         <source>Information</source>
-        <translation>Informace</translation>
+        <translation type="vanished">Informace</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-61"/>
         <source>Move to trash failed.</source>
-        <translation>Přesunutí do koše se nezdařilo.</translation>
+        <translation type="vanished">Přesunutí do koše se nezdařilo.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+7"/>
         <source>Moving a folder to Trash is not available.</source>
-        <translation>Přesunutí složky do koše není k dispozici.</translation>
+        <translation type="vanished">Přesunutí složky do koše není k dispozici.</translation>
     </message>
     <message>
-        <location line="-770"/>
-        <location line="+13"/>
-        <location line="+803"/>
-        <location line="+575"/>
         <source>DELETE</source>
-        <translation>SMAZAT</translation>
+        <translation type="vanished">SMAZAT</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-567"/>
         <source>Deleted.</source>
-        <translation>Smazáno.</translation>
+        <translation type="vanished">Smazáno.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Failed to delete.</source>
-        <translation>Smazání se nezdařilo.</translation>
+        <translation type="vanished">Smazání se nezdařilo.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+7"/>
         <source>Deleting a folder is not available.</source>
-        <translation>Smazání složky není k dispozici.</translation>
+        <translation type="vanished">Smazání složky není k dispozici.</translation>
     </message>
     <message>
-        <location line="+49"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+8"/>
         <source>KiB</source>
-        <translation>KiB</translation>
+        <translation type="vanished">KiB</translation>
     </message>
     <message>
-        <location line="+435"/>
         <source>Results exported a new Catalog:</source>
-        <translation>Výsledky exportovaly nový katalog:</translation>
+        <translation type="vanished">Výsledky exportovaly nový katalog:</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>%1 files were moved to trash, out of %2 files from the results.</source>
-        <translation>%1 souborů bylo přesunuto do koše, z %2 souborů z výsledků.</translation>
+        <translation type="vanished">%1 souborů bylo přesunuto do koše, z %2 souborů z výsledků.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Moving a list of folders to Trash is not available.</source>
-        <translation>Přesunutí seznamu složek do koše není k dispozici.</translation>
+        <translation type="vanished">Přesunutí seznamu složek do koše není k dispozici.</translation>
     </message>
     <message>
-        <location line="+27"/>
         <source>%1 files were deleted, out of %2 files from the results.</source>
-        <translation>%1 souborů bylo smazáno, z %2 souborů z výsledků.</translation>
+        <translation type="vanished">%1 souborů bylo smazáno, z %2 souborů z výsledků.</translation>
     </message>
     <message>
-        <location line="+56"/>
         <source>Matched</source>
-        <translation>Shodné</translation>
+        <translation type="vanished">Shodné</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mismatched</source>
-        <translation>Neshodné</translation>
+        <translation type="vanished">Neshodné</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Calculated</source>
-        <translation>Vypočítané</translation>
+        <translation type="vanished">Vypočítané</translation>
     </message>
     <message>
-        <location line="+46"/>
         <source>Updated</source>
-        <translation>Aktualizované</translation>
+        <translation type="vanished">Aktualizované</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skipped</source>
-        <translation>Přeskočené</translation>
+        <translation type="vanished">Přeskočené</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Create a catalog from these results?&lt;br/&gt;- Yes: create a &lt;b&gt;Catalog&lt;/b&gt; to store the results and use it to refine your search,&lt;br/&gt;- No:  export results to a &lt;b&gt;csv file&lt;/b&gt;.</source>
-        <translation>Vytvořit katalog z těchto výsledků?&lt;br/&gt;- Ano: vytvořte &lt;b&gt;katalog&lt;/b&gt; k uložení výsledků a použijte jej k upřesnění vyhledávání,&lt;br/&gt;- Ne: exportujte výsledky do &lt;b&gt; csv&lt;/b&gt;.</translation>
+        <translation type="vanished">Vytvořit katalog z těchto výsledků?&lt;br/&gt;- Ano: vytvořte &lt;b&gt;katalog&lt;/b&gt; k uložení výsledků a použijte jej k upřesnění vyhledávání,&lt;br/&gt;- Ne: exportujte výsledky do &lt;b&gt; csv&lt;/b&gt;.</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>search_results</source>
-        <translation>Výsledky_vyhledávání</translation>
+        <translation type="vanished">Výsledky_vyhledávání</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Search Results</source>
-        <translation>Výsledky vyhledávání</translation>
+        <translation type="vanished">Výsledky vyhledávání</translation>
     </message>
     <message>
-        <location line="+204"/>
         <source>Text Phrase selected</source>
-        <translation>Textová fráze vybrána</translation>
+        <translation type="vanished">Textová fráze vybrána</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Phrase</source>
-        <translation>Textová fráze</translation>
+        <translation type="vanished">Textová fráze</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Criteria</source>
-        <translation>Textová kritéria</translation>
+        <translation type="vanished">Textová kritéria</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Search In</source>
-        <translation>Hledání textu v</translation>
+        <translation type="vanished">Hledání textu v</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Case Sensitive</source>
-        <translation>Citlivý na velká písmena</translation>
+        <translation type="vanished">Citlivý na velká písmena</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Exclude</source>
-        <translation>Text Vyloučit</translation>
+        <translation type="vanished">Text Vyloučit</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Criteria selected</source>
-        <translation>Vybrána kritéria souboru</translation>
+        <translation type="vanished">Vybrána kritéria souboru</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Type selected</source>
-        <translation>Vybrán typ souboru</translation>
+        <translation type="vanished">Vybrán typ souboru</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>File Size selected</source>
-        <translation>Velikost souboru vybrána</translation>
+        <translation type="vanished">Velikost souboru vybrána</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min</source>
-        <translation>Velikost souboru Min</translation>
+        <translation type="vanished">Velikost souboru Min</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min Unit</source>
-        <translation>Velikost souboru Min. jednotka</translation>
+        <translation type="vanished">Velikost souboru Min. jednotka</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max</source>
-        <translation>Velikost souboru Max</translation>
+        <translation type="vanished">Velikost souboru Max</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max Unit</source>
-        <translation>Velikost souboru Max jednotka</translation>
+        <translation type="vanished">Velikost souboru Max jednotka</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified selected</source>
-        <translation>Datum úpravy vybráno</translation>
+        <translation type="vanished">Datum úpravy vybráno</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Min</source>
-        <translation>Datum změny Min</translation>
+        <translation type="vanished">Datum změny Min</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Max</source>
-        <translation>Datum změny Max</translation>
+        <translation type="vanished">Datum změny Max</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates selected</source>
-        <translation>Vybrány duplicity</translation>
+        <translation type="vanished">Vybrány duplicity</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>Název duplicit</translation>
+        <translation type="vanished">Název duplicit</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>Velikost duplicit</translation>
+        <translation type="vanished">Velikost duplicit</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>Datum změny duplicit</translation>
+        <translation type="vanished">Datum změny duplicit</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences selected</source>
-        <translation>Vybrané rozdíly</translation>
+        <translation type="vanished">Vybrané rozdíly</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Name</source>
-        <translation>Rozdíly Název</translation>
+        <translation type="vanished">Rozdíly Název</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Size</source>
-        <translation>Rozdíly Velikost</translation>
+        <translation type="vanished">Rozdíly Velikost</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Date Modified</source>
-        <translation>Rozdíly Datum změny</translation>
+        <translation type="vanished">Rozdíly Datum změny</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Catalogs</source>
-        <translation>Katalogy rozdílů</translation>
+        <translation type="vanished">Katalogy rozdílů</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Folders selected</source>
-        <translation>Vybrané složky</translation>
+        <translation type="vanished">Vybrané složky</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Show Folders</source>
-        <translation>Zobrazit složky</translation>
+        <translation type="vanished">Zobrazit složky</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Značka vybrána</translation>
+        <translation type="vanished">Značka vybrána</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Selected Location</source>
-        <translation>Vybrané umístění</translation>
+        <translation type="vanished">Vybrané umístění</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Storage</source>
-        <translation>Vybrané úložiště</translation>
+        <translation type="vanished">Vybrané úložiště</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Catalog</source>
-        <translation>Vybraný katalog</translation>
+        <translation type="vanished">Vybraný katalog</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Catalog selected</source>
-        <translation>Vybráno vyhledávání v katalogu</translation>
+        <translation type="vanished">Vybráno vyhledávání v katalogu</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Folder selected</source>
-        <translation>Vybraná složka hledání</translation>
+        <translation type="vanished">Vybraná složka hledání</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Folder</source>
-        <translation>Vybraná složka</translation>
+        <translation type="vanished">Vybraná složka</translation>
     </message>
     <message>
         <source>Search Directory selected</source>
@@ -5130,59 +4154,44 @@ Chcete jej přesto uložit (katalog by byl prázdný)?</translation>
         <translation type="vanished">Vybraný adresář</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Device ID List</source>
-        <translation>Vybraný seznam ID zařízení</translation>
+        <translation type="vanished">Vybraný seznam ID zařízení</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-44"/>
         <source>Move
 %1
 to the trash?</source>
-        <translation>Hýbat se
+        <translation type="vanished">Hýbat se
 %1
 do koše?</translation>
     </message>
     <message>
-        <location line="+33"/>
         <source>&lt;span style=&apos;color:red;&apos;&gt;DELETE&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</source>
-        <translation>&lt;span style=&apos;color:red;&apos;&gt;SMAZAT&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
+        <translation type="vanished">&lt;span style=&apos;color:red;&apos;&gt;SMAZAT&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-903"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>MiB</source>
-        <translation>MiB</translation>
+        <translation type="vanished">MiB</translation>
     </message>
     <message>
-        <location line="-13"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-8"/>
         <source>TiB</source>
-        <translation>TiB</translation>
+        <translation type="vanished">TiB</translation>
     </message>
     <message>
-        <location line="-138"/>
         <source>Move this file to the trash?</source>
-        <translation>Přesunout tento soubor do koše?</translation>
+        <translation type="vanished">Přesunout tento soubor do koše?</translation>
     </message>
     <message>
-        <location line="+64"/>
         <source>Delete this file?</source>
-        <translation>Smazat tento soubor?</translation>
+        <translation type="vanished">Smazat tento soubor?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+2437"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+395"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-740"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+1"/>
         <location filename="../core/search.cpp" line="-1"/>
         <source>Folder</source>
         <translation>Složka</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+429"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
         <location filename="../core/searchprogressmanager.cpp" line="-101"/>
         <location line="+69"/>
@@ -5191,9 +4200,8 @@ do koše?</translation>
         <translation>Nalezeny složky</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>Duplicates found</source>
-        <translation>Nalezeny duplicity</translation>
+        <translation type="vanished">Nalezeny duplicity</translation>
     </message>
     <message>
         <source>Select the directory to be cataloged in this new catalog</source>
@@ -5208,405 +4216,277 @@ do koše?</translation>
         <translation type="vanished">Vyberte adresář k vyloučení</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the folder to be cataloged in this new catalog</source>
-        <translation>Vyberte složku, která bude zahrnuta do tohoto nového katalogu</translation>
+        <translation type="vanished">Vyberte složku, která bude zahrnuta do tohoto nového katalogu</translation>
     </message>
     <message>
-        <location line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
         <source>Select the folder to exclude</source>
-        <translation>Vyberte složku k vyloučení</translation>
+        <translation type="vanished">Vyberte složku k vyloučení</translation>
     </message>
     <message>
-        <location line="-77"/>
-        <location line="+103"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+35"/>
         <source>Remove</source>
-        <translation>Odebrat</translation>
+        <translation type="vanished">Odebrat</translation>
     </message>
     <message>
-        <location line="+48"/>
         <source>Provide a name for this new catalog.&lt;br/&gt;</source>
-        <translation>Zadejte název tohoto nového katalogu.&lt;br/&gt;</translation>
+        <translation type="vanished">Zadejte název tohoto nového katalogu.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>Zadejte cestu k tomuto novému katalogu.&lt;br/&gt;</translation>
+        <translation type="vanished">Zadejte cestu k tomuto novému katalogu.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>Vyberte úložiště pro tento nový katalog.&lt;br/&gt;(Panel výběru vlevo a rozevírací seznam)</translation>
+        <translation type="vanished">Vyberte úložiště pro tento nový katalog.&lt;br/&gt;(Panel výběru vlevo a rozevírací seznam)</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>The source folder does not exist.</source>
-        <translation>Zdrojová složka neexistuje.</translation>
+        <translation type="vanished">Zdrojová složka neexistuje.</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>Katalog s tímto názvem již existuje:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">Katalog s tímto názvem již existuje:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+102"/>
         <source>Error opening output file.</source>
-        <translation>Chyba při otevírání výstupního souboru.</translation>
+        <translation type="vanished">Chyba při otevírání výstupního souboru.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1731"/>
         <source>Choose a different name and try again.</source>
-        <translation>Vyberte jiné jméno a zkuste to znovu.</translation>
+        <translation type="vanished">Vyberte jiné jméno a zkuste to znovu.</translation>
     </message>
     <message>
         <source>Select the directory for this collection</source>
         <translation type="vanished">Vyberte složku pro tuto sbírku</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+937"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-467"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Catalog ID</source>
         <translation>Katalogové ID</translation>
     </message>
     <message>
-        <location line="+27"/>
         <source>File Path</source>
-        <translation>Cesta k souboru</translation>
+        <translation type="vanished">Cesta k souboru</translation>
     </message>
     <message>
-        <location line="+712"/>
         <source>Is Full Device</source>
-        <translation>Je plné zařízení</translation>
+        <translation type="vanished">Je plné zařízení</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>(The catalog must be updated to reflect these changes)</source>
-        <translation>(Katalog musí být aktualizován, aby odrážel tyto změny)</translation>
+        <translation type="vanished">(Katalog musí být aktualizován, aby odrážel tyto změny)</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-3491"/>
-        <location line="+2406"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1244"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total Size</source>
-        <translation>Celková velikost</translation>
+        <translation type="vanished">Celková velikost</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-81"/>
         <source>Mapping Name</source>
-        <translation>Název mapování</translation>
+        <translation type="vanished">Název mapování</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Source ID</source>
-        <translation>ID zdroje</translation>
+        <translation type="vanished">ID zdroje</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-500"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Active</source>
-        <translation>Aktivní</translation>
+        <translation type="vanished">Aktivní</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+2256"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-5"/>
-        <location line="+7"/>
         <source>File Size</source>
-        <translation>Velikost souboru</translation>
+        <translation type="vanished">Velikost souboru</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-6"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+160"/>
         <source>Files</source>
-        <translation>Soubory</translation>
+        <translation type="vanished">Soubory</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+7"/>
         <source>Date Updated</source>
-        <translation>Datum aktualizace</translation>
+        <translation type="vanished">Datum aktualizace</translation>
     </message>
     <message>
-        <location line="-6"/>
         <source>Target ID</source>
-        <translation>Cílové ID</translation>
+        <translation type="vanished">Cílové ID</translation>
     </message>
     <message>
-        <location line="-1116"/>
-        <location line="+347"/>
-        <location line="+770"/>
         <source>Target</source>
-        <translation>Cíl</translation>
+        <translation type="vanished">Cíl</translation>
     </message>
     <message>
-        <location line="-1221"/>
-        <location line="+1290"/>
         <source>Run Archive</source>
-        <translation>Spustit archivaci</translation>
+        <translation type="vanished">Spustit archivaci</translation>
     </message>
     <message>
-        <location line="-1285"/>
-        <location line="+1288"/>
         <source>Preview Archive</source>
-        <translation>Náhled archivu</translation>
+        <translation type="vanished">Náhled archivu</translation>
     </message>
     <message>
-        <location line="-1273"/>
         <source>Invert (swap source and target)</source>
-        <translation>Invertovat (prohodit zdroj a cíl)</translation>
+        <translation type="vanished">Invertovat (prohodit zdroj a cíl)</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+114"/>
-        <location line="+236"/>
-        <location line="+467"/>
         <source>Select a mapping first.</source>
-        <translation>Nejprve vyberte odkaz.</translation>
+        <translation type="vanished">Nejprve vyberte odkaz.</translation>
     </message>
     <message>
-        <location line="-795"/>
-        <location line="+111"/>
-        <location line="+236"/>
         <source>Both source and target must be Catalog devices.</source>
-        <translation>Zdroj i cíl musí být katalogová zařízení.</translation>
+        <translation type="vanished">Zdroj i cíl musí být katalogová zařízení.</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+65"/>
         <source>Replicate</source>
-        <translation>Replikovat</translation>
+        <translation type="vanished">Replikovat</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location line="+347"/>
         <source>%1 not available</source>
-        <translation>%1 není dostupný</translation>
+        <translation type="vanished">%1 není dostupný</translation>
     </message>
     <message>
-        <location line="-336"/>
-        <location line="+93"/>
-        <location line="+255"/>
         <source>A catalog update is already in progress. Please wait and try again.</source>
-        <translation>Aktualizace katalogu již probíhá. Počkejte a zkuste to znovu.</translation>
+        <translation type="vanished">Aktualizace katalogu již probíhá. Počkejte a zkuste to znovu.</translation>
     </message>
     <message>
-        <location line="-293"/>
         <source>Created</source>
-        <translation>Vytvořeno</translation>
+        <translation type="vanished">Vytvořeno</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Already existing</source>
-        <translation>Již existuje</translation>
+        <translation type="vanished">Již existuje</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+666"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+645"/>
-        <location line="+47"/>
         <source>Errors</source>
-        <translation>Chyby</translation>
+        <translation type="vanished">Chyby</translation>
     </message>
     <message>
-        <location line="-232"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Move</source>
-        <translation>Přesunout</translation>
+        <translation type="vanished">Přesunout</translation>
     </message>
     <message>
-        <location line="-326"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Copy</source>
-        <translation>Kopírovat</translation>
+        <translation type="vanished">Kopírovat</translation>
     </message>
     <message>
-        <location line="-325"/>
-        <location line="+254"/>
         <source>Already in target</source>
-        <translation>Již v cíli</translation>
+        <translation type="vanished">Již v cíli</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+8"/>
         <source>%1s</source>
-        <translation>%1s</translation>
+        <translation type="vanished">%1s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1m %2s</source>
-        <translation>%1m %2s</translation>
+        <translation type="vanished">%1m %2s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1h %2m</source>
-        <translation>%1h %2m</translation>
+        <translation type="vanished">%1h %2m</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>Moving</source>
-        <translation>Přesouvání</translation>
+        <translation type="vanished">Přesouvání</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Copying</source>
-        <translation>Kopírování</translation>
+        <translation type="vanished">Kopírování</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+1"/>
         <source>%1</source>
-        <translation>%1</translation>
+        <translation type="vanished">%1</translation>
     </message>
     <message>
-        <location line="+74"/>
-        <location line="+143"/>
         <source>Status</source>
-        <translation>Stav</translation>
+        <translation type="vanished">Stav</translation>
     </message>
     <message>
-        <location line="-128"/>
         <source>Moved</source>
-        <translation>Přesunuto</translation>
+        <translation type="vanished">Přesunuto</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location line="+33"/>
         <source>Archived</source>
-        <translation>Archivováno</translation>
+        <translation type="vanished">Archivováno</translation>
     </message>
     <message>
-        <location line="-25"/>
-        <location line="+132"/>
         <source>Conflict</source>
-        <translation>Konflikt</translation>
+        <translation type="vanished">Konflikt</translation>
     </message>
     <message>
-        <location line="-124"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-173"/>
-        <location line="+64"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+73"/>
-        <location line="+35"/>
         <source>Error</source>
-        <translation>Chyba</translation>
+        <translation type="vanished">Chyba</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Report</source>
-        <translation>Sestava</translation>
+        <translation type="vanished">Sestava</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location line="+23"/>
         <source>Conflicts</source>
-        <translation>Konflikty</translation>
+        <translation type="vanished">Konflikty</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
-        <translation>Nedostatek místa na disku - Potřeba: %1, Dostupné: %2, Chybí: %3</translation>
+        <translation type="vanished">Nedostatek místa na disku - Potřeba: %1, Dostupné: %2, Chybí: %3</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Low target space: %1 remaining after operation</source>
-        <translation>Málo místa v cíli: %1 zbývá po operaci</translation>
+        <translation type="vanished">Málo místa v cíli: %1 zbývá po operaci</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>File Name</source>
-        <translation>Název souboru</translation>
+        <translation type="vanished">Název souboru</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source> — source &amp; target offline</source>
-        <translation> — zdroj &amp; cíl offline</translation>
+        <translation type="vanished"> — zdroj &amp; cíl offline</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — source offline</source>
-        <translation> — zdroj offline</translation>
+        <translation type="vanished"> — zdroj offline</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — target offline</source>
-        <translation> — cíl offline</translation>
+        <translation type="vanished"> — cíl offline</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Preview</source>
-        <translation>Náhled</translation>
+        <translation type="vanished">Náhled</translation>
     </message>
     <message>
-        <location line="+247"/>
         <source>Copy mode</source>
-        <translation>Režim kopírování</translation>
+        <translation type="vanished">Režim kopírování</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Source mode</source>
-        <translation>Zdrojový režim</translation>
+        <translation type="vanished">Zdrojový režim</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Size Diff.</source>
-        <translation>Velikost Dif.</translation>
+        <translation type="vanished">Velikost Dif.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Size Diff.(%)</source>
-        <translation>Rozdíl velikosti (%)</translation>
+        <translation type="vanished">Rozdíl velikosti (%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.</source>
-        <translation>Soubory Dif.</translation>
+        <translation type="vanished">Soubory Dif.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.(%)</source>
-        <translation>Rozdíl souborů (%)</translation>
+        <translation type="vanished">Rozdíl souborů (%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Diff.</source>
-        <translation>Datum rozdíl.</translation>
+        <translation type="vanished">Datum rozdíl.</translation>
     </message>
     <message>
-        <location line="+70"/>
         <source>Parent Device</source>
-        <translation>Nadřazené zařízení</translation>
+        <translation type="vanished">Nadřazené zařízení</translation>
     </message>
     <message>
-        <location line="+168"/>
         <source>Select a source catalog first.</source>
-        <translation>Nejprve vyberte zdrojový katalog.</translation>
+        <translation type="vanished">Nejprve vyberte zdrojový katalog.</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Select a target catalog first.</source>
-        <translation>Nejprve vyberte cílový katalog.</translation>
+        <translation type="vanished">Nejprve vyberte cílový katalog.</translation>
     </message>
     <message>
         <source>Populate the lists first (One or both device lists are empty).</source>
@@ -5629,103 +4509,82 @@ do koše?</translation>
         <translation type="vanished">Prázdné ID zařízení.</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Provide a mapping name.</source>
-        <translation>Zadejte název mapování.</translation>
+        <translation type="vanished">Zadejte název mapování.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
-        <translation>Vyberte jiný zdroj nebo cíl (zařízení nesmí být mapováno samo na sebe).</translation>
+        <translation type="vanished">Vyberte jiný zdroj nebo cíl (zařízení nesmí být mapováno samo na sebe).</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1717"/>
         <source>App Version</source>
-        <translation>Verze aplikace</translation>
+        <translation type="vanished">Verze aplikace</translation>
     </message>
     <message>
-        <location line="+684"/>
         <source>field</source>
-        <translation>pole</translation>
+        <translation type="vanished">pole</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>previous value</source>
-        <translation>předchozí hodnota</translation>
+        <translation type="vanished">předchozí hodnota</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>new value</source>
-        <translation>novou hodnotu</translation>
+        <translation type="vanished">novou hodnotu</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Include Hidden</source>
-        <translation>Zahrnout skryté</translation>
+        <translation type="vanished">Zahrnout skryté</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="-75"/>
-        <location line="+87"/>
         <source>Could not open file.</source>
-        <translation>Soubor nelze otevřít.</translation>
+        <translation type="vanished">Soubor nelze otevřít.</translation>
     </message>
     <message>
-        <location line="-143"/>
         <source>It seems this catalog was not correctly imported or has an old format.&lt;br/&gt;Edit it and make sure it has the following first 2 lines:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copy/paste these lines at the beginning of the file and modify the values after the &gt;:&lt;br/&gt;- the catalogSourcePath is the folder to catalog the files from.&lt;br/&gt;- the catalogFileCount number does not matter as much, it can be updated.&lt;br/&gt;</source>
-        <translation>Zdá se, že tento katalog nebyl správně naimportován nebo má starý formát.&lt;br/&gt;Upravte jej a ujistěte se, že obsahuje následující první 2 řádky:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Zkopírujte/vložte tyto řádky na začátek souboru a upravte hodnoty za &gt;:&lt;br/&gt;- catalogSourcePath je složka, ze které se katalogizují soubory.&lt;br/&gt;- na čísle CatalogFileCount tolik nezáleží, lze jej aktualizovat.&lt;br/&gt;</translation>
+        <translation type="vanished">Zdá se, že tento katalog nebyl správně naimportován nebo má starý formát.&lt;br/&gt;Upravte jej a ujistěte se, že obsahuje následující první 2 řádky:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Zkopírujte/vložte tyto řádky na začátek souboru a upravte hodnoty za &gt;:&lt;br/&gt;- catalogSourcePath je složka, ze které se katalogizují soubory.&lt;br/&gt;- na čísle CatalogFileCount tolik nezáleží, lze jej aktualizovat.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+53"/>
         <source>Select a catalog first (some info is missing).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</source>
-        <translation>Nejprve vyberte katalog (některé informace chybí).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
+        <translation type="vanished">Nejprve vyberte katalog (některé informace chybí).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>Katalog &lt;b&gt;%1&lt;/b&gt; nelze aktualizovat.&lt;br/&gt;&lt;br/&gt; Zdrojová složka nebyla nalezena.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/ &gt;&lt;br/&gt; Možné důvody:&lt;br/&gt; - zařízení není připojeno a připojeno,&lt;br/&gt; - zdrojová složka byla přesunuta nebo přejmenována.&lt;br/&gt; - zadaná zdrojová složka je nesprávná.</translation>
+        <translation type="vanished">Katalog &lt;b&gt;%1&lt;/b&gt; nelze aktualizovat.&lt;br/&gt;&lt;br/&gt; Zdrojová složka nebyla nalezena.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/ &gt;&lt;br/&gt; Možné důvody:&lt;br/&gt; - zařízení není připojeno a připojeno,&lt;br/&gt; - zdrojová složka byla přesunuta nebo přejmenována.&lt;br/&gt; - zadaná zdrojová složka je nesprávná.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+96"/>
         <source>Update the catalog content with the new criteria?
 </source>
-        <translation>Aktualizovat obsah katalogu podle nových kritérií?
+        <translation type="vanished">Aktualizovat obsah katalogu podle nových kritérií?
 </translation>
     </message>
     <message>
-        <location line="-2083"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;Byl zaznamenán snímek této sbírky:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Katalogy&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td &gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Počet souborů: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt; (přidáno : &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Celková velikost souboru: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt; (přidáno: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Úložiště&lt;/b &gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Volné místo v úložišti: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt; &lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt; (přidáno: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Celkový úložný prostor: &lt;/td &gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt; (přidáno: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr &gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;Byl zaznamenán snímek této sbírky:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Katalogy&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td &gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Počet souborů: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt; (přidáno : &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Celková velikost souboru: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt; (přidáno: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Úložiště&lt;/b &gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Volné místo v úložišti: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt; &lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt; (přidáno: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Celkový úložný prostor: &lt;/td &gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt; (přidáno: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr &gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-100"/>
         <source>Virtual Group</source>
-        <translation>Virtuální skupina</translation>
+        <translation type="vanished">Virtuální skupina</translation>
     </message>
     <message>
-        <location line="+302"/>
         <source>Split catalog by subfolder</source>
-        <translation>Rozdělit katalog podle podsložky</translation>
+        <translation type="vanished">Rozdělit katalog podle podsložky</translation>
     </message>
     <message>
-        <location line="+167"/>
         <source>Assign selected catalog</source>
-        <translation>Přiřadit vybraný katalog</translation>
+        <translation type="vanished">Přiřadit vybraný katalog</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-289"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>Katalog je již přiřazen k tomuto virtuálnímu zařízení.</translation>
+        <translation type="vanished">Katalog je již přiřazen k tomuto virtuálnímu zařízení.</translation>
     </message>
     <message>
-        <location line="+37"/>
         <source>Do you want to unassign this catalog from this virtual device?</source>
-        <translation>Chcete zrušit přiřazení tohoto katalogu k tomuto virtuálnímu zařízení?</translation>
+        <translation type="vanished">Chcete zrušit přiřazení tohoto katalogu k tomuto virtuálnímu zařízení?</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>Deletion failed</source>
-        <translation>Smazání se nezdařilo</translation>
+        <translation type="vanished">Smazání se nezdařilo</translation>
     </message>
     <message>
         <source>This catalog has no immediate sub-directories to split by.</source>
@@ -5742,41 +4601,33 @@ Tím se vytvoří %2 nových katalogů (jeden pro každý podadresář a jeden p
 Tuto operaci nelze vrátit zpět.</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
-        <translation>Rozdělení se nezdařilo: nebyly vytvořeny žádné katalogy.</translation>
+        <translation type="vanished">Rozdělení se nezdařilo: nebyly vytvořeny žádné katalogy.</translation>
     </message>
     <message>
-        <location line="-23"/>
         <source>Verify file types before splitting?</source>
-        <translation>Ověřit typy souborů před rozdělením?</translation>
+        <translation type="vanished">Ověřit typy souborů před rozdělením?</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File types in the catalog may be based on file extensions only. Running a verification reads each file from disk and ensures the split uses accurate types. The device must be connected.</source>
-        <translation>Typy souborů v katalogu mohou být založeny pouze na příponách souborů. Ověření přečte každý soubor z disku a zajistí, že rozdělení používá přesné typy. Zařízení musí být připojeno.</translation>
+        <translation type="vanished">Typy souborů v katalogu mohou být založeny pouze na příponách souborů. Ověření přečte každý soubor z disku a zajistí, že rozdělení používá přesné typy. Zařízení musí být připojeno.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Verify then Split</source>
-        <translation>Ověřit a rozdělit</translation>
+        <translation type="vanished">Ověřit a rozdělit</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Split without verifying</source>
-        <translation>Rozdělit bez ověření</translation>
+        <translation type="vanished">Rozdělit bez ověření</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>The device must be connected to verify file types.</source>
-        <translation>Zařízení musí být připojeno pro ověření typů souborů.</translation>
+        <translation type="vanished">Zařízení musí být připojeno pro ověření typů souborů.</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>MIME verification failed: %1
 Split was not performed.</source>
-        <translation>Ověření MIME selhalo: %1
+        <translation type="vanished">Ověření MIME selhalo: %1
 Rozdělení nebylo provedeno.</translation>
     </message>
     <message>
@@ -5788,202 +4639,126 @@ Rozdělení nebylo provedeno.</translation>
         <translation type="vanished">Vyberte jiné ID a zkuste to znovu.</translation>
     </message>
     <message>
-        <location line="+486"/>
         <source>The storage path changed.</source>
-        <translation>Cesta úložiště se změnila.</translation>
+        <translation type="vanished">Cesta úložiště se změnila.</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+1658"/>
         <source>Old path:</source>
-        <translation>Stará cesta:</translation>
+        <translation type="vanished">Stará cesta:</translation>
     </message>
     <message>
-        <location line="-1657"/>
-        <location line="+1658"/>
         <source>New path:</source>
-        <translation>Nová cesta:</translation>
+        <translation type="vanished">Nová cesta:</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>How should the catalog indexes be updated?</source>
-        <translation>Jak by měly být aktualizovány indexy katalogu?</translation>
+        <translation type="vanished">Jak by měly být aktualizovány indexy katalogu?</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>Nahradit kořen cesty</translation>
+        <translation type="vanished">Nahradit kořen cesty</translation>
     </message>
     <message>
         <source>Full re-scan</source>
         <translation type="vanished">Úplné přeskenování</translation>
     </message>
     <message>
-        <location line="-1591"/>
         <source>Another storage already uses this ID.</source>
-        <translation>Toto ID již používá jiné úložiště.</translation>
+        <translation type="vanished">Toto ID již používá jiné úložiště.</translation>
     </message>
     <message>
-        <location line="+310"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Date updated</source>
-        <translation>Datum aktualizováno</translation>
+        <translation type="vanished">Datum aktualizováno</translation>
     </message>
     <message>
-        <location line="-493"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Group ID</source>
-        <translation>ID skupiny</translation>
+        <translation type="vanished">ID skupiny</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-3364"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-263"/>
         <source>Storage ID</source>
-        <translation>ID úložiště</translation>
+        <translation type="vanished">ID úložiště</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+278"/>
         <source>Parent storage</source>
-        <translation>Rodičovské úložiště</translation>
+        <translation type="vanished">Rodičovské úložiště</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Fulldevice</source>
-        <translation>Plné zařízení</translation>
+        <translation type="vanished">Plné zařízení</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Loaded</source>
-        <translation>Datum načtení</translation>
+        <translation type="vanished">Datum načtení</translation>
     </message>
     <message>
-        <location line="+277"/>
         <source>Indexing - Start: %1 | End: %2 | Duration: %3</source>
-        <translation>Indexování - Start: %1 | Konec: %2 | Trvání: %3</translation>
+        <translation type="vanished">Indexování - Start: %1 | Konec: %2 | Trvání: %3</translation>
     </message>
     <message>
-        <location line="+483"/>
         <source>The catalog source path changed.</source>
-        <translation>Zdrojová cesta katalogu se změnila.</translation>
+        <translation type="vanished">Zdrojová cesta katalogu se změnila.</translation>
     </message>
     <message>
-        <location line="-1650"/>
-        <location line="+1658"/>
         <source>Full re-index</source>
-        <translation>Úplné přeindexování</translation>
+        <translation type="vanished">Úplné přeindexování</translation>
     </message>
     <message>
-        <location line="-2249"/>
         <source>This catalog has no immediate subfolders to split by.</source>
-        <translation>Tento katalog nemá žádné bezprostřední podsložky pro rozdělení.</translation>
+        <translation type="vanished">Tento katalog nemá žádné bezprostřední podsložky pro rozdělení.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Rozdělit katalog &quot;%1&quot;?
+        <translation type="vanished">Rozdělit katalog &quot;%1&quot;?
 
 Tím se vytvoří %2 nových katalogů (jeden pro každou podsložku a jeden pro soubory v kořenové složce) a odstraní se originál.
 Tuto operaci nelze vrátit zpět.</translation>
     </message>
     <message>
-        <location line="+2833"/>
         <source>Catalog updated: </source>
-        <translation>Katalog aktualizován: </translation>
+        <translation type="vanished">Katalog aktualizován: </translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+22"/>
-        <location line="+17"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Path: </source>
-        <translation>Cesta: </translation>
+        <translation type="vanished">Cesta: </translation>
     </message>
     <message>
-        <location line="-100"/>
-        <location line="+39"/>
         <source>Number of files: </source>
-        <translation>Počet souborů: </translation>
+        <translation type="vanished">Počet souborů: </translation>
     </message>
     <message>
-        <location line="-39"/>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+37"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+24"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+19"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+64"/>
-        <location line="+1"/>
-        <location line="+1"/>
         <source>(added: </source>
-        <translation>(přidal: </translation>
+        <translation type="vanished">(přidal: </translation>
     </message>
     <message>
-        <location line="-171"/>
-        <location line="+39"/>
         <source>Total file size: </source>
-        <translation>Celková velikost souboru: </translation>
+        <translation type="vanished">Celková velikost souboru: </translation>
     </message>
     <message>
-        <location line="-27"/>
-        <location line="+39"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Storage updated: </source>
-        <translation>Úložiště aktualizováno: </translation>
+        <translation type="vanished">Úložiště aktualizováno: </translation>
     </message>
     <message>
-        <location line="-81"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Used Space: </source>
-        <translation>Použité místo: </translation>
+        <translation type="vanished">Použité místo: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Free Space: </source>
-        <translation>Volný prostor: </translation>
+        <translation type="vanished">Volný prostor: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Total Space: </source>
-        <translation>Celkový prostor: </translation>
+        <translation type="vanished">Celkový prostor: </translation>
     </message>
     <message>
-        <location line="-137"/>
         <source>Catalog created: </source>
-        <translation>Katalog vytvořen: </translation>
+        <translation type="vanished">Katalog vytvořen: </translation>
     </message>
     <message>
-        <location line="+77"/>
         <source>&lt;table&gt;&lt;br/&gt;Selected active catalogs from &lt;b&gt;%1&lt;/b&gt; are updated.&amp;nbsp;&lt;br/&gt;</source>
-        <translation>&lt;table&gt;&lt;br/&gt;Vybrané aktivní katalogy z &lt;b&gt;%1&lt;/b&gt; jsou aktualizovány.&amp;nbsp;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;br/&gt;Vybrané aktivní katalogy z &lt;b&gt;%1&lt;/b&gt; jsou aktualizovány.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
         <source>Upgraded collection to v2.0.</source>
@@ -5994,240 +4769,174 @@ Tuto operaci nelze vrátit zpět.</translation>
         <translation type="vanished">Vybrané zařízení musí být Katalog. Zkuste to s jiným ID zařízení</translation>
     </message>
     <message>
-        <location line="-579"/>
-        <location line="+90"/>
         <source>No catalog found.</source>
-        <translation>Nebyl nalezen žádný katalog.</translation>
+        <translation type="vanished">Nebyl nalezen žádný katalog.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+111"/>
         <source>Do you want the summary of updates for each catalog?</source>
-        <translation>Chcete souhrn aktualizací pro každý katalog?</translation>
+        <translation type="vanished">Chcete souhrn aktualizací pro každý katalog?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-107"/>
         <source>Select the csv file to be imported</source>
-        <translation>Vyberte soubor CSV, který chcete importovat</translation>
+        <translation type="vanished">Vyberte soubor CSV, který chcete importovat</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>A file was found, but could not be loaded</source>
-        <translation>Soubor byl nalezen, ale nelze jej načíst</translation>
+        <translation type="vanished">Soubor byl nalezen, ale nelze jej načíst</translation>
     </message>
     <message>
-        <location line="-224"/>
         <source>Save changes to the definition of the catalog?&lt;br/&gt;</source>
-        <translation>Uložit změny v definici katalogu?&lt;br/&gt;</translation>
+        <translation type="vanished">Uložit změny v definici katalogu?&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-277"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1206"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <location filename="../core/device.cpp" line="-1"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+299"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1989"/>
         <source>Label</source>
-        <translation>Popisek</translation>
+        <translation type="vanished">Popisek</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>FileSystem</source>
-        <translation>Souborový systém</translation>
+        <translation type="vanished">Souborový systém</translation>
     </message>
     <message>
-        <location line="+2741"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+131"/>
         <source>Total</source>
-        <translation>Celkový</translation>
+        <translation type="vanished">Celkový</translation>
     </message>
     <message>
-        <location line="-2807"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+3"/>
         <source>Serial Number</source>
-        <translation>Sériové číslo</translation>
+        <translation type="vanished">Sériové číslo</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Build Date</source>
-        <translation>Datum výroby</translation>
+        <translation type="vanished">Datum výroby</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-558"/>
         <source>A Virtual device can only be added to another virtual device.&lt;br/&gt;</source>
-        <translation>Virtuální zařízení lze přidat pouze do jiného virtuálního zařízení.&lt;br/&gt;</translation>
+        <translation type="vanished">Virtuální zařízení lze přidat pouze do jiného virtuálního zařízení.&lt;br/&gt;</translation>
     </message>
     <message>
         <source>Split catalog by sub-directory</source>
         <translation type="vanished">Rozdělit katalog podle podadresáře</translation>
     </message>
     <message>
-        <location line="+286"/>
         <source>Split catalog by file type</source>
-        <translation>Rozdělit katalog podle typu souboru</translation>
+        <translation type="vanished">Rozdělit katalog podle typu souboru</translation>
     </message>
     <message>
-        <location line="+18"/>
         <source>Delete this catalog</source>
-        <translation>Smazat tento katalog</translation>
+        <translation type="vanished">Smazat tento katalog</translation>
     </message>
     <message>
-        <location line="+66"/>
         <source>Unassign this storage</source>
-        <translation>Zrušit přiřazení tohoto úložiště</translation>
+        <translation type="vanished">Zrušit přiřazení tohoto úložiště</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Delete this storage</source>
-        <translation>Smazat toto úložiště</translation>
+        <translation type="vanished">Smazat toto úložiště</translation>
     </message>
     <message>
-        <location line="+55"/>
         <source>Add Virtual device</source>
-        <translation>Přidat virtuální zařízení</translation>
+        <translation type="vanished">Přidat virtuální zařízení</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Add Storage device</source>
-        <translation>Přidat úložné zařízení</translation>
+        <translation type="vanished">Přidat úložné zařízení</translation>
     </message>
     <message>
-        <location line="+29"/>
         <source>This Group is necessary to host Storage and Catalogs.&lt;br/&gt;It cannot be deleted.</source>
-        <translation>Tato skupina je nezbytná pro hostování úložiště a katalogů.&lt;br/&gt;Nelze ji smazat.</translation>
+        <translation type="vanished">Tato skupina je nezbytná pro hostování úložiště a katalogů.&lt;br/&gt;Nelze ji smazat.</translation>
     </message>
     <message>
-        <location line="+207"/>
         <source>MIME verification completed successfully.&lt;br/&gt;No mismatches found between file extensions and actual content.</source>
-        <translation>MIME ověření bylo úspěšně dokončeno.&lt;br/&gt;Nebyly nalezeny žádné nesrovnalosti mezi příponami souborů a skutečným obsahem.</translation>
+        <translation type="vanished">MIME ověření bylo úspěšně dokončeno.&lt;br/&gt;Nebyly nalezeny žádné nesrovnalosti mezi příponami souborů a skutečným obsahem.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>MIME verification completed.&lt;br/&gt;%1 mismatch(es) found between file extensions and actual content.&lt;br/&gt;&lt;br/&gt;Report saved to:&lt;br/&gt;%2</source>
-        <translation>MIME ověření dokončeno.&lt;br/&gt;Nalezeno %1 nesrovnalostí mezi příponami souborů a skutečným obsahem.&lt;br/&gt;&lt;br/&gt;Zpráva uložena do:&lt;br/&gt;%2</translation>
+        <translation type="vanished">MIME ověření dokončeno.&lt;br/&gt;Nalezeno %1 nesrovnalostí mezi příponami souborů a skutečným obsahem.&lt;br/&gt;&lt;br/&gt;Zpráva uložena do:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
-        <translation>MIME ověření selhalo:&lt;br/&gt;%1</translation>
+        <translation type="vanished">MIME ověření selhalo:&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-255"/>
         <source>External ID</source>
-        <translation>Externí ID</translation>
+        <translation type="vanished">Externí ID</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Number of files</source>
-        <translation>Počet souborů</translation>
+        <translation type="vanished">Počet souborů</translation>
     </message>
     <message>
-        <location line="-491"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total space</source>
-        <translation>Celkový prostor</translation>
+        <translation type="vanished">Celkový prostor</translation>
     </message>
     <message>
-        <location line="-944"/>
         <source>There is already a Catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>Katalog s tímto názvem již existuje:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">Katalog s tímto názvem již existuje:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>A Catalog in the Physical group can only be set under a Storage or this group. Select a Storage in this group.&lt;br/&gt;&lt;br/&gt;To use this catalog under a device in a virtual group, use the Assign command.&lt;b&gt;</source>
-        <translation>Katalog ve skupině Fyzické lze nastavit pouze pod Úložištěm nebo touto skupinou. Vyberte úložiště v této skupině.&lt;br/&gt;&lt;br/&gt;Chcete-li použít tento katalog pod zařízením ve virtuální skupině, použijte příkaz Přiřadit.&lt;b&gt;</translation>
+        <translation type="vanished">Katalog ve skupině Fyzické lze nastavit pouze pod Úložištěm nebo touto skupinou. Vyberte úložiště v této skupině.&lt;br/&gt;&lt;br/&gt;Chcete-li použít tento katalog pod zařízením ve virtuální skupině, použijte příkaz Přiřadit.&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+417"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Free space</source>
-        <translation>Volný prostor</translation>
+        <translation type="vanished">Volný prostor</translation>
     </message>
     <message>
-        <location line="-496"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Used space</source>
-        <translation>Použité místo</translation>
+        <translation type="vanished">Použité místo</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-199"/>
         <source>All device records</source>
-        <translation>Všechny záznamy zařízení</translation>
+        <translation type="vanished">Všechny záznamy zařízení</translation>
     </message>
     <message>
-        <location line="+187"/>
         <source>of</source>
-        <translation>z</translation>
+        <translation type="vanished">z</translation>
     </message>
     <message>
         <source>Directory</source>
         <translation type="vanished">Složka</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-570"/>
         <source>Move file to Trash</source>
-        <translation>Přesunout soubor do koše</translation>
+        <translation type="vanished">Přesunout soubor do koše</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Copy folder name</source>
-        <translation>Kopírovat název složky</translation>
+        <translation type="vanished">Kopírovat název složky</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Move folder to Trash</source>
-        <translation>Přesunout složku do koše</translation>
+        <translation type="vanished">Přesunout složku do koše</translation>
     </message>
     <message>
-        <location line="+191"/>
         <source>The selected catalog contains more than %1 files.&lt;br/&gt;It may take several minutes to open.&lt;br/&gt;Continue?</source>
-        <translation>Vybraný katalog obsahuje více než %1 souborů.&lt;br/&gt;Otevření může trvat několik minut.&lt;br/&gt;Pokračovat?</translation>
+        <translation type="vanished">Vybraný katalog obsahuje více než %1 souborů.&lt;br/&gt;Otevření může trvat několik minut.&lt;br/&gt;Pokračovat?</translation>
     </message>
     <message>
-        <location line="+356"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>orderValue</source>
         <translation>orderValue</translation>
     </message>
     <message>
-        <location line="-704"/>
         <source>Tag this folder</source>
-        <translation>Označit tuto složku značkou</translation>
+        <translation type="vanished">Označit tuto složku značkou</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-702"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-502"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Device Type</source>
-        <translation>Typ zařízení</translation>
+        <translation type="vanished">Typ zařízení</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2238"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Parent ID</source>
-        <translation>ID rodiče</translation>
+        <translation type="vanished">ID rodiče</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+272"/>
         <source>Local disk</source>
-        <translation>Lokální disk</translation>
+        <translation type="vanished">Lokální disk</translation>
     </message>
     <message>
         <source>The directory does not exist. Create it?</source>
@@ -6262,9 +4971,8 @@ Tuto operaci nelze vrátit zpět.</translation>
         <translation type="vanished">Export se nezdařil: %1</translation>
     </message>
     <message>
-        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
-        <translation>Soubor databáze neexistuje. Vytvořit to?</translation>
+        <translation type="vanished">Soubor databáze neexistuje. Vytvořit to?</translation>
     </message>
     <message>
         <source>Collection Upgrade Required</source>
@@ -6315,110 +5023,78 @@ Tuto operaci nelze vrátit zpět.</translation>
         <translation type="vanished">Ukončete aplikaci</translation>
     </message>
     <message>
-        <location line="+345"/>
         <source>Select the database to open:</source>
-        <translation>Vyberte databázi, kterou chcete otevřít:</translation>
+        <translation type="vanished">Vyberte databázi, kterou chcete otevřít:</translation>
     </message>
     <message>
-        <location line="-244"/>
         <source>Select the database to create and open:</source>
-        <translation>Vyberte databázi, kterou chcete vytvořit a otevřete:</translation>
+        <translation type="vanished">Vyberte databázi, kterou chcete vytvořit a otevřete:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+56"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+6"/>
-        <location line="+399"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+314"/>
         <source>Catalogs with results</source>
-        <translation>Katalogy s výsledky</translation>
+        <translation type="vanished">Katalogy s výsledky</translation>
     </message>
     <message>
-        <location line="+71"/>
         <source>Some changes in the Storage device list have not been saved.&lt;br/&gt;Save and exit, discard and exit, or cancel exit?</source>
-        <translation>Některé změny v seznamu úložných zařízení nebyly uloženy.&lt;br/&gt;Uložit a ukončit, zahodit a ukončit nebo zrušit ukončení?</translation>
+        <translation type="vanished">Některé změny v seznamu úložných zařízení nebyly uloženy.&lt;br/&gt;Uložit a ukončit, zahodit a ukončit nebo zrušit ukončení?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-412"/>
         <source>Unassign this catalog</source>
-        <translation>Zrušit přiřazení tohoto katalogu</translation>
+        <translation type="vanished">Zrušit přiřazení tohoto katalogu</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+276"/>
         <source> Physical Group</source>
-        <translation> Fyzická skupina</translation>
+        <translation type="vanished"> Fyzická skupina</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Virtual device</source>
-        <translation>Virtuální zařízení</translation>
+        <translation type="vanished">Virtuální zařízení</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+124"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>Vyberte katalog s platnou cestou.</translation>
+        <translation type="vanished">Vyberte katalog s platnou cestou.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>Úložiště: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Zdrojová složka neobsahuje žádný soubor:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt; br/&gt;To může znamenat, že zařízení není připojeno k této složce,&lt;br/&gt;nebo je složka jednoduše prázdná.&lt;br/&gt;&lt;br/&gt;Vynutit si pokus o získání hodnot?</translation>
+        <translation type="vanished">Úložiště: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Zdrojová složka neobsahuje žádný soubor:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt; br/&gt;To může znamenat, že zařízení není připojeno k této složce,&lt;br/&gt;nebo je složka jednoduše prázdná.&lt;br/&gt;&lt;br/&gt;Vynutit si pokus o získání hodnot?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Odebrat tuto značku</translation>
+        <translation type="vanished">Odebrat tuto značku</translation>
     </message>
     <message>
         <source>Catalog with results</source>
         <translation type="vanished">Katalog s výsledky</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-80"/>
         <source>Strict</source>
-        <translation>Přesný</translation>
+        <translation type="vanished">Přesný</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Unique</source>
-        <translation>Jedinečný</translation>
+        <translation type="vanished">Jedinečný</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Drive</source>
-        <translation>Disk</translation>
+        <translation type="vanished">Disk</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-177"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+38"/>
-        <location line="+9"/>
         <source>Collection Import</source>
-        <translation>Import sbírky</translation>
+        <translation type="vanished">Import sbírky</translation>
     </message>
     <message>
-        <location line="-129"/>
         <source>Schema version mismatch. Import cancelled. (%1)</source>
-        <translation>Neshoda verze schématu. Import zrušen. (%1)</translation>
+        <translation type="vanished">Neshoda verze schématu. Import zrušen. (%1)</translation>
     </message>
     <message>
-        <location line="+58"/>
         <location filename="../core/collectionimporter.cpp" line="-803"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Žádná zdrojová sbírka není otevřena.</translation>
     </message>
     <message>
-        <location line="+88"/>
-        <location line="+10"/>
-        <location line="+8"/>
         <source>Collection Update</source>
-        <translation>Aktualizace sbírky</translation>
+        <translation type="vanished">Aktualizace sbírky</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -7221,7 +5897,7 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
 <context>
     <name>PageCreateForm</name>
     <message>
-        <location filename="../qt_quick/PageCreateForm.qml" line="+221"/>
+        <location filename="../qt_quick/PageCreateForm.qml" line="+222"/>
         <location line="+47"/>
         <source>All</source>
         <translation>Všechno</translation>
@@ -7237,7 +5913,7 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
         <translation>Zvuk</translation>
     </message>
     <message>
-        <location line="-199"/>
+        <location line="-200"/>
         <source>Provide a name for this new catalog.</source>
         <translation>Zadejte název pro tento nový katalog.</translation>
     </message>
@@ -7270,18 +5946,18 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
     </message>
     <message>
         <location line="+6"/>
-        <location line="+156"/>
+        <location line="+157"/>
         <location line="+81"/>
         <source>Select the path</source>
         <translation>Vyberte cestu</translation>
     </message>
     <message>
-        <location line="-229"/>
+        <location line="-230"/>
         <source>Storage</source>
         <translation>Úložiště</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Catalog name</source>
         <translation>Název katalogu</translation>
     </message>
@@ -7461,12 +6137,12 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
     </message>
     <message>
         <location line="+4"/>
-        <location line="+364"/>
+        <location line="+365"/>
         <source>Type</source>
         <translation>Typ</translation>
     </message>
     <message>
-        <location line="-302"/>
+        <location line="-303"/>
         <source>Name</source>
         <translation>Název</translation>
     </message>
@@ -7476,7 +6152,7 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
         <translation>Nadřazené zařízení</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+22"/>
         <source>Comment</source>
         <translation>Komentář</translation>
     </message>
@@ -7963,7 +6639,7 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+151"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+154"/>
         <source>Update</source>
         <translation>Aktualizovat</translation>
     </message>
@@ -8058,7 +6734,7 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
         <translation>Archivovat</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
         <source>Delete this catalog</source>
         <translation>Smazat tento katalog</translation>
     </message>
@@ -8073,7 +6749,7 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
         <translation>Smazat</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-189"/>
         <source>files</source>
         <translation>soubory</translation>
     </message>
@@ -8093,7 +6769,7 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
         <translation>celkem</translation>
     </message>
     <message>
-        <location line="+309"/>
+        <location line="+311"/>
         <source>Expand</source>
         <translation>Rozbalit</translation>
     </message>
@@ -8537,7 +7213,7 @@ Zkontrolujte, zda je zdrojová složka (%1) správná, nebo zda je zařízení p
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4273"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4303"/>
         <source>Exact Phrase</source>
         <translation>Přesná fráze</translation>
     </message>
@@ -9232,7 +7908,7 @@ Chyby: %3</translation>
 <context>
     <name>PageSelectionDelegate</name>
     <message>
-        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+69"/>
+        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+72"/>
         <source>Search</source>
         <translation>Vyhledávání</translation>
     </message>

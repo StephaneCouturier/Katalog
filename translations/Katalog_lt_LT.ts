@@ -7,12 +7,12 @@
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
         <location line="+120"/>
         <location line="+14"/>
-        <location line="+5577"/>
+        <location line="+5607"/>
         <source>Search</source>
         <translation>Paieška</translation>
     </message>
     <message>
-        <location line="-5707"/>
+        <location line="-5737"/>
         <source>Stopped</source>
         <translation>Sustabdyta</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+106"/>
-        <location line="+3931"/>
+        <location line="+3959"/>
         <source>Evaluated</source>
         <translation>Įvertinta</translation>
     </message>
     <message>
-        <location line="-4059"/>
+        <location line="-4087"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+105"/>
@@ -46,13 +46,13 @@
         <location line="+7"/>
         <location line="+91"/>
         <location line="+2675"/>
-        <location line="+764"/>
+        <location line="+804"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+429"/>
+        <location line="+417"/>
         <location line="+33"/>
         <location line="+83"/>
-        <location line="+567"/>
+        <location line="+569"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -68,8 +68,8 @@
         <translation>Vykdoma</translation>
     </message>
     <message>
-        <location line="-5578"/>
-        <location line="+4645"/>
+        <location line="-5608"/>
+        <location line="+4675"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Užbaigta</translation>
     </message>
     <message>
-        <location line="-5117"/>
+        <location line="-5147"/>
         <source>Empty database path provided</source>
         <translation>Pateiktas tuščias duomenų bazės kelias</translation>
     </message>
@@ -131,8 +131,8 @@
         <location line="+352"/>
         <location line="+4"/>
         <location line="+67"/>
-        <location line="+1458"/>
-        <location line="+1164"/>
+        <location line="+1493"/>
+        <location line="+1157"/>
         <source>Search Results</source>
         <translation>Paieškos rezultatai</translation>
     </message>
@@ -141,7 +141,7 @@
         <translation type="vanished">Rezultatų kopija</translation>
     </message>
     <message>
-        <location line="-2196"/>
+        <location line="-2224"/>
         <source>Case sensitive</source>
         <translation>Skirti didžiąsias ir mažąsias raides</translation>
     </message>
@@ -177,12 +177,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3189"/>
+        <location line="+3219"/>
         <source>Size</source>
         <translation>Dydis</translation>
     </message>
     <message>
-        <location line="-3188"/>
+        <location line="-3218"/>
         <source>Date</source>
         <translation>Data</translation>
     </message>
@@ -264,13 +264,13 @@
         <translation>Kai kurie iš jų yra archyvuoti. Įjunkite &lt;b&gt;Rodyti archyvuotus&lt;/b&gt;, kad juos matytumėte.</translation>
     </message>
     <message>
-        <location line="+1191"/>
+        <location line="+1219"/>
         <location line="+25"/>
         <source>Failed to duplicate device.</source>
         <translation>Nepavyko dubliuoti įrenginio.</translation>
     </message>
     <message>
-        <location line="+1895"/>
+        <location line="+1897"/>
         <source>Catalog Archive</source>
         <translation>Katalogo archyvas</translation>
     </message>
@@ -284,7 +284,7 @@
         <translation type="vanished">Šaltinio katalogas neegzistuoja.</translation>
     </message>
     <message>
-        <location line="-3337"/>
+        <location line="-3367"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -296,20 +296,20 @@ Pasirinkite kitą pavadinimą ir bandykite dar kartą.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1320"/>
+        <location line="+1348"/>
         <location line="+111"/>
-        <location line="+550"/>
+        <location line="+552"/>
         <source>A device operation is already running.</source>
         <translation>Įrenginio operacija jau vykdoma.</translation>
     </message>
     <message>
-        <location line="-1893"/>
-        <location line="+789"/>
+        <location line="-1923"/>
+        <location line="+829"/>
         <source>Create</source>
         <translation>Sukurti</translation>
     </message>
     <message>
-        <location line="-682"/>
+        <location line="-722"/>
         <source>Catalog creation was stopped.</source>
         <translation>Katalogo kūrimas buvo sustabdytas.</translation>
     </message>
@@ -319,23 +319,23 @@ Pasirinkite kitą pavadinimą ir bandykite dar kartą.</translation>
         <translation>Pasirinkto įrenginio negalima ištrinti, kol jis turi paįrenginių.</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+150"/>
         <source>Deletion cancelled.</source>
         <translation>Trynimas atšauktas.</translation>
     </message>
     <message>
         <location line="+25"/>
-        <location line="+2875"/>
+        <location line="+2870"/>
         <source>Deletion failed</source>
         <translation>Trynimas nepavyko</translation>
     </message>
     <message>
-        <location line="-2720"/>
+        <location line="-2713"/>
         <source>Virtual</source>
         <translation>Virtualus</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+41"/>
         <source>Storage</source>
         <translation>Saugykla</translation>
     </message>
@@ -345,13 +345,13 @@ Pasirinkite kitą pavadinimą ir bandykite dar kartą.</translation>
         <translation>Klaida: %1</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="+242"/>
         <location line="+46"/>
         <source>Update</source>
         <translation>Atnaujinti</translation>
     </message>
     <message>
-        <location line="+260"/>
+        <location line="+248"/>
         <source>The selected device is not a catalog.</source>
         <translation>Pasirinktas įrenginys nėra katalogas.</translation>
     </message>
@@ -496,7 +496,7 @@ Pasirinkite kitą pavadinimą.</translation>
         <translation type="vanished">Saugykla tokiu ID jau yra. Pasirinkite kitą ID.</translation>
     </message>
     <message>
-        <location line="+203"/>
+        <location line="+205"/>
         <source>Selected device is not a catalog</source>
         <translation>Pasirinktas įrenginys nėra katalogas</translation>
     </message>
@@ -565,29 +565,29 @@ Pasirinkite kitą pavadinimą.</translation>
         <translation>Atšaukta</translation>
     </message>
     <message>
-        <location line="-4458"/>
-        <location line="+4344"/>
+        <location line="-4488"/>
+        <location line="+4374"/>
         <source>Results Backup</source>
         <translation>Rezultatų atsarginė kopija</translation>
     </message>
     <message>
-        <location line="-4344"/>
-        <location line="+4343"/>
+        <location line="-4374"/>
+        <location line="+4373"/>
         <source>Results Archive</source>
         <translation>Rezultatų archyvas</translation>
     </message>
     <message>
-        <location line="-3343"/>
+        <location line="-3373"/>
         <source>The source folder does not exist.</source>
         <translation>Šaltinio aplankas neegzistuoja.</translation>
     </message>
     <message>
-        <location line="+1758"/>
+        <location line="+1786"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Įtraukti poaplankius: %1 → %2</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="+242"/>
         <location line="+29"/>
         <source>Explore</source>
         <translation>Naršyti</translation>
@@ -1135,19 +1135,16 @@ Pasirinkite kitą pavadinimą.</translation>
 <context>
     <name>ExploreTreeModel</name>
     <message>
-        <location filename="../qt_widgets/exploretreemodel.cpp" line="+39"/>
         <source>Folder</source>
-        <translation>Aplankas</translation>
+        <translation type="vanished">Aplankas</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>No of items</source>
-        <translation>Elementų skaičius</translation>
+        <translation type="vanished">Elementų skaičius</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Full path</source>
-        <translation>Pilnas kelias</translation>
+        <translation type="vanished">Pilnas kelias</translation>
     </message>
 </context>
 <context>
@@ -1164,30 +1161,30 @@ Pasirinkite kitą pavadinimą.</translation>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+145"/>
+        <location line="+150"/>
         <source>Yes</source>
         <translation>Taip</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-497"/>
         <location line="+107"/>
         <location line="+250"/>
-        <location line="+958"/>
+        <location line="+963"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Atšaukti</translation>
     </message>
     <message>
-        <location line="-1593"/>
+        <location line="-1598"/>
         <location line="+116"/>
         <location line="+116"/>
         <location line="+179"/>
-        <location line="+200"/>
+        <location line="+207"/>
         <source>OK</source>
         <translation>Gerai</translation>
     </message>
     <message>
-        <location line="-544"/>
+        <location line="-551"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Sveiki atvykę į Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Atrodo, kad tai pirmasis paleidimas.&lt;br/&gt;&lt;br/&gt;Buvo pritaikytos šios nuostatos:&lt;br/&gt; - Kalba: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Galite juos pakeisti puslapyje %3.</translation>
     </message>
@@ -1234,42 +1231,42 @@ Pasirinkite kitą pavadinimą.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+957"/>
+        <location line="+962"/>
         <source>Selection</source>
         <translation>Pasirinkimas</translation>
     </message>
     <message>
-        <location line="-947"/>
-        <location line="+1361"/>
+        <location line="-952"/>
+        <location line="+1366"/>
         <source>Devices</source>
         <translation>Įrenginiai</translation>
     </message>
     <message>
-        <location line="-1356"/>
-        <location line="+1457"/>
+        <location line="-1361"/>
+        <location line="+1462"/>
         <source>Explore</source>
         <translation>Naršyti</translation>
     </message>
     <message>
-        <location line="-1447"/>
-        <location line="+1768"/>
+        <location line="-1452"/>
+        <location line="+1773"/>
         <source>Backup</source>
         <translation>Atsarginė kopija</translation>
     </message>
     <message>
-        <location line="-1763"/>
-        <location line="+1720"/>
+        <location line="-1768"/>
+        <location line="+1725"/>
         <source>Statistics</source>
         <translation>Statistika</translation>
     </message>
     <message>
-        <location line="-1715"/>
-        <location line="+1737"/>
+        <location line="-1720"/>
+        <location line="+1742"/>
         <source>Tags</source>
         <translation>Žymos</translation>
     </message>
     <message>
-        <location line="-1724"/>
+        <location line="-1729"/>
         <source>Documentation</source>
         <translation>Dokumentacija</translation>
     </message>
@@ -1369,12 +1366,12 @@ Pasirinkite kitą pavadinimą.</translation>
         <location line="+96"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+144"/>
+        <location line="+149"/>
         <source>No</source>
         <translation>Ne</translation>
     </message>
     <message>
-        <location line="-461"/>
+        <location line="-466"/>
         <source>Do you want to &lt;b&gt;archive&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Ar norite &lt;b&gt;archyvuoti&lt;/b&gt; šį %1 įrenginį?&lt;br/&gt;&lt;br/&gt;Pavadinimas: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1498,13 +1495,13 @@ Pasirinkite kitą pavadinimą.</translation>
         <translation>Katalogas sukurtas: </translation>
     </message>
     <message>
-        <location line="-16"/>
-        <location line="+17"/>
+        <location line="-15"/>
+        <location line="+16"/>
         <source>Path: </source>
         <translation>Kelias: </translation>
     </message>
     <message>
-        <location line="-28"/>
+        <location line="-27"/>
         <source>Number of files: </source>
         <translation>Failų skaičius: </translation>
     </message>
@@ -1539,12 +1536,12 @@ Pasirinkite kitą pavadinimą.</translation>
         <translation>Visa vieta: </translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+18"/>
         <source>Virtual device updated: </source>
         <translation>Virtualus įrenginys atnaujintas: </translation>
     </message>
     <message>
-        <location line="-31"/>
+        <location line="-30"/>
         <source>Catalogs updated:</source>
         <translation>Atnaujinti katalogai:</translation>
     </message>
@@ -1554,12 +1551,12 @@ Pasirinkite kitą pavadinimą.</translation>
         <translation>praleista</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+36"/>
         <source>Selected active catalogs are updated.</source>
         <translation>Pasirinkti aktyvūs katalogai atnaujinami.</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+56"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1583,14 +1580,14 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Visi failai tame pačiame paskirties aplanke</translation>
     </message>
     <message>
-        <location line="-1956"/>
-        <location line="+1193"/>
+        <location line="-1961"/>
+        <location line="+1198"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>Paieška</translation>
     </message>
     <message>
-        <location line="-1021"/>
+        <location line="-1026"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Sveiki atvykę į Katalog 3. Naujienomis, klausimais ir atsiliepimais dalijamasi projekto diskusijose:</translation>
     </message>
@@ -1600,7 +1597,7 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>1- Pasirinkite visą diską arba aplanką, &lt;br/&gt;2- pasirinkite parinktis ir &lt;br/&gt;3- spustelėkite &apos;Sukurti&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+672"/>
+        <location line="+677"/>
         <source>Name</source>
         <translation>Pavadinimas</translation>
     </message>
@@ -1761,8 +1758,8 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Nepavyko sukurti katalogo: </translation>
     </message>
     <message>
-        <location line="-1602"/>
-        <location line="+1586"/>
+        <location line="-1607"/>
+        <location line="+1591"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Sukurti</translation>
@@ -1878,200 +1875,148 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+2347"/>
         <source>Include Checksum</source>
-        <translation>Įtraukti kontrolinę sumą</translation>
+        <translation type="vanished">Įtraukti kontrolinę sumą</translation>
     </message>
     <message>
-        <location line="+525"/>
-        <location line="+46"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1121"/>
-        <location line="+544"/>
-        <location line="+15"/>
-        <location line="+22"/>
         <source>Verify Checksums</source>
-        <translation>Patikrinti kontrolines sumas</translation>
+        <translation type="vanished">Patikrinti kontrolines sumas</translation>
     </message>
     <message>
-        <location line="-45"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+76"/>
-        <location line="+7"/>
         <source>Loading</source>
-        <translation>Įkeliama</translation>
+        <translation type="vanished">Įkeliama</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>files</source>
-        <translation>failai</translation>
+        <translation type="vanished">failai</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>No checksums to verify.</source>
-        <translation>Nėra kontrolinių sumų patikrinimui.</translation>
+        <translation type="vanished">Nėra kontrolinių sumų patikrinimui.</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Verify checksums for %1 files?</source>
-        <translation>Patikrinti %1 failų kontrolines sumas?</translation>
+        <translation type="vanished">Patikrinti %1 failų kontrolines sumas?</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Verifying</source>
-        <translation>Tikrinama</translation>
+        <translation type="vanished">Tikrinama</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location line="+5"/>
         <source>Verified:</source>
-        <translation>Patikrinta:</translation>
+        <translation type="vanished">Patikrinta:</translation>
     </message>
     <message>
-        <location line="-4"/>
         <source>All checksums match.</source>
-        <translation>Visos kontrolinės sumos sutampa.</translation>
+        <translation type="vanished">Visos kontrolinės sumos sutampa.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Mismatches:</source>
-        <translation>Nesutampa:</translation>
+        <translation type="vanished">Nesutampa:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Missing:</source>
-        <translation>Trūksta:</translation>
+        <translation type="vanished">Trūksta:</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Mismatched files:</source>
-        <translation>Nesutampantys failai:</translation>
+        <translation type="vanished">Nesutampantys failai:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Missing files:</source>
-        <translation>Trūkstami failai:</translation>
+        <translation type="vanished">Trūkstami failai:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+8123"/>
         <source>Include File Type</source>
-        <translation>Įtraukti failo tipą</translation>
+        <translation type="vanished">Įtraukti failo tipą</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+254"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-864"/>
         <source>Copy Checksum</source>
-        <translation>Kopijuoti kontrolinę sumą</translation>
+        <translation type="vanished">Kopijuoti kontrolinę sumą</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-8"/>
         <source>Calculate Checksum</source>
-        <translation>Apskaičiuoti kontrolinę sumą</translation>
+        <translation type="vanished">Apskaičiuoti kontrolinę sumą</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+13"/>
         <source>Verify Checksum</source>
-        <translation>Patikrinti kontrolinę sumą</translation>
+        <translation type="vanished">Patikrinti kontrolinę sumą</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1246"/>
         <source>Verifying checksum...</source>
-        <translation>Tikrinama kontrolinė suma...</translation>
+        <translation type="vanished">Tikrinama kontrolinė suma...</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+58"/>
-        <location line="+68"/>
         <source>Checksum saved to database.</source>
-        <translation>Kontrolinė suma išsaugota duomenų bazėje.</translation>
+        <translation type="vanished">Kontrolinė suma išsaugota duomenų bazėje.</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Checksums match.</source>
-        <translation>Kontrolinės sumos sutampa.</translation>
+        <translation type="vanished">Kontrolinės sumos sutampa.</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location line="+122"/>
         <source>Copy to Clipboard</source>
-        <translation>Kopijuoti į iškarpinę</translation>
+        <translation type="vanished">Kopijuoti į iškarpinę</translation>
     </message>
     <message>
-        <location line="-100"/>
         <source>Checksums do not match.</source>
-        <translation>Kontrolinės sumos nesutampa.</translation>
+        <translation type="vanished">Kontrolinės sumos nesutampa.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Expected:</source>
-        <translation>Tikėtasi:</translation>
+        <translation type="vanished">Tikėtasi:</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Actual:</source>
-        <translation>Faktinis:</translation>
+        <translation type="vanished">Faktinis:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Update Checksum</source>
-        <translation>Atnaujinti kontrolinę sumą</translation>
+        <translation type="vanished">Atnaujinti kontrolinę sumą</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>File not found:</source>
-        <translation>Failas nerastas:</translation>
+        <translation type="vanished">Failas nerastas:</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Calculating checksum...</source>
-        <translation>Skaičiuojama kontrolinė suma...</translation>
+        <translation type="vanished">Skaičiuojama kontrolinė suma...</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Checksum calculation failed.</source>
-        <translation>Kontrolinės sumos skaičiavimas nepavyko.</translation>
+        <translation type="vanished">Kontrolinės sumos skaičiavimas nepavyko.</translation>
     </message>
     <message>
         <source>Invalid database hostname.</source>
         <translation type="vanished">Netinkamas duomenų bazės pagrindinio kompiuterio vardas.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+124"/>
         <source>Invalid hostname.</source>
-        <translation>Netinkamas pagrindinio kompiuterio vardas.</translation>
+        <translation type="vanished">Netinkamas pagrindinio kompiuterio vardas.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only local or private network allowed.</source>
-        <translation>Leidžiamas tik vietinis arba privatus tinklas.</translation>
+        <translation type="vanished">Leidžiamas tik vietinis arba privatus tinklas.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Valid:</source>
-        <translation>Tinkamas:</translation>
+        <translation type="vanished">Tinkamas:</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Private network connection</source>
-        <translation>Privataus tinklo ryšys</translation>
+        <translation type="vanished">Privataus tinklo ryšys</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your data will be sent to this network database.</source>
-        <translation>Jūsų duomenys bus išsiųsti į šią tinklo duomenų bazę.</translation>
+        <translation type="vanished">Jūsų duomenys bus išsiųsti į šią tinklo duomenų bazę.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1987"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+1"/>
         <source>Continue?</source>
-        <translation>Tęsti?</translation>
+        <translation type="vanished">Tęsti?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+549"/>
         <source>This collection was created with Katalog version %1, which is no longer supported.&lt;br/&gt;&lt;br/&gt;To convert it, open it with Katalog 2.10 first.&lt;br/&gt;&lt;br/&gt;Please select a different collection folder.</source>
-        <translation>Ši kolekcija buvo sukurta su Katalog versija %1, kuri nebėra palaikoma.&lt;br/&gt;&lt;br/&gt;Norėdami konvertuoti, pirmiausia atidarykite jį su Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Pasirinkite kitą katalogo aplanką.</translation>
+        <translation type="vanished">Ši kolekcija buvo sukurta su Katalog versija %1, kuri nebėra palaikoma.&lt;br/&gt;&lt;br/&gt;Norėdami konvertuoti, pirmiausia atidarykite jį su Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Pasirinkite kitą katalogo aplanką.</translation>
     </message>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
@@ -2085,104 +2030,68 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Kontrolinės sumos apskaičiuotos</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5542"/>
-        <location line="+737"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1324"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+141"/>
         <location filename="../core/search.cpp" line="+251"/>
         <source>Checksum</source>
         <translation>Kontrolinė suma</translation>
     </message>
     <message>
+        <location line="+1"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Checksum Date</source>
         <translation>Kontrolinės sumos data</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-614"/>
         <source>Within selected device</source>
-        <translation>Pasirinktame įrenginyje</translation>
+        <translation type="vanished">Pasirinktame įrenginyje</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Compare two devices</source>
-        <translation>Palyginti du įrenginius</translation>
+        <translation type="vanished">Palyginti du įrenginius</translation>
     </message>
     <message>
-        <location line="+170"/>
-        <location line="+521"/>
         <source>compared to</source>
-        <translation>palyginti su</translation>
+        <translation type="vanished">palyginti su</translation>
     </message>
     <message>
-        <location line="-208"/>
         <source>and</source>
-        <translation>ir</translation>
+        <translation type="vanished">ir</translation>
     </message>
     <message>
-        <location line="+2778"/>
-        <location line="+2135"/>
         <source>Include files checksum</source>
-        <translation>Įtraukti failų kontrolines sumas</translation>
+        <translation type="vanished">Įtraukti failų kontrolines sumas</translation>
     </message>
     <message>
-        <location line="-202"/>
         <source>Stop the cataloging (no data will be saved)</source>
-        <translation>Sustabdyti katalogavimą (duomenys nebus išsaugoti)</translation>
+        <translation type="vanished">Sustabdyti katalogavimą (duomenys nebus išsaugoti)</translation>
     </message>
     <message>
-        <location line="+1254"/>
-        <location line="+52"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+95"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+448"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+409"/>
-        <location line="+176"/>
-        <location line="+154"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+38"/>
-        <location line="+30"/>
         <source>Backup</source>
-        <translation>Atsarginė kopija</translation>
+        <translation type="vanished">Atsarginė kopija</translation>
     </message>
     <message>
-        <location line="-867"/>
-        <location line="+872"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-128"/>
-        <location line="+19"/>
-        <location line="+41"/>
-        <location line="+68"/>
         <source>Archive</source>
-        <translation>Archyvas</translation>
+        <translation type="vanished">Archyvas</translation>
     </message>
     <message>
-        <location line="-851"/>
         <source>Generate Profile</source>
-        <translation>Generuoti profilį</translation>
+        <translation type="vanished">Generuoti profilį</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Only selected</source>
-        <translation>Tik pasirinkti</translation>
+        <translation type="vanished">Tik pasirinkti</translation>
     </message>
     <message>
         <source>Copy file checksum</source>
         <translation type="vanished">Kopijuoti failo kontrolinę sumą</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+295"/>
-        <location line="+29"/>
         <source>No backup links found.</source>
-        <translation>Nerasta atsarginių kopijų nuorodų.</translation>
+        <translation type="vanished">Nerasta atsarginių kopijų nuorodų.</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Backup profile created.</source>
-        <translation>Atsarginės kopijos profilis sukurtas.</translation>
+        <translation type="vanished">Atsarginės kopijos profilis sukurtas.</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
@@ -2242,37 +2151,25 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Indeksuota</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+313"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-210"/>
+        <location line="-210"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+441"/>
         <source>File Types Updated</source>
         <translation>Failų tipai atnaujinti</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-170"/>
+        <location line="-170"/>
         <location line="+157"/>
         <source>Counted</source>
         <translation>Suskaičiuota</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-802"/>
         <location filename="../core/searchprogressmanager.cpp" line="+85"/>
         <source>Paused</source>
         <translation>Pristabdyta</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+922"/>
-        <location line="+4"/>
-        <location line="+30"/>
-        <location line="+54"/>
-        <location line="+25"/>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1434"/>
-        <location line="+23"/>
         <location line="+27"/>
-        <location line="+21"/>
-        <location filename="../core/searchprogressmanager.cpp" line="+27"/>
         <location line="+24"/>
         <location line="+18"/>
         <location line="+34"/>
@@ -2280,16 +2177,6 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Įvertinta</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-105"/>
-        <location line="+436"/>
-        <location line="+128"/>
-        <location line="+101"/>
-        <location line="+135"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-37"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-49"/>
-        <location line="+48"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+285"/>
-        <location line="+36"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-107"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+166"/>
         <location filename="../core/searchprogressmanager.cpp" line="-13"/>
@@ -2297,169 +2184,121 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Užbaigta</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+361"/>
         <source>Used Space</source>
-        <translation>Naudojama vieta</translation>
+        <translation type="vanished">Naudojama vieta</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-345"/>
-        <location line="+109"/>
-        <location line="+101"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-76"/>
+        <location line="-76"/>
         <source>Cancelled</source>
         <translation>Atšaukta</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-19"/>
-        <location line="+21"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="+18"/>
+        <location line="+18"/>
         <location line="+154"/>
         <location filename="../core/searchjobstoppable.cpp" line="+38"/>
         <source>Loaded</source>
         <translation>Įkelta</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+429"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-23"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-71"/>
-        <location line="+54"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-89"/>
-        <location line="+15"/>
-        <location line="+64"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-24"/>
+        <location line="-24"/>
         <location filename="../core/searchprogressmanager.cpp" line="-98"/>
         <source>In Progress</source>
         <translation>Vykdoma</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-127"/>
-        <location filename="../core/catalogprogressmanager.cpp" line="-36"/>
+        <location line="-36"/>
         <source>Stopped</source>
         <translation>Sustabdyta</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+410"/>
         <source>MIME Verification Complete</source>
-        <translation>MIME patikrinimas baigtas</translation>
+        <translation type="vanished">MIME patikrinimas baigtas</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Open Report</source>
-        <translation>Atidaryti ataskaitą</translation>
+        <translation type="vanished">Atidaryti ataskaitą</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-431"/>
         <source>Hidden</source>
-        <translation>Paslėptas</translation>
+        <translation type="vanished">Paslėptas</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Metadata</source>
-        <translation>Metaduomenys</translation>
+        <translation type="vanished">Metaduomenys</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5645"/>
         <source>File metadata</source>
-        <translation>Failo metaduomenys</translation>
+        <translation type="vanished">Failo metaduomenys</translation>
     </message>
     <message>
-        <location line="+279"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+274"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-6"/>
         <location filename="../core/search.cpp" line="-9"/>
         <source>Height</source>
         <translation>Aukštis</translation>
     </message>
     <message>
-        <location line="+169"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-1"/>
+        <location line="-1"/>
         <location filename="../core/search.cpp" line="-1"/>
         <source>Width</source>
         <translation>Plotis</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Duration</source>
         <translation>Trukmė</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+73"/>
         <source>HH:mm:ss</source>
-        <translation>HH:mm:ss</translation>
+        <translation type="vanished">HH:mm:ss</translation>
     </message>
     <message>
-        <location line="+1592"/>
-        <location line="+2076"/>
         <source>Include files metadata</source>
-        <translation>Įtraukti failų metaduomenis</translation>
+        <translation type="vanished">Įtraukti failų metaduomenis</translation>
     </message>
     <message>
-        <location line="-1301"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Detect actual MIME types and identify mismatches (long process)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Aptikti tikrus MIME tipus ir nustatyti neatitikimus (ilgas procesas)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Aptikti tikrus MIME tipus ir nustatyti neatitikimus (ilgas procesas)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Verify MIME types</source>
-        <translation>Patikrinti MIME tipus</translation>
+        <translation type="vanished">Patikrinti MIME tipus</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+502"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Other</source>
-        <translation>Kita</translation>
+        <translation type="vanished">Kita</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+12"/>
-        <location line="+34"/>
-        <location line="+8"/>
-        <location line="+15"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+697"/>
-        <location line="+1"/>
         <source>None</source>
-        <translation>Nėra</translation>
+        <translation type="vanished">Nėra</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-658"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-957"/>
         <source>Show extended metadata (JSON)</source>
-        <translation>Rodyti išplėstinius metaduomenis (JSON)</translation>
+        <translation type="vanished">Rodyti išplėstinius metaduomenis (JSON)</translation>
     </message>
     <message>
-        <location line="+655"/>
+        <location line="-3"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>MIME Type</source>
         <translation>MIME tipas</translation>
     </message>
     <message>
-        <location line="+4"/>
         <location filename="../core/search.cpp" line="+4"/>
         <source>Video Width</source>
         <translation>Vaizdo įrašo plotis</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Video Height</source>
         <translation>Vaizdo įrašo aukštis</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../core/search.cpp" line="+1"/>
         <source>Audio Duration</source>
         <translation>Garso trukmė</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="+4"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Artist</source>
         <translation>Atlikėjas</translation>
@@ -2477,81 +2316,60 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Pavadinimas</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-250"/>
-        <location line="+8"/>
         <source>Copy JSON</source>
-        <translation>Kopijuoti JSON</translation>
+        <translation type="vanished">Kopijuoti JSON</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-47"/>
-        <location line="+16"/>
-        <location line="+32"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-3"/>
         <source>Copied</source>
-        <translation>Nukopijuota</translation>
+        <translation type="vanished">Nukopijuota</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+8"/>
         <source>Close</source>
-        <translation>Uždaryti</translation>
+        <translation type="vanished">Uždaryti</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>File Property</source>
-        <translation>Failo savybė</translation>
+        <translation type="vanished">Failo savybė</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Value</source>
-        <translation>Reikšmė</translation>
+        <translation type="vanished">Reikšmė</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-517"/>
         <source>The folder does not exist. Create it?</source>
-        <translation>Aplankas neegzistuoja. Sukurti jį?</translation>
+        <translation type="vanished">Aplankas neegzistuoja. Sukurti jį?</translation>
     </message>
     <message>
-        <location line="+87"/>
         <source>Invalid Collection Folder</source>
-        <translation>Netinkamas kolekcijos aplankas</translation>
+        <translation type="vanished">Netinkamas kolekcijos aplankas</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;Selected folder: &lt;i&gt;%1&lt;/i&gt;</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Pasirinktas aplankas: &lt;i&gt;%1&lt;/i&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Pasirinktas aplankas: &lt;i&gt;%1&lt;/i&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>&lt;br/&gt;&lt;br/&gt;For your first collection, please choose a suitable folder.</source>
-        <translation>&lt;br/&gt;&lt;br/&gt;Pirmajai kolekcijai pasirinkite tinkamą aplanką.</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Pirmajai kolekcijai pasirinkite tinkamą aplanką.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create New Collection Here</source>
-        <translation>Sukurti naują kolekciją čia</translation>
+        <translation type="vanished">Sukurti naują kolekciją čia</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+9"/>
         <source>Select Different Folder</source>
-        <translation>Pasirinkti kitą aplanką</translation>
+        <translation type="vanished">Pasirinkti kitą aplanką</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+9"/>
         <source>Use Application Folder</source>
-        <translation>Naudoti programos aplanką</translation>
+        <translation type="vanished">Naudoti programos aplanką</translation>
     </message>
     <message>
         <source>MIME Type Only</source>
         <translation type="vanished">Tik MIME tipas</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-77"/>
-        <location line="+12"/>
         <source>Media Basic</source>
-        <translation>Medija pagrindinė</translation>
+        <translation type="vanished">Medija pagrindinė</translation>
     </message>
     <message>
         <source>Extended Custom</source>
@@ -2562,69 +2380,49 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation type="vanished">Išplėstinė pilna</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Media Extended</source>
-        <translation>Medija išplėstinė</translation>
+        <translation type="vanished">Medija išplėstinė</translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+12"/>
         <source>Full Extended</source>
-        <translation>Pilna išplėstinė</translation>
+        <translation type="vanished">Pilna išplėstinė</translation>
     </message>
     <message>
-        <location filename="../core/device.cpp" line="+784"/>
+        <location filename="../core/device.cpp" line="+806"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
         <translation>Ar norite &lt;span style=&apos;color: red&apos;;&gt;ištrinti&lt;/span&gt; šį %1 įrenginį?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+789"/>
-        <location line="+38"/>
         <source>Catalogs updated:&lt;b&gt; %1 &lt;/b&gt;(%2 skipped)</source>
-        <translation>Katalogai atnaujinti:&lt;b&gt; %1 &lt;/b&gt;(%2 praleista)</translation>
+        <translation type="vanished">Katalogai atnaujinti:&lt;b&gt; %1 &lt;/b&gt;(%2 praleista)</translation>
     </message>
     <message>
-        <location line="-14"/>
         <source>Virtual device updated: </source>
-        <translation>Virtualus įrenginys atnaujintas: </translation>
+        <translation type="vanished">Virtualus įrenginys atnaujintas: </translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1331"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click: Stop immediately (hard stop)&lt;/p&gt;&lt;p&gt;Ctrl+Click: Stop after current catalog (gentle stop)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Spustelėjimas: Stabdyti nedelsiant (griežtas stabdymas)&lt;/p&gt;&lt;p&gt;Ctrl+Spustelėjimas: Stabdyti po dabartinio katalogo (švelnus stabdymas)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Spustelėjimas: Stabdyti nedelsiant (griežtas stabdymas)&lt;/p&gt;&lt;p&gt;Ctrl+Spustelėjimas: Stabdyti po dabartinio katalogo (švelnus stabdymas)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>The source directory does not exist.</source>
         <translation type="vanished">Šaltinio katalogas neegzistuoja.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="+77"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-228"/>
         <source>The source folder does not contain any file.&lt;br/&gt;This could mean that the source is empty or the device is not mounted to this folder.&lt;br/&gt;Do you want to save it anyway (the catalog would be empty)?</source>
-        <translation>Šaltinio aplankas neturi jokių failų.&lt;br/&gt;Tai gali reikšti, kad šaltinis tuščias arba įrenginys neprijungtas prie šio aplanko.&lt;br/&gt;Ar norite jį išsaugoti vis tiek (katalogas būtų tuščias)?</translation>
+        <translation type="vanished">Šaltinio aplankas neturi jokių failų.&lt;br/&gt;Tai gali reikšti, kad šaltinis tuščias arba įrenginys neprijungtas prie šio aplanko.&lt;br/&gt;Ar norite jį išsaugoti vis tiek (katalogas būtų tuščias)?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+81"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2917"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-483"/>
-        <location line="+117"/>
-        <location line="+72"/>
-        <location line="+136"/>
-        <location line="+116"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+246"/>
-        <location line="+40"/>
         <source>A device operation is already running.</source>
-        <translation>Įrenginio operacija jau vykdoma.</translation>
+        <translation type="vanished">Įrenginio operacija jau vykdoma.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1796"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+901"/>
         <source>Operation cancelled</source>
         <translation>Operacija atšaukta</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-934"/>
+        <location line="-934"/>
         <source>Invalid storage device</source>
         <translation>Netinkamas saugyklos įrenginys</translation>
     </message>
@@ -2654,25 +2452,10 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Stabdoma po dabartinio katalogo užbaigimo...</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5498"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+867"/>
-        <location line="+6"/>
         <source>Katalog</source>
-        <translation>Katalogas</translation>
+        <translation type="vanished">Katalogas</translation>
     </message>
     <message>
-        <location line="+667"/>
-        <location line="+360"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-94"/>
-        <location line="+37"/>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-434"/>
-        <location line="+20"/>
-        <location line="+30"/>
-        <location line="+150"/>
-        <location line="+53"/>
-        <location line="+316"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-1"/>
         <location line="+53"/>
         <location line="+45"/>
@@ -2680,302 +2463,180 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Paieška</translation>
     </message>
     <message>
-        <location line="-357"/>
         <source>Search for files or folders</source>
-        <translation>Ieškoti failų ar aplankų</translation>
+        <translation type="vanished">Ieškoti failų ar aplankų</translation>
     </message>
     <message>
-        <location line="+3110"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="+84"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Text</source>
-        <translation>Tekstas</translation>
+        <translation type="vanished">Tekstas</translation>
     </message>
     <message>
-        <location line="-2844"/>
         <source>Paste the text from the clipboard</source>
-        <translation>Įklijuoti tekstą iš iškarpinės</translation>
+        <translation type="vanished">Įklijuoti tekstą iš iškarpinės</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Get the text from the clipboard</source>
-        <translation>Gauti tekstą iš iškarpinės</translation>
+        <translation type="vanished">Gauti tekstą iš iškarpinės</translation>
     </message>
     <message>
-        <location line="+82"/>
-        <location line="+31"/>
         <source>Launch the search of files.</source>
-        <translation>Pradėti failų paiešką.</translation>
+        <translation type="vanished">Pradėti failų paiešką.</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>with</source>
-        <translation>su</translation>
+        <translation type="vanished">su</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+368"/>
         <source>All Words</source>
-        <translation>Visi žodžiai</translation>
+        <translation type="vanished">Visi žodžiai</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Exact Phrase</source>
-        <translation>Tiksli frazė</translation>
+        <translation type="vanished">Tiksli frazė</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Begins With</source>
-        <translation>Prasideda</translation>
+        <translation type="vanished">Prasideda</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Any Word</source>
-        <translation>Bet kuris žodis</translation>
+        <translation type="vanished">Bet kuris žodis</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>in</source>
-        <translation>į</translation>
+        <translation type="vanished">į</translation>
     </message>
     <message>
-        <location line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>File names or Folder paths</source>
-        <translation>Failų pavadinimai ar aplankų keliai</translation>
+        <translation type="vanished">Failų pavadinimai ar aplankų keliai</translation>
     </message>
     <message>
-        <location line="-5"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-5"/>
-        <location line="+4"/>
-        <location line="+1015"/>
         <source>File names only</source>
-        <translation>Tik failų pavadinimai</translation>
+        <translation type="vanished">Tik failų pavadinimai</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1013"/>
         <source>Folder path only</source>
-        <translation>Tik aplanko kelias</translation>
+        <translation type="vanished">Tik aplanko kelias</translation>
     </message>
     <message>
-        <location line="+3328"/>
         <source>Choose to only show folders as results</source>
-        <translation>Pasirinkti rodyti tik aplankus rezultatuose</translation>
+        <translation type="vanished">Pasirinkti rodyti tik aplankus rezultatuose</translation>
     </message>
     <message>
-        <location line="-3902"/>
         <source>Reset all criteria to default values, and clear previous results.</source>
-        <translation>Atstatyti visus kriterijus į numatytas reikšmes ir išvalyti ankstesnius rezultatus.</translation>
+        <translation type="vanished">Atstatyti visus kriterijus į numatytas reikšmes ir išvalyti ankstesnius rezultatus.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+4545"/>
         <source>Reset</source>
-        <translation>Atstatyti</translation>
+        <translation type="vanished">Atstatyti</translation>
     </message>
     <message>
-        <location line="+5672"/>
         <source>Port</source>
-        <translation>Prievadas</translation>
+        <translation type="vanished">Prievadas</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2498"/>
         <source>Password</source>
-        <translation>Slaptažodis</translation>
+        <translation type="vanished">Slaptažodis</translation>
     </message>
     <message>
-        <location line="-583"/>
         <source>Database File Path</source>
-        <translation>Duomenų bazės failo kelias</translation>
+        <translation type="vanished">Duomenų bazės failo kelias</translation>
     </message>
     <message>
-        <location line="+429"/>
-        <location line="+748"/>
         <source>Data mode</source>
-        <translation>Duomenų režimas</translation>
+        <translation type="vanished">Duomenų režimas</translation>
     </message>
     <message>
-        <location line="-735"/>
-        <location line="+743"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+332"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-266"/>
         <source>File</source>
-        <translation>Failas</translation>
+        <translation type="vanished">Failas</translation>
     </message>
     <message>
-        <location line="-9783"/>
-        <location line="+652"/>
-        <location line="+709"/>
-        <location line="+725"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-53"/>
-        <location line="+143"/>
-        <location line="+384"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-31"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-244"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-10"/>
         <location filename="../core/search.cpp" line="-18"/>
         <source>Size</source>
         <translation>Dydis</translation>
     </message>
     <message>
-        <location line="-3679"/>
-        <location line="+5261"/>
         <source>Device tree</source>
-        <translation>Įrenginių medis</translation>
+        <translation type="vanished">Įrenginių medis</translation>
     </message>
     <message>
-        <location line="-4923"/>
         <source>Reload all collection&apos;s data</source>
-        <translation>Perkrauti visus kolekcijos duomenis</translation>
+        <translation type="vanished">Perkrauti visus kolekcijos duomenis</translation>
     </message>
     <message>
-        <location line="+1277"/>
-        <location line="+346"/>
-        <location line="+1774"/>
-        <location line="+169"/>
-        <location line="+220"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="vanished">&gt;</translation>
     </message>
     <message>
-        <location line="-2459"/>
         <source>File size unit for minimum value</source>
-        <translation>Failo dydžio vienetas mažiausiai reikšmei</translation>
+        <translation type="vanished">Failo dydžio vienetas mažiausiai reikšmei</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location line="+328"/>
-        <location line="+1773"/>
-        <location line="+169"/>
-        <location line="+227"/>
         <source>&lt;</source>
-        <translation>&lt;</translation>
+        <translation type="vanished">&lt;</translation>
     </message>
     <message>
-        <location line="-2450"/>
         <source>File size unit for maximum value</source>
-        <translation>Failo dydžio vienetas didžiausiai reikšmei</translation>
+        <translation type="vanished">Failo dydžio vienetas didžiausiai reikšmei</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <location line="+4277"/>
-        <location line="+3820"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-95"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1530"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
         <source>Type</source>
-        <translation>Tipas</translation>
+        <translation type="vanished">Tipas</translation>
     </message>
     <message>
-        <location line="-8066"/>
         <source>Select the type of files</source>
-        <translation>Pasirinkti failų tipą</translation>
+        <translation type="vanished">Pasirinkti failų tipą</translation>
     </message>
     <message>
-        <location line="+5622"/>
         <source>Catalog Parameters</source>
-        <translation>Katalogo parametrai</translation>
+        <translation type="vanished">Katalogo parametrai</translation>
     </message>
     <message>
-        <location line="+923"/>
         <source>Global Parameters</source>
-        <translation>Globalūs parametrai</translation>
+        <translation type="vanished">Globalūs parametrai</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>Excluded from all catalogs</source>
-        <translation>Pašalinta iš visų katalogų</translation>
+        <translation type="vanished">Pašalinta iš visų katalogų</translation>
     </message>
     <message>
-        <location line="+533"/>
         <source>BackUp &amp; Archive Links for device</source>
-        <translation>Atsarginės kopijos &amp; archyvo nuorodos įrenginiui</translation>
+        <translation type="vanished">Atsarginės kopijos &amp; archyvo nuorodos įrenginiui</translation>
     </message>
     <message>
-        <location line="+39"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-6"/>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-33"/>
-        <location line="+19"/>
-        <location line="+11"/>
-        <location line="+91"/>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+964"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+108"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+9"/>
-        <location line="+1"/>
-        <location line="+62"/>
-        <location line="+2"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location line="+4"/>
-        <location line="+1"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1110"/>
-        <location line="+1"/>
         <source>All</source>
-        <translation>Visi</translation>
+        <translation type="vanished">Visi</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-129"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Audio</source>
-        <translation>Garso įrašas</translation>
+        <translation type="vanished">Garso įrašas</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Image</source>
-        <translation>Vaizdas</translation>
+        <translation type="vanished">Vaizdas</translation>
     </message>
     <message>
-        <location line="-28"/>
-        <location line="+19"/>
-        <location line="+11"/>
         <source>Video</source>
-        <translation>Vaizdo įrašas</translation>
+        <translation type="vanished">Vaizdo įrašas</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4563"/>
         <source>only list folders in results</source>
-        <translation>tik išvardinti aplankus rezultatuose</translation>
+        <translation type="vanished">tik išvardinti aplankus rezultatuose</translation>
     </message>
     <message>
-        <location line="+354"/>
-        <location line="+3"/>
         <source>Define which batch process to execute on all results</source>
-        <translation>Apibrėžti, kurį paketinį procesą vykdyti su visais rezultatais</translation>
+        <translation type="vanished">Apibrėžti, kurį paketinį procesą vykdyti su visais rezultatais</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+300"/>
         <source>Export Results</source>
-        <translation>Eksportuoti rezultatus</translation>
+        <translation type="vanished">Eksportuoti rezultatus</translation>
     </message>
     <message>
-        <location line="-221"/>
         <source>Show/Hide Catalogs with results</source>
-        <translation>Rodyti/Slėpti katalogus su rezultatais</translation>
+        <translation type="vanished">Rodyti/Slėpti katalogus su rezultatais</translation>
     </message>
     <message>
-        <location line="+101"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+473"/>
-        <location line="+50"/>
-        <location line="+24"/>
-        <location line="+24"/>
-        <location line="+33"/>
-        <location line="+21"/>
-        <location line="+25"/>
-        <location line="+4"/>
         <location filename="../core/searchprogressmanager.cpp" line="-80"/>
         <location line="+69"/>
         <location line="+32"/>
@@ -2983,91 +2644,34 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Rasti failai</translation>
     </message>
     <message>
-        <location line="+24"/>
-        <location line="+46"/>
-        <location line="+647"/>
-        <location line="+38"/>
-        <location line="+26"/>
-        <location line="+26"/>
-        <location line="+978"/>
-        <location line="+35"/>
-        <location line="+35"/>
-        <location line="+472"/>
-        <location line="+90"/>
-        <location line="+50"/>
-        <location line="+1957"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+28"/>
-        <location line="+21"/>
-        <location line="+169"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+35"/>
-        <location line="+21"/>
-        <location line="+21"/>
-        <location line="+21"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="vanished">0</translation>
     </message>
     <message>
-        <location line="-3120"/>
-        <location line="+347"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-16"/>
         <source>Catalogs</source>
-        <translation>Katalogai</translation>
+        <translation type="vanished">Katalogai</translation>
     </message>
     <message>
-        <location line="-312"/>
-        <location line="+2154"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-30"/>
         <source>Total File Size</source>
-        <translation>Bendras failų dydis</translation>
+        <translation type="vanished">Bendras failų dydis</translation>
     </message>
     <message>
-        <location line="-2119"/>
         <source>Total Number of Files</source>
-        <translation>Bendras failų skaičius</translation>
+        <translation type="vanished">Bendras failų skaičius</translation>
     </message>
     <message>
-        <location line="-1201"/>
         <source>All active</source>
-        <translation>Visi aktyvūs</translation>
+        <translation type="vanished">Visi aktyvūs</translation>
     </message>
     <message>
-        <location line="+1289"/>
-        <location line="+4718"/>
-        <location line="+55"/>
-        <location line="+10"/>
         <source>Import</source>
-        <translation>Importuoti</translation>
+        <translation type="vanished">Importuoti</translation>
     </message>
     <message>
-        <location line="-4455"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-425"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-327"/>
-        <location line="+21"/>
-        <location line="+18"/>
-        <location line="+18"/>
-        <location line="+14"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-166"/>
         <source>Explore</source>
-        <translation>Naršyti</translation>
+        <translation type="vanished">Naršyti</translation>
     </message>
     <message>
-        <location line="-1801"/>
-        <location line="+991"/>
-        <location line="+5272"/>
-        <location line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-269"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-27"/>
-        <location line="+119"/>
-        <location line="+72"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="-102"/>
-        <location line="+36"/>
-        <location line="+40"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3076,45 +2680,22 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Atnaujinti</translation>
     </message>
     <message>
-        <location line="-1197"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-149"/>
-        <location line="+103"/>
-        <location line="+71"/>
         <source>Edit</source>
-        <translation>Redaguoti</translation>
+        <translation type="vanished">Redaguoti</translation>
     </message>
     <message>
-        <location line="-5394"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1166"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+44"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+68"/>
         <source>Delete</source>
-        <translation>Ištrinti</translation>
+        <translation type="vanished">Ištrinti</translation>
     </message>
     <message>
-        <location line="+2112"/>
         <source>Explore a catalog</source>
-        <translation>Naršyti katalogą</translation>
+        <translation type="vanished">Naršyti katalogą</translation>
     </message>
     <message>
-        <location line="-7034"/>
-        <location line="+7387"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+6"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+255"/>
         <source>Catalog</source>
-        <translation>Katalogas</translation>
+        <translation type="vanished">Katalogas</translation>
     </message>
     <message>
-        <location line="+799"/>
-        <location line="+3263"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+733"/>
-        <location line="+143"/>
-        <location line="+297"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-938"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+3"/>
         <location filename="../core/search.cpp" line="+6"/>
         <source>Path</source>
         <translation>Kelias</translation>
@@ -3124,199 +2705,138 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation type="vanished">Katalogai</translation>
     </message>
     <message>
-        <location line="-11137"/>
-        <location line="+11324"/>
         <source>Show/Hide Filters</source>
-        <translation>Rodyti/Slėpti filtrus</translation>
+        <translation type="vanished">Rodyti/Slėpti filtrus</translation>
     </message>
     <message>
-        <location line="-11704"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1140"/>
         <source>Virtual</source>
-        <translation>Virtualus</translation>
+        <translation type="vanished">Virtualus</translation>
     </message>
     <message>
-        <location line="+761"/>
-        <location line="+832"/>
-        <location line="+1963"/>
-        <location line="+937"/>
         <source>Use the criteria in the Search</source>
-        <translation>Naudoti paieškos kriterijus</translation>
+        <translation type="vanished">Naudoti paieškos kriterijus</translation>
     </message>
     <message>
-        <location line="-3672"/>
         <source>Clear the search text</source>
-        <translation>Išvalyti paieškos tekstą</translation>
+        <translation type="vanished">Išvalyti paieškos tekstą</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location line="+4443"/>
-        <location line="+2463"/>
         <source>Stop</source>
-        <translation>Sustabdyti</translation>
+        <translation type="vanished">Sustabdyti</translation>
     </message>
     <message>
-        <location line="-6706"/>
         <source>Regex</source>
-        <translation>Regex</translation>
+        <translation type="vanished">Regex</translation>
     </message>
     <message>
-        <location line="+3799"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-74"/>
         <source>Select...</source>
-        <translation>Pasirinkti...</translation>
+        <translation type="vanished">Pasirinkti...</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+29"/>
         <source>Rename (KRename)</source>
-        <translation>Pervardyti (KRename)</translation>
+        <translation type="vanished">Pervardyti (KRename)</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-729"/>
-        <location line="+735"/>
         <source>Move to Trash</source>
-        <translation>Perkelti į šiukšlinę</translation>
+        <translation type="vanished">Perkelti į šiukšlinę</translation>
     </message>
     <message>
-        <location line="+28"/>
         <source>Run process on all results</source>
-        <translation>Vykdyti procesą su visais rezultatais</translation>
+        <translation type="vanished">Vykdyti procesą su visais rezultatais</translation>
     </message>
     <message>
-        <location line="+223"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1330"/>
         <source>Keep last 10</source>
-        <translation>Palikti paskutinius 10</translation>
+        <translation type="vanished">Palikti paskutinius 10</translation>
     </message>
     <message>
-        <location line="+146"/>
         <source>Catalogs list</source>
-        <translation>Katalogų sąrašas</translation>
+        <translation type="vanished">Katalogų sąrašas</translation>
     </message>
     <message>
-        <location line="+505"/>
         <source>The change will be applied only when Saving</source>
-        <translation>Pakeitimas bus pritaikytas tik išsaugojus</translation>
+        <translation type="vanished">Pakeitimas bus pritaikytas tik išsaugojus</translation>
     </message>
     <message>
         <source>Excluded folders from this catalog</source>
         <translation type="vanished">Iš šio katalogo pašalinti aplankai</translation>
     </message>
     <message>
-        <location line="+2639"/>
         <source>Folder path or pattern to exclude</source>
-        <translation>Aplanko kelias arba šablonas, kurį reikia pašalinti</translation>
+        <translation type="vanished">Aplanko kelias arba šablonas, kurį reikia pašalinti</translation>
     </message>
     <message>
-        <location line="-2445"/>
-        <location line="+2083"/>
-        <location line="+393"/>
         <source>Add</source>
-        <translation>Pridėti</translation>
+        <translation type="vanished">Pridėti</translation>
     </message>
     <message>
-        <location line="-2511"/>
-        <location line="+2083"/>
         <source>Exclude folders or files</source>
-        <translation>Išskirti aplankus arba failus</translation>
+        <translation type="vanished">Išskirti aplankus arba failus</translation>
     </message>
     <message>
-        <location line="-1898"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+894"/>
         <source>Comment 1</source>
-        <translation>Komentaras 1</translation>
+        <translation type="vanished">Komentaras 1</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 2</source>
-        <translation>Komentaras 2</translation>
+        <translation type="vanished">Komentaras 2</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Comment 3</source>
-        <translation>Komentaras 3</translation>
+        <translation type="vanished">Komentaras 3</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-6"/>
         <source>Brand</source>
-        <translation>Prekės ženklas</translation>
+        <translation type="vanished">Prekės ženklas</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Model</source>
-        <translation>Modelis</translation>
+        <translation type="vanished">Modelis</translation>
     </message>
     <message>
-        <location line="+396"/>
         <source>&lt;&lt;</source>
-        <translation>&lt;&lt;</translation>
+        <translation type="vanished">&lt;&lt;</translation>
     </message>
     <message>
-        <location line="+79"/>
         <source>Display the *Physical Group* and its related Devices.</source>
-        <translation>Rodyti *Fizinę grupę* ir su ja susijusius įrenginius.</translation>
+        <translation type="vanished">Rodyti *Fizinę grupę* ir su ja susijusius įrenginius.</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Virtual Groups* and their related Devices.</source>
-        <translation>Rodyti *Virtualias grupes* ir su jomis susijusius įrenginius.</translation>
+        <translation type="vanished">Rodyti *Virtualias grupes* ir su jomis susijusius įrenginius.</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Display the *Storage* devices (if unticked, the Catalogs would be hidden too).</source>
-        <translation>Rodyti *Saugyklų* įrenginius (jei nepažymėta, katalogai taip pat bus paslėpti).</translation>
+        <translation type="vanished">Rodyti *Saugyklų* įrenginius (jei nepažymėta, katalogai taip pat bus paslėpti).</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>Display the *Catalog* devices.</source>
-        <translation>Rodyti *Katalogų* įrenginius.</translation>
+        <translation type="vanished">Rodyti *Katalogų* įrenginius.</translation>
     </message>
     <message>
-        <location line="+68"/>
         <source>Create and insert a new Virtual Group device at the top of the hierarchy, and open the Edit panel.</source>
-        <translation>Sukurti ir įterpti naują virtualios grupės įrenginį hierarchijos viršuje ir atidaryti redagavimo skydą.</translation>
+        <translation type="vanished">Sukurti ir įterpti naują virtualios grupės įrenginį hierarchijos viršuje ir atidaryti redagavimo skydą.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Create and insert a new Virtual device under the selected device in the hierarchy, and open the Edit panel.</source>
-        <translation>Sukurti ir įterpti naują virtualų įrenginį po pasirinktu įrenginiu hierarchijoje ir atidaryti redagavimo skydą.</translation>
+        <translation type="vanished">Sukurti ir įterpti naują virtualų įrenginį po pasirinktu įrenginiu hierarchijoje ir atidaryti redagavimo skydą.</translation>
     </message>
     <message>
-        <location line="+120"/>
-        <location line="+2915"/>
         <source>Folders</source>
-        <translation>Aplankai</translation>
+        <translation type="vanished">Aplankai</translation>
     </message>
     <message>
-        <location line="-2825"/>
-        <location line="+1559"/>
-        <location line="+845"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-101"/>
-        <location line="+94"/>
-        <location line="+38"/>
         <source>Number of Files</source>
-        <translation>Failų skaičius</translation>
+        <translation type="vanished">Failų skaičius</translation>
     </message>
     <message>
-        <location line="-2301"/>
         <source>Click to open the file</source>
-        <translation>Spustelėkite norėdami atidaryti failą</translation>
+        <translation type="vanished">Spustelėkite norėdami atidaryti failą</translation>
     </message>
     <message>
-        <location line="+91"/>
         <source>and all subfolders</source>
-        <translation>ir visus poaplankius</translation>
+        <translation type="vanished">ir visus poaplankius</translation>
     </message>
     <message>
-        <location line="+118"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-116"/>
-        <location line="+243"/>
         <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
         <location line="+76"/>
         <location line="+72"/>
@@ -3324,35 +2844,28 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation>Sukurti</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Create a catalog</source>
-        <translation>Sukurti katalogą</translation>
+        <translation type="vanished">Sukurti katalogą</translation>
     </message>
     <message>
-        <location line="+367"/>
         <source>2- </source>
-        <translation>2- </translation>
+        <translation type="vanished">2- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select Content options</source>
-        <translation>Pasirinkti turinio parinktis</translation>
+        <translation type="vanished">Pasirinkti turinio parinktis</translation>
     </message>
     <message>
-        <location line="+1863"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1212"/>
         <source>Replicate folders</source>
-        <translation>Replikuoti aplankus</translation>
+        <translation type="vanished">Replikuoti aplankus</translation>
     </message>
     <message>
-        <location line="+277"/>
         <source>Include empty</source>
-        <translation>Įtraukti tuščius</translation>
+        <translation type="vanished">Įtraukti tuščius</translation>
     </message>
     <message>
-        <location line="+1345"/>
         <source>Images folder</source>
-        <translation>Vaizdų aplankas</translation>
+        <translation type="vanished">Vaizdų aplankas</translation>
     </message>
     <message>
         <source>include File Type</source>
@@ -3371,570 +2884,404 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation type="vanished">Pridėti aplanką išskyrimo</translation>
     </message>
     <message>
-        <location line="-3806"/>
         <source>3- </source>
-        <translation>3- </translation>
+        <translation type="vanished">3- </translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Define &amp; Create catalog</source>
-        <translation>Apibrėžti ir sukurti katalogą</translation>
+        <translation type="vanished">Apibrėžti ir sukurti katalogą</translation>
     </message>
     <message>
-        <location line="+54"/>
         <source>Select Storage</source>
-        <translation>Pasirinkti saugyklą</translation>
+        <translation type="vanished">Pasirinkti saugyklą</translation>
     </message>
     <message>
-        <location line="+25"/>
         <source>Add a new storage device</source>
-        <translation>Pridėti naują saugyklos įrenginį</translation>
+        <translation type="vanished">Pridėti naują saugyklos įrenginį</translation>
     </message>
     <message>
-        <location line="-2004"/>
-        <location line="+2007"/>
         <source>Add Storage</source>
-        <translation>Pridėti saugyklą</translation>
+        <translation type="vanished">Pridėti saugyklą</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Enter the Name of the new catalog</source>
-        <translation>Įveskite naujo katalogo pavadinimą</translation>
+        <translation type="vanished">Įveskite naujo katalogo pavadinimą</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>NewCatalog</source>
-        <translation>NaujasCatalog</translation>
+        <translation type="vanished">NaujasCatalog</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Enter a name for your new catalog</source>
-        <translation>Įveskite savo naujo katalogo pavadinimą</translation>
+        <translation type="vanished">Įveskite savo naujo katalogo pavadinimą</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+2224"/>
         <source>Generate</source>
-        <translation>Generuoti</translation>
+        <translation type="vanished">Generuoti</translation>
     </message>
     <message>
-        <location line="-2182"/>
         <source>Launch the cataloging and save it to a file</source>
-        <translation>Paleisti katalogavimą ir išsaugoti į failą</translation>
+        <translation type="vanished">Paleisti katalogavimą ir išsaugoti į failą</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Create Catalog</source>
-        <translation>Sukurti katalogą</translation>
+        <translation type="vanished">Sukurti katalogą</translation>
     </message>
     <message>
-        <location line="+357"/>
         <source>1- </source>
-        <translation>1- </translation>
+        <translation type="vanished">1- </translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select Source path</source>
-        <translation>Pasirinkti šaltinio kelią</translation>
+        <translation type="vanished">Pasirinkti šaltinio kelią</translation>
     </message>
     <message>
-        <location line="-1328"/>
         <source>Tree options</source>
-        <translation>Medžio parinktys</translation>
+        <translation type="vanished">Medžio parinktys</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Physical Group</source>
-        <translation>Fizinė grupė</translation>
+        <translation type="vanished">Fizinė grupė</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Virtual Groups</source>
-        <translation>Virtualios grupės</translation>
+        <translation type="vanished">Virtualios grupės</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Insert Virtual Group</source>
-        <translation>Įterpti virtualią grupę</translation>
+        <translation type="vanished">Įterpti virtualią grupę</translation>
     </message>
     <message>
-        <location line="-1656"/>
         <source>View</source>
-        <translation>Peržiūra</translation>
+        <translation type="vanished">Peržiūra</translation>
     </message>
     <message>
-        <location line="-19"/>
         <source>Storage list</source>
-        <translation>Saugyklos sąrašas</translation>
+        <translation type="vanished">Saugyklos sąrašas</translation>
     </message>
     <message>
-        <location line="+558"/>
         <source>Catalog fields</source>
-        <translation>Katalogo laukai</translation>
+        <translation type="vanished">Katalogo laukai</translation>
     </message>
     <message>
-        <location line="+434"/>
-        <location line="+28"/>
         <source>Free Space</source>
-        <translation>Laisva vieta</translation>
+        <translation type="vanished">Laisva vieta</translation>
     </message>
     <message>
-        <location line="-242"/>
         <source>Device Picture</source>
-        <translation>Įrenginio paveikslas</translation>
+        <translation type="vanished">Įrenginio paveikslas</translation>
     </message>
     <message>
-        <location line="-694"/>
         <source>Record the values of all devices for statistics on the full collection.</source>
-        <translation>Įrašyti visų įrenginių reikšmes statistikai apie visą kolekciją.</translation>
+        <translation type="vanished">Įrašyti visų įrenginių reikšmes statistikai apie visą kolekciją.</translation>
     </message>
     <message>
-        <location line="+839"/>
         <source>Storage fields</source>
-        <translation>Saugyklos laukai</translation>
+        <translation type="vanished">Saugyklos laukai</translation>
     </message>
     <message>
-        <location line="+5051"/>
         <source>Icons</source>
-        <translation>Piktogramos</translation>
+        <translation type="vanished">Piktogramos</translation>
     </message>
     <message>
-        <location line="-20"/>
         <source>Use bigger icon size</source>
-        <translation>Naudoti didesnį piktogramų dydį</translation>
+        <translation type="vanished">Naudoti didesnį piktogramų dydį</translation>
     </message>
     <message>
-        <location line="-649"/>
         <source>Load last catalog to Explore</source>
-        <translation>Įkelti paskutinį katalogą naršymui</translation>
+        <translation type="vanished">Įkelti paskutinį katalogą naršymui</translation>
     </message>
     <message>
-        <location line="+279"/>
         <source>Database Name</source>
-        <translation>Duomenų bazės pavadinimas</translation>
+        <translation type="vanished">Duomenų bazės pavadinimas</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>User Name</source>
-        <translation>Vartotojo vardas</translation>
+        <translation type="vanished">Vartotojo vardas</translation>
     </message>
     <message>
-        <location line="-16"/>
         <source>Host Name</source>
-        <translation>Serverio pavadinimas</translation>
+        <translation type="vanished">Serverio pavadinimas</translation>
     </message>
     <message>
-        <location line="-473"/>
         <source>Create a new database file</source>
-        <translation>Sukurti naują duomenų bazės failą</translation>
+        <translation type="vanished">Sukurti naują duomenų bazės failą</translation>
     </message>
     <message>
-        <location line="+366"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+1"/>
         <source>Hosted</source>
-        <translation>Talpinama</translation>
+        <translation type="vanished">Talpinama</translation>
     </message>
     <message>
-        <location line="-41"/>
         <source>Data management</source>
-        <translation>Duomenų valdymas</translation>
+        <translation type="vanished">Duomenų valdymas</translation>
     </message>
     <message>
-        <location line="-10400"/>
-        <location line="+5740"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
         <source>Select the path</source>
-        <translation>Pasirinkti kelią</translation>
+        <translation type="vanished">Pasirinkti kelią</translation>
     </message>
     <message>
-        <location line="-8248"/>
-        <location line="+5540"/>
-        <location line="+200"/>
-        <location line="+2083"/>
-        <location line="+134"/>
-        <location line="+294"/>
-        <location line="+479"/>
-        <location line="+2377"/>
-        <location line="+89"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-65"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-334"/>
-        <location line="+214"/>
-        <location line="+5"/>
         <source>Select</source>
-        <translation>Pasirinkti</translation>
+        <translation type="vanished">Pasirinkti</translation>
     </message>
     <message>
-        <location line="-11478"/>
-        <location line="+6893"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-861"/>
-        <location line="+2658"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+15"/>
-        <location line="+2"/>
         <source>Storage</source>
-        <translation>Saugykla</translation>
+        <translation type="vanished">Saugykla</translation>
     </message>
     <message>
-        <location line="+3464"/>
         <source>New</source>
-        <translation>Naujas</translation>
+        <translation type="vanished">Naujas</translation>
     </message>
     <message>
-        <location line="-5119"/>
-        <location line="+261"/>
         <source>Devices</source>
-        <translation>Įrenginiai</translation>
+        <translation type="vanished">Įrenginiai</translation>
     </message>
     <message>
-        <location line="+38"/>
-        <location line="+722"/>
-        <location line="+28"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+0"/>
         <source>Total Space</source>
-        <translation>Visa vieta</translation>
+        <translation type="vanished">Visa vieta</translation>
     </message>
     <message>
-        <location line="-646"/>
         <source>%</source>
-        <translation>%</translation>
+        <translation type="vanished">%</translation>
     </message>
     <message>
-        <location line="+3018"/>
-        <location line="+287"/>
         <source>Reload</source>
-        <translation>Perkrauti</translation>
+        <translation type="vanished">Perkrauti</translation>
     </message>
     <message>
-        <location line="-363"/>
         <source>Statistics</source>
-        <translation>Statistika</translation>
+        <translation type="vanished">Statistika</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>View collection statistics</source>
-        <translation>Peržiūrėti kolekcijos statistiką</translation>
+        <translation type="vanished">Peržiūrėti kolekcijos statistiką</translation>
     </message>
     <message>
-        <location line="+150"/>
         <source>Type of data</source>
-        <translation>Duomenų tipas</translation>
+        <translation type="vanished">Duomenų tipas</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Select the type of data</source>
-        <translation>Pasirinkti duomenų tipą</translation>
+        <translation type="vanished">Pasirinkti duomenų tipą</translation>
     </message>
     <message>
-        <location line="-115"/>
         <source>Edit the file storing all records</source>
-        <translation>Redaguoti failą, kuriame saugomi visi įrašai</translation>
+        <translation type="vanished">Redaguoti failą, kuriame saugomi visi įrašai</translation>
     </message>
     <message>
-        <location line="-1642"/>
         <source>Add Virtual</source>
-        <translation>Pridėti virtualų</translation>
+        <translation type="vanished">Pridėti virtualų</translation>
     </message>
     <message>
-        <location line="-1698"/>
         <source>Edit List</source>
-        <translation>Redaguoti sąrašą</translation>
+        <translation type="vanished">Redaguoti sąrašą</translation>
     </message>
     <message>
-        <location line="+123"/>
-        <location line="+4290"/>
         <source>Full Table</source>
-        <translation>Pilna lentelė</translation>
+        <translation type="vanished">Pilna lentelė</translation>
     </message>
     <message>
-        <location line="-4007"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+1292"/>
         <source>Device Name</source>
-        <translation>Įrenginio pavadinimas</translation>
+        <translation type="vanished">Įrenginio pavadinimas</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Parent name (ID)</source>
-        <translation>Tėvinio pavadinimas (ID)</translation>
+        <translation type="vanished">Tėvinio pavadinimas (ID)</translation>
     </message>
     <message>
-        <location line="-26"/>
-        <location line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1"/>
         <source>Device ID</source>
-        <translation>Įrenginio ID</translation>
+        <translation type="vanished">Įrenginio ID</translation>
     </message>
     <message>
-        <location line="+2877"/>
         <source>Edit Statistics</source>
-        <translation>Redaguoti statistiką</translation>
+        <translation type="vanished">Redaguoti statistiką</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Reload the file storing all records</source>
-        <translation>Perkrauti failą, kuriame saugomi visi įrašai</translation>
+        <translation type="vanished">Perkrauti failą, kuriame saugomi visi įrašai</translation>
     </message>
     <message>
-        <location line="+126"/>
         <source>Display each value</source>
-        <translation>Rodyti kiekvieną reikšmę</translation>
+        <translation type="vanished">Rodyti kiekvieną reikšmę</translation>
     </message>
     <message>
-        <location line="+97"/>
         <source>Tags</source>
-        <translation>Žymos</translation>
+        <translation type="vanished">Žymos</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag folders for search and statistics</source>
-        <translation>Žymėti aplankus paieškai ir statistikai</translation>
+        <translation type="vanished">Žymėti aplankus paieškai ir statistikai</translation>
     </message>
     <message>
-        <location line="+154"/>
         <source>Add the tag to this folder</source>
-        <translation>Pridėti žymą šiam aplankui</translation>
+        <translation type="vanished">Pridėti žymą šiam aplankui</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Tag the folder</source>
-        <translation>Žymėti aplanką</translation>
+        <translation type="vanished">Žymėti aplanką</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Current folders and tags</source>
-        <translation>Dabartiniai aplankai ir žymos</translation>
+        <translation type="vanished">Dabartiniai aplankai ir žymos</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Select a tag</source>
-        <translation>Pasirinkti žymą</translation>
+        <translation type="vanished">Pasirinkti žymą</translation>
     </message>
     <message>
-        <location line="+20"/>
-        <location line="+24"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-144"/>
         <source>Select a folder</source>
-        <translation>Pasirinkti aplanką</translation>
+        <translation type="vanished">Pasirinkti aplanką</translation>
     </message>
     <message>
-        <location line="-107"/>
         <source>Existing tags</source>
-        <translation>Esamos žymos</translation>
+        <translation type="vanished">Esamos žymos</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location line="+19"/>
         <source>Reload the file storing the tags</source>
-        <translation>Perkrauti failą, kuriame saugomos žymos</translation>
+        <translation type="vanished">Perkrauti failą, kuriame saugomos žymos</translation>
     </message>
     <message>
-        <location line="+1017"/>
         <source>Link name</source>
-        <translation>Nuorodos pavadinimas</translation>
+        <translation type="vanished">Nuorodos pavadinimas</translation>
     </message>
     <message>
-        <location line="+108"/>
         <source>Create link</source>
-        <translation>Sukurti nuorodą</translation>
+        <translation type="vanished">Sukurti nuorodą</translation>
     </message>
     <message>
-        <location line="-595"/>
         <source>Catalog Links</source>
-        <translation>Katalogo nuorodos</translation>
+        <translation type="vanished">Katalogo nuorodos</translation>
     </message>
     <message>
-        <location line="-3461"/>
-        <location line="+2083"/>
         <source>Path or name to exclude</source>
-        <translation>Kelias arba pavadinimas, kurį išskirti</translation>
+        <translation type="vanished">Kelias arba pavadinimas, kurį išskirti</translation>
     </message>
     <message>
-        <location line="+1139"/>
         <source>Linked</source>
-        <translation>Susietas</translation>
+        <translation type="vanished">Susietas</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Unlinked</source>
-        <translation>Nesusietas</translation>
+        <translation type="vanished">Nesusietas</translation>
     </message>
     <message>
-        <location line="+161"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-41"/>
-        <location line="+8"/>
-        <location line="+7"/>
-        <location line="+3"/>
-        <location line="+31"/>
-        <location line="+7"/>
-        <location line="+10"/>
-        <location line="+7"/>
-        <location line="+5"/>
         <source>Export</source>
-        <translation>Eksportuoti</translation>
+        <translation type="vanished">Eksportuoti</translation>
     </message>
     <message>
-        <location line="+297"/>
         <source>Update catalogs</source>
-        <translation>Atnaujinti katalogus</translation>
+        <translation type="vanished">Atnaujinti katalogus</translation>
     </message>
     <message>
         <source>Replicate directories</source>
         <translation type="vanished">Replikuoti katalogus</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1297"/>
-        <location line="+1272"/>
-        <location line="+16"/>
         <source>Preview Backup</source>
-        <translation>Atsarginės kopijos peržiūra</translation>
+        <translation type="vanished">Atsarginės kopijos peržiūra</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1293"/>
-        <location line="+283"/>
-        <location line="+993"/>
-        <location line="+14"/>
         <source>Run Backup</source>
-        <translation>Paleisti atsarginį kopijavimą</translation>
+        <translation type="vanished">Paleisti atsarginį kopijavimą</translation>
     </message>
     <message>
-        <location line="+76"/>
-        <location line="+53"/>
         <source>Load Catalogs</source>
-        <translation>Įkelti katalogus</translation>
+        <translation type="vanished">Įkelti katalogus</translation>
     </message>
     <message>
-        <location line="-37"/>
-        <location line="+53"/>
         <source>without links</source>
-        <translation>be nuorodų</translation>
+        <translation type="vanished">be nuorodų</translation>
     </message>
     <message>
-        <location line="+73"/>
         <source>Strict copy</source>
-        <translation>Griežtas kopijavimas</translation>
+        <translation type="vanished">Griežtas kopijavimas</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Scan source drive directly</source>
-        <translation>Tiesiogiai nuskaityti šaltinio diską</translation>
+        <translation type="vanished">Tiesiogiai nuskaityti šaltinio diską</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-78"/>
         <source>On conflict</source>
-        <translation>Konfliktui</translation>
+        <translation type="vanished">Konfliktui</translation>
     </message>
     <message>
-        <location line="+11"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+13"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2419"/>
-        <location line="+1658"/>
         <source>Skip</source>
-        <translation>Praleisti</translation>
+        <translation type="vanished">Praleisti</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Rename oldest</source>
-        <translation>Pervadinti seniausią</translation>
+        <translation type="vanished">Pervadinti seniausią</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+486"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-362"/>
         <source>Settings</source>
-        <translation>Nuostatos</translation>
+        <translation type="vanished">Nuostatos</translation>
     </message>
     <message>
-        <location line="+521"/>
-        <location line="+29"/>
         <source>Version</source>
-        <translation>Versija</translation>
+        <translation type="vanished">Versija</translation>
     </message>
     <message>
-        <location line="+29"/>
         <source>Release Notes</source>
-        <translation>Versijos pastabos</translation>
+        <translation type="vanished">Versijos pastabos</translation>
     </message>
     <message>
-        <location line="-437"/>
-        <location line="+57"/>
         <source>(Changing requires to restart)</source>
-        <translation>(Keitimas reikalauja paleisti iš naujo)</translation>
+        <translation type="vanished">(Keitimas reikalauja paleisti iš naujo)</translation>
     </message>
     <message>
-        <location line="-371"/>
         <source>Data mode &quot;Memory&quot;</source>
-        <translation>Duomenų režimas &quot;Atmintis&quot;</translation>
+        <translation type="vanished">Duomenų režimas &quot;Atmintis&quot;</translation>
     </message>
     <message>
-        <location line="+89"/>
         <source>Select and read folder</source>
-        <translation>Pasirinkti ir skaityti aplanką</translation>
+        <translation type="vanished">Pasirinkti ir skaityti aplanką</translation>
     </message>
     <message>
-        <location line="+132"/>
         <source>Preload last catalogs</source>
-        <translation>Iš anksto įkelti paskutinius katalogus</translation>
+        <translation type="vanished">Iš anksto įkelti paskutinius katalogus</translation>
     </message>
     <message>
-        <location line="-13"/>
         <source>Start up</source>
-        <translation>Paleidimas</translation>
+        <translation type="vanished">Paleidimas</translation>
     </message>
     <message>
-        <location line="-48"/>
         <source>Back up</source>
-        <translation>Atsarginis kopijavimas</translation>
+        <translation type="vanished">Atsarginis kopijavimas</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Data mode &quot;SQLite local file&quot;</source>
-        <translation>Duomenų režimas &quot;SQLite vietinis failas&quot;</translation>
+        <translation type="vanished">Duomenų režimas &quot;SQLite vietinis failas&quot;</translation>
     </message>
     <message>
-        <location line="-3473"/>
         <source>Apply options to the Selection device tree.</source>
-        <translation>Pritaikyti parinktis pasirinkimo įrenginių medžiui.</translation>
+        <translation type="vanished">Pritaikyti parinktis pasirinkimo įrenginių medžiui.</translation>
     </message>
     <message>
-        <location line="+1493"/>
         <source>Type of source</source>
-        <translation>Šaltinio tipas</translation>
+        <translation type="vanished">Šaltinio tipas</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Local drive</source>
-        <translation>Vietinis diskas</translation>
+        <translation type="vanished">Vietinis diskas</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Samba share</source>
-        <translation>Samba bendrinimas</translation>
+        <translation type="vanished">Samba bendrinimas</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>IP address</source>
-        <translation>IP adresas</translation>
+        <translation type="vanished">IP adresas</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>Username</source>
-        <translation>Vartotojo vardas</translation>
+        <translation type="vanished">Vartotojo vardas</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>Connection settings</source>
-        <translation>Ryšio nuostatos</translation>
+        <translation type="vanished">Ryšio nuostatos</translation>
     </message>
     <message>
-        <location line="-101"/>
         <source>Verify connection</source>
-        <translation>Tikrinti ryšį</translation>
+        <translation type="vanished">Tikrinti ryšį</translation>
     </message>
     <message>
         <source>BackUp</source>
@@ -3945,19 +3292,16 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation type="vanished">Atsarginis kopijavimas įrenginio nuorodų</translation>
     </message>
     <message>
-        <location line="+811"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reload links and refresh statistics for the selected device.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Perkrauti nuorodasir atnaujinti pasirinkto įrenginio statistiką.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Perkrauti nuorodasir atnaujinti pasirinkto įrenginio statistiką.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+265"/>
         <source>Create new link</source>
-        <translation>Sukurti naują nuorodą</translation>
+        <translation type="vanished">Sukurti naują nuorodą</translation>
     </message>
     <message>
-        <location line="-193"/>
         <source>Coverage</source>
-        <translation>Padengimas</translation>
+        <translation type="vanished">Padengimas</translation>
     </message>
     <message>
         <source>Load Source Catalogs</source>
@@ -3968,193 +3312,131 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation type="vanished">Įkelti paskirties katalogus</translation>
     </message>
     <message>
-        <location line="+1021"/>
         <source>File list display</source>
-        <translation>Failų sąrašo rodymas</translation>
+        <translation type="vanished">Failų sąrašo rodymas</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>If enabled, the sorting will respect case sensitive sorting, so as to have this order AA, AB, AC, Aa, Ab, Ac</source>
-        <translation>Jei įjungta, rūšiavimas atsižvelgs į didžiųjų ir mažųjų raidžių skirtumą, kad tvarka būtų tokia: AA, AB, AC, Aa, Ab, Ac</translation>
+        <translation type="vanished">Jei įjungta, rūšiavimas atsižvelgs į didžiųjų ir mažųjų raidžių skirtumą, kad tvarka būtų tokia: AA, AB, AC, Aa, Ab, Ac</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>File sorting is Case Sensitive</source>
-        <translation>Failų rūšiavimas atsižvelgiant į didžiąsias ir mažąsias raides</translation>
+        <translation type="vanished">Failų rūšiavimas atsižvelgiant į didžiąsias ir mažąsias raides</translation>
     </message>
     <message>
-        <location line="+880"/>
         <source>Documentation</source>
-        <translation>Dokumentacija</translation>
+        <translation type="vanished">Dokumentacija</translation>
     </message>
     <message>
-        <location line="-830"/>
         <source>The collection data is saved to an SQLite .db file.</source>
-        <translation>Kolekcijos duomenys išsaugomi SQLite .db faile.</translation>
+        <translation type="vanished">Kolekcijos duomenys išsaugomi SQLite .db faile.</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+184"/>
         <source>Apply</source>
-        <translation>Pritaikyti</translation>
+        <translation type="vanished">Pritaikyti</translation>
     </message>
     <message>
-        <location line="-154"/>
         <source>Select and open database file</source>
-        <translation>Pasirinkti ir atidaryti duomenų bazės failą</translation>
+        <translation type="vanished">Pasirinkti ir atidaryti duomenų bazės failą</translation>
     </message>
     <message>
-        <location line="+219"/>
         <source>Export to convert and open the collection in &quot;File&quot; mode.</source>
-        <translation>Eksportuoti konvertuoti ir atidaryti kolekciją &quot;Failo&quot; režimu.</translation>
+        <translation type="vanished">Eksportuoti konvertuoti ir atidaryti kolekciją &quot;Failo&quot; režimu.</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+545"/>
         <source>Export to Memory mode (csv)</source>
-        <translation>Eksportuoti į atminties režimą (csv)</translation>
+        <translation type="vanished">Eksportuoti į atminties režimą (csv)</translation>
     </message>
     <message>
-        <location line="-374"/>
-        <location line="+364"/>
         <source>Export to SQLite file</source>
-        <translation>Eksportuoti į SQLite failą</translation>
+        <translation type="vanished">Eksportuoti į SQLite failą</translation>
     </message>
     <message>
-        <location line="-124"/>
         <source>Data mode &quot;Hosted database&quot;</source>
-        <translation>Duomenų režimas &quot;Talpinama duomenų bazė&quot;</translation>
+        <translation type="vanished">Duomenų režimas &quot;Talpinama duomenų bazė&quot;</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>The collection data is saved to a database hosted on a local or remote serveur.</source>
-        <translation>Kolekcijos duomenys išsaugomi duomenų bazėje, talpinama vietiniame ar nuotoliname serveryje.</translation>
+        <translation type="vanished">Kolekcijos duomenys išsaugomi duomenų bazėje, talpinama vietiniame ar nuotoliname serveryje.</translation>
     </message>
     <message>
-        <location line="+163"/>
         <source>Apply and restart</source>
-        <translation>Pritaikyti ir paleisti iš naujo</translation>
+        <translation type="vanished">Pritaikyti ir paleisti iš naujo</translation>
     </message>
     <message>
-        <location line="+264"/>
         <source>Select a theme</source>
-        <translation>Pasirinkti temą</translation>
+        <translation type="vanished">Pasirinkti temą</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Desktop Theme</source>
         <extracomment>Using desktop theme</extracomment>
-        <translation>Darbalaukio tema</translation>
+        <translation type="vanished">Darbalaukio tema</translation>
     </message>
     <message>
-        <location line="-17"/>
         <source>Theme</source>
-        <translation>Tema</translation>
+        <translation type="vanished">Tema</translation>
     </message>
     <message>
-        <location line="+80"/>
         <source>(requires to restart)</source>
-        <translation>(reikalauja paleisti iš naujo)</translation>
+        <translation type="vanished">(reikalauja paleisti iš naujo)</translation>
     </message>
     <message>
-        <location line="-7"/>
         <source>Language</source>
-        <translation>Kalba</translation>
+        <translation type="vanished">Kalba</translation>
     </message>
     <message>
-        <location line="-831"/>
         <source>Collection folder</source>
-        <translation>Kolekcijos aplankas</translation>
+        <translation type="vanished">Kolekcijos aplankas</translation>
     </message>
     <message>
-        <location line="-144"/>
-        <location line="+187"/>
         <source>Select a different Collection folder</source>
-        <translation>Pasirinkti kitą kolekcijos aplanką</translation>
+        <translation type="vanished">Pasirinkti kitą kolekcijos aplanką</translation>
     </message>
     <message>
-        <location line="-349"/>
         <source>Other Settings</source>
-        <translation>Kitos nuostatos</translation>
+        <translation type="vanished">Kitos nuostatos</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <location line="+152"/>
-        <location line="+187"/>
         <source>Open the collection folder</source>
-        <translation>Atidaryti kolekcijos aplanką</translation>
+        <translation type="vanished">Atidaryti kolekcijos aplanką</translation>
     </message>
     <message>
-        <location line="-336"/>
         <source>Open</source>
-        <translation>Atidaryti</translation>
+        <translation type="vanished">Atidaryti</translation>
     </message>
     <message>
-        <location line="-1259"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-677"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+480"/>
         <source>Open file</source>
-        <translation>Atidaryti failą</translation>
+        <translation type="vanished">Atidaryti failą</translation>
     </message>
     <message>
-        <location line="+1598"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-211"/>
-        <location line="+103"/>
-        <location line="+71"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+4"/>
-        <location line="+109"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+42"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Open folder</source>
-        <translation>Atidaryti aplanką</translation>
+        <translation type="vanished">Atidaryti aplanką</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-62"/>
-        <location line="+68"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+64"/>
         <source>Copy folder path</source>
-        <translation>Kopijuoti aplanko kelią</translation>
+        <translation type="vanished">Kopijuoti aplanko kelią</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file absolute path</source>
-        <translation>Kopijuoti failo absoliutų kelią</translation>
+        <translation type="vanished">Kopijuoti failo absoliutų kelią</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name with extension</source>
-        <translation>Kopijuoti failo pavadinimą su plėtiniu</translation>
+        <translation type="vanished">Kopijuoti failo pavadinimą su plėtiniu</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Copy file name without extension</source>
-        <translation>Kopijuoti failo pavadinimą be plėtinio</translation>
+        <translation type="vanished">Kopijuoti failo pavadinimą be plėtinio</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-8214"/>
-        <location line="+709"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1294"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+607"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-654"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/device.cpp" line="+2"/>
         <location filename="../core/search.cpp" line="-7"/>
         <source>Name</source>
         <translation>Pavadinimas</translation>
     </message>
     <message>
-        <location line="-999"/>
-        <location line="+9046"/>
-        <location line="+53"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+1174"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+20"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+2"/>
         <source>Date</source>
         <translation>Data</translation>
@@ -4168,87 +3450,58 @@ Ar vis tiek norite jį išsaugoti (katalogas būtų tuščias)?</translation>
         <translation type="vanished">Pasirinkti aplanką šiai kolekcijai</translation>
     </message>
     <message>
-        <location line="-6274"/>
-        <location line="+2406"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2234"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total Size</source>
-        <translation>Bendras dydis</translation>
+        <translation type="vanished">Bendras dydis</translation>
     </message>
     <message>
-        <location line="-1440"/>
-        <location line="+1610"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+742"/>
         <source>Source Path</source>
-        <translation>Šaltinio kelias</translation>
+        <translation type="vanished">Šaltinio kelias</translation>
     </message>
     <message>
-        <location line="-1526"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-725"/>
-        <location line="+694"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+20"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+9"/>
+        <location line="+2"/>
         <location filename="../core/search.cpp" line="+7"/>
         <source>File Type</source>
         <translation>Failo tipas</translation>
     </message>
     <message>
-        <location line="+3612"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+5"/>
-        <location line="+7"/>
         <source>File Size</source>
-        <translation>Failo dydis</translation>
+        <translation type="vanished">Failo dydis</translation>
     </message>
     <message>
-        <location line="-3065"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-958"/>
         <source>Label</source>
-        <translation>Etiketė</translation>
+        <translation type="vanished">Etiketė</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>FileSystem</source>
-        <translation>Failų sistema</translation>
+        <translation type="vanished">Failų sistema</translation>
     </message>
     <message>
-        <location line="+2741"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+4"/>
         <source>Total</source>
-        <translation>Iš viso</translation>
+        <translation type="vanished">Iš viso</translation>
     </message>
     <message>
-        <location line="-3611"/>
         <source>Free</source>
-        <translation>Laisva</translation>
+        <translation type="vanished">Laisva</translation>
     </message>
     <message>
-        <location line="+804"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+3"/>
         <source>Serial Number</source>
-        <translation>Serijos numeris</translation>
+        <translation type="vanished">Serijos numeris</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1"/>
         <source>Build Date</source>
-        <translation>Gamybos data</translation>
+        <translation type="vanished">Gamybos data</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1316"/>
         <source>The catalog is already assigned to this Virtual device.</source>
-        <translation>Katalogas jau priskirtas šiam virtualiam įrenginiui.</translation>
+        <translation type="vanished">Katalogas jau priskirtas šiam virtualiam įrenginiui.</translation>
     </message>
     <message>
-        <location line="+37"/>
         <source>Do you want to unassign this catalog from this virtual device?</source>
-        <translation>Ar norite atšaukti šio katalogo priskyrimo šiam virtualiam įrenginiui?</translation>
+        <translation type="vanished">Ar norite atšaukti šio katalogo priskyrimo šiam virtualiam įrenginiui?</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>Deletion failed</source>
-        <translation>Trynimas nepavyko</translation>
+        <translation type="vanished">Trynimas nepavyko</translation>
     </message>
     <message>
         <source>This catalog has no immediate sub-directories to split by.</source>
@@ -4265,52 +3518,42 @@ Tai sukurs %2 naujų katalogų (po vieną kiekvienam pakatalogui ir vieną šakn
 Šios operacijos negalima atšaukti.</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+41"/>
         <source>Split failed: no catalogs were created.</source>
-        <translation>Padalijimas nepavyko: katalogai nebuvo sukurti.</translation>
+        <translation type="vanished">Padalijimas nepavyko: katalogai nebuvo sukurti.</translation>
     </message>
     <message>
-        <location line="-23"/>
         <source>Verify file types before splitting?</source>
-        <translation>Patikrinti failų tipus prieš dalijant?</translation>
+        <translation type="vanished">Patikrinti failų tipus prieš dalijant?</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File types in the catalog may be based on file extensions only. Running a verification reads each file from disk and ensures the split uses accurate types. The device must be connected.</source>
-        <translation>Katalogo failų tipai gali būti pagrįsti tik failų plėtiniais. Vykdant patikrinimą, kiekvienas failas skaitomas iš disko ir užtikrinama, kad padalijimas naudotų tikslius tipus. Įrenginys turi būti prijungtas.</translation>
+        <translation type="vanished">Katalogo failų tipai gali būti pagrįsti tik failų plėtiniais. Vykdant patikrinimą, kiekvienas failas skaitomas iš disko ir užtikrinama, kad padalijimas naudotų tikslius tipus. Įrenginys turi būti prijungtas.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Verify then Split</source>
-        <translation>Patikrinti ir padalinti</translation>
+        <translation type="vanished">Patikrinti ir padalinti</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Split without verifying</source>
-        <translation>Padalinti be patikrinimo</translation>
+        <translation type="vanished">Padalinti be patikrinimo</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>The device must be connected to verify file types.</source>
-        <translation>Failų tipams patikrinti įrenginys turi būti prijungtas.</translation>
+        <translation type="vanished">Failų tipams patikrinti įrenginys turi būti prijungtas.</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>MIME verification failed: %1
 Split was not performed.</source>
-        <translation>MIME patikrinimas nepavyko: %1
+        <translation type="vanished">MIME patikrinimas nepavyko: %1
 Padalijimas nebuvo atliktas.</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>&lt;br/&gt;A snapshot of this collection was recorded:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Catalogs&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Number of files: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total file size: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Storage&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage free space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Storage total space: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (added: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;br/&gt;Šio kolekcijos momentinė nuotrauka buvo įrašyta:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Katalogai&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Failų skaičius: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Bendras failų dydis: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Saugykla&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Saugyklos laisva vieta: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Saugyklos visa vieta: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;Šio kolekcijos momentinė nuotrauka buvo įrašyta:&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Katalogai&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Failų skaičius: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %2 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Bendras failų dydis: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %3 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %4 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;br/&gt;&lt;b&gt;Saugykla&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Saugyklos laisva vieta: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %5 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %6 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Saugyklos visa vieta: &lt;/td&gt;&lt;td style=&apos;text-align: right;&apos;&gt;&lt;b&gt; %7 &lt;/b&gt;&lt;/td&gt;&lt;td&gt;  (pridėta: &lt;b&gt; %8 &lt;/b&gt;)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+328"/>
         <source>There is already a Catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>Jau yra katalogas su šiuo pavadinimu:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">Jau yra katalogas su šiuo pavadinimu:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
         <source>There is already a Storage with this ID.&lt;b&gt;</source>
@@ -4321,314 +3564,208 @@ Padalijimas nebuvo atliktas.</translation>
         <translation type="vanished">Pasirinkite kitą ID ir bandykite dar kartą.</translation>
     </message>
     <message>
-        <location line="+31"/>
         <source>A Catalog in the Physical group can only be set under a Storage or this group. Select a Storage in this group.&lt;br/&gt;&lt;br/&gt;To use this catalog under a device in a virtual group, use the Assign command.&lt;b&gt;</source>
-        <translation>Katalogas fizinėje grupėje gali būti nustatytas tik po saugykla arba šia grupe. Pasirinkite saugykle šioje grupėje.&lt;br/&gt;&lt;br/&gt;Norėdami naudoti šį katalogą po įrenginiu virtualioje grupėje, naudokite priskirimo komandą.&lt;b&gt;</translation>
+        <translation type="vanished">Katalogas fizinėje grupėje gali būti nustatytas tik po saugykla arba šia grupe. Pasirinkite saugykle šioje grupėje.&lt;br/&gt;&lt;br/&gt;Norėdami naudoti šį katalogą po įrenginiu virtualioje grupėje, naudokite priskirimo komandą.&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>The storage path changed.</source>
-        <translation>Saugyklos kelias pasikeitė.</translation>
+        <translation type="vanished">Saugyklos kelias pasikeitė.</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+1658"/>
         <source>Old path:</source>
-        <translation>Senas kelias:</translation>
+        <translation type="vanished">Senas kelias:</translation>
     </message>
     <message>
-        <location line="-1657"/>
-        <location line="+1658"/>
         <source>New path:</source>
-        <translation>Naujas kelias:</translation>
+        <translation type="vanished">Naujas kelias:</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>How should the catalog indexes be updated?</source>
-        <translation>Kaip reikėtų atnaujinti katalogo indeksus?</translation>
+        <translation type="vanished">Kaip reikėtų atnaujinti katalogo indeksus?</translation>
     </message>
     <message>
-        <location line="-1656"/>
-        <location line="+1658"/>
         <source>Replace path root</source>
-        <translation>Pakeisti kelio šaknį</translation>
+        <translation type="vanished">Pakeisti kelio šaknį</translation>
     </message>
     <message>
         <source>Full re-scan</source>
         <translation type="vanished">Visiškas peržiūrėjimas iš naujo</translation>
     </message>
     <message>
-        <location line="-1591"/>
         <source>Another storage already uses this ID.</source>
-        <translation>Šį ID jau naudoja kita saugykla.</translation>
+        <translation type="vanished">Šį ID jau naudoja kita saugykla.</translation>
     </message>
     <message>
-        <location line="+303"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Parent ID</source>
-        <translation>Tėvinis ID</translation>
+        <translation type="vanished">Tėvinis ID</translation>
     </message>
     <message>
-        <location line="-2240"/>
         <source>External ID</source>
-        <translation>Išorės ID</translation>
+        <translation type="vanished">Išorės ID</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Number of files</source>
-        <translation>Failų skaičius</translation>
+        <translation type="vanished">Failų skaičius</translation>
     </message>
     <message>
-        <location line="-492"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Free space</source>
-        <translation>Laisva vieta</translation>
+        <translation type="vanished">Laisva vieta</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Total space</source>
-        <translation>Visa vieta</translation>
+        <translation type="vanished">Visa vieta</translation>
     </message>
     <message>
-        <location line="-494"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Date updated</source>
-        <translation>Atnaujinimo data</translation>
+        <translation type="vanished">Atnaujinimo data</translation>
     </message>
     <message>
-        <location line="-493"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Group ID</source>
-        <translation>Grupės ID</translation>
+        <translation type="vanished">Grupės ID</translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="-4"/>
         <source>Catalog ID</source>
         <translation>Katalogo ID</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Parent storage</source>
-        <translation>Tėvinė saugykla</translation>
+        <translation type="vanished">Tėvinė saugykla</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Fulldevice</source>
-        <translation>Pilnas įrenginys</translation>
+        <translation type="vanished">Pilnas įrenginys</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Loaded</source>
-        <translation>Įkėlimo data</translation>
+        <translation type="vanished">Įkėlimo data</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>App Version</source>
-        <translation>Programos versija</translation>
+        <translation type="vanished">Programos versija</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Path</source>
-        <translation>Failo kelias</translation>
+        <translation type="vanished">Failo kelias</translation>
     </message>
     <message>
-        <location line="+275"/>
         <source>Indexing - Start: %1 | End: %2 | Duration: %3</source>
-        <translation>Indeksavimas - Pradžia: %1 | Pabaiga: %2 | Trukmė: %3</translation>
+        <translation type="vanished">Indeksavimas - Pradžia: %1 | Pabaiga: %2 | Trukmė: %3</translation>
     </message>
     <message>
-        <location line="+407"/>
         <source>Save changes to the definition of the catalog?&lt;br/&gt;</source>
-        <translation>Išsaugoti katalogo apibrėžimo pakeitimus?&lt;br/&gt;</translation>
+        <translation type="vanished">Išsaugoti katalogo apibrėžimo pakeitimus?&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>field</source>
-        <translation>laukas</translation>
+        <translation type="vanished">laukas</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>previous value</source>
-        <translation>ankstesnė reikšmė</translation>
+        <translation type="vanished">ankstesnė reikšmė</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>new value</source>
-        <translation>nauja reikšmė</translation>
+        <translation type="vanished">nauja reikšmė</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Include Hidden</source>
-        <translation>Įtraukti paslėptus</translation>
+        <translation type="vanished">Įtraukti paslėptus</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>Is Full Device</source>
-        <translation>Ar pilnas įrenginys</translation>
+        <translation type="vanished">Ar pilnas įrenginys</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>(The catalog must be updated to reflect these changes)</source>
-        <translation>(Katalogas turi būti atnaujintas, kad atspindėtų šiuos pakeitimus)</translation>
+        <translation type="vanished">(Katalogas turi būti atnaujintas, kad atspindėtų šiuos pakeitimus)</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>The catalog source path changed.</source>
-        <translation>Katalogo šaltinio kelias pasikeitė.</translation>
+        <translation type="vanished">Katalogo šaltinio kelias pasikeitė.</translation>
     </message>
     <message>
-        <location line="-1650"/>
-        <location line="+1658"/>
         <source>Full re-index</source>
-        <translation>Visiškas perkeitimas</translation>
+        <translation type="vanished">Visiškas perkeitimas</translation>
     </message>
     <message>
-        <location line="-2249"/>
         <source>This catalog has no immediate subfolders to split by.</source>
-        <translation>Šis katalogas neturi tiesioginių poaplankių, pagal kuriuos galima padalinti.</translation>
+        <translation type="vanished">Šis katalogas neturi tiesioginių poaplankių, pagal kuriuos galima padalinti.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Split catalog &quot;%1&quot;?
 
 This will create %2 new catalogs (one per subfolder plus one for root files) and remove the original.
 This operation cannot be undone.</source>
-        <translation>Padalinti katalogą &quot;%1&quot;?
+        <translation type="vanished">Padalinti katalogą &quot;%1&quot;?
 
 Tai sukurs %2 naujų katalogų (po vieną kiekvienam poaplankiui ir vieną šakninėms byloms) ir pašalins originalą.
 Šios operacijos negalima atšaukti.</translation>
     </message>
     <message>
-        <location line="+2267"/>
         <source>Update the catalog content with the new criteria?
 </source>
-        <translation>Atnaujinti katalogo turinį su naujais kriterijais?\n</translation>
+        <translation type="vanished">Atnaujinti katalogo turinį su naujais kriterijais?\n</translation>
     </message>
     <message>
-        <location line="+86"/>
         <source>Select the csv file to be imported</source>
-        <translation>Pasirinkti csv failą importavimui</translation>
+        <translation type="vanished">Pasirinkti csv failą importavimui</translation>
     </message>
     <message>
-        <location line="+17"/>
-        <location line="+90"/>
         <source>No catalog found.</source>
-        <translation>Katalogas nerastas.</translation>
+        <translation type="vanished">Katalogas nerastas.</translation>
     </message>
     <message>
-        <location line="-76"/>
         <source>A file was found, but could not be loaded</source>
-        <translation>Failas rastas, bet negalėjo būti įkeltas</translation>
+        <translation type="vanished">Failas rastas, bet negalėjo būti įkeltas</translation>
     </message>
     <message>
-        <location line="+449"/>
         <source>Catalog updated: </source>
-        <translation>Katalogas atnaujintas: </translation>
+        <translation type="vanished">Katalogas atnaujintas: </translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+22"/>
-        <location line="+17"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Path: </source>
-        <translation>Kelias: </translation>
+        <translation type="vanished">Kelias: </translation>
     </message>
     <message>
-        <location line="-100"/>
-        <location line="+39"/>
         <source>Number of files: </source>
-        <translation>Failų skaičius: </translation>
+        <translation type="vanished">Failų skaičius: </translation>
     </message>
     <message>
-        <location line="-39"/>
-        <location line="+1"/>
-        <location line="+17"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+37"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+24"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+19"/>
-        <location line="+1"/>
-        <location line="+1"/>
-        <location line="+64"/>
-        <location line="+1"/>
-        <location line="+1"/>
         <source>(added: </source>
-        <translation>(pridėta: </translation>
+        <translation type="vanished">(pridėta: </translation>
     </message>
     <message>
-        <location line="-171"/>
-        <location line="+39"/>
         <source>Total file size: </source>
-        <translation>Bendras failų dydis: </translation>
+        <translation type="vanished">Bendras failų dydis: </translation>
     </message>
     <message>
-        <location line="-27"/>
-        <location line="+39"/>
-        <location line="+24"/>
-        <location line="+23"/>
         <source>Storage updated: </source>
-        <translation>Saugykla atnaujinta: </translation>
+        <translation type="vanished">Saugykla atnaujinta: </translation>
     </message>
     <message>
-        <location line="-81"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Used Space: </source>
-        <translation>Naudojama vieta: </translation>
+        <translation type="vanished">Naudojama vieta: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Free Space: </source>
-        <translation>Laisva vieta: </translation>
+        <translation type="vanished">Laisva vieta: </translation>
     </message>
     <message>
-        <location line="-151"/>
-        <location line="+39"/>
-        <location line="+26"/>
-        <location line="+21"/>
-        <location line="+66"/>
         <source>Total Space: </source>
-        <translation>Visa vieta: </translation>
+        <translation type="vanished">Visa vieta: </translation>
     </message>
     <message>
-        <location line="-137"/>
         <source>Catalog created: </source>
-        <translation>Katalogas sukurtas: </translation>
+        <translation type="vanished">Katalogas sukurtas: </translation>
     </message>
     <message>
-        <location line="+77"/>
         <source>&lt;table&gt;&lt;br/&gt;Selected active catalogs from &lt;b&gt;%1&lt;/b&gt; are updated.&amp;nbsp;&lt;br/&gt;</source>
-        <translation>&lt;table&gt;&lt;br/&gt;Pasirinkti aktyvūs katalogai iš &lt;b&gt;%1&lt;/b&gt; yra atnaujinti.&amp;nbsp;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;br/&gt;Pasirinkti aktyvūs katalogai iš &lt;b&gt;%1&lt;/b&gt; yra atnaujinti.&amp;nbsp;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+134"/>
         <source>Do you want the summary of updates for each catalog?</source>
-        <translation>Ar norite kiekvieno katalogo atnaujinimų suvestinės?</translation>
+        <translation type="vanished">Ar norite kiekvieno katalogo atnaujinimų suvestinės?</translation>
     </message>
     <message>
         <source>Upgraded collection to v2.0.</source>
@@ -4639,414 +3776,312 @@ Tai sukurs %2 naujų katalogų (po vieną kiekvienam poaplankiui ir vieną šakn
         <translation type="vanished">Pasirinktas įrenginys turi būti katalogas. Bandykite su kitu įrenginio ID</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1990"/>
-        <location line="+240"/>
-        <location line="+255"/>
         <source>Used space</source>
-        <translation>Naudojama vieta</translation>
+        <translation type="vanished">Naudojama vieta</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-199"/>
         <source>All device records</source>
-        <translation>Visi įrenginių įrašai</translation>
+        <translation type="vanished">Visi įrenginių įrašai</translation>
     </message>
     <message>
-        <location line="+187"/>
         <source>of</source>
-        <translation>iš</translation>
+        <translation type="vanished">iš</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-5212"/>
-        <location line="+1555"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
         <source>Define if the search text should be used to look only in file names, or folder paths, or both.</source>
-        <translation>Apibrėžti, ar paieškos tekstas turėtų būti naudojamas ieškoti tik failų pavadinimuose, ar aplankų keliuose, ar abiejuose.</translation>
+        <translation type="vanished">Apibrėžti, ar paieškos tekstas turėtų būti naudojamas ieškoti tik failų pavadinimuose, ar aplankų keliuose, ar abiejuose.</translation>
     </message>
     <message>
-        <location line="-2283"/>
-        <location line="+3"/>
         <source>Define how the search text should be used.</source>
-        <translation>Apibrėžti, kaip turėtų būti naudojamas paieškos tekstas.</translation>
+        <translation type="vanished">Apibrėžti, kaip turėtų būti naudojamas paieškos tekstas.</translation>
     </message>
     <message>
-        <location line="+4886"/>
-        <location line="+2073"/>
         <source>Include Hidden files</source>
-        <translation>Įtraukti paslėptus failus</translation>
+        <translation type="vanished">Įtraukti paslėptus failus</translation>
     </message>
     <message>
-        <location line="+20"/>
         <source>Follow symbolic links</source>
-        <translation>Sekti simbolines nuorodas</translation>
+        <translation type="vanished">Sekti simbolines nuorodas</translation>
     </message>
     <message>
-        <location line="-331"/>
         <source>Generate a catalog name based on the path.</source>
-        <translation>Generuoti katalogo pavadinimą pagal kelią.</translation>
+        <translation type="vanished">Generuoti katalogo pavadinimą pagal kelią.</translation>
     </message>
     <message>
-        <location line="-7348"/>
         <source>Reset all filters</source>
-        <translation>Atstatyti visus filtrus</translation>
+        <translation type="vanished">Atstatyti visus filtrus</translation>
     </message>
     <message>
-        <location line="+10629"/>
         <source>About</source>
-        <translation>Apie</translation>
+        <translation type="vanished">Apie</translation>
     </message>
     <message>
-        <location line="-425"/>
         <source>Auto-backup catalogs</source>
-        <translation>Automatiškai kurti katalogų atsargines kopijas</translation>
+        <translation type="vanished">Automatiškai kurti katalogų atsargines kopijas</translation>
     </message>
     <message>
-        <location line="+662"/>
         <source>Keep records of files and size for Statistics</source>
-        <translation>Saugoti failų ir dydžio įrašus statistikai</translation>
+        <translation type="vanished">Saugoti failų ir dydžio įrašus statistikai</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-876"/>
-        <location line="+11"/>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-115"/>
         <source>GiB</source>
-        <translation>GiB</translation>
+        <translation type="vanished">GiB</translation>
     </message>
     <message>
-        <location line="-44"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+8"/>
         <source>KiB</source>
-        <translation>KiB</translation>
+        <translation type="vanished">KiB</translation>
     </message>
     <message>
-        <location line="-12"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>MiB</source>
-        <translation>MiB</translation>
+        <translation type="vanished">MiB</translation>
     </message>
     <message>
-        <location line="-391"/>
         <source>Explore folder</source>
-        <translation>Naršyti aplanką</translation>
+        <translation type="vanished">Naršyti aplanką</translation>
     </message>
     <message>
-        <location line="+250"/>
-        <location line="+600"/>
         <source>MOVE</source>
-        <translation>PERKELTI</translation>
+        <translation type="vanished">PERKELTI</translation>
     </message>
     <message>
-        <location line="-599"/>
         <source>Move this file to the trash?</source>
-        <translation>Perkelti šį failą į šiukšlinę?</translation>
+        <translation type="vanished">Perkelti šį failą į šiukšlinę?</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <location line="+64"/>
         <source>Information</source>
-        <translation>Informacija</translation>
+        <translation type="vanished">Informacija</translation>
     </message>
     <message>
-        <location line="-54"/>
         <source>Moving a folder to Trash is not available.</source>
-        <translation>Aplanko perkėlimas į šiukšlinę nepasiekiamas.</translation>
+        <translation type="vanished">Aplanko perkėlimas į šiukšlinę nepasiekiamas.</translation>
     </message>
     <message>
-        <location line="-770"/>
-        <location line="+13"/>
-        <location line="+803"/>
-        <location line="+575"/>
         <source>DELETE</source>
-        <translation>TRINTI</translation>
+        <translation type="vanished">TRINTI</translation>
     </message>
     <message>
-        <location line="-574"/>
         <source>Delete this file?</source>
-        <translation>Ištrinti šį failą?</translation>
+        <translation type="vanished">Ištrinti šį failą?</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Deleting a folder is not available.</source>
-        <translation>Aplanko trynimas nepasiekiamas.</translation>
+        <translation type="vanished">Aplanko trynimas nepasiekiamas.</translation>
     </message>
     <message>
-        <location line="+46"/>
-        <location line="+11"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-8"/>
         <source>TiB</source>
-        <translation>TiB</translation>
+        <translation type="vanished">TiB</translation>
     </message>
     <message>
-        <location line="-7"/>
-        <location line="+11"/>
-        <location line="+30"/>
         <source>Bytes</source>
-        <translation>Baitai</translation>
+        <translation type="vanished">Baitai</translation>
     </message>
     <message>
-        <location line="+385"/>
         <source>Select first a process to be applied to all results below.</source>
-        <translation>Pirmiausia pasirinkite procesą, kuris būtų pritaikytas visiems žemiau esantiems rezultatams.</translation>
+        <translation type="vanished">Pirmiausia pasirinkite procesą, kuris būtų pritaikytas visiems žemiau esantiems rezultatams.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-977"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+15"/>
         <source>Results exported to the collection folder:</source>
-        <translation>Rezultatai eksportuoti į kolekcijos aplanką:</translation>
+        <translation type="vanished">Rezultatai eksportuoti į kolekcijos aplanką:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+4"/>
         <source>Results exported a new Catalog:</source>
-        <translation>Rezultatai eksportuoti į naują katalogą:</translation>
+        <translation type="vanished">Rezultatai eksportuoti į naują katalogą:</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Move all %1 files (%2) from these results to trash?</source>
-        <translation>Perkelti visus %1 failus (%2) iš šių rezultatų į šiukšlinę?</translation>
+        <translation type="vanished">Perkelti visus %1 failus (%2) iš šių rezultatų į šiukšlinę?</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Problem moving file: </source>
-        <translation>Problema perkeliant failą: </translation>
+        <translation type="vanished">Problema perkeliant failą: </translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>%1 files were moved to trash, out of %2 files from the results.</source>
-        <translation>%1 failai perkelti į šiukšlinę iš %2 failų rezultatuose.</translation>
+        <translation type="vanished">%1 failai perkelti į šiukšlinę iš %2 failų rezultatuose.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Moving a list of folders to Trash is not available.</source>
-        <translation>Aplankų sąrašo perkėlimas į šiukšlinę nepasiekiamas.</translation>
+        <translation type="vanished">Aplankų sąrašo perkėlimas į šiukšlinę nepasiekiamas.</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Delete permanently all %1 files (%2) from these results?</source>
-        <translation>Visam laikui ištrinti visus %1 failus (%2) iš šių rezultatų?</translation>
+        <translation type="vanished">Visam laikui ištrinti visus %1 failus (%2) iš šių rezultatų?</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>%1 files were deleted, out of %2 files from the results.</source>
-        <translation>%1 failai buvo ištrinti iš %2 failų rezultatuose.</translation>
+        <translation type="vanished">%1 failai buvo ištrinti iš %2 failų rezultatuose.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Deleting a list of folders is not available.</source>
-        <translation>Aplankų sąrašo trynimas nepasiekiamas.</translation>
+        <translation type="vanished">Aplankų sąrašo trynimas nepasiekiamas.</translation>
     </message>
     <message>
-        <location line="+47"/>
         <source>Matched</source>
-        <translation>Sutampa</translation>
+        <translation type="vanished">Sutampa</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mismatched</source>
-        <translation>Nesutampa</translation>
+        <translation type="vanished">Nesutampa</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Calculated</source>
-        <translation>Apskaičiuota</translation>
+        <translation type="vanished">Apskaičiuota</translation>
     </message>
     <message>
-        <location line="+46"/>
         <source>Updated</source>
-        <translation>Atnaujinta</translation>
+        <translation type="vanished">Atnaujinta</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skipped</source>
-        <translation>Praleista</translation>
+        <translation type="vanished">Praleista</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Create a catalog from these results?&lt;br/&gt;- Yes: create a &lt;b&gt;Catalog&lt;/b&gt; to store the results and use it to refine your search,&lt;br/&gt;- No:  export results to a &lt;b&gt;csv file&lt;/b&gt;.</source>
-        <translation>Sukurti katalogą iš šių rezultatų?&lt;br/&gt;- Taip: sukurti &lt;b&gt;katalogą&lt;/b&gt; rezultatams saugoti ir naudoti jį paieškai patobulinti,&lt;br/&gt;- Ne: eksportuoti rezultatus į &lt;b&gt;csv failą&lt;/b&gt;.</translation>
+        <translation type="vanished">Sukurti katalogą iš šių rezultatų?&lt;br/&gt;- Taip: sukurti &lt;b&gt;katalogą&lt;/b&gt; rezultatams saugoti ir naudoti jį paieškai patobulinti,&lt;br/&gt;- Ne: eksportuoti rezultatus į &lt;b&gt;csv failą&lt;/b&gt;.</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>search_results</source>
-        <translation>paieškos_rezultatai</translation>
+        <translation type="vanished">paieškos_rezultatai</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Search Results</source>
-        <translation>Paieškos rezultatai</translation>
+        <translation type="vanished">Paieškos rezultatai</translation>
     </message>
     <message>
-        <location line="+204"/>
         <source>Text Phrase selected</source>
-        <translation>Teksto frazė pasirinkta</translation>
+        <translation type="vanished">Teksto frazė pasirinkta</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Phrase</source>
-        <translation>Teksto frazė</translation>
+        <translation type="vanished">Teksto frazė</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Criteria</source>
-        <translation>Teksto kriterijai</translation>
+        <translation type="vanished">Teksto kriterijai</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Search In</source>
-        <translation>Teksto paieška</translation>
+        <translation type="vanished">Teksto paieška</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Case Sensitive</source>
-        <translation>Skirtingos raidės</translation>
+        <translation type="vanished">Skirtingos raidės</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Text Exclude</source>
-        <translation>Teksto išskyrimas</translation>
+        <translation type="vanished">Teksto išskyrimas</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Criteria selected</source>
-        <translation>Failo kriterijai pasirinkti</translation>
+        <translation type="vanished">Failo kriterijai pasirinkti</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Type selected</source>
-        <translation>Failo tipas pasirinktas</translation>
+        <translation type="vanished">Failo tipas pasirinktas</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>File Size selected</source>
-        <translation>Failo dydis pasirinktas</translation>
+        <translation type="vanished">Failo dydis pasirinktas</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min</source>
-        <translation>Failo dydis min.</translation>
+        <translation type="vanished">Failo dydis min.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Min Unit</source>
-        <translation>Failo dydžio min. vienetas</translation>
+        <translation type="vanished">Failo dydžio min. vienetas</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max</source>
-        <translation>Failo dydis maks.</translation>
+        <translation type="vanished">Failo dydis maks.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>File Size Max Unit</source>
-        <translation>Failo dydžio maks. vienetas</translation>
+        <translation type="vanished">Failo dydžio maks. vienetas</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified selected</source>
-        <translation>Keitimo data pasirinkta</translation>
+        <translation type="vanished">Keitimo data pasirinkta</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Min</source>
-        <translation>Keitimo data min.</translation>
+        <translation type="vanished">Keitimo data min.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Modified Max</source>
-        <translation>Keitimo data maks.</translation>
+        <translation type="vanished">Keitimo data maks.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates selected</source>
-        <translation>Dublikatai pasirinkti</translation>
+        <translation type="vanished">Dublikatai pasirinkti</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Name</source>
-        <translation>Dublikatų pavadinimas</translation>
+        <translation type="vanished">Dublikatų pavadinimas</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Size</source>
-        <translation>Dublikatų dydis</translation>
+        <translation type="vanished">Dublikatų dydis</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Duplicates Date Modified</source>
-        <translation>Dublikatų keitimo data</translation>
+        <translation type="vanished">Dublikatų keitimo data</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences selected</source>
-        <translation>Skirtumai pasirinkti</translation>
+        <translation type="vanished">Skirtumai pasirinkti</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Name</source>
-        <translation>Skirtumų pavadinimas</translation>
+        <translation type="vanished">Skirtumų pavadinimas</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Size</source>
-        <translation>Skirtumų dydis</translation>
+        <translation type="vanished">Skirtumų dydis</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Date Modified</source>
-        <translation>Skirtumų keitimo data</translation>
+        <translation type="vanished">Skirtumų keitimo data</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Differences Catalogs</source>
-        <translation>Skirtumų katalogai</translation>
+        <translation type="vanished">Skirtumų katalogai</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Folders selected</source>
-        <translation>Aplankai pasirinkti</translation>
+        <translation type="vanished">Aplankai pasirinkti</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Show Folders</source>
-        <translation>Rodyti aplankus</translation>
+        <translation type="vanished">Rodyti aplankus</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Tag selected</source>
-        <translation>Žyma pasirinkta</translation>
+        <translation type="vanished">Žyma pasirinkta</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Selected Location</source>
-        <translation>Pasirinkta vieta</translation>
+        <translation type="vanished">Pasirinkta vieta</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Storage</source>
-        <translation>Pasirinkta saugykla</translation>
+        <translation type="vanished">Pasirinkta saugykla</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Catalog</source>
-        <translation>Pasirinktas katalogas</translation>
+        <translation type="vanished">Pasirinktas katalogas</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Catalog selected</source>
-        <translation>Paieškos katalogas pasirinktas</translation>
+        <translation type="vanished">Paieškos katalogas pasirinktas</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Search Folder selected</source>
-        <translation>Paieškos aplankas pasirinktas</translation>
+        <translation type="vanished">Paieškos aplankas pasirinktas</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Folder</source>
-        <translation>Pasirinktas aplankas</translation>
+        <translation type="vanished">Pasirinktas aplankas</translation>
     </message>
     <message>
         <source>Search Directory selected</source>
@@ -5057,19 +4092,16 @@ Tai sukurs %2 naujų katalogų (po vieną kiekvienam poaplankiui ir vieną šakn
         <translation type="vanished">Pasirinktas aplankas</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Selected Device ID List</source>
-        <translation>Pasirinktas įrenginio ID sąrašas</translation>
+        <translation type="vanished">Pasirinktas įrenginio ID sąrašas</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-665"/>
         <source>Always keep one back of each catalog</source>
-        <translation>Visada išsaugoti po vieną kiekvieno katalogo atsarginę kopiją</translation>
+        <translation type="vanished">Visada išsaugoti po vieną kiekvieno katalogo atsarginę kopiją</translation>
     </message>
     <message>
-        <location line="-5024"/>
         <source>Used</source>
-        <translation>Naudojama</translation>
+        <translation type="vanished">Naudojama</translation>
     </message>
     <message>
         <source>Remove this directory</source>
@@ -5080,520 +4112,370 @@ Tai sukurs %2 naujų katalogų (po vieną kiekvienam poaplankiui ir vieną šakn
         <translation type="vanished">Pasirinkite katalogą, kurį norite pašalinti</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_create.cpp" line="-468"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-57"/>
-        <location filename="../qt_widgets/mainwindow_tab_filters.cpp" line="+34"/>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+44"/>
         <source>Select the folder to be cataloged in this new catalog</source>
-        <translation>Pasirinkti aplanką, kuris bus katalogizuojamas šiame naujame kataloge</translation>
+        <translation type="vanished">Pasirinkti aplanką, kuris bus katalogizuojamas šiame naujame kataloge</translation>
     </message>
     <message>
-        <location line="+18"/>
-        <location line="+145"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-458"/>
         <source>Select the folder to exclude</source>
-        <translation>Pasirinkite aplanką, kurį norite pašalinti</translation>
+        <translation type="vanished">Pasirinkite aplanką, kurį norite pašalinti</translation>
     </message>
     <message>
-        <location line="-77"/>
-        <location line="+103"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="+35"/>
         <source>Remove</source>
-        <translation>Šalinti</translation>
+        <translation type="vanished">Šalinti</translation>
     </message>
     <message>
-        <location line="+48"/>
         <source>Provide a name for this new catalog.&lt;br/&gt;</source>
-        <translation>Pateikite šio naujo katalogo pavadinimą.&lt;br/&gt;</translation>
+        <translation type="vanished">Pateikite šio naujo katalogo pavadinimą.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Provide a path for this new catalog.&lt;br/&gt;</source>
-        <translation>Pateikite šio naujo katalogo kelią.&lt;br/&gt;</translation>
+        <translation type="vanished">Pateikite šio naujo katalogo kelią.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Select a Storage for this new catalog.&lt;br/&gt;(Selection panel on the left and dropdown list)</source>
-        <translation>Pasirinkite saugyklą šiam naujam katalogui.&lt;br/&gt;(Pasirinkimo skydas kairėje ir išskleidžiamas sąrašas)</translation>
+        <translation type="vanished">Pasirinkite saugyklą šiam naujam katalogui.&lt;br/&gt;(Pasirinkimo skydas kairėje ir išskleidžiamas sąrašas)</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>The source folder does not exist.</source>
-        <translation>Šaltinio aplankas neegzistuoja.</translation>
+        <translation type="vanished">Šaltinio aplankas neegzistuoja.</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>There is already a catalog with this name:&lt;br/&gt;&lt;b&gt;</source>
-        <translation>Jau yra katalogas su šiuo pavadinimu:&lt;br/&gt;&lt;b&gt;</translation>
+        <translation type="vanished">Jau yra katalogas su šiuo pavadinimu:&lt;br/&gt;&lt;b&gt;</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-940"/>
         <source>Choose a different name and try again.</source>
-        <translation>Pasirinkite kitą pavadinimą ir bandykite dar kartą.</translation>
+        <translation type="vanished">Pasirinkite kitą pavadinimą ir bandykite dar kartą.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+5580"/>
         <source>Check at start up</source>
-        <translation>Tikrinti paleidžiant</translation>
+        <translation type="vanished">Tikrinti paleidžiant</translation>
     </message>
     <message>
         <source>Include Hidden Files</source>
         <translation type="vanished">Įtraukti paslėptus failus</translation>
     </message>
     <message>
-        <location line="-4643"/>
         <source>Save</source>
-        <translation>Išsaugoti</translation>
+        <translation type="vanished">Išsaugoti</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-3"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these in the tab %3.</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Sveiki atvykę į Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Atrodo, kad tai pirmasis paleidimas.&lt;br/&gt;&lt;br/&gt;Buvo pritaikytos šios nuostatos:&lt;br/&gt; - Kalba: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Galite juos pakeisti skirtuke %3.</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Sveiki atvykę į Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Atrodo, kad tai pirmasis paleidimas.&lt;br/&gt;&lt;br/&gt;Buvo pritaikytos šios nuostatos:&lt;br/&gt; - Kalba: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Galite juos pakeisti skirtuke %3.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1112"/>
         <source>Snapshot</source>
-        <translation>Momentinė nuotrauka</translation>
+        <translation type="vanished">Momentinė nuotrauka</translation>
     </message>
     <message>
-        <location line="+3285"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-144"/>
-        <location line="+347"/>
-        <location line="+764"/>
         <source>Source</source>
-        <translation>Šaltinis</translation>
+        <translation type="vanished">Šaltinis</translation>
     </message>
     <message>
-        <location line="-3246"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update all the catalogs that are active, if the device is available.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Atnaujinti visus aktyvius katalogus, jei įrenginys prieinamas.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Atnaujinti visus aktyvius katalogus, jei įrenginys prieinamas.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+1289"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Import a list of volumes from VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Importuoti tomų sąrašą iš VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Importuoti tomų sąrašą iš VVV&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-200"/>
-        <location line="+3286"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-476"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+59"/>
-        <location line="+117"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-176"/>
-        <location line="+107"/>
-        <location line="+9"/>
-        <location line="+127"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-96"/>
-        <location line="+18"/>
-        <location line="+49"/>
         <source>Cancel</source>
-        <translation>Atšaukti</translation>
+        <translation type="vanished">Atšaukti</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+441"/>
         <source>This is version: v%1 &lt;br/&gt;&lt;br/&gt;A new version is available: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Find the list of new features in the &lt;a href=&apos;%3&apos;&gt;Release Notes&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Do you want to download it?</source>
-        <translation>Tai versija: v%1 &lt;br/&gt;&lt;br/&gt;Prieinama nauja versija: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Rasite naujų funkcijų sąrašą &lt;a href=&apos;%3&apos;&gt;Versijos pastabose&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Ar norite ją atsisiųsti?</translation>
+        <translation type="vanished">Tai versija: v%1 &lt;br/&gt;&lt;br/&gt;Prieinama nauja versija: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Rasite naujų funkcijų sąrašą &lt;a href=&apos;%3&apos;&gt;Versijos pastabose&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Ar norite ją atsisiųsti?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-3664"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1158"/>
         <source>Storage ID</source>
-        <translation>Saugyklos ID</translation>
+        <translation type="vanished">Saugyklos ID</translation>
     </message>
     <message>
-        <location line="-895"/>
-        <location line="+991"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Update the selected catalog&apos;s files, if the device is available&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Atnaujinti pasirinkto katalogo failus, jei įrenginys prieinamas&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Atnaujinti pasirinkto katalogo failus, jei įrenginys prieinamas&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Directory</source>
         <translation type="vanished">Aplankas</translation>
     </message>
     <message>
-        <location line="-5402"/>
         <source>Clean the search Text from characters such as _ - . ,</source>
-        <translation>Išvalyti paieškos tekstą nuo simbolių tokių kaip _ - . ,</translation>
+        <translation type="vanished">Išvalyti paieškos tekstą nuo simbolių tokių kaip _ - . ,</translation>
     </message>
     <message>
-        <location line="+1410"/>
         <source>Duplicates on</source>
-        <translation>Dublikatai įjungti</translation>
+        <translation type="vanished">Dublikatai įjungti</translation>
     </message>
     <message>
-        <location line="+95"/>
-        <location line="+709"/>
         <source>Date Modified</source>
-        <translation>Keitimo data</translation>
+        <translation type="vanished">Keitimo data</translation>
     </message>
     <message>
-        <location line="+8094"/>
         <source>Verify if a new version of Katalog is available when starting the app.</source>
-        <translation>Tikrinti, ar prieinama nauja Katalog versija, paleidžiant programą.</translation>
+        <translation type="vanished">Tikrinti, ar prieinama nauja Katalog versija, paleidžiant programą.</translation>
     </message>
     <message>
-        <location line="-6043"/>
         <source>Show/Hide search history</source>
-        <translation>Rodyti/slėpti paieškos istoriją</translation>
+        <translation type="vanished">Rodyti/slėpti paieškos istoriją</translation>
     </message>
     <message>
-        <location line="-4483"/>
         <source>Search criteria</source>
-        <translation>Paieškos kriterijai</translation>
+        <translation type="vanished">Paieškos kriterijai</translation>
     </message>
     <message>
-        <location line="+4008"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-183"/>
         <source>Tag</source>
-        <translation>Žyma</translation>
+        <translation type="vanished">Žyma</translation>
     </message>
     <message>
-        <location line="+147"/>
         <source>View more statitics about the results</source>
-        <translation>Peržiūrėti daugiau statistikos apie rezultatus</translation>
+        <translation type="vanished">Peržiūrėti daugiau statistikos apie rezultatus</translation>
     </message>
     <message>
-        <location line="+359"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-1777"/>
-        <location line="+13"/>
         <source>Search history</source>
-        <translation>Paieškos istorija</translation>
+        <translation type="vanished">Paieškos istorija</translation>
     </message>
     <message>
         <source>&lt;br/&gt;&lt;br/&gt;On the next screen, pick an existing Collection folder or create a new one.</source>
         <translation type="vanished">&lt;br/&gt;&lt;br/&gt;Kitame ekrane pasirinkite esamą rinkinio aplanką arba sukurkite naują.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="-434"/>
         <source>Open existing...</source>
-        <translation>Atidaryti esamą...</translation>
+        <translation type="vanished">Atidaryti esamą...</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Create new...</source>
-        <translation>Kurti naują...</translation>
+        <translation type="vanished">Kurti naują...</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="-86"/>
         <source>Select the folder for this collection</source>
-        <translation>Pasirinkti aplanką šiai kolekcijai</translation>
+        <translation type="vanished">Pasirinkti aplanką šiai kolekcijai</translation>
     </message>
     <message>
-        <location line="+75"/>
-        <location line="+6"/>
         <source>Select or create a database file for this collection</source>
-        <translation>Pasirinkti arba sukurti duomenų bazės failą šiai kolekcijai</translation>
+        <translation type="vanished">Pasirinkti arba sukurti duomenų bazės failą šiai kolekcijai</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+6"/>
         <source>Database files (*.db)</source>
-        <translation>Duomenų bazės failai (*.db)</translation>
+        <translation type="vanished">Duomenų bazės failai (*.db)</translation>
     </message>
     <message>
-        <location line="+36"/>
-        <location line="+22"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+212"/>
         <source>Failed to open the database file: %1</source>
-        <translation>Nepavyko atidaryti duomenų bazės failo: %1</translation>
+        <translation type="vanished">Nepavyko atidaryti duomenų bazės failo: %1</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;br/&gt;&lt;b&gt;Ready to create a file catalog:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;&lt;b&gt;Pasiruošę sukurti failų katalogą:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
+        <translation type="vanished">&lt;br/&gt;&lt;b&gt;Pasiruošę sukurti failų katalogą:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
-        <translation>1- Pasirinkite visą diską arba aplanką, &lt;br/&gt;2- pasirinkite parinktis ir &lt;br/&gt;3- spustelėkite &apos;Sukurti&apos;&lt;br/&gt;</translation>
+        <translation type="vanished">1- Pasirinkite visą diską arba aplanką, &lt;br/&gt;2- pasirinkite parinktis ir &lt;br/&gt;3- spustelėkite &apos;Sukurti&apos;&lt;br/&gt;</translation>
     </message>
     <message>
         <source>1- Select an entire drive or directory, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation type="vanished">1- Pasirinkite visą diską arba aplanką, &lt;br/&gt;2- pasirinkite parinktis ir &lt;br/&gt;3- spustelėkite &apos;Sukurti&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-4545"/>
         <source>Show/Hide search criteria</source>
-        <translation>Rodyti/slėpti paieškos kriterijus</translation>
+        <translation type="vanished">Rodyti/slėpti paieškos kriterijus</translation>
     </message>
     <message>
-        <location line="-353"/>
         <source>Search in connected drives</source>
-        <translation>Ieškoti prijungtuose diskuose</translation>
+        <translation type="vanished">Ieškoti prijungtuose diskuose</translation>
     </message>
     <message>
-        <location line="-36"/>
         <source>Search in file catalogs</source>
-        <translation>Ieškoti failų kataloguose</translation>
+        <translation type="vanished">Ieškoti failų kataloguose</translation>
     </message>
     <message>
-        <location line="+1198"/>
         <source>exclude</source>
-        <translation>išskirti</translation>
+        <translation type="vanished">išskirti</translation>
     </message>
     <message>
-        <location line="+4590"/>
         <source>is full device</source>
-        <translation>yra pilnas įrenginys</translation>
+        <translation type="vanished">yra pilnas įrenginys</translation>
     </message>
     <message>
-        <location line="+1695"/>
         <source>catalog is for the full device</source>
-        <translation>katalogas yra visam įrenginiui</translation>
+        <translation type="vanished">katalogas yra visam įrenginiui</translation>
     </message>
     <message>
-        <location line="-5438"/>
-        <location line="+706"/>
         <source>Choose to search duplicates based on the next criteria</source>
-        <translation>Pasirinkite ieškoti dublikatų pagal šiuos kriterijus</translation>
+        <translation type="vanished">Pasirinkite ieškoti dublikatų pagal šiuos kriterijus</translation>
     </message>
     <message>
-        <location line="+1674"/>
         <source>Choose to use Tags to filter results</source>
-        <translation>Pasirinkite naudoti žymas rezultatų filtravimui</translation>
+        <translation type="vanished">Pasirinkite naudoti žymas rezultatų filtravimui</translation>
     </message>
     <message>
-        <location line="-3297"/>
         <source>case sensitive</source>
-        <translation>skirtingos raidės</translation>
+        <translation type="vanished">skirtingos raidės</translation>
     </message>
     <message>
-        <location line="-3"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The results should match exactly the text (sensitive to capitalization of letters)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Rezultatai turėtų tiksliai atitikti tekstą (jautrūs didžiųjų ir mažųjų raidžių skirtumui)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Rezultatai turėtų tiksliai atitikti tekstą (jautrūs didžiųjų ir mažųjų raidžių skirtumui)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+9284"/>
-        <location line="+23"/>
         <source>Preload last selected catalogs at start-up to accelerate next search</source>
-        <translation>Iš anksto įkelti paskutinius pasirinktus katalogus paleidžiant, kad pagreitintų kitą paiešką</translation>
+        <translation type="vanished">Iš anksto įkelti paskutinius pasirinktus katalogus paleidžiant, kad pagreitintų kitą paiešką</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-589"/>
         <source>Move file to Trash</source>
-        <translation>Perkelti failą į šiukšlinę</translation>
+        <translation type="vanished">Perkelti failą į šiukšlinę</translation>
     </message>
     <message>
-        <location line="+141"/>
-        <location line="+33"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-2"/>
-        <location line="+739"/>
-        <location line="+64"/>
-        <location line="+536"/>
-        <location line="+39"/>
         <source>Confirmation</source>
-        <translation>Patvirtinimas</translation>
+        <translation type="vanished">Patvirtinimas</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <location line="+3"/>
-        <location line="+35"/>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-627"/>
-        <location line="+64"/>
         <source>Warning</source>
-        <translation>Įspėjimas</translation>
+        <translation type="vanished">Įspėjimas</translation>
     </message>
     <message>
-        <location line="-41"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-67"/>
         <source>Moved to trash:&lt;br/&gt;</source>
-        <translation>Perkeltas į šiukšlinę:&lt;br/&gt;</translation>
+        <translation type="vanished">Perkeltas į šiukšlinę:&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Move to trash failed.</source>
-        <translation>Perkėlimas į šiukšlinę nepavyko.</translation>
+        <translation type="vanished">Perkėlimas į šiukšlinę nepavyko.</translation>
     </message>
     <message>
-        <location line="+35"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+61"/>
         <source>Deleted.</source>
-        <translation>Ištrinta.</translation>
+        <translation type="vanished">Ištrinta.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+3"/>
         <source>Failed to delete.</source>
-        <translation>Trynimas nepavyko.</translation>
+        <translation type="vanished">Trynimas nepavyko.</translation>
     </message>
     <message>
-        <location line="-182"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-214"/>
         <source>Delete file</source>
-        <translation>Ištrinti failą</translation>
+        <translation type="vanished">Ištrinti failą</translation>
     </message>
     <message>
-        <location line="+138"/>
         <source>Move
 %1
 to the trash?</source>
-        <translation>Perkelti
+        <translation type="vanished">Perkelti
 %1
 į šiukšlinę?</translation>
     </message>
     <message>
-        <location line="+33"/>
         <source>&lt;span style=&apos;color:red;&apos;&gt;DELETE&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</source>
-        <translation>&lt;span style=&apos;color:red;&apos;&gt;TRINTI&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
+        <translation type="vanished">&lt;span style=&apos;color:red;&apos;&gt;TRINTI&lt;/span&gt;&lt;br/&gt; %1 &lt;br/&gt;?</translation>
     </message>
     <message>
-        <location line="-306"/>
         <source>Tag this folder</source>
-        <translation>Žymėti šį aplanką</translation>
+        <translation type="vanished">Žymėti šį aplanką</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-10272"/>
         <source>Selection</source>
-        <translation>Pasirinkimas</translation>
+        <translation type="vanished">Pasirinkimas</translation>
     </message>
     <message>
-        <location line="-249"/>
-        <location line="+25"/>
-        <location line="+6650"/>
-        <location line="+25"/>
         <source>Expand 1 level, 2 levels, or collapse</source>
-        <translation>Išskleisti 1 lygį, 2 lygius arba suskleisti</translation>
+        <translation type="vanished">Išskleisti 1 lygį, 2 lygius arba suskleisti</translation>
     </message>
     <message>
-        <location line="+1885"/>
         <source>all records</source>
-        <translation>visi įrašai</translation>
+        <translation type="vanished">visi įrašai</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="+36"/>
         <source>updates only</source>
-        <translation>tik atnaujinimai</translation>
+        <translation type="vanished">tik atnaujinimai</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../qt_widgets/mainwindow_tab_statistics.cpp" line="-4"/>
         <source>snapshots only</source>
-        <translation>tik momentinės nuotraukos</translation>
+        <translation type="vanished">tik momentinės nuotraukos</translation>
     </message>
     <message>
-        <location line="-5967"/>
-        <location line="+87"/>
-        <location line="+434"/>
-        <location line="+87"/>
-        <location line="+5743"/>
         <source>Device</source>
-        <translation>Įrenginys</translation>
+        <translation type="vanished">Įrenginys</translation>
     </message>
     <message>
         <source>Delete selected</source>
         <translation type="vanished">Ištrinti pasirinktus</translation>
     </message>
     <message>
-        <location line="+92"/>
         <source>as Source</source>
-        <translation>kaip šaltinis</translation>
+        <translation type="vanished">kaip šaltinis</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>as Target</source>
-        <translation>kaip paskirtis</translation>
+        <translation type="vanished">kaip paskirtis</translation>
     </message>
     <message>
-        <location line="+660"/>
         <source>Select Source catalog</source>
-        <translation>Pasirinkti šaltinio katalogą</translation>
+        <translation type="vanished">Pasirinkti šaltinio katalogą</translation>
     </message>
     <message>
-        <location line="+53"/>
         <source>Select Target catalog</source>
-        <translation>Pasirinkti paskirties katalogą</translation>
+        <translation type="vanished">Pasirinkti paskirties katalogą</translation>
     </message>
     <message>
-        <location line="+522"/>
         <source>The collection data is saved to .idx or .csv files locally on the computer.</source>
-        <translation>Kolekcijos duomenys išsaugomi .idx arba .csv failuose vietiniame kompiuteryje.</translation>
+        <translation type="vanished">Kolekcijos duomenys išsaugomi .idx arba .csv failuose vietiniame kompiuteryje.</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>The database is in Memory only (RAM).</source>
-        <translation>Duomenų bazė yra tik atmintyje (RAM).</translation>
+        <translation type="vanished">Duomenų bazė yra tik atmintyje (RAM).</translation>
     </message>
     <message>
-        <location line="+797"/>
         <source>Katalog Colors</source>
         <extracomment>With some custom colors, for desktop light or dark theme.</extracomment>
-        <translation>Katalog spalvos</translation>
+        <translation type="vanished">Katalog spalvos</translation>
     </message>
     <message>
-        <location line="+107"/>
         <source>Language &amp; Theme</source>
-        <translation>Kalba ir tema</translation>
+        <translation type="vanished">Kalba ir tema</translation>
     </message>
     <message>
-        <location line="-1221"/>
         <source>Open Settings file</source>
-        <translation>Atidaryti nuostatų failą</translation>
+        <translation type="vanished">Atidaryti nuostatų failą</translation>
     </message>
     <message>
-        <location line="-2781"/>
         <source>Display folders</source>
-        <translation>Rodyti aplankus</translation>
+        <translation type="vanished">Rodyti aplankus</translation>
     </message>
     <message>
         <source>and all sub-folders</source>
         <translation type="vanished">ir visus poaplankius</translation>
     </message>
     <message>
-        <location line="+41"/>
         <source>Order folders first</source>
-        <translation>Pirmiausia rūšiuoti aplankus</translation>
+        <translation type="vanished">Pirmiausia rūšiuoti aplankus</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+151"/>
         <source>Copy folder name</source>
-        <translation>Kopijuoti aplanko pavadinimą</translation>
+        <translation type="vanished">Kopijuoti aplanko pavadinimą</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Move folder to Trash</source>
-        <translation>Perkelti aplanką į šiukšlinę</translation>
+        <translation type="vanished">Perkelti aplanką į šiukšlinę</translation>
     </message>
     <message>
-        <location line="+547"/>
-        <location filename="../core/search.cpp" line="+1"/>
+        <location line="+1"/>
         <source>orderValue</source>
         <translation>rūšiavimoReikšmė</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1664"/>
-        <location line="+18"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-244"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Device Type</source>
-        <translation>Įrenginio tipas</translation>
+        <translation type="vanished">Įrenginio tipas</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="-356"/>
         <source>The selected catalog contains more than %1 files.&lt;br/&gt;It may take several minutes to open.&lt;br/&gt;Continue?</source>
-        <translation>Pasirinktas katalogas turi daugiau nei %1 failų.&lt;br/&gt;Atidarymas gali užtrukti kelias minutes.&lt;br/&gt;Tęsti?</translation>
+        <translation type="vanished">Pasirinktas katalogas turi daugiau nei %1 failų.&lt;br/&gt;Atidarymas gali užtrukti kelias minutes.&lt;br/&gt;Tęsti?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="+4973"/>
-        <location line="+753"/>
-        <location filename="../qt_widgets/mainwindow.cpp" line="-2"/>
         <source>Memory</source>
-        <translation>Atmintis</translation>
+        <translation type="vanished">Atmintis</translation>
     </message>
     <message>
         <source>Use the Text criteria in the Search</source>
         <translation type="vanished">Naudoti teksto kriterijus paieškoje</translation>
     </message>
     <message>
-        <location line="-8509"/>
         <source>Differences on</source>
-        <translation>Skirtumai įjungti</translation>
+        <translation type="vanished">Skirtumai įjungti</translation>
     </message>
     <message>
         <source>Catalog 1</source>
@@ -5604,53 +4486,40 @@ to the trash?</source>
         <translation type="vanished">Katalogas2</translation>
     </message>
     <message>
-        <location line="-2236"/>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-439"/>
         <source>File name</source>
-        <translation>Failo pavadinimas</translation>
+        <translation type="vanished">Failo pavadinimas</translation>
     </message>
     <message>
-        <location line="+832"/>
         <source>File criteria</source>
-        <translation>Failo kriterijai</translation>
+        <translation type="vanished">Failo kriterijai</translation>
     </message>
     <message>
-        <location line="+2900"/>
         <source>Folder criteria</source>
-        <translation>Aplanko kriterijai</translation>
+        <translation type="vanished">Aplanko kriterijai</translation>
     </message>
     <message>
-        <location line="+4368"/>
         <source>Graphic Start Date</source>
-        <translation>Grafiko pradžios data</translation>
+        <translation type="vanished">Grafiko pradžios data</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>Select date</source>
-        <translation>Pasirinkti datą</translation>
+        <translation type="vanished">Pasirinkti datą</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1017"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+263"/>
-        <location line="+594"/>
-        <location line="+14"/>
-        <location line="+20"/>
         <source>Include Metadata</source>
-        <translation>Įtraukti metaduomenis</translation>
+        <translation type="vanished">Įtraukti metaduomenis</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+272"/>
         <source>Local disk</source>
-        <translation>Vietinis diskas</translation>
+        <translation type="vanished">Vietinis diskas</translation>
     </message>
     <message>
         <source>The directory does not exist. Create it?</source>
         <translation type="vanished">Aplankas neegzistuoja. Sukurti jį?</translation>
     </message>
     <message>
-        <location line="-403"/>
         <source>The database file does not exist. Create it?</source>
-        <translation>Duomenų bazės failas neegzistuoja. Sukurti jį?</translation>
+        <translation type="vanished">Duomenų bazės failas neegzistuoja. Sukurti jį?</translation>
     </message>
     <message>
         <source>Collection Upgrade Required</source>
@@ -5701,358 +4570,245 @@ to the trash?</source>
         <translation type="vanished">Išeiti iš programos</translation>
     </message>
     <message>
-        <location line="+345"/>
         <source>Select the database to open:</source>
-        <translation>Pasirinkite duomenų bazę atidarymui:</translation>
+        <translation type="vanished">Pasirinkite duomenų bazę atidarymui:</translation>
     </message>
     <message>
-        <location line="-244"/>
         <source>Select the database to create and open:</source>
-        <translation>Pasirinkite duomenų bazę sukūrimui ir atidarymui:</translation>
+        <translation type="vanished">Pasirinkite duomenų bazę sukūrimui ir atidarymui:</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.cpp" line="+58"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+6"/>
-        <location line="+399"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="+319"/>
         <source>Catalogs with results</source>
-        <translation>Katalogai su rezultatais</translation>
+        <translation type="vanished">Katalogai su rezultatais</translation>
     </message>
     <message>
-        <location line="+71"/>
         <source>Some changes in the Storage device list have not been saved.&lt;br/&gt;Save and exit, discard and exit, or cancel exit?</source>
-        <translation>Kai kurie saugyklų įrenginių sąrašo pakeitimai nebuvo išsaugoti.&lt;br/&gt;Išsaugoti ir išeiti, atmesti ir išeiti, ar atšaukti išėjimą?</translation>
+        <translation type="vanished">Kai kurie saugyklų įrenginių sąrašo pakeitimai nebuvo išsaugoti.&lt;br/&gt;Išsaugoti ir išeiti, atmesti ir išeiti, ar atšaukti išėjimą?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings.cpp" line="+276"/>
         <source> Physical Group</source>
-        <translation> Fizinė grupė</translation>
+        <translation type="vanished"> Fizinė grupė</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Virtual device</source>
-        <translation>Virtualus įrenginys</translation>
+        <translation type="vanished">Virtualus įrenginys</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_tags.cpp" line="+67"/>
         <source>Remove this tag</source>
-        <translation>Pašalinti šią žymą</translation>
+        <translation type="vanished">Pašalinti šią žymą</translation>
     </message>
     <message>
         <source>Catalog with results</source>
         <translation type="vanished">Katalogas su rezultatais</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="+432"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-1222"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <location filename="../core/device.cpp" line="-1"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Mapping Name</source>
-        <translation>Susiejimo pavadinimas</translation>
+        <translation type="vanished">Susiejimo pavadinimas</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Source ID</source>
-        <translation>Šaltinio ID</translation>
+        <translation type="vanished">Šaltinio ID</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="-2242"/>
-        <location line="+240"/>
-        <location line="+255"/>
-        <location line="+1746"/>
         <source>Active</source>
-        <translation>Aktyvus</translation>
+        <translation type="vanished">Aktyvus</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+7"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+189"/>
         <source>Files</source>
-        <translation>Failai</translation>
+        <translation type="vanished">Failai</translation>
     </message>
     <message>
-        <location line="-6"/>
-        <location line="+7"/>
         <source>Date Updated</source>
-        <translation>Atnaujinimo data</translation>
+        <translation type="vanished">Atnaujinimo data</translation>
     </message>
     <message>
-        <location line="-6"/>
         <source>Target ID</source>
-        <translation>Paskirties ID</translation>
+        <translation type="vanished">Paskirties ID</translation>
     </message>
     <message>
-        <location line="-1116"/>
-        <location line="+347"/>
-        <location line="+770"/>
         <source>Target</source>
-        <translation>Paskirtis</translation>
+        <translation type="vanished">Paskirtis</translation>
     </message>
     <message>
-        <location line="-1221"/>
-        <location line="+1290"/>
         <source>Run Archive</source>
-        <translation>Paleisti archyvavimą</translation>
+        <translation type="vanished">Paleisti archyvavimą</translation>
     </message>
     <message>
-        <location line="-1285"/>
-        <location line="+1288"/>
         <source>Preview Archive</source>
-        <translation>Archyvo peržiūra</translation>
+        <translation type="vanished">Archyvo peržiūra</translation>
     </message>
     <message>
-        <location line="-1273"/>
         <source>Invert (swap source and target)</source>
-        <translation>Apversti (sukeisti šaltinį ir tikslą)</translation>
+        <translation type="vanished">Apversti (sukeisti šaltinį ir tikslą)</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+114"/>
-        <location line="+236"/>
-        <location line="+467"/>
         <source>Select a mapping first.</source>
-        <translation>Pirmiausia pasirinkite nuorodą.</translation>
+        <translation type="vanished">Pirmiausia pasirinkite nuorodą.</translation>
     </message>
     <message>
-        <location line="-795"/>
-        <location line="+111"/>
-        <location line="+236"/>
         <source>Both source and target must be Catalog devices.</source>
-        <translation>Šaltinis ir tikslas turi būti katalogų įrenginiai.</translation>
+        <translation type="vanished">Šaltinis ir tikslas turi būti katalogų įrenginiai.</translation>
     </message>
     <message>
-        <location line="-335"/>
-        <location line="+65"/>
         <source>Replicate</source>
-        <translation>Replikuoti</translation>
+        <translation type="vanished">Replikuoti</translation>
     </message>
     <message>
-        <location line="-64"/>
-        <location line="+347"/>
         <source>%1 not available</source>
-        <translation>%1 nepasiekiamas</translation>
+        <translation type="vanished">%1 nepasiekiamas</translation>
     </message>
     <message>
-        <location line="-336"/>
-        <location line="+93"/>
-        <location line="+255"/>
         <source>A catalog update is already in progress. Please wait and try again.</source>
-        <translation>Katalogo atnaujinimas jau vyksta. Palaukite ir bandykite dar kartą.</translation>
+        <translation type="vanished">Katalogo atnaujinimas jau vyksta. Palaukite ir bandykite dar kartą.</translation>
     </message>
     <message>
-        <location line="-293"/>
         <source>Created</source>
-        <translation>Sukurta</translation>
+        <translation type="vanished">Sukurta</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Already existing</source>
-        <translation>Jau egzistuojantis</translation>
+        <translation type="vanished">Jau egzistuojantis</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+666"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_ui.cpp" line="-361"/>
-        <location line="+47"/>
         <source>Errors</source>
-        <translation>Klaidos</translation>
+        <translation type="vanished">Klaidos</translation>
     </message>
     <message>
-        <location line="-232"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Move</source>
-        <translation>Perkelti</translation>
+        <translation type="vanished">Perkelti</translation>
     </message>
     <message>
-        <location line="-326"/>
-        <location line="+253"/>
-        <location line="+73"/>
         <source>Copy</source>
-        <translation>Kopijuoti</translation>
+        <translation type="vanished">Kopijuoti</translation>
     </message>
     <message>
-        <location line="-325"/>
-        <location line="+254"/>
         <source>Already in target</source>
-        <translation>Jau tiksle</translation>
+        <translation type="vanished">Jau tiksle</translation>
     </message>
     <message>
-        <location line="-168"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+8"/>
         <source>%1s</source>
-        <translation>%1s</translation>
+        <translation type="vanished">%1s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1m %2s</source>
-        <translation>%1m %2s</translation>
+        <translation type="vanished">%1m %2s</translation>
     </message>
     <message>
-        <location line="-30"/>
-        <location line="+32"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+2"/>
         <source>%1h %2m</source>
-        <translation>%1h %2m</translation>
+        <translation type="vanished">%1h %2m</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>Moving</source>
-        <translation>Perkėlimas</translation>
+        <translation type="vanished">Perkėlimas</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Copying</source>
-        <translation>Kopijavimas</translation>
+        <translation type="vanished">Kopijavimas</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="+1"/>
         <source>%1</source>
-        <translation>%1</translation>
+        <translation type="vanished">%1</translation>
     </message>
     <message>
-        <location line="+74"/>
-        <location line="+143"/>
         <source>Status</source>
-        <translation>Būsena</translation>
+        <translation type="vanished">Būsena</translation>
     </message>
     <message>
-        <location line="-128"/>
         <source>Moved</source>
-        <translation>Perkelta</translation>
+        <translation type="vanished">Perkelta</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location line="+33"/>
         <source>Archived</source>
-        <translation>Suarchyvuota</translation>
+        <translation type="vanished">Suarchyvuota</translation>
     </message>
     <message>
-        <location line="-25"/>
-        <location line="+132"/>
         <source>Conflict</source>
-        <translation>Konfliktas</translation>
+        <translation type="vanished">Konfliktas</translation>
     </message>
     <message>
-        <location line="-124"/>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-173"/>
-        <location line="+64"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+73"/>
-        <location line="+35"/>
         <source>Error</source>
-        <translation>Klaida</translation>
+        <translation type="vanished">Klaida</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Report</source>
-        <translation>Ataskaita</translation>
+        <translation type="vanished">Ataskaita</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location line="+23"/>
         <source>Conflicts</source>
-        <translation>Konfliktai</translation>
+        <translation type="vanished">Konfliktai</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
-        <translation>Nepakanka vietos diske - Reikalinga: %1, Prieinama: %2, Trūksta: %3</translation>
+        <translation type="vanished">Nepakanka vietos diske - Reikalinga: %1, Prieinama: %2, Trūksta: %3</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Low target space: %1 remaining after operation</source>
-        <translation>Mažai vietos tiksle: %1 liks po operacijos</translation>
+        <translation type="vanished">Mažai vietos tiksle: %1 liks po operacijos</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>File Name</source>
-        <translation>Failo pavadinimas</translation>
+        <translation type="vanished">Failo pavadinimas</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source> — source &amp; target offline</source>
-        <translation> — šaltinis &amp; tikslas neprisijungęs</translation>
+        <translation type="vanished"> — šaltinis &amp; tikslas neprisijungęs</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — source offline</source>
-        <translation> — šaltinis neprisijungęs</translation>
+        <translation type="vanished"> — šaltinis neprisijungęs</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source> — target offline</source>
-        <translation> — tikslas neprisijungęs</translation>
+        <translation type="vanished"> — tikslas neprisijungęs</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Preview</source>
-        <translation>Peržiūra</translation>
+        <translation type="vanished">Peržiūra</translation>
     </message>
     <message>
-        <location line="+247"/>
         <source>Copy mode</source>
-        <translation>Kopijavimo režimas</translation>
+        <translation type="vanished">Kopijavimo režimas</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Source mode</source>
-        <translation>Šaltinio režimas</translation>
+        <translation type="vanished">Šaltinio režimas</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Size Diff.</source>
-        <translation>Dydžio skirt.</translation>
+        <translation type="vanished">Dydžio skirt.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Size Diff.(%)</source>
-        <translation>Dydžio skirt.(%)</translation>
+        <translation type="vanished">Dydžio skirt.(%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.</source>
-        <translation>Failų skirt.</translation>
+        <translation type="vanished">Failų skirt.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Files Diff.(%)</source>
-        <translation>Failų skirt.(%)</translation>
+        <translation type="vanished">Failų skirt.(%)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Date Diff.</source>
-        <translation>Datos skirt.</translation>
+        <translation type="vanished">Datos skirt.</translation>
     </message>
     <message>
-        <location line="+70"/>
         <source>Parent Device</source>
-        <translation>Tėvinis įrenginys</translation>
+        <translation type="vanished">Tėvinis įrenginys</translation>
     </message>
     <message>
-        <location line="+168"/>
         <source>Select a source catalog first.</source>
-        <translation>Pirmiausia pasirinkite šaltinio katalogą.</translation>
+        <translation type="vanished">Pirmiausia pasirinkite šaltinio katalogą.</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>Select a target catalog first.</source>
-        <translation>Pirmiausia pasirinkite tikslinio katalogo katalogą.</translation>
+        <translation type="vanished">Pirmiausia pasirinkite tikslinio katalogo katalogą.</translation>
     </message>
     <message>
         <source>Populate the lists first (One or both device lists are empty).</source>
@@ -6075,164 +4831,125 @@ to the trash?</source>
         <translation type="vanished">Tuščias įrenginio ID.</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Provide a mapping name.</source>
-        <translation>Pateikite susiejimo pavadinimą.</translation>
+        <translation type="vanished">Pateikite susiejimo pavadinimą.</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Select a different source or target (a device shall not be mapped to itself).</source>
-        <translation>Pasirinkite kitą šaltinį arba paskirtį (įrenginys negali būti susiejamas su savimi).</translation>
+        <translation type="vanished">Pasirinkite kitą šaltinį arba paskirtį (įrenginys negali būti susiejamas su savimi).</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_device_ui.cpp" line="-100"/>
         <source>Virtual Group</source>
-        <translation>Virtuali grupė</translation>
+        <translation type="vanished">Virtuali grupė</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>A Virtual device can only be added to another virtual device.&lt;br/&gt;</source>
-        <translation>Virtualus įrenginys gali būti pridėtas tik prie kito virtualaus įrenginio.&lt;br/&gt;</translation>
+        <translation type="vanished">Virtualus įrenginys gali būti pridėtas tik prie kito virtualaus įrenginio.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+271"/>
-        <location line="+90"/>
         <source>Filelight</source>
-        <translation>Filelight</translation>
+        <translation type="vanished">Filelight</translation>
     </message>
     <message>
         <source>Split catalog by sub-directory</source>
         <translation type="vanished">Padalinti katalogą pagal pakatalogį</translation>
     </message>
     <message>
-        <location line="-81"/>
         <source>Split catalog by subfolder</source>
-        <translation>Padalinti katalogą pagal poaplankį</translation>
+        <translation type="vanished">Padalinti katalogą pagal poaplankį</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Split catalog by file type</source>
-        <translation>Padalinti katalogą pagal failo tipą</translation>
+        <translation type="vanished">Padalinti katalogą pagal failo tipą</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Unassign this catalog</source>
-        <translation>Atšaukti šio katalogo priskyrimą</translation>
+        <translation type="vanished">Atšaukti šio katalogo priskyrimą</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Delete this catalog</source>
-        <translation>Ištrinti šį katalogą</translation>
+        <translation type="vanished">Ištrinti šį katalogą</translation>
     </message>
     <message>
-        <location line="+66"/>
         <source>Unassign this storage</source>
-        <translation>Atšaukti šios saugyklos priskyrimą</translation>
+        <translation type="vanished">Atšaukti šios saugyklos priskyrimą</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Delete this storage</source>
-        <translation>Ištrinti šią saugyklą</translation>
+        <translation type="vanished">Ištrinti šią saugyklą</translation>
     </message>
     <message>
-        <location line="+55"/>
         <source>Add Virtual device</source>
-        <translation>Pridėti virtualų įrenginį</translation>
+        <translation type="vanished">Pridėti virtualų įrenginį</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Add Storage device</source>
-        <translation>Pridėti saugyklos įrenginį</translation>
+        <translation type="vanished">Pridėti saugyklos įrenginį</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Assign selected catalog</source>
-        <translation>Priskirti pasirinktą katalogą</translation>
+        <translation type="vanished">Priskirti pasirinktą katalogą</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>This Group is necessary to host Storage and Catalogs.&lt;br/&gt;It cannot be deleted.</source>
-        <translation>Ši grupė reikalinga saugykloms ir katalogams talpinti.&lt;br/&gt;Ji negali būti ištrinta.</translation>
+        <translation type="vanished">Ši grupė reikalinga saugykloms ir katalogams talpinti.&lt;br/&gt;Ji negali būti ištrinta.</translation>
     </message>
     <message>
-        <location line="+207"/>
         <source>MIME verification completed successfully.&lt;br/&gt;No mismatches found between file extensions and actual content.</source>
-        <translation>MIME patikrinimas sėkmingai užbaigtas.&lt;br/&gt;Nesutapimų tarp failų plėtinių ir faktinio turinio nerasta.</translation>
+        <translation type="vanished">MIME patikrinimas sėkmingai užbaigtas.&lt;br/&gt;Nesutapimų tarp failų plėtinių ir faktinio turinio nerasta.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>MIME verification completed.&lt;br/&gt;%1 mismatch(es) found between file extensions and actual content.&lt;br/&gt;&lt;br/&gt;Report saved to:&lt;br/&gt;%2</source>
-        <translation>MIME patikrinimas užbaigtas.&lt;br/&gt;Rasta %1 nesutapimas(-ų) tarp failų plėtinių ir faktinio turinio.&lt;br/&gt;&lt;br/&gt;Ataskaita išsaugota čia:&lt;br/&gt;%2</translation>
+        <translation type="vanished">MIME patikrinimas užbaigtas.&lt;br/&gt;Rasta %1 nesutapimas(-ų) tarp failų plėtinių ir faktinio turinio.&lt;br/&gt;&lt;br/&gt;Ataskaita išsaugota čia:&lt;br/&gt;%2</translation>
     </message>
     <message>
-        <location line="+30"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
-        <translation>MIME patikrinimas nepavyko:&lt;br/&gt;%1</translation>
+        <translation type="vanished">MIME patikrinimas nepavyko:&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-644"/>
-        <location line="+322"/>
         <source>Search Error</source>
-        <translation>Paieškos klaida</translation>
+        <translation type="vanished">Paieškos klaida</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow.ui" line="-1475"/>
-        <location line="+964"/>
-        <location filename="../qt_widgets/mainwindow_tab_explore.cpp" line="+353"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-90"/>
+        <location filename="../qt_quick/adapters/explorefilesmodel.cpp" line="-1"/>
         <location filename="../core/search.cpp" line="-3"/>
         <source>Folder</source>
         <translation>Aplankas</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+0"/>
         <location filename="../core/search.cpp" line="+1"/>
         <source>Catalog Name</source>
         <translation>Katalogo pavadinimas</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_backup.cpp" line="-1194"/>
-        <location line="+999"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="+150"/>
-        <location line="+42"/>
         <source>Pause</source>
-        <translation>Pristabdyti</translation>
+        <translation type="vanished">Pristabdyti</translation>
     </message>
     <message>
-        <location line="-992"/>
-        <location line="+992"/>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-28"/>
-        <location line="+30"/>
         <source>Resume</source>
-        <translation>Tęsti</translation>
+        <translation type="vanished">Tęsti</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_search_pr.cpp" line="-19"/>
         <source>Searching...</source>
-        <translation>Ieškoma...</translation>
+        <translation type="vanished">Ieškoma...</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>Start a new search</source>
-        <translation>Pradėti naują paiešką</translation>
+        <translation type="vanished">Pradėti naują paiešką</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Pause the current search</source>
-        <translation>Pristabdyti dabartinę paiešką</translation>
+        <translation type="vanished">Pristabdyti dabartinę paiešką</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Resume the paused search</source>
-        <translation>Tęsti pristabdytą paiešką</translation>
+        <translation type="vanished">Tęsti pristabdytą paiešką</translation>
     </message>
     <message>
-        <location line="+2"/>
         <source>Stop the current search</source>
-        <translation>Sustabdyti dabartinę paiešką</translation>
+        <translation type="vanished">Sustabdyti dabartinę paiešką</translation>
     </message>
     <message>
-        <location line="+232"/>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
         <location filename="../core/searchprogressmanager.cpp" line="-101"/>
         <location line="+69"/>
@@ -6241,70 +4958,56 @@ to the trash?</source>
         <translation>Rasti aplankai</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>Duplicates found</source>
-        <translation>Rasti dublikatai</translation>
+        <translation type="vanished">Rasti dublikatai</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Differences found</source>
-        <translation>Rasti skirtumai</translation>
+        <translation type="vanished">Rasti skirtumai</translation>
     </message>
     <message>
-        <location line="+205"/>
         <source>No search results available.</source>
-        <translation>Paieškos rezultatų nėra.</translation>
+        <translation type="vanished">Paieškos rezultatų nėra.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>Folders Found Statistics</source>
-        <translation>Rastų aplankų statistika</translation>
+        <translation type="vanished">Rastų aplankų statistika</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Files Found Statistics</source>
-        <translation>Rastų failų statistika</translation>
+        <translation type="vanished">Rastų failų statistika</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Catalogs processed: %1 of %2</source>
-        <translation>Apdoroti katalogai: %1 iš %2</translation>
+        <translation type="vanished">Apdoroti katalogai: %1 iš %2</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>Interrupted Search, incomplete results</source>
-        <translation>Paieška nutraukta, nebaigti rezultatai</translation>
+        <translation type="vanished">Paieška nutraukta, nebaigti rezultatai</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+11"/>
         <source>&lt;tr&gt;&lt;td&gt;Files processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Apdoroti failai: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;Apdoroti failai: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="-5"/>
         <source>&lt;tr&gt;&lt;td&gt;Percentage processed: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Apdorota procentų: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;td&gt;Apdorota procentų: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 %&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+12"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Folders found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Rasti aplankai:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;Rasti aplankai:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Files found:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Rasti failai:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation type="vanished">&lt;table&gt;&lt;tr&gt;&lt;td&gt;Rasti failai:  &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt; &lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total size:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max size:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Average size: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Max Date:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation>&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Bendras dydis:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min. dydis:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maks. dydis:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Vidutinis dydis: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min. data:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maks. data:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
+        <translation type="vanished">&lt;tr&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Bendras dydis:   &lt;/td&gt;&lt;td&gt;&lt;b&gt; %1 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min. dydis:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %3 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maks. dydis:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %4 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Vidutinis dydis: &lt;/td&gt;&lt;td&gt;&lt;b&gt; %2 &lt;/b&gt;  &lt;br/&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Min. data:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %5 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Maks. data:     &lt;/td&gt;&lt;td&gt;&lt;b&gt; %6 &lt;/b&gt;  &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
-        <location line="+51"/>
         <source>Search completed | Files found: %1</source>
-        <translation>Paieška baigta | Rasti failai: %1</translation>
+        <translation type="vanished">Paieška baigta | Rasti failai: %1</translation>
     </message>
     <message>
         <source>Select the directory and file name for his export.</source>
@@ -6335,89 +5038,62 @@ to the trash?</source>
         <translation type="vanished">Eksportavimas nepavyko: %1</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_catalog.cpp" line="-29"/>
         <source>It seems this catalog was not correctly imported or has an old format.&lt;br/&gt;Edit it and make sure it has the following first 2 lines:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/folderpath&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Copy/paste these lines at the beginning of the file and modify the values after the &gt;:&lt;br/&gt;- the catalogSourcePath is the folder to catalog the files from.&lt;br/&gt;- the catalogFileCount number does not matter as much, it can be updated.&lt;br/&gt;</source>
-        <translation>Atrodo, kad šis katalogas nebuvo teisingai importuotas arba turi seną formatą.&lt;br/&gt;Redaguokite jį ir įsitikinkite, kad turi šias pirmas 2 eilutes:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/aplankokelia&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Nukopijuokite/įklijuokite šias eilutes failo pradžioje ir keiskite reikšmes po &gt;:&lt;br/&gt;- catalogSourcePath yra aplankas, iš kurio katalogizuojami failai.&lt;br/&gt;- catalogFileCount skaičius nėra toks svarbus, jis gali būti atnaujintas.&lt;br/&gt;</translation>
+        <translation type="vanished">Atrodo, kad šis katalogas nebuvo teisingai importuotas arba turi seną formatą.&lt;br/&gt;Redaguokite jį ir įsitikinkite, kad turi šias pirmas 2 eilutes:&lt;br/&gt;&lt;br/&gt;&lt;catalogSourcePath&gt;/aplankokelia&lt;br/&gt;&lt;catalogFileCount&gt;10000&lt;br/&gt;&lt;br/&gt;Nukopijuokite/įklijuokite šias eilutes failo pradžioje ir keiskite reikšmes po &gt;:&lt;br/&gt;- catalogSourcePath yra aplankas, iš kurio katalogizuojami failai.&lt;br/&gt;- catalogFileCount skaičius nėra toks svarbus, jis gali būti atnaujintas.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+53"/>
         <source>Select a catalog first (some info is missing).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</source>
-        <translation>Pirmiausia pasirinkite katalogą (trūksta kai kurių duomenų).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
+        <translation type="vanished">Pirmiausia pasirinkite katalogą (trūksta kai kurių duomenų).&lt;br/&gt; currentCatalogFilePath: %1 &lt;br/&gt;currentCatalogName: %2 &lt;br/&gt; currentCatalogSourcePath: %3</translation>
     </message>
     <message>
-        <location line="-26"/>
         <source>The catalog &lt;b&gt;%1&lt;/b&gt; cannot be updated.&lt;br/&gt;&lt;br/&gt; The source folder was not found.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Possible reasons:&lt;br/&gt;    - the device is not connected and mounted,&lt;br/&gt;    - the source folder was moved or renamed.,&lt;br/&gt;    - the source folder entered is incorrect.</source>
-        <translation>Katalogas &lt;b&gt;%1&lt;/b&gt; negali būti atnaujintas.&lt;br/&gt;&lt;br/&gt; Šaltinio aplankas nerastas.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Galimos priežastys:&lt;br/&gt;    - įrenginys neprijungtas ir neprijungtas,&lt;br/&gt;    - šaltinio aplankas perkeltas arba pervardytas,&lt;br/&gt;    - įvestas šaltinio aplankas neteisingas.</translation>
+        <translation type="vanished">Katalogas &lt;b&gt;%1&lt;/b&gt; negali būti atnaujintas.&lt;br/&gt;&lt;br/&gt; Šaltinio aplankas nerastas.&lt;br/&gt;&lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; Galimos priežastys:&lt;br/&gt;    - įrenginys neprijungtas ir neprijungtas,&lt;br/&gt;    - šaltinio aplankas perkeltas arba pervardytas,&lt;br/&gt;    - įvestas šaltinio aplankas neteisingas.</translation>
     </message>
     <message>
-        <location line="+14"/>
-        <location line="+87"/>
         <source>Could not open file.</source>
-        <translation>Nepavyko atidaryti failo.</translation>
+        <translation type="vanished">Nepavyko atidaryti failo.</translation>
     </message>
     <message>
-        <location line="-12"/>
         <source>Error opening output file.</source>
-        <translation>Klaida atidarant išvesties failą.</translation>
+        <translation type="vanished">Klaida atidarant išvesties failą.</translation>
     </message>
     <message>
-        <location line="+35"/>
         <source>Select a catalog with a valid path.</source>
-        <translation>Pasirinkite katalogą su tinkamu keliu.</translation>
+        <translation type="vanished">Pasirinkite katalogą su tinkamu keliu.</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_ui_wrapper_storage.cpp" line="+62"/>
         <source>Storage: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The source folder does not contain any file:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;This could mean that the device is not mounted to this folder,&lt;br/&gt;or the folder is simply empty.&lt;br/&gt;&lt;br/&gt;Force trying to get values anyhow?</source>
-        <translation>Saugykla: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Šaltinio aplanke nėra jokių failų:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Tai gali reikšti, kad įrenginys neprijungtas prie šio aplanko,&lt;br/&gt;arba aplankas paprasčiausiai tuščias.&lt;br/&gt;&lt;br/&gt;Vis tiek priversti bandyti gauti reikšmes?</translation>
+        <translation type="vanished">Saugykla: &lt;b&gt;&apos;%1&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Šaltinio aplanke nėra jokių failų:&lt;br/&gt;&lt;b&gt;&apos;%2&apos;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Tai gali reikšti, kad įrenginys neprijungtas prie šio aplanko,&lt;br/&gt;arba aplankas paprasčiausiai tuščias.&lt;br/&gt;&lt;br/&gt;Vis tiek priversti bandyti gauti reikšmes?</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/devicemappingview.cpp" line="-10"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+184"/>
         <source>Strict</source>
-        <translation>Griežtas</translation>
+        <translation type="vanished">Griežtas</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Unique</source>
-        <translation>Unikalus</translation>
+        <translation type="vanished">Unikalus</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qt_widgets/mainwindow_setup.cpp" line="+1"/>
         <source>Drive</source>
-        <translation>Diskas</translation>
+        <translation type="vanished">Diskas</translation>
     </message>
     <message>
-        <location filename="../qt_widgets/mainwindow_tab_settings_exp.cpp" line="-177"/>
-        <location line="+10"/>
-        <location line="+58"/>
-        <location line="+11"/>
-        <location line="+15"/>
-        <location line="+38"/>
-        <location line="+9"/>
         <source>Collection Import</source>
-        <translation>Importuoti kolekciją</translation>
+        <translation type="vanished">Importuoti kolekciją</translation>
     </message>
     <message>
-        <location line="-129"/>
         <source>Schema version mismatch. Import cancelled. (%1)</source>
-        <translation>Schemos versijos neatitikimas. Importas atšauktas. (%1)</translation>
+        <translation type="vanished">Schemos versijos neatitikimas. Importas atšauktas. (%1)</translation>
     </message>
     <message>
-        <location line="+58"/>
         <location filename="../core/collectionimporter.cpp" line="-803"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Nėra atidarytų šaltinio kolekcijų.</translation>
     </message>
     <message>
-        <location line="+88"/>
-        <location line="+10"/>
-        <location line="+8"/>
         <source>Collection Update</source>
-        <translation>Atnaujinti kolekciją</translation>
+        <translation type="vanished">Atnaujinti kolekciją</translation>
     </message>
     <message>
         <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
@@ -7220,7 +5896,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
 <context>
     <name>PageCreateForm</name>
     <message>
-        <location filename="../qt_quick/PageCreateForm.qml" line="+221"/>
+        <location filename="../qt_quick/PageCreateForm.qml" line="+222"/>
         <location line="+47"/>
         <source>All</source>
         <translation>Visi</translation>
@@ -7236,7 +5912,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Garso įrašas</translation>
     </message>
     <message>
-        <location line="-199"/>
+        <location line="-200"/>
         <source>Provide a name for this new catalog.</source>
         <translation>Nurodykite šio naujo katalogo pavadinimą.</translation>
     </message>
@@ -7269,18 +5945,18 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
     </message>
     <message>
         <location line="+6"/>
-        <location line="+156"/>
+        <location line="+157"/>
         <location line="+81"/>
         <source>Select the path</source>
         <translation>Pasirinkti kelią</translation>
     </message>
     <message>
-        <location line="-229"/>
+        <location line="-230"/>
         <source>Storage</source>
         <translation>Saugykla</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Catalog name</source>
         <translation>Katalogo pavadinimas</translation>
     </message>
@@ -7460,12 +6136,12 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
     </message>
     <message>
         <location line="+4"/>
-        <location line="+364"/>
+        <location line="+365"/>
         <source>Type</source>
         <translation>Tipas</translation>
     </message>
     <message>
-        <location line="-302"/>
+        <location line="-303"/>
         <source>Name</source>
         <translation>Pavadinimas</translation>
     </message>
@@ -7475,7 +6151,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Pirminis įrenginys</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+22"/>
         <source>Comment</source>
         <translation>Komentaras</translation>
     </message>
@@ -7962,7 +6638,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
 <context>
     <name>PageDevicesViewDelegate</name>
     <message>
-        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+151"/>
+        <location filename="../qt_quick/PageDevicesViewDelegate.qml" line="+154"/>
         <source>Update</source>
         <translation>Atnaujinti</translation>
     </message>
@@ -8057,7 +6733,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Archyvuoti</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
         <source>Delete this catalog</source>
         <translation>Ištrinti šį katalogą</translation>
     </message>
@@ -8072,7 +6748,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>Ištrinti</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-189"/>
         <source>files</source>
         <translation>failai</translation>
     </message>
@@ -8092,7 +6768,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
         <translation>iš viso</translation>
     </message>
     <message>
-        <location line="+309"/>
+        <location line="+311"/>
         <source>Expand</source>
         <translation>Išskleisti</translation>
     </message>
@@ -8536,7 +7212,7 @@ Patikrinkite, ar šaltinio aplankas (%1) teisingas, arba ar įrenginys prijungta
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4273"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4303"/>
         <source>Exact Phrase</source>
         <translation>Tiksli frazė</translation>
     </message>
@@ -9231,7 +7907,7 @@ Klaidų: %3</translation>
 <context>
     <name>PageSelectionDelegate</name>
     <message>
-        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+69"/>
+        <location filename="../qt_quick/PageSelectionDelegate.qml" line="+72"/>
         <source>Search</source>
         <translation>Paieška</translation>
     </message>
