@@ -108,6 +108,9 @@ class AppManager : public QObject
     Q_PROPERTY(bool canExpandDevices READ canExpandDevices NOTIFY deviceExpandLevelChanged)
     Q_PROPERTY(bool canCollapseDevices READ canCollapseDevices NOTIFY deviceExpandLevelChanged)
     Q_PROPERTY(bool showDeviceInfo READ getShowDeviceInfo WRITE setShowDeviceInfo NOTIFY showDeviceInfoChanged)
+    Q_PROPERTY(bool showActiveOnly   READ getShowActiveOnly   WRITE setShowActiveOnly   NOTIFY deviceActiveFilterChanged)
+    Q_PROPERTY(bool showInactiveOnly READ getShowInactiveOnly WRITE setShowInactiveOnly NOTIFY deviceActiveFilterChanged)
+    Q_PROPERTY(bool hideCatalogs     READ getHideCatalogs     WRITE setHideCatalogs     NOTIFY hideCatalogsChanged)
     Q_PROPERTY(QVariantList operationQueue READ getOperationQueue NOTIFY operationQueueChanged)
     Q_PROPERTY(int operationQueueWaitingCount READ getOperationQueueWaitingCount NOTIFY operationQueueChanged)
     Q_PROPERTY(bool selectionIconOpensPicture READ getSelectionIconOpensPicture WRITE setSelectionIconOpensPicture NOTIFY selectionIconOpensPictureChanged)
@@ -254,6 +257,13 @@ public slots:
     Q_INVOKABLE bool canCollapseDevices() const;
     bool getShowDeviceInfo() const;
     void setShowDeviceInfo(bool value);
+    // Active / inactive filter of the Selection list; at most one is on (SEL-F13)
+    bool getShowActiveOnly() const;
+    void setShowActiveOnly(bool value);
+    bool getShowInactiveOnly() const;
+    void setShowInactiveOnly(bool value);
+    bool getHideCatalogs() const;   // Selection list only (SEL-F19)
+    void setHideCatalogs(bool value);
     bool getSelectionIconOpensPicture() const;
     void setSelectionIconOpensPicture(bool value);
     bool getSelectionShowPictures() const;
@@ -666,6 +676,8 @@ signals:
     void deviceListModelChanged();
     void deviceExpandLevelChanged();
     void showDeviceInfoChanged();
+    void deviceActiveFilterChanged();
+    void hideCatalogsChanged();
     void operationQueueChanged();
     void selectionIconOpensPictureChanged();
     void selectionShowPicturesChanged();
@@ -790,6 +802,8 @@ private:
     void    finishExport(const QString &status, const QString &reason = QString());
     DeviceListModel        *m_importSourceDeviceModel = nullptr;
     DeviceListModel        *m_allDevicesModel = nullptr;
+    void saveDeviceActiveFilter(bool activeOnly, bool inactiveOnly);
+    void applyDeviceActiveFilter();
     QFont                   m_systemFont;   // OS font captured at startup: base of the text-size setting (TYP-F1)
 
     void setupDeviceUpdateManager();

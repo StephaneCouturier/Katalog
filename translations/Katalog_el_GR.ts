@@ -5,54 +5,54 @@
     <name>AppManager</name>
     <message>
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
-        <location line="+110"/>
+        <location line="+120"/>
         <location line="+14"/>
-        <location line="+5341"/>
+        <location line="+5429"/>
         <source>Search</source>
         <translation>Αναζήτηση</translation>
     </message>
     <message>
-        <location line="-5461"/>
+        <location line="-5559"/>
         <source>Stopped</source>
         <translation>Σταμάτησε</translation>
     </message>
     <message>
         <location line="+4"/>
         <location line="+24"/>
-        <location line="+96"/>
-        <location line="+3719"/>
+        <location line="+106"/>
+        <location line="+3804"/>
         <source>Evaluated</source>
         <translation>Αξιολογημένο</translation>
     </message>
     <message>
-        <location line="-3837"/>
+        <location line="-3932"/>
         <location line="+16"/>
         <location line="+8"/>
-        <location line="+95"/>
+        <location line="+105"/>
         <source>Folders found</source>
         <translation>Φάκελοι που βρέθηκαν</translation>
     </message>
     <message>
-        <location line="-119"/>
+        <location line="-129"/>
         <location line="+16"/>
         <location line="+8"/>
-        <location line="+95"/>
+        <location line="+105"/>
         <source>Files found</source>
         <translation>Αρχεία που βρέθηκαν</translation>
     </message>
     <message>
-        <location line="-116"/>
+        <location line="-126"/>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+81"/>
-        <location line="+2587"/>
-        <location line="+687"/>
+        <location line="+91"/>
+        <location line="+2649"/>
+        <location line="+680"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+382"/>
+        <location line="+412"/>
         <location line="+33"/>
         <location line="+78"/>
-        <location line="+556"/>
+        <location line="+559"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -68,8 +68,8 @@
         <translation>Σε εξέλιξη</translation>
     </message>
     <message>
-        <location line="-5342"/>
-        <location line="+4417"/>
+        <location line="-5430"/>
+        <location line="+4505"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Ολοκληρωμένο</translation>
     </message>
     <message>
-        <location line="-4953"/>
+        <location line="-4982"/>
         <source>Empty database path provided</source>
         <translation>Δόθηκε κενή διαδρομή βάσης δεδομένων</translation>
     </message>
@@ -89,7 +89,7 @@
         <translation>Το αρχείο βάσης δεδομένων δεν υπάρχει: %1</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+17"/>
         <source>Opened: %1</source>
         <translation>Άνοιξε: %1</translation>
     </message>
@@ -119,7 +119,7 @@
         <translation>Τοπικός δίσκος</translation>
     </message>
     <message>
-        <location line="+156"/>
+        <location line="+149"/>
         <source>No device selected</source>
         <translation>Δεν επιλέχθηκε συσκευή</translation>
     </message>
@@ -128,9 +128,11 @@
         <translation type="vanished">αποτελέσματα_αναζήτησης</translation>
     </message>
     <message>
-        <location line="+337"/>
+        <location line="+347"/>
         <location line="+4"/>
-        <location line="+66"/>
+        <location line="+67"/>
+        <location line="+1375"/>
+        <location line="+1138"/>
         <source>Search Results</source>
         <translation>Αποτελέσματα αναζήτησης</translation>
     </message>
@@ -139,7 +141,7 @@
         <translation type="vanished">Αντίγραφο αποτελεσμάτων</translation>
     </message>
     <message>
-        <location line="+423"/>
+        <location line="-2090"/>
         <source>Case sensitive</source>
         <translation>Με διάκριση πεζών-κεφαλαίων</translation>
     </message>
@@ -175,12 +177,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3049"/>
+        <location line="+3075"/>
         <source>Size</source>
         <translation>Μέγεθος</translation>
     </message>
     <message>
-        <location line="-3048"/>
+        <location line="-3074"/>
         <source>Date</source>
         <translation>Ημερομηνία</translation>
     </message>
@@ -257,12 +259,12 @@
 (Πίνακας επιλογής αριστερά και αναπτυσσόμενη λίστα)</translation>
     </message>
     <message>
-        <location line="+1324"/>
+        <location line="+1347"/>
         <source>Failed to duplicate device.</source>
         <translation>Αποτυχία δημιουργίας διπλότυπου της συσκευής.</translation>
     </message>
     <message>
-        <location line="+1871"/>
+        <location line="+1874"/>
         <source>Catalog Archive</source>
         <translation>Αρχειοθέτηση καταλόγου</translation>
     </message>
@@ -276,7 +278,7 @@
         <translation type="vanished">Ο κατάλογος προέλευσης δεν υπάρχει.</translation>
     </message>
     <message>
-        <location line="-3184"/>
+        <location line="-3210"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -288,20 +290,20 @@ Choose a different name and try again.</source>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1196"/>
+        <location line="+1219"/>
         <location line="+111"/>
-        <location line="+534"/>
+        <location line="+537"/>
         <source>A device operation is already running.</source>
         <translation>Μια λειτουργία συσκευής εκτελείται ήδη.</translation>
     </message>
     <message>
-        <location line="-1753"/>
-        <location line="+712"/>
+        <location line="-1779"/>
+        <location line="+705"/>
         <source>Create</source>
         <translation>Δημιουργία</translation>
     </message>
     <message>
-        <location line="-591"/>
+        <location line="-598"/>
         <source>Catalog creation was stopped.</source>
         <translation>Η δημιουργία του καταλόγου διακόπηκε.</translation>
     </message>
@@ -318,12 +320,12 @@ Choose a different name and try again.</source>
     </message>
     <message>
         <location line="+25"/>
-        <location line="+2787"/>
+        <location line="+2827"/>
         <source>Deletion failed</source>
         <translation>Αποτυχία διαγραφής</translation>
     </message>
     <message>
-        <location line="-2640"/>
+        <location line="-2673"/>
         <source>Virtual</source>
         <translation>Εικονική</translation>
     </message>
@@ -344,7 +346,7 @@ Choose a different name and try again.</source>
         <translation>Ενημέρωση</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="+252"/>
         <source>The selected device is not a catalog.</source>
         <translation>Η επιλεγμένη συσκευή δεν είναι κατάλογος.</translation>
     </message>
@@ -359,8 +361,7 @@ Choose a different name and try again.</source>
         <translation>Αποτυχία ανάθεσης καταλόγου στη συσκευή.</translation>
     </message>
     <message>
-        <location line="+58"/>
-        <location line="+17"/>
+        <location line="+70"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Ο διαχωρισμός απέτυχε: δεν δημιουργήθηκαν κατάλογοι.</translation>
     </message>
@@ -369,7 +370,7 @@ Choose a different name and try again.</source>
         <translation type="vanished">Επαλήθευση τύπων MIME για %1…</translation>
     </message>
     <message>
-        <location line="+113"/>
+        <location line="+139"/>
         <source>Device has no catalog.</source>
         <translation>Η συσκευή δεν έχει κατάλογο.</translation>
     </message>
@@ -404,7 +405,7 @@ Choose a different name and try again.</source>
         <translation>Δεν ήταν δυνατό το άνοιγμα του αρχείου: %1</translation>
     </message>
     <message>
-        <location line="+113"/>
+        <location line="+116"/>
         <source>There is already a catalog with this name: %1
 Choose a different name.</source>
         <translation>Υπάρχει ήδη κατάλογος με αυτό το όνομα: %1
@@ -465,7 +466,7 @@ Choose a different name.</source>
         <translation>ναι</translation>
     </message>
     <message>
-        <location line="-489"/>
+        <location line="-492"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>Η επαλήθευση MIME απέτυχε:&lt;br/&gt;%1</translation>
     </message>
@@ -476,7 +477,7 @@ Choose a different name.</source>
         <translation>Επαλήθευση τύπων MIME</translation>
     </message>
     <message>
-        <location line="+399"/>
+        <location line="+402"/>
         <location line="+1"/>
         <location line="+21"/>
         <location line="+1"/>
@@ -557,24 +558,24 @@ Choose a different name.</source>
         <translation>Ακυρώθηκε</translation>
     </message>
     <message>
-        <location line="-4302"/>
-        <location line="+4188"/>
+        <location line="-4328"/>
+        <location line="+4214"/>
         <source>Results Backup</source>
         <translation>Αντίγραφο ασφαλείας αποτελεσμάτων</translation>
     </message>
     <message>
-        <location line="-4188"/>
-        <location line="+4187"/>
+        <location line="-4214"/>
+        <location line="+4213"/>
         <source>Results Archive</source>
         <translation>Αρχειοθέτηση αποτελεσμάτων</translation>
     </message>
     <message>
-        <location line="-3190"/>
+        <location line="-3216"/>
         <source>The source folder does not exist.</source>
         <translation>Ο φάκελος προέλευσης δεν υπάρχει.</translation>
     </message>
     <message>
-        <location line="+1622"/>
+        <location line="+1648"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Συμπερίληψη υποφακέλων: %1 → %2</translation>
     </message>
@@ -686,13 +687,13 @@ Choose a different name.</source>
     </message>
     <message>
         <location line="-165"/>
-        <location line="+299"/>
+        <location line="+302"/>
         <source>Source not available: %1</source>
         <translation>Η πηγή δεν είναι διαθέσιμη: %1</translation>
     </message>
     <message>
-        <location line="-294"/>
-        <location line="+298"/>
+        <location line="-297"/>
+        <location line="+301"/>
         <source>Target not available: %1</source>
         <translation>Ο προορισμός δεν είναι διαθέσιμος: %1</translation>
     </message>
@@ -705,7 +706,7 @@ Choose a different name.</source>
         <translation type="vanished">Αντίγραφο ασφαλείας</translation>
     </message>
     <message>
-        <location line="-230"/>
+        <location line="-233"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
         <translation>Ανεπαρκής χώρος δίσκου - Απαιτείται: %1, Διαθέσιμο: %2, Λείπει: %3</translation>
     </message>
@@ -759,7 +760,7 @@ Choose a different name.</source>
         <translation>Σφάλματα</translation>
     </message>
     <message>
-        <location line="+139"/>
+        <location line="+143"/>
         <source>No preview data to export.</source>
         <translation>Δεν υπάρχουν δεδομένα προεπισκόπησης για εξαγωγή.</translation>
     </message>
@@ -792,7 +793,7 @@ Choose a different name.</source>
 <context>
     <name>Catalog</name>
     <message>
-        <location filename="../core/catalog.cpp" line="+129"/>
+        <location filename="../core/catalog.cpp" line="+132"/>
         <source>Name</source>
         <translation>Όνομα</translation>
     </message>
@@ -817,7 +818,7 @@ Choose a different name.</source>
         <translation>Κατάλογος</translation>
     </message>
     <message>
-        <location line="+1531"/>
+        <location line="+1544"/>
         <source>root</source>
         <translation>ρίζα</translation>
     </message>
@@ -850,7 +851,7 @@ Choose a different name.</source>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2893"/>
+        <location filename="../core/collection.cpp" line="+2915"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation>Αυτός ο φάκελος περιέχει αρχεία συλλογής λειτουργίας μνήμης, αλλά βρίσκεστε αυτήν τη στιγμή σε λειτουργία αρχείου.&lt;br/&gt;Μεταβείτε στη λειτουργία μνήμης ή επιλέξτε διαφορετικό φάκελο.</translation>
     </message>
@@ -868,7 +869,7 @@ Choose a different name.</source>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1657"/>
+        <location filename="../core/collectionimporter.cpp" line="+1679"/>
         <source>Name</source>
         <translation>Όνομα</translation>
     </message>
@@ -886,12 +887,12 @@ Choose a different name.</source>
 <context>
     <name>DeviceListModel</name>
     <message>
-        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+95"/>
+        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+97"/>
         <source>files</source>
         <translation>αρχεία</translation>
     </message>
     <message>
-        <location line="+165"/>
+        <location line="+192"/>
         <source>Collection</source>
         <translation>Συλλογή</translation>
     </message>
@@ -1143,7 +1144,7 @@ Choose a different name.</source>
 <context>
     <name>Main</name>
     <message>
-        <location filename="../qt_quick/Main.qml" line="+1477"/>
+        <location filename="../qt_quick/Main.qml" line="+1479"/>
         <source>Do you want to &lt;b&gt;delete&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Θέλετε να &lt;b&gt;διαγράψετε&lt;/b&gt; αυτή τη συσκευή %1;&lt;br/&gt;&lt;br/&gt;Όνομα: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1153,30 +1154,30 @@ Choose a different name.</source>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+160"/>
+        <location line="+145"/>
         <source>Yes</source>
         <translation>Ναι</translation>
     </message>
     <message>
-        <location line="-464"/>
+        <location line="-449"/>
         <location line="+64"/>
         <location line="+250"/>
-        <location line="+913"/>
+        <location line="+951"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Ακύρωση</translation>
     </message>
     <message>
-        <location line="-1503"/>
-        <location line="+114"/>
+        <location line="-1543"/>
+        <location line="+116"/>
         <location line="+73"/>
         <location line="+179"/>
-        <location line="+215"/>
+        <location line="+200"/>
         <source>OK</source>
         <translation>Εντάξει</translation>
     </message>
     <message>
-        <location line="-516"/>
+        <location line="-501"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Καλώς ορίσατε στο Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Φαίνεται ότι αυτή είναι η πρώτη εκτέλεση.&lt;br/&gt;&lt;br/&gt;Έχουν εφαρμοστεί οι ακόλουθες ρυθμίσεις:&lt;br/&gt; - Γλώσσα: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Θέμα: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Μπορείτε να τις αλλάξετε στη σελίδα %3.</translation>
     </message>
@@ -1185,13 +1186,13 @@ Choose a different name.</source>
         <translation type="vanished">Σύστημα</translation>
     </message>
     <message>
-        <location line="-284"/>
-        <location line="+290"/>
+        <location line="-286"/>
+        <location line="+292"/>
         <source>Settings</source>
         <translation>Ρυθμίσεις</translation>
     </message>
     <message>
-        <location line="-439"/>
+        <location line="-441"/>
         <source>Open...</source>
         <translation>Άνοιγμα...</translation>
     </message>
@@ -1223,42 +1224,42 @@ Choose a different name.</source>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+927"/>
+        <location line="+914"/>
         <source>Selection</source>
         <translation>Επιλογή</translation>
     </message>
     <message>
-        <location line="-917"/>
-        <location line="+1269"/>
+        <location line="-904"/>
+        <location line="+1311"/>
         <source>Devices</source>
         <translation>Συσκευές</translation>
     </message>
     <message>
-        <location line="-1264"/>
-        <location line="+1367"/>
+        <location line="-1306"/>
+        <location line="+1407"/>
         <source>Explore</source>
         <translation>Εξερεύνηση</translation>
     </message>
     <message>
-        <location line="-1357"/>
-        <location line="+1678"/>
+        <location line="-1397"/>
+        <location line="+1718"/>
         <source>Backup</source>
         <translation>Αντίγραφο ασφαλείας</translation>
     </message>
     <message>
-        <location line="-1673"/>
-        <location line="+1630"/>
+        <location line="-1713"/>
+        <location line="+1670"/>
         <source>Statistics</source>
         <translation>Στατιστικά</translation>
     </message>
     <message>
-        <location line="-1625"/>
-        <location line="+1647"/>
+        <location line="-1665"/>
+        <location line="+1687"/>
         <source>Tags</source>
         <translation>Ετικέτες</translation>
     </message>
     <message>
-        <location line="-1634"/>
+        <location line="-1674"/>
         <source>Documentation</source>
         <translation>Τεκμηρίωση</translation>
     </message>
@@ -1310,12 +1311,12 @@ Choose a different name.</source>
         <translation>Να μην εμφανιστεί ξανά</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+34"/>
         <source>This is version: v%1 &lt;br/&gt;&lt;br/&gt;A new version is available: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Find the list of new features in the &lt;a href=&apos;%3&apos;&gt;Release Notes&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Do you want to download it?</source>
         <translation>Αυτή είναι η έκδοση: v%1 &lt;br/&gt;&lt;br/&gt;Είναι διαθέσιμη νέα έκδοση: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Δείτε τη λίστα των νέων δυνατοτήτων στις &lt;a href=&apos;%3&apos;&gt;Σημειώσεις έκδοσης&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Θέλετε να τη λάβετε;</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+40"/>
         <source>Katalog Colors</source>
         <translation>Χρώματα του Katalog</translation>
     </message>
@@ -1357,12 +1358,12 @@ Choose a different name.</source>
         <location line="+9"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+159"/>
+        <location line="+144"/>
         <source>No</source>
         <translation>Όχι</translation>
     </message>
     <message>
-        <location line="-333"/>
+        <location line="-318"/>
         <source>The catalog source path changed.</source>
         <translation>Η διαδρομή πηγής του καταλόγου άλλαξε.</translation>
     </message>
@@ -1431,12 +1432,12 @@ Choose a different name.</source>
     </message>
     <message>
         <location line="+1"/>
-        <location line="+188"/>
+        <location line="+184"/>
         <source>Storage</source>
         <translation>Αποθήκευση</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-183"/>
         <source>Storage free space:</source>
         <translation>Ελεύθερος χώρος αποθήκευσης:</translation>
     </message>
@@ -1466,7 +1467,7 @@ Choose a different name.</source>
         <translation>Θέλετε περίληψη των ενημερώσεων για κάθε κατάλογο;</translation>
     </message>
     <message>
-        <location line="+43"/>
+        <location line="+76"/>
         <source>Catalog updated: </source>
         <translation>Κατάλογος ενημερώθηκε: </translation>
     </message>
@@ -1476,102 +1477,68 @@ Choose a different name.</source>
         <translation>Κατάλογος δημιουργήθηκε: </translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+14"/>
-        <location line="+14"/>
+        <location line="-16"/>
+        <location line="+17"/>
         <source>Path: </source>
         <translation>Διαδρομή: </translation>
     </message>
     <message>
-        <location line="-26"/>
-        <location line="+40"/>
-        <location line="+21"/>
+        <location line="-28"/>
         <source>Number of files: </source>
         <translation>Αριθμός αρχείων: </translation>
     </message>
     <message>
-        <location line="-59"/>
-        <location line="+4"/>
-        <location line="+9"/>
-        <location line="+2"/>
-        <location line="+2"/>
-        <location line="+10"/>
-        <location line="+2"/>
-        <location line="+2"/>
-        <location line="+8"/>
-        <location line="+2"/>
-        <location line="+7"/>
-        <location line="+2"/>
-        <location line="+2"/>
-        <location line="+8"/>
-        <location line="+2"/>
-        <location line="+6"/>
-        <location line="+2"/>
-        <location line="+2"/>
+        <location line="-5"/>
         <source>(added: </source>
         <translation>(προστέθηκαν: </translation>
     </message>
     <message>
-        <location line="-70"/>
-        <location line="+38"/>
-        <location line="+21"/>
+        <location line="+8"/>
         <source>Total file size: </source>
         <translation>Συνολικό μέγεθος αρχείων: </translation>
     </message>
     <message>
-        <location line="-52"/>
-        <location line="+14"/>
+        <location line="+8"/>
         <source>Storage updated: </source>
         <translation>Αποθήκευση ενημερώθηκε: </translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+14"/>
-        <location line="+21"/>
-        <location line="+20"/>
+        <location line="+7"/>
         <source>Used Space: </source>
         <translation>Χρησιμοποιημένος χώρος: </translation>
     </message>
     <message>
-        <location line="-53"/>
-        <location line="+14"/>
-        <location line="+21"/>
-        <location line="+20"/>
+        <location line="+1"/>
         <source>Free Space: </source>
         <translation>Ελεύθερος χώρος: </translation>
     </message>
     <message>
-        <location line="-53"/>
-        <location line="+14"/>
-        <location line="+21"/>
-        <location line="+20"/>
+        <location line="+1"/>
         <source>Total Space: </source>
         <translation>Συνολικός χώρος: </translation>
     </message>
     <message>
-        <location line="-35"/>
+        <location line="+19"/>
         <source>Virtual device updated: </source>
         <translation>Εικονική συσκευή ενημερώθηκε: </translation>
     </message>
     <message>
-        <location line="+7"/>
-        <location line="+21"/>
+        <location line="-31"/>
         <source>Catalogs updated:</source>
         <translation>Ενημερωμένοι κατάλογοι:</translation>
     </message>
     <message>
-        <location line="-21"/>
-        <location line="+21"/>
+        <location line="+0"/>
         <source>skipped</source>
         <translation>παραλείφθηκαν</translation>
     </message>
     <message>
-        <location line="-6"/>
+        <location line="+37"/>
         <source>Selected active catalogs are updated.</source>
         <translation>Οι επιλεγμένοι ενεργοί κατάλογοι ενημερώνονται.</translation>
     </message>
     <message>
-        <location line="+53"/>
+        <location line="+51"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1580,7 +1547,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
 Θέλετε να το αποθηκεύσετε ούτως ή άλλως (ο κατάλογος θα είναι κενός);</translation>
     </message>
     <message>
-        <location line="+998"/>
+        <location line="+1051"/>
         <source>Folders</source>
         <translation>Φάκελοι</translation>
     </message>
@@ -1595,29 +1562,34 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Όλα τα αρχεία στον ίδιο φάκελο προορισμού</translation>
     </message>
     <message>
-        <location line="-1866"/>
-        <location line="+1101"/>
+        <location line="-1906"/>
+        <location line="+1143"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>Αναζήτηση</translation>
     </message>
     <message>
-        <location line="-929"/>
+        <location line="-971"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Καλώς ήρθατε στο Katalog 3. Νέα, ερωτήσεις και σχόλια μοιράζονται στις συζητήσεις του έργου:</translation>
     </message>
     <message>
-        <location line="+140"/>
+        <location line="+142"/>
         <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation>1- Επιλέξτε μια ολόκληρη μονάδα δίσκου ή φάκελο, &lt;br/&gt;2- επιλέξτε επιλογές και &lt;br/&gt;3- κάντε κλικ στην επιλογή &apos;Δημιουργία&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+644"/>
+        <location line="+629"/>
         <source>Name</source>
         <translation>Όνομα</translation>
     </message>
     <message>
-        <location line="+155"/>
+        <location line="+117"/>
+        <source>Hide Catalogs</source>
+        <translation>Απόκρυψη καταλόγων</translation>
+    </message>
+    <message>
+        <location line="+93"/>
         <source>Resume</source>
         <translation>Συνέχεια</translation>
     </message>
@@ -1629,12 +1601,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="+7"/>
         <location line="+116"/>
-        <location line="+265"/>
+        <location line="+263"/>
         <source>Stop</source>
         <translation>Διακοπή</translation>
     </message>
     <message>
-        <location line="-374"/>
+        <location line="-372"/>
         <source>Reset</source>
         <translation>Επαναφορά</translation>
     </message>
@@ -1644,11 +1616,11 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Ιστορικό</translation>
     </message>
     <message>
-        <location line="-280"/>
-        <location line="+288"/>
+        <location line="-335"/>
+        <location line="+343"/>
         <location line="+39"/>
         <location line="+108"/>
-        <location line="+45"/>
+        <location line="+43"/>
         <location line="+174"/>
         <location line="+104"/>
         <location line="+20"/>
@@ -1665,7 +1637,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
 </translation>
     </message>
     <message>
-        <location line="-830"/>
+        <location line="-883"/>
         <source>Copy version and system information</source>
         <translation>Αντιγραφή πληροφοριών έκδοσης και συστήματος</translation>
     </message>
@@ -1685,12 +1657,27 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Εκκαθάριση</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+49"/>
+        <source>Options</source>
+        <translation>Επιλογές</translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>Show device info</source>
         <translation>Εμφάνιση πληροφοριών συσκευής</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+6"/>
+        <source>Show active only</source>
+        <translation>Εμφάνιση μόνο ενεργών</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Show inactive only</source>
+        <translation>Εμφάνιση μόνο ανενεργών</translation>
+    </message>
+    <message>
+        <location line="-63"/>
         <source>Collapse one level</source>
         <translation>Σύμπτυξη ενός επιπέδου</translation>
     </message>
@@ -1700,7 +1687,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Ανάπτυξη ενός επιπέδου</translation>
     </message>
     <message>
-        <location line="+147"/>
+        <location line="+208"/>
         <source>Duplicates (%1)</source>
         <translation>Διπλότυπα (%1)</translation>
     </message>
@@ -1743,13 +1730,13 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Ο κατάλογος δημιουργήθηκε με επιτυχία.</translation>
     </message>
     <message>
-        <location line="+211"/>
+        <location line="+209"/>
         <source>Catalog creation failed: </source>
         <translation>Η δημιουργία καταλόγου απέτυχε: </translation>
     </message>
     <message>
-        <location line="-1512"/>
-        <location line="+1496"/>
+        <location line="-1552"/>
+        <location line="+1536"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Δημιουργία</translation>
@@ -2173,20 +2160,20 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
-        <location line="+627"/>
+        <location line="+617"/>
         <location line="+287"/>
         <location line="+270"/>
         <source>No device or catalog configured</source>
         <translation>Δεν έχει ρυθμιστεί συσκευή ή κατάλογος</translation>
     </message>
     <message>
-        <location line="-1144"/>
-        <location filename="../core/catalogmanager.cpp" line="+290"/>
+        <location line="-1136"/>
+        <location filename="../core/catalogmanager.cpp" line="+287"/>
         <source>Catalog operation failed: %1</source>
         <translation>Η λειτουργία καταλόγου απέτυχε: %1</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+119"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
         <translation>Η λίστα αρχείων αποθηκεύτηκε. Η σάρωση μεταδεδομένων και αθροισμάτων ελέγχου δεν ολοκληρώθηκε και θα συνεχιστεί κατά την ενημέρωση του καταλόγου.</translation>
     </message>
@@ -2600,12 +2587,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1796"/>
-        <location filename="../core/deviceupdatemanager.cpp" line="+898"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="+893"/>
         <source>Operation cancelled</source>
         <translation>Η λειτουργία ακυρώθηκε</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-926"/>
         <source>Invalid storage device</source>
         <translation>Μη έγκυρη συσκευή αποθήκευσης</translation>
     </message>
@@ -2625,12 +2612,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Η λειτουργία εκτελείται ήδη</translation>
     </message>
     <message>
-        <location line="+670"/>
+        <location line="+672"/>
         <source>Operation failed: %1</source>
         <translation>Η λειτουργία απέτυχε: %1</translation>
     </message>
     <message>
-        <location line="+143"/>
+        <location line="+138"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Διακοπή μετά την ολοκλήρωση του τρέχοντα καταλόγου...</translation>
     </message>
@@ -3064,7 +3051,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
         <location line="+72"/>
-        <location filename="../core/deviceupdatemanager.cpp" line="-842"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-839"/>
         <source>Update</source>
         <translation>Ενημέρωση</translation>
     </message>
@@ -6446,33 +6433,33 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 Ελέγξτε ότι ο φάκελος προέλευσης (%1) είναι σωστός ή ότι η συσκευή είναι προσαρτημένη στον φάκελο προέλευσης.</translation>
     </message>
     <message>
-        <location filename="../core/catalogmanager.cpp" line="-219"/>
+        <location filename="../core/catalogmanager.cpp" line="-216"/>
         <source>Invalid catalog configuration</source>
         <translation>Μη έγκυρη διαμόρφωση καταλόγου</translation>
     </message>
     <message>
-        <location line="+273"/>
+        <location line="+270"/>
         <location line="+1"/>
         <source>Catalog operation failed with exception</source>
         <translation>Η λειτουργία καταλόγου απέτυχε με εξαίρεση</translation>
     </message>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-828"/>
+        <location filename="../core/collectionimporter.cpp" line="-839"/>
         <source>Path does not exist: %1</source>
         <translation>Η διαδρομή δεν υπάρχει: %1</translation>
     </message>
     <message>
-        <location line="+260"/>
+        <location line="+266"/>
         <source>Source catalog id %1 not found</source>
         <translation>Το ID του καταλόγου προέλευσης %1 δεν βρέθηκε</translation>
     </message>
     <message>
-        <location line="+68"/>
+        <location line="+69"/>
         <source>Source device id %1 not found</source>
         <translation>Το ID της συσκευής προέλευσης %1 δεν βρέθηκε</translation>
     </message>
     <message>
-        <location line="+461"/>
+        <location line="+465"/>
         <source>Failed to begin transaction</source>
         <translation>Αποτυχία έναρξης συναλλαγής</translation>
     </message>
@@ -6611,12 +6598,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location line="+678"/>
+        <location line="+677"/>
         <source>Errors: %1</source>
         <translation>Σφάλματα: %1</translation>
     </message>
     <message>
-        <location line="-650"/>
+        <location line="-649"/>
         <source>Exported to: %1</source>
         <translation>Εξήχθη σε: %1</translation>
     </message>
@@ -6871,7 +6858,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Αντιγραφή καταλόγων</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Αντιγραφή</translation>
     </message>
@@ -6934,7 +6921,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Ακύρωση</translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+107"/>
         <source>Name</source>
         <translation>Όνομα</translation>
     </message>
@@ -6948,7 +6935,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Αυτόματη δημιουργία ονόματος</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-83"/>
         <source>Type</source>
         <translation>Τύπος</translation>
     </message>
@@ -6961,37 +6948,35 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Αρχείο</translation>
     </message>
     <message>
-        <location line="+27"/>
         <source>Source</source>
-        <translation>Πηγή</translation>
+        <translation type="vanished">Πηγή</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+21"/>
         <source>Source catalog</source>
         <translation>Κατάλογος προέλευσης</translation>
     </message>
     <message>
-        <location line="+29"/>
         <source>Target</source>
-        <translation>Προορισμός</translation>
+        <translation type="vanished">Προορισμός</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+26"/>
         <source>Target catalog</source>
         <translation>Κατάλογος προορισμού</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+48"/>
         <source>Options</source>
         <translation>Επιλογές</translation>
     </message>
     <message>
-        <location line="-105"/>
+        <location line="-17"/>
         <source>e.g. Docs -&gt; NAS_Docs</source>
         <translation>π.χ. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="-68"/>
         <source>Results Backup</source>
         <translation>Αντίγραφο ασφαλείας αποτελεσμάτων</translation>
     </message>
@@ -7011,7 +6996,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Αρχειοθέτηση καταλόγου</translation>
     </message>
     <message>
-        <location line="+88"/>
+        <location line="+90"/>
         <source>Folders</source>
         <translation>Φάκελοι</translation>
     </message>
@@ -7031,12 +7016,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Ακριβής αντικατοπτρισμός δομής φακέλων (προεπιλογή)</translation>
     </message>
     <message>
-        <location line="-126"/>
+        <location line="-109"/>
         <source>Definition</source>
         <translation>Ορισμός</translation>
     </message>
     <message>
-        <location line="+141"/>
+        <location line="+124"/>
         <source>Keep multiple occurrences of the same file (name &amp; size)</source>
         <translation>Διατήρηση πολλαπλών εμφανίσεων του ίδιου αρχείου (όνομα &amp; μέγεθος)</translation>
     </message>
@@ -7425,12 +7410,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageDeviceEditForm</name>
     <message>
-        <location filename="../qt_quick/PageDeviceEditForm.qml" line="+122"/>
+        <location filename="../qt_quick/PageDeviceEditForm.qml" line="+124"/>
         <source>Provide a name for this device.</source>
         <translation>Δώστε ένα όνομα για αυτή τη συσκευή.</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+25"/>
         <source>Source path: %1 → %2</source>
         <translation>Διαδρομή προέλευσης: %1 → %2</translation>
     </message>
@@ -7699,8 +7684,8 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageDevicesView</name>
     <message>
-        <location filename="../qt_quick/PageDevicesView.qml" line="+235"/>
-        <location line="+40"/>
+        <location filename="../qt_quick/PageDevicesView.qml" line="+233"/>
+        <location line="+34"/>
         <source>Split Catalog</source>
         <translation>Διαχωρισμός καταλόγου</translation>
     </message>
@@ -7709,13 +7694,13 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Διαχωρισμός του &lt;b&gt;%1&lt;/b&gt; σε υποκαταλόγους ανά υποκατάλογο;&lt;br/&gt;&lt;br/&gt;Αυτό θα δημιουργήσει έναν υποκατάλογο για κάθε άμεσο υποκατάλογο και θα αφαιρέσει τον αρχικό κατάλογο. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.</translation>
     </message>
     <message>
-        <location line="-26"/>
+        <location line="-20"/>
         <source>Split</source>
         <translation>Διαχωρισμός</translation>
     </message>
     <message>
         <location line="+4"/>
-        <location line="+62"/>
+        <location line="+56"/>
         <location line="+28"/>
         <location line="+68"/>
         <location line="+47"/>
@@ -7868,7 +7853,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Κατάλογοι</translation>
     </message>
     <message>
-        <location line="-510"/>
+        <location line="-504"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>Η επαλήθευση MIME απέτυχε:&lt;br/&gt;%1</translation>
     </message>
@@ -7888,7 +7873,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Διαχωρισμός του &lt;b&gt;%1&lt;/b&gt; σε υποκαταλόγους ανά υποφάκελο;&lt;br/&gt;&lt;br/&gt;Αυτό θα δημιουργήσει έναν υποκατάλογο για κάθε άμεσο υποφάκελο και θα αφαιρέσει τον αρχικό κατάλογο. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.</translation>
     </message>
     <message>
-        <location line="+235"/>
+        <location line="+229"/>
         <source>MIME Verification Complete</source>
         <translation>Επαλήθευση MIME ολοκληρώθηκε</translation>
     </message>
@@ -8091,7 +8076,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageExploreFiles</name>
     <message>
-        <location filename="../qt_quick/PageExploreFiles.qml" line="+93"/>
+        <location filename="../qt_quick/PageExploreFiles.qml" line="+100"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Η συσκευή δεν είναι ενεργή. Ενδέχεται να έχει αποσυνδεθεί ή να έχει αλλάξει η διαδρομή της.</translation>
@@ -8163,12 +8148,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Επαλήθευση αθροίσματος ελέγχου</translation>
     </message>
     <message>
-        <location line="+131"/>
+        <location line="+134"/>
         <source>Checksum</source>
         <translation>Άθροισμα ελέγχου</translation>
     </message>
     <message>
-        <location line="-188"/>
+        <location line="-191"/>
         <source>Copy folder name</source>
         <translation>Αντιγραφή ονόματος φακέλου</translation>
     </message>
@@ -8252,12 +8237,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+5"/>
-        <location line="+89"/>
+        <location line="+92"/>
         <source>Cancel</source>
         <translation>Ακύρωση</translation>
     </message>
     <message>
-        <location line="-82"/>
+        <location line="-85"/>
         <source>File deleted</source>
         <translation>Το αρχείο διαγράφηκε</translation>
     </message>
@@ -8280,7 +8265,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Άθροισμα ελέγχου (SHA-256)</translation>
     </message>
     <message>
-        <location line="+32"/>
+        <location line="+35"/>
         <source>Checksum saved to database.</source>
         <translation>Το άθροισμα ελέγχου αποθηκεύτηκε στη βάση δεδομένων.</translation>
     </message>
@@ -8517,7 +8502,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4111"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4141"/>
         <source>Exact Phrase</source>
         <translation>Ακριβής φράση</translation>
     </message>
@@ -9258,7 +9243,7 @@ Errors: %3</source>
         <translation>Κλείσιμο</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+89"/>
         <source>Collection &amp; Database</source>
         <translation>Συλλογή και βάση δεδομένων</translation>
     </message>
@@ -9285,9 +9270,9 @@ Errors: %3</source>
         <translation>Φιλοξενούμενη</translation>
     </message>
     <message>
-        <location line="-290"/>
-        <location line="+245"/>
-        <location line="+51"/>
+        <location line="-289"/>
+        <location line="+243"/>
+        <location line="+52"/>
         <source>Collection</source>
         <translation>Συλλογή</translation>
     </message>
@@ -9316,8 +9301,8 @@ Errors: %3</source>
         <translation>Φάκελος εικόνων</translation>
     </message>
     <message>
-        <location line="-255"/>
-        <location line="+265"/>
+        <location line="-254"/>
+        <location line="+264"/>
         <location line="+115"/>
         <source>Select</source>
         <translation>Επιλογή</translation>
@@ -9428,16 +9413,16 @@ Errors: %3</source>
         <translation>Διαδρομή</translation>
     </message>
     <message>
-        <location line="-526"/>
+        <location line="-525"/>
         <location line="+3"/>
         <location line="+2"/>
         <location line="+0"/>
-        <location line="+541"/>
+        <location line="+540"/>
         <source>Device</source>
         <translation>Συσκευή</translation>
     </message>
     <message>
-        <location line="-569"/>
+        <location line="-568"/>
         <source>Storage devices linked to a missing storage</source>
         <translation>Συσκευές αποθήκευσης συνδεδεμένες με αποθήκευση που λείπει</translation>
     </message>
@@ -9488,12 +9473,12 @@ Errors: %3</source>
     <message>
         <location line="+16"/>
         <location line="+25"/>
-        <location line="+318"/>
+        <location line="+317"/>
         <source>Quality check</source>
         <translation>Έλεγχος ποιότητας</translation>
     </message>
     <message>
-        <location line="-338"/>
+        <location line="-337"/>
         <location line="+92"/>
         <source>Error: </source>
         <translation>Σφάλμα: </translation>
@@ -9536,7 +9521,7 @@ Errors: %3</source>
         <translation>Ακύρωση</translation>
     </message>
     <message>
-        <location line="+133"/>
+        <location line="+132"/>
         <source>Export to SQLite file</source>
         <translation>Εξαγωγή σε αρχείο SQLite</translation>
     </message>
@@ -9572,12 +9557,12 @@ Errors: %3</source>
         <translation>Ενημέρωση</translation>
     </message>
     <message>
-        <location line="-330"/>
+        <location line="-329"/>
         <source>Application</source>
         <translation>Εφαρμογή</translation>
     </message>
     <message>
-        <location line="+628"/>
+        <location line="+627"/>
         <source>App information</source>
         <translation>Πληροφορίες εφαρμογής</translation>
     </message>
@@ -9725,37 +9710,37 @@ Errors: %3</source>
         <translation>KiB</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+58"/>
         <source>No data</source>
         <translation>Δεν υπάρχουν δεδομένα</translation>
     </message>
     <message>
         <location line="+36"/>
-        <location line="+214"/>
+        <location line="+216"/>
         <source>Total</source>
         <translation>Σύνολο</translation>
     </message>
     <message>
-        <location line="-195"/>
+        <location line="-197"/>
         <location line="+69"/>
-        <location line="+135"/>
+        <location line="+137"/>
         <source>Total File Size</source>
         <translation>Συνολικό μέγεθος αρχείων</translation>
     </message>
     <message>
-        <location line="-204"/>
+        <location line="-206"/>
         <location line="+70"/>
         <source>Number of Files</source>
         <translation>Αριθμός αρχείων</translation>
     </message>
     <message>
         <location line="-69"/>
-        <location line="+203"/>
+        <location line="+205"/>
         <source>Catalogs</source>
         <translation>Κατάλογοι</translation>
     </message>
     <message>
-        <location line="-169"/>
+        <location line="-171"/>
         <source>Device</source>
         <translation>Συσκευή</translation>
     </message>
@@ -9790,7 +9775,7 @@ Errors: %3</source>
         <translation>Από ημερομηνία</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+13"/>
         <source>Select a date</source>
         <translation>Επιλέξτε ημερομηνία</translation>
     </message>

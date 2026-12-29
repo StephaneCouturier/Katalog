@@ -5,54 +5,54 @@
     <name>AppManager</name>
     <message>
         <location filename="../qt_quick/appmanager.cpp" line="+257"/>
-        <location line="+110"/>
+        <location line="+120"/>
         <location line="+14"/>
-        <location line="+5341"/>
+        <location line="+5429"/>
         <source>Search</source>
         <translation>Zoeken</translation>
     </message>
     <message>
-        <location line="-5461"/>
+        <location line="-5559"/>
         <source>Stopped</source>
         <translation>Gestopt</translation>
     </message>
     <message>
         <location line="+4"/>
         <location line="+24"/>
-        <location line="+96"/>
-        <location line="+3719"/>
+        <location line="+106"/>
+        <location line="+3804"/>
         <source>Evaluated</source>
         <translation>Geëvalueerd</translation>
     </message>
     <message>
-        <location line="-3837"/>
+        <location line="-3932"/>
         <location line="+16"/>
         <location line="+8"/>
-        <location line="+95"/>
+        <location line="+105"/>
         <source>Folders found</source>
         <translation>Mappen gevonden</translation>
     </message>
     <message>
-        <location line="-119"/>
+        <location line="-129"/>
         <location line="+16"/>
         <location line="+8"/>
-        <location line="+95"/>
+        <location line="+105"/>
         <source>Files found</source>
         <translation>Bestanden gevonden</translation>
     </message>
     <message>
-        <location line="-116"/>
+        <location line="-126"/>
         <location line="+9"/>
         <location line="+7"/>
-        <location line="+81"/>
-        <location line="+2587"/>
-        <location line="+687"/>
+        <location line="+91"/>
+        <location line="+2649"/>
+        <location line="+680"/>
         <location line="+26"/>
         <location line="+20"/>
-        <location line="+382"/>
+        <location line="+412"/>
         <location line="+33"/>
         <location line="+78"/>
-        <location line="+556"/>
+        <location line="+559"/>
         <location line="+37"/>
         <location line="+318"/>
         <location line="+11"/>
@@ -68,8 +68,8 @@
         <translation>Bezig</translation>
     </message>
     <message>
-        <location line="-5342"/>
-        <location line="+4417"/>
+        <location line="-5430"/>
+        <location line="+4505"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Voltooid</translation>
     </message>
     <message>
-        <location line="-4953"/>
+        <location line="-4982"/>
         <source>Empty database path provided</source>
         <translation>Leeg databasepad opgegeven</translation>
     </message>
@@ -89,7 +89,7 @@
         <translation>Databasebestand bestaat niet: %1</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+17"/>
         <source>Opened: %1</source>
         <translation>Geopend: %1</translation>
     </message>
@@ -119,7 +119,7 @@
         <translation>Lokale schijf</translation>
     </message>
     <message>
-        <location line="+156"/>
+        <location line="+149"/>
         <source>No device selected</source>
         <translation>Geen apparaat geselecteerd</translation>
     </message>
@@ -128,9 +128,11 @@
         <translation type="vanished">zoekresultaten</translation>
     </message>
     <message>
-        <location line="+337"/>
+        <location line="+347"/>
         <location line="+4"/>
-        <location line="+66"/>
+        <location line="+67"/>
+        <location line="+1375"/>
+        <location line="+1138"/>
         <source>Search Results</source>
         <translation>Zoekresultaten</translation>
     </message>
@@ -139,7 +141,7 @@
         <translation type="vanished">Resultatenkopie</translation>
     </message>
     <message>
-        <location line="+423"/>
+        <location line="-2090"/>
         <source>Case sensitive</source>
         <translation>Hoofdlettergevoelig</translation>
     </message>
@@ -175,12 +177,12 @@
     </message>
     <message>
         <location line="+1"/>
-        <location line="+3049"/>
+        <location line="+3075"/>
         <source>Size</source>
         <translation>Grootte</translation>
     </message>
     <message>
-        <location line="-3048"/>
+        <location line="-3074"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
@@ -257,12 +259,12 @@
 (Selectiepaneel links en keuzelijst)</translation>
     </message>
     <message>
-        <location line="+1324"/>
+        <location line="+1347"/>
         <source>Failed to duplicate device.</source>
         <translation>Dupliceren van apparaat mislukt.</translation>
     </message>
     <message>
-        <location line="+1871"/>
+        <location line="+1874"/>
         <source>Catalog Archive</source>
         <translation>Catalogusarchief</translation>
     </message>
@@ -276,7 +278,7 @@
         <translation type="vanished">De bronmap bestaat niet.</translation>
     </message>
     <message>
-        <location line="-3184"/>
+        <location line="-3210"/>
         <source>There is already a catalog with this name:
 %1
 
@@ -288,20 +290,20 @@ Kies een andere naam en probeer het opnieuw.</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+1196"/>
+        <location line="+1219"/>
         <location line="+111"/>
-        <location line="+534"/>
+        <location line="+537"/>
         <source>A device operation is already running.</source>
         <translation>Een apparaatoperatie is al actief.</translation>
     </message>
     <message>
-        <location line="-1753"/>
-        <location line="+712"/>
+        <location line="-1779"/>
+        <location line="+705"/>
         <source>Create</source>
         <translation>Maken</translation>
     </message>
     <message>
-        <location line="-591"/>
+        <location line="-598"/>
         <source>Catalog creation was stopped.</source>
         <translation>Het aanmaken van de catalogus is gestopt.</translation>
     </message>
@@ -318,12 +320,12 @@ Kies een andere naam en probeer het opnieuw.</translation>
     </message>
     <message>
         <location line="+25"/>
-        <location line="+2787"/>
+        <location line="+2827"/>
         <source>Deletion failed</source>
         <translation>Verwijderen mislukt</translation>
     </message>
     <message>
-        <location line="-2640"/>
+        <location line="-2673"/>
         <source>Virtual</source>
         <translation>Virtueel</translation>
     </message>
@@ -344,7 +346,7 @@ Kies een andere naam en probeer het opnieuw.</translation>
         <translation>Bijwerken</translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="+252"/>
         <source>The selected device is not a catalog.</source>
         <translation>Het geselecteerde apparaat is geen catalogus.</translation>
     </message>
@@ -359,8 +361,7 @@ Kies een andere naam en probeer het opnieuw.</translation>
         <translation>Toewijzen van catalogus aan apparaat mislukt.</translation>
     </message>
     <message>
-        <location line="+58"/>
-        <location line="+17"/>
+        <location line="+70"/>
         <source>Split failed: no catalogs were created.</source>
         <translation>Splitsen mislukt: er zijn geen catalogi gemaakt.</translation>
     </message>
@@ -369,7 +370,7 @@ Kies een andere naam en probeer het opnieuw.</translation>
         <translation type="vanished">MIME-typen verifiëren voor %1…</translation>
     </message>
     <message>
-        <location line="+113"/>
+        <location line="+139"/>
         <source>Device has no catalog.</source>
         <translation>Apparaat heeft geen catalogus.</translation>
     </message>
@@ -404,7 +405,7 @@ Kies een andere naam en probeer het opnieuw.</translation>
         <translation>Kan bestand niet openen: %1</translation>
     </message>
     <message>
-        <location line="+113"/>
+        <location line="+116"/>
         <source>There is already a catalog with this name: %1
 Choose a different name.</source>
         <translation>Er bestaat al een catalogus met deze naam: %1
@@ -465,7 +466,7 @@ Kies een andere naam.</translation>
         <translation>ja</translation>
     </message>
     <message>
-        <location line="-489"/>
+        <location line="-492"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME-verificatie mislukt:&lt;br/&gt;%1</translation>
     </message>
@@ -476,7 +477,7 @@ Kies een andere naam.</translation>
         <translation>MIME-typen verifiëren</translation>
     </message>
     <message>
-        <location line="+399"/>
+        <location line="+402"/>
         <location line="+1"/>
         <location line="+21"/>
         <location line="+1"/>
@@ -557,24 +558,24 @@ Kies een andere naam.</translation>
         <translation>Geannuleerd</translation>
     </message>
     <message>
-        <location line="-4302"/>
-        <location line="+4188"/>
+        <location line="-4328"/>
+        <location line="+4214"/>
         <source>Results Backup</source>
         <translation>Reservekopie van resultaten</translation>
     </message>
     <message>
-        <location line="-4188"/>
-        <location line="+4187"/>
+        <location line="-4214"/>
+        <location line="+4213"/>
         <source>Results Archive</source>
         <translation>Resultatenarchief</translation>
     </message>
     <message>
-        <location line="-3190"/>
+        <location line="-3216"/>
         <source>The source folder does not exist.</source>
         <translation>De bronmap bestaat niet.</translation>
     </message>
     <message>
-        <location line="+1622"/>
+        <location line="+1648"/>
         <source>Include subfolders: %1 → %2</source>
         <translation>Submappen opnemen: %1 → %2</translation>
     </message>
@@ -686,13 +687,13 @@ Kies een andere naam.</translation>
     </message>
     <message>
         <location line="-165"/>
-        <location line="+299"/>
+        <location line="+302"/>
         <source>Source not available: %1</source>
         <translation>Bron niet beschikbaar: %1</translation>
     </message>
     <message>
-        <location line="-294"/>
-        <location line="+298"/>
+        <location line="-297"/>
+        <location line="+301"/>
         <source>Target not available: %1</source>
         <translation>Doel niet beschikbaar: %1</translation>
     </message>
@@ -705,7 +706,7 @@ Kies een andere naam.</translation>
         <translation type="vanished">Reservekopie</translation>
     </message>
     <message>
-        <location line="-230"/>
+        <location line="-233"/>
         <source>Insufficient disk space - Required: %1, Available: %2, Missing: %3</source>
         <translation>Onvoldoende schijfruimte - Vereist: %1, Beschikbaar: %2, Ontbrekend: %3</translation>
     </message>
@@ -759,7 +760,7 @@ Kies een andere naam.</translation>
         <translation>Fouten</translation>
     </message>
     <message>
-        <location line="+139"/>
+        <location line="+143"/>
         <source>No preview data to export.</source>
         <translation>Geen voorbeeldgegevens om te exporteren.</translation>
     </message>
@@ -792,7 +793,7 @@ Kies een andere naam.</translation>
 <context>
     <name>Catalog</name>
     <message>
-        <location filename="../core/catalog.cpp" line="+129"/>
+        <location filename="../core/catalog.cpp" line="+132"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>
@@ -817,7 +818,7 @@ Kies een andere naam.</translation>
         <translation>Catalogus</translation>
     </message>
     <message>
-        <location line="+1531"/>
+        <location line="+1544"/>
         <source>root</source>
         <translation>hoofdmap</translation>
     </message>
@@ -850,7 +851,7 @@ Kies een andere naam.</translation>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2893"/>
+        <location filename="../core/collection.cpp" line="+2915"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
         <translation>Deze map bevat verzamelingsbestanden in geheugenmodus, maar u bent momenteel in bestandsmodus.&lt;br/&gt;Schakel over naar geheugenmodus of selecteer een andere map.</translation>
     </message>
@@ -868,7 +869,7 @@ Kies een andere naam.</translation>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1657"/>
+        <location filename="../core/collectionimporter.cpp" line="+1679"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>
@@ -886,12 +887,12 @@ Kies een andere naam.</translation>
 <context>
     <name>DeviceListModel</name>
     <message>
-        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+95"/>
+        <location filename="../qt_quick/adapters/devicelistmodel.cpp" line="+97"/>
         <source>files</source>
         <translation>bestanden</translation>
     </message>
     <message>
-        <location line="+165"/>
+        <location line="+192"/>
         <source>Collection</source>
         <translation>Verzameling</translation>
     </message>
@@ -1143,7 +1144,7 @@ Kies een andere naam.</translation>
 <context>
     <name>Main</name>
     <message>
-        <location filename="../qt_quick/Main.qml" line="+1477"/>
+        <location filename="../qt_quick/Main.qml" line="+1479"/>
         <source>Do you want to &lt;b&gt;delete&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Wilt u dit %1-apparaat &lt;b&gt;verwijderen&lt;/b&gt;?&lt;br/&gt;&lt;br/&gt;Naam: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1153,30 +1154,30 @@ Kies een andere naam.</translation>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+160"/>
+        <location line="+145"/>
         <source>Yes</source>
         <translation>Ja</translation>
     </message>
     <message>
-        <location line="-464"/>
+        <location line="-449"/>
         <location line="+64"/>
         <location line="+250"/>
-        <location line="+913"/>
+        <location line="+951"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location line="-1503"/>
-        <location line="+114"/>
+        <location line="-1543"/>
+        <location line="+116"/>
         <location line="+73"/>
         <location line="+179"/>
-        <location line="+215"/>
+        <location line="+200"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location line="-516"/>
+        <location line="-501"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Welkom bij Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Het lijkt erop dat dit de eerste keer is dat het programma wordt uitgevoerd.&lt;br/&gt;&lt;br/&gt;De volgende instellingen zijn toegepast:&lt;br/&gt; - Taal: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Thema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;U kunt deze wijzigen op de pagina %3.</translation>
     </message>
@@ -1185,13 +1186,13 @@ Kies een andere naam.</translation>
         <translation type="vanished">Systeem</translation>
     </message>
     <message>
-        <location line="-284"/>
-        <location line="+290"/>
+        <location line="-286"/>
+        <location line="+292"/>
         <source>Settings</source>
         <translation>Instellingen</translation>
     </message>
     <message>
-        <location line="-439"/>
+        <location line="-441"/>
         <source>Open...</source>
         <translation>Openen...</translation>
     </message>
@@ -1223,42 +1224,42 @@ Kies een andere naam.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+927"/>
+        <location line="+914"/>
         <source>Selection</source>
         <translation>Selectie</translation>
     </message>
     <message>
-        <location line="-917"/>
-        <location line="+1269"/>
+        <location line="-904"/>
+        <location line="+1311"/>
         <source>Devices</source>
         <translation>Apparaten</translation>
     </message>
     <message>
-        <location line="-1264"/>
-        <location line="+1367"/>
+        <location line="-1306"/>
+        <location line="+1407"/>
         <source>Explore</source>
         <translation>Verkennen</translation>
     </message>
     <message>
-        <location line="-1357"/>
-        <location line="+1678"/>
+        <location line="-1397"/>
+        <location line="+1718"/>
         <source>Backup</source>
         <translation>Reservekopie</translation>
     </message>
     <message>
-        <location line="-1673"/>
-        <location line="+1630"/>
+        <location line="-1713"/>
+        <location line="+1670"/>
         <source>Statistics</source>
         <translation>Statistieken</translation>
     </message>
     <message>
-        <location line="-1625"/>
-        <location line="+1647"/>
+        <location line="-1665"/>
+        <location line="+1687"/>
         <source>Tags</source>
         <translation>Tags</translation>
     </message>
     <message>
-        <location line="-1634"/>
+        <location line="-1674"/>
         <source>Documentation</source>
         <translation>Documentatie</translation>
     </message>
@@ -1310,12 +1311,12 @@ Kies een andere naam.</translation>
         <translation>Niet meer tonen</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+34"/>
         <source>This is version: v%1 &lt;br/&gt;&lt;br/&gt;A new version is available: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Find the list of new features in the &lt;a href=&apos;%3&apos;&gt;Release Notes&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Do you want to download it?</source>
         <translation>Dit is versie: v%1 &lt;br/&gt;&lt;br/&gt;Een nieuwe versie is beschikbaar: &lt;b&gt;v%2&lt;/b&gt; &lt;br/&gt; Vind de lijst met nieuwe functies in de &lt;a href=&apos;%3&apos;&gt;Versienotities&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Wilt u deze downloaden?</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+40"/>
         <source>Katalog Colors</source>
         <translation>Katalog kleuren</translation>
     </message>
@@ -1357,12 +1358,12 @@ Kies een andere naam.</translation>
         <location line="+9"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+159"/>
+        <location line="+144"/>
         <source>No</source>
         <translation>Nee</translation>
     </message>
     <message>
-        <location line="-333"/>
+        <location line="-318"/>
         <source>The catalog source path changed.</source>
         <translation>Het bronpad van de catalogus is gewijzigd.</translation>
     </message>
@@ -1431,12 +1432,12 @@ Kies een andere naam.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location line="+188"/>
+        <location line="+184"/>
         <source>Storage</source>
         <translation>Opslag</translation>
     </message>
     <message>
-        <location line="-187"/>
+        <location line="-183"/>
         <source>Storage free space:</source>
         <translation>Vrije opslagruimte:</translation>
     </message>
@@ -1466,7 +1467,7 @@ Kies een andere naam.</translation>
         <translation>Wilt u een samenvatting van de updates voor elke catalogus?</translation>
     </message>
     <message>
-        <location line="+43"/>
+        <location line="+76"/>
         <source>Catalog updated: </source>
         <translation>Catalogus bijgewerkt: </translation>
     </message>
@@ -1476,102 +1477,68 @@ Kies een andere naam.</translation>
         <translation>Catalogus gemaakt: </translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+14"/>
-        <location line="+14"/>
+        <location line="-16"/>
+        <location line="+17"/>
         <source>Path: </source>
         <translation>Pad: </translation>
     </message>
     <message>
-        <location line="-26"/>
-        <location line="+40"/>
-        <location line="+21"/>
+        <location line="-28"/>
         <source>Number of files: </source>
         <translation>Aantal bestanden: </translation>
     </message>
     <message>
-        <location line="-59"/>
-        <location line="+4"/>
-        <location line="+9"/>
-        <location line="+2"/>
-        <location line="+2"/>
-        <location line="+10"/>
-        <location line="+2"/>
-        <location line="+2"/>
-        <location line="+8"/>
-        <location line="+2"/>
-        <location line="+7"/>
-        <location line="+2"/>
-        <location line="+2"/>
-        <location line="+8"/>
-        <location line="+2"/>
-        <location line="+6"/>
-        <location line="+2"/>
-        <location line="+2"/>
+        <location line="-5"/>
         <source>(added: </source>
         <translation>(toegevoegd: </translation>
     </message>
     <message>
-        <location line="-70"/>
-        <location line="+38"/>
-        <location line="+21"/>
+        <location line="+8"/>
         <source>Total file size: </source>
         <translation>Totale bestandsgrootte: </translation>
     </message>
     <message>
-        <location line="-52"/>
-        <location line="+14"/>
+        <location line="+8"/>
         <source>Storage updated: </source>
         <translation>Opslag bijgewerkt: </translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+14"/>
-        <location line="+21"/>
-        <location line="+20"/>
+        <location line="+7"/>
         <source>Used Space: </source>
         <translation>Gebruikte ruimte: </translation>
     </message>
     <message>
-        <location line="-53"/>
-        <location line="+14"/>
-        <location line="+21"/>
-        <location line="+20"/>
+        <location line="+1"/>
         <source>Free Space: </source>
         <translation>Vrije ruimte: </translation>
     </message>
     <message>
-        <location line="-53"/>
-        <location line="+14"/>
-        <location line="+21"/>
-        <location line="+20"/>
+        <location line="+1"/>
         <source>Total Space: </source>
         <translation>Totale ruimte: </translation>
     </message>
     <message>
-        <location line="-35"/>
+        <location line="+19"/>
         <source>Virtual device updated: </source>
         <translation>Virtueel apparaat bijgewerkt: </translation>
     </message>
     <message>
-        <location line="+7"/>
-        <location line="+21"/>
+        <location line="-31"/>
         <source>Catalogs updated:</source>
         <translation>Bijgewerkte catalogi:</translation>
     </message>
     <message>
-        <location line="-21"/>
-        <location line="+21"/>
+        <location line="+0"/>
         <source>skipped</source>
         <translation>overgeslagen</translation>
     </message>
     <message>
-        <location line="-6"/>
+        <location line="+37"/>
         <source>Selected active catalogs are updated.</source>
         <translation>Geselecteerde actieve catalogi worden bijgewerkt.</translation>
     </message>
     <message>
-        <location line="+53"/>
+        <location line="+51"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1580,7 +1547,7 @@ Dit kan betekenen dat de bron leeg is of dat het apparaat niet op deze map is aa
 Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     </message>
     <message>
-        <location line="+998"/>
+        <location line="+1051"/>
         <source>Folders</source>
         <translation>Mappen</translation>
     </message>
@@ -1595,29 +1562,34 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Alle bestanden in dezelfde doelmap</translation>
     </message>
     <message>
-        <location line="-1866"/>
-        <location line="+1101"/>
+        <location line="-1906"/>
+        <location line="+1143"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>Zoeken</translation>
     </message>
     <message>
-        <location line="-929"/>
+        <location line="-971"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Welkom bij Katalog 3. Nieuws, vragen en feedback worden gedeeld in de discussies van het project:</translation>
     </message>
     <message>
-        <location line="+140"/>
+        <location line="+142"/>
         <source>1- Select an entire drive or folder, &lt;br/&gt;2- select options, and &lt;br/&gt;3- click &apos;Create&apos;&lt;br/&gt;</source>
         <translation>1- Selecteer een volledige schijf of map, &lt;br/&gt;2- selecteer opties, en &lt;br/&gt;3- klik op &apos;Maken&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+644"/>
+        <location line="+629"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>
     <message>
-        <location line="+155"/>
+        <location line="+117"/>
+        <source>Hide Catalogs</source>
+        <translation>Catalogi verbergen</translation>
+    </message>
+    <message>
+        <location line="+93"/>
         <source>Resume</source>
         <translation>Hervatten</translation>
     </message>
@@ -1629,12 +1601,12 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     <message>
         <location line="+7"/>
         <location line="+116"/>
-        <location line="+265"/>
+        <location line="+263"/>
         <source>Stop</source>
         <translation>Stoppen</translation>
     </message>
     <message>
-        <location line="-374"/>
+        <location line="-372"/>
         <source>Reset</source>
         <translation>Herstellen</translation>
     </message>
@@ -1644,11 +1616,11 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Geschiedenis</translation>
     </message>
     <message>
-        <location line="-280"/>
-        <location line="+288"/>
+        <location line="-335"/>
+        <location line="+343"/>
         <location line="+39"/>
         <location line="+108"/>
-        <location line="+45"/>
+        <location line="+43"/>
         <location line="+174"/>
         <location line="+104"/>
         <location line="+20"/>
@@ -1665,7 +1637,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
 </translation>
     </message>
     <message>
-        <location line="-830"/>
+        <location line="-883"/>
         <source>Copy version and system information</source>
         <translation>Versie- en systeeminformatie kopiëren</translation>
     </message>
@@ -1685,12 +1657,27 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Wissen</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+49"/>
+        <source>Options</source>
+        <translation>Opties</translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>Show device info</source>
         <translation>Apparaatinfo tonen</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+6"/>
+        <source>Show active only</source>
+        <translation>Alleen actieve tonen</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Show inactive only</source>
+        <translation>Alleen inactieve tonen</translation>
+    </message>
+    <message>
+        <location line="-63"/>
         <source>Collapse one level</source>
         <translation>Eén niveau inklappen</translation>
     </message>
@@ -1700,7 +1687,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Eén niveau uitklappen</translation>
     </message>
     <message>
-        <location line="+147"/>
+        <location line="+208"/>
         <source>Duplicates (%1)</source>
         <translation>Duplicaten (%1)</translation>
     </message>
@@ -1743,13 +1730,13 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation type="vanished">Catalogus succesvol aangemaakt.</translation>
     </message>
     <message>
-        <location line="+211"/>
+        <location line="+209"/>
         <source>Catalog creation failed: </source>
         <translation>Aanmaken van catalogus mislukt: </translation>
     </message>
     <message>
-        <location line="-1512"/>
-        <location line="+1496"/>
+        <location line="-1552"/>
+        <location line="+1536"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Maken</translation>
@@ -2173,20 +2160,20 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     </message>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
-        <location line="+627"/>
+        <location line="+617"/>
         <location line="+287"/>
         <location line="+270"/>
         <source>No device or catalog configured</source>
         <translation>Geen apparaat of catalogus geconfigureerd</translation>
     </message>
     <message>
-        <location line="-1144"/>
-        <location filename="../core/catalogmanager.cpp" line="+290"/>
+        <location line="-1136"/>
+        <location filename="../core/catalogmanager.cpp" line="+287"/>
         <source>Catalog operation failed: %1</source>
         <translation>Catalogusoperatie mislukt: %1</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+119"/>
         <source>The file list is saved. Metadata and checksum scanning is incomplete and continues when the catalog is updated.</source>
         <translation>De bestandslijst is opgeslagen. Het scannen van metadata en controlesommen is onvolledig en gaat verder wanneer de catalogus wordt bijgewerkt.</translation>
     </message>
@@ -2606,12 +2593,12 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
     </message>
     <message>
         <location filename="../qt_widgets/mainwindow_tab_device_pr.cpp" line="+1796"/>
-        <location filename="../core/deviceupdatemanager.cpp" line="+898"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="+893"/>
         <source>Operation cancelled</source>
         <translation>Operatie geannuleerd</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="-931"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-926"/>
         <source>Invalid storage device</source>
         <translation>Ongeldig opslagapparaat</translation>
     </message>
@@ -2631,12 +2618,12 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <translation>Operatie is al actief</translation>
     </message>
     <message>
-        <location line="+670"/>
+        <location line="+672"/>
         <source>Operation failed: %1</source>
         <translation>Operatie mislukt: %1</translation>
     </message>
     <message>
-        <location line="+143"/>
+        <location line="+138"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Stoppen na voltooiing van huidige catalogus...</translation>
     </message>
@@ -3058,7 +3045,7 @@ Wilt u het toch opslaan (de catalogus zou leeg zijn)?</translation>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
         <location line="+72"/>
-        <location filename="../core/deviceupdatemanager.cpp" line="-842"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-839"/>
         <source>Update</source>
         <translation>Bijwerken</translation>
     </message>
@@ -6444,33 +6431,33 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aangekoppeld.</translation>
     </message>
     <message>
-        <location filename="../core/catalogmanager.cpp" line="-219"/>
+        <location filename="../core/catalogmanager.cpp" line="-216"/>
         <source>Invalid catalog configuration</source>
         <translation>Ongeldige catalogusconfiguratie</translation>
     </message>
     <message>
-        <location line="+273"/>
+        <location line="+270"/>
         <location line="+1"/>
         <source>Catalog operation failed with exception</source>
         <translation>Catalogusoperatie mislukt met uitzondering</translation>
     </message>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-828"/>
+        <location filename="../core/collectionimporter.cpp" line="-839"/>
         <source>Path does not exist: %1</source>
         <translation>Pad bestaat niet: %1</translation>
     </message>
     <message>
-        <location line="+260"/>
+        <location line="+266"/>
         <source>Source catalog id %1 not found</source>
         <translation>Broncatalogus-ID %1 niet gevonden</translation>
     </message>
     <message>
-        <location line="+68"/>
+        <location line="+69"/>
         <source>Source device id %1 not found</source>
         <translation>Bronapparaat-ID %1 niet gevonden</translation>
     </message>
     <message>
-        <location line="+461"/>
+        <location line="+465"/>
         <source>Failed to begin transaction</source>
         <translation>Starten van transactie mislukt</translation>
     </message>
@@ -6609,12 +6596,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     </message>
     <message>
         <location line="+1"/>
-        <location line="+678"/>
+        <location line="+677"/>
         <source>Errors: %1</source>
         <translation>Fouten: %1</translation>
     </message>
     <message>
-        <location line="-650"/>
+        <location line="-649"/>
         <source>Exported to: %1</source>
         <translation>Geëxporteerd naar: %1</translation>
     </message>
@@ -6869,7 +6856,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation type="vanished">Mappen repliceren</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+18"/>
         <source>Replicate</source>
         <translation>Repliceren</translation>
     </message>
@@ -6932,7 +6919,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+107"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>
@@ -6946,7 +6933,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Naam automatisch genereren</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-83"/>
         <source>Type</source>
         <translation>Type</translation>
     </message>
@@ -6959,37 +6946,35 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation type="vanished">Archief</translation>
     </message>
     <message>
-        <location line="+27"/>
         <source>Source</source>
-        <translation>Bron</translation>
+        <translation type="vanished">Bron</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+21"/>
         <source>Source catalog</source>
         <translation>Broncatalogus</translation>
     </message>
     <message>
-        <location line="+29"/>
         <source>Target</source>
-        <translation>Doel</translation>
+        <translation type="vanished">Doel</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+26"/>
         <source>Target catalog</source>
         <translation>Doelcatalogus</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+48"/>
         <source>Options</source>
         <translation>Opties</translation>
     </message>
     <message>
-        <location line="-105"/>
+        <location line="-17"/>
         <source>e.g. Docs -&gt; NAS_Docs</source>
         <translation>bijv. Docs -&gt; NAS_Docs</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="-68"/>
         <source>Results Backup</source>
         <translation>Reservekopie van resultaten</translation>
     </message>
@@ -7009,7 +6994,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Catalogusarchief</translation>
     </message>
     <message>
-        <location line="+88"/>
+        <location line="+90"/>
         <source>Folders</source>
         <translation>Mappen</translation>
     </message>
@@ -7029,12 +7014,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Mapstructuur exact spiegelen (standaard)</translation>
     </message>
     <message>
-        <location line="-126"/>
+        <location line="-109"/>
         <source>Definition</source>
         <translation>Definitie</translation>
     </message>
     <message>
-        <location line="+141"/>
+        <location line="+124"/>
         <source>Keep multiple occurrences of the same file (name &amp; size)</source>
         <translation>Meerdere exemplaren van hetzelfde bestand behouden (naam &amp; grootte)</translation>
     </message>
@@ -7423,12 +7408,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
 <context>
     <name>PageDeviceEditForm</name>
     <message>
-        <location filename="../qt_quick/PageDeviceEditForm.qml" line="+122"/>
+        <location filename="../qt_quick/PageDeviceEditForm.qml" line="+124"/>
         <source>Provide a name for this device.</source>
         <translation>Geef een naam op voor dit apparaat.</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+25"/>
         <source>Source path: %1 → %2</source>
         <translation>Bronpad: %1 → %2</translation>
     </message>
@@ -7697,8 +7682,8 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
 <context>
     <name>PageDevicesView</name>
     <message>
-        <location filename="../qt_quick/PageDevicesView.qml" line="+235"/>
-        <location line="+40"/>
+        <location filename="../qt_quick/PageDevicesView.qml" line="+233"/>
+        <location line="+34"/>
         <source>Split Catalog</source>
         <translation>Catalogus splitsen</translation>
     </message>
@@ -7707,13 +7692,13 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation type="vanished">&lt;b&gt;%1&lt;/b&gt; opsplitsen in subcatalogi op submap?&lt;br/&gt;&lt;br/&gt;Hiermee wordt één subcatalogus per directe submap gemaakt en wordt de oorspronkelijke catalogus verwijderd. Deze bewerking kan niet ongedaan worden gemaakt.</translation>
     </message>
     <message>
-        <location line="-26"/>
+        <location line="-20"/>
         <source>Split</source>
         <translation>Splitsen</translation>
     </message>
     <message>
         <location line="+4"/>
-        <location line="+62"/>
+        <location line="+56"/>
         <location line="+28"/>
         <location line="+68"/>
         <location line="+47"/>
@@ -7866,7 +7851,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Catalogi</translation>
     </message>
     <message>
-        <location line="-510"/>
+        <location line="-504"/>
         <source>MIME verification failed:&lt;br/&gt;%1</source>
         <translation>MIME-verificatie mislukt:&lt;br/&gt;%1</translation>
     </message>
@@ -7886,7 +7871,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>&lt;b&gt;%1&lt;/b&gt; opsplitsen in subcatalogi op submap?&lt;br/&gt;&lt;br/&gt;Hiermee wordt één subcatalogus per directe submap gemaakt en wordt de oorspronkelijke catalogus verwijderd. Deze bewerking kan niet ongedaan worden gemaakt.</translation>
     </message>
     <message>
-        <location line="+235"/>
+        <location line="+229"/>
         <source>MIME Verification Complete</source>
         <translation>MIME-verificatie voltooid</translation>
     </message>
@@ -8089,7 +8074,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
 <context>
     <name>PageExploreFiles</name>
     <message>
-        <location filename="../qt_quick/PageExploreFiles.qml" line="+93"/>
+        <location filename="../qt_quick/PageExploreFiles.qml" line="+100"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Het apparaat is niet actief. Het is mogelijk losgekoppeld of het pad is gewijzigd.</translation>
@@ -8161,12 +8146,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation>Controleersom verifiëren</translation>
     </message>
     <message>
-        <location line="+131"/>
+        <location line="+134"/>
         <source>Checksum</source>
         <translation>Controlesom</translation>
     </message>
     <message>
-        <location line="-188"/>
+        <location line="-191"/>
         <source>Copy folder name</source>
         <translation>Mapnaam kopiëren</translation>
     </message>
@@ -8250,12 +8235,12 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     </message>
     <message>
         <location line="+5"/>
-        <location line="+89"/>
+        <location line="+92"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location line="-82"/>
+        <location line="-85"/>
         <source>File deleted</source>
         <translation>Bestand verwijderd</translation>
     </message>
@@ -8278,7 +8263,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
         <translation type="vanished">Controlesom (SHA-256)</translation>
     </message>
     <message>
-        <location line="+32"/>
+        <location line="+35"/>
         <source>Checksum saved to database.</source>
         <translation>Controleersom opgeslagen in database.</translation>
     </message>
@@ -8515,7 +8500,7 @@ Controleer of de bronmap (%1) juist is, of dat het apparaat op de bronmap is aan
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qt_quick/appmanager.cpp" line="-4111"/>
+        <location filename="../qt_quick/appmanager.cpp" line="-4141"/>
         <source>Exact Phrase</source>
         <translation>Exacte zin</translation>
     </message>
@@ -9256,7 +9241,7 @@ Fouten: %3</translation>
         <translation>Sluiten</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location line="+89"/>
         <source>Collection &amp; Database</source>
         <translation>Verzameling en database</translation>
     </message>
@@ -9283,9 +9268,9 @@ Fouten: %3</translation>
         <translation>Gehost</translation>
     </message>
     <message>
-        <location line="-290"/>
-        <location line="+245"/>
-        <location line="+51"/>
+        <location line="-289"/>
+        <location line="+243"/>
+        <location line="+52"/>
         <source>Collection</source>
         <translation>Verzameling</translation>
     </message>
@@ -9314,8 +9299,8 @@ Fouten: %3</translation>
         <translation>Afbeeldingenmap</translation>
     </message>
     <message>
-        <location line="-255"/>
-        <location line="+265"/>
+        <location line="-254"/>
+        <location line="+264"/>
         <location line="+115"/>
         <source>Select</source>
         <translation>Selecteren</translation>
@@ -9426,16 +9411,16 @@ Fouten: %3</translation>
         <translation>Pad</translation>
     </message>
     <message>
-        <location line="-526"/>
+        <location line="-525"/>
         <location line="+3"/>
         <location line="+2"/>
         <location line="+0"/>
-        <location line="+541"/>
+        <location line="+540"/>
         <source>Device</source>
         <translation>Apparaat</translation>
     </message>
     <message>
-        <location line="-569"/>
+        <location line="-568"/>
         <source>Storage devices linked to a missing storage</source>
         <translation>Opslagapparaten gekoppeld aan een ontbrekende opslag</translation>
     </message>
@@ -9486,12 +9471,12 @@ Fouten: %3</translation>
     <message>
         <location line="+16"/>
         <location line="+25"/>
-        <location line="+318"/>
+        <location line="+317"/>
         <source>Quality check</source>
         <translation>Kwaliteitscontrole</translation>
     </message>
     <message>
-        <location line="-338"/>
+        <location line="-337"/>
         <location line="+92"/>
         <source>Error: </source>
         <translation>Fout: </translation>
@@ -9534,7 +9519,7 @@ Fouten: %3</translation>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location line="+133"/>
+        <location line="+132"/>
         <source>Export to SQLite file</source>
         <translation>Exporteren naar SQLite-bestand</translation>
     </message>
@@ -9570,12 +9555,12 @@ Fouten: %3</translation>
         <translation>Bijwerken</translation>
     </message>
     <message>
-        <location line="-330"/>
+        <location line="-329"/>
         <source>Application</source>
         <translation>Toepassing</translation>
     </message>
     <message>
-        <location line="+628"/>
+        <location line="+627"/>
         <source>App information</source>
         <translation>App-informatie</translation>
     </message>
@@ -9723,37 +9708,37 @@ Fouten: %3</translation>
         <translation>KiB</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+58"/>
         <source>No data</source>
         <translation>Geen gegevens</translation>
     </message>
     <message>
         <location line="+36"/>
-        <location line="+214"/>
+        <location line="+216"/>
         <source>Total</source>
         <translation>Totaal</translation>
     </message>
     <message>
-        <location line="-195"/>
+        <location line="-197"/>
         <location line="+69"/>
-        <location line="+135"/>
+        <location line="+137"/>
         <source>Total File Size</source>
         <translation>Totale bestandsgrootte</translation>
     </message>
     <message>
-        <location line="-204"/>
+        <location line="-206"/>
         <location line="+70"/>
         <source>Number of Files</source>
         <translation>Aantal bestanden</translation>
     </message>
     <message>
         <location line="-69"/>
-        <location line="+203"/>
+        <location line="+205"/>
         <source>Catalogs</source>
         <translation>Catalogi</translation>
     </message>
     <message>
-        <location line="-169"/>
+        <location line="-171"/>
         <source>Device</source>
         <translation>Apparaat</translation>
     </message>
@@ -9788,7 +9773,7 @@ Fouten: %3</translation>
         <translation>Vanaf datum</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+13"/>
         <source>Select a date</source>
         <translation>Selecteer een datum</translation>
     </message>

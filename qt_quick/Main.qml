@@ -2113,12 +2113,6 @@ Kirigami.ApplicationWindow {
                         }
                     }
                 }
-                Controls.CheckBox {
-                    checked: appManager1.showDeviceInfo
-                    onToggled: appManager1.showDeviceInfo = checked
-                    Controls.ToolTip.text: qsTr("Show device info")
-                    Controls.ToolTip.visible: hovered
-                }
                 Controls.ToolButton {
                     icon.name: "go-up"
                     icon.width:  Kirigami.Units.iconSizes.small
@@ -2142,6 +2136,67 @@ Kirigami.ApplicationWindow {
                     onClicked: appManager1.expandDevices()
                     Controls.ToolTip.text: qsTr("Expand one level")
                     Controls.ToolTip.visible: hovered
+                }
+                // Display options of the list (SEL-F12). Drawn pressed while the
+                // list is shortened, so devices do not look missing (SEL-F17).
+                Controls.ToolButton {
+                    id: selectionOptionsButton
+                    icon.name: "application-menu"
+                    icon.width:  Kirigami.Units.iconSizes.small
+                    icon.height: Kirigami.Units.iconSizes.small
+                    implicitWidth:  root.selectionButton
+                    implicitHeight: root.selectionButton
+                    padding: 0
+                    down: pressed || appManager1.showActiveOnly || appManager1.showInactiveOnly
+                          || appManager1.hideCatalogs
+                    onClicked: selectionOptionsPopup.opened ? selectionOptionsPopup.close()
+                                                            : selectionOptionsPopup.open()
+                    Controls.ToolTip.text: qsTr("Options")
+                    Controls.ToolTip.visible: hovered && !selectionOptionsPopup.visible
+
+                    // A Popup, not a Menu: a Menu closes on each click, and
+                    // several options can be changed at once (SEL-F18).
+                    Controls.Popup {
+                        id: selectionOptionsPopup
+                        x: selectionOptionsButton.width - width
+                        y: selectionOptionsButton.height + Kirigami.Units.smallSpacing
+                        // Shifted back inside a narrow window
+                        margins: 0
+                        padding: Kirigami.Units.smallSpacing
+                        focus: true   // Esc closes it, not the page (KBS-F4)
+                        closePolicy: Controls.Popup.CloseOnEscape
+                                     | Controls.Popup.CloseOnPressOutsideParent
+                        onOpened: showDeviceInfoCheck.forceActiveFocus()
+
+                        contentItem: ColumnLayout {
+                            spacing: 0
+                            Controls.CheckBox {
+                                id: showDeviceInfoCheck
+                                Layout.fillWidth: true
+                                text: qsTr("Show device info")
+                                checked: appManager1.showDeviceInfo
+                                onToggled: appManager1.showDeviceInfo = checked
+                            }
+                            Controls.CheckBox {
+                                Layout.fillWidth: true
+                                text: qsTr("Show active only")
+                                checked: appManager1.showActiveOnly
+                                onToggled: appManager1.showActiveOnly = checked
+                            }
+                            Controls.CheckBox {
+                                Layout.fillWidth: true
+                                text: qsTr("Show inactive only")
+                                checked: appManager1.showInactiveOnly
+                                onToggled: appManager1.showInactiveOnly = checked
+                            }
+                            Controls.CheckBox {
+                                Layout.fillWidth: true
+                                text: qsTr("Hide Catalogs")
+                                checked: appManager1.hideCatalogs
+                                onToggled: appManager1.hideCatalogs = checked
+                            }
+                        }
+                    }
                 }
             }
             }

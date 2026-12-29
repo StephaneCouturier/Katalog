@@ -601,6 +601,8 @@ void AppManager::initializeDeviceListModel()
     m_lastMountSignature = collection->mountSignature();
     deviceListModel = new DeviceListModel(this);
     deviceListModel->loadFromConnection(m_connectionName);
+    applyDeviceActiveFilter();
+    deviceListModel->setHideCatalogs(getHideCatalogs());
     m_allDevicesModel->loadFromConnection(m_connectionName);
     m_deviceExpandLevel = -1; // reset to fully expanded on new connection
 
@@ -684,6 +686,65 @@ void AppManager::setShowDeviceInfo(bool value)
     settings.setValue("Selection/ShowDeviceInfo", value);
     settings.sync();
     emit showDeviceInfoChanged();
+}
+//----------------------------------------------------------------------
+bool AppManager::getShowActiveOnly() const
+{
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    return settings.value("Selection/ShowActiveOnly", false).toBool();
+}
+//----------------------------------------------------------------------
+void AppManager::setShowActiveOnly(bool value)
+{
+    saveDeviceActiveFilter(value, value ? false : getShowInactiveOnly());
+}
+//----------------------------------------------------------------------
+bool AppManager::getShowInactiveOnly() const
+{
+    // Active only wins if a settings file holds both (SEL-F13)
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    return settings.value("Selection/ShowInactiveOnly", false).toBool() && !getShowActiveOnly();
+}
+//----------------------------------------------------------------------
+void AppManager::setShowInactiveOnly(bool value)
+{
+    saveDeviceActiveFilter(value ? false : getShowActiveOnly(), value);
+}
+//----------------------------------------------------------------------
+bool AppManager::getHideCatalogs() const
+{
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    return settings.value("Selection/HideCatalogs", false).toBool();
+}
+//----------------------------------------------------------------------
+void AppManager::setHideCatalogs(bool value)
+{
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    settings.setValue("Selection/HideCatalogs", value);
+    settings.sync();
+    if (deviceListModel)
+        deviceListModel->setHideCatalogs(value);
+    emit hideCatalogsChanged();
+}
+//----------------------------------------------------------------------
+void AppManager::saveDeviceActiveFilter(bool activeOnly, bool inactiveOnly)
+{
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    settings.setValue("Selection/ShowActiveOnly", activeOnly);
+    settings.setValue("Selection/ShowInactiveOnly", inactiveOnly);
+    settings.sync();
+    applyDeviceActiveFilter();
+    emit deviceActiveFilterChanged();
+}
+//----------------------------------------------------------------------
+void AppManager::applyDeviceActiveFilter()
+{
+    if (!deviceListModel)
+        return;
+    deviceListModel->setActiveFilter(
+        getShowActiveOnly()     ? DeviceListModel::ActiveFilter::ActiveOnly
+        : getShowInactiveOnly() ? DeviceListModel::ActiveFilter::InactiveOnly
+                                : DeviceListModel::ActiveFilter::All);
 }
 //----------------------------------------------------------------------
 bool AppManager::getSelectionIconOpensPicture() const
@@ -3193,7 +3254,10 @@ QVariantList AppManager::getDeviceList(const QString &viewFilter, int scopeDevic
     // Devices page or switching its type filter reflects what is mounted now.
     // K2 does the same inside its device-tree model loaders; without it this
     // path would display whatever was cached at the last device operation.
-    collection->updateAllDeviceActive();
+    // The Selection list follows a changed status (SEL-C16). Its model alone:
+    // deviceListChanged would make the Devices page call this again.
+    if (collection->updateAllDeviceActive() && deviceListModel)
+        deviceListModel->refreshData();
     // Record the mount table as seen by this check, for the same reason as in
     // refreshDeviceList().
     m_lastMountSignature = collection->mountSignature();

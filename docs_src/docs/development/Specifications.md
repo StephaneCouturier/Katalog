@@ -27,6 +27,7 @@ specification and the code disagree, the specification is what was agreed.
 | [SpecCommandLine](SpecCommandLine.md) | COMMAND LINE — RUNNING KATALOG ACTIONS FROM A TERMINAL | — |
 | [SpecDBSecurity](SpecDBSecurity.md) | DATABASE SECURITY — ENCRYPTED FILE COLLECTIONS AND HOSTED PASSWORD STORAGE | — |
 | [SpecDeviceActiveStatus](SpecDeviceActiveStatus.md) | DEVICE Active Status | — |
+| [SpecDeviceArchive](SpecDeviceArchive.md) | DEVICE Archive | — |
 | [SpecDeviceComment](SpecDeviceComment.md) | DEVICE Comment | — |
 | [SpecDeviceDuplicate](SpecDeviceDuplicate.md) | DEVICE Duplicate | — |
 | [SpecDeviceStorageRoot](SpecDeviceStorageRoot.md) | DEVICE Storage Root | — |

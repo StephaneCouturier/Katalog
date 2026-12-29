@@ -25,6 +25,13 @@ public:
         SearchResultsRole    // Catalog made from search results: its source type says so (BKP-F24, SRS-C10)
     };
 
+    // Limits the list to active or inactive Catalogs and Storages (SEL-F13).
+    // Off for every model unless set: the device pickers use this class too.
+    enum class ActiveFilter { All, ActiveOnly, InactiveOnly };
+    void setActiveFilter(ActiveFilter filter);
+    // Leaves the Catalogs out, never a Storage or Virtual device (SEL-F19)
+    void setHideCatalogs(bool hide);
+
     explicit DeviceListModel(QObject *parent = nullptr);
 
     // QAbstractListModel interface
@@ -83,6 +90,8 @@ private:
     QSet<int> m_collapsedIds;  // device IDs explicitly collapsed (children hidden)
     QSet<int> m_expandedIds;   // device IDs explicitly expanded (override level filter)
     QString m_connectionName = "defaultConnection";
+    ActiveFilter m_activeFilter = ActiveFilter::All;
+    bool m_hideCatalogs = false;
     bool m_includeCollectionRoot = false; // prepend synthetic id=0 "Collection" entry
 };
 

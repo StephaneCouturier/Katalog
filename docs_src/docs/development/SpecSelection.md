@@ -53,7 +53,8 @@ cards (`SEL-F9` to `SEL-F11`, `SEL-C12` to `SEL-C14`), added 2026-12-26 (#836).
 *Pointer, not a requirement:* the **surface** of the `SEL-F5` reminder row — transparent when idle, tinted on hover — is governed by `THM-F10` and `THM-C13` in `SpecTheme.md`, not by any row here; `SEL-F5`, `SEL-F6` and `SEL-C7` are unchanged by it.
 
 **Out of scope (non-goals):** the device tree's collapse and expand state and its
-header controls; the ordering and filtering of the device list; the Devices page
+header controls; the ordering and filtering of the device list (except the display
+options of `SEL-F12` to `SEL-F19`); the Devices page
 and the device editor; connected-drives mode and its directory picker; every
 search criterion other than the device scope — those belong to the search form
 and, for the text and exclude term lists, to `SpecSearchList.md`. None of them is
@@ -120,6 +121,30 @@ Boundaries and implementation constraints, not user-visible behaviour.
 
 ---
 
+## Display options menu (#223)
+
+> **Approved** by the maintainer on 2026-12-29, including the exact texts of `SEL-C17`.
+> These rows are an exception to the *Out of scope* line on filtering the device list.
+
+| ID | Requirement | Status |
+|----|-------------|--------|
+| SEL-O6 | A user can focus the device list on what is reachable now, or on what is not, and more display options can be added without crowding the header. | [Planned] |
+| SEL-F12 | A menu button replaces the *Show device info* check box. It is the last control of the filter row, at the right of the collapse and expand buttons (placed there by the maintainer on 2026-12-29). Its menu holds the display options, each on or off: `Show device info`, `Show active only`, `Show inactive only`, `Show archived`. | [Planned] |
+| SEL-F13 | `Show active only` lists the active Catalogs and Storages; `Show inactive only` lists the inactive ones. Turning one on turns the other off. With both off, all are listed. | [Planned] |
+| SEL-F14 | Under `SEL-F13`, the parents of a listed device stay visible, whatever their own status, so the tree keeps its meaning. A Virtual device with nothing listed under it is hidden (catalogs hidden by `SEL-F19` still count as listed). | [Planned] |
+| SEL-F15 | `Show archived` shows archived devices (`DAR-F4`, `SpecDeviceArchive.md`). It combines with the other options and with the text filter: a device must pass all of them. | [Planned] |
+| SEL-F16 | The options change the list only. They change neither the selected device, which the `SEL-F5` reminder still shows when it is hidden, nor the scope of a search, an update or the totals. | [Planned] |
+| SEL-F17 | While `Show active only` or `Show inactive only` is on, the menu button is highlighted, so a shortened list is not mistaken for missing devices. | [Planned] |
+| SEL-F18 | The menu stays open while options are ticked, so several can be changed at once. | [Planned] |
+| SEL-F19 | A further option, `Hide Catalogs`, removes the Catalog cards from the list. It never changes which Storages and Virtual devices are listed, including with `SEL-F13`: a Storage or Virtual device kept because of a catalog stays. A device whose only children are catalogs then shows no expand button. The menu button is highlighted as in `SEL-F17`. Requested and approved by the maintainer on 2026-12-29. | [Planned] |
+| SEL-C15 | Each option is remembered application-wide, in the settings file, as `Selection/ShowDeviceInfo` already is (corrected with the maintainer on 2026-12-29: the first text said per collection). That key and its default (on) are unchanged; the three new options are off by default, so existing users see no change. | [Planned] |
+| SEL-C16 | The options read the stored active status. Changing one MUST NOT probe the drives (`DAS-O4`). When the status is refreshed, the list follows. | [Planned] |
+| SEL-C17 | New user-visible texts: `Show active only`, `Show inactive only`, `Show archived`. `Show device info` is reused, and the button's tooltip reuses the existing `Options`. The button uses the `application-menu` icon, already used on the Devices cards. | [Planned] |
+| SEL-C18 | K3 only, no schema change and no new file. `SEL-F12` to `SEL-F14` can be delivered before archiving exists; `Show archived` appears in the menu only with `DAR-F1`. | [Planned] |
+| SEL-C19 | `Hide Catalogs` is off by default and stored as in `SEL-C15`, key `Selection/HideCatalogs`. It adds that one user-visible text, translated in all languages in the same job, and follows `SEL-F16`, `SEL-C16` and `SEL-C18`. | [Planned] |
+
+---
+
 ## Open, not authorised
 
 | Item | Detail |
@@ -161,3 +186,10 @@ For each row: set up the stated condition, run the operation, confirm the result
 - **Device icon (not released)** — Without the key `Settings/SelectionIconOpensPicture`, Settings shows no option for it, and clicking a device icon selects the card.
 - **SEL-F3 / EXP-F27** — With Explore open, right-click another Catalog card and choose Explore: the highlight moves, and the catalog opens in Explore once. Run the `EXP-F27` charter in `SpecExplore.md` for the selection-follow behaviour.
 - **SEL-C6** — Open the same collection in K2. Its Selection panel still shows the three labelled Virtual / Storage / Catalog rows and its history table still shows a raw ID column. Both are expected and are not defects of these rows.
+- **SEL-O6 / F12 / F18** — Open the menu at the right end of the filter row, after the collapse and expand buttons: the options are listed with their state, and ticking two of them does not close it. The former check box is gone.
+- **SEL-F13 / F14** — With one drive connected and one not, turn on *Show active only*, then *Show inactive only*: the first turns off by itself, each list holds only matching devices and their parents, and empty Virtual devices are hidden.
+- **SEL-F15** — Combine *Show archived*, *Show inactive only* and a text: only devices matching all three are listed.
+- **SEL-F16 / F17** — Select an inactive catalog, then turn on *Show active only*: the reminder still names it, a search still covers it, and the button is highlighted.
+- **SEL-C15 / C16** — Set the options, restart, then open another collection: they are kept in both cases. With a drive unplugged but not yet refreshed, ticking an option does not change its status; after a refresh, the list follows.
+- **SEL-C17 / C18** — Review the diff: only the listed texts are new, no schema change, no new file.
+- **SEL-F19 / C19** — Select a catalog, then turn on *Hide Catalogs*: all Catalog cards disappear, every Storage and Virtual device stays, the reminder still names the catalog and the button is highlighted. Repeat with *Show active only* on: the same Storages and Virtual devices are listed with and without *Hide Catalogs*. The device pickers of the other pages still list catalogs.

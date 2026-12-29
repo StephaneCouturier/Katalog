@@ -2,6 +2,8 @@
 #include "core/device.h"
 #include <QDebug>
 #include <QLocale>
+#include <algorithm>
+#include <functional>
 #include <qdatetime.h>
 
 DeviceListModel::DeviceListModel(QObject *parent)
@@ -211,21 +213,52 @@ void DeviceListModel::loadDevicesFromDatabase()
         childrenOf[node.parentId].append(dev);
     }
 
+    // Devices listed under the active / inactive filter: those matching it, and
+    // the parents of a listed device whatever their own status (SEL-F14). Decided
+    // on the whole tree, before collapse, so a collapsed parent is kept too.
+    const bool filterActive = m_activeFilter != ActiveFilter::All;
+    QSet<int> listedIds;
+    std::function<bool(int)> collectListed = [&](int parentId) {
+        bool anyListed = false;
+        for (const DeviceItem &dev : std::as_const(childrenOf[parentId])) {
+            const bool childListed = collectListed(dev.id);
+            const bool matches = dev.type != QLatin1String("Virtual")
+                && dev.isActive == (m_activeFilter == ActiveFilter::ActiveOnly);
+            if (childListed || matches) {
+                listedIds.insert(dev.id);
+                anyListed = true;
+            }
+        }
+        return anyListed;
+    };
+    if (filterActive)
+        collectListed(0);
+    auto isListed = [&](const DeviceItem &dev) {
+        // Only here, after the status filter: a device kept because of a hidden
+        // catalog stays listed (SEL-F19)
+        if (m_hideCatalogs && dev.type == QLatin1String("Catalog"))
+            return false;
+        return !filterActive || listedIds.contains(dev.id);
+    };
+
     // Depth-first traversal → flat list in correct visual order with levels.
     // Children are visited when:
     //   1. device is NOT in m_collapsedIds (explicit collapse wins over everything), AND
     //   2. device IS in m_expandedIds (explicit expand overrides level), OR level allows it
     std::function<void(int, int)> traverse = [&](int parentId, int level) {
         for (DeviceItem &dev : childrenOf[parentId]) {
+            if (!isListed(dev))
+                continue;
             dev.level       = level;
-            dev.hasChildren = childrenOf.contains(dev.id) && !childrenOf[dev.id].isEmpty();
+            // Only children that can be shown, so no expand button leads to nothing
+            const QList<DeviceItem> allChildren = childrenOf.value(dev.id);
+            dev.hasChildren = std::any_of(allChildren.cbegin(), allChildren.cend(), isListed);
 
-            // Counted here, on every child, so a collapsed card or the name
+            // Counted here, on every child, so a collapsed card or a list
             // filter does not change the answer (EXP-F27).
             if (dev.type == QLatin1String("Storage")) {
                 int catalogCount = 0;
-                const QList<DeviceItem> children = childrenOf.value(dev.id);
-                for (const DeviceItem &child : children) {
+                for (const DeviceItem &child : allChildren) {
                     if (child.type == QLatin1String("Catalog")) {
                         ++catalogCount;
                         dev.singleCatalogId = child.id;
@@ -260,6 +293,22 @@ void DeviceListModel::loadDevicesFromDatabase()
         root.isCollapsed  = false;
         m_devices.prepend(root);
     }
+}
+//----------------------------------------------------------------------
+void DeviceListModel::setActiveFilter(ActiveFilter filter)
+{
+    if (m_activeFilter == filter)
+        return;
+    m_activeFilter = filter;
+    refreshData(); // reads the stored status, never probes the drives (SEL-C16)
+}
+//----------------------------------------------------------------------
+void DeviceListModel::setHideCatalogs(bool hide)
+{
+    if (m_hideCatalogs == hide)
+        return;
+    m_hideCatalogs = hide;
+    refreshData();
 }
 //----------------------------------------------------------------------
 void DeviceListModel::setMaxLevel(int level)
