@@ -363,6 +363,7 @@ ColumnLayout {
             // there or the Virtual parent gets rejected and cleared to root on save.
             storageOnly: root.deviceType === "Catalog" && root._groupId === 0
             hideCatalogs: true
+            hideArchived: true
             hideStorages: root.deviceType === "Storage"
             // The editor's parent must reflect only the loaded device + explicit
             // dropdown picks — never silently follow the Selection page.

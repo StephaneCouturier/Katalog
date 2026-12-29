@@ -173,6 +173,7 @@ ColumnLayout {
             id: create_storageComboBox
             storageOnly: true
             hideCatalogs: true
+            hideArchived: true
             Layout.fillWidth: true
             Layout.maximumWidth: Number.POSITIVE_INFINITY  // stretches with the form (CBX-C7)
         }

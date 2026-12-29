@@ -600,16 +600,38 @@ void Device::updateNumbersFromChildren()
 }
 
 bool Device::setArchived(bool value)
-{// Only the user changes this state (DAR-F2). Catalog only: Storage and Virtual are DAR-F16, DAR-F17.
-    if (type != "Catalog")
+{// Only the user changes this state (DAR-F2). Virtual devices are DAR-F17.
+    if (type != "Catalog" && type != "Storage")
         return false;
 
-    // Every place of the catalog in the tree: Physical group and Virtual devices (DAR-F3)
+    if (type == "Storage" && value) {
+        // Only when it holds no current catalog (DAR-F16)
+        loadSubDeviceList(m_connectionName);
+        for (const auto &row : std::as_const(deviceListTable))
+            if (row.type == "Catalog" && !row.archived)
+                return false;
+    }
+    if (type == "Catalog" && !value) {
+        // Not inside an archived Storage (DAR-F32)
+        QSqlQuery storageQuery(QSqlDatabase::database(m_connectionName));
+        storageQuery.prepare(QLatin1String(R"(
+            SELECT COUNT(*) FROM device c
+            JOIN   device s ON s.device_id = c.device_parent_id
+            WHERE  c.device_type = 'Catalog' AND c.device_external_id = :external_id
+            AND    s.device_type = 'Storage' AND s.device_archived = 1
+        )"));
+        storageQuery.bindValue(":external_id", externalID);
+        if (!storageQuery.exec() || !storageQuery.next() || storageQuery.value(0).toInt() > 0)
+            return false;
+    }
+
+    // Every place of the device in the tree: Physical group and Virtual devices (DAR-F3)
     QSqlQuery rows(QSqlDatabase::database(m_connectionName));
     rows.prepare(QLatin1String(R"(
         SELECT device_id FROM device
-        WHERE  device_type = 'Catalog' AND device_external_id = :external_id
+        WHERE  device_type = :type AND device_external_id = :external_id
     )"));
+    rows.bindValue(":type", type);
     rows.bindValue(":external_id", externalID);
     if (!rows.exec()) {
         qWarning() << "WARNING: Device::setArchived: failed to list rows:" << rows.lastError().text();
@@ -622,9 +644,10 @@ bool Device::setArchived(bool value)
     QSqlQuery update(QSqlDatabase::database(m_connectionName));
     update.prepare(QLatin1String(R"(
         UPDATE device SET device_archived = :archived
-        WHERE  device_type = 'Catalog' AND device_external_id = :external_id
+        WHERE  device_type = :type AND device_external_id = :external_id
     )"));
     update.bindValue(":archived", value ? 1 : 0);
+    update.bindValue(":type", type);
     update.bindValue(":external_id", externalID);
     if (!update.exec()) {
         qWarning() << "WARNING: Device::setArchived: failed:" << update.lastError().text();
@@ -1331,16 +1354,16 @@ int Device::getFirstStorageDescendantId(int virtualDeviceId, const QString &conn
     QSqlQuery query(QSqlDatabase::database(connectionName));
     query.prepare(QLatin1String(R"(
         WITH RECURSIVE subtree AS (
-            SELECT device_id, device_name, device_type
+            SELECT device_id, device_name, device_type, device_archived
             FROM   device
             WHERE  device_parent_id = :virtualId
             UNION ALL
-            SELECT d.device_id, d.device_name, d.device_type
+            SELECT d.device_id, d.device_name, d.device_type, d.device_archived
             FROM   device d
             JOIN   subtree s ON d.device_parent_id = s.device_id
         )
         SELECT device_id FROM subtree
-        WHERE  device_type = 'Storage'
+        WHERE  device_type = 'Storage' AND device_archived = 0
         ORDER  BY device_name
         LIMIT  1
     )"));

@@ -2968,7 +2968,7 @@ QString AppManager::createCatalog(const QString &name, const QString &path,
         return tr("Provide a name for this new catalog.");
     if (path.trimmed().isEmpty())
         return tr("Provide a path for this new catalog.");
-    if (storageId <= 0)
+    if (storageId <= 0 || deviceIsArchived(storageId))   // DAR-F34
         return tr("Select a Storage for this new catalog.\n(Selection panel on the left and dropdown list)");
     QDir sourceDir(path);
     if (!sourceDir.exists())
@@ -3169,9 +3169,9 @@ int AppManager::getDefaultStorageId() const
 {
     const QString type = selectedDevice->type;
     if (type == "Storage")
-        return selectedDevice->ID;
+        return selectedDevice->archived ? 0 : selectedDevice->ID;   // DAR-F34
     if (type == "Catalog")
-        return selectedDevice->parentID;
+        return deviceIsArchived(selectedDevice->parentID) ? 0 : selectedDevice->parentID;
     if (type == "Virtual")
         return Device::getFirstStorageDescendantId(selectedDevice->ID, m_connectionName);
     return 0;
@@ -3220,6 +3220,30 @@ bool AppManager::deviceIsArchived(int deviceId) const
     dev.ID = deviceId;
     dev.loadDevice(m_connectionName);
     return dev.archived;
+}
+//----------------------------------------------------------------------
+bool AppManager::canToggleArchived(int deviceId) const
+{
+    Device dev;
+    dev.ID = deviceId;
+    dev.loadDevice(m_connectionName);
+    if (dev.type == QLatin1String("Storage") && !dev.archived) {
+        for (const auto &row : std::as_const(dev.deviceListTable))
+            if (row.type == QLatin1String("Catalog") && !row.archived)
+                return false;
+    } else if (dev.type == QLatin1String("Catalog") && dev.archived) {
+        // The Storage is the parent in the Physical group, not of a row under a Virtual device
+        const QList<Device::DeviceTreeNode> nodes = Device::loadDeviceTree(m_connectionName);
+        QSet<int> archivedStorages;
+        for (const Device::DeviceTreeNode &n : nodes)
+            if (n.isArchived && n.type == QLatin1String("Storage"))
+                archivedStorages.insert(n.id);
+        for (const Device::DeviceTreeNode &n : nodes)
+            if (n.type == QLatin1String("Catalog") && n.externalId == dev.externalID
+                && archivedStorages.contains(n.parentId))
+                return false;
+    }
+    return true;
 }
 //----------------------------------------------------------------------
 QSet<int> AppManager::archivedCatalogIds() const
@@ -4804,6 +4828,10 @@ QString AppManager::saveStorageDetails(int deviceId, const QVariantMap &fields)
     Device dev;
     dev.ID = deviceId;
     dev.loadDevice(conn);
+    if (dev.archived) {   // read-only (DAR-C9); the page is closed when its device is archived
+        qWarning() << "AppManager: archived device not changed:" << deviceId;
+        return {};
+    }
 
     // The form edits the user's number, never device_external_id / storage_id
     // (STI-C1, STI-C6). The previous code reassigned dev.externalID here and then

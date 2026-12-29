@@ -457,6 +457,8 @@ public slots:
     // Links shown now that archiving this device would hide (DAR-F14)
     Q_INVOKABLE int          countBackupLinksHiddenByArchive(int deviceId) const;
     Q_INVOKABLE bool         deviceIsArchived(int deviceId) const;
+    // Whether Archive, or Restore when it is archived, is possible (DAR-F16, DAR-F32)
+    Q_INVOKABLE bool         canToggleArchived(int deviceId) const;
     // Archive (true) or restore (false). Refused while another operation runs (DAR-F23)
     Q_INVOKABLE bool         setDeviceArchived(int deviceId, bool archived);
     // Deletes a results link's two catalogs, and so the link (BKP-F48, BKP-F44).

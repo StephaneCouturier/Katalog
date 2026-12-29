@@ -261,7 +261,7 @@ QList<int> CatalogDifferenceEngine::resolveCatalogDeviceIds(Device *device, cons
     }
     else {
         for (const auto &row : device->deviceListTable) {
-            if (row.type == "Catalog" && !row.archived) {
+            if (row.type == "Catalog" && (!row.archived || device->archived)) {
                 catalogIds.append(row.ID);
             }
         }

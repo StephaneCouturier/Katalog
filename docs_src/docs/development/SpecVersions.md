@@ -439,7 +439,7 @@ Decided by the maintainer 2026-12-29, for archiving a device (`SpecDeviceArchive
 
 | Change | Table / column | Note |
 |---|---|---|
-| Added [Planned] | `device.device_archived`, number, default 0 (`1` = archived) | Added by `Database::runMigration_3_2` (skipped when it exists); in `getSQLCreateTableDevice`. Every existing device stays current (`DAR-C2`, `DAR-C3`) |
+| Added [Implemented] | `device.device_archived`, number, default 0 (`1` = archived) | Added by `Database::runMigration_3_2` (skipped when it exists); in `getSQLCreateTableDevice`. Every existing device stays current (`DAR-C2`, `DAR-C3`) |
 
 - **Memory mode:** the device file gains a last column, `archived`, after `comment`. Absent
   (files written by 3.1 or older) → not archived (`DAR-C4`).

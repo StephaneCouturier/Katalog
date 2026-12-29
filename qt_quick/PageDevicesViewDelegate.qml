@@ -129,6 +129,9 @@ Kirigami.AbstractCard {
 
     Controls.Menu {
         id: contextMenu
+        // Read on opening only: it depends on the other devices (DAR-F16, DAR-F32)
+        property bool canToggleArchived: false
+        onAboutToShow: canToggleArchived = appManager1.canToggleArchived(card.devId)
 
         Controls.MenuItem {
             text: card.devName
@@ -264,12 +267,12 @@ Kirigami.AbstractCard {
             visible: card.canUnassign && !card.devArchived
             onTriggered: card.unassignRequested(card.devId, card.devParent, card.devName)
         }
-        // Archive or Restore (DAR-F24). Catalog only until DAR-F16 and DAR-F17.
+        // Archive or Restore (DAR-F24). Not for a Virtual device until DAR-F17.
         Controls.MenuItem {
             text: card.devArchived ? qsTr("Restore") : qsTr("Archive")
             icon.name: card.devArchived ? "archive-extract" : "document-preview-archive"
-            visible: card.devType === "Catalog"
-            enabled: applicationWindow().archiveAllowed
+            visible: card.devType === "Catalog" || card.devType === "Storage"
+            enabled: applicationWindow().archiveAllowed && contextMenu.canToggleArchived
             onTriggered: applicationWindow().setArchived(card.devId, card.devName, card.devType, !card.devArchived)
         }
         Controls.MenuItem {

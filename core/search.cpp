@@ -1099,7 +1099,7 @@ void Search::initializeProgressTracking(Device *selectedDevice)
         } else {
             // Sum up total file counts for all catalogs in the hierarchy
             foreach(const Device::deviceListRow & row, selectedDevice->deviceListTable) {
-                if (row.type == "Catalog" && !row.archived) {
+                if (row.type == "Catalog" && (!row.archived || selectedDevice->archived)) {
                     Device *device = new Device;
                     device->ID = row.ID;
                     device->loadDevice(m_connectionName);
