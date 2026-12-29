@@ -1366,12 +1366,12 @@ ColumnLayout {
             RowLayout {
                 width: Math.min(implicitWidth, parent.width)  // lets its combo box shrink (CBX-F2)
                 Controls.Label { text: qsTr("Device 1") }
-                DeviceTreeComboBox { id: search_comboBox_DuplicatesDevice1 }
+                DeviceTreeComboBox { id: search_comboBox_DuplicatesDevice1; hideArchived: true }
             }
             RowLayout {
                 width: Math.min(implicitWidth, parent.width)  // lets its combo box shrink (CBX-F2)
                 Controls.Label { text: qsTr("Device 2") }
-                DeviceTreeComboBox { id: search_comboBox_DuplicatesDevice2 }
+                DeviceTreeComboBox { id: search_comboBox_DuplicatesDevice2; hideArchived: true }
             }
         }
     }
@@ -1476,12 +1476,12 @@ ColumnLayout {
             RowLayout {
                 width: Math.min(implicitWidth, parent.width)  // lets its combo box shrink (CBX-F2)
                 Controls.Label { text: qsTr("Between") }
-                DeviceTreeComboBox { id: search_comboBox_DifferencesDevice1 }
+                DeviceTreeComboBox { id: search_comboBox_DifferencesDevice1; hideArchived: true }
             }
             RowLayout {
                 width: Math.min(implicitWidth, parent.width)  // lets its combo box shrink (CBX-F2)
                 Controls.Label { text: qsTr("And") }
-                DeviceTreeComboBox { id: search_comboBox_DifferencesDevice2 }
+                DeviceTreeComboBox { id: search_comboBox_DifferencesDevice2; hideArchived: true }
             }
         }
     }

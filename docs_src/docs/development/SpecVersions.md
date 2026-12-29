@@ -425,6 +425,33 @@ for the flat choice of results links (`SpecBackup.md` `BKP-F38`, `BKP-C21`).
   such a catalog's `.idx`, the type line is lost and 3.1 no longer recognises the catalog as
   search results.
 
+### Schema changes 3.1 → 3.2
+
+Decided by the maintainer 2026-12-29, for archiving a device (`SpecDeviceArchive.md`, #162).
+
+- **New versioned migration.** `runMigration_3_1` is frozen. `runMigration_3_2` runs after it
+  when the stored schema is older than 3.2, and stamps **3.2**. New collections are created
+  at **3.2**. A 2.12 collection reaches 3.2 in one open.
+- **Development rule for the 3.2 cycle.** Any further 3.2 schema step goes into
+  `runMigration_3_2` and MUST be harmless to repeat, until 3.2 is released; it is then frozen.
+  A collection already stamped 3.2 by a development build does not run a step added later:
+  it needs a manual step.
+
+| Change | Table / column | Note |
+|---|---|---|
+| Added [Planned] | `device.device_archived`, number, default 0 (`1` = archived) | Added by `Database::runMigration_3_2` (skipped when it exists); in `getSQLCreateTableDevice`. Every existing device stays current (`DAR-C2`, `DAR-C3`) |
+
+- **Memory mode:** the device file gains a last column, `archived`, after `comment`. Absent
+  (files written by 3.1 or older) → not archived (`DAR-C4`).
+- **Collection import** keeps the state of newly imported devices; a source without the
+  column gives not archived. Updating a device already imported does not change its state.
+- **Command line.** A command upgrades the collection as the window does (`CLI-C7`), so the
+  first 3.2 command on a 3.1 collection migrates it.
+- **3.1 opening a 3.2 collection.** 3.1 has no newer-schema guard: it opens it silently and does
+  not change the stamp. In File / Hosted mode it never names the column, so the state is kept,
+  but not applied: archived devices count as current and can be updated. In Memory mode, any
+  3.1 save of the device file drops the state. To be stated in the release notes.
+
 ### Facts (verified by code reading, 2026-09-27)
 
 - **2.12 has no newer-schema check.** The released 2.12 (tag `v2.12.1`,

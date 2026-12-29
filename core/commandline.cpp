@@ -31,6 +31,7 @@
 #include "commandline.h"
 #include "core/catalogjobstoppable.h"
 #include "core/catalogmanager.h"
+#include "core/databasemanager.h"
 #include "core/searchjobstoppable.h"
 #include <QDir>
 #include <QDateTime>
@@ -575,6 +576,15 @@ bool CommandLineHandler::initializeDatabase()
         }
     }
 
+    // Upgrade the collection as the window does on open (CLI-C7). After load():
+    // in Memory mode the version comes from the collection's files.
+    err = DatabaseManager::runMigrations(m_connectionName, collection);
+    if (err.type() != QSqlError::NoError) {
+        QTextStream stderr_stream(stderr);
+        stderr_stream << "Error: Failed to initialize database: " << err.text() << Qt::endl;
+        return false;
+    }
+
     if (verbose) {
         QTextStream stdout_stream(stdout);
         stdout_stream << "=== End Database Initialization Debug ===" << Qt::endl;
@@ -948,6 +958,17 @@ bool CommandLineHandler::cmd_updateCatalog(int deviceId, bool displayReport)
         return false;
     }
 
+    // Read-only until it is restored (SpecDeviceArchive.md DAR-C9)
+    if (selectedDevice->archived) {
+        qInfo() << "";
+        qInfo() << "The Catalog was not updated as it is archived.";
+        qInfo() << "Device ID:" << selectedDevice->ID;
+        qInfo() << "Device Name:" << selectedDevice->name;
+        delete selectedDevice;
+        selectedDevice = nullptr;
+        return false;
+    }
+
     if (!selectedDevice->active) {
         qInfo() << "";
         qInfo() << "The Catalog was not updated as it is not active.";
@@ -1062,6 +1083,7 @@ bool CommandLineHandler::cmd_updateAllActive(bool displayReport)
                            FROM device
                            WHERE device_type = 'Catalog'
                            AND device_active = 1
+                           AND device_archived = 0
                            ORDER BY device_id
                        )");
     query.prepare(querySQL);
@@ -1172,6 +1194,7 @@ void CommandLineHandler::cmd_listGroup0Catalogs()
                                     SELECT device_id, device_name, device_active
                                     FROM device
                                     WHERE device_type = 'Catalog'
+                                    AND device_archived = 0
                                     ORDER BY device_id
                                 )");
 

@@ -42,6 +42,7 @@ Kirigami.AbstractCard {
     readonly property string devParentType: modelData.parentType ?? ""
     readonly property int    devLevel:     modelData.level
     readonly property bool   devActive:    modelData.active
+    readonly property bool   devArchived:  modelData.archived ?? false   // read-only (DAR-F18)
     readonly property int    devGroupId:   modelData.groupId ?? 0
 
     // Unassign: only Catalog and Storage devices assigned to a Virtual Group (groupId != 0).
@@ -149,9 +150,10 @@ Kirigami.AbstractCard {
         Controls.MenuItem {
             text: qsTr("Update")
             icon.name: "media-playlist-repeat"
-            visible: (card.devType === "Catalog" && card.devActive)
-                     || card.devType === "Storage"
-                     || card.devType === "Virtual"
+            visible: !card.devArchived
+                     && ((card.devType === "Catalog" && card.devActive)
+                         || card.devType === "Storage"
+                         || card.devType === "Virtual")
             // Always enabled: while an operation runs the request is queued
             // rather than dropped (SpecOperationQueue.md).
             onTriggered: appManager1.updateDevice(card.devId)
@@ -165,13 +167,14 @@ Kirigami.AbstractCard {
         Controls.MenuItem {
             text: qsTr("Edit")
             icon.name: "document-edit-sign"
+            visible: !card.devArchived
             onTriggered: card.editRequested(card.devId)
         }
         // SpecDeviceDuplicate DDU-F3 / DDU-F11
         Controls.MenuItem {
             text: qsTr("Duplicate")
             icon.name: "edit-copy"
-            visible: card.devType !== "Virtual" && card.devGroupId === 0
+            visible: card.devType !== "Virtual" && card.devGroupId === 0 && !card.devArchived
             enabled: !appManager1.deviceUpdateIsRunning && !appManager1.catalogIsCreating
                      && !appManager1.searchIsRunning && !appManager1.exploreLoadIsRunning
             onTriggered: card.duplicateRequested(card.devId, card.devName)
@@ -192,18 +195,18 @@ Kirigami.AbstractCard {
         }
 
         // Catalog section: separator, Verify, separator+Filelight only when active, separator, Splits
-        Controls.MenuSeparator { visible: card.devType === "Catalog" }
+        Controls.MenuSeparator { visible: card.devType === "Catalog" && !card.devArchived }
         Controls.MenuItem {
             text: qsTr("Verify Checksums")
             icon.name: "document-properties"
-            visible: card.devType === "Catalog"
+            visible: card.devType === "Catalog" && !card.devArchived
             onTriggered: card.verifyRequested(card.devId, card.devName)
         }
         // SpecMimeVerification MIV-F1 / MIV-F2
         Controls.MenuItem {
             text: qsTr("Verify MIME types")
             icon.name: "document-edit-verify"
-            visible: card.devType === "Catalog"
+            visible: card.devType === "Catalog" && !card.devArchived
             enabled: card.devActive && !appManager1.deviceUpdateIsRunning
                      && !appManager1.catalogIsCreating && !appManager1.searchIsRunning
                      && !appManager1.exploreLoadIsRunning   // OPQ-F20
@@ -216,17 +219,17 @@ Kirigami.AbstractCard {
             visible: card.devType === "Catalog" && card.devActive
             onTriggered: card.filelightRequested(card.devId)
         }
-        Controls.MenuSeparator { visible: card.devType === "Catalog" }
+        Controls.MenuSeparator { visible: card.devType === "Catalog" && !card.devArchived }
         Controls.MenuItem {
             text: qsTr("Split catalog by subfolder")
             icon.name: "edit-cut"
-            visible: card.devType === "Catalog"
+            visible: card.devType === "Catalog" && !card.devArchived
             onTriggered: card.splitSubDirRequested(card.devId, card.devName)
         }
         Controls.MenuItem {
             text: qsTr("Split catalog by file type")
             icon.name: "edit-cut"
-            visible: card.devType === "Catalog"
+            visible: card.devType === "Catalog" && !card.devArchived
             onTriggered: card.splitFileTypeRequested(card.devId, card.devName, card.devActive)
         }
 
@@ -249,6 +252,7 @@ Kirigami.AbstractCard {
             icon.name: "document-new"
             visible: card.devType === "Virtual" && card.devGroupId !== 0
             enabled: appManager1.selectedDeviceType === "Catalog"
+                     && !appManager1.selectedDeviceIsArchived
             onTriggered: card.assignCatalogRequested(card.devId)
         }
 
@@ -257,8 +261,16 @@ Kirigami.AbstractCard {
         Controls.MenuItem {
             text: card.devType === "Storage" ? qsTr("Unassign this storage") : qsTr("Unassign this catalog")
             icon.name: "edit-cut"
-            visible: card.canUnassign
+            visible: card.canUnassign && !card.devArchived
             onTriggered: card.unassignRequested(card.devId, card.devParent, card.devName)
+        }
+        // Archive or Restore (DAR-F24). Catalog only until DAR-F16 and DAR-F17.
+        Controls.MenuItem {
+            text: card.devArchived ? qsTr("Restore") : qsTr("Archive")
+            icon.name: card.devArchived ? "archive-extract" : "document-preview-archive"
+            visible: card.devType === "Catalog"
+            enabled: applicationWindow().archiveAllowed
+            onTriggered: applicationWindow().setArchived(card.devId, card.devName, card.devType, !card.devArchived)
         }
         Controls.MenuItem {
             text: card.devType === "Catalog" ? qsTr("Delete this catalog")
@@ -276,6 +288,7 @@ Kirigami.AbstractCard {
 
         RowLayout {
             id: deviceDelegateLayout
+            opacity: card.devArchived ? 0.5 : 1.0   // DAR-F4
             anchors {
                 left:  parent.left
                 top:   parent.top

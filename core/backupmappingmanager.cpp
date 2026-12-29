@@ -97,6 +97,12 @@ QString BackupMappingManager::buildFilterClause(const MappingFilter& filter)
         clause += " AND dm.mapping_type = :mapping_type";
     }
 
+    // Subqueries, not the d1/d2 joins: the count query has none
+    if (filter.hideArchived) {
+        clause += " AND dm.mapping_device_source_id NOT IN (SELECT device_id FROM device WHERE device_archived = 1)"
+                  " AND dm.mapping_device_target_id NOT IN (SELECT device_id FROM device WHERE device_archived = 1)";
+    }
+
     // Device filter
     if (filter.type != MappingFilter::None && filter.deviceId > 0) {
         QString deviceField = (filter.type == MappingFilter::SourceDevice)

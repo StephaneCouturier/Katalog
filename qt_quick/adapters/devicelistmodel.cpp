@@ -51,6 +51,8 @@ QVariant DeviceListModel::data(const QModelIndex &index, int role) const
         return device.singleCatalogId;
     case SearchResultsRole:
         return device.isSearchResults;
+    case ArchivedRole:
+        return device.isArchived;
     default:
         return QVariant();
     }
@@ -71,6 +73,7 @@ QHash<int, QByteArray> DeviceListModel::roleNames() const
     roles[ExternalIdRole] = "externalId";
     roles[SingleCatalogIdRole] = "singleCatalogId";
     roles[SearchResultsRole] = "isSearchResults";
+    roles[ArchivedRole] = "isArchived";
     return roles;
 }
 
@@ -209,6 +212,7 @@ void DeviceListModel::loadDevicesFromDatabase()
         dev.totalSpace     = node.totalSpace;
         dev.freeSpace      = node.freeSpace;
         dev.isActive       = node.isActive;
+        dev.isArchived     = node.isArchived;
         dev.isSearchResults = node.catalogSourceType == Catalog::SOURCE_SEARCH_RESULTS;
         childrenOf[node.parentId].append(dev);
     }
@@ -221,6 +225,8 @@ void DeviceListModel::loadDevicesFromDatabase()
     std::function<bool(int)> collectListed = [&](int parentId) {
         bool anyListed = false;
         for (const DeviceItem &dev : std::as_const(childrenOf[parentId])) {
+            if (dev.isArchived && !m_showArchived)
+                continue; // not listed, so it keeps no parent listed either
             const bool childListed = collectListed(dev.id);
             const bool matches = dev.type != QLatin1String("Virtual")
                 && dev.isActive == (m_activeFilter == ActiveFilter::ActiveOnly);
@@ -234,6 +240,8 @@ void DeviceListModel::loadDevicesFromDatabase()
     if (filterActive)
         collectListed(0);
     auto isListed = [&](const DeviceItem &dev) {
+        if (dev.isArchived && !m_showArchived)
+            return false;
         // Only here, after the status filter: a device kept because of a hidden
         // catalog stays listed (SEL-F19)
         if (m_hideCatalogs && dev.type == QLatin1String("Catalog"))
@@ -259,7 +267,7 @@ void DeviceListModel::loadDevicesFromDatabase()
             if (dev.type == QLatin1String("Storage")) {
                 int catalogCount = 0;
                 for (const DeviceItem &child : allChildren) {
-                    if (child.type == QLatin1String("Catalog")) {
+                    if (child.type == QLatin1String("Catalog") && !child.isArchived) { // DAR-F25
                         ++catalogCount;
                         dev.singleCatalogId = child.id;
                     }
@@ -308,6 +316,14 @@ void DeviceListModel::setHideCatalogs(bool hide)
     if (m_hideCatalogs == hide)
         return;
     m_hideCatalogs = hide;
+    refreshData();
+}
+//----------------------------------------------------------------------
+void DeviceListModel::setShowArchived(bool show)
+{
+    if (m_showArchived == show)
+        return;
+    m_showArchived = show;
     refreshData();
 }
 //----------------------------------------------------------------------

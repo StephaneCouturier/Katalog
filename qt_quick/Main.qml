@@ -880,6 +880,32 @@ Kirigami.ApplicationWindow {
 
     // Close a col-1 feature page: remove it and return to Selection only.
     // Called from the Close button of every col-1 page for consistent behaviour.
+    // Archive and Restore, from the Selection and Devices menus (DAR-F23, DAR-F24)
+    readonly property bool archiveAllowed: !appManager1.deviceUpdateIsRunning
+        && !appManager1.catalogIsCreating && !appManager1.searchIsRunning
+        && !appManager1.exploreLoadIsRunning && appManager1.runningBackupMappingId < 0
+        && !appManager1.backupPreviewRunning && !appManager1.catalogUpdateForBackupRunning
+        && !appManager1.importIsRunning
+    function setArchived(deviceId, deviceName, deviceType, archived) {
+        const links = archived ? appManager1.countBackupLinksHiddenByArchive(deviceId) : 0
+        if (links > 0) {   // the user must know a backup stops being followed (DAR-F14)
+            archiveConfirmDialog.deviceId   = deviceId
+            archiveConfirmDialog.deviceName = deviceName
+            archiveConfirmDialog.deviceType = deviceType
+            archiveConfirmDialog.linkCount  = links
+            archiveConfirmDialog.open()
+        } else {
+            applyArchived(deviceId, archived)
+        }
+    }
+    function applyArchived(deviceId, archived) {
+        if (!appManager1.setDeviceArchived(deviceId, archived))
+            return
+        // An archived device cannot be edited (DAR-F18)
+        if (indexOfPage(pageDeviceEdit) >= 0 && appManager1.deviceIsArchived(pageDeviceEdit_form.deviceId))
+            closeFeaturePage(pageDeviceEdit)
+    }
+
     function closeFeaturePage(page) {
         pageStack.removePage(page)
         page.visible = false
@@ -1504,6 +1530,49 @@ Kirigami.ApplicationWindow {
                 }
             }
             onRejected: editDeleteDeviceDialog.close()
+        }
+    }
+
+    Controls.Dialog {
+        id: archiveConfirmDialog
+        property int    deviceId:   0
+        property string deviceName: ""
+        property string deviceType: ""
+        property int    linkCount:  0
+        title: "Katalog"
+        modal: true
+        anchors.centerIn: parent
+        width: Math.min(460, root.width - Kirigami.Units.largeSpacing * 4)
+        contentItem: ColumnLayout {
+            Controls.Label {
+                Layout.fillWidth: true
+                wrapMode: Text.WordWrap
+                textFormat: Text.RichText
+                text: qsTr("Do you want to <b>archive</b> this %1 device?<br/><br/>Name: <b>%2</b>")
+                      .arg(archiveConfirmDialog.deviceType)
+                      .arg(archiveConfirmDialog.deviceName)
+            }
+            Controls.Label {
+                Layout.fillWidth: true
+                wrapMode: Text.WordWrap
+                text: qsTr("%1 Backup link(s) using this device will be hidden until it is restored.")
+                      .arg(archiveConfirmDialog.linkCount)
+            }
+        }
+        footer: Controls.DialogButtonBox {
+            Controls.Button {
+                text: qsTr("Yes")
+                Controls.DialogButtonBox.buttonRole: Controls.DialogButtonBox.AcceptRole
+            }
+            Controls.Button {
+                text: qsTr("No")
+                Controls.DialogButtonBox.buttonRole: Controls.DialogButtonBox.RejectRole
+            }
+            onAccepted: {
+                archiveConfirmDialog.close()
+                root.applyArchived(archiveConfirmDialog.deviceId, true)
+            }
+            onRejected: archiveConfirmDialog.close()
         }
     }
 
@@ -2194,6 +2263,13 @@ Kirigami.ApplicationWindow {
                                 text: qsTr("Hide Catalogs")
                                 checked: appManager1.hideCatalogs
                                 onToggled: appManager1.hideCatalogs = checked
+                            }
+                            // Also applies to the Devices page (SEL-F15, DAR-F4)
+                            Controls.CheckBox {
+                                Layout.fillWidth: true
+                                text: qsTr("Show archived")
+                                checked: appManager1.showArchived
+                                onToggled: appManager1.showArchived = checked
                             }
                         }
                     }

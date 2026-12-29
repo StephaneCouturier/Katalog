@@ -29,7 +29,11 @@ Item {
     // startup uses the right view and costs no extra probe (DVP-C6).
     property string viewFilter: appManager1.deviceDisplayContents
     property bool   filterFromSelection: appManager1.deviceFilterFromSelection
-    property var    devices: []
+    // As loaded, archived devices included; the page shows `devices`. Filtered
+    // here, so that Show archived reloads nothing and probes no drive (SEL-C16).
+    property var    loadedDevices: []
+    readonly property var currentDevices: loadedDevices.filter(d => !d.archived)
+    readonly property var devices: appManager1.showArchived ? loadedDevices : currentDevices
 
     // Collapsed device IDs for the CARD tree, held here and derived from the
     // flat list the loader returns - the technique PageExploreFolders.qml uses
@@ -136,7 +140,7 @@ Item {
 
     function refreshDevices() {
         var scope = filterFromSelection ? appManager1.selectedDeviceId : 0
-        devices = appManager1.getDeviceList(viewFilter, scope)
+        loadedDevices = appManager1.getDeviceList(viewFilter, scope)
         // Fully expanded on every load, matching the tree table (DVP-F25).
         collapsedCardIds = ({})
     }
@@ -675,7 +679,8 @@ Item {
         
         Kirigami.Separator { Layout.fillWidth: true }
 
-        // Summary bar - shown for Catalogs and Storage list views (matches K2 CatalogStats/StorageStats)
+        // Summary bar - shown for Catalogs and Storage list views (matches K2 CatalogStats/StorageStats).
+        // Archived devices are never counted (DAR-F27).
         Rectangle {
             Layout.fillWidth: true
             implicitHeight: summaryRow.implicitHeight + Kirigami.Units.smallSpacing * 2
@@ -695,20 +700,20 @@ Item {
                 // Catalogs summary
                 Controls.Label {
                     visible: root.viewFilter === "Catalogs"
-                    text: qsTr("Catalogs") + ":  <b>" + root.devices.length + "</b>"
+                    text: qsTr("Catalogs") + ":  <b>" + root.currentDevices.length + "</b>"
                     textFormat: Text.RichText
                 }
                 Controls.ToolSeparator { visible: root.viewFilter === "Catalogs" }
                 Controls.Label {
                     visible: root.viewFilter === "Catalogs"
                     text: qsTr("Total File Size") + ":  <b>" + appManager1.formatDataSize(
-                        root.devices.reduce(function(s, d) { return s + (d.totalFileSize || 0) }, 0)) + "</b>"
+                        root.currentDevices.reduce(function(s, d) { return s + (d.totalFileSize || 0) }, 0)) + "</b>"
                     textFormat: Text.RichText
                 }
                 Controls.ToolSeparator { visible: root.viewFilter === "Catalogs" }
                 Controls.Label {
                     visible: root.viewFilter === "Catalogs"
-                    text: qsTr("Total Number of Files") + ":  <b>" + Number(root.devices.reduce(
+                    text: qsTr("Total Number of Files") + ":  <b>" + Number(root.currentDevices.reduce(
                         function(s, d) { return s + (d.fileCount || 0) }, 0)).toLocaleString(Qt.locale(), "f", 0) + "</b>"
                     textFormat: Text.RichText
                 }
@@ -716,14 +721,14 @@ Item {
                 // Storage summary
                 Controls.Label {
                     visible: root.viewFilter === "Storage"
-                    text: qsTr("Devices") + ":  <b>" + root.devices.length + "</b>"
+                    text: qsTr("Devices") + ":  <b>" + root.currentDevices.length + "</b>"
                     textFormat: Text.RichText
                 }
                 Controls.ToolSeparator { visible: root.viewFilter === "Storage" }
                 Controls.Label {
                     visible: root.viewFilter === "Storage"
                     text: qsTr("Total Space") + ":  <b>" + appManager1.formatDataSize(
-                        root.devices.reduce(function(s, d) { return s + (d.totalSpace || 0) }, 0)) + "</b>"
+                        root.currentDevices.reduce(function(s, d) { return s + (d.totalSpace || 0) }, 0)) + "</b>"
                     textFormat: Text.RichText
                 }
                 Controls.ToolSeparator { visible: root.viewFilter === "Storage" }
@@ -731,7 +736,7 @@ Item {
                     id: storageUsedLabel
                     visible: root.viewFilter === "Storage"
                     text: {
-                        var used = root.devices.reduce(function(s, d) { return s + ((d.totalSpace || 0) - (d.freeSpace || 0)) }, 0)
+                        var used = root.currentDevices.reduce(function(s, d) { return s + ((d.totalSpace || 0) - (d.freeSpace || 0)) }, 0)
                         return qsTr("Used") + ":  <b>" + appManager1.formatDataSize(used) + "</b>"
                     }
                     textFormat: Text.RichText
@@ -741,8 +746,8 @@ Item {
                     id: storageFreeLabel
                     visible: root.viewFilter === "Storage"
                     text: {
-                        var free  = root.devices.reduce(function(s, d) { return s + (d.freeSpace  || 0) }, 0)
-                        var total = root.devices.reduce(function(s, d) { return s + (d.totalSpace || 0) }, 0)
+                        var free  = root.currentDevices.reduce(function(s, d) { return s + (d.freeSpace  || 0) }, 0)
+                        var total = root.currentDevices.reduce(function(s, d) { return s + (d.totalSpace || 0) }, 0)
                         var pct   = total > 0 ? Math.round(free / total * 100) : 0
                         return qsTr("Free") + ":  <b>" + appManager1.formatDataSize(free) + "  (" + pct + "%)</b>"
                     }
@@ -934,6 +939,7 @@ Item {
 
                             ColumnLayout {
                                 id: galleryColumn
+                                opacity: (galleryCard.modelData.archived ?? false) ? 0.5 : 1.0   // DAR-F4
                                 anchors { left: parent.left; right: parent.right; top: parent.top }
                                 spacing: Kirigami.Units.smallSpacing
 
@@ -1302,7 +1308,7 @@ Item {
                         font.italic: italic
                         color: deviceTable.selectedRow === row
                                ? Kirigami.Theme.highlightedTextColor
-                               : (dimmed ? Kirigami.Theme.disabledTextColor
+                               : ((dimmed || (rowData?.archived ?? false)) ? Kirigami.Theme.disabledTextColor
                                          : Kirigami.Theme.textColor)
                     }
 

@@ -190,6 +190,12 @@ void DeviceUpdateManager::updateDeviceHierarchy(Device* rootDevice,
         return;
     }
 
+    // Frozen (DAR-C9). The UI checks before calling, so nothing waits for a signal.
+    if (rootDevice->archived) {
+        qWarning() << "WARNING: updateDeviceHierarchy: archived device not updated:" << rootDevice->ID;
+        return;
+    }
+
     if (m_operationRunning) {
         emit operationError(QCoreApplication::translate("MainWindow", "Operation already running"));
         return;
@@ -686,6 +692,8 @@ void DeviceUpdateManager::loadDeviceChildren(Device* device)
             Device childDevice;
             childDevice.ID = childID;
             childDevice.loadDevice(m_connectionName);
+            if (childDevice.archived)
+                continue; // neither updated nor counted (DAR-F8, DAR-F27)
             device->subDevices.append(childDevice);
 
         }

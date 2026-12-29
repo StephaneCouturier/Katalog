@@ -32,6 +32,19 @@ Kirigami HIG and the project rule in `CLAUDE.md`.
 **Never** use a modal dialog or a passive notification for routine field
 validation, and **never** use an inline banner for a transient success message.
 
+## Message window title (how)
+
+Approved by the maintainer on 2026-12-29, for new windows. Existing titles are
+not changed.
+
+| Window | Title |
+|--------|-------|
+| Message window: a question, a warning or a result | Always `"Katalog"`, as a bare literal (not translated). The text itself names the action, short and clear, with the action word in bold. |
+| Window with its own content: a form, a list, a file picker | Its own translated title. |
+
+The title of a message window would only repeat its text, at the cost of one more
+string in every language.
+
 ## Dialog button order (how)
 
 The table above says *use a modal*; it never said where that modal's buttons go,

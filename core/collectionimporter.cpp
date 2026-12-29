@@ -447,14 +447,16 @@ int CollectionImporter::remapAndInsertDevice(int srcDeviceId, int newParentId)
     // The source collection is not migrated: an older one may lack this column
     const QString commentColumn = QSqlDatabase::database(m_sourceConnectionName).record("device")
                                       .contains("device_comment") ? "device_comment" : "NULL";
+    const QString archivedColumn = QSqlDatabase::database(m_sourceConnectionName).record("device")
+                                      .contains("device_archived") ? "device_archived" : "0";
     QSqlQuery srcQ(QSqlDatabase::database(m_sourceConnectionName));
     srcQ.prepare(QString(R"(
         SELECT device_id, device_name, device_type, device_external_id,
                device_path, device_total_file_size, device_total_file_count,
                device_total_space, device_free_space, device_active,
-               device_group_id, device_date_updated, device_order, %1
+               device_group_id, device_date_updated, device_order, %1, %2
         FROM device WHERE device_id = :id
-    )").arg(commentColumn));
+    )").arg(commentColumn, archivedColumn));
     srcQ.bindValue(":id", srcDeviceId);
     srcQ.exec();
     if (!srcQ.next()) {
@@ -501,12 +503,14 @@ int CollectionImporter::remapAndInsertDevice(int srcDeviceId, int newParentId)
             device_id, device_parent_id, device_name, device_type, device_external_id,
             device_path, device_total_file_size, device_total_file_count,
             device_total_space, device_free_space, device_active,
-            device_group_id, device_date_updated, device_order, device_comment)
+            device_group_id, device_date_updated, device_order, device_comment,
+            device_archived)
         VALUES (
             :device_id, :device_parent_id, :device_name, :device_type, :device_external_id,
             :device_path, :device_total_file_size, :device_total_file_count,
             :device_total_space, :device_free_space, :device_active,
-            :device_group_id, :device_date_updated, :device_order, :device_comment)
+            :device_group_id, :device_date_updated, :device_order, :device_comment,
+            :device_archived)
     )"));
     ins.bindValue(":device_id",              newDeviceId);
     ins.bindValue(":device_parent_id",       newParentId == 0 ? QVariant() : QVariant(newParentId));
@@ -523,6 +527,7 @@ int CollectionImporter::remapAndInsertDevice(int srcDeviceId, int newParentId)
     ins.bindValue(":device_date_updated",    srcQ.value(11));
     ins.bindValue(":device_order",           srcQ.value(12));
     ins.bindValue(":device_comment",         srcQ.value(13));
+    ins.bindValue(":device_archived",        srcQ.value(14).toInt());
 
     if (!ins.exec()) {
         m_lastError = ins.lastError().text();
@@ -1083,8 +1088,20 @@ bool CollectionImporter::updateDeviceFromExternalCollection(int targetDeviceId)
 
     int updatedCount = 0;
     const int total  = mappings.size();
+    QList<int> skippedArchived;
 
     for (const MappingRow &mapping : mappings) {
+        // An archived device is not updated (DAR-C9)
+        {
+            QSqlQuery archivedQ(QSqlDatabase::database(tgtConn));
+            archivedQ.prepare("SELECT device_archived FROM device WHERE device_id = :id");
+            archivedQ.bindValue(":id", mapping.tgtDeviceId);
+            if (archivedQ.exec() && archivedQ.next() && archivedQ.value(0).toBool()) {
+                skippedArchived << mapping.tgtDeviceId;
+                continue;
+            }
+        }
+
         // Fetch source device metadata
         QSqlQuery srcDevQ(QSqlDatabase::database(m_sourceConnectionName));
         srcDevQ.prepare(QLatin1String(R"(
@@ -1261,13 +1278,21 @@ bool CollectionImporter::updateDeviceFromExternalCollection(int targetDeviceId)
         emit importProgress(updatedCount, total, deviceName);
     }
 
+    // The totals copied from the source count the archived devices (DAR-F9)
+    for (int id : std::as_const(skippedArchived)) {
+        Device skipped;
+        skipped.ID = id;
+        skipped.loadDevice(tgtConn);
+        skipped.updateParentsNumbers();
+    }
+
     if (!Database::commitTransaction(tgtConn)) {
         Database::rollbackTransaction(tgtConn);
         m_lastError = QCoreApplication::translate("MainWindow", "Failed to commit update transaction");
         return false;
     }
 
-    return updatedCount > 0;
+    return updatedCount > 0 || !skippedArchived.isEmpty();
 }
 
 //----------------------------------------------------------------------

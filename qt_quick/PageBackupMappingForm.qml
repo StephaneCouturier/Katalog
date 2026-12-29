@@ -162,6 +162,7 @@ ScrollablePageFitted {
                 Layout.preferredWidth: Kirigami.Units.gridUnit * 24
                 Layout.maximumWidth: Kirigami.Units.gridUnit * 24  // set width, shrinks only to fit (CBX-C7)
                 catalogOnly: true
+                hideArchived: true
                 // Search Results catalogs for a Results link, all others for a Catalog link
                 // (BKP-F23, BKP-F24)
                 searchResultsOnly: root.resultsLink
@@ -188,6 +189,7 @@ ScrollablePageFitted {
                 Layout.preferredWidth: Kirigami.Units.gridUnit * 24
                 Layout.maximumWidth: Kirigami.Units.gridUnit * 24  // set width, shrinks only to fit (CBX-C7)
                 catalogOnly: true
+                hideArchived: true
                 hideSearchResults: true   // no folder to copy into (BKP-F23, BKP-F24)
             }
 

@@ -603,6 +603,7 @@ void AppManager::initializeDeviceListModel()
     deviceListModel->loadFromConnection(m_connectionName);
     applyDeviceActiveFilter();
     deviceListModel->setHideCatalogs(getHideCatalogs());
+    deviceListModel->setShowArchived(getShowArchived());
     m_allDevicesModel->loadFromConnection(m_connectionName);
     m_deviceExpandLevel = -1; // reset to fully expanded on new connection
 
@@ -725,6 +726,23 @@ void AppManager::setHideCatalogs(bool value)
     if (deviceListModel)
         deviceListModel->setHideCatalogs(value);
     emit hideCatalogsChanged();
+}
+//----------------------------------------------------------------------
+bool AppManager::getShowArchived() const
+{
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    return settings.value("Selection/ShowArchived", false).toBool();
+}
+//----------------------------------------------------------------------
+void AppManager::setShowArchived(bool value)
+{
+    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
+    settings.setValue("Selection/ShowArchived", value);
+    settings.sync();
+    if (deviceListModel)
+        deviceListModel->setShowArchived(value);
+    // The Devices page filters the list it already holds: no drive is probed (SEL-C16)
+    emit showArchivedChanged();
 }
 //----------------------------------------------------------------------
 void AppManager::saveDeviceActiveFilter(bool activeOnly, bool inactiveOnly)
@@ -1545,6 +1563,11 @@ QString AppManager::getSelectedDeviceType() const
     return QString();
 }
 //----------------------------------------------------------------------
+bool AppManager::getSelectedDeviceIsArchived() const
+{
+    return selectedDevice && selectedDevice->archived;
+}
+//----------------------------------------------------------------------
 bool AppManager::getSelectedDeviceIsActive() const
 {
     // Drives the Catalog icon: an active catalog shows a different disc than an
@@ -2167,6 +2190,7 @@ QVariantMap AppManager::batchVerifyChecksums()
     int total = 0, matched = 0, mismatched = 0, calculated = 0, errors = 0;
 
     if (searchObject) {
+        const QSet<int> archivedIds = archivedCatalogIds();   // calculated, not saved (DAR-C9)
         const int n = searchObject->fileNames.size();
         for (int i = 0; i < n; ++i) {
             ++total;
@@ -2182,7 +2206,7 @@ QVariantMap AppManager::batchVerifyChecksums()
             if (actual.isEmpty()) { ++errors; continue; }
 
             if (stored.isEmpty()) {
-                if (catalogId > 0)
+                if (catalogId > 0 && !archivedIds.contains(catalogId))
                     FileChecksum::updateFileChecksum(m_connectionName,
                                                     catalogId, fileName, folder, actual, "SHA256");
                 ++calculated;
@@ -2206,6 +2230,7 @@ QVariantMap AppManager::batchGetMetadata()
     int total = 0, updated = 0, skipped = 0, errors = 0;
 
     if (searchObject) {
+        const QSet<int> archivedIds = archivedCatalogIds();   // read-only (DAR-C9)
         const int n = searchObject->fileNames.size();
         for (int i = 0; i < n; ++i) {
             ++total;
@@ -2215,7 +2240,7 @@ QVariantMap AppManager::batchGetMetadata()
             const int      catalogId = searchObject->fileCatalogIDs.value(i, -1);
 
             if (!QFileInfo::exists(filePath)) { ++errors; continue; }
-            if (catalogId <= 0)               { ++skipped; continue; }
+            if (catalogId <= 0 || archivedIds.contains(catalogId)) { ++skipped; continue; }
 
             QVariantMap metadata = FileMetadata::extractMetadata(filePath, Catalog::METADATA_MEDIA_EXTENDED);
             if (metadata.isEmpty())           { ++skipped; continue; }
@@ -2305,7 +2330,8 @@ QString AppManager::calculateAndSaveChecksum(const QString &filePath, const QStr
     if (!QFileInfo::exists(filePath))
         return QString();
     QString checksum = FileChecksum::calculateChecksum(filePath, QCryptographicHash::Sha256);
-    if (!checksum.isEmpty() && catalogId > 0)
+    // Shown but not saved for an archived catalog (DAR-C9)
+    if (!checksum.isEmpty() && catalogId > 0 && !archivedCatalogIds().contains(catalogId))
         FileChecksum::updateFileChecksum(m_connectionName, catalogId, fileName, folderPath, checksum, "SHA256");
     return checksum;
 }
@@ -3164,7 +3190,7 @@ QVariantMap AppManager::checkDeviceDeleteAllowed(int deviceId) const
     QVariantMap result;
     if (dev.hasSubDevice) {
         result["allowed"]      = false;
-        result["errorMessage"] = tr("The selected device cannot be deleted as long as it has sub-devices.");
+        result["errorMessage"] = subDevicesRefusal(deviceId);
     } else {
         result["allowed"]      = true;
         result["errorMessage"] = QString();
@@ -3172,7 +3198,85 @@ QVariantMap AppManager::checkDeviceDeleteAllowed(int deviceId) const
     return result;
 }
 //----------------------------------------------------------------------
+QString AppManager::subDevicesRefusal(int deviceId) const
+{
+    QString message = tr("The selected device cannot be deleted as long as it has sub-devices.");
+    // Hidden sub-devices would leave the refusal unexplained (DAR-F30)
+    if (!getShowArchived()) {
+        for (const Device::DeviceTreeNode &n : Device::loadDeviceTree(m_connectionName, deviceId)) {
+            if (n.id != deviceId && n.isArchived) {
+                message += QLatin1Char(' ')
+                    + tr("Some of them are archived. Turn on <b>Show archived</b> to see them.");
+                break;
+            }
+        }
+    }
+    return message;
+}
+//----------------------------------------------------------------------
+bool AppManager::deviceIsArchived(int deviceId) const
+{
+    Device dev;
+    dev.ID = deviceId;
+    dev.loadDevice(m_connectionName);
+    return dev.archived;
+}
+//----------------------------------------------------------------------
+QSet<int> AppManager::archivedCatalogIds() const
+{
+    QSet<int> ids;
+    for (const Device::DeviceTreeNode &n : Device::loadDeviceTree(m_connectionName))
+        if (n.isArchived && n.type == QLatin1String("Catalog"))
+            ids.insert(n.externalId);
+    return ids;
+}
+//----------------------------------------------------------------------
+bool AppManager::mappingUsesArchivedDevice(int mappingId) const
+{
+    BackupMappingManager manager(m_connectionName);
+    const MappingInfo m = manager.getMappingById(mappingId);
+    return m.mappingId >= 0 && (deviceIsArchived(m.sourceDeviceId) || deviceIsArchived(m.targetDeviceId));
+}
+//----------------------------------------------------------------------
+bool AppManager::setDeviceArchived(int deviceId, bool archived)
+{
+    // Not while something reads or writes the catalogs (DAR-F23)
+    if (exportIsBlocked() || m_exploreLoadIsRunning || m_importIsRunning
+        || (m_deviceUpdateManager && m_deviceUpdateManager->operationRunning())
+        || m_backupJob || m_backupPreviewRunning || m_catalogUpdateForBackupRunning
+        || !m_postBackupUpdateQueue.isEmpty() || !m_pendingBackupMappings.isEmpty()) {
+        qWarning() << "AppManager::setDeviceArchived: refused, an operation is running";
+        return false;
+    }
+
+    Device dev;
+    dev.ID = deviceId;
+    dev.loadDevice(m_connectionName);
+    if (!dev.setArchived(archived))
+        return false;
+    collection->saveDeviceTableToFile();
+
+    // Reloaded even when another device was archived: the selected one holds the
+    // list of its sub-devices, which the next search reads (DAR-F5, DAR-F19)
+    if (selectedDevice && selectedDevice->ID > 0)
+        selectedDevice->loadDevice(m_connectionName);
+    refreshDeviceList();
+    emit selectedDeviceChanged(selectedDevice ? selectedDevice->ID : 0);
+    emit backupMappingsChanged();
+    return true;
+}
+//----------------------------------------------------------------------
 int AppManager::countBackupLinksForDevice(int deviceId) const
+{
+    return countBackupLinks(deviceId, false);   // hidden links are deleted too (DAR-F21)
+}
+//----------------------------------------------------------------------
+int AppManager::countBackupLinksHiddenByArchive(int deviceId) const
+{
+    return countBackupLinks(deviceId, true);
+}
+//----------------------------------------------------------------------
+int AppManager::countBackupLinks(int deviceId, bool hideArchived) const
 {
     // The device itself, and for a catalog its virtual assignment rows, which
     // Device::deleteDevice() removes together with their links (BKP-F44).
@@ -3187,9 +3291,10 @@ int AppManager::countBackupLinksForDevice(int deviceId) const
     }
 
     BackupMappingManager manager(m_connectionName);
+    MappingFilter filter(MappingFilter::None, -1, QStringLiteral("All"));
+    filter.hideArchived = hideArchived;
     int count = 0;
-    for (const MappingInfo &m : manager.getFilteredMappings(
-             MappingFilter(MappingFilter::None, -1, QStringLiteral("All"))))
+    for (const MappingInfo &m : manager.getFilteredMappings(filter))
         if (ids.contains(m.sourceDeviceId) || ids.contains(m.targetDeviceId))
             ++count;
     return count;
@@ -3206,7 +3311,7 @@ QString AppManager::deleteDevice(int deviceId)
 
     switch (res.result) {
     case Device::DeleteHasSubDevices:
-        return tr("The selected device cannot be deleted as long as it has sub-devices.");
+        return subDevicesRefusal(deviceId);
     case Device::DeleteError:
         return res.errorMessage;
     case Device::DeleteCancelled:
@@ -3311,6 +3416,7 @@ QVariantList AppManager::getDeviceList(const QString &viewFilter, int scopeDevic
         item[QStringLiteral("totalSpace")]    = n.totalSpace;
         item[QStringLiteral("freeSpace")]     = n.freeSpace;
         item[QStringLiteral("active")]        = n.isActive;
+        item[QStringLiteral("archived")]      = n.isArchived;   // the page hides them (DAR-F4)
         item[QStringLiteral("dateUpdated")]   = n.dateUpdated;
         item[QStringLiteral("level")]         = n.level;
         item[QStringLiteral("parentType")]    = typeById.value(n.parentId);
@@ -3677,6 +3783,10 @@ void AppManager::startNextDeviceUpdate()
         return;
     }
     const QueuedOperation next = m_pendingDeviceUpdates.takeFirst();
+    if (deviceIsArchived(next.deviceId)) {   // read-only (DAR-C9)
+        startNextDeviceUpdate();
+        return;
+    }
     m_runningOperation    = next;
     m_hasRunningOperation = true;
     m_operationsStarted++;
@@ -3899,6 +4009,8 @@ void AppManager::updateDevice(int deviceId)
     Device dev;
     dev.ID = deviceId;
     dev.loadDevice(m_connectionName);
+    if (dev.archived)   // read-only (DAR-C9)
+        return;
 
     // Already busy: queue it instead of dropping the request silently.
     if (m_deviceUpdateIsRunning || (m_deviceUpdateManager && m_deviceUpdateManager->operationRunning())) {
@@ -3920,6 +4032,12 @@ void AppManager::updateAllActiveDevices(bool showEachReport)
     // list view displays). 0 = no selection = all catalogs in the collection.
     int scopeId = selectedDevice ? selectedDevice->ID : 0;
     QList<Device *> activeCatalogs = Device::getActiveCatalogList(conn, scopeId);
+    activeCatalogs.removeIf([](Device *d) {   // DAR-F8
+        if (!d->archived)
+            return false;
+        delete d;
+        return true;
+    });
 
     if (activeCatalogs.isEmpty())
         return;
@@ -4001,6 +4119,8 @@ QString AppManager::assignCatalogToDevice(int catalogDeviceId, int virtualDevice
     catalogDev.loadDevice(conn);
     if (catalogDev.type != QStringLiteral("Catalog"))
         return tr("The selected device is not a catalog.");
+    if (catalogDev.archived)   // read-only (DAR-C9)
+        return tr("Failed to assign catalog to device.");
 
     Device virtualDev;
     virtualDev.ID = virtualDeviceId;
@@ -4095,6 +4215,8 @@ void AppManager::splitCatalogBySubDirectory(int deviceId)
         Device dev;
         dev.ID = deviceId;
         dev.loadDevice(m_connectionName);
+        if (dev.archived)   // read-only (DAR-C9)
+            return false;
 
         if (collection->databaseMode == "Memory")
             dev.catalog->loadFoldersToTable();
@@ -4108,6 +4230,11 @@ void AppManager::splitCatalogByFileType(int deviceId, bool verifyFirst)
     Device *dev = new Device();
     dev->ID = deviceId;
     dev->loadDevice(m_connectionName);
+    if (dev->archived) {   // read-only (DAR-C9)
+        delete dev;
+        emit splitCompleted(false, tr("Split failed: no catalogs were created."));
+        return;
+    }
 
     auto performSplit = [this, dev]() {
         startSplit([this, dev]() {
@@ -4139,7 +4266,7 @@ void AppManager::verifyMimeTypes(int deviceId)
     Device *dev = new Device();
     dev->ID = deviceId;
     dev->loadDevice(m_connectionName);
-    if (dev->type != QLatin1String("Catalog") || !dev->active || !dev->catalog) {
+    if (dev->type != QLatin1String("Catalog") || !dev->active || !dev->catalog || dev->archived) {
         delete dev;
         return;
     }
@@ -4269,6 +4396,11 @@ void AppManager::duplicateDevice(int deviceId, const QString &deviceName)
         return;
     }
 
+    if (deviceIsArchived(deviceId)) {   // read-only (DAR-C9)
+        emit duplicateCompleted(tr("Failed to duplicate device."));
+        return;
+    }
+
     // Claimed at once, so that nothing else starts before the copy does
     m_deviceUpdateIsRunning  = true;
     m_deviceUpdateStatusText = StatusBarMessageBuilder()
@@ -4301,7 +4433,7 @@ void AppManager::duplicateDevice(int deviceId, const QString &deviceName)
 QString AppManager::unassignDevice(int deviceId, int parentId)
 {
     const QString conn = m_connectionName;
-    if (!Device::unassignFromDevice(deviceId, parentId, conn))
+    if (deviceIsArchived(deviceId) || !Device::unassignFromDevice(deviceId, parentId, conn))
         return tr("Failed to unassign device.");
     if (collection->databaseMode == "Memory")
         collection->saveDeviceTableToFile();
@@ -4487,6 +4619,10 @@ QString AppManager::saveDeviceBasicFields(int deviceId, const QString &name, int
     Device dev;
     dev.ID = deviceId;
     dev.loadDevice(conn);
+    if (dev.archived) {   // read-only (DAR-C9); the page is closed when its device is archived
+        qWarning() << "AppManager: archived device not changed:" << deviceId;
+        return {};
+    }
 
     // Remember the parent the device had before this edit, so a re-parent can
     // refresh the chain it was moved away from (see end of method).
@@ -4638,6 +4774,10 @@ QString AppManager::saveCatalogOptions(int deviceId, const QString &fileType, bo
     Device dev;
     dev.ID = deviceId;
     dev.loadDevice(conn);
+    if (dev.archived) {   // read-only (DAR-C9); the page is closed when its device is archived
+        qWarning() << "AppManager: archived device not changed:" << deviceId;
+        return {};
+    }
 
     const QString prevMetadata = dev.catalog->includeMetadata;
 
@@ -4761,7 +4901,7 @@ bool AppManager::addDeviceExcludeFolder(int deviceId, const QString &path)
     Device dev;
     dev.ID = deviceId;
     dev.loadDevice(m_connectionName);
-    if (dev.type != "Catalog") return false;
+    if (dev.type != "Catalog" || dev.archived) return false;
     bool ok = dev.catalog->addExcludeFolder(path.trimmed());
     if (ok) collection->saveCatalogFilterTableToFile();
     return ok;
@@ -4772,7 +4912,7 @@ bool AppManager::removeDeviceExcludeFolder(int deviceId, const QString &path)
     Device dev;
     dev.ID = deviceId;
     dev.loadDevice(m_connectionName);
-    if (dev.type != "Catalog") return false;
+    if (dev.type != "Catalog" || dev.archived) return false;
     bool ok = dev.catalog->removeExcludeFolder(path);
     if (ok) collection->saveCatalogFilterTableToFile();
     return ok;
@@ -5570,9 +5710,10 @@ static MappingFilter buildMappingFilter(const QString &filterType, int deviceId,
     MappingFilter filter;
     filter.mappingType = mappingType;
     if (filterType == QLatin1String("Source") && deviceId > 0)
-        return MappingFilter(MappingFilter::SourceDevice, deviceId, mappingType);
-    if (filterType == QLatin1String("Target") && deviceId > 0)
-        return MappingFilter(MappingFilter::TargetDevice, deviceId, mappingType);
+        filter = MappingFilter(MappingFilter::SourceDevice, deviceId, mappingType);
+    else if (filterType == QLatin1String("Target") && deviceId > 0)
+        filter = MappingFilter(MappingFilter::TargetDevice, deviceId, mappingType);
+    filter.hideArchived = true;   // DAR-F11
     return filter;
 }
 
@@ -5678,6 +5819,9 @@ QString AppManager::createBackupMapping(const QString &name, const QString &type
         return tr("Select a target catalog first.");
     if (sourceId == targetId)
         return tr("Select a different source or target (a device shall not be mapped to itself).");
+
+    if (deviceIsArchived(sourceId) || deviceIsArchived(targetId))   // DAR-F13
+        return tr("Failed to create link.");
 
     BackupMappingManager manager(m_connectionName);
     if (!manager.createMapping(name.trimmed(), type, sourceId, targetId, strictCopy, conflictMode, sourceDrive, includeEmptyDirs, flat))
@@ -5795,6 +5939,10 @@ void AppManager::exportBackupLinkToCsv(int mappingId)
 //----------------------------------------------------------------------
 void AppManager::beginBackupPreview(int mappingId)
 {
+    if (mappingUsesArchivedDevice(mappingId)) {   // hidden link (DAR-F11)
+        m_exportAfterPreview = false;
+        return;
+    }
     if (updateBeforeBackup() || isResultsCopyMapping(mappingId)) {
         m_previewAfterUpdateMappingId = mappingId;
         prepareCatalogsForMapping(mappingId);   // threaded update; chains to runPreviewCompare on completion
@@ -5974,6 +6122,10 @@ bool AppManager::isResultsCopyMapping(int mappingId) const
 void AppManager::runBackup(int mappingId)
 {
     if (m_backupJob) return;
+    if (mappingUsesArchivedDevice(mappingId)) {   // hidden link: on to the next one (DAR-F12)
+        startNextListedBackup();
+        return;
+    }
 
     // Claimed here rather than in executeBackupJob() so the card is marked running for
     // the catalog-update phase too, which is when the page's own click handler used to
@@ -6053,7 +6205,8 @@ QString AppManager::deleteResultsLink(int mappingId)
         Device dev;
         dev.ID = deviceId;
         dev.loadDevice(m_connectionName);
-        if (holderId <= 0 || dev.type != QLatin1String("Catalog") || dev.parentID != holderId)
+        if (holderId <= 0 || dev.type != QLatin1String("Catalog") || dev.parentID != holderId
+            || dev.archived)
             continue;
         const QString err = deleteDevice(deviceId);
         if (!err.isEmpty())
@@ -6376,7 +6529,7 @@ QVariantMap AppManager::replicateDirectories(int mappingId)
     QVariantMap result;
     BackupMappingManager manager(m_connectionName);
     MappingInfo mapping = manager.getMappingById(mappingId);
-    if (mapping.mappingId < 0) {
+    if (mapping.mappingId < 0 || mappingUsesArchivedDevice(mappingId)) {
         result[QStringLiteral("error")] = tr("Link not found.");
         return result;
     }
@@ -6485,6 +6638,11 @@ void AppManager::prepareCatalogsForMapping(int mappingId)
     if (m_catalogUpdateForBackupRunning) {
         emit catalogsForMappingPrepared(mappingId, false,
             tr("A catalog update is already in progress. Please wait and try again."));
+        return;
+    }
+
+    if (mappingUsesArchivedDevice(mappingId)) {   // hidden link (DAR-F11)
+        emit catalogsForMappingPrepared(mappingId, false, tr("Mapping not found."));
         return;
     }
 

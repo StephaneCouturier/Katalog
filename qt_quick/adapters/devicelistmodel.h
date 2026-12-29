@@ -22,7 +22,9 @@ public:
         GroupIdRole,
         ExternalIdRole,
         SingleCatalogIdRole, // Storage: its only catalog's device ID, else 0 (EXP-F27)
-        SearchResultsRole    // Catalog made from search results: its source type says so (BKP-F24, SRS-C10)
+        SearchResultsRole,   // Catalog made from search results: its source type says so (BKP-F24, SRS-C10)
+        // Last: DeviceTreeComboBox.qml reads the roles by number
+        ArchivedRole         // Kept as a record (SpecDeviceArchive.md)
     };
 
     // Limits the list to active or inactive Catalogs and Storages (SEL-F13).
@@ -31,6 +33,8 @@ public:
     void setActiveFilter(ActiveFilter filter);
     // Leaves the Catalogs out, never a Storage or Virtual device (SEL-F19)
     void setHideCatalogs(bool hide);
+    // Lists the archived devices too (DAR-F4). On for every model unless set.
+    void setShowArchived(bool show);
 
     explicit DeviceListModel(QObject *parent = nullptr);
 
@@ -66,6 +70,7 @@ private:
         QString name;
         QString description;
         bool isActive;
+        bool isArchived   = false;
         bool hasChildren  = false;
         bool isCollapsed  = false;
         qint64 totalFileSize  = 0;
@@ -92,6 +97,7 @@ private:
     QString m_connectionName = "defaultConnection";
     ActiveFilter m_activeFilter = ActiveFilter::All;
     bool m_hideCatalogs = false;
+    bool m_showArchived = true;
     bool m_includeCollectionRoot = false; // prepend synthetic id=0 "Collection" entry
 };
 

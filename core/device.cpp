@@ -46,6 +46,7 @@ void Device::loadDevice(QString connectionName){
     // row that is not found must not leave the previous device's stored value
     // behind for updateActiveState() to compare against (DAS-C11).
     activeStoredValid = false;
+    archived = false;
     QElapsedTimer stepTimer;
     stepTimer.start();
     bool useTimerForDebug = false;
@@ -71,7 +72,8 @@ void Device::loadDevice(QString connectionName){
                                     device_group_id,
                                     device_order,
                                     device_comment,
-                                    device_active
+                                    device_active,
+                                    device_archived
                             FROM  device
                             WHERE device_id =:device_id
                         )");
@@ -100,6 +102,7 @@ void Device::loadDevice(QString connectionName){
             // no-op UPDATE (DAS-C11).
             activeStored      = query.value(13).toBool();
             activeStoredValid = true;
+            archived          = query.value(14).toBool();
         } else if (ID !=0){
             qWarning() << "WARNING: DEBUG: loadDevice query failed, no record found for device_id" << ID;
         }
@@ -168,7 +171,7 @@ void Device::loadSubDeviceList(QString connectionName)
     if(type !="All"){
         queryLoadSubDeviceListSQL  = QLatin1String(R"(
                                     SELECT
-                                        device_id, device_type
+                                        device_id, device_type, device_archived
                                     FROM device
                                     WHERE device_id IN (
                                     WITH RECURSIVE hierarchy AS (
@@ -188,7 +191,7 @@ void Device::loadSubDeviceList(QString connectionName)
     else{
         queryLoadSubDeviceListSQL  = QLatin1String(R"(
                                     SELECT
-                                        device_id, device_type
+                                        device_id, device_type, device_archived
                                     FROM device
                             )");
     }
@@ -204,7 +207,10 @@ void Device::loadSubDeviceList(QString connectionName)
     deviceListTable.clear();
     while (queryLoadSubDeviceList.next()) {
         deviceIDList<<queryLoadSubDeviceList.value(0).toInt();
-        deviceListTable.append({queryLoadSubDeviceList.value(0).toInt(),queryLoadSubDeviceList.value(1).toString()});
+        // Complete on purpose: each caller decides whether to skip archived ones (DAR-C5)
+        deviceListTable.append({queryLoadSubDeviceList.value(0).toInt(),
+                                queryLoadSubDeviceList.value(1).toString(),
+                                queryLoadSubDeviceList.value(2).toBool()});
     }
 }
 
@@ -274,7 +280,8 @@ void Device::insertDevice()
                                         device_free_space,
                                         device_group_id,
                                         device_order,
-                                        device_comment)
+                                        device_comment,
+                                        device_archived)
                             VALUES(
                                         :device_id,
                                         :device_parent_id,
@@ -288,7 +295,8 @@ void Device::insertDevice()
                                         :device_free_space,
                                         :device_group_id,
                                         :device_order,
-                                        :device_comment)
+                                        :device_comment,
+                                        :device_archived)
                                 )");
     queryInsertDevice.prepare(queryInsertDeviceSQL);
     queryInsertDevice.bindValue(":device_id", ID);
@@ -304,6 +312,7 @@ void Device::insertDevice()
     queryInsertDevice.bindValue(":device_group_id", groupID);
     queryInsertDevice.bindValue(":device_order", order);
     queryInsertDevice.bindValue(":device_comment", comment);
+    queryInsertDevice.bindValue(":device_archived", archived ? 1 : 0);
     queryInsertDevice.exec();
 }
 
@@ -495,6 +504,8 @@ void Device::saveDevice()
     query.bindValue(":device_order", order);
     // Full-row UPDATE: a caller that saves a Device it did not fully load would
     // blank the comment. Every caller must loadDevice() first (SpecDeviceComment.md).
+    // device_archived is left out on purpose: a Device loaded before the state
+    // changed would write the old one back (SpecDeviceArchive.md DAR-C12).
     query.bindValue(":device_comment", comment);
     query.exec();
 }
@@ -521,7 +532,7 @@ void Device::writeNameCopies(const QString &databaseMode)
 }
 
 void Device::updateNumbersFromChildren()
-{
+{// Archived children are not counted (DAR-F9)
     QSqlQuery query(QSqlDatabase::database(m_connectionName));
     QString querySQL;
 
@@ -531,9 +542,10 @@ void Device::updateNumbersFromChildren()
         querySQL = QLatin1String(R"(
                             UPDATE device
                             SET device_total_file_count =
-                                (SELECT SUM(device_total_file_count)
+                                (SELECT COALESCE(SUM(device_total_file_count), 0)
                                 FROM device
-                                WHERE device_parent_id = :device_id)
+                                WHERE device_parent_id = :device_id
+                                AND device_archived = 0)
                             WHERE device_id = :device_id
                         )");
         query.prepare(querySQL);
@@ -544,9 +556,10 @@ void Device::updateNumbersFromChildren()
         querySQL = QLatin1String(R"(
                             UPDATE device
                             SET device_total_file_size =
-                                (SELECT SUM(device_total_file_size)
+                                (SELECT COALESCE(SUM(device_total_file_size), 0)
                                 FROM device
-                                WHERE device_parent_id = :device_id)
+                                WHERE device_parent_id = :device_id
+                                AND device_archived = 0)
                             WHERE device_id = :device_id
                         )");
         query.prepare(querySQL);
@@ -560,9 +573,10 @@ void Device::updateNumbersFromChildren()
         querySQL = QLatin1String(R"(
                             UPDATE device
                             SET device_total_space =
-                                (SELECT SUM(device_total_space)
+                                (SELECT COALESCE(SUM(device_total_space), 0)
                                 FROM device
-                                WHERE device_parent_id = :device_id)
+                                WHERE device_parent_id = :device_id
+                                AND device_archived = 0)
                             WHERE device_id = :device_id
                         )");
         query.prepare(querySQL);
@@ -573,15 +587,58 @@ void Device::updateNumbersFromChildren()
         querySQL = QLatin1String(R"(
                             UPDATE device
                             SET device_free_space =
-                                (SELECT SUM(device_free_space)
+                                (SELECT COALESCE(SUM(device_free_space), 0)
                                 FROM device
-                                WHERE device_parent_id = :device_id)
+                                WHERE device_parent_id = :device_id
+                                AND device_archived = 0)
                             WHERE device_id = :device_id
                         )");
         query.prepare(querySQL);
         query.bindValue(":device_id", ID);
         query.exec();
     }
+}
+
+bool Device::setArchived(bool value)
+{// Only the user changes this state (DAR-F2). Catalog only: Storage and Virtual are DAR-F16, DAR-F17.
+    if (type != "Catalog")
+        return false;
+
+    // Every place of the catalog in the tree: Physical group and Virtual devices (DAR-F3)
+    QSqlQuery rows(QSqlDatabase::database(m_connectionName));
+    rows.prepare(QLatin1String(R"(
+        SELECT device_id FROM device
+        WHERE  device_type = 'Catalog' AND device_external_id = :external_id
+    )"));
+    rows.bindValue(":external_id", externalID);
+    if (!rows.exec()) {
+        qWarning() << "WARNING: Device::setArchived: failed to list rows:" << rows.lastError().text();
+        return false;
+    }
+    QList<int> ids;
+    while (rows.next())
+        ids << rows.value(0).toInt();
+
+    QSqlQuery update(QSqlDatabase::database(m_connectionName));
+    update.prepare(QLatin1String(R"(
+        UPDATE device SET device_archived = :archived
+        WHERE  device_type = 'Catalog' AND device_external_id = :external_id
+    )"));
+    update.bindValue(":archived", value ? 1 : 0);
+    update.bindValue(":external_id", externalID);
+    if (!update.exec()) {
+        qWarning() << "WARNING: Device::setArchived: failed:" << update.lastError().text();
+        return false;
+    }
+    archived = value;
+
+    for (int id : std::as_const(ids)) {
+        Device row;
+        row.ID = id;
+        row.loadDevice(m_connectionName);
+        row.updateParentsNumbers();
+    }
+    return true;
 }
 
 void Device::updateParentsNumbers()
@@ -942,7 +999,8 @@ bool Device::assignCatalogToDevice(Device *catalogDevice, Device *parentDevice, 
             device_free_space,
             device_active,
             device_group_id,
-            device_date_updated)
+            device_date_updated,
+            device_archived)
         VALUES(
             :device_id,
             :device_parent_id,
@@ -956,7 +1014,8 @@ bool Device::assignCatalogToDevice(Device *catalogDevice, Device *parentDevice, 
             :device_free_space,
             :device_active,
             :device_group_id,
-            :device_date_updated)
+            :device_date_updated,
+            :device_archived)
     )");
     query.prepare(querySQL);
     query.bindValue(":device_id", newID);
@@ -972,6 +1031,7 @@ bool Device::assignCatalogToDevice(Device *catalogDevice, Device *parentDevice, 
     query.bindValue(":device_active", catalogDevice->active);
     query.bindValue(":device_group_id", parentDevice->groupID);
     query.bindValue(":device_date_updated", catalogDevice->dateTimeUpdated);
+    query.bindValue(":device_archived", catalogDevice->archived ? 1 : 0);   // same state on every row (DAR-C2)
 
     if (!query.exec()) {
         qWarning() << "WARNING: Failed to assign catalog to device:" << query.lastError().text();
@@ -1142,6 +1202,13 @@ QList<Device::DeviceTreeNode> Device::loadDeviceTree(const QString &connectionNa
         : QStringLiteral("CASE WHEN device_type = 'Catalog' AND device_path = 'EXPORT' "
                          "THEN 'SearchResults' ELSE 'Folder' END");
 
+    // Nor does it have the archived state before 3.2 (DAR-C3)
+    const bool hasArchived = db.record("device").contains("device_archived");
+    const QString anchorArchived    = hasArchived ? QStringLiteral("device_archived")
+                                                  : QStringLiteral("0 AS device_archived");
+    const QString recursiveArchived = hasArchived ? QStringLiteral("c.device_archived")
+                                                  : QStringLiteral("0");
+
     QString sql = QLatin1String(R"(
         WITH RECURSIVE device_tree AS (
             SELECT  device_id,
@@ -1158,6 +1225,7 @@ QList<Device::DeviceTreeNode> Device::loadDeviceTree(const QString &connectionNa
                     device_group_id,
                     device_external_id,
                     device_comment,
+                    )") + anchorArchived + QLatin1String(R"(,
                     0 AS level,
                     )") + anchorSortPath + QLatin1String(R"( AS sort_path
             FROM device
@@ -1177,6 +1245,7 @@ QList<Device::DeviceTreeNode> Device::loadDeviceTree(const QString &connectionNa
                     c.device_group_id,
                     c.device_external_id,
                     c.device_comment,
+                    )") + recursiveArchived + QLatin1String(R"(,
                     p.level + 1,
                     )") + recursiveSortPath + QLatin1String(R"(
             FROM device c
@@ -1197,7 +1266,8 @@ QList<Device::DeviceTreeNode> Device::loadDeviceTree(const QString &connectionNa
                 level,
                 device_external_id,
                 device_comment,
-                )") + sourceTypeColumn + QLatin1String(R"(
+                )") + sourceTypeColumn + QLatin1String(R"(,
+                device_archived
         FROM device_tree
         LEFT JOIN catalog ON device_type = 'Catalog' AND catalog_id = device_external_id
         ORDER BY sort_path
@@ -1231,6 +1301,7 @@ QList<Device::DeviceTreeNode> Device::loadDeviceTree(const QString &connectionNa
         node.externalId     = query.value(13).toInt();
         node.comment        = query.value(14).toString();
         node.catalogSourceType = query.value(15).toString();
+        node.isArchived     = query.value(16).toBool();
         result.append(node);
     }
 
@@ -1309,6 +1380,8 @@ Device::StorageRootReplaceResult Device::replaceStorageRootInIndexes(
     QSqlDatabase db = QSqlDatabase::database(connectionName);
     if (!db.isOpen())
         return result;
+    if (archived)   // read-only (DAR-C9)
+        return result;
 
     // Normalize: forward slashes, no trailing slash (except lone "/")
     auto normalize = [](const QString& p) -> QString {
@@ -1375,7 +1448,8 @@ Device::StorageRootReplaceResult Device::replaceStorageRootInIndexes(
         return result;
     }
 
-    // Find all Catalog-type descendants of this Storage device (mirrors loadSubDeviceList CTE)
+    // Find all Catalog-type descendants of this Storage device (mirrors loadSubDeviceList CTE).
+    // Archived ones keep their old path (DAR-F22).
     QSqlQuery findQ(db);
     findQ.prepare(QLatin1String(R"(
         SELECT device_id
@@ -1391,6 +1465,7 @@ Device::StorageRootReplaceResult Device::replaceStorageRootInIndexes(
         )
           AND  device_id   != :pid
           AND  device_type  = 'Catalog'
+          AND  device_archived = 0
     )"));
     findQ.bindValue(":pid", ID);
     if (!findQ.exec()) {

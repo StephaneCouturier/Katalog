@@ -27,6 +27,8 @@ Controls.Button {
     // Hide those same catalogs (target of any link, source of a Catalog link, BKP-F23)
     property bool   hideSearchResults:  false
     property bool   hideCatalogs:       false
+    // Leave out archived devices, except the one already chosen (DAR-F13, DAR-F26)
+    property bool   hideArchived:       false
     property bool   hideStorages:       false
     // Restrict selectable parents to a single device group (0=Physical, 1=Virtual);
     // -1 disables the filter. Mirrors K2's loadParentsList, which only offers parents
@@ -266,10 +268,12 @@ Controls.Button {
                     required property string type
                     required property int    groupId
                     required property bool   isSearchResults
+                    required property bool   isArchived
 
                     visible:     !(control.hideCatalogs && type === "Catalog")
                                  && (!control.searchResultsOnly || isSearchResults)
                                  && !(control.hideSearchResults && isSearchResults)
+                                 && !(control.hideArchived && isArchived && deviceId !== control.selectedDeviceId)
                                  && !(control.hideStorages && type === "Storage")
                                  && (control.groupFilter < 0 || groupId === control.groupFilter)
                                  && deviceId !== control.excludeDeviceId

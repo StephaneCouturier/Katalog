@@ -427,7 +427,7 @@ bool Collection::load()
     QDir dir(folder);
     dir.setFilter(QDir::AllEntries | QDir::NoDotAndDotDot);
     if(dir.entryList().isEmpty()){
-        dbSchemaVersion = "3.1";
+        dbSchemaVersion = "3.2";
         setDatabaseSchemaVersion();
     }
 
@@ -561,7 +561,7 @@ void Collection::loadDeviceFileToTable()
                 QTextStream stream(&newDeviceFile);
                 stream << "ID\tParent ID\tName\tType\tExternalID\tPath\t"
                        << "total_file_size\ttotal_file_count\ttotal_space\t"
-                       << "free_space\tactive\tgroupID\tdate updated\torder\tcomment\n";
+                       << "free_space\tactive\tgroupID\tdate updated\torder\tcomment\tarchived\n";
                 newDeviceFile.close();
             } else {
                 qWarning() << "WARNING: DEBUG: Failed to create device file:" << newDeviceFile.errorString();
@@ -611,7 +611,8 @@ void Collection::loadDeviceFileToTable()
                                         device_group_id,
                                         device_date_updated,
                                         device_order,
-                                        device_comment )
+                                        device_comment,
+                                        device_archived )
                         VALUES(
                                         :device_id,
                                         :device_parent_id,
@@ -627,7 +628,8 @@ void Collection::loadDeviceFileToTable()
                                         :device_group_id,
                                         :device_date_updated,
                                         :device_order,
-                                        :device_comment )
+                                        :device_comment,
+                                        :device_archived )
                     )");
                     insertQuery.prepare(querySQL);
                     insertQuery.bindValue(":device_id", fieldList[0].toInt());
@@ -666,6 +668,9 @@ void Collection::loadDeviceFileToTable()
                     insertQuery.bindValue(":device_comment",
                                           fieldList.size() > 14 ? readField(fieldList[14])
                                                                 : QString());
+                    // Absent before 3.2: not archived (DAR-C4)
+                    insertQuery.bindValue(":device_archived",
+                                          fieldList.size() > 15 ? fieldList[15].toInt() : 0);
                     insertQuery.exec();
                 }
         }
@@ -1487,7 +1492,8 @@ void Collection::saveDeviceTableToFile()
                                             device_group_id            ,
                                             device_date_updated        ,
                                             device_order               ,
-                                            device_comment
+                                            device_comment             ,
+                                            device_archived
                                     FROM device
                             )");
         query.prepare(querySQL);
@@ -1525,7 +1531,8 @@ void Collection::saveDeviceTableToFile()
                              // marker: a header without it is a legacy file whose
                              // free-text fields were written raw and MUST be read
                              // back raw (SpecDeviceComment.md).
-                             << "comment"
+                             << "comment"    << "\t"
+                             << "archived"
                              << '\n';
 
             //Iterate the records and generate lines
@@ -2153,7 +2160,7 @@ QStringList Collection::getImportSourcePaths()
 void Collection::recordDevicesSnapshot(const QDateTime &dateTime)
 {
     QSqlQuery query(QSqlDatabase::database(m_connectionName));
-    query.exec("SELECT device_id FROM device");
+    query.exec("SELECT device_id FROM device WHERE device_archived = 0"); // DAR-F10
     while (query.next()) {
         Device device;
         device.ID = query.value(0).toInt();

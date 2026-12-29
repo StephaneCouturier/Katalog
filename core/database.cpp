@@ -61,7 +61,8 @@ QString Database::getSQLCreateTableDevice(DatabaseType dbType)
                     device_group_id            %1,
                     device_date_updated        TEXT,
                     device_order               %1,
-                    device_comment             TEXT)
+                    device_comment             TEXT,
+                    device_archived            %1 default 0)
             )").arg(largeNumeric);
 }
 
@@ -1455,6 +1456,27 @@ QSqlError Database::runMigration_3_1(const QString &connectionName)
     if (err.type() != QSqlError::NoError) {
         qWarning() << "WARNING: Failed to repair the search-results file paths:" << err.text();
         return err;
+    }
+    return QSqlError();
+}
+//----------------------------------------------------------------------
+
+QSqlError Database::runMigration_3_2(const QString &connectionName)
+{
+    // 3.1 -> 3.2 (SpecVersions.md "Schema changes 3.1 -> 3.2"). Until Release 3.2
+    // every step below must be harmless to repeat.
+
+    // Archived state of a device (SpecDeviceArchive.md DAR-C2, DAR-C3). Default 0:
+    // every existing device stays current.
+    if (!getTableColumns(connectionName, "device").contains("device_archived")) {
+        const QString type = getDatabaseType(connectionName) == DatabaseType::SQLite
+            ? QStringLiteral("NUMERIC") : QStringLiteral("BIGINT");
+        QSqlError err = executeSql(connectionName,
+            "ALTER TABLE device ADD COLUMN device_archived " + type + " DEFAULT 0");
+        if (err.type() != QSqlError::NoError) {
+            qWarning() << "WARNING: Failed to add device_archived column:" << err.text();
+            return err;
+        }
     }
     return QSqlError();
 }

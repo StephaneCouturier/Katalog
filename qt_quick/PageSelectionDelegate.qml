@@ -84,8 +84,9 @@ Kirigami.AbstractCard {
             // Match K2 (mainwindow_tab_filters.cpp): Update is available for Storage and
             // Virtual devices unconditionally, and for Catalogs only when active. The C++
             // updateDevice() → updateDeviceHierarchy() path already cascades sub-catalogs.
-            visible:   model.type === "Storage" || model.type === "Virtual"
-                       || (model.type === "Catalog" && model.isActive)
+            visible:   !model.isArchived
+                       && (model.type === "Storage" || model.type === "Virtual"
+                           || (model.type === "Catalog" && model.isActive))
             height:    visible ? implicitHeight : 0
             // Always enabled: while an operation runs the request is queued
             // rather than dropped (SpecOperationQueue.md).
@@ -115,12 +116,24 @@ Kirigami.AbstractCard {
         Controls.MenuItem {
             text: qsTr("Edit")
             icon.name: "document-edit"
+            visible: !model.isArchived   // read-only (DAR-F18)
+            height: visible ? implicitHeight : 0
             onTriggered: {
                 pageDeviceEdit.fromDevicesPage = false
                 pageDeviceEdit_form.deviceId = model.deviceId
                 pageDeviceEdit_form.loadDevice()
                 root.showPage(pageDeviceEdit)
             }
+        }
+
+        // Archive or Restore (DAR-F24). Catalog only until DAR-F16 and DAR-F17.
+        Controls.MenuItem {
+            text: model.isArchived ? qsTr("Restore") : qsTr("Archive")
+            icon.name: model.isArchived ? "archive-extract" : "document-preview-archive"
+            visible: model.type === "Catalog"
+            height: visible ? implicitHeight : 0
+            enabled: applicationWindow().archiveAllowed
+            onTriggered: applicationWindow().setArchived(model.deviceId, model.name, model.type, !model.isArchived)
         }
     }
 
@@ -130,6 +143,7 @@ Kirigami.AbstractCard {
 
         GridLayout {
             id: deviceDelegateLayout
+            opacity: model.isArchived ? 0.5 : 1.0   // DAR-F4
             anchors {
                 left: parent.left
                 top: parent.top

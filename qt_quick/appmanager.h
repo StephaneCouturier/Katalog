@@ -101,6 +101,7 @@ class AppManager : public QObject
     Q_PROPERTY(QString selectedDeviceType READ getSelectedDeviceType NOTIFY selectedDeviceChanged)
     Q_PROPERTY(QString selectedDevicePath READ getSelectedDevicePath NOTIFY selectedDeviceChanged)
     Q_PROPERTY(bool    selectedDeviceIsActive READ getSelectedDeviceIsActive NOTIFY selectedDeviceChanged)
+    Q_PROPERTY(bool    selectedDeviceIsArchived READ getSelectedDeviceIsArchived NOTIFY selectedDeviceChanged)
     Q_PROPERTY(QString databaseMode           READ getDatabaseMode           NOTIFY databaseModeChanged)
     Q_PROPERTY(QString appReleaseDate         READ getAppReleaseDate         CONSTANT)
     Q_PROPERTY(QString databaseSchemaVersion  READ getDatabaseSchemaVersion  NOTIFY databaseModeChanged FINAL)
@@ -111,6 +112,7 @@ class AppManager : public QObject
     Q_PROPERTY(bool showActiveOnly   READ getShowActiveOnly   WRITE setShowActiveOnly   NOTIFY deviceActiveFilterChanged)
     Q_PROPERTY(bool showInactiveOnly READ getShowInactiveOnly WRITE setShowInactiveOnly NOTIFY deviceActiveFilterChanged)
     Q_PROPERTY(bool hideCatalogs     READ getHideCatalogs     WRITE setHideCatalogs     NOTIFY hideCatalogsChanged)
+    Q_PROPERTY(bool showArchived     READ getShowArchived     WRITE setShowArchived     NOTIFY showArchivedChanged)
     Q_PROPERTY(QVariantList operationQueue READ getOperationQueue NOTIFY operationQueueChanged)
     Q_PROPERTY(int operationQueueWaitingCount READ getOperationQueueWaitingCount NOTIFY operationQueueChanged)
     Q_PROPERTY(bool selectionIconOpensPicture READ getSelectionIconOpensPicture WRITE setSelectionIconOpensPicture NOTIFY selectionIconOpensPictureChanged)
@@ -264,6 +266,9 @@ public slots:
     void setShowInactiveOnly(bool value);
     bool getHideCatalogs() const;   // Selection list only (SEL-F19)
     void setHideCatalogs(bool value);
+    bool getShowArchived() const;   // Selection and Devices pages (DAR-F4)
+    void setShowArchived(bool value);
+    bool getSelectedDeviceIsArchived() const;
     bool getSelectionIconOpensPicture() const;
     void setSelectionIconOpensPicture(bool value);
     bool getSelectionShowPictures() const;
@@ -449,6 +454,11 @@ public slots:
     Q_INVOKABLE QString      deleteDevice(int deviceId);
     // Backup page links that deleting this device also deletes (BKP-F44 warning)
     Q_INVOKABLE int          countBackupLinksForDevice(int deviceId) const;
+    // Links shown now that archiving this device would hide (DAR-F14)
+    Q_INVOKABLE int          countBackupLinksHiddenByArchive(int deviceId) const;
+    Q_INVOKABLE bool         deviceIsArchived(int deviceId) const;
+    // Archive (true) or restore (false). Refused while another operation runs (DAR-F23)
+    Q_INVOKABLE bool         setDeviceArchived(int deviceId, bool archived);
     // Deletes a results link's two catalogs, and so the link (BKP-F48, BKP-F44).
     // No file on disk is touched. Returns "" or an error message.
     Q_INVOKABLE QString      deleteResultsLink(int mappingId);
@@ -678,6 +688,7 @@ signals:
     void showDeviceInfoChanged();
     void deviceActiveFilterChanged();
     void hideCatalogsChanged();
+    void showArchivedChanged();
     void operationQueueChanged();
     void selectionIconOpensPictureChanged();
     void selectionShowPicturesChanged();
@@ -792,6 +803,10 @@ private:
     bool    m_exportCancelRequested = false;
     QString m_exportStatusText;
     bool    exportIsBlocked() const;
+    int     countBackupLinks(int deviceId, bool hideArchived) const;
+    QString subDevicesRefusal(int deviceId) const;      // Delete refused (DAR-F30)
+    bool    mappingUsesArchivedDevice(int mappingId) const;
+    QSet<int> archivedCatalogIds() const;
     // Runs the MIME job on dev (Memory mode: loads the file list first, saves
     // the .idx after), then calls onDone(mismatchCount, reportPath, error)
     void    runMimeVerification(Device *dev,

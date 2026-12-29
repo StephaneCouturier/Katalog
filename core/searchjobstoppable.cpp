@@ -139,7 +139,7 @@ void SearchJobStoppable::searchFiles(Device *selectedDevice)
                 totalCatalogs++;
             } else {
                 for (const auto& row : diffDevice1->deviceListTable) {
-                    if (row.type == "Catalog") {
+                    if (row.type == "Catalog" && !row.archived) {
                         totalCatalogs++;
                     }
                 }
@@ -150,7 +150,7 @@ void SearchJobStoppable::searchFiles(Device *selectedDevice)
                 totalCatalogs++;
             } else {
                 for (const auto& row : diffDevice2->deviceListTable) {
-                    if (row.type == "Catalog") {
+                    if (row.type == "Catalog" && !row.archived) {
                         totalCatalogs++;
                     }
                 }
@@ -162,7 +162,7 @@ void SearchJobStoppable::searchFiles(Device *selectedDevice)
                 totalCatalogs = 1;
             } else {
                 for (const auto& row : selectedDevice->deviceListTable) {
-                    if (row.type == "Catalog") {
+                    if (row.type == "Catalog" && !row.archived) {
                         totalCatalogs++;
                     }
                 }
@@ -187,7 +187,7 @@ void SearchJobStoppable::searchFiles(Device *selectedDevice)
             } else {
                 for (const auto& row : diffDevice1->deviceListTable) {
                     if (!shouldContinue()) break;
-                    if (row.type == "Catalog") {
+                    if (row.type == "Catalog" && !row.archived) {
                         currentCatalogIndex++;
                         Device *device = new Device;
                         device->ID = row.ID;
@@ -209,7 +209,7 @@ void SearchJobStoppable::searchFiles(Device *selectedDevice)
                 } else {
                     for (const auto& row : diffDevice2->deviceListTable) {
                         if (!shouldContinue()) break;
-                        if (row.type == "Catalog") {
+                        if (row.type == "Catalog" && !row.archived) {
                             currentCatalogIndex++;
                             Device *device = new Device;
                             device->ID = row.ID;
@@ -233,7 +233,7 @@ void SearchJobStoppable::searchFiles(Device *selectedDevice)
             } else {
                 for (const auto& row : selectedDevice->deviceListTable) {
                     if (!shouldContinue()) break;
-                    if (row.type == "Catalog") {
+                    if (row.type == "Catalog" && !row.archived) {
                         currentCatalogIndex++;
                         Device *device = new Device;
                         device->ID = row.ID;
@@ -1432,7 +1432,7 @@ void SearchJobStoppable::processDuplicatesCompareDevices(const QString &connecti
         QStringList ids;
         for (const auto& row : duplicatesDevice1->deviceListTable) {
             if (!shouldContinue()) break;
-            if (row.type == "Catalog") {
+            if (row.type == "Catalog" && !row.archived) {
                 ids << QString::number(row.ID);
             }
         }
@@ -1450,7 +1450,7 @@ void SearchJobStoppable::processDuplicatesCompareDevices(const QString &connecti
         QStringList ids;
         for (const auto& row : duplicatesDevice2->deviceListTable) {
             if (!shouldContinue()) break;
-            if (row.type == "Catalog") {
+            if (row.type == "Catalog" && !row.archived) {
                 ids << QString::number(row.ID);
             }
         }
@@ -1459,6 +1459,9 @@ void SearchJobStoppable::processDuplicatesCompareDevices(const QString &connecti
 
 
     if (!shouldContinue()) return;
+
+    // A scope holding only archived catalogs has nothing to compare (DAR-F5)
+    if (listOfCatalogDeviceIDs1.isEmpty() || listOfCatalogDeviceIDs2.isEmpty()) return;
 
     // Begin transaction
     Database::beginTransaction(connectionName);

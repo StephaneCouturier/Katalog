@@ -96,7 +96,7 @@ public:
         Catalog *catalog = new Catalog;
 
         QList<int> deviceIDList;
-        struct deviceListRow { int ID; QString type; };
+        struct deviceListRow { int ID; QString type; bool archived = false; };
         QVector<deviceListRow> deviceListTable;
         QList<Device> subDevices;
 
@@ -109,6 +109,10 @@ public:
         // loaded from a row, in which case the write happens unconditionally.
         bool activeStored      = false;
         bool activeStoredValid = false;
+
+        // Kept as a record outside the current collection (SpecDeviceArchive.md).
+        // Read here, written only on insert: saveDevice() leaves it out (DAR-C12).
+        bool archived = false;
 
     //Structures
         // Error codes for device operations
@@ -158,6 +162,8 @@ public:
 
         void updateNumbersFromChildren();
         void updateParentsNumbers();
+        // Archive (true) or restore a Catalog, on all its rows (SpecDeviceArchive.md DAR-F3)
+        bool setArchived(bool value);
         void getCatalogStorageID();
         void generateDeviceID();
         void insertDevice();
@@ -201,6 +207,7 @@ public:
             qint64  totalSpace     = 0;
             qint64  freeSpace      = 0;
             bool    isActive       = false;
+            bool    isArchived     = false;
             QString dateUpdated;
             QString comment;
             QString catalogSourceType;     // Catalog::SOURCE_*; empty for other types (SRS-C10)

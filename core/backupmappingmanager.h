@@ -132,6 +132,8 @@ struct MappingFilter {
     FilterType type;
     int deviceId;
     QString mappingType;  // "Backup" or "Archive"
+    // Leaves out the links whose source or target is archived (DAR-F11). Off unless asked.
+    bool hideArchived = false;
 
     MappingFilter()
         : type(None)
