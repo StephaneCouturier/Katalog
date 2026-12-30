@@ -108,10 +108,11 @@ Boundaries and implementation constraints, not user-visible behaviour.
 | OPN-C1 | The three creation paths — K2 first run (`qt_widgets/mainwindow_setup.cpp`), K2 Settings *New* (`qt_widgets/mainwindow_tab_settings.cpp`), and K3 create-new-collection (`qt_quick/appmanager.cpp`) — MUST agree on folder creation, extension handling and failure reporting. A change to one is a change to all three. Divergence between them is the defect this spec records, not an acceptable variation. | [Implemented] |
 | OPN-C2 | These fixes introduce **no** new user-visible string. K2 reuses the existing `MainWindow` string `Failed to open the database file: %1` in both its creation paths; K3 keeps its existing `Could not create file: %1`. | [Implemented] |
 | OPN-C3 | An empty `databaseFilePath` MUST remain a legal *"not configured yet"* state that `Database::initialize` returns cleanly from, with no error. `OPN-F3` depends on it: cancelling leaves the path empty and the application must still start. It MUST NOT be turned into an error condition. | [Implemented] |
-| OPN-C4 | K2 is in maintenance mode. This is repair of the existing flow only: no redesign of the first-run sequence, no new dialog, no new source file. | [Implemented] |
-| OPN-C5 | The `.db` extension of `OPN-F6` is **required for correctness, not cosmetic**. A File-mode collection is located by scanning a folder for `*.db`: `Collection::validateCollectionFolder` (`core/collection.cpp`) and the command-line collection resolver (`core/commandline.cpp`) both do this. An extensionless database file is therefore classified as user data rather than a collection, and `--collection <dir>` reports that no `.db` file was found. The extension MUST NOT be treated as a naming preference that a creation path may skip. | [Implemented] |
+| OPN-C4 | K2 is in maintenance mode. This is repair of the existing flow only: no redesign of the first-run sequence, no new dialog, no new source file. | [Removed] |
+| OPN-C5 | The `.db` extension of `OPN-F6` is **required for correctness, not cosmetic**. On the command line, a File-mode collection given as a folder is located by scanning that folder for `*.db` (only `core/commandline.cpp` does this). An extensionless database file is therefore not recognised as a collection, and `--collection <dir>` reports that no `.db` file was found. The extension MUST NOT be treated as a naming preference that a creation path may skip. | [Implemented] |
 | OPN-C6 | The recent-collections list of `OPN-F7` is persisted in the settings file under the existing `Recent/count` and `Recent/N/*` keys. A beta1/beta2 settings file holding up to 5 entries MUST still be read without loss or error. The persistence of the list adds no user-visible string; the heading of `OPN-F10` is its one approved string. | [Implemented] |
 | OPN-C7 | A device that Katalog creates MUST NOT be its own parent or its own ancestor. The recursive sub-device query (`Device::loadSubDeviceList`) does not terminate on a cycle, so a cycle hangs every open of the collection. | [Implemented] |
+| K2R-C1 | Katalog 2 is fully removed from the repository: code, build option, packaging, translation dependency and `core/` code used only by it. Opening 2.12 and 2.13 collections MUST keep working, and no Katalog 3 translation may be lost. Approved by the user 2026-12-29, for 3.2. *(Moved here 2026-12-30 from the K2 divergence page, removed by the user's decision; 2.13 added. The K2 source is in tag `v3.1`.)* | [Implemented] |
 
 ---
 
@@ -172,6 +173,9 @@ version, (K3) to the Qt Quick version.
   device table holds only device 1 (Physical Group). It opens, and "Local disk" is
   listed under the Physical Group (parent 1). Then create a new collection:
   "Local disk" is under "Virtual device", as before.
+- **K2R-C1** (K3) — Open a 2.12 collection and a 2.13 collection: both open
+  with their data. Switch the interface to another language: texts that were
+  translated in 3.1 still are.
 - **Dead `ACTION_CANCEL`** (K2) — Known open item, expected to fail: in Memory
   mode select a folder that fails validation, then press Cancel in the
   invalid-folder dialog. It returns to the folder dialog instead of ending. That

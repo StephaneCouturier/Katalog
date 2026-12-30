@@ -3,8 +3,7 @@
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 > **PROMPT SHORTHANDS:**
-> - **K2** at the start of a prompt → Katalog 2, the Qt Widgets version (`qt_widgets/`)
-> - **K3** at the start of a prompt → Katalog 3, the Qt Quick / QML / Kirigami version (`qt_quick/`)
+> - **K3** at the start of a prompt → Katalog 3, the Qt Quick / QML / Kirigami desktop application (`qt_quick/`)
 
 > **CRITICAL — File access boundary:**
 > - **Full access:** `/home/stephane/Documents/Informatique/Katalog/_Source_Katalog/` — always allowed, no restrictions.
@@ -33,34 +32,32 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 > **CRITICAL — Core class changes:**
 > - **NEVER add or modify methods in `core/` classes** without explicit user approval first.
-> - Before proposing a new core method, always check: does the equivalent SQL/logic already exist in K2's UI layer? If so, state where it is and ask for approval to move it to core.
-> - The core library was deliberately cleaned up (all SQL moved from K2 UI to core) before K3 was started. Any further change to `core/` is a deliberate architectural decision and must be approved in advance.
+> - Before proposing a new core method, always check: does an equivalent already exist in `core/`, or did K2's UI layer have it (see the K2 reference below)? If so, state where it is and ask for approval.
+> - The core library was deliberately cleaned up (all SQL moved from the K2 UI to core) before K3 was started, and the code used only by K2 was removed in 3.2 (#869). Any further change to `core/` is a deliberate architectural decision and must be approved in advance.
 
 > **CRITICAL — UI structure:**
-> - **NEVER create a new source file** (`.cpp`, `.h`, `.qml`) for a new tab (Katalog2), section, or Page (Katalog3) without the user explicitly requesting it.
+> - **NEVER create a new source file** (`.cpp`, `.h`, `.qml`) for a new section or Page without the user explicitly requesting it.
 > - If unsure where new code belongs, **ask before creating new files**.
-> - **K2 support has stopped (decided 2026-12-22):** K3 is the only focus. Do not change K2 to follow K3, and **never ask whether a change should also go to K2**. K2 code stays the reference for porting existing features (see below).
->   - **Log what K2 would need** in `docs_src/docs/development/SpecK2Divergence.md`: every database difference (schema, new stored values, new parameter rows) and every major UX/UI divergence a K3 change creates. Small visual differences are not logged. A `core/` change reaches K2 by itself; log it only if K2's UI would also need to change.
->   - Rationale: K3 3.0 is released with no blocking or major bug, and no user is known to need K2. The log is a backup plan, kept at least until the 3.1 release.
 
-> **CRITICAL — K3 migration process:**
-> - **K3 is a portage of K2, not a new design.** Almost every K3 page/feature already exists in K2. Before proposing or asking anything about a K3 feature, **assume K2 already implements it and go find it.** Investigate the K2 *why / what / how* first, then propose the best portage. **Do NOT ask the user open design questions (e.g. multiple-choice on behavior, persistence, or triggers) for behavior that K2 already defines** — read K2, state what it does, and propose the matching K3 portage. Only ask the user when K2 and K3 architectures genuinely diverge (e.g. K2 side-panel vs K3 page-stack) and a real decision remains.
-> - **K2 ↔ K3 naming can diverge — search by concept, not just by label.** The biggest trap: the **K3 "Selection" page is K2's "Filters" panel.** All K2 objects are named `Filters_*` / `splitter_widget_Filters` and the code lives in `qt_widgets/mainwindow_tab_filters.cpp` (header: *"methods for the SELECTION panel"*, doc `docs/Features/Selection`). Searching K2 for "Selection" will NOT find it. When you can't locate a K2 equivalent by name, search by the file's documented purpose and the `docs/Features/<Page>` mapping before concluding it's new.
->   - **Selection panel show/hide (reference example):** K2 has a collapsible Selection panel. `mainwindow_tab_filters.cpp:38-54` — Hide hides `splitter_widget_Filters` + shows `main_widget_ShowFilters` and writes `Settings/ShowHideFilters = "go-next"`; Show reverses it with `"go-previous"`. Restored on startup at `mainwindow_setup.cpp:293-301`. Persistence is in **`collection->settingsFilePath`** via `QSettings(collection->settingsFilePath, QSettings::IniFormat)` — the collection's `.ini`, not the default app QSettings.
-> - Before implementing any K3 feature that mirrors a K2 feature, **read ALL of the K2 source code** for that feature: the loading method, the display/model population, every user interaction handler (including destructive actions and their confirmation dialogs), side-effects triggered on search/save/complete events, and the restoration/apply logic. Never implement a partial migration.
-> - K3 must achieve **full feature parity** with K2 for each migrated feature. Checklist for every migrated feature:
->   1. **Display** — same data shown to the user (all fields, not just a subset)
->   2. **Destructive actions** — every Clear/Delete/Keep button must have a confirmation dialog matching K2
->   3. **Lifecycle hooks** — any side-effect K2 triggers on search start, search complete, or save (e.g. saving to history table, persisting to CSV) must be replicated in K3
->   4. **Restore/apply** — clicking a history/saved entry must restore all criteria, not just the visible ones
+> **Katalog 2 (K2) is removed (3.2, issue #869):**
+> - K3 is the only version in the repository. K2 (Qt Widgets, last built version 2.13) is no longer maintained: never propose K2 work, and never ask whether a change concerns K2. Mentions of K2 in the specs are historical.
+> - **K2 reference:** `external/_Katalog-2.13-3.0_source_code/` (2.13 and 3.0 source, not in Git, read-only) and Git tag `v3.1`. K3 was ported from K2, so when a K3 behaviour looks wrong or incomplete, or a ported feature is discussed, read the original there first instead of guessing or asking.
+> - **Search by concept, not only by label:** the K3 "Selection" page was K2's "Filters" panel (`qt_widgets/mainwindow_tab_filters.cpp`, objects `Filters_*`).
+> - **Removed code needed again:** copy it back unchanged from the reference or Git, with approval; never rewrite it from memory.
+> - Collections saved by 2.12 and 2.13 must keep opening (`K2R-C1`, `SpecCollectionOpen.md`).
+
+> **CRITICAL — Complete features (K3):** every feature covers:
+>   1. **Display** — all the fields, not just a subset
+>   2. **Destructive actions** — every Clear/Delete/Keep button has a confirmation dialog
+>   3. **Lifecycle hooks** — side-effects on search start, search complete, or save (e.g. saving to the history table, persisting to CSV)
+>   4. **Restore/apply** — clicking a history/saved entry restores all criteria, not just the visible ones
 
 > **CRITICAL — User-visible text:**
-> - **Never add, change, or delete any user-visible string** (`tr`/`qsTr`/label/message) without quoting the exact before/after and getting explicit per-string approval — even if trivial or a side effect. Matching is byte-for-byte: one character drops the string to English across all 30 languages. Porting K2→K3: copy the K2 source verbatim. Full architecture & rationale: `.claude/agents/translations.md`.
+> - **Never add, change, or delete any user-visible string** (`tr`/`qsTr`/label/message) without quoting the exact before/after and getting explicit per-string approval — even if trivial or a side effect. Matching is byte-for-byte: one character drops the string to English across all 30 languages. Full architecture & rationale: `.claude/agents/translations.md`.
 > - If a layout is too wide, solve it with layout changes only. Never shorten label text as a workaround.
-> - K3 labels may now diverge from K2 (K2 support stopped); log a major divergence in `SpecK2Divergence.md`.
-> - **Before writing any K3 user-visible text** (labels, status messages, progress reports, dialog text, tooltips, notifications) **always read the K2 equivalent first** and reuse its exact `tr()` string. Creating a new string when K2 already has one wastes a translation slot across 30 languages.
+> - **Before writing any K3 user-visible text** (labels, status messages, progress reports, dialog text, tooltips, notifications) **always search the existing texts first** (`translations/Katalog_fr_FR.ts`, which also keeps the `vanished` texts that came from K2; `en_US` does not) and reuse the exact string. Creating a new string when one exists wastes a translation slot across 30 languages.
 > - **Progress/status messages in K3 MUST follow `SpecProgressReport.md`** (`docs_src/docs/SpecProgressReport.md`). Every status bar message must use `StatusBarMessageBuilder`. NEVER write a raw string where the builder is the specification. Read the spec before implementing any progress or status message.
-> - **No "Please" / no imperative orders to the user.** State what is *needed*, do not give a command. Write requirement-style copy in sentence case, e.g. `"Select or enter a tag name."`, `"Provide a name for this new catalog."` — never `"Please enter a tag name."`. This applies to all user-visible text (validation, dialogs, tooltips, status). When porting a K2 string that uses "Please", reword to the requirement form (this is the one allowed deviation from verbatim K2 copy — still needs per-string approval).
+> - **No "Please" / no imperative orders to the user.** State what is *needed*, do not give a command. Write requirement-style copy in sentence case, e.g. `"Select or enter a tag name."`, `"Provide a name for this new catalog."` — never `"Please enter a tag name."`. This applies to all user-visible text (validation, dialogs, tooltips, status). When reusing an old string that uses "Please", reword it to the requirement form (still needs per-string approval).
 
 > **CRITICAL — Message presentation (K3 / Kirigami):** Pick the channel by whether the user must act, per Kirigami HIG and `docs_src/docs/SpecValidationRules.md`:
 > - **Blocking form-validation errors** (missing/invalid field stopping an action) → `Kirigami.InlineMessage` (`MessageType.Warning`) anchored at the top of the form, `showCloseButton: true`, hidden again when the offending field is edited. NEVER a modal dialog or passive notification for validation.
@@ -72,9 +69,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 > - Next version, in **development**: **3.2** (branch `katalog_development`). New issues, requirements and release notes target 3.2.
 > - 3.1 is in users' hands, and bug reports arrive from **Linux, Windows and macOS**. When diagnosing a report, consider platform-specific behaviour (window manager, QSettings backend, icon theme, Qt Quick Controls style, file paths) before assuming a logic bug.
 > - Released builds store their settings in `katalog_settings.ini`; pre-release builds use `katalog3_prerelease_settings.ini` (`core/collection.cpp`). A change to what Katalog persists must stay readable for existing 3.0 and 3.1 users: state the impact on them up front.
-> - **Schema version is 3.1**, and it is **frozen**: every migration up to and including `Database::runMigration_3_1` has shipped. Do NOT edit them in place: a step added there would never reach collections already stamped 3.1. Any further schema change needs a **new versioned migration**, decided with the user first.
-> - `DatabaseManager::runMigrations` runs each migration only when the stored schema is older: a 2.12 collection runs 2.12 → 3.0, then 3.0 → 3.1, in the same open. New collections are created at 3.1. Details: `SpecVersions.md`.
-> - **3.0 has no guard against newer collections:** it opens a 3.1 collection silently (the release notes say not to do it).
+> - **Schema version in development is 3.2** (released: 3.1). Every migration up to and including `Database::runMigration_3_1` has shipped and is **frozen**: do NOT edit them in place, a step added there would never reach collections already stamped 3.1.
+> - **`Database::runMigration_3_2` is open until 3.2 is released**, then frozen. Any further schema change goes there, decided with the user first, and MUST be harmless to repeat. A collection already stamped 3.2 by a development build does not run a step added later: it needs a manual step.
+> - `DatabaseManager::runMigrations` runs each migration only when the stored schema is older: a 2.12 collection runs 2.12 → 3.0, 3.0 → 3.1, then 3.1 → 3.2, in the same open. New collections are created at 3.2. Details: `SpecVersions.md`.
+> - **3.0 and 3.1 have no guard against newer collections:** they open a collection with a newer schema silently (the release notes say not to do it; to be stated again for 3.2).
+>
+> **Steps in `runMigration_3_2` (the 3.1 → 3.2 migration, open until 3.2 is released):**
+> - Adds `device.device_archived` (0 by default, 1 = archived) when missing.
 >
 > **Steps in `runMigration_3_1` (the 3.0 → 3.1 migration, frozen):**
 > - Adds `device_mapping.mapping_target_structure` (`Mirror` by default, or `SameFolder`) when missing.
@@ -119,12 +120,11 @@ ninja translations_lrelease
 
 ## Architecture
 
-### Three-Part Structure
+### Two-Part Structure
 
 | Directory | Role |
 |-----------|------|
 | `core/` | UI-agnostic business logic, compiled as `katalog-core` static library |
-| `qt_widgets/` | K2 — Qt Widgets / KXmlGui UI, linked against `katalog-core` |
 | `qt_quick/` | K3 — Qt Quick / QML / Kirigami UI, linked against `katalog-core` |
 
 ### Core Module Organization (`core/`)
@@ -132,37 +132,22 @@ ninja translations_lrelease
 | Component | Files | Purpose |
 |-----------|-------|---------|
 | Data Models | `collection`, `device`, `catalog`, `storage`, `database` | Domain objects and SQLite persistence |
-| Search | `search`, `searchjob`, `searchjobstoppable`, `searchmanager`, `searchprogressmanager`, `searchresultsthrottler` | Search criteria, execution, cancellation, progress |
+| Search | `search`, `searchjob`, `searchjobstoppable`, `searchmanager` | Search criteria, execution, cancellation, progress |
 | Catalog Ops | `catalogjob`, `catalogjobstoppable`, `catalogmanager`, `catalogprogressmanager` | Catalog creation and updates |
-| Device Ops | `devicejobstoppable`, `devicemanager`, `deviceupdatemanager` | Device management and updates |
+| Device Ops | `deviceupdatemanager` | Device management and updates |
 | File Processing | `filemetadata`, `filetypemapping`, `parallelmetadataextractor`, `filechecksum` | Metadata extraction and checksums |
-
-### K2 UI Layer Organization (`qt_widgets/`)
-
-The main window (`mainwindow.h/cpp`) is split across multiple implementation files by tab:
-
-- `mainwindow_tab_create.cpp` - Catalog creation
-- `mainwindow_tab_search_ui.cpp` / `_pr.cpp` - Search interface and processing
-- `mainwindow_tab_device_ui.cpp` / `_pr.cpp` - Device management
-- `mainwindow_tab_explore.cpp` - Catalog exploration
-- `mainwindow_tab_statistics.cpp` - Statistics display
-- `mainwindow_tab_settings.cpp` / `_exp.cpp` - Settings and export
-- `mainwindow_tab_backup.cpp` - Backup functionality
-- `mainwindow_tab_filters.cpp` - Filter configuration
-- `mainwindow_tab_tags.cpp` - Tag management
 
 ### Key Design Patterns
 
 - **Stoppable Jobs**: Long-running operations (`*Stoppable` classes) support cancellation
 - **Progress Managers**: Dedicated `*ProgressManager` classes track operation progress
 - **Qt Model-View**: Standard item models with proxy models for filtering/sorting
-- **UI Wrappers**: `mainwindow_ui_wrapper_*.cpp` files abstract UI component access
 
 ### UI / Core Boundary — STRICT RULE
 
-The two-layer separation is enforced for future **QtQuick compatibility**. The goal is that core can be reused without modification if the UI is ever ported from Qt Widgets to QtQuick/QML.
+The two-layer separation is enforced so that `core/` can be reused without modification by other interfaces: K3 is the desktop application, and a Web and a mobile version are ambitions for later.
 
-**What belongs in `src/core/`:**
+**What belongs in `core/`:**
 - All SQL queries (`QSqlQuery`) — wrap in methods on the relevant domain class (`Catalog`, `Device`, `Collection`, `Tag`, `FileMetadata`, etc.)
 - All domain object operations: creating, inserting, updating, deleting `Device`, `Catalog`, `Storage`, `Tag`, etc. — even if they don't contain raw SQL
 - File I/O for data files
@@ -170,7 +155,7 @@ The two-layer separation is enforced for future **QtQuick compatibility**. The g
 - Domain-specific sorting/formatting logic (e.g. metadata field priority order)
 - Progress callbacks via `std::function<bool(int, int, QString)>`
 
-**What belongs in `src/` (UI layer only):**
+**What belongs in `qt_quick/` (UI layer only):**
 - Widget construction, layout, signal/slot wiring
 - `tr()` translations and all user-visible strings
 - HTML/CSS generation for display
@@ -180,11 +165,9 @@ The two-layer separation is enforced for future **QtQuick compatibility**. The g
 
 **Enforcement rules:**
 - `core/` files must **never** include Qt Widgets headers (`QWidget`, `QDialog`, `QMessageBox`, etc.)
-- `qt_widgets/mainwindow_tab_*.cpp` files must **not** contain raw `QSqlQuery` — delegate to a core method instead
-- `qt_widgets/mainwindow_tab_*.cpp` files must **not** call domain mutating methods directly (`insertDevice()`, `deleteDevice()`, `generateNextDeviceID()`, `saveDevice()`, `insertPhysicalStorageGroup()`, etc.) — wrap multi-step domain operations in a single core method
 - `qt_quick/` files must **not** contain raw `QSqlQuery` — delegate to a core method instead
 - Core methods return plain Qt value types (`QString`, `QList`, `QStringList`, `QPair`, etc.), never widget types
-- **When reviewing any `mainwindow_tab_*.cpp` method:** ask "does this touch domain objects or the database?" — if yes, it belongs in core regardless of whether it uses raw SQL
+- **When reviewing any UI method:** ask "does this touch domain objects or the database?" — if yes, it belongs in core regardless of whether it uses raw SQL
 
 **Reference implementations (established patterns):**
 - Single-row DB lookup: `Catalog::getFileChecksum(fileName, folderPath)` → `QString`
@@ -220,12 +203,10 @@ ninja
 - All pages are implemented: Selection, Search and results, Explore, Create, Devices, Backup, Statistics, Tags, Settings
 - `AppManager` carries too much orchestration logic (reconnect, settings management) that should eventually move to a core `DatabaseManager` — acceptable for now
 
-**K3 / K2 key differences:**
-- K3 uses live `reconnectToDatabase()` — no app restart needed when switching collection
-- K2 saves settings + restarts; K3 saves settings + reconnects in-place
-- Settings `.ini` keys are intentionally aligned so both versions share the same settings file
-- K3 `qt_quick/adapters/` contains QML-specific adapter classes; `core/` is shared unchanged
-- Password is stored plain-text in `.ini` (same as K2) and must be loaded back to pre-fill the Settings form
+**Settings:**
+- Live `reconnectToDatabase()`: settings are saved and the collection is reopened in place, no app restart
+- `qt_quick/adapters/` contains QML-specific adapter classes; `core/` stays UI-agnostic
+- Password is stored plain-text in `.ini` and must be loaded back to pre-fill the Settings form
 
 ## Dependencies
 
@@ -233,7 +214,7 @@ ninja
 - Core, Widgets, Gui, Sql (SQLite), Charts, Network, LinguistTools
 
 **KDE Frameworks 6:**
-- CoreAddons, XmlGui, Config, FileMetaData, Completion
+- CoreAddons, FileMetaData (core), Archive (K3); Kirigami at runtime
 
 ### KDE / KF6 Usage Rules
 
@@ -255,7 +236,7 @@ In File/Hosted mode, the data is already in the SQLite database and no pre-loadi
 
 ## Translation
 
-**30 languages** supported. Translation files in `src/translations/`. Uses Qt Linguist (lupdate/lrelease). Files compiled to `.qm` format and bundled via `translations.qrc`.
+**30 languages** supported. Translation files in `translations/`. Uses Qt Linguist (lupdate/lrelease). Files compiled to `.qm` format and bundled via `translations.qrc`.
 
 **Rules:**
 - **Do not change existing `tr()` strings** — any change breaks all 30 translations at once

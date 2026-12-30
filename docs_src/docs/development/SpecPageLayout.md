@@ -134,7 +134,7 @@ F18, PGL-C11 to C13).
 | PGL-C1 | The scrollbar's width and position are read from the running style at run time (Breeze on Linux, Fusion on Windows and macOS), never a hardcoded pixel value. | [Planned] |
 | PGL-C2 | Fitting is done by layout only (margins, available width). No item is hidden and no text is shortened to make room. | [Planned] |
 | PGL-C3 | Adds no user-visible string; no qsTr / tr change. | [Planned] |
-| PGL-C4 | K2 (qt_widgets/) is not changed. | [Planned] |
+| PGL-C4 | K2 (qt_widgets/) is not changed. | [Removed] |
 | PGL-C5 | Every K3 scrollable page uses one shared page component, qt_quick/ScrollablePageFitted.qml, carrying PGL-F1/F2; no page carries its own copy. | [Planned] |
 | PGL-C6 | A section title keeps its text (same qsTr string) and its colour: the application title colour of THM-F17 (`SpecTheme.md`), which is Kirigami.Theme.linkColor under theme id 0 and Kirigami.Theme.textColor under theme id 2; its weight follows TYP-F4. *(Amended 2026-09-30, twice: was Kirigami.Theme.linkColor under every theme.)* Only the separator changes. No core/ change, no persisted setting, no effect on existing collections or settings files, including beta testers'. | [Planned] |
 | PGL-C7 | The left margin of PGL-F10 is defined once on the Search form page and used by all six section title rows and all six section bodies; no section carries its own copy of the value. Its value is the title rows' existing margin (Kirigami.Units.smallSpacing), so the title rows do not move. | [Planned] |

@@ -178,7 +178,7 @@ allocated; this is a rejected option, not a retired requirement.
 | DAS-C2 | **New core method, needs approval.** `Collection::mountSignature()` returns a stable signature of the currently mounted volumes' root paths. Reading the mount table is a system query and belongs in `core/`, not in `AppManager`. | [Proposed] |
 | DAS-C3 | The refresh *policy* — when to check, the retained signature — lives in the K3 UI layer (`AppManager`). `core/` exposes the probe and the signature; it does not decide when they run. | [Implemented] |
 | DAS-C4 | `mountSignature()` MUST NOT query per-volume space or availability, only root paths, so an unreachable network mount is never touched by the gate itself. | [Implemented] |
-| DAS-C5 | K2 MUST NOT change other than inheriting DAS-C1 and DAS-C11. K2 is in maintenance mode and keeps its existing trigger points. | [Implemented] |
+| DAS-C5 | K2 MUST NOT change other than inheriting DAS-C1 and DAS-C11. K2 is in maintenance mode and keeps its existing trigger points. | [Removed] |
 | DAS-C6 | The refresh itself is silent — no status-bar message, no notification, no progress. Exactly **one** new translatable string is added, the Settings checkbox label `Refresh device status when returning to the application`, approved for this purpose. Its row label cell is left empty rather than introducing a second string. | [Implemented] |
 | DAS-C7 | The probe remains synchronous on the UI thread. Moving it to a worker is out of scope; DAS-F5 is what keeps the common case free. Revisit if users report freezes with network devices. | [Implemented] |
 | DAS-C8 | K3 uses the application-level activation signal (`Qt.application.state`), not a per-window one, so behaviour is unaffected by any future secondary window. | [Implemented] |

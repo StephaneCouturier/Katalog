@@ -6,9 +6,10 @@ This page documents the structure of the source repository of Katalog.
 
 All Katalog variants are consolidated into a single repository, avoiding one repo per "major version":
 
-- **Katalog 2** — QtWidgets + KF6 (maintenance: bug fixes only)
-- **Katalog 3** — QtQuick + KF6 (current version, from 3.0) see [Development Roadmap](Dev-Roadmap)
+- **Katalog 3** — QtQuick + KF6, the desktop application (from 3.0), see [Development Roadmap](Dev-Roadmap)
 - **KatalogWeb** — REST API + web frontend (future, not started)
+
+Katalog 2 (QtWidgets + KF6) was removed from the repository in 3.2 (issue #869). Its code is in the tag `v3.1`.
 
 ## Directory Structure
 
@@ -28,24 +29,11 @@ katalog/
 │   ├── database.cpp/h
 │   ├── device.cpp/h
 │   ├── search*.cpp/h
-│   ├── ...
-│   └── version.h.in
+│   └── ...
 │
 ├── docs/                          ← GitHub Pages static site (must stay at root)
 │
 ├── docs_src/                      ← sources of Pages (using Docusaurus)
-│
-├── qt_widgets/                    ← Katalog2 (QtWidgets + KF6)
-│   ├── CMakeLists.txt
-│   ├── CMakeLists_qt5.txt         ← Qt5 legacy build (kept while Qt5 release is maintained)
-│   ├── main.cpp
-│   ├── mainwindow.*
-│   ├── mainwindow_tab_*
-│   ├── mainwindow_ui_wrapper_*
-│   ├── widgets/                   ← treecombobox, etc.
-│   ├── katalog.rc                 ← Windows resource file
-│   ├── icons.qrc / images.qrc     ← resource files (icons, images)
-│   └── ...
 │
 ├── qt_quick/                      ← Katalog3 (QtQuick + KF6)
 │   ├── CMakeLists.txt
@@ -54,6 +42,8 @@ katalog/
 │   ├── adapters/                  ← QML-specific adapter classes
 │   ├── Main.qml
 │   ├── Page*.qml
+│   ├── icons.qrc / images.qrc     ← resource files (icons, images)
+│   ├── version.h.in               ← version header template
 │   └── ...
 │
 ├── web/                           ← KatalogWeb (future, undecided tech)
@@ -64,35 +54,27 @@ katalog/
 │       ├── package.json
 │       └── src/
 │
-├── translations/                  ← shared .ts/.qm files (all variants)
+├── translations/                  ← shared .ts/.qm files
 │   ├── CMakeLists.txt
 │   └── Katalog_*.ts
 │
-├── packaging/                     ← per-variant packaging
-│   └── qt_widgets/                ← desktop files, appdata, wix, etc.
-│
-├── scripts/                       ← build/deploy scripts
-│   ├── linux/
-│   └── win64/
+├── packaging/                     ← packaging files
+│   ├── linux/                     ← desktop entry, appdata, Flatpak manifest, local AppImage script
+│   └── Theme.qml
 │
 ├── external/                      ← third-party projects for integration study only
 │   │                                 (not Katalog source; never built as part of Katalog)
 │   ├── luckybackup/
 │   └── VVV-1.5-src/
 │
-├── specs/                         ← design specs, documentation sources (stays at root)
-│
-└── .github/workflows/             ← per-variant CI
-    ├── build_qt_widgets_linux.yml
-    ├── build_qt_widgets_macos.yml
-    ├── build_qt_widgets_windows.yml
-    ├── build_qt_quick_linux.yml
-    └── build_web.yml
+└── .github/workflows/             ← CI builds
+    ├── Katalog_3_Build_linux_qt6_appimage.yml
+    └── Katalog_3_Build_macOS.yml
 ```
 
 ## Root CMakeLists.txt Design
 
-Thin orchestrator — build one variant at a time, not all. `core` and `translations` are always built; variants are opt-in via CMake options (`BUILD_QT_WIDGETS` defaults to `ON`):
+Thin orchestrator: `core` and `translations` are always built, and each application has its CMake option (simplified):
 
 ```cmake
 cmake_minimum_required(VERSION 3.16)
@@ -102,14 +84,10 @@ project(Katalog LANGUAGES CXX)
 add_subdirectory(core)
 add_subdirectory(translations)
 
-# Variants — build one at a time
-option(BUILD_QT_WIDGETS "Build Katalog2 - QtWidgets/KF6 desktop" ON)
-option(BUILD_QT_QUICK   "Build Katalog3 - QtQuick/KF6 desktop"   OFF)
-option(BUILD_WEB_SERVER  "Build KatalogWeb - REST API server"    OFF)
+# User interfaces
+option(BUILD_QT_QUICK "Build Katalog3 - QtQuick/KF6 desktop" ON)
+# option(BUILD_WEB_SERVER "Build KatalogWeb - REST API server" OFF)   # future
 
-if(BUILD_QT_WIDGETS)
-    add_subdirectory(qt_widgets)
-endif()
 if(BUILD_QT_QUICK)
     add_subdirectory(qt_quick)
 endif()
@@ -120,8 +98,7 @@ endif()
 
 Build commands:
 ```bash
-cmake .. -DBUILD_QT_WIDGETS=ON    # Katalog2 (default)
-cmake .. -DBUILD_QT_QUICK=ON      # Katalog3
+cmake ..                          # Katalog3 (default)
 cmake .. -DBUILD_WEB_SERVER=ON    # REST API (future)
 ```
 
@@ -140,16 +117,12 @@ cmake .. -DBUILD_WEB_SERVER=ON    # REST API (future)
 
 5. **`external/` stays at root, never built** — contains third-party projects (`luckybackup`, `VVV-1.5-src`) used only for integration study. It is never part of the Katalog build and must not be moved into any variant directory.
 
-6. **`docs/` and `specs/` stay at root** — `docs/` is required at the repository root for GitHub Pages; `specs/` contains design documentation sources.
+6. **`docs/` stays at root** — required there for GitHub Pages. Its sources, including the specifications, are in `docs_src/`.
 
-7. **`CMakeLists_qt5.txt` lives in `qt_widgets/`** — kept until Qt5 packaging (e.g. Flathub fallback) is retired. Sits alongside the Qt6 UI CMakeLists.
-
-8. **`katalog.rc` lives in `qt_widgets/`** — Windows resource file; belongs with the UI variant that uses it.
-
-9. **File moves used `git mv`** — preserves per-file history. `git log --follow <file>` traces history across renames. GitHub's default log view does not follow renames automatically, but `git log --follow` and most IDE integrations do.
+7. **File moves used `git mv`** — preserves per-file history. `git log --follow <file>` traces history across renames. GitHub's default log view does not follow renames automatically, but `git log --follow` and most IDE integrations do.
 
 ## Notes
 
 - The `core/` library enforces strict UI independence: no QtWidgets headers, no QDialog, no QMessageBox, etc. Progress callbacks use `std::function<bool(int, int, QString)>`.
-- `version.h.in` lives in `core/` as a shared template (same macro structure for all variants), but **each variant owns its version**. The root `CMakeLists.txt` has no `VERSION`. Each variant's `CMakeLists.txt` declares `project(... VERSION x.y)` and runs `configure_file()` on the shared template, writing `version.h` into its own build output directory. `core/CMakeLists.txt` has no version number — it is an internal static library with no published API version.
+- **Each variant owns its version**, with its own `version.h.in` (Katalog 3: `qt_quick/version.h.in`). The root `CMakeLists.txt` has no `VERSION`. Each variant's `CMakeLists.txt` declares `project(... VERSION x.y)` and runs `configure_file()` on its template, writing `version.h` into its own build output directory. `core/CMakeLists.txt` has no version number — it is an internal static library with no published API version.
 - The 30 supported languages and existing translation messages should not be disrupted during restructuring.

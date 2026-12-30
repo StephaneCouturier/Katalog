@@ -68,13 +68,11 @@ KDE-aligned versioning policy that works with current major.minor approach.
 4. Automatic Dates: Build-time date generation
 
 #### Version Format
-- CMakeLists.txt: `VERSION 2.8`
-  - Katalog 3: `qt_quick/CMakeLists.txt` — `project(... VERSION 3.0)` and `KATALOG_VERSION_STRING`
-  - Katalog 2: `qt_widgets/CMakeLists.txt` — `project(... VERSION 2.13)`
-  - A pre-release version string contains `alpha` or `beta`; it makes Katalog 3 use its own pre-release settings file. The release string must contain neither.
+- `qt_quick/CMakeLists.txt`: `project(... VERSION 3.2)` and `KATALOG_VERSION_STRING`
+  - A pre-release version string contains `alpha` or `beta`; it makes Katalog use its own pre-release settings file. The release string must contain neither.
 - Date: `KATALOG_RELEASE_DATE` in `qt_quick/CMakeLists.txt` holds the target date during the development; set the actual date for the release
-- Tags: `v2.8`, `v2.9`
-- Display: "Katalog 2.8"
+- Tags: `v3.1`, `v3.2`
+- Display: "Katalog 3.2"
 
 #### Database Schema Versioning
 see [SpecVersions](SpecVersions)

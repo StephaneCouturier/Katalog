@@ -118,9 +118,10 @@ Core class managing checksum calculation, storage, verification, and retrieval.
 
 #### Calculation & Storage Methods
 
+The entry point during catalog creation/updates is `CatalogJobStoppable::extractChecksumsForFiles()` (see *Catalog Operations Integration* below).
+
 | Method | Purpose |
 |--------|---------|
-| `calculateAndStore()` | Main entry point during catalog creation/updates. Checks if enabled, verifies file exists, calculates SHA-256, stores in database. |
 | `calculateChecksum()` | Core SHA-256 calculation using Qt's `QCryptographicHash`. Uses 8 MB buffer, reports progress every 25 MB, supports cancellation. |
 | `updateFileChecksum()` | Updates single file record with checksum value and extraction timestamp. |
 | `batchUpdateFileChecksum()` | Batch updates multiple files in single transaction for performance. Uses database transaction with rollback on failure. |
@@ -136,7 +137,7 @@ Core class managing checksum calculation, storage, verification, and retrieval.
 
 | Method | Purpose |
 |--------|---------|
-| `getFileChecksum()` | Retrieves stored checksum from database for a file. |
+| `Catalog::getFileChecksum()` (`core/catalog.cpp`) | Retrieves stored checksum from database for a file. |
 | `countFilesWithChecksum()` | Returns count of files with non-null, non-empty checksums. |
 | `getAlgorithmFromString()` | Converts algorithm name string to `QCryptographicHash::Algorithm` enum. |
 

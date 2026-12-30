@@ -74,7 +74,7 @@ Ratified by the maintainer on 2026-10-10 (relayed by the main agent).
 | CEX-C4 | Progress, cancel and error messages are built with `StatusBarMessageBuilder`. No raw status string. | [Planned] |
 | CEX-C5 | The cancel cleanup for the Memory-mode export removes **only** files that this export run created. It MUST NOT remove a file that was in the chosen folder before the run. Because of CEX-F13, the folder is empty when the run starts. | [Planned] |
 | CEX-C6 | The export does not change the open collection: same mode, same connection, same collection folder, and no change to the collection or application `.ini`. Beta1/beta2 `katalog3_prerelease_settings.ini` files are unaffected. | [Planned] |
-| CEX-C7 | K2's Settings tab and its export code are not changed. K2 gains only the `catalog_filter.csv` fix through the shared core (CEX-C1). | [Planned] |
+| CEX-C7 | K2's Settings tab and its export code are not changed. K2 gains only the `catalog_filter.csv` fix through the shared core (CEX-C1). | [Removed] |
 
 ---
 

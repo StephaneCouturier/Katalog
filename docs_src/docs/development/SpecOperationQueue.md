@@ -95,7 +95,7 @@ parallelism is deferred until measurement shows scanning dominates.
 | OPQ-C4 | Exactly one operation runs at a time. The queue MUST NOT start an entry while another is running. | [Planned] |
 | OPQ-C5 | The queue lives in memory only. It is **not** persisted; closing the application discards anything waiting. | [Planned] |
 | OPQ-C6 | The queue is held in `AppManager` for this phase, consistent with where the runner already lives. It is orchestration and belongs in `core/` eventually — see the note below — but MUST NOT be moved as part of this phase. | [Planned] |
-| OPQ-C7 | K2 MUST NOT change; it keeps its current refuse-when-busy behaviour. | [Planned] |
+| OPQ-C7 | K2 MUST NOT change; it keeps its current refuse-when-busy behaviour. | [Removed] |
 | OPQ-C8 | The queue MUST behave identically in Memory, File and Hosted database modes — it schedules operations and touches no database itself. | [Planned] |
 | OPQ-C11 | Where core's stop handling makes OPQ-C4 unattainable, this phase may change **only when** `DeviceUpdateManager` declares an operation cancelled — deferring it to the catalog job's own cancellation signal instead of a fixed timer that fires inside the running job. No core method may be added, removed or renamed, and the execution model MUST NOT change (OPQ-C3). | [Planned] |
 | OPQ-C12 | The busy indicator turns only while work is actually running. During the linger of OPQ-F12 it MUST NOT turn: a turning indicator never sits beside a *Completed* line. It MUST NOT turn while an operation is paused either — a paused search is not work in progress — even though the operation's running flag is still set. | [Implemented] |

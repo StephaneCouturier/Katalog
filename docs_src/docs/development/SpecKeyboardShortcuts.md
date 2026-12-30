@@ -62,7 +62,7 @@ question, recorded in `SpecBacklogNotes.md` and not a requirement.
 | KBS-C2 | No user-visible string is added, changed or removed. | [Implemented] |
 | KBS-C3 | One press of `Esc` closes at most one layer or page. Kirigami's own handling MUST NOT also close something on the same press. *(Measured on 2026-09-24 with an offscreen QtTest probe on Qt 6.11.2 and the installed Kirigami: Kirigami does not pop a layer on `Esc` by itself.)* | [Implemented] |
 | KBS-C4 | `Esc` MUST NOT stop or cancel a running operation. It never triggers the Create page's Stop, the Backup page footer's Cancel for a running preview, or the activity panel's Stop. Closing a page leaves the work running, as `OPQ-O6` requires. | [Implemented] |
-| KBS-C5 | K2 (`qt_widgets/`) MUST NOT change. Its only shortcut remains Quit (`qt_widgets/mainwindow.cpp:127`). | [Implemented] |
+| KBS-C5 | K2 (`qt_widgets/`) MUST NOT change. Its only shortcut remains Quit (`qt_widgets/mainwindow.cpp:127`). | [Removed] |
 | KBS-C6 | `Ctrl+E` MUST call the same handler and use the same enable condition as the "Explore folder" menu entry (`pageSearchResults_column.exploreFolderRequested`, `appManager1.searchRowDeviceId(row) > 0`). It MUST NOT duplicate or reimplement the Explore opening (`SRS-C3`). It adds no user-visible string (the hint is Qt's native key text). It changes nothing in `core/` or `qt_widgets/`, creates no new file and adds no settings key. | [Implemented] |
 
 ---

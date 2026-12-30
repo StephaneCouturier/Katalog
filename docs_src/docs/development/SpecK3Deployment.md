@@ -69,8 +69,8 @@ deliberately *not* planned work (`DPL-C4`). Bundling Breeze icon files, building
 `qqc2-desktop-style` and building `frameworkintegration` were each considered
 and **not** authorised. The Windows and macOS portable bundles, **except** for
 `DPL-F5` / `DPL-C6` and the macOS rows `DPL-F6` / `DPL-C7` / `DPL-C8` / `DPL-C9`.
-Flatpak and any other downstream manifest. K2 packaging (see
-[SpecK2Deployment](SpecK2Deployment.md)). The behaviour of any dialog or page
+Flatpak and any other downstream manifest. K2 packaging
+(removed with K2 in 3.2). The behaviour of any dialog or page
 once it loads. No `qt_quick` source change is authorised by this page.
 
 ---
@@ -114,6 +114,7 @@ Observable behaviour that can be triggered and watched.
 | DPL-F5 | A packaged build — Linux AppImage, Windows portable, macOS portable — follows the host's **light/dark preference** as Qt reports it through `Qt.styleHints.colorScheme` (from the XDG desktop portal on Linux, and from the operating system on Windows and macOS). The **whole window** is consistently light or dark: Kirigami surfaces **and** the Controls (buttons, text fields, combo boxes, menus). A dark window with light controls does not satisfy this row. The colours are **Breeze Light** or **Breeze Dark**, **not** the host's own colour scheme: a dark GNOME desktop gets Breeze Dark, not Adwaita Dark. When Qt reports no preference (`Unknown` / `NoPreference`), the build is **light**. When the preference changes while Katalog runs **and Qt reports that change**, the window follows it without a restart. On a host whose preference never reaches Qt, the build stays light, and that is not a defect of this row. *(Note 2026-09-24: a host whose preference **does** reach Qt, but is misread **at startup**, is a different case from "never reaches Qt". It is recorded under *Known limitations* (Linux Mint / Cinnamon) as an upstream defect, not as a failure of this row: the build starts light there, and follows correctly from the first change of preference while it runs. Correcting the startup read inside Katalog is `THM-F13` (`SpecTheme.md`), `[Backlog]`, 3.1 candidate.)* | [Planned] |
 | DPL-F6 | The macOS K3 package loads its bundled images: icons and the combo-box indicator arrows are drawn, and launching it never prints `libpng warning: Application built with`. That line means every PNG fails to load and is a **release blocker**, like `DPL-F2`. Minimum macOS for the K3 package is **macOS 15 (Sequoia)**, Apple Silicon only. | [Planned] |
 | DPL-F7 | The Linux AppImage makes HTTPS connections whatever the host's unversioned `libssl.so` points to. It bundles OpenSSL 3 (`libssl.so.3`, `libcrypto.so.3`, plus unversioned `libssl.so` / `libcrypto.so` links to them), and the build fails if they cannot be found. Measured 2026-10-15: on a host where `libssl.so` points to LibreSSL (`libressl-devel`), Qt refused it (`Incompatible version of OpenSSL`), fell back to the `cert-only` backend, and every HTTPS request failed — the version check (`SpecVersionCheck.md`) stayed silent. | [Implemented] |
+| DPL-F8 | A published AppImage that dies before the application's own startup output on any tested desktop is a **release blocker**, not a per-desktop caveat noted in the release text, because the application cannot be started at all by anyone on that desktop. *(Carried over from `K2D-F3` of the former K2 deployment page, approved 2026-12-30.)* | [Planned] |
 
 ## Constructional requirements — *how it is built / limits / MUST-NOTs*
 
@@ -226,3 +227,4 @@ is the difference between the two.
   libpng mismatch line (check once by feeding a captured beta3 log through the
   same check).
 - **DPL-F7** — On a host whose `libssl.so` points to LibreSSL, start the AppImage with `QT_LOGGING_RULES="qt.network.ssl*=true;qt.tlsbackend*=true"`: no `Incompatible version of OpenSSL` and no `TLS initialization failed`; a version-check build lower than the latest release shows its dialog.
+- **DPL-F8** — On each tested desktop, launch the AppImage from a terminal and capture stderr: the application's own startup output appears. A run that dies before it is a release blocker.

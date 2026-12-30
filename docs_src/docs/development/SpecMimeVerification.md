@@ -60,7 +60,7 @@ busy, not queued); K2.
 | ID | Requirement | Status |
 |----|-------------|--------|
 | MIV-C1 | No `core/` change: the action uses `CatalogJobStoppable::VerifyMimeTypes`, `Catalog::loadCatalogFileListToTable` and `Catalog::saveCatalogToFile` as they exist. Progress messages use `StatusBarMessageBuilder` (`SpecProgressReport.md`). Approved 2026-10-10. | [Implemented] |
-| MIV-C2 | K2 MUST NOT change, including its Memory-mode behaviour. Approved 2026-10-10. | [Implemented] |
+| MIV-C2 | K2 MUST NOT change, including its Memory-mode behaviour. Approved 2026-10-10. | [Removed] |
 | MIV-C3 | User-visible strings are K2's, byte-for-byte, each approved on 2026-10-10: "Verify MIME types", "MIME Verification Complete", "MIME verification completed successfully.<br/>No mismatches found between file extensions and actual content.", "MIME verification completed.<br/>%1 mismatch(es) found between file extensions and actual content.<br/><br/>Report saved to:<br/>%2", "Open Report", "MIME verification failed:<br/>%1", "A device operation is already running.". K2's tooltip is not ported (K3 menu entries have none). No other new string without approval. | [Implemented] |
 
 ---

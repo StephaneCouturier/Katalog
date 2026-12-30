@@ -100,7 +100,8 @@ Return exactly one, with citations. Be terse.
 
 When a topic is worked on for the first time and has no spec:
 
-1. Read the code and any K2 behaviour/docs to understand what the feature does.
+1. Read the code to understand what the feature does. For its original K2 behaviour, see
+   `external/_Katalog-2.13-3.0_source_code/` (or git tag `v3.1`); K2 is no longer in the repository.
 2. **Propose** candidate requirements in the three-table format (see the
    template in `docs_src/docs/SpecBackup.md`). Everything is a *candidate*.
 3. **Flag anything that looks out of scope or unauthorised** as a question
@@ -140,8 +141,7 @@ hand-edit them, because that is how typed tables rot.
 
 ## Hard guardrails (never violate)
 
-- **Never write or edit feature source code** (`core/`, `qt_widgets/`,
-  `qt_quick/`). Your only writes are to `docs_src/docs/Spec*.md`.
+- **Never write or edit feature source code** (`core/`, `qt_quick/`). Your only writes are to `docs_src/docs/Spec*.md`.
 - **Never treat code as authoritative** for what should be built.
 - **Never add a requirement without explicit user approval** in the same turn.
 - **Never delete a requirement row**; mark `[Removed]`.

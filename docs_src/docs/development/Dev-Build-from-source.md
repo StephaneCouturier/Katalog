@@ -1,7 +1,7 @@
 ---
 id: Dev-Build-from-source
 title: Build from source
-description: "How to build Katalog 2 and Katalog 3 from source: libraries, cmake options, build folders, translations and documentation"
+description: "How to build Katalog from source: libraries, cmake options, build folders, translations and documentation"
 ---
 
 # Build from source
@@ -16,18 +16,18 @@ Main steps to build Katalog:
 * Install Qt6 dev libraries (via your software manager, or https://www.qt.io/download, or [Craft](https://community.kde.org/Craft) for Windows or macOS)
 * Install KF6 libraries via your software manager (or via Craft)
 * Download the source code (latest released from the katalog_master branch or under development from the katalog_development branch)
-* Choose which **variant** to build (see below)
 * Follow the command lines provided hereafter
 
 ## **Source code**
-### Variants
-One source tree produces 2 programs. The shared, UI-agnostic business logic is built
-first as a static library (`core`), and each variant links against it.
+### Structure
+The shared, UI-agnostic business logic is built first as a static library (`core`), and
+the application links against it.
 
-| Variant | cmake option | Default | Executable | Version |
-|---------|--------------|---------|------------|---------|
-| **Katalog 2** — QtWidgets / KXmlGui desktop | `BUILD_QT_WIDGETS` | `OFF` | `qt_widgets/Katalog` | 2.13 |
-| **Katalog 3** — QtQuick / QML / Kirigami desktop | `BUILD_QT_QUICK` | `ON` | `qt_quick/Katalog` | 3.0 |
+| Program | cmake option | Default | Executable |
+|---------|--------------|---------|------------|
+| **Katalog 3** — QtQuick / QML / Kirigami desktop | `BUILD_QT_QUICK` | `ON` | `qt_quick/Katalog` |
+
+Katalog 2 (QtWidgets) was removed from the source tree in 3.2. Its code is in the tag `v3.1`.
 
 ### Code Branches
 #### katalog_master
@@ -54,24 +54,17 @@ Based on instructions from: https://develop.kde.org/docs/getting-started/kirigam
 zypper install cmake kf6-extra-cmake-modules kf6-kirigami-devel kf6-ki18n-devel kf6-kcoreaddons-devel kf6-kiconthemes-devel qt6-base-devel qt6-declarative-devel qt6-quickcontrols2-devel kf6-qqc2-desktop-style
 ```
 
-#### Additional devel packages — both variants
-The root `CMakeLists.txt` resolves its dependencies before either variant is selected, so
-these are needed whichever one you build. `Qt6::Widgets`, `Charts` and `LinguistTools` are
-requested at the root even for a QtQuick-only build.
+#### Additional devel packages
+Requested by the root `CMakeLists.txt`, with `Qt6::Widgets`, `Charts` and `LinguistTools`.
 
 ```
-zypper install qt6-charts-devel qt6-linguist-devel kf6-kconfig-devel kf6-kfilemetadata-devel
+zypper install qt6-charts-devel qt6-linguist-devel kf6-kfilemetadata-devel
 ```
 
-#### Additional devel packages for Katalog 2 only
-```
-zypper install kf6-kxmlgui-devel
-```
-
-#### Additional devel packages for Katalog 3 only
-Katalog 3 needs **Qt 6.5 or later**, and adds `KF6I18n`, `KF6Archive`, and the QtCharts
-QML module on top of the common packages. Qt Charts is used twice: linked from C++
-(common, above), and imported from QML by the Statistics page.
+#### Additional devel packages for the QtQuick application
+It needs **Qt 6.5 or later**, and adds `KF6I18n`, `KF6Archive`, and the QtCharts
+QML module on top of the packages above. Qt Charts is used twice: linked from C++
+(above), and imported from QML by the Statistics page.
 
 ```
 zypper install kf6-karchive-devel qt6-charts-imports
@@ -115,19 +108,17 @@ libqt5charts5-dev qttools5-dev-tools qttools5-dev -y qt6-l10n-tools
 
 ## **Build**
 
-One folder per combination of version and build type. Create only the one you need now;
-each extra combination is added later with the same three steps and leaves the existing
+One folder per build type. Create only the one you need now;
+the other one is added later with the same three steps and leaves the existing
 folders untouched.
 
-| Combination | Folder | Result |
-|-------------|--------|--------|
-| Katalog 2 Debug | `build/Debug-QtWidgets` | `build/Debug-QtWidgets/qt_widgets/Katalog` |
-| Katalog 2 Release | `build/Release-QtWidgets` | `build/Release-QtWidgets/qt_widgets/Katalog` |
-| Katalog 3 Debug | `build/Debug-QtQuick` | `build/Debug-QtQuick/qt_quick/Katalog` |
-| Katalog 3 Release | `build/Release-QtQuick` | `build/Release-QtQuick/qt_quick/Katalog` |
+| Build type | Folder | Result |
+|------------|--------|--------|
+| Debug | `build/Debug-QtQuick` | `build/Debug-QtQuick/qt_quick/Katalog` |
+| Release | `build/Release-QtQuick` | `build/Release-QtQuick/qt_quick/Katalog` |
 
 ### 1. Set up the build dir
-From the Katalog root folder, using the folder name from the table — here Katalog 3 Debug:
+From the Katalog root folder, using the folder name from the table — here Debug:
 ```
 mkdir -p build/Debug-QtQuick
 ```
@@ -137,36 +128,24 @@ cd build/Debug-QtQuick
 ```
 
 ### 2. Configure
-Run the line for the combination whose folder you just created. `../..` points back to the
+Run the line for the build type whose folder you just created. `../..` points back to the
 Katalog root, two levels up:
 
-Katalog 2 Debug:
+Debug:
 ```
-cmake -DCMAKE_BUILD_TYPE=Debug -DBUILD_QT_WIDGETS=ON -DBUILD_QT_QUICK=OFF ../..
-```
-
-Katalog 2 Release:
-```
-cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_QT_WIDGETS=ON -DBUILD_QT_QUICK=OFF ../..
+cmake -DCMAKE_BUILD_TYPE=Debug ../..
 ```
 
-Katalog 3 Debug:
+Release:
 ```
-cmake -DCMAKE_BUILD_TYPE=Debug -DBUILD_QT_QUICK=ON -DBUILD_QT_WIDGETS=OFF ../..
-```
-
-Katalog 3 Release:
-```
-cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_QT_QUICK=ON -DBUILD_QT_WIDGETS=OFF ../..
+cmake -DCMAKE_BUILD_TYPE=Release ../..
 ```
 
-Both options are always given, so the command says plainly what it builds. Katalog 3 is
-the default (`BUILD_QT_QUICK=ON`, `BUILD_QT_WIDGETS=OFF`), so omitting them builds
-Katalog 3.
+`BUILD_QT_QUICK` is `ON` by default, so it does not need to be given.
 
 Typical configure output
 ```
-stephane@leap-dev:\~/Developments/Katalog/Source/build/Debug-QtQuick> cmake -DCMAKE_BUILD_TYPE=Debug -DBUILD_QT_QUICK=ON -DBUILD_QT_WIDGETS=OFF ../..   
+stephane@leap-dev:\~/Developments/Katalog/Source/build/Debug-QtQuick> cmake -DCMAKE_BUILD_TYPE=Debug ../..   
 -- The CXX compiler identification is GNU 15.3.0   
 -- Detecting CXX compiler ABI info   
 -- Detecting CXX compiler ABI info - done   
@@ -211,15 +190,14 @@ make
 
 The program is then at the path shown in the table above.
 
-### Adding another combination later
+### Adding the other build type later
 Repeat the three steps with a different folder name and its matching configure line. The
 folders are independent: rebuilding or deleting one never affects the others.
 
 QtCreator or other IDE:
 
 Once the first build is successful, new Katalog builds can usually be launched directly
-from your QtCreator or the IDE of your choice. Configure one kit per variant, passing
-the same `BUILD_QT_WIDGETS` / `BUILD_QT_QUICK` options as above.
+from your QtCreator or the IDE of your choice. Configure one kit per build type.
 
 ### Run
 
@@ -229,14 +207,9 @@ Straight after compiling, from inside that build folder:
 ./qt_quick/Katalog
 ```
 
-Or from the Katalog root, using the path from the table above — here Katalog 3 Debug:
+Or from the Katalog root, using the path from the table above — here Debug:
 ```
 ./build/Debug-QtQuick/qt_quick/Katalog
-```
-
-Replace the folder to run another combination, for example Katalog 2 Release:
-```
-./build/Release-QtWidgets/qt_widgets/Katalog
 ```
 
 #### Run capturing debugs in a log file
@@ -244,10 +217,9 @@ Replace the folder to run another combination, for example Katalog 2 Release:
 ./build/Debug-QtQuick/qt_quick/Katalog > debug_output.txt 2>&1
 ```
 
-Both variants can open the same collection. They share a settings file only at release:
-a pre-release Katalog 3 build (a version string containing `alpha` or `beta`) writes its
-own `katalog3_prerelease_settings.ini`, so it starts as a fresh user and never reopens the
-collection left open in Katalog 2.
+A pre-release build (a version string containing `alpha` or `beta`) writes its own
+`katalog3_prerelease_settings.ini`, so it starts as a fresh user and never reopens the
+collection left open in the released version (`katalog_settings.ini`).
 
 
 
@@ -283,9 +255,6 @@ cmake --build . --target translations_copy
 ### Memory check tool
 Use a Debug build — a Release one is optimised and gives poor stack traces. From the
 Katalog root:
-```
-valgrind --tool=memcheck --leak-check=full --track-origins=yes ./build/Debug-QtWidgets/qt_widgets/Katalog
-```
 ```
 valgrind --tool=memcheck --leak-check=full --track-origins=yes ./build/Debug-QtQuick/qt_quick/Katalog
 ```

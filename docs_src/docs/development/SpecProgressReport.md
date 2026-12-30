@@ -239,7 +239,7 @@ This section documents all status bar messages in Katalog, tracking their implem
 
 ### SEARCH OPERATIONS
 
-#### SearchProgressManager (✅ Fully Migrated)
+#### SearchProgressManager (removed in 3.2 with K2)
 
 | **Message Type** | **Example** | **Timeout** | **Uses Builder** | **Method** |
 |------------------|-------------|-------------|------------------|------------|
@@ -247,7 +247,7 @@ This section documents all status bar messages in Katalog, tracking their implem
 | Search completed | `SEARCH \| Completed \| Found: 1250` | 5000ms | ✅ | `updateFromSearchManager()` |
 | Search paused | Current message + " \| PAUSED" | none | ✅ | `updateFromSearchManager()` |
 
-**Implementation:** SearchProgressManager fully migrated to StatusBarMessageBuilder
+**Implementation:** SearchProgressManager was fully migrated to StatusBarMessageBuilder; the class was removed in 3.2 with K2
 
 
 
@@ -345,7 +345,7 @@ UPDATE | In Progress | MyDevice | Scanned: 500 of 1000 (50%)
 ### STANDARDIZATION CHECKLIST
 
 #### ✅ Completed
-- [x] SearchProgressManager fully migrated
+- [x] SearchProgressManager fully migrated (removed in 3.2 with K2)
 - [x] MainWindow::updateSearchProgress() migrated
 - [x] CatalogProgressManager in-progress messages
 - [x] Rich text support (QLabel with HTML)
@@ -464,7 +464,7 @@ QString message = StatusBarMessageBuilder()
    - Reduces translation strings: use tr("Search") instead of separate tr("SEARCH")
 
 4. **Progress Manager Updates**
-   - SearchProgressManager updated to use QLabel for rich text
+   - SearchProgressManager updated to use QLabel for rich text (removed in 3.2 with K2)
    - CatalogProgressManager updated to use QLabel for rich text
    - Both managers now support HTML-formatted messages
    - Fixed directory search progress display (shows "Evaluated" count instead of "Searching in directory")
@@ -562,7 +562,7 @@ Before proceeding with implementation, I need to understand your requirements be
    - Current pattern: running operations have no timeout, completions have 5s timeout. Keep this?
 
 4. **Progress Manager Pattern:**
-   - The existing `SearchProgressManager` and `CatalogProgressManager` work well. Should we:
+   - The existing `CatalogProgressManager` works well (`SearchProgressManager` was removed in 3.2 with K2). Should we:
      - Create a base `StatusBarProgressManager` class they inherit from?
      - Create a unified `StatusBarManager` that all components use?
      - Keep separate managers but standardize their interface?

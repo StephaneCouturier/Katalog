@@ -7,6 +7,11 @@ A specification defines what Katalog is required to do. The code is never the
 source of requirements — it may contain unauthorised or buggy behaviour. Where a
 specification and the code disagree, the specification is what was agreed.
 
+Since 3.2, Katalog 2 (K2) is no longer in the repository. Mentions of K2 in these
+pages are historical and require no work on K2; what a row requires of Katalog 3, or
+for collections saved by older versions, still applies. The K2 source is in the tag
+`v3.1`.
+
 | Page | Subject | Test plan |
 |------|---------|-----------|
 | [SpecAbout](SpecAbout.md) | ABOUT — VERSION AND SYSTEM INFORMATION | — |
@@ -38,9 +43,7 @@ specification and the code disagree, the specification is what was agreed.
 | [SpecIconButtons](SpecIconButtons.md) | ICON BUTTONS — TOOLTIPS ON ICON-ONLY BUTTONS | — |
 | [SpecImportVVV2K](SpecImportVVV2K.md) | Feature Specification: VVV2K — Full Import of a VVV Database into Katalog | — |
 | [SpecKeyboardShortcuts](SpecKeyboardShortcuts.md) | KEYBOARD SHORTCUTS | — |
-| [SpecK2Deployment](SpecK2Deployment.md) | K2 DEPLOYMENT — STARTUP OF THE LINUX APPIMAGE ON ANY DESKTOP | — |
 | [SpecK3Deployment](SpecK3Deployment.md) | K3 DEPLOYMENT — QML MODULES AND PLATFORM INTEGRATION IN PACKAGED BUILDS | — |
-| [SpecK2Divergence](SpecK2Divergence.md) | K2 DIVERGENCE — WHAT K2 WOULD NEED TO ALIGN BACK WITH K3 | — |
 | [SpecK3ParityGaps](SpecK3ParityGaps.md) | K3 PARITY GAPS — K2 FEATURES NOT YET IN K3 | — |
 | [SpecLanguages](SpecLanguages.md) | LANGUAGES — INTERFACE LANGUAGE SELECTION | — |
 | [SpecPageLayout](SpecPageLayout.md) | PAGE LAYOUT — SCROLLBAR MARGIN AND SECTION TITLES | — |

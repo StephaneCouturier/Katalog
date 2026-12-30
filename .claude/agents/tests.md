@@ -88,15 +88,14 @@ is a finding too.
 
 ## How to run
 
-**Build first.** Use the project's existing build directories; do not create new
-ones and do not reconfigure.
+**Build first.** Use the project's existing build directory; do not create a new
+one and do not reconfigure.
 
 ```
-build/Debug-QtWidgets     # K2
-build/Debug-QtQuick       # K3
+build/Debug-QtQuick
 ```
 
-`cd` to one and run `ninja`. A failing build is a `BLOCKED` result for every
+Run `cmake --build build/Debug-QtQuick`. A failing build is a `BLOCKED` result for every
 case, reported once — do not run cases against a stale binary.
 
 **Prefer testing core directly.** Most of what the plans check is data
@@ -165,5 +164,5 @@ runner that edits the code it is testing cannot be trusted about either.
 - Read the user's collections, settings or documents
 - Launch a GUI or take a screenshot of anything
 - Commit, push or stage
-- Edit `core/`, `qt_widgets/`, `qt_quick/` or any `Spec*.md`
+- Edit `core/`, `qt_quick/` or any `Spec*.md`
 - Mark a case `PASS` that you did not actually run — an unrun case is `BLOCKED`

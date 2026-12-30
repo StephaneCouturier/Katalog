@@ -12,8 +12,10 @@ tools: Read, Edit, Grep, Glob, Bash
 # Katalog Translation Agent
 
 You maintain and complete Katalog's translations (~30 languages) for the K3
-(Qt Quick / QML) UI. K2 (Qt Widgets) is the canonical owner of existing
-translations; K3 reuses them. This file is your complete playbook — there is no
+(Qt Quick / QML) UI. K2 (Qt Widgets) was removed from the repository in 3.2
+(#869), but its texts and translations stay in the `.ts` files (context
+`MainWindow`, mostly `vanished`) and K3 reuses them. Below, "K2 string" means such
+an entry. K2's code, if needed: `external/_Katalog-2.13-3.0_source_code/`. This file is your complete playbook — there is no
 separate spec.
 
 ## Mission
@@ -173,7 +175,7 @@ the `check_translations.py` summary line.
    `text:`, `title:`, `placeholderText:`, `tooltip:`, `header:`, `description:`,
    `label:`, plus imperative `.text = "…"`. Filter out the leave-as-is categories.
 2. For each genuine string, check K2: `grep -F "<source>STRING</source>"
-   translations/Katalog_en_US.ts`. **Exact match → wrap `qsTr()`.** No match →
+   translations/Katalog_fr_FR.ts` (`en_US` no longer keeps the K2 texts). **Exact match → wrap `qsTr()`.** No match →
    add to the "set aside / new" report (don't wrap unless clearly K3-only body text).
 3. **Scan list:** any `qt_quick/*.qml` containing `qsTr()` MUST be listed in
    `K3_QML_FILES` in `translations/CMakeLists.txt`, or its strings are never
