@@ -214,37 +214,6 @@ void Device::loadSubDeviceList(QString connectionName)
     }
 }
 
-void Device::getCatalogStorageID(){
-    //Retrieve device_parent_id for an item in the physical group
-    QSqlQuery queryGetCatalogStorageID(QSqlDatabase::database(m_connectionName));
-    QString queryGetCatalogStorageIDSQL = QLatin1String(R"(
-                    WITH RECURSIVE find_special AS
-                        (SELECT device_id, device_parent_id, device_name
-                        FROM device WHERE device_id = 1
-
-                        UNION ALL
-
-                        SELECT vs.device_id, vs.device_parent_id, vs.device_name
-                        FROM device AS vs
-                        INNER JOIN find_special AS fs ON vs.device_parent_id = fs.device_id)
-                    SELECT device_id
-                    FROM find_special
-                    WHERE device_name = :name
-                )");
-    queryGetCatalogStorageID.prepare(queryGetCatalogStorageIDSQL);
-    queryGetCatalogStorageID.bindValue(":name", name);
-
-    if (queryGetCatalogStorageID.exec()) {
-        if (queryGetCatalogStorageID.next()) {
-            ID = queryGetCatalogStorageID.value(0).toInt();
-        } else {
-            qWarning() << "WARNING: getCatalogStorageID failed, no record found for device_name" << name;
-        }
-    } else {
-        qWarning() << "WARNING: DEBUG: getCatalogStorageID query execution failed:" << queryGetCatalogStorageID.lastError().text();
-    }
-}
-
 void Device::generateDeviceID()
 {//Generate new ID
     if(ID==0){
@@ -833,12 +802,6 @@ Device::DeleteOperationResult Device::deleteDevice(bool askConfirmation, const U
 
     result.result = DeleteSuccess;
     return result;
-}
-
-void Device::setActiveFromString(const QString& activeStr) {
-    active = (activeStr.toLower() == "true" ||
-              activeStr == "1" ||
-              activeStr.toLower() == "yes");
 }
 
 QList<qint64> Device::updateStorageOnly(const QString& statisticsRequestSource)

@@ -825,35 +825,6 @@ bool Database::tableExists(const QString &connectionName, const QString &tableNa
     return false;
 }
 
-QStringList Database::listTables(const QString &connectionName)
-{
-    QStringList tables;
-    QSqlQuery query(QSqlDatabase::database(connectionName));
-
-    DatabaseType databaseType = getDatabaseType(connectionName);
-    QString sql;
-
-    switch(databaseType) {
-        case DatabaseType::SQLite:
-            sql = "SELECT name FROM sqlite_master WHERE type='table' ORDER BY name";
-            break;
-        case DatabaseType::MySQL:
-            sql = "SHOW TABLES";
-            break;
-        case DatabaseType::PostgreSQL:
-            sql = "SELECT tablename FROM pg_tables WHERE schemaname='public' ORDER BY tablename";
-            break;
-    }
-
-    if (query.exec(sql)) {
-        while (query.next()) {
-            tables << query.value(0).toString();
-        }
-    }
-
-    return tables;
-}
-
 QStringList Database::getTableColumns(const QString &connectionName, const QString &tableName)
 {
     QStringList columns;

@@ -77,52 +77,6 @@ void DeviceUpdateManager::processNextInQueue()
     completeOperation();
 }
 
-void DeviceUpdateManager::updateParentStorageAfterCatalogUpdate(Device *device)
-{
-    if (!device || device->parentID == 0) {
-        m_storageWasUpdated = false;
-        return;
-    }
-
-    try {
-        Device parentDevice;
-        parentDevice.ID = device->parentID;
-        parentDevice.loadDevice(m_connectionName);
-
-        if (parentDevice.type == "Storage" && parentDevice.storage) {
-
-            // Refresh physical storage space information and capture results
-            m_storageUpdateResult = parentDevice.storage->updateStorageInfo();
-
-            if (m_storageUpdateResult.wasUpdated) {
-
-                // Update device values with new storage information
-                parentDevice.totalSpace = m_storageUpdateResult.newTotalSpace;
-                parentDevice.freeSpace = m_storageUpdateResult.newFreeSpace;
-                parentDevice.dateTimeUpdated = QDateTime::currentDateTime();
-
-                // Save updated storage device
-                parentDevice.saveDevice();
-
-                // Save storage statistics
-                parentDevice.saveStatistics(parentDevice.dateTimeUpdated, "update");
-
-                // Mark that storage was successfully updated
-                m_storageWasUpdated = true;
-
-            } else {
-                m_storageWasUpdated = false;
-            }
-        } else {
-            m_storageWasUpdated = false;
-        }
-
-    } catch (const std::exception& e) {
-        qWarning() << "WARNING: Error updating parent storage device:" << e.what();
-        m_storageWasUpdated = false;
-    }
-}
-
 void DeviceUpdateManager::replaceStorageRoot(Device* storageDevice,
                                               const QString& oldRoot,
                                               const QString& newRoot,
@@ -249,44 +203,6 @@ Device* DeviceUpdateManager::createDummyDeviceFromList(const QList<Device*>& fil
     m_dummyDevice = tempDevice;
 
     return tempDevice;
-}
-
-void DeviceUpdateManager::processNextDevice()
-{
-
-    if (!shouldContinue()) {
-        handleOperationCancellation();
-        return;
-    }
-
-    // For Storage batch operations, check if there are more children to process
-    if (m_rootDevice && m_rootDevice->type == "Storage") {
-
-        // If there are unprocessed catalog children, continue processing
-        // This logic depends on how children are tracked in the recursive system
-        // For now, we'll check if all expected catalogs have been processed
-
-        int expectedCatalogs = 0;
-        if (m_rootDevice->hasSubDevice) {
-            // Count expected active catalog children
-            for (const Device& child : m_rootDevice->subDevices) {
-                if (child.type == "Catalog" && child.active) {
-                    expectedCatalogs++;
-                }
-            }
-        }
-
-
-        if (m_processedCatalogs < expectedCatalogs) {
-            return; // More catalogs to process - wait for next onCatalogOperationCompleted
-        } else {
-            completeOperation();
-            return;
-        }
-    }
-
-    // For other device types, complete immediately
-    completeOperation();
 }
 
 QString DeviceUpdateManager::currentDeviceName() const
@@ -620,12 +536,6 @@ void DeviceUpdateManager::updateVirtualDevice(Device* device)
     // Virtual devices continue to process their children in processChildren()
 }
 
-void DeviceUpdateManager::stopOperation()
-{
-    m_stopRequested.storeRelease(1);
-    handleOperationCancellation();
-}
-
 QList<qint64> DeviceUpdateManager::buildCatalogUpdateResults(Device* catalogDevice, const Storage::UpdateResult& storageResult)
 {
 
@@ -728,16 +638,6 @@ void DeviceUpdateManager::onCatalogOperationCancelled()
 
     m_waitingForCatalogCompletion = false;
     handleOperationCancellation();
-}
-
-void DeviceUpdateManager::onCatalogProgress(qint64 filesProcessed, qint64 totalFiles, const QString& currentPath)
-{
-    emit catalogProgress(filesProcessed, totalFiles, currentPath);
-}
-
-void DeviceUpdateManager::checkStopRequested()
-{
-    // Placeholder for future use
 }
 
 void DeviceUpdateManager::setCurrentDevice(Device* device)
@@ -856,17 +756,6 @@ void DeviceUpdateManager::updateRelatedDevices(Device* device)
     }
 }
 
-void DeviceUpdateManager::saveDeviceStatistics(Device* device)
-{
-    if (!device) return;
-
-    try {
-        device->saveStatistics(device->dateTimeUpdated, "update");
-    } catch (const std::exception& e) {
-        qWarning() << "WARNING: Error saving device statistics:" << e.what();
-    }
-}
-
 void DeviceUpdateManager::handleOperationError(const QString& error)
 {
 
@@ -960,14 +849,6 @@ void DeviceUpdateManager::cleanupOperation()
 
     emit operationRunningChanged();
 
-}
-
-void DeviceUpdateManager::cleanupDummyDevice()
-{
-    if (m_dummyDevice) {
-        delete m_dummyDevice;
-        m_dummyDevice = nullptr;
-    }
 }
 
 void DeviceUpdateManager::requestHardStop()
@@ -1535,72 +1416,6 @@ void DeviceUpdateManager::accumulateStorageResults(Device* catalogDevice)
     } else {
         qWarning() << "WARNING: accumulateStorageResults called for inactive catalog - this should not happen";
     }
-}
-
-void DeviceUpdateManager::initializeVirtualProcessing(Device* virtualDevice)
-{
-
-    m_currentVirtualDevice = virtualDevice;
-    m_currentVirtualChildIndex = 0;
-
-    // Build list of children to process (create copies for processing)
-    m_virtualChildrenToProcess.clear();
-    for (const Device& childDevice : virtualDevice->subDevices) {
-        Device* childPtr = new Device(childDevice);
-        childPtr->updateActiveState(m_connectionName);
-        m_virtualChildrenToProcess.append(childPtr);
-    }
-
-}
-
-void DeviceUpdateManager::completeVirtualProcessing()
-{
-
-    // Update parent numbers for the entire Virtual hierarchy
-    if (m_currentVirtualDevice) {
-        try {
-            m_currentVirtualDevice->updateParentsNumbers();
-        } catch (const std::exception& e) {
-            qWarning() << "WARNING: Error updating parent numbers:" << e.what();
-        }
-    }
-
-    // Mark operation as completed
-    m_operationRunning = false;
-    m_waitingForCatalogCompletion = false;
-
-    // Build results for Virtual device (use existing logic)
-    QList<qint64> results;
-    // Build results directly instead of calling buildVirtualResults()
-    results << 1;  // Success flag
-    results << m_totalCatalogFiles;   // Total files from all catalogs
-    results << m_totalDeltaFiles;     // Delta files
-    results << m_totalCatalogSize;    // Total size from all catalogs
-    results << m_totalDeltaSize;      // Delta size
-    results << m_updatedCatalogs;     // Updated catalogs
-    results << m_skippedCatalogs;     // Skipped catalogs
-
-    // Include accumulated storage data if available
-    if (m_virtualStorageWasUpdated) {
-        results << 1;  // Storage updated flag
-        results << m_virtualStorageUpdateResult.newUsedSpace;
-        results << m_virtualStorageUpdateResult.deltaUsedSpace;
-        results << m_virtualStorageUpdateResult.newFreeSpace;
-        results << m_virtualStorageUpdateResult.deltaFreeSpace;
-        results << m_virtualStorageUpdateResult.newTotalSpace;
-        results << m_virtualStorageUpdateResult.deltaTotalSpace;
-    } else {
-        results << 0;  // No storage updated
-        for (int i = 8; i < 14; ++i) results << 0;
-    }
-
-    emit operationCompleted(results);
-    emit operationRunningChanged();
-
-    // Cleanup
-    QTimer::singleShot(10, this, [this]() {
-        cleanupOperation();
-    });
 }
 
 void DeviceUpdateManager::processNextVirtualChild()

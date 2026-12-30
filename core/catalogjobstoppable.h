@@ -241,7 +241,6 @@ private:
     // MIME verification methods
     void extractMissingMetadata();
     void verifyMimeTypes();
-    void saveMismatchReport(const QStringList &mismatches);
     int m_mismatchCount = 0;
     QString m_reportFilePath;
     QString saveMismatchReportAndReturnPath(const QStringList &mismatches);

@@ -68,7 +68,6 @@ public:
     // File type to extension mapping
     static QStringList getExtensionsForFileType(const QString &fileType);
     static QStringList getExtensionsForCataloging(const QString &fileType);
-    static QStringList getExtensionsForSearchRegex(const QString &fileType);
 
 private:
     // Generate SQL for the Text user type

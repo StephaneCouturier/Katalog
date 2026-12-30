@@ -49,7 +49,6 @@ public:
     // ===== CONTROL INTERFACE =====
     void requestGentleStop();
     void requestHardStop();
-    void stopOperation();
 
     // ===== STATE QUERIES =====
     bool operationRunning() const { return m_operationRunning; }
@@ -107,7 +106,6 @@ private slots:
     void onCatalogOperationCompleted();
     void onCatalogOperationError(const QString& error);
     void onCatalogOperationCancelled();
-    void onCatalogProgress(qint64 filesProcessed, qint64 totalFiles, const QString& currentPath);
 
 private:
     QString m_connectionName = "defaultConnection";
@@ -127,13 +125,9 @@ private:
     void startCatalogOperation(Device* device);
 
     Device* m_currentVirtualDevice = nullptr;
-    int m_currentVirtualChildIndex = 0;
-    QList<Device*> m_virtualChildrenToProcess;
 
     // Virtual processing methods (similar to Storage batch methods)
-    void initializeVirtualProcessing(Device* virtualDevice);
     void processNextVirtualChild();
-    void completeVirtualProcessing();
 
     // ===== HIERARCHY ANALYSIS =====
     void analyzeHierarchy(Device* rootDevice);
@@ -141,16 +135,13 @@ private:
 
     // ===== CHILDREN PROCESSING =====
     void processChildren(Device* device);
-    void processNextDevice();
 
     // ===== STOP CONTROL =====
     bool shouldContinue() const;
-    void checkStopRequested();
 
     // ===== BUSINESS LOGIC =====
     void updateParentNumbers(Device* device);
     void updateRelatedDevices(Device* device);
-    void saveDeviceStatistics(Device* device);
 
     // ===== PROGRESS & STATUS =====
     void updateProgress();
@@ -162,7 +153,6 @@ private:
     void handleOperationError(const QString& error);
     void handleOperationCancellation();
     void cleanupOperation();
-    void cleanupDummyDevice();
 
     // ===== CATALOG INTEGRATION =====
     void setupCatalogManager();
@@ -170,7 +160,6 @@ private:
     void continueToNextDevice();
     void processNextInQueue();
 
-    void updateParentStorageAfterCatalogUpdate(Device* device);
     bool m_storageWasUpdated;
     Storage::UpdateResult m_storageUpdateResult;
     Storage::UpdateResult updateParentStorage(Device* catalogDevice);

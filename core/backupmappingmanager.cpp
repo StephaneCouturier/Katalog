@@ -154,11 +154,6 @@ void BackupMappingManager::bindFilterParameters(QSqlQuery& query,
 // Data Retrieval - IDs Only
 //------------------------------------------------------------------------------
 
-QList<int> BackupMappingManager::getAllMappingIds()
-{
-    return getFilteredMappingIds(MappingFilter());
-}
-
 QList<int> BackupMappingManager::getFilteredMappingIds(const MappingFilter& filter)
 {
     QList<int> ids;
@@ -221,11 +216,6 @@ MappingInfo BackupMappingManager::parseMappingFromQuery(const QSqlQuery& query)
     info.lastBackupSize            = query.value("backup_last_size").toLongLong();
 
     return info;
-}
-
-QList<MappingInfo> BackupMappingManager::getAllMappings()
-{
-    return getFilteredMappings(MappingFilter());
 }
 
 QList<MappingInfo> BackupMappingManager::getFilteredMappings(const MappingFilter& filter)
@@ -557,4 +547,3 @@ QString BackupMappingManager::exportPreviewToCsv(const QList<BackupPreviewRow> &
 
     return filePath;
 }
-

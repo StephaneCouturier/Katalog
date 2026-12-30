@@ -42,38 +42,6 @@ FileChecksum::FileChecksum(QObject *parent) : QObject(parent)
 {
 }
 //-----------------------------------------------------------------------------------------------------
-bool FileChecksum::calculateAndStore(const QString &filePath,
-                                     const QString &connectionName,
-                                     int catalogId,
-                                     QString includeChecksum)
-{
-    // Guard: If checksum disabled, return immediately
-    if (includeChecksum == Catalog::CHECKSUM_NONE) {
-        return true;  // Not an error, just skipped
-    }
-
-    // Check if file exists
-    QFileInfo fileInfo(filePath);
-    if (!fileInfo.exists() || !fileInfo.isFile()) {
-        qWarning() << "WARNING: FileChecksum::calculateAndStore - File does not exist:" << filePath;
-        return false;
-    }
-
-    // Calculate checksum
-    QString checksumValue = calculateChecksum(filePath, QCryptographicHash::Sha256);
-
-    if (checksumValue.isEmpty()) {
-        qWarning() << "WARNING: FileChecksum::calculateAndStore - Failed to calculate checksum:" << filePath;
-        return false;
-    }
-
-    // Store in database
-    return updateFileChecksum(connectionName, catalogId,
-                              fileInfo.fileName(),
-                              fileInfo.absolutePath(),
-                              checksumValue,
-                              "SHA256");
-}
 
 //-----------------------------------------------------------------------------------------------------
 QString FileChecksum::calculateChecksum(const QString &filePath,
@@ -287,25 +255,6 @@ FileChecksum::VerificationResult FileChecksum::verifyChecksum(
     result.match = (actualChecksum.toLower() == expectedChecksum.toLower());
 
     return result;
-}
-//-----------------------------------------------------------------------------------------------------
-QString FileChecksum::getFileChecksum(const QString &connectionName, int catalogId,
-                                      const QString &fileName, const QString &folderPath)
-{
-    QSqlQuery query(QSqlDatabase::database(connectionName));
-    query.prepare("SELECT checksum_sha256 FROM file "
-                  "WHERE file_catalog_id = :catalog_id "
-                  "AND file_name = :file_name "
-                  "AND file_folder_path = :folder_path");
-    query.bindValue(":catalog_id", catalogId);
-    query.bindValue(":file_name", fileName);
-    query.bindValue(":folder_path", folderPath);
-
-    if (query.exec() && query.next()) {
-        return query.value(0).toString();
-    }
-
-    return QString(); // Empty = no checksum
 }
 //-----------------------------------------------------------------------------------------------------
 int FileChecksum::countFilesWithChecksum(const QString &connectionName, int catalogId)

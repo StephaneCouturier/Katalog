@@ -61,9 +61,6 @@ public:
     // Main entry point for command line processing
     int processCommandLine(QCoreApplication &app);
 
-    // Optional: Set external collection (for compatibility)
-    void setCollection(Collection *collection);
-
     // Command line catalog operations (moved from MainWindow)
     bool cmd_updateCatalog(int deviceId, bool displayReport);
     void cmd_listGroup0Catalogs();
@@ -81,7 +78,6 @@ private slots:
 private:
     QString m_connectionName = "defaultConnection";
     QString autoDetectDatabaseMode(const QString &path);
-    QString formatDeviceIDList(const QList<int> &deviceIDs);
     // Command line parsing
     void setupCommandLineParser();
     bool parseArguments(const QCoreApplication &app);
@@ -89,16 +85,12 @@ private:
     // Search functionality
     int cmd_search();
     void sendSearchParametersFromSearchHistory(Search *search);
-    void loadLastSearchCriteria();
     void outputSearchResults();
     void outputSearchResultsStdout();
 
     // Helper methods
     bool initializeDatabase();
-    QSqlError initializeDatabaseConnection(const QString &connectionName);
-    void loadCollection();
     Device* getSelectedDevice();
-    QString generateTimestamp();
 
     // Cleanup
     void cleanup();

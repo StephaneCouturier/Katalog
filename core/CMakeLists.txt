@@ -15,8 +15,6 @@ set(CORE_HEADERS
     catalogjobstoppable.h
     catalogmanager.h
     catalogprogressmanager.h
-    devicejobstoppable.h
-    devicemanager.h
     deviceupdatemanager.h
     filemetadata.h
     filetypemapping.h
@@ -52,8 +50,6 @@ set(CORE_SOURCES
     catalogjobstoppable.cpp
     catalogmanager.cpp
     catalogprogressmanager.cpp
-    devicejobstoppable.cpp
-    devicemanager.cpp
     deviceupdatemanager.cpp
     filemetadata.cpp
     filetypemapping.cpp

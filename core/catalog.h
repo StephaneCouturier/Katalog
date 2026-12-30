@@ -98,7 +98,6 @@ public:
     };
 
     static QString normalizeSourcePath(const QString &selectedSourcePath);
-    void setSourcePath(QString selectedSourcePath);
     void updateFileCount();
     void updateTotalFileSize();
     void setDateLoaded(QDateTime dateTime);
@@ -109,7 +108,6 @@ public:
     void loadCatalog();
     void deleteCatalog();
     void saveCatalog();
-    void clearCatalogData();
 
     void loadExcludedFolders();
 
@@ -126,7 +124,6 @@ public:
 
     void loadCatalogFileListToTable(QMutex &mutex, bool &stopRequested);
     void loadFoldersToTable();
-    bool catalogNameExists();
 
     // Inserts files into this catalog (file_catalog = name, file_full_path =
     // folder/name) and their folders, duplicates ignored; rootFolder, if not
@@ -137,22 +134,9 @@ public:
                         const QList<QString> &fileDateTimes,
                         const QString        &rootFolder);
 
-    void populateFileData( const QList<QString> &fileNames,
-                           const QList<qint64>  &fileSizes,
-                           const QList<QString> &filePaths,
-                           const QList<QString> &fileDateTimes,
-                           const QList<QString> &fileCatalogs);
-
     int countFileLines(const QString &filePath);
     void getFileExtensions();
     void populateFileTypes(QMutex &mutex, bool &stopRequested);
-
-    // Update management
-    void generateTempID();
-    void moveFilesToTempID();
-    void restoreFromTempID();
-    void cleanupTempID();
-    int getTempID() const;
 
     // Split operations
     QStringList listImmediateSubdirectories() const;
@@ -233,8 +217,6 @@ private:
     QList<QString> fileDateTimes;
     QList<QString> fileCatalogs;
     QThread *workerThread;
-
-    int m_tempID = 0; // Temporary ID for update management
 
 signals:
     void loadProgress(int filesLoaded, int totalFiles);

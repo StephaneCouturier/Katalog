@@ -87,8 +87,6 @@ public:
     CatalogJobStoppable* getCurrentCatalogEngine() const;
     CatalogJobStoppable::OperationType currentOperationType() const;
 
-    QString getEffectiveCatalogID(int catalogID) const;
-    bool isCatalogBeingUpdated(int catalogID) const;
     void requestGentleStop();
     void requestHardStop();
     bool isGentleStopRequested() const { return m_gentleStopRequested.loadAcquire(); }
@@ -134,7 +132,6 @@ private:
     void setTotalFiles(qint64 total);
     void setCurrentPath(const QString &path);
     void cleanupJob();
-    void handleBatchCatalogCompletion();
     QAtomicInt m_gentleStopRequested{0};
     QAtomicInt m_hardStopRequested{0};
     int m_updatingCatalogID = 0;
@@ -176,13 +173,9 @@ public slots:
                                   const QString &databaseMode,
                                   const QString &collectionFolder);
     void stopCatalogOperation();
-    void pauseCatalogOperation();
-    void resumeCatalogOperation();
 
 private slots:
     void onJobResult(KJob *job);
-    void onJobPercent();
-    void onJobInfoMessage(KJob *job, const QString &message);
 
 signals:
     void catalogOperationRunningChanged();
@@ -196,9 +189,6 @@ signals:
     void catalogOperationCompleted();
     void catalogOperationCancelled();
     void catalogOperationError(const QString &error);
-
-    // Special progress update for status bar (like SearchManager)
-    void specialProgressUpdate(qint64 filesProcessed, qint64 totalFiles, int progressPercent, const QString &currentPath);
 
 };
 

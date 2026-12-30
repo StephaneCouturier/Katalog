@@ -101,20 +101,6 @@ public:
                                     QObject *parent = nullptr);
 
     /**
-     * @brief Generate LuckyBackup profile from all active device mappings
-     *
-     * Creates a profile file named "Katalog_<timestamp>.profile" in the
-     * default LuckyBackup profiles directory (~/.luckyBackup/profiles/).
-     *
-     * The profile includes all mappings from the device_mapping table where
-     * mapping_type = 'Backup'.
-     *
-     * @return BackupProfileResult Structure containing success status,
-     *         profile path, and error messages if any
-     */
-    BackupProfileResult generateProfile();
-
-    /**
      * @brief Generate LuckyBackup profile from specific mapping IDs
      * @param mappingIds List of device_mapping IDs to include
      * @return BackupProfileResult
@@ -126,12 +112,6 @@ public:
      * @return QString Path to ~/.luckyBackup/profiles/
      */
     static QString getDefaultProfilesDirectory();
-
-    /**
-     * @brief Check if LuckyBackup profiles directory exists and is writable
-     * @return bool True if directory exists and is writable
-     */
-    static bool isProfilesDirectoryAccessible();
 
     /**
      * @brief Create LuckyBackup profiles directory if it doesn't exist

@@ -38,12 +38,6 @@ StatusBarMessageBuilder::StatusBarMessageBuilder()
     m_formatOptions = defaultFormatOptions();
 }
 
-StatusBarMessageBuilder& StatusBarMessageBuilder::setFormatOptions(const FormatOptions& options)
-{
-    m_formatOptions = options;
-    return *this;
-}
-
 StatusBarMessageBuilder& StatusBarMessageBuilder::setOperation(const QString& operation)
 {
     m_operation = operation;
@@ -108,22 +102,6 @@ StatusBarMessageBuilder &StatusBarMessageBuilder::setTimeToCompletion(const QStr
 StatusBarMessageBuilder& StatusBarMessageBuilder::setCurrentItem(const QString& itemPath)
 {
     m_currentItem = itemPath;
-    return *this;
-}
-
-StatusBarMessageBuilder& StatusBarMessageBuilder::reset()
-{
-    m_operation.clear();
-    m_status.clear();
-    m_deviceCurrentIndex = 0;
-    m_deviceTotalCount = 0;
-    m_catalogName.clear();
-    m_processTitle.clear();
-    m_processCurrentCount = -1;
-    m_processTotalCount = -1;
-    m_results.clear();
-    m_timeToCompletion.clear();
-    m_currentItem.clear();
     return *this;
 }
 

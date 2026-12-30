@@ -195,11 +195,6 @@ void CatalogProgressManager::connectToCatalogManager(CatalogManager *catalogMana
             });
 }
 
-void CatalogProgressManager::setCurrentCatalogEngine(CatalogJobStoppable *currentCatalogEngine)
-{
-    m_currentCatalogEngine = currentCatalogEngine;
-}
-
 void CatalogProgressManager::updateFromCatalogManager()
 {
     //qDebug() << "  m_statusBar:" << (m_statusBar ? "exists" : "NULL");

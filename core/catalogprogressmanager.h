@@ -57,12 +57,6 @@ public:
     void connectToCatalogManager(CatalogManager *catalogManager);
 
     /**
-     * @brief Set the current catalog operation engine for detailed progress
-     * @param currentCatalogEngine The catalog engine being monitored
-     */
-    void setCurrentCatalogEngine(CatalogJobStoppable *currentCatalogEngine);
-
-    /**
      * @brief Set batch context for multi-catalog operations
      * @param currentIndex Current catalog being processed (1-based)
      * @param totalCatalogs Total number of catalogs in batch
@@ -91,7 +85,6 @@ signals:
 
 private:
     CatalogManager *m_catalogManager = nullptr;
-    CatalogJobStoppable *m_currentCatalogEngine = nullptr;
 
     // Batch operation context (set by DeviceUpdateManager)
     int m_batchCurrentIndex = 0;

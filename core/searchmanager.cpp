@@ -212,20 +212,6 @@ void SearchManager::onJobResult(KJob *job)
     //qDebug() << "Job cleanup finished";
 }
 //----------------------------------------------------------------------
-void SearchManager::onJobPercent()
-{
-    if (m_currentJob) {
-        unsigned long percent = m_currentJob->percent();
-        setProgress(static_cast<int>(percent));
-    }
-}
-//----------------------------------------------------------------------
-void SearchManager::onJobInfoMessage(KJob *job, const QString &message)
-{
-    Q_UNUSED(job);
-    setStatus(message);
-}
-//----------------------------------------------------------------------
 void SearchManager::onCatalogLoadingStarted(const QString &catalogName)
 {
     setCurrentCatalogName(catalogName);

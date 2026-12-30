@@ -46,12 +46,6 @@ class FileChecksum : public QObject
 public:
     explicit FileChecksum(QObject *parent = nullptr);
 
-    // Main calculation and storage method
-    static bool calculateAndStore(const QString &filePath,
-                                  const QString &connectionName,
-                                  int catalogId,
-                                  QString includeChecksum);
-
     // Calculate checksum without storing (for testing/preview)
     static QString calculateChecksum(const QString &filePath,
                                      QCryptographicHash::Algorithm algorithm,
@@ -89,10 +83,6 @@ public:
                                              QCryptographicHash::Algorithm algorithm,
                                              std::function<void(qint64, qint64)> progressCallback = nullptr);
 
-    // Helper to get checksum from DB
-    static QString getFileChecksum(const QString &connectionName, int catalogId,
-                                   const QString &fileName, const QString &folderPath);
-
     // Count files with checksums in a catalog
     static int countFilesWithChecksum(const QString &connectionName, int catalogId);
 
@@ -114,9 +104,6 @@ public:
         std::function<void(int, int, const QString&)> progressCallback = nullptr
         );
 
-signals:
-    void checksumCalculated(const QString &filePath);
-    void calculationError(const QString &filePath, const QString &error);
 };
 
 #endif // FILECHECKSUM_H

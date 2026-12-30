@@ -56,11 +56,6 @@ BackupProfileGenerator::BackupProfileGenerator(const QString& connectionName,
 // Public Methods - Profile Generation
 //------------------------------------------------------------------------------
 
-BackupProfileResult BackupProfileGenerator::generateProfile()
-{
-    return generateProfile(QList<int>()); // Empty list = all mappings
-}
-
 BackupProfileResult BackupProfileGenerator::generateProfile(const QList<int>& mappingIds)
 {
     BackupProfileResult result;
@@ -115,25 +110,6 @@ BackupProfileResult BackupProfileGenerator::generateProfile(const QList<int>& ma
 QString BackupProfileGenerator::getDefaultProfilesDirectory()
 {
     return getUserHomeDirectory() + "/.luckyBackup/profiles";
-}
-
-bool BackupProfileGenerator::isProfilesDirectoryAccessible()
-{
-    QDir dir(getDefaultProfilesDirectory());
-    if (!dir.exists()) {
-        return false;
-    }
-
-    // Check if writable by attempting to create a test file
-    QString testPath = getDefaultProfilesDirectory() + "/.test_write";
-    QFile testFile(testPath);
-    bool writable = testFile.open(QIODevice::WriteOnly);
-    if (writable) {
-        testFile.close();
-        testFile.remove();
-    }
-
-    return writable;
 }
 
 bool BackupProfileGenerator::ensureProfilesDirectoryExists()

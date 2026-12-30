@@ -401,28 +401,6 @@ void Search::prepareSearchPatterns()
     }
 }
 
-QStringList Search::getExtensionsForFileType(const QString &fileType)
-{
-    if (fileType.toLower() == "none") {
-        // "none" type represents extensionless files - return empty list
-        return QStringList();
-    }
-
-    // Initialize FileMetadata cache if needed
-    FileMetadata::initializeExtensionTypeCache();
-
-    QStringList extensions;
-    const auto& cache = FileMetadata::getExtensionToTypeCache();
-
-    for (auto it = cache.begin(); it != cache.end(); ++it) {
-        if (it.value() == fileType.toLower()) {
-            extensions.append(it.key());
-        }
-    }
-
-    return extensions;
-}
-
 void Search::setMultipliers()
 {
     // Define a size multiplier depending on the size unit selected
@@ -1112,12 +1090,6 @@ void Search::initializeProgressTracking(Device *selectedDevice)
 
     // Initialize progress with 0
     emit searchProgress(0);
-}
-
-void Search::updateProgress(int increment)
-{
-    totalFilesProcessed += increment;
-    emit searchProgress(totalFilesProcessed);
 }
 
 QString Search::mapSearchInToInternal(const QString& dbValue)

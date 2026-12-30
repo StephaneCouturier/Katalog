@@ -126,7 +126,6 @@ public:
 
     // Utility methods
     static bool tableExists(const QString &connectionName, const QString &tableName);
-    static QStringList listTables(const QString &connectionName); // Make DB-aware
 
     // Updates per Version
     static QSqlError runMigration_2_6(const QString &connectionName);

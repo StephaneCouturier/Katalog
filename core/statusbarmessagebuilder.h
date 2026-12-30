@@ -83,13 +83,6 @@ public:
     StatusBarMessageBuilder();
 
     /**
-     * @brief Set formatting options
-     * @param options Format options to apply
-     * @return Reference to this builder for chaining
-     */
-    StatusBarMessageBuilder& setFormatOptions(const FormatOptions& options);
-
-    /**
      * @brief Set the operation name (e.g., "SEARCH", "UPDATE", "EXPLORE")
      * @param operation Operation name (will be translated by caller)
      * @return Reference to this builder for chaining
@@ -180,12 +173,6 @@ public:
      * Displays the path/filename being processed
      */
     StatusBarMessageBuilder& setCurrentItem(const QString& itemPath);
-
-    /**
-     * @brief Reset all values to defaults
-     * @return Reference to this builder for chaining
-     */
-    StatusBarMessageBuilder& reset();
 
     /**
      * @brief Build the final formatted message

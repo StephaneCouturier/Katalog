@@ -118,8 +118,6 @@ private:
     static QVariantMap processImageMetadata(const KFileMetaData::PropertyMultiMap &properties);
     static QVariantMap processVideoMetadata(const KFileMetaData::PropertyMultiMap &properties);
     static QVariantMap processAudioMetadata(const KFileMetaData::PropertyMultiMap &properties);
-    static QVariantMap extractExtendedMetadata(const KFileMetaData::PropertyMultiMap &properties);
-    static QString convertMetadataToJson(const QVariantMap &extendedMetadata);
 
     // Cache members
     static QHash<QString, QString> s_extensionToTypeCache;
@@ -139,9 +137,6 @@ private:
                                         const QString &mimeType,
                                         const QVariantMap &metadata);
 
-signals:
-    void metadataExtracted(const QString &filePath);
-    void extractionError(const QString &filePath, const QString &error);
 };
 
 #endif // FILEMETADATA_H

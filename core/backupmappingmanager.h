@@ -170,9 +170,7 @@ public:
                                   QObject *parent = nullptr);
 
     // Query methods
-    QList<int> getAllMappingIds();
     QList<int> getFilteredMappingIds(const MappingFilter& filter);
-    QList<MappingInfo> getAllMappings();
     QList<MappingInfo> getFilteredMappings(const MappingFilter& filter);
     MappingInfo getMappingById(int mappingId);
 

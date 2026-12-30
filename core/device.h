@@ -162,7 +162,6 @@ public:
         // Archive (true) or restore a device, on all its rows (SpecDeviceArchive.md
         // DAR-F3). False when not allowed: DAR-F16, F17, F32, F35.
         bool setArchived(bool value);
-        void getCatalogStorageID();
         void generateDeviceID();
         void insertDevice();
         void saveDevice();
@@ -170,7 +169,6 @@ public:
         // file name) equal to the device name after a rename; call it after saveDevice() (SpecStorageIdentity.md STI-F14).
         void writeNameCopies(const QString &databaseMode);
         void saveStatistics(QDateTime dateTime, QString requestSource);
-        void setActiveFromString(const QString& activeStr);
 
         DeleteOperationResult deleteDevice(bool askConfirmation = true,
                                            const UpdateCallbacks* callbacks = nullptr);

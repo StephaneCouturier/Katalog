@@ -172,18 +172,6 @@ QStringList FileTypeMapping::getExtensionsForCataloging(const QString &fileType)
     return wildcardExtensions;
 }
 
-QStringList FileTypeMapping::getExtensionsForSearchRegex(const QString &fileType)
-{
-    QStringList extensions = getExtensionsForFileType(fileType.toLower());
-    QStringList regexExtensions;
-
-    for (const QString &ext : extensions) {
-        regexExtensions << QString("*.%1$").arg(ext);
-    }
-
-    return regexExtensions;
-}
-
 QString FileTypeMapping::getSQLforMimeTypesAsText()
 {
     // Use the static field - automatically uses current selection

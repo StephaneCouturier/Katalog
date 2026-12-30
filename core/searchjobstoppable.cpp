@@ -64,14 +64,6 @@ SearchJobStoppable::~SearchJobStoppable()
     //qDebug() << "SearchJobStoppable destructor complete";
 }
 //----------------------------------------------------------------------
-QString getEffectiveCatalogIDForSearch(int catalogID, CatalogManager* catalogManager)
-{
-    if (catalogManager && catalogManager->isCatalogBeingUpdated(catalogID)) {
-        return catalogManager->getEffectiveCatalogID(catalogID);
-    }
-    return QString::number(catalogID);
-}
-//----------------------------------------------------------------------
 void SearchJobStoppable::setDatabaseConnection(const QString &connectionName)
 {
     m_connectionName = connectionName;

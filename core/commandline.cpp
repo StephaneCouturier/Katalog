@@ -354,14 +354,6 @@ int CommandLineHandler::processCommandLine(QCoreApplication &app)
     }
 }
 
-void CommandLineHandler::setCollection(Collection *coll)
-{
-    // This method allows external setting of collection (for compatibility)
-    if (collection == nullptr) {
-        collection = coll;
-    }
-}
-
 bool CommandLineHandler::initializeDatabase()
 {
     // Initialize collection object
@@ -591,184 +583,6 @@ bool CommandLineHandler::initializeDatabase()
     }
 
     return true;
-}
-
-QSqlError CommandLineHandler::initializeDatabaseConnection(const QString &connectionName)
-{
-    // Load database settings (similar to MainWindow::initializeDatabase)
-    QSettings settings(collection->settingsFilePath, QSettings::IniFormat);
-    collection->databaseMode = settings.value("Settings/databaseMode").toString();
-    collection->databaseFilePath = settings.value("Settings/DatabaseFilePath").toString();
-    collection->databaseHostName = settings.value("Settings/databaseHostName").toString();
-    collection->databaseName = settings.value("Settings/databaseName").toString();
-    collection->databasePort = settings.value("Settings/databasePort").toInt();
-    collection->databaseUserName = settings.value("Settings/databaseUserName").toString();
-    collection->databasePassword = settings.value("Settings/databasePassword").toString();
-
-    // Set defaults if values are not provided
-    if (collection->databaseMode.isEmpty())
-        collection->databaseMode = "Memory";
-
-    // Prepare database based on selected mode
-    QSqlDatabase db;
-
-    if (collection->databaseMode == "Memory") {
-        db = QSqlDatabase::addDatabase("QSQLITE", connectionName);
-        db.setDatabaseName(":memory:");
-    }
-    else if (collection->databaseMode == "File") {
-        QFile databaseFile(collection->databaseFilePath);
-        if (!databaseFile.exists()) {
-            return QSqlError("Database file not found", collection->databaseFilePath, QSqlError::ConnectionError);
-        }
-        else {
-            db = QSqlDatabase::addDatabase("QSQLITE", connectionName);
-            db.setDatabaseName(collection->databaseFilePath);
-        }
-    }
-    else if (collection->databaseMode == "Hosted") {
-        QString driver;
-        if (collection->databaseType == "PostgreSQL") {
-            driver = "QPSQL";
-        } else {
-            driver = "QMYSQL";  // Default to MySQL
-        }
-
-        db = QSqlDatabase::addDatabase(driver, connectionName);
-        db.setHostName(collection->databaseHostName);
-        db.setDatabaseName(collection->databaseName);
-        db.setPort(collection->databasePort);
-        db.setUserName(collection->databaseUserName);
-        db.setPassword(collection->databasePassword);
-    }
-
-    // Open the database connection
-    if (!db.open()) {
-        return db.lastError();
-    }
-
-    return QSqlError();
-}
-
-void CommandLineHandler::loadCollection()
-{
-    if (verbose) {
-        QTextStream stdout_stream(stdout);
-        stdout_stream << "Loading collection..." << Qt::endl;
-
-        // Debug: Check database connection
-        QSqlDatabase db = QSqlDatabase::database(m_connectionName);
-        stdout_stream << "Database is open: " << (db.isOpen() ? "Yes" : "No") << Qt::endl;
-        stdout_stream << "Database type: " << db.driverName() << Qt::endl;
-        stdout_stream << "Database name: " << db.databaseName() << Qt::endl;
-
-        // Check if tables exist
-        QStringList tables = db.tables();
-        stdout_stream << "Available tables: " << tables.join(", ") << Qt::endl;
-    }
-
-    bool loaded = collection->load();
-
-    if (verbose) {
-        QTextStream stdout_stream(stdout);
-        if (loaded) {
-            stdout_stream << "Collection loaded successfully (defaults created)" << Qt::endl;
-        } else {
-            stdout_stream << "Collection loaded from existing data" << Qt::endl;
-        }
-
-        // Debug: Check if device table has any data
-        QSqlDatabase db = QSqlDatabase::database(m_connectionName);
-        if (db.isOpen()) {
-            QSqlQuery debugQuery(db);
-            if (debugQuery.exec("SELECT COUNT(*) FROM device")) {
-                if (debugQuery.next()) {
-                    int deviceCount = debugQuery.value(0).toInt();
-                    stdout_stream << "Total devices in database: " << deviceCount << Qt::endl;
-                } else {
-                    stdout_stream << "Failed to get device count: " << debugQuery.lastError().text() << Qt::endl;
-                }
-            } else {
-                stdout_stream << "Failed to execute device count query: " << debugQuery.lastError().text() << Qt::endl;
-            }
-
-            if (debugQuery.exec("SELECT COUNT(*) FROM device WHERE device_type = 'Catalog'")) {
-                if (debugQuery.next()) {
-                    int catalogCount = debugQuery.value(0).toInt();
-                    stdout_stream << "Total catalogs in database: " << catalogCount << Qt::endl;
-                } else {
-                    stdout_stream << "Failed to get catalog count: " << debugQuery.lastError().text() << Qt::endl;
-                }
-            } else {
-                stdout_stream << "Failed to execute catalog count query: " << debugQuery.lastError().text() << Qt::endl;
-            }
-        } else {
-            stdout_stream << "Database is not open!" << Qt::endl;
-        }
-    }
-}
-
-void CommandLineHandler::loadLastSearchCriteria()
-{
-    // NOTE: This method is for Step 2, but keeping it for compatibility
-    // For Step 1, we don't actually load from search history
-
-    if (verbose) {
-        QTextStream stdout_stream(stdout);
-        stdout_stream << "loadLastSearchCriteria() called (Step 1: not used)" << Qt::endl;
-    }
-
-    // FIXED: Use searchEngine instead of undefined 'search' variable
-    if (!searchEngine) {
-        if (verbose) {
-            QTextStream stdout_stream(stdout);
-            stdout_stream << "No search engine available for loading criteria" << Qt::endl;
-        }
-        return;
-    }
-
-    // Load criteria from the last search in the search history
-    searchEngine->loadSearchHistoryCriteria(m_connectionName);
-
-    // Check if any search criteria were loaded
-    QSqlQuery query(QSqlDatabase::database(m_connectionName));
-    QString querySQL = QLatin1String(R"(
-        SELECT date_time, text_phrase, search_catalog_checked, search_directory_checked
-        FROM search
-        ORDER BY date_time DESC
-        LIMIT 1
-    )");
-    query.prepare(querySQL);
-    query.exec();
-
-    if (query.next()) {
-        QString dateTime = query.value(0).toString();
-        QString searchText = query.value(1).toString();
-        bool catalogsChecked = query.value(2).toBool();
-        bool directoriesChecked = query.value(3).toBool();
-
-        if (verbose) {
-            QTextStream stdout_stream(stdout);
-            stdout_stream << "Loaded search criteria from: " << dateTime << Qt::endl;
-            // Terms are stored joined with '\n'; quote each so the entry stays
-            // on one line (SpecSearchList.md SRL-C9).
-            QStringList quotedTerms;
-            const QStringList terms = searchText.split(QLatin1Char('\n'), Qt::SkipEmptyParts);
-            for (const QString &term : terms) {
-                const QString trimmed = term.trimmed();
-                if (!trimmed.isEmpty())
-                    quotedTerms << QLatin1Char('"') + trimmed + QLatin1Char('"');
-            }
-            stdout_stream << "Search text: " << quotedTerms.join(QLatin1String(", ")) << Qt::endl;
-            stdout_stream << "Search in catalogs: " << (catalogsChecked ? "Yes" : "No") << Qt::endl;
-            stdout_stream << "Search in directories: " << (directoriesChecked ? "Yes" : "No") << Qt::endl;
-        }
-    } else {
-        if (verbose) {
-            QTextStream stdout_stream(stdout);
-            stdout_stream << "No previous search found in history" << Qt::endl;
-        }
-    }
 }
 
 void CommandLineHandler::sendSearchParametersFromSearchHistory(Search *search)
@@ -1411,19 +1225,6 @@ void CommandLineHandler::handleSearchProgress(int filesProcessed)
     }
 }
 
-QString CommandLineHandler::formatDeviceIDList(const QList<int> &deviceIDs)
-{
-    if (deviceIDs.isEmpty()) {
-        return "[]";
-    }
-
-    QStringList stringList;
-    for (int id : deviceIDs) {
-        stringList << QString::number(id);
-    }
-    return "[" + stringList.join(", ") + "]";
-}
-
 void CommandLineHandler::outputSearchResults()
 {
     Search* currentSearch = searchManager->getCurrentSearch();
@@ -1515,11 +1316,6 @@ void CommandLineHandler::outputSearchResultsStdout()
     stdout_stream << Qt::endl;
     stdout_stream << "Total: " << currentSearch->filesFoundNumber << " files, "
                   << currentSearch->filesFoundTotalSize << " bytes" << Qt::endl;
-}
-
-QString CommandLineHandler::generateTimestamp()
-{
-    return QDateTime::currentDateTime().toString("yyyyMMdd_hhmmss");
 }
 
 QString CommandLineHandler::autoDetectDatabaseMode(const QString &path)

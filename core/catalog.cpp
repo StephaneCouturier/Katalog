@@ -148,10 +148,6 @@ QString Catalog::normalizeSourcePath(const QString &selectedSourcePath)
 
     return normalizedPath;
 }
-void Catalog::setSourcePath(QString selectedSourcePath)
-{
-    sourcePath = normalizeSourcePath(selectedSourcePath);
-}
 void Catalog::updateFileCount()
 {
     QSqlQuery query(QSqlDatabase::database(m_connectionName));
@@ -367,35 +363,6 @@ void Catalog::saveCatalog()
     query.bindValue(":catalog_include_sub_dir", includeSubDir);
     query.bindValue(":catalog_source_type", sourceType);
     query.exec();
-}
-
-void Catalog::clearCatalogData()
-{
-
-    // Clear files from database (use catalog ID, not name)
-    QString deleteFilesSQL = "DELETE FROM file WHERE file_catalog_id = :file_catalog_id";
-    QSqlQuery query(QSqlDatabase::database(m_connectionName));
-    query.prepare(deleteFilesSQL);
-    query.bindValue(":file_catalog_id", ID);  // Use ID, not name
-
-    if (!query.exec()) {
-        qWarning() << "WARNING: Error clearing catalog files:" << query.lastError().text();
-    } else {
-    }
-
-    // Clear folders from database (use catalog ID, not name)
-    QString deleteFoldersSQL = "DELETE FROM folder WHERE folder_catalog_id = :folder_catalog_id";
-    query.prepare(deleteFoldersSQL);
-    query.bindValue(":folder_catalog_id", ID);  // Use ID, not name
-
-    if (!query.exec()) {
-        qWarning() << "WARNING: Error clearing catalog folders:" << query.lastError().text();
-    } else {
-    }
-
-    // Reset counters
-    fileCount = 0;
-    totalFileSize = 0;
 }
 
 bool Catalog::updateCatalogFileHeaders(QString databaseMode)
@@ -962,27 +929,6 @@ void Catalog::loadFoldersToTable()
     }
 }
 
-bool Catalog::catalogNameExists()
-{
-    QSqlQuery query(QSqlDatabase::database(m_connectionName));
-    QString querySQL = QLatin1String(R"(
-                                    SELECT COUNT(*)
-                                    FROM   catalog
-                                    WHERE  catalog_id = :catalog_id
-                                )");
-
-    query.prepare(querySQL);
-    query.bindValue(":catalog_id", ID);
-
-    if (!query.exec()) {
-        // Handle SQL error
-        return false;
-    }
-
-    query.next();
-    return query.value(0).toInt() > 0;
-}
-
 void Catalog::insertFileList(const QList<QString> &fileNamesToInsert,
                              const QList<QString> &folderPaths,
                              const QList<qint64>  &fileSizesToInsert,
@@ -1026,26 +972,6 @@ void Catalog::insertFileList(const QList<QString> &fileNamesToInsert,
         folderQuery.bindValue(":folder",     rootFolder);
         folderQuery.exec();
     }
-}
-
-void Catalog::populateFileData( const QList<QString> &cfileName,
-                                const QList<qint64>  &cfileSize,
-                                const QList<QString> &cfilePath,
-                                const QList<QString> &cfileDateTime,
-                                const QList<QString> &cfileCatalog)
-{
-    fileNames.clear();
-    fileNames = cfileName;
-    fileSizes.clear();
-    fileSizes = cfileSize;
-    filePaths.clear();
-    filePaths = cfilePath;
-    fileDateTimes.clear();
-    fileDateTimes = cfileDateTime;
-    fileCatalogs.clear();
-    fileCatalogs = cfileCatalog;
-
-    return;
 }
 
 void Catalog::getFileExtensions()
@@ -1395,133 +1321,7 @@ int Catalog::countFileLines(const QString &filePath)
     return 0;
 }
 
-void Catalog::generateTempID()
-{
-    m_tempID = ID + 999999;
-}
 
-void Catalog::moveFilesToTempID()
-{
-    if (m_tempID == 0) {
-        qWarning() << "WARNING: Temp ID not generated before moving files";
-        return;
-    }
-
-
-    // Move files to temp ID
-    QSqlQuery moveFilesQuery(QSqlDatabase::database(m_connectionName));
-    QString moveFilesSQL = "UPDATE file SET file_catalog_id = :temp_id WHERE file_catalog_id = :catalog_id";
-    moveFilesQuery.prepare(moveFilesSQL);
-    moveFilesQuery.bindValue(":temp_id", m_tempID);
-    moveFilesQuery.bindValue(":catalog_id", ID);
-
-    if (!moveFilesQuery.exec()) {
-        qWarning() << "WARNING: Error moving files to temp ID:" << moveFilesQuery.lastError().text();
-        return;
-    }
-
-
-    // Move folders to temp ID
-    QSqlQuery moveFoldersQuery(QSqlDatabase::database(m_connectionName));
-    QString moveFoldersSQL = "UPDATE folder SET folder_catalog_id = :temp_id WHERE folder_catalog_id = :catalog_id";
-    moveFoldersQuery.prepare(moveFoldersSQL);
-    moveFoldersQuery.bindValue(":temp_id", m_tempID);
-    moveFoldersQuery.bindValue(":catalog_id", ID);
-
-    if (!moveFoldersQuery.exec()) {
-        qWarning() << "WARNING: Error moving folders to temp ID:" << moveFoldersQuery.lastError().text();
-        return;
-    }
-
-}
-
-void Catalog::restoreFromTempID()
-{
-    if (m_tempID == 0) {
-        return;
-    }
-
-
-    // Delete any current files first (partial new scan)
-    QSqlQuery deleteCurrentQuery(QSqlDatabase::database(m_connectionName));
-    QString deleteCurrentSQL = "DELETE FROM file WHERE file_catalog_id = :catalog_id";
-    deleteCurrentQuery.prepare(deleteCurrentSQL);
-    deleteCurrentQuery.bindValue(":catalog_id", ID);
-    deleteCurrentQuery.exec();
-
-    QSqlQuery deleteCurrentFoldersQuery(QSqlDatabase::database(m_connectionName));
-    QString deleteCurrentFoldersSQL = "DELETE FROM folder WHERE folder_catalog_id = :catalog_id";
-    deleteCurrentFoldersQuery.prepare(deleteCurrentFoldersSQL);
-    deleteCurrentFoldersQuery.bindValue(":catalog_id", ID);
-    deleteCurrentFoldersQuery.exec();
-
-    // Restore files from temp ID
-    QSqlQuery restoreFilesQuery(QSqlDatabase::database(m_connectionName));
-    QString restoreFilesSQL = "UPDATE file SET file_catalog_id = :catalog_id WHERE file_catalog_id = :temp_id";
-    restoreFilesQuery.prepare(restoreFilesSQL);
-    restoreFilesQuery.bindValue(":catalog_id", ID);
-    restoreFilesQuery.bindValue(":temp_id", m_tempID);
-
-    if (!restoreFilesQuery.exec()) {
-        qWarning() << "WARNING: Error restoring files from temp ID:" << restoreFilesQuery.lastError().text();
-        return;
-    }
-
-
-    // Restore folders from temp ID
-    QSqlQuery restoreFoldersQuery(QSqlDatabase::database(m_connectionName));
-    QString restoreFoldersSQL = "UPDATE folder SET folder_catalog_id = :catalog_id WHERE folder_catalog_id = :temp_id";
-    restoreFoldersQuery.prepare(restoreFoldersSQL);
-    restoreFoldersQuery.bindValue(":catalog_id", ID);
-    restoreFoldersQuery.bindValue(":temp_id", m_tempID);
-
-    if (!restoreFoldersQuery.exec()) {
-        qWarning() << "WARNING: Error restoring folders from temp ID:" << restoreFoldersQuery.lastError().text();
-        return;
-    }
-
-
-    m_tempID = 0; // Reset temp ID
-}
-
-void Catalog::cleanupTempID()
-{
-    if (m_tempID == 0) {
-        return;
-    }
-
-
-    // Delete temp files
-    QSqlQuery deleteTempQuery(QSqlDatabase::database(m_connectionName));
-    QString deleteTempSQL = "DELETE FROM file WHERE file_catalog_id = :temp_id";
-    deleteTempQuery.prepare(deleteTempSQL);
-    deleteTempQuery.bindValue(":temp_id", m_tempID);
-
-    if (!deleteTempQuery.exec()) {
-        qWarning() << "WARNING: Error deleting temp files:" << deleteTempQuery.lastError().text();
-        return;
-    }
-
-
-    // Delete temp folders
-    QSqlQuery deleteTempFoldersQuery(QSqlDatabase::database(m_connectionName));
-    QString deleteTempFoldersSQL = "DELETE FROM folder WHERE folder_catalog_id = :temp_id";
-    deleteTempFoldersQuery.prepare(deleteTempFoldersSQL);
-    deleteTempFoldersQuery.bindValue(":temp_id", m_tempID);
-
-    if (!deleteTempFoldersQuery.exec()) {
-        qWarning() << "WARNING: Error deleting temp folders:" << deleteTempFoldersQuery.lastError().text();
-        return;
-    }
-
-
-    m_tempID = 0; // Reset temp ID
-}
-
-int Catalog::getTempID() const
-{
-    return m_tempID;
-}
 
 //----------------------------------------------------------------------
 // Split operations

@@ -906,33 +906,6 @@ void CatalogJobStoppable::verifyMimeTypes()
     emit mimeVerificationCompleted(m_mismatchCount, m_reportFilePath);
 }
 
-void CatalogJobStoppable::saveMismatchReport(const QStringList &mismatches)
-{
-    // Save to a report file in the collection folder
-    QString reportPath = m_collectionFolder + "/mime_mismatches_" +
-                         m_device->catalog->name + "_" +
-                         QDateTime::currentDateTime().toString("yyyyMMdd_hhmmss") + ".txt";
-
-    QFile reportFile(reportPath);
-    if (reportFile.open(QIODevice::WriteOnly | QIODevice::Text)) {
-        QTextStream stream(&reportFile);
-        stream << "MIME Type Verification Report\n";
-        stream << "Catalog: " << m_device->catalog->name << "\n";
-        stream << "Date: " << QDateTime::currentDateTime().toString() << "\n";
-        stream << "Total mismatches: " << mismatches.size() << "\n";
-        stream << "=====================================\n\n";
-
-        for (const QString &mismatch : mismatches) {
-            stream << mismatch << "\n";
-        }
-
-        reportFile.close();
-        qInfo() << "Mismatch report saved to:" << reportPath;
-    } else {
-        qWarning() << "WARNING: Failed to save mismatch report to:" << reportPath;
-    }
-}
-
 void CatalogJobStoppable::extractMissingMetadata()
 {
 

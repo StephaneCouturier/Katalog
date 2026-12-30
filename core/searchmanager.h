@@ -88,8 +88,6 @@ public slots:
 
 private slots:
     void onJobResult(KJob *job);
-    void onJobPercent();
-    void onJobInfoMessage(KJob *job, const QString &message);
     void onCatalogLoadingStarted(const QString &catalogName);
     void onCatalogLoadingFinished();
 
@@ -102,10 +100,8 @@ signals:
     void searchCancelled();
     void searchError(const QString &error);
 
-    void specialProgressUpdate(int specialValue);  // For -1, -2, -3, -4 values
     void catalogLoadingStarted(const QString &catalogName);
     void catalogLoadingFinished();
-    void searchInterrupted();
 };
 
 #endif // SEARCHMANAGER_H

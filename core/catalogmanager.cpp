@@ -219,28 +219,6 @@ void CatalogManager::stopCatalogOperation()
 
 }
 
-void CatalogManager::pauseCatalogOperation()
-{
-    if (!m_currentJob || m_isPaused) {
-        return;
-    }
-
-    if (m_currentJob->suspend()) {
-        m_isPaused = true;
-    }
-}
-
-void CatalogManager::resumeCatalogOperation()
-{
-    if (!m_currentJob || !m_isPaused) {
-        return;
-    }
-
-    if (m_currentJob->resume()) {
-        m_isPaused = false;
-    }
-}
-
 CatalogJobStoppable* CatalogManager::getCurrentCatalogEngine() const
 {
     if (m_currentJob) {
@@ -355,20 +333,6 @@ void CatalogManager::onJobResult(KJob *job)
 
 }
 
-void CatalogManager::onJobPercent()
-{
-    if (m_currentJob) {
-        unsigned long percent = m_currentJob->percent();
-        setProgress(static_cast<int>(percent));
-    }
-}
-
-void CatalogManager::onJobInfoMessage(KJob *job, const QString &message)
-{
-    Q_UNUSED(job);
-    setStatus(message);
-}
-
 void CatalogManager::setCatalogOperationRunning(bool running)
 {
     if (m_catalogOperationRunning != running) {
@@ -437,54 +401,6 @@ void CatalogManager::cleanupJob()
     }
 }
 
-void CatalogManager::handleBatchCatalogCompletion()
-{
-
-    if (!m_inBatchMode) return;
-
-    // Check hard stop before the gentle stop
-    if (m_hardStopRequested.loadAcquire()) {
-
-        // For batch operations, hard stop = gentle stop (finish current, then stop)
-        // Calculate remaining active catalogs that were never processed
-        int remainingActiveCatalogs = m_batchCatalogs.size() - m_batchCurrentIndex - 1;
-        if (remainingActiveCatalogs > 0) {
-            m_skippedCatalogs += remainingActiveCatalogs;
-        }
-
-        QList<qint64> earlyStopList;
-        earlyStopList << 1 << m_globalUpdateTotalFiles << m_globalUpdateDeltaFiles
-                      << m_globalUpdateTotalSize << m_globalUpdateDeltaSize
-                      << m_updatedCatalogs << m_skippedCatalogs;
-        for (int i = 7; i < 14; ++i) earlyStopList << 0;
-
-        m_hardStopRequested.storeRelease(0);  // Reset flag
-        return;
-    }
-
-    if (m_gentleStopRequested.loadAcquire()) {
-
-        // Calculate remaining active catalogs that were never processed
-        int remainingActiveCatalogs = m_batchCatalogs.size() - m_batchCurrentIndex - 1;
-        if (remainingActiveCatalogs > 0) {
-            m_skippedCatalogs += remainingActiveCatalogs;
-        }
-
-        QList<qint64> earlyStopList;
-        earlyStopList << 1 << m_globalUpdateTotalFiles << m_globalUpdateDeltaFiles
-                      << m_globalUpdateTotalSize << m_globalUpdateDeltaSize
-                      << m_updatedCatalogs << m_skippedCatalogs;
-        for (int i = 7; i < 14; ++i) earlyStopList << 0;
-
-        m_gentleStopRequested.storeRelease(0);
-        return;
-    }
-
-    // Just handle global statistics update and batch progression
-    m_updatedCatalogs++; // Assume success if we got here
-    m_batchCurrentIndex++;
-}
-
 void CatalogManager::requestHardStop()
 {
     m_hardStopRequested.storeRelease(1);
@@ -515,19 +431,4 @@ void CatalogManager::setOperationPhase(OperationPhase phase)
                                        : QString("UNKNOWN(%1)").arg(currentPhaseIndex);
 
     }
-}
-
-QString CatalogManager::getEffectiveCatalogID(int catalogID) const
-{
-    // During update, show old data (temp ID) for searches to maintain stable results
-    if (m_catalogUpdateInProgress && catalogID == m_updatingCatalogID) {
-        // Return temp ID if we're updating this catalog
-        return QString::number(catalogID + 999999);
-    }
-    return QString::number(catalogID);
-}
-
-bool CatalogManager::isCatalogBeingUpdated(int catalogID) const
-{
-    return m_catalogUpdateInProgress && catalogID == m_updatingCatalogID;
 }

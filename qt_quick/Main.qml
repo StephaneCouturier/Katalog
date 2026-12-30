@@ -1964,14 +1964,23 @@ Kirigami.ApplicationWindow {
         title: "Katalog"
         modal: true
         anchors.centerIn: parent
-        width: Math.min(460, root.width - Kirigami.Units.largeSpacing * 4)
+        // Text aligned with the window title; the table adds 2 px around itself
+        leftPadding: Kirigami.Units.largeSpacing - 2
+        rightPadding: Kirigami.Units.largeSpacing - 2
+        // As wide as the longest name or path, within the window; the extra gridUnits
+        // leave room for the vertical scroll bar. Longer texts wrap, never scroll sideways.
+        width: Math.min(Math.max(460, Math.ceil(devUpdateReportLabel.implicitWidth)
+                                      + leftPadding + rightPadding + Kirigami.Units.gridUnit * 2),
+                        root.width - Kirigami.Units.largeSpacing * 4)
         height: Math.min(implicitHeight, root.height - Kirigami.Units.largeSpacing * 4)
         contentItem: Controls.ScrollView {
             id: devUpdateReportScrollView
             clip: true
+            contentWidth: availableWidth
             Controls.Label {
+                id: devUpdateReportLabel
                 width: devUpdateReportScrollView.availableWidth
-                wrapMode: Text.WordWrap
+                wrapMode: Text.Wrap
                 textFormat: Text.RichText
                 text: devUpdateReportDialog.reportsText(devUpdateReportDialog.reports)
             }

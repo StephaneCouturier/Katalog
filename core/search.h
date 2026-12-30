@@ -223,7 +223,6 @@ public:
     qint64 totalFilesProcessed = 0;
     qint64 estimatedTotalFiles = 0; //for percentage calculation
     void initializeProgressTracking(Device *selectedDevice);
-    void updateProgress(int increment);
     int progressRefreshRate = 1000;
 
     // Device objects for differences
@@ -284,9 +283,6 @@ public:
     FileTypeMapping::UserFileType getFileType2Category() const {
         return selectedUserFileType;
     }
-protected:
-    static QStringList getExtensionsForFileType(const QString &fileType);
-
 private:
     QString m_connectionName = "defaultConnection";
 
