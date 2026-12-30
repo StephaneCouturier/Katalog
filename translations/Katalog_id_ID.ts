@@ -4,15 +4,15 @@
 <context>
     <name>AppManager</name>
     <message>
-        <location filename="../qt_quick/appmanager.cpp" line="+257"/>
+        <location filename="../qt_quick/appmanager.cpp" line="+259"/>
         <location line="+120"/>
         <location line="+14"/>
-        <location line="+5607"/>
+        <location line="+5702"/>
         <source>Search</source>
         <translation>Cari</translation>
     </message>
     <message>
-        <location line="-5737"/>
+        <location line="-5832"/>
         <source>Stopped</source>
         <translation>Dihentikan</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+106"/>
-        <location line="+3959"/>
+        <location line="+4054"/>
         <source>Evaluated</source>
         <translation>Dievaluasi</translation>
     </message>
     <message>
-        <location line="-4087"/>
+        <location line="-4182"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+105"/>
@@ -45,7 +45,7 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+91"/>
-        <location line="+2675"/>
+        <location line="+2770"/>
         <location line="+804"/>
         <location line="+26"/>
         <location line="+20"/>
@@ -68,8 +68,8 @@
         <translation>Sedang berlangsung</translation>
     </message>
     <message>
-        <location line="-5608"/>
-        <location line="+4675"/>
+        <location line="-5703"/>
+        <location line="+4770"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Selesai</translation>
     </message>
     <message>
-        <location line="-5147"/>
+        <location line="-5242"/>
         <source>Empty database path provided</source>
         <translation>Alur basis data kosong diberikan</translation>
     </message>
@@ -128,9 +128,9 @@
         <translation type="vanished">hasil_pencarian</translation>
     </message>
     <message>
-        <location line="+352"/>
+        <location line="+442"/>
         <location line="+4"/>
-        <location line="+67"/>
+        <location line="+72"/>
         <location line="+1493"/>
         <location line="+1157"/>
         <source>Search Results</source>
@@ -802,7 +802,7 @@ Pilih nama lain.</translation>
 <context>
     <name>Catalog</name>
     <message>
-        <location filename="../core/catalog.cpp" line="+132"/>
+        <location filename="../core/catalog.cpp" line="+120"/>
         <source>Name</source>
         <translation>Nama</translation>
     </message>
@@ -827,7 +827,7 @@ Pilih nama lain.</translation>
         <translation>Katalog</translation>
     </message>
     <message>
-        <location line="+1544"/>
+        <location line="+1344"/>
         <source>root</source>
         <translation>root</translation>
     </message>
@@ -860,37 +860,31 @@ Pilih nama lain.</translation>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2922"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
-        <translation>Folder ini berisi file koleksi mode Memori, tetapi Anda saat ini dalam mode File.&lt;br/&gt;Beralih ke mode Memori atau pilih folder lain.</translation>
+        <translation type="vanished">Folder ini berisi file koleksi mode Memori, tetapi Anda saat ini dalam mode File.&lt;br/&gt;Beralih ke mode Memori atau pilih folder lain.</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>This folder contains File mode collection files, but you are currently in Memory mode.&lt;br/&gt;Switch to File mode or select a different folder.</source>
-        <translation>Folder ini berisi file koleksi mode File, tetapi Anda saat ini dalam mode Memori.&lt;br/&gt;Beralih ke mode File atau pilih folder lain.</translation>
+        <translation type="vanished">Folder ini berisi file koleksi mode File, tetapi Anda saat ini dalam mode Memori.&lt;br/&gt;Beralih ke mode File atau pilih folder lain.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>This folder contains user data and is not suitable for a collection.&lt;br/&gt;Collections should be stored in dedicated folders to avoid mixing with personal files.</source>
-        <translation>Folder ini berisi data pengguna dan tidak cocok untuk koleksi.&lt;br/&gt;Koleksi harus disimpan dalam folder khusus untuk menghindari bercampur dengan file pribadi.</translation>
+        <translation type="vanished">Folder ini berisi data pengguna dan tidak cocok untuk koleksi.&lt;br/&gt;Koleksi harus disimpan dalam folder khusus untuk menghindari bercampur dengan file pribadi.</translation>
     </message>
 </context>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1704"/>
         <source>Name</source>
-        <translation>Nama</translation>
+        <translation type="vanished">Nama</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Type</source>
-        <translation>Tipe</translation>
+        <translation type="vanished">Tipe</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Device ID</source>
-        <translation>ID Peranti</translation>
+        <translation type="vanished">ID Peranti</translation>
     </message>
 </context>
 <context>
@@ -1161,30 +1155,30 @@ Pilih nama lain.</translation>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+150"/>
+        <location line="+159"/>
         <source>Yes</source>
         <translation>Ya</translation>
     </message>
     <message>
-        <location line="-497"/>
+        <location line="-506"/>
         <location line="+107"/>
         <location line="+250"/>
-        <location line="+963"/>
+        <location line="+980"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Batal</translation>
     </message>
     <message>
-        <location line="-1598"/>
+        <location line="-1615"/>
         <location line="+116"/>
         <location line="+116"/>
         <location line="+179"/>
-        <location line="+207"/>
+        <location line="+216"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location line="-551"/>
+        <location line="-560"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Selamat datang di Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Sepertinya ini adalah kali pertama berjalan.&lt;br/&gt;&lt;br/&gt;Pengaturan berikut telah diterapkan:&lt;br/&gt; - Bahasa: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tema: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Anda dapat mengubahnya di halaman %3.</translation>
     </message>
@@ -1231,42 +1225,42 @@ Pilih nama lain.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+962"/>
+        <location line="+971"/>
         <source>Selection</source>
         <translation>Pilihan</translation>
     </message>
     <message>
-        <location line="-952"/>
-        <location line="+1366"/>
+        <location line="-961"/>
+        <location line="+1383"/>
         <source>Devices</source>
         <translation>Peranti</translation>
     </message>
     <message>
-        <location line="-1361"/>
-        <location line="+1462"/>
+        <location line="-1378"/>
+        <location line="+1479"/>
         <source>Explore</source>
         <translation>Jelajahi</translation>
     </message>
     <message>
-        <location line="-1452"/>
-        <location line="+1773"/>
+        <location line="-1469"/>
+        <location line="+1790"/>
         <source>Backup</source>
         <translation>Backup</translation>
     </message>
     <message>
-        <location line="-1768"/>
-        <location line="+1725"/>
+        <location line="-1785"/>
+        <location line="+1742"/>
         <source>Statistics</source>
         <translation>Statistik</translation>
     </message>
     <message>
-        <location line="-1720"/>
-        <location line="+1742"/>
+        <location line="-1737"/>
+        <location line="+1759"/>
         <source>Tags</source>
         <translation>Tag</translation>
     </message>
     <message>
-        <location line="-1729"/>
+        <location line="-1746"/>
         <source>Documentation</source>
         <translation>Dokumentasi</translation>
     </message>
@@ -1366,12 +1360,12 @@ Pilih nama lain.</translation>
         <location line="+96"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+149"/>
+        <location line="+158"/>
         <source>No</source>
         <translation>Tidak</translation>
     </message>
     <message>
-        <location line="-466"/>
+        <location line="-475"/>
         <source>Do you want to &lt;b&gt;archive&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Apakah Anda ingin &lt;b&gt;mengarsipkan&lt;/b&gt; peranti %1 ini?&lt;br/&gt;&lt;br/&gt;Nama: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1556,7 +1550,7 @@ Pilih nama lain.</translation>
         <translation>Katalog aktif yang dipilih diperbarui.</translation>
     </message>
     <message>
-        <location line="+56"/>
+        <location line="+65"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1565,7 +1559,7 @@ Ini bisa berarti sumber kosong atau peranti tidak terpasang ke folder ini.
 Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     </message>
     <message>
-        <location line="+1058"/>
+        <location line="+1069"/>
         <source>Folders</source>
         <translation>Folder</translation>
     </message>
@@ -1580,14 +1574,14 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Semua file dalam folder target yang sama</translation>
     </message>
     <message>
-        <location line="-1961"/>
-        <location line="+1198"/>
+        <location line="-1981"/>
+        <location line="+1207"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>Cari</translation>
     </message>
     <message>
-        <location line="-1026"/>
+        <location line="-1035"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Selamat datang di Katalog 3. Berita, pertanyaan, dan masukan dibagikan di diskusi proyek:</translation>
     </message>
@@ -1597,7 +1591,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>1- Pilih seluruh drive atau folder, &lt;br/&gt;2- pilih opsi, dan &lt;br/&gt;3- klik &apos;Buat&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+677"/>
+        <location line="+686"/>
         <source>Name</source>
         <translation>Nama</translation>
     </message>
@@ -1623,13 +1617,13 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     </message>
     <message>
         <location line="+7"/>
-        <location line="+116"/>
+        <location line="+124"/>
         <location line="+263"/>
         <source>Stop</source>
         <translation>Stop</translation>
     </message>
     <message>
-        <location line="-372"/>
+        <location line="-380"/>
         <source>Reset</source>
         <translation>Reset</translation>
     </message>
@@ -1641,7 +1635,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location line="-342"/>
         <location line="+350"/>
-        <location line="+39"/>
+        <location line="+47"/>
         <location line="+108"/>
         <location line="+43"/>
         <location line="+174"/>
@@ -1660,7 +1654,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
 </translation>
     </message>
     <message>
-        <location line="-890"/>
+        <location line="-898"/>
         <source>Copy version and system information</source>
         <translation>Salin informasi versi dan sistem</translation>
     </message>
@@ -1725,7 +1719,12 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Hasil</translation>
     </message>
     <message>
-        <location line="+54"/>
+        <location line="+6"/>
+        <source>Select</source>
+        <translation>Pilih</translation>
+    </message>
+    <message>
+        <location line="+56"/>
         <source>All active</source>
         <translation>Semua aktif</translation>
     </message>
@@ -1758,8 +1757,8 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Gagal membuat katalog: </translation>
     </message>
     <message>
-        <location line="-1607"/>
-        <location line="+1591"/>
+        <location line="-1624"/>
+        <location line="+1608"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Buat</translation>
@@ -1828,7 +1827,17 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Salin File</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+17"/>
+        <source>Move %1 selected result(s) to %2?</source>
+        <translation>Pindahkan %1 hasil yang dipilih ke %2?</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Copy %1 selected result(s) to %2?</source>
+        <translation>Salin %1 hasil yang dipilih ke %2?</translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Move all %1 result(s) to %2?</source>
         <translation>Pindahkan semua %1 hasil ke %2?</translation>
     </message>
@@ -2019,8 +2028,8 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation type="vanished">Koleksi ini dibuat dengan Katalog versi %1, yang sudah tidak didukung.&lt;br/&gt;&lt;br/&gt;Untuk mengonversinya, buka dulu dengan Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Pilih folder koleksi yang berbeda.</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
-        <location line="+164"/>
+        <location filename="../core/catalogprogressmanager.cpp" line="+126"/>
+        <location line="+159"/>
         <source>Metadata Extracted</source>
         <translation>Metadata diekstrak</translation>
     </message>
@@ -2096,14 +2105,14 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
         <location line="+617"/>
-        <location line="+287"/>
+        <location line="+194"/>
         <location line="+270"/>
         <source>No device or catalog configured</source>
         <translation>Tidak ada peranti atau katalog yang dikonfigurasi</translation>
     </message>
     <message>
-        <location line="-1136"/>
-        <location filename="../core/catalogmanager.cpp" line="+287"/>
+        <location line="-1043"/>
+        <location filename="../core/catalogmanager.cpp" line="+265"/>
         <source>Catalog operation failed: %1</source>
         <translation>Operasi katalog gagal: %1</translation>
     </message>
@@ -2128,7 +2137,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Gagal mengkueri berkas untuk verifikasi MIME</translation>
     </message>
     <message>
-        <location line="+284"/>
+        <location line="+191"/>
         <source>Failed to query files for metadata extraction</source>
         <translation>Gagal mengkueri berkas untuk ekstraksi metadata</translation>
     </message>
@@ -2144,42 +2153,36 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Menyimpan</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-170"/>
+        <location filename="../core/catalogprogressmanager.cpp" line="-165"/>
         <location line="+67"/>
-        <location line="+151"/>
+        <location line="+146"/>
         <source>Indexed</source>
         <translation>Diindeks</translation>
     </message>
     <message>
-        <location line="-210"/>
-        <location line="+154"/>
-        <location filename="../core/searchjobstoppable.cpp" line="+441"/>
+        <location line="-205"/>
+        <location line="+149"/>
+        <location filename="../core/searchjobstoppable.cpp" line="+433"/>
         <source>File Types Updated</source>
         <translation>Jenis berkas diperbarui</translation>
     </message>
     <message>
-        <location line="-170"/>
-        <location line="+157"/>
+        <location line="-165"/>
+        <location line="+152"/>
         <source>Counted</source>
         <translation>Dihitung</translation>
     </message>
     <message>
-        <location filename="../core/searchprogressmanager.cpp" line="+85"/>
         <source>Paused</source>
-        <translation>Dijeda</translation>
+        <translation type="vanished">Dijeda</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location line="+24"/>
-        <location line="+18"/>
-        <location line="+34"/>
         <source>Evaluated</source>
-        <translation>Dievaluasi</translation>
+        <translation type="vanished">Dievaluasi</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-107"/>
-        <location filename="../core/deviceupdatemanager.cpp" line="+166"/>
-        <location filename="../core/searchprogressmanager.cpp" line="-13"/>
+        <location line="-102"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="+120"/>
         <source>Completed</source>
         <translation>Selesai</translation>
     </message>
@@ -2194,19 +2197,18 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     </message>
     <message>
         <location line="+18"/>
-        <location line="+154"/>
+        <location line="+149"/>
         <location filename="../core/searchjobstoppable.cpp" line="+38"/>
         <source>Loaded</source>
         <translation>Dimuat</translation>
     </message>
     <message>
         <location line="-24"/>
-        <location filename="../core/searchprogressmanager.cpp" line="-98"/>
         <source>In Progress</source>
         <translation>Sedang berlangsung</translation>
     </message>
     <message>
-        <location line="-36"/>
+        <location line="-31"/>
         <source>Stopped</source>
         <translation>Dihentikan</translation>
     </message>
@@ -2388,7 +2390,7 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation type="vanished">Lengkap diperluas</translation>
     </message>
     <message>
-        <location filename="../core/device.cpp" line="+806"/>
+        <location filename="../core/device.cpp" line="+723"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
         <translation>Apakah Anda ingin &lt;span style=&apos;color: red&apos;;&gt;menghapus&lt;/span&gt; peranti %1 ini?</translation>
     </message>
@@ -2417,12 +2419,12 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation type="vanished">Operasi peranti sudah berjalan.</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="+901"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="+828"/>
         <source>Operation cancelled</source>
         <translation>Operasi dibatalkan</translation>
     </message>
     <message>
-        <location line="-934"/>
+        <location line="-861"/>
         <source>Invalid storage device</source>
         <translation>Peranti penyimpanan tidak valid</translation>
     </message>
@@ -2442,12 +2444,12 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation>Operasi sudah berjalan</translation>
     </message>
     <message>
-        <location line="+674"/>
+        <location line="+609"/>
         <source>Operation failed: %1</source>
         <translation>Operasi gagal: %1</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+130"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Menghentikan setelah katalog saat ini selesai...</translation>
     </message>
@@ -2456,11 +2458,8 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location filename="../core/searchprogressmanager.cpp" line="-1"/>
-        <location line="+53"/>
-        <location line="+45"/>
         <source>Search</source>
-        <translation>Cari</translation>
+        <translation type="vanished">Cari</translation>
     </message>
     <message>
         <source>Search for files or folders</source>
@@ -2637,11 +2636,8 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation type="vanished">Tampilkan/Sembunyikan Katalog dengan hasil</translation>
     </message>
     <message>
-        <location filename="../core/searchprogressmanager.cpp" line="-80"/>
-        <location line="+69"/>
-        <location line="+32"/>
         <source>Files found</source>
-        <translation>File ditemukan</translation>
+        <translation type="vanished">File ditemukan</translation>
     </message>
     <message>
         <source>0</source>
@@ -2674,8 +2670,8 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
-        <location line="+72"/>
-        <location filename="../core/deviceupdatemanager.cpp" line="-847"/>
+        <location line="+67"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-774"/>
         <source>Update</source>
         <translation>Perbarui</translation>
     </message>
@@ -2837,9 +2833,9 @@ Apakah Anda tetap ingin menyimpannya (katalog akan kosong)?</translation>
         <translation type="vanished">dan semua subfolder</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
+        <location filename="../core/catalogprogressmanager.cpp" line="-145"/>
         <location line="+76"/>
-        <location line="+72"/>
+        <location line="+67"/>
         <source>Create</source>
         <translation>Buat</translation>
     </message>
@@ -4952,9 +4948,6 @@ ke sampah?</translation>
     </message>
     <message>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
-        <location filename="../core/searchprogressmanager.cpp" line="-101"/>
-        <location line="+69"/>
-        <location line="+31"/>
         <source>Folders found</source>
         <translation>Folder ditemukan</translation>
     </message>
@@ -5087,7 +5080,7 @@ ke sampah?</translation>
         <translation type="vanished">Ketidakcocokan versi skema. Impor dibatalkan. (%1)</translation>
     </message>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-803"/>
+        <location filename="../core/collectionimporter.cpp" line="+901"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Tidak ada koleksi sumber yang terbuka.</translation>
@@ -5097,7 +5090,7 @@ ke sampah?</translation>
         <translation type="vanished">Perbarui koleksi</translation>
     </message>
     <message>
-        <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
+        <location filename="../core/statusbarmessagebuilder.cpp" line="+214"/>
         <source>Catalog %1 of %2</source>
         <translation>Katalog %1 dari %2</translation>
     </message>
@@ -5134,12 +5127,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke folder sumber.</translation>
     </message>
     <message>
-        <location filename="../core/catalogmanager.cpp" line="-216"/>
+        <location filename="../core/catalogmanager.cpp" line="-194"/>
         <source>Invalid catalog configuration</source>
         <translation>Konfigurasi katalog tidak valid</translation>
     </message>
     <message>
-        <location line="+270"/>
+        <location line="+248"/>
         <location line="+1"/>
         <source>Catalog operation failed with exception</source>
         <translation>Operasi katalog gagal dengan pengecualian</translation>
@@ -5185,7 +5178,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
         <translation>Gagal mengonfirmasi transaksi pembaruan</translation>
     </message>
     <message>
-        <location line="+461"/>
+        <location line="+377"/>
         <source>No previously imported devices found from this source</source>
         <translation>Tidak ditemukan peranti yang sebelumnya diimpor dari sumber ini</translation>
     </message>
@@ -7439,7 +7432,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
 <context>
     <name>PageSearchResultsForm</name>
     <message>
-        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+253"/>
+        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+264"/>
         <source>%1 duplicate(s) found</source>
         <translation>%1 duplikat ditemukan</translation>
     </message>
@@ -7490,19 +7483,29 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
     </message>
     <message>
         <location line="+1"/>
-        <location line="+1037"/>
+        <location line="+1116"/>
         <source>Open with</source>
         <translation>Buka dengan</translation>
     </message>
     <message>
-        <location line="-1036"/>
-        <location line="+951"/>
-        <location line="+56"/>
+        <location line="-1115"/>
+        <location line="+1025"/>
+        <location line="+61"/>
         <source>Verify Checksums</source>
         <translation>Verifikasi checksum</translation>
     </message>
     <message>
-        <location line="-434"/>
+        <location line="-1026"/>
+        <source>Run process on selected results</source>
+        <translation>Jalankan proses pada hasil yang dipilih</translation>
+    </message>
+    <message>
+        <location line="+54"/>
+        <source>%1 selected</source>
+        <translation>%1 dipilih</translation>
+    </message>
+    <message>
+        <location line="+509"/>
         <location line="+53"/>
         <source>Calculate Checksum</source>
         <translation>Hitung checksum</translation>
@@ -7518,18 +7521,38 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
         <translation>Checksum</translation>
     </message>
     <message>
-        <location line="+202"/>
+        <location line="+226"/>
         <source>Catalogs with results</source>
         <translation>Katalog dengan hasil</translation>
     </message>
     <message>
         <location line="+75"/>
-        <location line="+55"/>
+        <location line="+60"/>
         <source>Include Metadata</source>
         <translation>Sertakan Metadata</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="-46"/>
+        <source>Move %1 selected result(s) to trash?</source>
+        <translation>Pindahkan %1 hasil yang dipilih ke tempat sampah?</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Permanently delete %1 selected result(s)? This cannot be undone.</source>
+        <translation>Hapus %1 hasil yang dipilih secara permanen? Ini tidak dapat dibatalkan.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Calculate and verify checksums for %1 selected result(s)?</source>
+        <translation>Hitung dan verifikasi checksum untuk %1 hasil yang dipilih?</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Include metadata for %1 selected result(s)?</source>
+        <translation>Sertakan metadata untuk %1 hasil yang dipilih?</translation>
+    </message>
+    <message>
+        <location line="+54"/>
         <location line="+99"/>
         <source>Select the path</source>
         <translation>Pilih alur</translation>
@@ -7570,14 +7593,14 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
         <translation>OK</translation>
     </message>
     <message>
-        <location line="-1082"/>
-        <location line="+640"/>
-        <location line="+307"/>
+        <location line="-1161"/>
+        <location line="+690"/>
+        <location line="+331"/>
         <source>Move to Trash</source>
         <translation>Pindah ke Sampah</translation>
     </message>
     <message>
-        <location line="-1098"/>
+        <location line="-1172"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Peranti tidak aktif. Peranti mungkin terputus, atau alurnya mungkin telah berubah.</translation>
@@ -7594,22 +7617,27 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
     </message>
     <message>
         <location line="+2"/>
-        <location line="+778"/>
+        <location line="+828"/>
         <source>Delete</source>
         <translation>Hapus</translation>
     </message>
     <message>
-        <location line="-721"/>
+        <location line="-770"/>
         <source>Run process on all results</source>
         <translation>Jalankan proses pada semua hasil</translation>
     </message>
     <message>
-        <location line="-184"/>
+        <location line="-185"/>
         <source>Exported to: %1</source>
         <translation>Diekspor ke: %1</translation>
     </message>
     <message>
-        <location line="+194"/>
+        <location line="-149"/>
+        <source>%1 selected result(s) are hidden</source>
+        <translation>%1 hasil yang dipilih disembunyikan</translation>
+    </message>
+    <message>
+        <location line="+346"/>
         <source>Export failed — no results or write error</source>
         <translation>Ekspor gagal — tidak ada hasil atau kesalahan penulisan</translation>
     </message>
@@ -7624,7 +7652,7 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
         <translation>Ekspor gagal — tidak ada hasil atau kesalahan basis data</translation>
     </message>
     <message>
-        <location line="+372"/>
+        <location line="+419"/>
         <source>(no selection)</source>
         <translation>(tidak ada pilihan)</translation>
     </message>
@@ -7694,8 +7722,8 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
         <translation type="vanished">Hitung Checksum (SHA-256)</translation>
     </message>
     <message>
-        <location line="-680"/>
-        <location line="+734"/>
+        <location line="-730"/>
+        <location line="+784"/>
         <location line="+47"/>
         <source>File not found or could not be read</source>
         <translation>Berkas tidak ditemukan atau tidak dapat dibaca</translation>
@@ -7787,12 +7815,12 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
     <message>
         <location line="+5"/>
         <location line="+57"/>
-        <location line="+304"/>
+        <location line="+333"/>
         <source>Cancel</source>
         <translation>Batal</translation>
     </message>
     <message>
-        <location line="-350"/>
+        <location line="-379"/>
         <source>Checksum saved to database</source>
         <translation>Checksum disimpan ke basis data</translation>
     </message>
@@ -7840,17 +7868,19 @@ Periksa apakah folder sumber (%1) sudah benar, atau apakah peranti dipasang ke f
         <translation type="vanished">Katalog dengan hasil</translation>
     </message>
     <message>
-        <location line="+109"/>
+        <location line="-735"/>
+        <location line="+868"/>
         <source>All</source>
         <translation>Semua</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="-861"/>
+        <location line="+866"/>
         <source>None</source>
         <translation>Tidak ada</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+77"/>
         <source>Matched: %1
 Mismatched: %2
 New checksums calculated: %3
@@ -7870,27 +7900,27 @@ Dilewati: %2
 Kesalahan: %3</translation>
     </message>
     <message>
-        <location line="-46"/>
+        <location line="-51"/>
         <source>Delete Files</source>
         <translation>Hapus Berkas</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+17"/>
         <source>Move all %1 result(s) to trash?</source>
         <translation>Pindahkan semua %1 hasil ke tempat sampah?</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Permanently delete all %1 result(s)? This cannot be undone.</source>
         <translation>Hapus semua %1 hasil secara permanen? Ini tidak dapat dibatalkan.</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Calculate and verify checksums for all %1 result(s)?</source>
         <translation>Hitung dan verifikasi checksum untuk semua %1 hasil?</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Include metadata for all %1 result(s)?</source>
         <translation>Sertakan metadata untuk semua %1 hasil?</translation>
     </message>
@@ -8634,34 +8664,28 @@ Kesalahan: %3</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
-        <translation>Nama</translation>
+        <translation type="vanished">Nama</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Type</source>
-        <translation>Tipe</translation>
+        <translation type="vanished">Tipe</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Active</source>
-        <translation>Aktif</translation>
+        <translation type="vanished">Aktif</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Device ID</source>
-        <translation>ID Peranti</translation>
+        <translation type="vanished">ID Peranti</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Parent ID</source>
-        <translation>ID Induk</translation>
+        <translation type="vanished">ID Induk</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>Collection</source>
-        <translation>Koleksi</translation>
+        <translation type="vanished">Koleksi</translation>
     </message>
 </context>
 <context>

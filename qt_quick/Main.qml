@@ -2440,6 +2440,14 @@ Kirigami.ApplicationWindow {
         padding: 0
 
         actions: [
+            Kirigami.Action {   // selection mode (SRS-F24)
+                text: qsTr("Select")
+                icon.name: "edit-select"   // bundled for Windows and macOS
+                checkable: true
+                checked: pageSearchResultsForm.selectionMode
+                enabled: (newSearch1.properties.filesFoundNumber ?? 0) > 0 || pageSearchResultsForm.selectionMode
+                onTriggered: pageSearchResultsForm.selectionMode = !pageSearchResultsForm.selectionMode
+            },
             Kirigami.Action {
                 id: pageSearchResultsEscapeAction
                 text: qsTr("Close")
@@ -3067,9 +3075,12 @@ Kirigami.ApplicationWindow {
             Controls.Label {
                 Layout.fillWidth: true
                 wrapMode: Text.Wrap
-                text: (resultsOptionsDialog.move ? qsTr("Move all %1 result(s) to %2?")
-                                                 : qsTr("Copy all %1 result(s) to %2?"))
-                      .arg(newSearch1.properties.filesFoundNumber ?? 0)
+                text: (pageSearchResultsForm.tickedCount > 0   // SRS-F13
+                       ? (resultsOptionsDialog.move ? qsTr("Move %1 selected result(s) to %2?")
+                                                    : qsTr("Copy %1 selected result(s) to %2?"))
+                       : (resultsOptionsDialog.move ? qsTr("Move all %1 result(s) to %2?")
+                                                    : qsTr("Copy all %1 result(s) to %2?")))
+                      .arg(pageSearchResultsForm.batchCount)
                       .arg(resultsOptionsDialog.targetFolder)
             }
             Controls.Label { text: qsTr("Folders"); opacity: 0.7 }

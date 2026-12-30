@@ -4,15 +4,15 @@
 <context>
     <name>AppManager</name>
     <message>
-        <location filename="../qt_quick/appmanager.cpp" line="+257"/>
+        <location filename="../qt_quick/appmanager.cpp" line="+259"/>
         <location line="+120"/>
         <location line="+14"/>
-        <location line="+5607"/>
+        <location line="+5702"/>
         <source>Search</source>
         <translation>Meklēt</translation>
     </message>
     <message>
-        <location line="-5737"/>
+        <location line="-5832"/>
         <source>Stopped</source>
         <translation>Apstādināts</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+106"/>
-        <location line="+3959"/>
+        <location line="+4054"/>
         <source>Evaluated</source>
         <translation>Novērtēts</translation>
     </message>
     <message>
-        <location line="-4087"/>
+        <location line="-4182"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+105"/>
@@ -45,7 +45,7 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+91"/>
-        <location line="+2675"/>
+        <location line="+2770"/>
         <location line="+804"/>
         <location line="+26"/>
         <location line="+20"/>
@@ -68,8 +68,8 @@
         <translation>Procesā</translation>
     </message>
     <message>
-        <location line="-5608"/>
-        <location line="+4675"/>
+        <location line="-5703"/>
+        <location line="+4770"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Pabeigts</translation>
     </message>
     <message>
-        <location line="-5147"/>
+        <location line="-5242"/>
         <source>Empty database path provided</source>
         <translation>Norādīts tukšs datubāzes ceļš</translation>
     </message>
@@ -128,9 +128,9 @@
         <translation type="vanished">meklēšanas_rezultāti</translation>
     </message>
     <message>
-        <location line="+352"/>
+        <location line="+442"/>
         <location line="+4"/>
-        <location line="+67"/>
+        <location line="+72"/>
         <location line="+1493"/>
         <location line="+1157"/>
         <source>Search Results</source>
@@ -802,7 +802,7 @@ Izvēlieties citu nosaukumu.</translation>
 <context>
     <name>Catalog</name>
     <message>
-        <location filename="../core/catalog.cpp" line="+132"/>
+        <location filename="../core/catalog.cpp" line="+120"/>
         <source>Name</source>
         <translation>Nosaukums</translation>
     </message>
@@ -827,7 +827,7 @@ Izvēlieties citu nosaukumu.</translation>
         <translation>Katalogs</translation>
     </message>
     <message>
-        <location line="+1544"/>
+        <location line="+1344"/>
         <source>root</source>
         <translation>sakne</translation>
     </message>
@@ -860,37 +860,31 @@ Izvēlieties citu nosaukumu.</translation>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2922"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
-        <translation>Šī mape satur atmiņas režīma kolekcijas failus, bet pašlaik esat failu režīmā.&lt;br/&gt;Pārslēdzieties uz atmiņas režīmu vai izvēlieties citu mapi.</translation>
+        <translation type="vanished">Šī mape satur atmiņas režīma kolekcijas failus, bet pašlaik esat failu režīmā.&lt;br/&gt;Pārslēdzieties uz atmiņas režīmu vai izvēlieties citu mapi.</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>This folder contains File mode collection files, but you are currently in Memory mode.&lt;br/&gt;Switch to File mode or select a different folder.</source>
-        <translation>Šī mape satur failu režīma kolekcijas failus, bet pašlaik esat atmiņas režīmā.&lt;br/&gt;Pārslēdzieties uz failu režīmu vai izvēlieties citu mapi.</translation>
+        <translation type="vanished">Šī mape satur failu režīma kolekcijas failus, bet pašlaik esat atmiņas režīmā.&lt;br/&gt;Pārslēdzieties uz failu režīmu vai izvēlieties citu mapi.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>This folder contains user data and is not suitable for a collection.&lt;br/&gt;Collections should be stored in dedicated folders to avoid mixing with personal files.</source>
-        <translation>Šī mape satur lietotāja datus un nav piemērota kolekcijai.&lt;br/&gt;Kolekcijas jāglabā īpašās mapēs, lai izvairītos no sajaukšanas ar personīgajiem failiem.</translation>
+        <translation type="vanished">Šī mape satur lietotāja datus un nav piemērota kolekcijai.&lt;br/&gt;Kolekcijas jāglabā īpašās mapēs, lai izvairītos no sajaukšanas ar personīgajiem failiem.</translation>
     </message>
 </context>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1704"/>
         <source>Name</source>
-        <translation>Nosaukums</translation>
+        <translation type="vanished">Nosaukums</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Type</source>
-        <translation>Tips</translation>
+        <translation type="vanished">Tips</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Device ID</source>
-        <translation>Ierīces ID</translation>
+        <translation type="vanished">Ierīces ID</translation>
     </message>
 </context>
 <context>
@@ -1161,30 +1155,30 @@ Izvēlieties citu nosaukumu.</translation>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+150"/>
+        <location line="+159"/>
         <source>Yes</source>
         <translation>Jā</translation>
     </message>
     <message>
-        <location line="-497"/>
+        <location line="-506"/>
         <location line="+107"/>
         <location line="+250"/>
-        <location line="+963"/>
+        <location line="+980"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Atcelt</translation>
     </message>
     <message>
-        <location line="-1598"/>
+        <location line="-1615"/>
         <location line="+116"/>
         <location line="+116"/>
         <location line="+179"/>
-        <location line="+207"/>
+        <location line="+216"/>
         <source>OK</source>
         <translation>Labi</translation>
     </message>
     <message>
-        <location line="-551"/>
+        <location line="-560"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Laipni lūdzam Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Šķiet, ka šī ir pirmā palaišana.&lt;br/&gt;&lt;br/&gt;Tika piemēroti šādi iestatījumi:&lt;br/&gt; - Valoda: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Tēma: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Jūs varat tos mainīt lapā %3.</translation>
     </message>
@@ -1231,42 +1225,42 @@ Izvēlieties citu nosaukumu.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+962"/>
+        <location line="+971"/>
         <source>Selection</source>
         <translation>Atlase</translation>
     </message>
     <message>
-        <location line="-952"/>
-        <location line="+1366"/>
+        <location line="-961"/>
+        <location line="+1383"/>
         <source>Devices</source>
         <translation>Ierīces</translation>
     </message>
     <message>
-        <location line="-1361"/>
-        <location line="+1462"/>
+        <location line="-1378"/>
+        <location line="+1479"/>
         <source>Explore</source>
         <translation>Pārlūkot</translation>
     </message>
     <message>
-        <location line="-1452"/>
-        <location line="+1773"/>
+        <location line="-1469"/>
+        <location line="+1790"/>
         <source>Backup</source>
         <translation>Dublējumkopija</translation>
     </message>
     <message>
-        <location line="-1768"/>
-        <location line="+1725"/>
+        <location line="-1785"/>
+        <location line="+1742"/>
         <source>Statistics</source>
         <translation>Statistika</translation>
     </message>
     <message>
-        <location line="-1720"/>
-        <location line="+1742"/>
+        <location line="-1737"/>
+        <location line="+1759"/>
         <source>Tags</source>
         <translation>Birkas</translation>
     </message>
     <message>
-        <location line="-1729"/>
+        <location line="-1746"/>
         <source>Documentation</source>
         <translation>Dokumentācija</translation>
     </message>
@@ -1366,12 +1360,12 @@ Izvēlieties citu nosaukumu.</translation>
         <location line="+96"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+149"/>
+        <location line="+158"/>
         <source>No</source>
         <translation>Nē</translation>
     </message>
     <message>
-        <location line="-466"/>
+        <location line="-475"/>
         <source>Do you want to &lt;b&gt;archive&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Vai vēlaties &lt;b&gt;arhivēt&lt;/b&gt; šo %1 ierīci?&lt;br/&gt;&lt;br/&gt;Nosaukums: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1556,7 +1550,7 @@ Izvēlieties citu nosaukumu.</translation>
         <translation>Atlasītie aktīvie katalogi tiek atjaunināti.</translation>
     </message>
     <message>
-        <location line="+56"/>
+        <location line="+65"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1565,7 +1559,7 @@ Tas var nozīmēt, ka avots ir tukšs vai ierīce nav pievienota šai mapei.
 Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
     </message>
     <message>
-        <location line="+1058"/>
+        <location line="+1069"/>
         <source>Folders</source>
         <translation>Mapes</translation>
     </message>
@@ -1580,14 +1574,14 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Visi faili vienā un tajā pašā mērķa mapē</translation>
     </message>
     <message>
-        <location line="-1961"/>
-        <location line="+1198"/>
+        <location line="-1981"/>
+        <location line="+1207"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>Meklēt</translation>
     </message>
     <message>
-        <location line="-1026"/>
+        <location line="-1035"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Laipni lūdzam Katalog 3. Jaunumi, jautājumi un atsauksmes tiek kopīgoti projekta diskusijās:</translation>
     </message>
@@ -1597,7 +1591,7 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>1- Izvēlieties veselu disku vai mapi, &lt;br/&gt;2- izvēlieties opcijas, un &lt;br/&gt;3- noklikšķiniet &apos;Izveidot&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+677"/>
+        <location line="+686"/>
         <source>Name</source>
         <translation>Nosaukums</translation>
     </message>
@@ -1623,13 +1617,13 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
     </message>
     <message>
         <location line="+7"/>
-        <location line="+116"/>
+        <location line="+124"/>
         <location line="+263"/>
         <source>Stop</source>
         <translation>Apturēt</translation>
     </message>
     <message>
-        <location line="-372"/>
+        <location line="-380"/>
         <source>Reset</source>
         <translation>Atiestatīt</translation>
     </message>
@@ -1641,7 +1635,7 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
     <message>
         <location line="-342"/>
         <location line="+350"/>
-        <location line="+39"/>
+        <location line="+47"/>
         <location line="+108"/>
         <location line="+43"/>
         <location line="+174"/>
@@ -1660,7 +1654,7 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
 </translation>
     </message>
     <message>
-        <location line="-890"/>
+        <location line="-898"/>
         <source>Copy version and system information</source>
         <translation>Kopēt versijas un sistēmas informāciju</translation>
     </message>
@@ -1725,7 +1719,12 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Rezultāti</translation>
     </message>
     <message>
-        <location line="+54"/>
+        <location line="+6"/>
+        <source>Select</source>
+        <translation>Izvēlēties</translation>
+    </message>
+    <message>
+        <location line="+56"/>
         <source>All active</source>
         <translation>Visi aktīvie</translation>
     </message>
@@ -1758,8 +1757,8 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Neizdevās izveidot katalogu: </translation>
     </message>
     <message>
-        <location line="-1607"/>
-        <location line="+1591"/>
+        <location line="-1624"/>
+        <location line="+1608"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Izveidot</translation>
@@ -1828,7 +1827,17 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Kopēt failus</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+17"/>
+        <source>Move %1 selected result(s) to %2?</source>
+        <translation>Pārvietot %1 izvēlētos rezultātus uz %2?</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Copy %1 selected result(s) to %2?</source>
+        <translation>Kopēt %1 izvēlētos rezultātus uz %2?</translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Move all %1 result(s) to %2?</source>
         <translation>Pārvietot visus %1 rezultātus uz %2?</translation>
     </message>
@@ -2019,8 +2028,8 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation type="vanished">Šī kolekcija tika izveidota ar Katalog versiju %1, kas vairs netiek atbalstīta.&lt;br/&gt;&lt;br/&gt;Lai to pārveidotu, vispirms atveriet to ar Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Lūdzu, atlasiet citu kolekcijas mapi.</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
-        <location line="+164"/>
+        <location filename="../core/catalogprogressmanager.cpp" line="+126"/>
+        <location line="+159"/>
         <source>Metadata Extracted</source>
         <translation>Metadati iegūti</translation>
     </message>
@@ -2096,14 +2105,14 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
         <location line="+617"/>
-        <location line="+287"/>
+        <location line="+194"/>
         <location line="+270"/>
         <source>No device or catalog configured</source>
         <translation>Nav konfigurēta neviena ierīce vai katalogs</translation>
     </message>
     <message>
-        <location line="-1136"/>
-        <location filename="../core/catalogmanager.cpp" line="+287"/>
+        <location line="-1043"/>
+        <location filename="../core/catalogmanager.cpp" line="+265"/>
         <source>Catalog operation failed: %1</source>
         <translation>Kataloga darbība neizdevās: %1</translation>
     </message>
@@ -2128,7 +2137,7 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Neizdevās vaicāt failus MIME pārbaudei</translation>
     </message>
     <message>
-        <location line="+284"/>
+        <location line="+191"/>
         <source>Failed to query files for metadata extraction</source>
         <translation>Neizdevās vaicāt failus metadatu izgūšanai</translation>
     </message>
@@ -2144,42 +2153,36 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Saglabāšana</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-170"/>
+        <location filename="../core/catalogprogressmanager.cpp" line="-165"/>
         <location line="+67"/>
-        <location line="+151"/>
+        <location line="+146"/>
         <source>Indexed</source>
         <translation>Indeksēts</translation>
     </message>
     <message>
-        <location line="-210"/>
-        <location line="+154"/>
-        <location filename="../core/searchjobstoppable.cpp" line="+441"/>
+        <location line="-205"/>
+        <location line="+149"/>
+        <location filename="../core/searchjobstoppable.cpp" line="+433"/>
         <source>File Types Updated</source>
         <translation>Failu tipi atjaunināti</translation>
     </message>
     <message>
-        <location line="-170"/>
-        <location line="+157"/>
+        <location line="-165"/>
+        <location line="+152"/>
         <source>Counted</source>
         <translation>Saskaitīts</translation>
     </message>
     <message>
-        <location filename="../core/searchprogressmanager.cpp" line="+85"/>
         <source>Paused</source>
-        <translation>Apturēts</translation>
+        <translation type="vanished">Apturēts</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location line="+24"/>
-        <location line="+18"/>
-        <location line="+34"/>
         <source>Evaluated</source>
-        <translation>Novērtēts</translation>
+        <translation type="vanished">Novērtēts</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-107"/>
-        <location filename="../core/deviceupdatemanager.cpp" line="+166"/>
-        <location filename="../core/searchprogressmanager.cpp" line="-13"/>
+        <location line="-102"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="+120"/>
         <source>Completed</source>
         <translation>Pabeigts</translation>
     </message>
@@ -2194,19 +2197,18 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
     </message>
     <message>
         <location line="+18"/>
-        <location line="+154"/>
+        <location line="+149"/>
         <location filename="../core/searchjobstoppable.cpp" line="+38"/>
         <source>Loaded</source>
         <translation>Ielādēts</translation>
     </message>
     <message>
         <location line="-24"/>
-        <location filename="../core/searchprogressmanager.cpp" line="-98"/>
         <source>In Progress</source>
         <translation>Procesā</translation>
     </message>
     <message>
-        <location line="-36"/>
+        <location line="-31"/>
         <source>Stopped</source>
         <translation>Apstādināts</translation>
     </message>
@@ -2388,7 +2390,7 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation type="vanished">Pilns paplašināts</translation>
     </message>
     <message>
-        <location filename="../core/device.cpp" line="+806"/>
+        <location filename="../core/device.cpp" line="+723"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
         <translation>Vai vēlaties &lt;span style=&apos;color: red&apos;;&gt;dzēst&lt;/span&gt; šo %1 ierīci?</translation>
     </message>
@@ -2417,12 +2419,12 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation type="vanished">Ierīces darbība jau darbojas.</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="+901"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="+828"/>
         <source>Operation cancelled</source>
         <translation>Darbība atcelta</translation>
     </message>
     <message>
-        <location line="-934"/>
+        <location line="-861"/>
         <source>Invalid storage device</source>
         <translation>Nederīga krātuves ierīce</translation>
     </message>
@@ -2442,12 +2444,12 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation>Darbība jau notiek</translation>
     </message>
     <message>
-        <location line="+674"/>
+        <location line="+609"/>
         <source>Operation failed: %1</source>
         <translation>Darbība neizdevās: %1</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+130"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Apstājas pēc pašreizējā kataloga pabeigšanas...</translation>
     </message>
@@ -2456,11 +2458,8 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation type="vanished">Katalogs</translation>
     </message>
     <message>
-        <location filename="../core/searchprogressmanager.cpp" line="-1"/>
-        <location line="+53"/>
-        <location line="+45"/>
         <source>Search</source>
-        <translation>Meklēt</translation>
+        <translation type="vanished">Meklēt</translation>
     </message>
     <message>
         <source>Search for files or folders</source>
@@ -2637,11 +2636,8 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation type="vanished">Rādīt/Slēpt katalogus ar rezultātiem</translation>
     </message>
     <message>
-        <location filename="../core/searchprogressmanager.cpp" line="-80"/>
-        <location line="+69"/>
-        <location line="+32"/>
         <source>Files found</source>
-        <translation>Atrasti faili</translation>
+        <translation type="vanished">Atrasti faili</translation>
     </message>
     <message>
         <source>0</source>
@@ -2674,8 +2670,8 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
-        <location line="+72"/>
-        <location filename="../core/deviceupdatemanager.cpp" line="-847"/>
+        <location line="+67"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-774"/>
         <source>Update</source>
         <translation>Atjaunināt</translation>
     </message>
@@ -2837,9 +2833,9 @@ Vai tomēr vēlaties to saglabāt (katalogs būs tukšs)?</translation>
         <translation type="vanished">un visas apakšmapes</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
+        <location filename="../core/catalogprogressmanager.cpp" line="-145"/>
         <location line="+76"/>
-        <location line="+72"/>
+        <location line="+67"/>
         <source>Create</source>
         <translation>Izveidot</translation>
     </message>
@@ -4952,9 +4948,6 @@ uz miskasti?</translation>
     </message>
     <message>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
-        <location filename="../core/searchprogressmanager.cpp" line="-101"/>
-        <location line="+69"/>
-        <location line="+31"/>
         <source>Folders found</source>
         <translation>Atrastas mapes</translation>
     </message>
@@ -5087,7 +5080,7 @@ uz miskasti?</translation>
         <translation type="vanished">Shēmas versijas neatbilstība. Imports atcelts. (%1)</translation>
     </message>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-803"/>
+        <location filename="../core/collectionimporter.cpp" line="+901"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Nav atvērta neviena avota kolekcija.</translation>
@@ -5097,7 +5090,7 @@ uz miskasti?</translation>
         <translation type="vanished">Atjaunināt kolekciju</translation>
     </message>
     <message>
-        <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
+        <location filename="../core/statusbarmessagebuilder.cpp" line="+214"/>
         <source>Catalog %1 of %2</source>
         <translation>Katalogs %1 no %2</translation>
     </message>
@@ -5134,12 +5127,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota mapē.</translation>
     </message>
     <message>
-        <location filename="../core/catalogmanager.cpp" line="-216"/>
+        <location filename="../core/catalogmanager.cpp" line="-194"/>
         <source>Invalid catalog configuration</source>
         <translation>Nederīga kataloga konfigurācija</translation>
     </message>
     <message>
-        <location line="+270"/>
+        <location line="+248"/>
         <location line="+1"/>
         <source>Catalog operation failed with exception</source>
         <translation>Kataloga darbība neizdevās ar izņēmumu</translation>
@@ -5185,7 +5178,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Neizdevās apstiprināt atjaunināšanas transakciju</translation>
     </message>
     <message>
-        <location line="+461"/>
+        <location line="+377"/>
         <source>No previously imported devices found from this source</source>
         <translation>No šī avota netika atrastas iepriekš importētas ierīces</translation>
     </message>
@@ -7439,7 +7432,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
 <context>
     <name>PageSearchResultsForm</name>
     <message>
-        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+253"/>
+        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+264"/>
         <source>%1 duplicate(s) found</source>
         <translation>Atrasti %1 dublikāti</translation>
     </message>
@@ -7490,19 +7483,29 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     </message>
     <message>
         <location line="+1"/>
-        <location line="+1037"/>
+        <location line="+1116"/>
         <source>Open with</source>
         <translation>Atvērt ar</translation>
     </message>
     <message>
-        <location line="-1036"/>
-        <location line="+951"/>
-        <location line="+56"/>
+        <location line="-1115"/>
+        <location line="+1025"/>
+        <location line="+61"/>
         <source>Verify Checksums</source>
         <translation>Pārbaudīt kontrolsummas</translation>
     </message>
     <message>
-        <location line="-434"/>
+        <location line="-1026"/>
+        <source>Run process on selected results</source>
+        <translation>Palaist procesu izvēlētajiem rezultātiem</translation>
+    </message>
+    <message>
+        <location line="+54"/>
+        <source>%1 selected</source>
+        <translation>Izvēlēti: %1</translation>
+    </message>
+    <message>
+        <location line="+509"/>
         <location line="+53"/>
         <source>Calculate Checksum</source>
         <translation>Aprēķināt kontrolsummu</translation>
@@ -7518,18 +7521,38 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Kontrolsumma</translation>
     </message>
     <message>
-        <location line="+202"/>
+        <location line="+226"/>
         <source>Catalogs with results</source>
         <translation>Katalogi ar rezultātiem</translation>
     </message>
     <message>
         <location line="+75"/>
-        <location line="+55"/>
+        <location line="+60"/>
         <source>Include Metadata</source>
         <translation>Iekļaut metadatus</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="-46"/>
+        <source>Move %1 selected result(s) to trash?</source>
+        <translation>Pārvietot %1 izvēlētos rezultātus uz miskasti?</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Permanently delete %1 selected result(s)? This cannot be undone.</source>
+        <translation>Vai neatgriezeniski dzēst %1 izvēlētos rezultātus? To nevar atsaukt.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Calculate and verify checksums for %1 selected result(s)?</source>
+        <translation>Aprēķināt un pārbaudīt kontrolsummas %1 izvēlētajiem rezultātiem?</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Include metadata for %1 selected result(s)?</source>
+        <translation>Iekļaut metadatus %1 izvēlētajiem rezultātiem?</translation>
+    </message>
+    <message>
+        <location line="+54"/>
         <location line="+99"/>
         <source>Select the path</source>
         <translation>Izvēlēties ceļu</translation>
@@ -7570,14 +7593,14 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Labi</translation>
     </message>
     <message>
-        <location line="-1082"/>
-        <location line="+640"/>
-        <location line="+307"/>
+        <location line="-1161"/>
+        <location line="+690"/>
+        <location line="+331"/>
         <source>Move to Trash</source>
         <translation>Pārvietot uz miskasti</translation>
     </message>
     <message>
-        <location line="-1098"/>
+        <location line="-1172"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Ierīce nav aktīva. Tā, iespējams, ir atvienota, vai arī ir mainījies tās ceļš.</translation>
@@ -7594,22 +7617,27 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     </message>
     <message>
         <location line="+2"/>
-        <location line="+778"/>
+        <location line="+828"/>
         <source>Delete</source>
         <translation>Dzēst</translation>
     </message>
     <message>
-        <location line="-721"/>
+        <location line="-770"/>
         <source>Run process on all results</source>
         <translation>Palaist procesu visiem rezultātiem</translation>
     </message>
     <message>
-        <location line="-184"/>
+        <location line="-185"/>
         <source>Exported to: %1</source>
         <translation>Eksportēts uz: %1</translation>
     </message>
     <message>
-        <location line="+194"/>
+        <location line="-149"/>
+        <source>%1 selected result(s) are hidden</source>
+        <translation>Paslēpti izvēlētie rezultāti: %1</translation>
+    </message>
+    <message>
+        <location line="+346"/>
         <source>Export failed — no results or write error</source>
         <translation>Eksports neizdevās — nav rezultātu vai rakstīšanas kļūda</translation>
     </message>
@@ -7624,7 +7652,7 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation>Eksports neizdevās — nav rezultātu vai datu bāzes kļūda</translation>
     </message>
     <message>
-        <location line="+372"/>
+        <location line="+419"/>
         <source>(no selection)</source>
         <translation>(nav atlases)</translation>
     </message>
@@ -7694,8 +7722,8 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation type="vanished">Aprēķināt kontrolsummu (SHA-256)</translation>
     </message>
     <message>
-        <location line="-680"/>
-        <location line="+734"/>
+        <location line="-730"/>
+        <location line="+784"/>
         <location line="+47"/>
         <source>File not found or could not be read</source>
         <translation>Fails nav atrasts vai to nevarēja nolasīt</translation>
@@ -7787,12 +7815,12 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
     <message>
         <location line="+5"/>
         <location line="+57"/>
-        <location line="+304"/>
+        <location line="+333"/>
         <source>Cancel</source>
         <translation>Atcelt</translation>
     </message>
     <message>
-        <location line="-350"/>
+        <location line="-379"/>
         <source>Checksum saved to database</source>
         <translation>Kontrolsumma saglabāta datu bāzē</translation>
     </message>
@@ -7840,17 +7868,19 @@ Pārbaudiet, vai avota mape (%1) ir pareiza vai ierīce ir piemontēta avota map
         <translation type="vanished">Katalogs ar rezultātiem</translation>
     </message>
     <message>
-        <location line="+109"/>
+        <location line="-735"/>
+        <location line="+868"/>
         <source>All</source>
         <translation>Visi</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="-861"/>
+        <location line="+866"/>
         <source>None</source>
         <translation>Nav</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+77"/>
         <source>Matched: %1
 Mismatched: %2
 New checksums calculated: %3
@@ -7870,27 +7900,27 @@ Izlaists: %2
 Kļūdas: %3</translation>
     </message>
     <message>
-        <location line="-46"/>
+        <location line="-51"/>
         <source>Delete Files</source>
         <translation>Dzēst failus</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+17"/>
         <source>Move all %1 result(s) to trash?</source>
         <translation>Pārvietot visus %1 rezultātus uz miskasti?</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Permanently delete all %1 result(s)? This cannot be undone.</source>
         <translation>Vai neatgriezeniski dzēst visus %1 rezultātus? To nevar atsaukt.</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Calculate and verify checksums for all %1 result(s)?</source>
         <translation>Aprēķināt un pārbaudīt kontrolsummas visiem %1 rezultātiem?</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Include metadata for all %1 result(s)?</source>
         <translation>Iekļaut metadatus visiem %1 rezultātiem?</translation>
     </message>
@@ -8634,34 +8664,28 @@ Kļūdas: %3</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
-        <translation>Nosaukums</translation>
+        <translation type="vanished">Nosaukums</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Type</source>
-        <translation>Tips</translation>
+        <translation type="vanished">Tips</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Active</source>
-        <translation>Aktīvs</translation>
+        <translation type="vanished">Aktīvs</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Device ID</source>
-        <translation>Ierīces ID</translation>
+        <translation type="vanished">Ierīces ID</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Parent ID</source>
-        <translation>Vecāka ID</translation>
+        <translation type="vanished">Vecāka ID</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>Collection</source>
-        <translation>Kolekcija</translation>
+        <translation type="vanished">Kolekcija</translation>
     </message>
 </context>
 <context>

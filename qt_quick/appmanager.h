@@ -158,6 +158,9 @@ class AppManager : public QObject
     // the rows already displayed; neither runs a search.
     Q_PROPERTY(QString searchNameFilter    READ getSearchNameFilter    WRITE setSearchNameFilter    NOTIFY searchFiltersChanged)
     Q_PROPERTY(QVariantList searchCatalogFilters READ getSearchCatalogFilters NOTIFY searchFiltersChanged)
+    // Results ticked for the batch actions, and those of them a filter hides (SRS-F13, SRS-F28)
+    Q_PROPERTY(int     searchTickedCount       READ getSearchTickedCount       NOTIFY searchTickedChanged)
+    Q_PROPERTY(int     searchHiddenTickedCount READ getSearchHiddenTickedCount NOTIFY searchTickedChanged)
     Q_PROPERTY(QVariantList searchCatalogsFound READ getSearchCatalogsFound NOTIFY searchCatalogsFoundChanged)
     Q_PROPERTY(bool    catalogIsCreating READ getCatalogIsCreating NOTIFY catalogIsCreatingChanged)
     Q_PROPERTY(QString catalogStatusText READ getCatalogStatusText NOTIFY catalogStatusTextChanged)
@@ -597,6 +600,13 @@ public slots:
     Q_INVOKABLE void    copyToClipboard(const QString &text);
     // Version and environment facts for pasting into a bug report (SpecAbout.md).
     Q_INVOKABLE QString systemInformation();
+    // Ticked results (SRS-F24, SRS-F25); every batch action below runs on them, or on all
+    // results when nothing is ticked (SRS-F13).
+    int                 getSearchTickedCount() const;
+    int                 getSearchHiddenTickedCount() const;
+    Q_INVOKABLE void    toggleSearchResultTicked(int row);
+    Q_INVOKABLE void    tickShownSearchResults();
+    Q_INVOKABLE void    clearTickedSearchResults();
     Q_INVOKABLE QString exportSearchResultsToCSV();
     Q_INVOKABLE QString exportSearchResultsAsCatalog();
     Q_INVOKABLE int     createResultsCopyLink(const QString &targetFolder, bool move = false,
@@ -679,6 +689,7 @@ signals:
     void exploreOpenPending(int deviceId);
     void searchStatusTextChanged();
     void searchFiltersChanged();
+    void searchTickedChanged();
     void searchCatalogsFoundChanged();
     void catalogIsCreatingChanged();
     void catalogStatusTextChanged();
@@ -950,6 +961,7 @@ private:
     QSortFilterProxyModel *m_deviceTableSortModel = nullptr;
     BackupPreviewModel *m_backupPreviewModel = nullptr;
     FilesView         *m_searchSortModel   = nullptr;
+    QList<int>         batchResultRows() const;   // rows of searchObject (SRS-F13)
 
     // Size of the drawer's Open > recent list (SpecCollectionOpen.md OPN-F7).
     // Main.qml holds one menu action per slot, so it must match this.

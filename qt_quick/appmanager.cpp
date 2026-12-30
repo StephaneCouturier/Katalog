@@ -34,6 +34,7 @@
 #ifdef Q_OS_UNIX
 #include <unistd.h>
 #endif
+#include <numeric>
 
 namespace {
 
@@ -215,6 +216,7 @@ void AppManager::setSearchObject(SearchSync *search)
 
     m_searchSortModel = new FilesView(this);
     m_searchSortModel->setSourceModel(search);
+    connect(m_searchSortModel, &FilesView::tickedChanged, this, &AppManager::searchTickedChanged);
 
     m_exploreFilesModel = new ExploreFilesModel(this);
     m_exploreSortModel  = new FilesView(this);
@@ -1843,6 +1845,96 @@ QString AppManager::systemInformation()
     return lines.join(QLatin1Char('\n'));
 }
 //----------------------------------------------------------------------
+int AppManager::getSearchTickedCount() const
+{
+    return m_searchSortModel ? m_searchSortModel->tickedCount() : 0;
+}
+//----------------------------------------------------------------------
+int AppManager::getSearchHiddenTickedCount() const
+{
+    return m_searchSortModel ? m_searchSortModel->hiddenTickedCount() : 0;
+}
+//----------------------------------------------------------------------
+void AppManager::toggleSearchResultTicked(int row)
+{
+    if (m_searchSortModel)
+        m_searchSortModel->toggleTicked(row);
+}
+//----------------------------------------------------------------------
+void AppManager::tickShownSearchResults()
+{
+    if (m_searchSortModel)
+        m_searchSortModel->tickShown();
+}
+//----------------------------------------------------------------------
+void AppManager::clearTickedSearchResults()
+{
+    if (m_searchSortModel)
+        m_searchSortModel->clearTicked();
+}
+//----------------------------------------------------------------------
+// The results a batch action runs on: the ticked ones, or all when none is ticked (SRS-F13).
+QList<int> AppManager::batchResultRows() const
+{
+    if (getSearchTickedCount() > 0)
+        return m_searchSortModel->tickedSourceRows();
+    QList<int> rows(searchObject ? searchObject->fileNames.size() : 0);
+    std::iota(rows.begin(), rows.end(), 0);
+    return rows;
+}
+//----------------------------------------------------------------------
+// Copies some results (ascending rows) into an empty search, with every list that
+// Search::saveResultsToCatalog reads. A list may be shorter than the results: its missing
+// values stay missing, as the rows are ascending.
+static void copySearchResultRows(const Search *from, const QList<int> &rows, Search *to)
+{
+    const auto copy = [&](auto list) {
+        const auto &source = from->*list;
+        auto &target = to->*list;
+        target.clear();
+        for (int row : rows) {
+            if (row >= source.size())
+                break;
+            target.append(source.at(row));
+        }
+    };
+    copy(&Search::fileExtensions);
+    copy(&Search::fileTypes);
+    copy(&Search::mimeTypes);
+    copy(&Search::mimeVerified);
+    copy(&Search::typeMismatch);
+    copy(&Search::imageWidths);
+    copy(&Search::imageHeights);
+    copy(&Search::imageOrientations);
+    copy(&Search::videoDurations);
+    copy(&Search::videoWidths);
+    copy(&Search::videoHeights);
+    copy(&Search::videoCodecs);
+    copy(&Search::videoFramerates);
+    copy(&Search::videoBitrates);
+    copy(&Search::audioDurations);
+    copy(&Search::audioArtists);
+    copy(&Search::audioAlbums);
+    copy(&Search::audioTitles);
+    copy(&Search::audioGenres);
+    copy(&Search::audioYears);
+    copy(&Search::audioTrackNumbers);
+    copy(&Search::audioBitrates);
+    copy(&Search::audioSampleRates);
+    copy(&Search::metadataExtendeds);
+    copy(&Search::metadataExtractionDates);
+    copy(&Search::checksumSha256s);
+    copy(&Search::checksumExtractionDates);
+    copy(&Search::fileNames);
+    copy(&Search::fileSizes);
+    copy(&Search::fileDateTimes);
+    copy(&Search::filePaths);
+    copy(&Search::fileCatalogs);
+
+    to->filesFoundNumber    = to->fileNames.size();
+    to->filesFoundTotalSize = std::accumulate(to->fileSizes.cbegin(), to->fileSizes.cend(), qint64(0));
+}
+//----------------------------------------------------------------------
 QString AppManager::exportSearchResultsToCSV()
 {
     if (!searchObject || searchObject->fileNames.isEmpty())
@@ -1863,8 +1955,8 @@ QString AppManager::exportSearchResultsToCSV()
     // Header row
     out << "Name\tSize\tDate\tFolder\tCatalog\n";
 
-    int count = searchObject->fileNames.size();
-    for (int i = 0; i < count; ++i) {
+    const QList<int> rows = batchResultRows();
+    for (int i : rows) {
         out << searchObject->fileNames.value(i)     << "\t"
             << searchObject->fileSizes.value(i)     << "\t"
             << searchObject->fileDateTimes.value(i) << "\t"
@@ -1891,7 +1983,7 @@ QString AppManager::exportSearchResultsAsCatalog()
     return catalogName;
 }
 //----------------------------------------------------------------------
-// The catalog of all current results, under the "Search Results" device (Export to
+// The catalog of the ticked results, or of all when none is ticked, under the "Search Results" device (Export to
 // Catalog, and the Results Copy source, SRS-C7). Returns its device ID.
 int AppManager::createSearchResultsCatalog(const QString &timestamp, QString *catalogNameOut)
 {
@@ -1911,8 +2003,13 @@ int AppManager::createSearchResultsCatalog(const QString &timestamp, QString *ca
     newDevice->groupID  = 1;
     newDevice->parentID = holderId;
     newDevice->path     = QStringLiteral("");   // several folders: the source type tells (SRS-C10)
-    newDevice->totalFileCount = searchObject->filesFoundNumber;
-    newDevice->totalFileSize  = searchObject->filesFoundTotalSize;
+    // Only the ticked results, when there are any (SRS-F13)
+    const bool onlyTicked = getSearchTickedCount() > 0;
+    SearchSync ticked;
+    if (onlyTicked)
+        copySearchResultRows(searchObject, batchResultRows(), &ticked);
+    newDevice->totalFileCount = onlyTicked ? ticked.filesFoundNumber    : searchObject->filesFoundNumber;
+    newDevice->totalFileSize  = onlyTicked ? ticked.filesFoundTotalSize : searchObject->filesFoundTotalSize;
 
     newDevice->catalog->generateID();
     newDevice->externalID        = newDevice->catalog->ID;
@@ -1927,7 +2024,7 @@ int AppManager::createSearchResultsCatalog(const QString &timestamp, QString *ca
     newDevice->catalog->appVersion   = currentVersion;
     newDevice->catalog->insertCatalog();
 
-    searchObject->saveResultsToCatalog(newDevice->catalog->ID, conn);
+    (onlyTicked ? &ticked : static_cast<Search *>(searchObject))->saveResultsToCatalog(newDevice->catalog->ID, conn);
 
     // Memory mode: persist the new catalog (.idx and .folders.idx) and the device
     // table, as K2 does; these calls do nothing in File/Hosted mode (SRS-F15)
@@ -2030,8 +2127,8 @@ int AppManager::batchMoveSearchResultsToTrash()
     if (searchObject->searchOnFolderCriteria && searchObject->showFoldersOnly)
         return 0;
     int count = 0;
-    int total = searchObject->fileNames.size();
-    for (int i = 0; i < total; ++i) {
+    const QList<int> rows = batchResultRows();
+    for (int i : rows) {
         QString path = searchObject->filePaths.value(i) + "/" + searchObject->fileNames.value(i);
         if (QFile::moveToTrash(path))
             ++count;
@@ -2054,8 +2151,8 @@ int AppManager::batchDeleteSearchResults()
     if (searchObject->searchOnFolderCriteria && searchObject->showFoldersOnly)
         return 0;
     int count = 0;
-    int total = searchObject->fileNames.size();
-    for (int i = 0; i < total; ++i) {
+    const QList<int> rows = batchResultRows();
+    for (int i : rows) {
         QString path = searchObject->filePaths.value(i) + "/" + searchObject->fileNames.value(i);
         if (QFile::remove(path))
             ++count;
@@ -2091,12 +2188,12 @@ void AppManager::removeOpenWithApplication(const QString &command)
 }
 //----------------------------------------------------------------------
 // The file results as distinct full paths; empty for folders-only results (SRS-F21).
-static QStringList searchResultFilePaths(const Search *search)
+static QStringList searchResultFilePaths(const Search *search, const QList<int> &rows)
 {
     QStringList paths;
     if (!search || (search->searchOnFolderCriteria && search->showFoldersOnly))
         return paths;
-    for (int i = 0; i < search->fileNames.size(); ++i)
+    for (int i : rows)
         paths << search->filePaths.value(i) + "/" + search->fileNames.value(i);
     paths.removeDuplicates();   // the same file can be listed by two catalogs
     return paths;
@@ -2104,7 +2201,7 @@ static QStringList searchResultFilePaths(const Search *search)
 //----------------------------------------------------------------------
 QVariantMap AppManager::openWithFileCounts() const
 {
-    const QStringList paths = searchResultFilePaths(searchObject);
+    const QStringList paths = searchResultFilePaths(searchObject, batchResultRows());
     int available = 0;
     for (const QString &path : paths) {
         if (QFileInfo(path).isFile())
@@ -2120,7 +2217,7 @@ QString AppManager::openSearchResultsWith(const QString &command)
         return QStringLiteral("not-started");
 
     QStringList files;
-    const QStringList paths = searchResultFilePaths(searchObject);
+    const QStringList paths = searchResultFilePaths(searchObject, batchResultRows());
     for (const QString &path : paths) {
         if (QFileInfo(path).isFile())
             files << path;
@@ -2191,8 +2288,8 @@ QVariantMap AppManager::batchVerifyChecksums()
 
     if (searchObject) {
         const QSet<int> archivedIds = archivedCatalogIds();   // calculated, not saved (DAR-C9)
-        const int n = searchObject->fileNames.size();
-        for (int i = 0; i < n; ++i) {
+        const QList<int> rows = batchResultRows();
+        for (int i : rows) {
             ++total;
             const QString &fileName  = searchObject->fileNames[i];
             const QString &folder    = searchObject->filePaths[i];
@@ -2231,8 +2328,8 @@ QVariantMap AppManager::batchGetMetadata()
 
     if (searchObject) {
         const QSet<int> archivedIds = archivedCatalogIds();   // read-only (DAR-C9)
-        const int n = searchObject->fileNames.size();
-        for (int i = 0; i < n; ++i) {
+        const QList<int> rows = batchResultRows();
+        for (int i : rows) {
             ++total;
             const QString &fileName  = searchObject->fileNames[i];
             const QString &folder    = searchObject->filePaths[i];

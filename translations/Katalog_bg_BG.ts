@@ -4,15 +4,15 @@
 <context>
     <name>AppManager</name>
     <message>
-        <location filename="../qt_quick/appmanager.cpp" line="+257"/>
+        <location filename="../qt_quick/appmanager.cpp" line="+259"/>
         <location line="+120"/>
         <location line="+14"/>
-        <location line="+5607"/>
+        <location line="+5702"/>
         <source>Search</source>
         <translation>Търсене</translation>
     </message>
     <message>
-        <location line="-5737"/>
+        <location line="-5832"/>
         <source>Stopped</source>
         <translation>Спрян</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+106"/>
-        <location line="+3959"/>
+        <location line="+4054"/>
         <source>Evaluated</source>
         <translation>Оценен</translation>
     </message>
     <message>
-        <location line="-4087"/>
+        <location line="-4182"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+105"/>
@@ -45,7 +45,7 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+91"/>
-        <location line="+2675"/>
+        <location line="+2770"/>
         <location line="+804"/>
         <location line="+26"/>
         <location line="+20"/>
@@ -68,8 +68,8 @@
         <translation>В процес</translation>
     </message>
     <message>
-        <location line="-5608"/>
-        <location line="+4675"/>
+        <location line="-5703"/>
+        <location line="+4770"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Завършен</translation>
     </message>
     <message>
-        <location line="-5147"/>
+        <location line="-5242"/>
         <source>Empty database path provided</source>
         <translation>Предоставен е празен път до базата данни</translation>
     </message>
@@ -128,9 +128,9 @@
         <translation type="vanished">резултати_от_търсене</translation>
     </message>
     <message>
-        <location line="+352"/>
+        <location line="+442"/>
         <location line="+4"/>
-        <location line="+67"/>
+        <location line="+72"/>
         <location line="+1493"/>
         <location line="+1157"/>
         <source>Search Results</source>
@@ -802,7 +802,7 @@ Choose a different name.</source>
 <context>
     <name>Catalog</name>
     <message>
-        <location filename="../core/catalog.cpp" line="+132"/>
+        <location filename="../core/catalog.cpp" line="+120"/>
         <source>Name</source>
         <translation>Име</translation>
     </message>
@@ -827,7 +827,7 @@ Choose a different name.</source>
         <translation>Каталог</translation>
     </message>
     <message>
-        <location line="+1544"/>
+        <location line="+1344"/>
         <source>root</source>
         <translation>корен</translation>
     </message>
@@ -860,37 +860,31 @@ Choose a different name.</source>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2922"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
-        <translation>Тази папка съдържа файлове на колекция в режим Памет, но в момента сте в режим Файл.&lt;br/&gt;Превключете в режим Памет или изберете друга папка.</translation>
+        <translation type="vanished">Тази папка съдържа файлове на колекция в режим Памет, но в момента сте в режим Файл.&lt;br/&gt;Превключете в режим Памет или изберете друга папка.</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>This folder contains File mode collection files, but you are currently in Memory mode.&lt;br/&gt;Switch to File mode or select a different folder.</source>
-        <translation>Тази папка съдържа файлове на колекция в режим Файл, но в момента сте в режим Памет.&lt;br/&gt;Превключете в режим Файл или изберете друга папка.</translation>
+        <translation type="vanished">Тази папка съдържа файлове на колекция в режим Файл, но в момента сте в режим Памет.&lt;br/&gt;Превключете в режим Файл или изберете друга папка.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>This folder contains user data and is not suitable for a collection.&lt;br/&gt;Collections should be stored in dedicated folders to avoid mixing with personal files.</source>
-        <translation>Тази папка съдържа потребителски данни и не е подходяща за колекция.&lt;br/&gt;Колекциите трябва да се съхраняват в специални папки, за да се избегне смесване с лични файлове.</translation>
+        <translation type="vanished">Тази папка съдържа потребителски данни и не е подходяща за колекция.&lt;br/&gt;Колекциите трябва да се съхраняват в специални папки, за да се избегне смесване с лични файлове.</translation>
     </message>
 </context>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1704"/>
         <source>Name</source>
-        <translation>Име</translation>
+        <translation type="vanished">Име</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Type</source>
-        <translation>Тип</translation>
+        <translation type="vanished">Тип</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Device ID</source>
-        <translation>ID на устройството</translation>
+        <translation type="vanished">ID на устройството</translation>
     </message>
 </context>
 <context>
@@ -1161,30 +1155,30 @@ Choose a different name.</source>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+150"/>
+        <location line="+159"/>
         <source>Yes</source>
         <translation>Да</translation>
     </message>
     <message>
-        <location line="-497"/>
+        <location line="-506"/>
         <location line="+107"/>
         <location line="+250"/>
-        <location line="+963"/>
+        <location line="+980"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Отказ</translation>
     </message>
     <message>
-        <location line="-1598"/>
+        <location line="-1615"/>
         <location line="+116"/>
         <location line="+116"/>
         <location line="+179"/>
-        <location line="+207"/>
+        <location line="+216"/>
         <source>OK</source>
         <translation>Добре</translation>
     </message>
     <message>
-        <location line="-551"/>
+        <location line="-560"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Добре дошли в Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Изглежда това е първото стартиране.&lt;br/&gt;&lt;br/&gt;Бяха приложени следните настройки:&lt;br/&gt; - Език: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Тема: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Можеш да ги промениш на страницата %3.</translation>
     </message>
@@ -1231,42 +1225,42 @@ Choose a different name.</source>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+962"/>
+        <location line="+971"/>
         <source>Selection</source>
         <translation>Избор</translation>
     </message>
     <message>
-        <location line="-952"/>
-        <location line="+1366"/>
+        <location line="-961"/>
+        <location line="+1383"/>
         <source>Devices</source>
         <translation>Устройства</translation>
     </message>
     <message>
-        <location line="-1361"/>
-        <location line="+1462"/>
+        <location line="-1378"/>
+        <location line="+1479"/>
         <source>Explore</source>
         <translation>Разглеждане</translation>
     </message>
     <message>
-        <location line="-1452"/>
-        <location line="+1773"/>
+        <location line="-1469"/>
+        <location line="+1790"/>
         <source>Backup</source>
         <translation>Резервно копие</translation>
     </message>
     <message>
-        <location line="-1768"/>
-        <location line="+1725"/>
+        <location line="-1785"/>
+        <location line="+1742"/>
         <source>Statistics</source>
         <translation>Статистики</translation>
     </message>
     <message>
-        <location line="-1720"/>
-        <location line="+1742"/>
+        <location line="-1737"/>
+        <location line="+1759"/>
         <source>Tags</source>
         <translation>Етикети</translation>
     </message>
     <message>
-        <location line="-1729"/>
+        <location line="-1746"/>
         <source>Documentation</source>
         <translation>Документация</translation>
     </message>
@@ -1366,12 +1360,12 @@ Choose a different name.</source>
         <location line="+96"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+149"/>
+        <location line="+158"/>
         <source>No</source>
         <translation>Не</translation>
     </message>
     <message>
-        <location line="-466"/>
+        <location line="-475"/>
         <source>Do you want to &lt;b&gt;archive&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Искате ли да &lt;b&gt;архивирате&lt;/b&gt; това устройство %1?&lt;br/&gt;&lt;br/&gt;Име: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1556,7 +1550,7 @@ Choose a different name.</source>
         <translation>Избраните активни каталози се актуализират.</translation>
     </message>
     <message>
-        <location line="+56"/>
+        <location line="+65"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1565,7 +1559,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
 Искате ли все пак да го запазите (каталогът ще е празен)?</translation>
     </message>
     <message>
-        <location line="+1058"/>
+        <location line="+1069"/>
         <source>Folders</source>
         <translation>Папки</translation>
     </message>
@@ -1580,14 +1574,14 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Всички файлове в една и съща целева папка</translation>
     </message>
     <message>
-        <location line="-1961"/>
-        <location line="+1198"/>
+        <location line="-1981"/>
+        <location line="+1207"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>Търсене</translation>
     </message>
     <message>
-        <location line="-1026"/>
+        <location line="-1035"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Добре дошли в Katalog 3. Новини, въпроси и отзиви се споделят в дискусиите на проекта:</translation>
     </message>
@@ -1597,7 +1591,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>1- Избери цял диск или папка, &lt;br/&gt;2- избери опции, и &lt;br/&gt;3- кликни &apos;Създай&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+677"/>
+        <location line="+686"/>
         <source>Name</source>
         <translation>Име</translation>
     </message>
@@ -1623,13 +1617,13 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location line="+7"/>
-        <location line="+116"/>
+        <location line="+124"/>
         <location line="+263"/>
         <source>Stop</source>
         <translation>Стоп</translation>
     </message>
     <message>
-        <location line="-372"/>
+        <location line="-380"/>
         <source>Reset</source>
         <translation>Възстанови</translation>
     </message>
@@ -1641,7 +1635,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="-342"/>
         <location line="+350"/>
-        <location line="+39"/>
+        <location line="+47"/>
         <location line="+108"/>
         <location line="+43"/>
         <location line="+174"/>
@@ -1660,7 +1654,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
 </translation>
     </message>
     <message>
-        <location line="-890"/>
+        <location line="-898"/>
         <source>Copy version and system information</source>
         <translation>Копиране на информация за версията и системата</translation>
     </message>
@@ -1725,7 +1719,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Резултати</translation>
     </message>
     <message>
-        <location line="+54"/>
+        <location line="+6"/>
+        <source>Select</source>
+        <translation>Избери</translation>
+    </message>
+    <message>
+        <location line="+56"/>
         <source>All active</source>
         <translation>Всички активни</translation>
     </message>
@@ -1758,8 +1757,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Създаването на каталога е неуспешно: </translation>
     </message>
     <message>
-        <location line="-1607"/>
-        <location line="+1591"/>
+        <location line="-1624"/>
+        <location line="+1608"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Създай</translation>
@@ -1828,7 +1827,17 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Копиране на файлове</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+17"/>
+        <source>Move %1 selected result(s) to %2?</source>
+        <translation>Преместване на %1 избран(и) резултат(а) в %2?</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Copy %1 selected result(s) to %2?</source>
+        <translation>Копиране на %1 избран(и) резултат(а) в %2?</translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Move all %1 result(s) to %2?</source>
         <translation>Преместване на всички %1 резултат(а) в %2?</translation>
     </message>
@@ -2015,8 +2024,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Продължаване?</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
-        <location line="+164"/>
+        <location filename="../core/catalogprogressmanager.cpp" line="+126"/>
+        <location line="+159"/>
         <source>Metadata Extracted</source>
         <translation>Метаданни извлечени</translation>
     </message>
@@ -2092,14 +2101,14 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
         <location line="+617"/>
-        <location line="+287"/>
+        <location line="+194"/>
         <location line="+270"/>
         <source>No device or catalog configured</source>
         <translation>Няма конфигурирано устройство или каталог</translation>
     </message>
     <message>
-        <location line="-1136"/>
-        <location filename="../core/catalogmanager.cpp" line="+287"/>
+        <location line="-1043"/>
+        <location filename="../core/catalogmanager.cpp" line="+265"/>
         <source>Catalog operation failed: %1</source>
         <translation>Операцията с каталога е неуспешна: %1</translation>
     </message>
@@ -2124,7 +2133,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Неуспешна заявка за файлове за MIME проверка</translation>
     </message>
     <message>
-        <location line="+284"/>
+        <location line="+191"/>
         <source>Failed to query files for metadata extraction</source>
         <translation>Неуспешна заявка за файлове за извличане на метаданни</translation>
     </message>
@@ -2140,42 +2149,36 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Записване</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-170"/>
+        <location filename="../core/catalogprogressmanager.cpp" line="-165"/>
         <location line="+67"/>
-        <location line="+151"/>
+        <location line="+146"/>
         <source>Indexed</source>
         <translation>Индексиран</translation>
     </message>
     <message>
-        <location line="-210"/>
-        <location line="+154"/>
-        <location filename="../core/searchjobstoppable.cpp" line="+441"/>
+        <location line="-205"/>
+        <location line="+149"/>
+        <location filename="../core/searchjobstoppable.cpp" line="+433"/>
         <source>File Types Updated</source>
         <translation>Файловите типове са актуализирани</translation>
     </message>
     <message>
-        <location line="-170"/>
-        <location line="+157"/>
+        <location line="-165"/>
+        <location line="+152"/>
         <source>Counted</source>
         <translation>Преброен</translation>
     </message>
     <message>
-        <location filename="../core/searchprogressmanager.cpp" line="+85"/>
         <source>Paused</source>
-        <translation>На пауза</translation>
+        <translation type="vanished">На пауза</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location line="+24"/>
-        <location line="+18"/>
-        <location line="+34"/>
         <source>Evaluated</source>
-        <translation>Оценен</translation>
+        <translation type="vanished">Оценен</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-107"/>
-        <location filename="../core/deviceupdatemanager.cpp" line="+166"/>
-        <location filename="../core/searchprogressmanager.cpp" line="-13"/>
+        <location line="-102"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="+120"/>
         <source>Completed</source>
         <translation>Завършен</translation>
     </message>
@@ -2190,19 +2193,18 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location line="+18"/>
-        <location line="+154"/>
+        <location line="+149"/>
         <location filename="../core/searchjobstoppable.cpp" line="+38"/>
         <source>Loaded</source>
         <translation>Зареден</translation>
     </message>
     <message>
         <location line="-24"/>
-        <location filename="../core/searchprogressmanager.cpp" line="-98"/>
         <source>In Progress</source>
         <translation>В процес</translation>
     </message>
     <message>
-        <location line="-36"/>
+        <location line="-31"/>
         <source>Stopped</source>
         <translation>Спрян</translation>
     </message>
@@ -2380,7 +2382,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Пълно разширено</translation>
     </message>
     <message>
-        <location filename="../core/device.cpp" line="+806"/>
+        <location filename="../core/device.cpp" line="+723"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
         <translation>Искате ли да &lt;span style=&apos;color: red&apos;;&gt;изтриете&lt;/span&gt; това %1 устройство?</translation>
     </message>
@@ -2409,12 +2411,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Вече се изпълнява операция с устройство.</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="+901"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="+828"/>
         <source>Operation cancelled</source>
         <translation>Операцията е отменена</translation>
     </message>
     <message>
-        <location line="-934"/>
+        <location line="-861"/>
         <source>Invalid storage device</source>
         <translation>Невалидно устройство за съхранение</translation>
     </message>
@@ -2434,12 +2436,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Операцията вече се изпълнява</translation>
     </message>
     <message>
-        <location line="+674"/>
+        <location line="+609"/>
         <source>Operation failed: %1</source>
         <translation>Операцията е неуспешна: %1</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+130"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Спиране след завършване на текущия каталог...</translation>
     </message>
@@ -2448,11 +2450,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location filename="../core/searchprogressmanager.cpp" line="-1"/>
-        <location line="+53"/>
-        <location line="+45"/>
         <source>Search</source>
-        <translation>Търсене</translation>
+        <translation type="vanished">Търсене</translation>
     </message>
     <message>
         <source>Search for files or folders</source>
@@ -2629,11 +2628,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Покажи/скрий каталози с резултати</translation>
     </message>
     <message>
-        <location filename="../core/searchprogressmanager.cpp" line="-80"/>
-        <location line="+69"/>
-        <location line="+32"/>
         <source>Files found</source>
-        <translation>Намерени файлове</translation>
+        <translation type="vanished">Намерени файлове</translation>
     </message>
     <message>
         <source>0</source>
@@ -2666,8 +2662,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
-        <location line="+72"/>
-        <location filename="../core/deviceupdatemanager.cpp" line="-847"/>
+        <location line="+67"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-774"/>
         <source>Update</source>
         <translation>Обновяване</translation>
     </message>
@@ -2841,9 +2837,9 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">и всички подпапки</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
+        <location filename="../core/catalogprogressmanager.cpp" line="-145"/>
         <location line="+76"/>
-        <location line="+72"/>
+        <location line="+67"/>
         <source>Create</source>
         <translation>Създай</translation>
     </message>
@@ -4700,9 +4696,6 @@ to the trash?</source>
     </message>
     <message>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
-        <location filename="../core/searchprogressmanager.cpp" line="-101"/>
-        <location line="+69"/>
-        <location line="+31"/>
         <source>Folders found</source>
         <translation>Намерени папки</translation>
     </message>
@@ -5087,7 +5080,7 @@ to the trash?</source>
         <translation type="vanished">Несъответствие на версията на схемата. Импортирането е отменено. (%1)</translation>
     </message>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-803"/>
+        <location filename="../core/collectionimporter.cpp" line="+901"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Няма отворена изходна колекция.</translation>
@@ -5097,7 +5090,7 @@ to the trash?</source>
         <translation type="vanished">Актуализиране на колекция</translation>
     </message>
     <message>
-        <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
+        <location filename="../core/statusbarmessagebuilder.cpp" line="+214"/>
         <source>Catalog %1 of %2</source>
         <translation>Каталог %1 от %2</translation>
     </message>
@@ -5134,12 +5127,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 Проверете дали изходната папка (%1) е правилна или дали устройството е монтирано в изходната папка.</translation>
     </message>
     <message>
-        <location filename="../core/catalogmanager.cpp" line="-216"/>
+        <location filename="../core/catalogmanager.cpp" line="-194"/>
         <source>Invalid catalog configuration</source>
         <translation>Невалидна конфигурация на каталога</translation>
     </message>
     <message>
-        <location line="+270"/>
+        <location line="+248"/>
         <location line="+1"/>
         <source>Catalog operation failed with exception</source>
         <translation>Операцията с каталога е неуспешна поради изключение</translation>
@@ -5185,7 +5178,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Неуспешно потвърждаване на транзакцията за обновяване</translation>
     </message>
     <message>
-        <location line="+461"/>
+        <location line="+377"/>
         <source>No previously imported devices found from this source</source>
         <translation>Не са намерени устройства, импортирани преди това от този източник</translation>
     </message>
@@ -7439,7 +7432,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageSearchResultsForm</name>
     <message>
-        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+253"/>
+        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+264"/>
         <source>%1 duplicate(s) found</source>
         <translation>Намерени %1 дубликат(а)</translation>
     </message>
@@ -7490,19 +7483,29 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location line="+1037"/>
+        <location line="+1116"/>
         <source>Open with</source>
         <translation>Отваряне с</translation>
     </message>
     <message>
-        <location line="-1036"/>
-        <location line="+951"/>
-        <location line="+56"/>
+        <location line="-1115"/>
+        <location line="+1025"/>
+        <location line="+61"/>
         <source>Verify Checksums</source>
         <translation>Проверка на контролни суми</translation>
     </message>
     <message>
-        <location line="-434"/>
+        <location line="-1026"/>
+        <source>Run process on selected results</source>
+        <translation>Изпълни процес върху избраните резултати</translation>
+    </message>
+    <message>
+        <location line="+54"/>
+        <source>%1 selected</source>
+        <translation>%1 избрани</translation>
+    </message>
+    <message>
+        <location line="+509"/>
         <location line="+53"/>
         <source>Calculate Checksum</source>
         <translation>Изчисляване на контролна сума</translation>
@@ -7518,18 +7521,38 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Контролна сума</translation>
     </message>
     <message>
-        <location line="+202"/>
+        <location line="+226"/>
         <source>Catalogs with results</source>
         <translation>Каталози с резултати</translation>
     </message>
     <message>
         <location line="+75"/>
-        <location line="+55"/>
+        <location line="+60"/>
         <source>Include Metadata</source>
         <translation>Включи метаданни</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="-46"/>
+        <source>Move %1 selected result(s) to trash?</source>
+        <translation>Преместване на %1 избран(и) резултат(а) в кошчето?</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Permanently delete %1 selected result(s)? This cannot be undone.</source>
+        <translation>Да се изтрият ли завинаги %1 избран(и) резултат(а)? Това действие не може да бъде отменено.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Calculate and verify checksums for %1 selected result(s)?</source>
+        <translation>Изчисляване и проверка на контролните суми за %1 избран(и) резултат(а)?</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Include metadata for %1 selected result(s)?</source>
+        <translation>Включване на метаданни за %1 избран(и) резултат(а)?</translation>
+    </message>
+    <message>
+        <location line="+54"/>
         <location line="+99"/>
         <source>Select the path</source>
         <translation>Избери пътя</translation>
@@ -7570,14 +7593,14 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Добре</translation>
     </message>
     <message>
-        <location line="-1082"/>
-        <location line="+640"/>
-        <location line="+307"/>
+        <location line="-1161"/>
+        <location line="+690"/>
+        <location line="+331"/>
         <source>Move to Trash</source>
         <translation>Премести в кошчето</translation>
     </message>
     <message>
-        <location line="-1098"/>
+        <location line="-1172"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Устройството не е активно. Възможно е да е изключено или пътят му да е променен.</translation>
@@ -7594,22 +7617,27 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+2"/>
-        <location line="+778"/>
+        <location line="+828"/>
         <source>Delete</source>
         <translation>Изтриване</translation>
     </message>
     <message>
-        <location line="-721"/>
+        <location line="-770"/>
         <source>Run process on all results</source>
         <translation>Изпълни процес върху всички резултати</translation>
     </message>
     <message>
-        <location line="-184"/>
+        <location line="-185"/>
         <source>Exported to: %1</source>
         <translation>Експортирано в: %1</translation>
     </message>
     <message>
-        <location line="+194"/>
+        <location line="-149"/>
+        <source>%1 selected result(s) are hidden</source>
+        <translation>%1 избран(и) резултат(а) са скрити</translation>
+    </message>
+    <message>
+        <location line="+346"/>
         <source>Export failed — no results or write error</source>
         <translation>Експортирането не бе успешно — няма резултати или грешка при запис</translation>
     </message>
@@ -7624,7 +7652,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Експортирането не бе успешно — няма резултати или грешка в базата данни</translation>
     </message>
     <message>
-        <location line="+372"/>
+        <location line="+419"/>
         <source>(no selection)</source>
         <translation>(няма избор)</translation>
     </message>
@@ -7694,8 +7722,8 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Изчисляване на контролна сума (SHA-256)</translation>
     </message>
     <message>
-        <location line="-680"/>
-        <location line="+734"/>
+        <location line="-730"/>
+        <location line="+784"/>
         <location line="+47"/>
         <source>File not found or could not be read</source>
         <translation>Файлът не е намерен или не може да бъде прочетен</translation>
@@ -7787,12 +7815,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+5"/>
         <location line="+57"/>
-        <location line="+304"/>
+        <location line="+333"/>
         <source>Cancel</source>
         <translation>Отказ</translation>
     </message>
     <message>
-        <location line="-350"/>
+        <location line="-379"/>
         <source>Checksum saved to database</source>
         <translation>Контролната сума е запазена в базата данни</translation>
     </message>
@@ -7840,17 +7868,19 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Каталог с резултати</translation>
     </message>
     <message>
-        <location line="+109"/>
+        <location line="-735"/>
+        <location line="+868"/>
         <source>All</source>
         <translation>Всички</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="-861"/>
+        <location line="+866"/>
         <source>None</source>
         <translation>Няма</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+77"/>
         <source>Matched: %1
 Mismatched: %2
 New checksums calculated: %3
@@ -7870,27 +7900,27 @@ Errors: %3</source>
 Грешки: %3</translation>
     </message>
     <message>
-        <location line="-46"/>
+        <location line="-51"/>
         <source>Delete Files</source>
         <translation>Изтриване на файлове</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+17"/>
         <source>Move all %1 result(s) to trash?</source>
         <translation>Преместване на всички %1 резултат(а) в кошчето?</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Permanently delete all %1 result(s)? This cannot be undone.</source>
         <translation>Да се изтрият ли завинаги всички %1 резултат(а)? Това действие не може да бъде отменено.</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Calculate and verify checksums for all %1 result(s)?</source>
         <translation>Изчисляване и проверка на контролните суми за всички %1 резултат(а)?</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Include metadata for all %1 result(s)?</source>
         <translation>Включване на метаданни за всички %1 резултат(а)?</translation>
     </message>
@@ -8634,34 +8664,28 @@ Errors: %3</source>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
-        <translation>Име</translation>
+        <translation type="vanished">Име</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Type</source>
-        <translation>Тип</translation>
+        <translation type="vanished">Тип</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Active</source>
-        <translation>Активен</translation>
+        <translation type="vanished">Активен</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Device ID</source>
-        <translation>ID на устройството</translation>
+        <translation type="vanished">ID на устройството</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Parent ID</source>
-        <translation>Родителски ID</translation>
+        <translation type="vanished">Родителски ID</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>Collection</source>
-        <translation>Колекция</translation>
+        <translation type="vanished">Колекция</translation>
     </message>
 </context>
 <context>

@@ -32,6 +32,8 @@
 #include "filesview.h"
 #include "core/filemetadata.h"
 
+#include <algorithm>
+
 FilesView::FilesView(QObject *parent)
     : QSortFilterProxyModel(parent)
 {
@@ -126,6 +128,8 @@ void FilesView::filterChanged()
 #else
     invalidateFilter();
 #endif
+    if (!m_tickedRows.isEmpty())
+        emit tickedChanged();   // how many are hidden may have changed (SRS-F28)
 }
 
 void FilesView::setNameFilter(const QString &text)
@@ -205,4 +209,85 @@ bool FilesView::filterAcceptsRow(int sourceRow, const QModelIndex &sourceParent)
     }
 
     return true;
+}
+
+// New results replace the rows the ticks point to (SRS-F27). Cleared when the reset
+// starts and when it ends, as rows can still be clicked while a search runs. The view
+// re-reads every cell after a reset, so no dataChanged is needed.
+void FilesView::setSourceModel(QAbstractItemModel *model)
+{
+    QSortFilterProxyModel::setSourceModel(model);
+    if (!model)
+        return;
+    const auto forgetTicked = [this]() {
+        if (m_tickedRows.isEmpty())
+            return;
+        m_tickedRows.clear();
+        emit tickedChanged();
+    };
+    connect(model, &QAbstractItemModel::modelAboutToBeReset, this, forgetTicked);
+    connect(model, &QAbstractItemModel::modelReset,          this, forgetTicked);
+}
+
+QVariant FilesView::data(const QModelIndex &index, int role) const
+{
+    if (role == TickedRole)
+        return index.isValid() && m_tickedRows.contains(mapToSource(index).row());
+    return QSortFilterProxyModel::data(index, role);
+}
+
+QHash<int, QByteArray> FilesView::roleNames() const
+{
+    QHash<int, QByteArray> roles = QSortFilterProxyModel::roleNames();
+    roles.insert(TickedRole, QByteArrayLiteral("ticked"));
+    return roles;
+}
+
+void FilesView::toggleTicked(int proxyRow)
+{
+    const QModelIndex first = index(proxyRow, 0);
+    if (!first.isValid())
+        return;
+    const int sourceRow = mapToSource(first).row();
+    if (!m_tickedRows.remove(sourceRow))
+        m_tickedRows.insert(sourceRow);
+    emit dataChanged(first, index(proxyRow, columnCount() - 1), {TickedRole});
+    emit tickedChanged();
+}
+
+void FilesView::tickShown()
+{
+    const int rows = rowCount();
+    if (rows == 0)
+        return;
+    for (int row = 0; row < rows; ++row)
+        m_tickedRows.insert(mapToSource(index(row, 0)).row());
+    emit dataChanged(index(0, 0), index(rows - 1, columnCount() - 1), {TickedRole});
+    emit tickedChanged();
+}
+
+void FilesView::clearTicked()
+{
+    if (m_tickedRows.isEmpty())
+        return;
+    m_tickedRows.clear();
+    if (rowCount() > 0)
+        emit dataChanged(index(0, 0), index(rowCount() - 1, columnCount() - 1), {TickedRole});
+    emit tickedChanged();
+}
+
+int FilesView::hiddenTickedCount() const
+{
+    if (m_nameFilter.isEmpty() && m_hiddenCatalogs.isEmpty())
+        return 0;
+    return int(std::count_if(m_tickedRows.cbegin(), m_tickedRows.cend(), [this](int row) {
+        return !filterAcceptsRow(row, QModelIndex());
+    }));
+}
+
+QList<int> FilesView::tickedSourceRows() const
+{
+    QList<int> rows(m_tickedRows.cbegin(), m_tickedRows.cend());
+    std::sort(rows.begin(), rows.end());
+    return rows;
 }

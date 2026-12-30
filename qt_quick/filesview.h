@@ -60,8 +60,26 @@ public:
     void setHiddenCatalogs(const QList<int> &catalogIds);
     void clearFilters();
 
+    // The results ticked for the batch actions (SpecSearchResults.md SRS-F13, F24-F28).
+    // Kept as rows of the source model, which only a new search changes, so sorting and
+    // filtering leave them alone (SRS-C12).
+    static constexpr int TickedRole = Qt::UserRole + 1000;
+    void toggleTicked(int proxyRow);
+    void tickShown();               // adds every row the filters show
+    void clearTicked();
+    int  tickedCount() const { return m_tickedRows.size(); }
+    int  hiddenTickedCount() const; // ticked rows the filters hide
+    QList<int> tickedSourceRows() const;   // ascending
+
+    void setSourceModel(QAbstractItemModel *model) override;
+    QVariant data(const QModelIndex &index, int role = Qt::DisplayRole) const override;
+    QHash<int, QByteArray> roleNames() const override;
+
     // Q_INVOKABLE wrapper so QML can call sort(column, Qt.AscendingOrder/Qt.DescendingOrder)
     Q_INVOKABLE void sort(int column, int order = 0);
+
+signals:
+    void tickedChanged();   // the ticked rows, or how many of them are hidden
 
 protected:
     bool lessThan(const QModelIndex &left, const QModelIndex &right) const override;
@@ -75,6 +93,7 @@ private:
     bool    m_caseSensitive = false;
     QString   m_nameFilter;
     QSet<int> m_hiddenCatalogs;
+    QSet<int> m_tickedRows;
 };
 
 #endif // FILESVIEW_H

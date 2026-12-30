@@ -4,15 +4,15 @@
 <context>
     <name>AppManager</name>
     <message>
-        <location filename="../qt_quick/appmanager.cpp" line="+257"/>
+        <location filename="../qt_quick/appmanager.cpp" line="+259"/>
         <location line="+120"/>
         <location line="+14"/>
-        <location line="+5607"/>
+        <location line="+5702"/>
         <source>Search</source>
         <translation>Пошук</translation>
     </message>
     <message>
-        <location line="-5737"/>
+        <location line="-5832"/>
         <source>Stopped</source>
         <translation>Зупинено</translation>
     </message>
@@ -20,12 +20,12 @@
         <location line="+4"/>
         <location line="+24"/>
         <location line="+106"/>
-        <location line="+3959"/>
+        <location line="+4054"/>
         <source>Evaluated</source>
         <translation>Оцінено</translation>
     </message>
     <message>
-        <location line="-4087"/>
+        <location line="-4182"/>
         <location line="+16"/>
         <location line="+8"/>
         <location line="+105"/>
@@ -45,7 +45,7 @@
         <location line="+9"/>
         <location line="+7"/>
         <location line="+91"/>
-        <location line="+2675"/>
+        <location line="+2770"/>
         <location line="+804"/>
         <location line="+26"/>
         <location line="+20"/>
@@ -68,8 +68,8 @@
         <translation>Виконується</translation>
     </message>
     <message>
-        <location line="-5608"/>
-        <location line="+4675"/>
+        <location line="-5703"/>
+        <location line="+4770"/>
         <location line="+345"/>
         <location line="+112"/>
         <location line="+53"/>
@@ -79,7 +79,7 @@
         <translation>Завершено</translation>
     </message>
     <message>
-        <location line="-5147"/>
+        <location line="-5242"/>
         <source>Empty database path provided</source>
         <translation>Вказано порожній шлях до бази даних</translation>
     </message>
@@ -128,9 +128,9 @@
         <translation type="vanished">результати_пошуку</translation>
     </message>
     <message>
-        <location line="+352"/>
+        <location line="+442"/>
         <location line="+4"/>
-        <location line="+67"/>
+        <location line="+72"/>
         <location line="+1493"/>
         <location line="+1157"/>
         <source>Search Results</source>
@@ -802,7 +802,7 @@ Choose a different name.</source>
 <context>
     <name>Catalog</name>
     <message>
-        <location filename="../core/catalog.cpp" line="+132"/>
+        <location filename="../core/catalog.cpp" line="+120"/>
         <source>Name</source>
         <translation>Назва</translation>
     </message>
@@ -827,7 +827,7 @@ Choose a different name.</source>
         <translation>Каталог</translation>
     </message>
     <message>
-        <location line="+1544"/>
+        <location line="+1344"/>
         <source>root</source>
         <translation>корінь</translation>
     </message>
@@ -860,37 +860,31 @@ Choose a different name.</source>
 <context>
     <name>Collection</name>
     <message>
-        <location filename="../core/collection.cpp" line="+2922"/>
         <source>This folder contains Memory mode collection files, but you are currently in File mode.&lt;br/&gt;Switch to Memory mode or select a different folder.</source>
-        <translation>Ця тека містить файли збірки в режимі пам&apos;яті, але ви зараз у режимі файлів.&lt;br/&gt;Перейдіть до режиму пам&apos;яті або виберіть іншу теку.</translation>
+        <translation type="vanished">Ця тека містить файли збірки в режимі пам&apos;яті, але ви зараз у режимі файлів.&lt;br/&gt;Перейдіть до режиму пам&apos;яті або виберіть іншу теку.</translation>
     </message>
     <message>
-        <location line="+4"/>
         <source>This folder contains File mode collection files, but you are currently in Memory mode.&lt;br/&gt;Switch to File mode or select a different folder.</source>
-        <translation>Ця тека містить файли збірки в режимі файлів, але ви зараз у режимі пам&apos;яті.&lt;br/&gt;Перейдіть до режиму файлів або виберіть іншу теку.</translation>
+        <translation type="vanished">Ця тека містить файли збірки в режимі файлів, але ви зараз у режимі пам&apos;яті.&lt;br/&gt;Перейдіть до режиму файлів або виберіть іншу теку.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>This folder contains user data and is not suitable for a collection.&lt;br/&gt;Collections should be stored in dedicated folders to avoid mixing with personal files.</source>
-        <translation>Ця тека містить дані користувача і не підходить для збірки.&lt;br/&gt;Збірки слід зберігати в окремих теках, щоб уникнути змішування з особистими файлами.</translation>
+        <translation type="vanished">Ця тека містить дані користувача і не підходить для збірки.&lt;br/&gt;Збірки слід зберігати в окремих теках, щоб уникнути змішування з особистими файлами.</translation>
     </message>
 </context>
 <context>
     <name>CollectionImporter</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="+1704"/>
         <source>Name</source>
-        <translation>Назва</translation>
+        <translation type="vanished">Назва</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Type</source>
-        <translation>Тип</translation>
+        <translation type="vanished">Тип</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Device ID</source>
-        <translation>ID пристрою</translation>
+        <translation type="vanished">ID пристрою</translation>
     </message>
 </context>
 <context>
@@ -1161,30 +1155,30 @@ Choose a different name.</source>
         <location line="+41"/>
         <location line="+144"/>
         <location line="+59"/>
-        <location line="+150"/>
+        <location line="+159"/>
         <source>Yes</source>
         <translation>Так</translation>
     </message>
     <message>
-        <location line="-497"/>
+        <location line="-506"/>
         <location line="+107"/>
         <location line="+250"/>
-        <location line="+963"/>
+        <location line="+980"/>
         <location line="+125"/>
         <source>Cancel</source>
         <translation>Скасувати</translation>
     </message>
     <message>
-        <location line="-1598"/>
+        <location line="-1615"/>
         <location line="+116"/>
         <location line="+116"/>
         <location line="+179"/>
-        <location line="+207"/>
+        <location line="+216"/>
         <source>OK</source>
         <translation>Гаразд</translation>
     </message>
     <message>
-        <location line="-551"/>
+        <location line="-560"/>
         <source>&lt;br/&gt;&lt;b&gt;Welcome to Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;It seems this is the first run.&lt;br/&gt;&lt;br/&gt;The following Settings have been applied:&lt;br/&gt; - Language: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Theme: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;You can change these on the %3 page.</source>
         <translation>&lt;br/&gt;&lt;b&gt;Ласкаво просимо до Katalog!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Схоже, це перший запуск.&lt;br/&gt;&lt;br/&gt;Застосовано наступні параметри:&lt;br/&gt; - Мова: &lt;b&gt;%1&lt;/b&gt;&lt;br/&gt; - Тема: &lt;b&gt;%2&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Ви можете змінити їх на сторінці %3.</translation>
     </message>
@@ -1231,42 +1225,42 @@ Choose a different name.</source>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+962"/>
+        <location line="+971"/>
         <source>Selection</source>
         <translation>Вибір</translation>
     </message>
     <message>
-        <location line="-952"/>
-        <location line="+1366"/>
+        <location line="-961"/>
+        <location line="+1383"/>
         <source>Devices</source>
         <translation>Пристрої</translation>
     </message>
     <message>
-        <location line="-1361"/>
-        <location line="+1462"/>
+        <location line="-1378"/>
+        <location line="+1479"/>
         <source>Explore</source>
         <translation>Переглянути</translation>
     </message>
     <message>
-        <location line="-1452"/>
-        <location line="+1773"/>
+        <location line="-1469"/>
+        <location line="+1790"/>
         <source>Backup</source>
         <translation>Резервна копія</translation>
     </message>
     <message>
-        <location line="-1768"/>
-        <location line="+1725"/>
+        <location line="-1785"/>
+        <location line="+1742"/>
         <source>Statistics</source>
         <translation>Статистика</translation>
     </message>
     <message>
-        <location line="-1720"/>
-        <location line="+1742"/>
+        <location line="-1737"/>
+        <location line="+1759"/>
         <source>Tags</source>
         <translation>Мітки</translation>
     </message>
     <message>
-        <location line="-1729"/>
+        <location line="-1746"/>
         <source>Documentation</source>
         <translation>Документація</translation>
     </message>
@@ -1366,12 +1360,12 @@ Choose a different name.</source>
         <location line="+96"/>
         <location line="+150"/>
         <location line="+54"/>
-        <location line="+149"/>
+        <location line="+158"/>
         <source>No</source>
         <translation>Ні</translation>
     </message>
     <message>
-        <location line="-466"/>
+        <location line="-475"/>
         <source>Do you want to &lt;b&gt;archive&lt;/b&gt; this %1 device?&lt;br/&gt;&lt;br/&gt;Name: &lt;b&gt;%2&lt;/b&gt;</source>
         <translation>Бажаєте &lt;b&gt;архівувати&lt;/b&gt; цей пристрій %1?&lt;br/&gt;&lt;br/&gt;Назва: &lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
@@ -1556,7 +1550,7 @@ Choose a different name.</source>
         <translation>Вибрані активні каталоги оновлюються.</translation>
     </message>
     <message>
-        <location line="+56"/>
+        <location line="+65"/>
         <source>The source folder does not contain any file.
 This could mean that the source is empty or the device is not mounted to this folder.
 Do you want to save it anyway (the catalog would be empty)?</source>
@@ -1565,7 +1559,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
 Бажаєте все одно зберегти (каталог буде порожнім)?</translation>
     </message>
     <message>
-        <location line="+1058"/>
+        <location line="+1069"/>
         <source>Folders</source>
         <translation>Теки</translation>
     </message>
@@ -1580,14 +1574,14 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Усі файли в одну цільову теку</translation>
     </message>
     <message>
-        <location line="-1961"/>
-        <location line="+1198"/>
+        <location line="-1981"/>
+        <location line="+1207"/>
         <location line="+51"/>
         <source>Search</source>
         <translation>Пошук</translation>
     </message>
     <message>
-        <location line="-1026"/>
+        <location line="-1035"/>
         <source>Welcome to Katalog 3. News, questions and feedback are shared on the project discussions:</source>
         <translation>Ласкаво просимо до Katalog 3. Новини, запитання та відгуки публікуються в обговореннях проєкту:</translation>
     </message>
@@ -1597,7 +1591,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>1- Виберіть весь диск або теку, &lt;br/&gt;2- виберіть параметри, і &lt;br/&gt;3- натисніть &apos;Створити&apos;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+677"/>
+        <location line="+686"/>
         <source>Name</source>
         <translation>Назва</translation>
     </message>
@@ -1623,13 +1617,13 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location line="+7"/>
-        <location line="+116"/>
+        <location line="+124"/>
         <location line="+263"/>
         <source>Stop</source>
         <translation>Зупинити</translation>
     </message>
     <message>
-        <location line="-372"/>
+        <location line="-380"/>
         <source>Reset</source>
         <translation>Скинути</translation>
     </message>
@@ -1641,7 +1635,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location line="-342"/>
         <location line="+350"/>
-        <location line="+39"/>
+        <location line="+47"/>
         <location line="+108"/>
         <location line="+43"/>
         <location line="+174"/>
@@ -1660,7 +1654,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
 </translation>
     </message>
     <message>
-        <location line="-890"/>
+        <location line="-898"/>
         <source>Copy version and system information</source>
         <translation>Копіювати інформацію про версію та систему</translation>
     </message>
@@ -1725,7 +1719,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Результати</translation>
     </message>
     <message>
-        <location line="+54"/>
+        <location line="+6"/>
+        <source>Select</source>
+        <translation>Вибрати</translation>
+    </message>
+    <message>
+        <location line="+56"/>
         <source>All active</source>
         <translation>Усі активні</translation>
     </message>
@@ -1758,8 +1757,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Не вдалося створити каталог: </translation>
     </message>
     <message>
-        <location line="-1607"/>
-        <location line="+1591"/>
+        <location line="-1624"/>
+        <location line="+1608"/>
         <location line="+32"/>
         <source>Create</source>
         <translation>Створити</translation>
@@ -1828,7 +1827,17 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Копіювати файли</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+17"/>
+        <source>Move %1 selected result(s) to %2?</source>
+        <translation>Перемістити вибрані результати (%1) до %2?</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Copy %1 selected result(s) to %2?</source>
+        <translation>Скопіювати вибрані результати (%1) до %2?</translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Move all %1 result(s) to %2?</source>
         <translation>Перемістити всі результати (%1) до %2?</translation>
     </message>
@@ -2019,8 +2028,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Цю збірку було створено в Katalog версії %1, яка більше не підтримується.&lt;br/&gt;&lt;br/&gt;Щоб конвертувати її, спочатку відкрийте її в Katalog 2.10.&lt;br/&gt;&lt;br/&gt;Будь ласка, виберіть іншу теку збірки.</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="+127"/>
-        <location line="+164"/>
+        <location filename="../core/catalogprogressmanager.cpp" line="+126"/>
+        <location line="+159"/>
         <source>Metadata Extracted</source>
         <translation>Метадані витягнуто</translation>
     </message>
@@ -2096,14 +2105,14 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location filename="../core/catalogjobstoppable.cpp" line="+103"/>
         <location line="+617"/>
-        <location line="+287"/>
+        <location line="+194"/>
         <location line="+270"/>
         <source>No device or catalog configured</source>
         <translation>Не налаштовано жодного пристрою чи каталогу</translation>
     </message>
     <message>
-        <location line="-1136"/>
-        <location filename="../core/catalogmanager.cpp" line="+287"/>
+        <location line="-1043"/>
+        <location filename="../core/catalogmanager.cpp" line="+265"/>
         <source>Catalog operation failed: %1</source>
         <translation>Операція з каталогом не вдалася: %1</translation>
     </message>
@@ -2128,7 +2137,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Не вдалося запитати файли для перевірки MIME</translation>
     </message>
     <message>
-        <location line="+284"/>
+        <location line="+191"/>
         <source>Failed to query files for metadata extraction</source>
         <translation>Не вдалося запитати файли для видобування метаданих</translation>
     </message>
@@ -2144,42 +2153,36 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Збереження</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-170"/>
+        <location filename="../core/catalogprogressmanager.cpp" line="-165"/>
         <location line="+67"/>
-        <location line="+151"/>
+        <location line="+146"/>
         <source>Indexed</source>
         <translation>Індексовано</translation>
     </message>
     <message>
-        <location line="-210"/>
-        <location line="+154"/>
-        <location filename="../core/searchjobstoppable.cpp" line="+441"/>
+        <location line="-205"/>
+        <location line="+149"/>
+        <location filename="../core/searchjobstoppable.cpp" line="+433"/>
         <source>File Types Updated</source>
         <translation>Типи файлів оновлено</translation>
     </message>
     <message>
-        <location line="-170"/>
-        <location line="+157"/>
+        <location line="-165"/>
+        <location line="+152"/>
         <source>Counted</source>
         <translation>Підраховано</translation>
     </message>
     <message>
-        <location filename="../core/searchprogressmanager.cpp" line="+85"/>
         <source>Paused</source>
-        <translation>Призупинено</translation>
+        <translation type="vanished">Призупинено</translation>
     </message>
     <message>
-        <location line="+27"/>
-        <location line="+24"/>
-        <location line="+18"/>
-        <location line="+34"/>
         <source>Evaluated</source>
-        <translation>Оцінено</translation>
+        <translation type="vanished">Оцінено</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-107"/>
-        <location filename="../core/deviceupdatemanager.cpp" line="+166"/>
-        <location filename="../core/searchprogressmanager.cpp" line="-13"/>
+        <location line="-102"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="+120"/>
         <source>Completed</source>
         <translation>Завершено</translation>
     </message>
@@ -2194,19 +2197,18 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     </message>
     <message>
         <location line="+18"/>
-        <location line="+154"/>
+        <location line="+149"/>
         <location filename="../core/searchjobstoppable.cpp" line="+38"/>
         <source>Loaded</source>
         <translation>Завантажено</translation>
     </message>
     <message>
         <location line="-24"/>
-        <location filename="../core/searchprogressmanager.cpp" line="-98"/>
         <source>In Progress</source>
         <translation>Виконується</translation>
     </message>
     <message>
-        <location line="-36"/>
+        <location line="-31"/>
         <source>Stopped</source>
         <translation>Зупинено</translation>
     </message>
@@ -2388,7 +2390,7 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Повний Розширений</translation>
     </message>
     <message>
-        <location filename="../core/device.cpp" line="+806"/>
+        <location filename="../core/device.cpp" line="+723"/>
         <source>Do you want to &lt;span style=&apos;color: red&apos;;&gt;delete&lt;/span&gt; this %1 device?</source>
         <translation>Чи хочете &lt;span style=&apos;color: red&apos;;&gt;видалити&lt;/span&gt; цей %1 пристрій?</translation>
     </message>
@@ -2417,12 +2419,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Операція пристрою вже виконується.</translation>
     </message>
     <message>
-        <location filename="../core/deviceupdatemanager.cpp" line="+901"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="+828"/>
         <source>Operation cancelled</source>
         <translation>Операція скасована</translation>
     </message>
     <message>
-        <location line="-934"/>
+        <location line="-861"/>
         <source>Invalid storage device</source>
         <translation>Недійсний пристрій сховища</translation>
     </message>
@@ -2442,12 +2444,12 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation>Операція вже виконується</translation>
     </message>
     <message>
-        <location line="+674"/>
+        <location line="+609"/>
         <source>Operation failed: %1</source>
         <translation>Операція не вдалася: %1</translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+130"/>
         <source>Stopping after current catalog completes...</source>
         <translation>Зупинка після завершення поточного каталогу...</translation>
     </message>
@@ -2456,11 +2458,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Katalog</translation>
     </message>
     <message>
-        <location filename="../core/searchprogressmanager.cpp" line="-1"/>
-        <location line="+53"/>
-        <location line="+45"/>
         <source>Search</source>
-        <translation>Пошук</translation>
+        <translation type="vanished">Пошук</translation>
     </message>
     <message>
         <source>Search for files or folders</source>
@@ -2637,11 +2636,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">Показати/Приховати каталоги з результатами</translation>
     </message>
     <message>
-        <location filename="../core/searchprogressmanager.cpp" line="-80"/>
-        <location line="+69"/>
-        <location line="+32"/>
         <source>Files found</source>
-        <translation>Знайдено файлів</translation>
+        <translation type="vanished">Знайдено файлів</translation>
     </message>
     <message>
         <source>0</source>
@@ -2674,8 +2670,8 @@ Do you want to save it anyway (the catalog would be empty)?</source>
     <message>
         <location filename="../core/catalogprogressmanager.cpp" line="-115"/>
         <location line="+76"/>
-        <location line="+72"/>
-        <location filename="../core/deviceupdatemanager.cpp" line="-847"/>
+        <location line="+67"/>
+        <location filename="../core/deviceupdatemanager.cpp" line="-774"/>
         <source>Update</source>
         <translation>Оновити</translation>
     </message>
@@ -2837,9 +2833,9 @@ Do you want to save it anyway (the catalog would be empty)?</source>
         <translation type="vanished">та всі підтеки</translation>
     </message>
     <message>
-        <location filename="../core/catalogprogressmanager.cpp" line="-150"/>
+        <location filename="../core/catalogprogressmanager.cpp" line="-145"/>
         <location line="+76"/>
-        <location line="+72"/>
+        <location line="+67"/>
         <source>Create</source>
         <translation>Створити</translation>
     </message>
@@ -4952,9 +4948,6 @@ to the trash?</source>
     </message>
     <message>
         <location filename="../core/deviceupdatemanager.cpp" line="+5"/>
-        <location filename="../core/searchprogressmanager.cpp" line="-101"/>
-        <location line="+69"/>
-        <location line="+31"/>
         <source>Folders found</source>
         <translation>Знайдено тек</translation>
     </message>
@@ -5087,7 +5080,7 @@ to the trash?</source>
         <translation type="vanished">Невідповідність версії схеми. Імпорт скасовано. (%1)</translation>
     </message>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-803"/>
+        <location filename="../core/collectionimporter.cpp" line="+901"/>
         <location line="+69"/>
         <source>No source collection is open.</source>
         <translation>Жодна вихідна збірка не відкрита.</translation>
@@ -5097,7 +5090,7 @@ to the trash?</source>
         <translation type="vanished">Оновити збірку</translation>
     </message>
     <message>
-        <location filename="../core/statusbarmessagebuilder.cpp" line="+264"/>
+        <location filename="../core/statusbarmessagebuilder.cpp" line="+214"/>
         <source>Catalog %1 of %2</source>
         <translation>Каталог %1 з %2</translation>
     </message>
@@ -5134,12 +5127,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 Перевірте, чи правильна вихідна тека (%1), або чи змонтовано пристрій у вихідну теку.</translation>
     </message>
     <message>
-        <location filename="../core/catalogmanager.cpp" line="-216"/>
+        <location filename="../core/catalogmanager.cpp" line="-194"/>
         <source>Invalid catalog configuration</source>
         <translation>Недійсна конфігурація каталогу</translation>
     </message>
     <message>
-        <location line="+270"/>
+        <location line="+248"/>
         <location line="+1"/>
         <source>Catalog operation failed with exception</source>
         <translation>Операція з каталогом не вдалася через виняток</translation>
@@ -5185,7 +5178,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Не вдалося підтвердити транзакцію оновлення</translation>
     </message>
     <message>
-        <location line="+461"/>
+        <location line="+377"/>
         <source>No previously imported devices found from this source</source>
         <translation>Не знайдено пристроїв, раніше імпортованих із цього джерела</translation>
     </message>
@@ -7439,7 +7432,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
 <context>
     <name>PageSearchResultsForm</name>
     <message>
-        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+253"/>
+        <location filename="../qt_quick/PageSearchResultsForm.qml" line="+264"/>
         <source>%1 duplicate(s) found</source>
         <translation>Знайдено дублікатів: %1</translation>
     </message>
@@ -7490,19 +7483,29 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+1"/>
-        <location line="+1037"/>
+        <location line="+1116"/>
         <source>Open with</source>
         <translation>Відкрити за допомогою</translation>
     </message>
     <message>
-        <location line="-1036"/>
-        <location line="+951"/>
-        <location line="+56"/>
+        <location line="-1115"/>
+        <location line="+1025"/>
+        <location line="+61"/>
         <source>Verify Checksums</source>
         <translation>Перевірити контрольні суми</translation>
     </message>
     <message>
-        <location line="-434"/>
+        <location line="-1026"/>
+        <source>Run process on selected results</source>
+        <translation>Запустити процес для вибраних результатів</translation>
+    </message>
+    <message>
+        <location line="+54"/>
+        <source>%1 selected</source>
+        <translation>Вибрано: %1</translation>
+    </message>
+    <message>
+        <location line="+509"/>
         <location line="+53"/>
         <source>Calculate Checksum</source>
         <translation>Обчислити контрольну суму</translation>
@@ -7518,18 +7521,38 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Контрольна сума</translation>
     </message>
     <message>
-        <location line="+202"/>
+        <location line="+226"/>
         <source>Catalogs with results</source>
         <translation>Каталоги з результатами</translation>
     </message>
     <message>
         <location line="+75"/>
-        <location line="+55"/>
+        <location line="+60"/>
         <source>Include Metadata</source>
         <translation>Включити метадані</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="-46"/>
+        <source>Move %1 selected result(s) to trash?</source>
+        <translation>Перемістити вибрані результати (%1) в кошик?</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Permanently delete %1 selected result(s)? This cannot be undone.</source>
+        <translation>Остаточно видалити вибрані результати (%1)? Цю дію не можна скасувати.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Calculate and verify checksums for %1 selected result(s)?</source>
+        <translation>Обчислити та перевірити контрольні суми для вибраних результатів (%1)?</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Include metadata for %1 selected result(s)?</source>
+        <translation>Включити метадані для вибраних результатів (%1)?</translation>
+    </message>
+    <message>
+        <location line="+54"/>
         <location line="+99"/>
         <source>Select the path</source>
         <translation>Вибрати шлях</translation>
@@ -7570,14 +7593,14 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Гаразд</translation>
     </message>
     <message>
-        <location line="-1082"/>
-        <location line="+640"/>
-        <location line="+307"/>
+        <location line="-1161"/>
+        <location line="+690"/>
+        <location line="+331"/>
         <source>Move to Trash</source>
         <translation>Перемістити в кошик</translation>
     </message>
     <message>
-        <location line="-1098"/>
+        <location line="-1172"/>
         <location line="+11"/>
         <source>The device is not active. It may be disconnected, or its path may have changed.</source>
         <translation>Пристрій не активний. Можливо, його від&apos;єднано або змінився його шлях.</translation>
@@ -7594,22 +7617,27 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     </message>
     <message>
         <location line="+2"/>
-        <location line="+778"/>
+        <location line="+828"/>
         <source>Delete</source>
         <translation>Видалити</translation>
     </message>
     <message>
-        <location line="-721"/>
+        <location line="-770"/>
         <source>Run process on all results</source>
         <translation>Запустити процес для всіх результатів</translation>
     </message>
     <message>
-        <location line="-184"/>
+        <location line="-185"/>
         <source>Exported to: %1</source>
         <translation>Експортовано до: %1</translation>
     </message>
     <message>
-        <location line="+194"/>
+        <location line="-149"/>
+        <source>%1 selected result(s) are hidden</source>
+        <translation>Приховані вибрані результати: %1</translation>
+    </message>
+    <message>
+        <location line="+346"/>
         <source>Export failed — no results or write error</source>
         <translation>Не вдалося експортувати — немає результатів або помилка запису</translation>
     </message>
@@ -7624,7 +7652,7 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation>Не вдалося експортувати — немає результатів або помилка бази даних</translation>
     </message>
     <message>
-        <location line="+372"/>
+        <location line="+419"/>
         <source>(no selection)</source>
         <translation>(немає вибору)</translation>
     </message>
@@ -7694,8 +7722,8 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Обчислити контрольну суму (SHA-256)</translation>
     </message>
     <message>
-        <location line="-680"/>
-        <location line="+734"/>
+        <location line="-730"/>
+        <location line="+784"/>
         <location line="+47"/>
         <source>File not found or could not be read</source>
         <translation>Файл не знайдено або не вдалося прочитати</translation>
@@ -7787,12 +7815,12 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
     <message>
         <location line="+5"/>
         <location line="+57"/>
-        <location line="+304"/>
+        <location line="+333"/>
         <source>Cancel</source>
         <translation>Скасувати</translation>
     </message>
     <message>
-        <location line="-350"/>
+        <location line="-379"/>
         <source>Checksum saved to database</source>
         <translation>Контрольну суму збережено в базі даних</translation>
     </message>
@@ -7840,17 +7868,19 @@ Check that the source folder (%1) is correct, or that the device is mounted to t
         <translation type="vanished">Каталог з результатами</translation>
     </message>
     <message>
-        <location line="+109"/>
+        <location line="-735"/>
+        <location line="+868"/>
         <source>All</source>
         <translation>Усі</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="-861"/>
+        <location line="+866"/>
         <source>None</source>
         <translation>Немає</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+77"/>
         <source>Matched: %1
 Mismatched: %2
 New checksums calculated: %3
@@ -7870,27 +7900,27 @@ Errors: %3</source>
 Помилок: %3</translation>
     </message>
     <message>
-        <location line="-46"/>
+        <location line="-51"/>
         <source>Delete Files</source>
         <translation>Видалити файли</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+17"/>
         <source>Move all %1 result(s) to trash?</source>
         <translation>Перемістити всі результати (%1) в кошик?</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Permanently delete all %1 result(s)? This cannot be undone.</source>
         <translation>Остаточно видалити всі результати (%1)? Цю дію не можна скасувати.</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Calculate and verify checksums for all %1 result(s)?</source>
         <translation>Обчислити та перевірити контрольні суми для всіх результатів (%1)?</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Include metadata for all %1 result(s)?</source>
         <translation>Включити метадані для всіх результатів (%1)?</translation>
     </message>
@@ -8634,34 +8664,28 @@ Errors: %3</source>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../core/collectionimporter.cpp" line="-117"/>
         <source>Name</source>
-        <translation>Назва</translation>
+        <translation type="vanished">Назва</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Type</source>
-        <translation>Тип</translation>
+        <translation type="vanished">Тип</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Active</source>
-        <translation>Активний</translation>
+        <translation type="vanished">Активний</translation>
     </message>
     <message>
-        <location line="+0"/>
         <source>Device ID</source>
-        <translation>ID пристрою</translation>
+        <translation type="vanished">ID пристрою</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Parent ID</source>
-        <translation>ID батьківського</translation>
+        <translation type="vanished">ID батьківського</translation>
     </message>
     <message>
-        <location line="+38"/>
         <source>Collection</source>
-        <translation>Збірка</translation>
+        <translation type="vanished">Збірка</translation>
     </message>
 </context>
 <context>

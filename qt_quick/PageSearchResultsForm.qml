@@ -28,6 +28,17 @@ ColumnLayout {
     // only acts then (KBS-F5).
     property bool isCurrentPage: false
 
+    // Selection mode (SRS-F24), toggled by the Select action of the page (Main.qml): a
+    // left click ticks a row instead of opening it. The ticked results outlive the mode
+    // (SRS-F26); every batch action runs on them when there are any (SRS-F13).
+    property bool selectionMode: false
+    readonly property int  tickedCount: appManager1.searchTickedCount
+    readonly property bool showTicks:   selectionMode || tickedCount > 0
+    readonly property int  batchCount:  tickedCount > 0 ? tickedCount
+                                                        : (newSearch1.properties.filesFoundNumber ?? 0)
+    readonly property string hiddenTickedText:
+        qsTr("%1 selected result(s) are hidden").arg(appManager1.searchHiddenTickedCount)
+
     // Persisted column widths (CDT-F12/C9): Name, Directory, Catalog Name.
     // In folders-only results Directory has its own saved width, separate
     // from the file-mode one (SRS-F3, CDT-C9).
@@ -359,8 +370,11 @@ ColumnLayout {
 
             IconButton {
                 icon.name: "document-export"
-                text: qsTr("Run process on all results")
-                enabled: (newSearch1.properties.filesFoundNumber ?? 0) > 0
+                text: pageSearchResults_column.tickedCount > 0 ? qsTr("Run process on selected results")
+                                                               : qsTr("Run process on all results")
+                // In the mode, nothing ticked means nothing to run on (SRS-F13)
+                enabled: pageSearchResults_column.batchCount > 0
+                         && (!pageSearchResults_column.selectionMode || pageSearchResults_column.tickedCount > 0)
                 onClicked: {
                     let action = batchActionCombo.currentValue
                     if (action === "---") return
@@ -394,6 +408,36 @@ ColumnLayout {
                     }
                 }
             }
+        }
+    }
+
+    // ── Ticked results (SRS-F25, SRS-F26) ────────────────────────────────
+    Flow {   // wraps on a narrow window
+        Layout.fillWidth: true
+        Layout.leftMargin:   Kirigami.Units.largeSpacing
+        Layout.rightMargin:  Kirigami.Units.largeSpacing
+        Layout.bottomMargin: Kirigami.Units.smallSpacing
+        visible: pageSearchResults_column.showTicks
+        spacing: Kirigami.Units.smallSpacing
+
+        Controls.Label {
+            height: tickNoneButton.height
+            verticalAlignment: Text.AlignVCenter
+            rightPadding: Kirigami.Units.smallSpacing
+            text: qsTr("%1 selected").arg(
+                      Number(pageSearchResults_column.tickedCount).toLocaleString(Qt.locale(), "f", 0))
+        }
+        Controls.Button {
+            text: qsTr("All")
+            visible: pageSearchResults_column.selectionMode
+            enabled: tableView.rows > 0
+            onClicked: appManager1.tickShownSearchResults()
+        }
+        Controls.Button {
+            id: tickNoneButton
+            text: qsTr("None")
+            enabled: pageSearchResults_column.tickedCount > 0
+            onClicked: appManager1.clearTickedSearchResults()
         }
     }
 
@@ -598,6 +642,7 @@ ColumnLayout {
                     required property int     column
                     required property var     display
                     required property string  fileType
+                    required property bool    ticked
                     implicitHeight: pageSearchResults_column.rowHeight
                     // Full, unelided content width, read by the double-click fit (CDT-F4).
                     implicitWidth: cellLabel.x + cellLabel.implicitWidth + 4
@@ -633,15 +678,27 @@ ColumnLayout {
                         opacity: applicationWindow().columnSeparatorOpacity
                     }
 
+                    // Tick box, in the same column as the icon. The row's MouseArea takes
+                    // the clicks; greyed out of the mode, where a click opens the file.
+                    Controls.CheckBox {
+                        id: tickBox
+                        visible: pageSearchResults_column.showTicks
+                                 && column === pageSearchResults_column.iconColumn
+                        anchors { left: parent.left; verticalCenter: parent.verticalCenter; leftMargin: 4 }
+                        checked: ticked
+                        enabled: pageSearchResults_column.selectionMode
+                        focusPolicy: Qt.NoFocus
+                    }
+
                     // File type icon (column 0 only)
                     Kirigami.Icon {
                         id: fileTypeIcon
                         // Name, or Directory in folders-only results (SRS-F2).
                         visible: column === pageSearchResults_column.iconColumn
                         anchors {
-                            left: parent.left
+                            left: tickBox.visible ? tickBox.right : parent.left
                             verticalCenter: parent.verticalCenter
-                            leftMargin: 6
+                            leftMargin: tickBox.visible ? 2 : 6
                         }
                         source: iconForType(fileType)
                         implicitWidth:  pageSearchResults_column.rowIconSize
@@ -695,8 +752,12 @@ ColumnLayout {
                         onClicked: function(mouse) {
                             tableView.selectedRow = row
                             tableView.forceActiveFocus()   // keyboard follows the click (CDT-F5)
-                            if (mouse.button === Qt.LeftButton)
-                                pageSearchResults_column.activateResultRow(row)
+                            if (mouse.button === Qt.LeftButton) {
+                                if (pageSearchResults_column.selectionMode)
+                                    appManager1.toggleSearchResultTicked(row)   // SRS-F24
+                                else
+                                    pageSearchResults_column.activateResultRow(row)
+                            }
                             if (mouse.button === Qt.RightButton)
                                 pageSearchResults_column.openResultContextMenu(row, null)
                         }
@@ -1112,7 +1173,26 @@ ColumnLayout {
     // ── Batch action bar ─────────────────────────────────────────────────
     Kirigami.Separator { Layout.fillWidth: true }
 
+    // Ticked results hidden by a filter (SRS-F28): beside the filter field when it fits
+    // there, else on its own line above it.
+    Controls.Label {
+        Layout.fillWidth: true
+        Layout.leftMargin:  Kirigami.Units.largeSpacing
+        Layout.rightMargin: Kirigami.Units.largeSpacing
+        Layout.topMargin:   Kirigami.Units.smallSpacing
+        visible: appManager1.searchHiddenTickedCount > 0 && !footerRow.hiddenTickedFits
+        text: pageSearchResults_column.hiddenTickedText
+        color: Kirigami.Theme.neutralTextColor
+        wrapMode: Text.WordWrap
+    }
+
     RowLayout {
+        id: footerRow
+        // Against the page's width, as this row grows past it on a narrow window
+        readonly property bool hiddenTickedFits:
+            hiddenTickedLabel.implicitWidth <= pageSearchResults_column.width
+                                               - Kirigami.Units.largeSpacing * 2 - resultsNameFilter.width
+                                               - catalogFilterButton.width - spacing * 3
         Layout.fillWidth: true
         Layout.leftMargin:  Kirigami.Units.largeSpacing
         Layout.rightMargin: Kirigami.Units.largeSpacing
@@ -1139,6 +1219,13 @@ ColumnLayout {
                         resultsNameFilter.text = appManager1.searchNameFilter
                 }
             }
+        }
+
+        Controls.Label {
+            id: hiddenTickedLabel
+            visible: appManager1.searchHiddenTickedCount > 0 && footerRow.hiddenTickedFits
+            text: pageSearchResults_column.hiddenTickedText
+            color: Kirigami.Theme.neutralTextColor
         }
 
         Item { Layout.fillWidth: true }
@@ -1262,15 +1349,20 @@ ColumnLayout {
             Controls.Label {
                 Layout.fillWidth: true
                 text: {
-                    let n = newSearch1.properties.filesFoundNumber ?? 0
+                    let n = pageSearchResults_column.batchCount
+                    let ticked = pageSearchResults_column.tickedCount > 0   // SRS-F13
                     if (batchConfirmDialog.batchAction === "trash")
-                        return qsTr("Move all %1 result(s) to trash?").arg(n)
+                        return (ticked ? qsTr("Move %1 selected result(s) to trash?")
+                                       : qsTr("Move all %1 result(s) to trash?")).arg(n)
                     if (batchConfirmDialog.batchAction === "delete")
-                        return qsTr("Permanently delete all %1 result(s)? This cannot be undone.").arg(n)
+                        return (ticked ? qsTr("Permanently delete %1 selected result(s)? This cannot be undone.")
+                                       : qsTr("Permanently delete all %1 result(s)? This cannot be undone.")).arg(n)
                     if (batchConfirmDialog.batchAction === "verify-checksums")
-                        return qsTr("Calculate and verify checksums for all %1 result(s)?").arg(n)
+                        return (ticked ? qsTr("Calculate and verify checksums for %1 selected result(s)?")
+                                       : qsTr("Calculate and verify checksums for all %1 result(s)?")).arg(n)
                     if (batchConfirmDialog.batchAction === "get-metadata")
-                        return qsTr("Include metadata for all %1 result(s)?").arg(n)
+                        return (ticked ? qsTr("Include metadata for %1 selected result(s)?")
+                                       : qsTr("Include metadata for all %1 result(s)?")).arg(n)
                     return ""
                 }
                 wrapMode: Text.WordWrap
