@@ -74,16 +74,6 @@ QStringList Language::getSupportedLanguages()
     return codes;
 }
 
-QIcon Language::getFlagIcon(const QString& languageCode)
-{
-    for (const auto& lang : supportedLanguages) {
-        if (lang.code == languageCode) {
-            return QIcon(lang.flagPath);
-        }
-    }
-    return QIcon(":/images/flags/us.png"); // Default to US flag
-}
-
 QString Language::getDisplayName(const QString& languageCode)
 {
     for (const auto& lang : supportedLanguages) {

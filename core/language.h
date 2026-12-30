@@ -35,7 +35,6 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
 
  #include <QString>
  #include <QStringList>
- #include <QIcon>
 
  class Language
  {
@@ -48,7 +47,6 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
 
      // Static methods for accessing language data
      static QStringList getSupportedLanguages();
-     static QIcon getFlagIcon(const QString& languageCode);
      static QString getFlagPath(const QString& languageCode);
      static QString getDisplayName(const QString& languageCode);
      static QString getSystemLanguage();

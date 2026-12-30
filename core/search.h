@@ -270,9 +270,6 @@ public:
     QString mapSearchInToInternal(const QString& dbValue);
     QString mapTextCriteriaToInternal(const QString& dbTextCriteriaValue);
     QString mapSizeUnitToInternal(const QString& dbValue);
-    int mapSearchInToComboBoxIndex(const QString& internalValue);
-    int mapTextCriteriaToComboBoxIndex(const QString& internalValue);
-    int mapSizeUnitToComboBoxIndex(const QString& internalValue);
 
     /**
      * @brief Check if search was requested to stop

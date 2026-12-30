@@ -144,7 +144,6 @@ public:
         void verifyHasSubDevice(QString connectionName);
         bool verifyDeviceNameExists();
         bool verifyParentDeviceExistsInPhysicalGroup();
-        bool verifyStorageExternalIDExists();
         /**
          * True when another storage already carries this user number.
          * @param excludeStorageId the storage being saved, so it never matches itself.
@@ -152,8 +151,6 @@ public:
          */
         static bool storageUserIDExists(int userID, int excludeStorageId,
                                         const QString &connectionName);
-        bool verifyDeviceHasSourceMapping();
-        bool verifyDeviceHasTargetMapping();
         void getIDFromDeviceName();
         // Returns true when the stored device_active was changed, so callers
         // can tell an activation that found something from one that did not
@@ -182,7 +179,6 @@ public:
         static bool isCatalogAssigned(int catalogExternalId, int parentDeviceId, const QString &connectionName);
         static int generateNextDeviceID(const QString &connectionName);
         static bool assignCatalogToDevice(Device *catalogDevice, Device *parentDevice, const QString &connectionName);
-        static bool assignStorageToDevice(Storage *storage, int parentDeviceId, const QString &connectionName);
         static bool unassignFromDevice(int deviceID, int deviceParentID, const QString &connectionName);
         static int     getMaxHierarchyDepth(const QString &connectionName);
         static QString getDevicePath(int deviceId, const QString &connectionName);

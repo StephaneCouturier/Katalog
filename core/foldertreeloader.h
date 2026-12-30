@@ -48,15 +48,7 @@ class FolderTreeLoader
 {
 public:
     /**
-     * @brief Load directory tree from the filesall view (used by DirectoryTreeModel)
-     * Returns a flat list of directory paths relative to catalogPath.
-     */
-    static QList<FolderNode*> loadDirectoryTree(const QString &connectionName,
-                                                 int catalogId,
-                                                 const QString &catalogPath);
-
-    /**
-     * @brief Load explore tree from the folder table (used by ExploreTreeModel)
+     * @brief Load explore tree from the folder table
      * Returns a hierarchical tree of FolderNode with file counts.
      */
     static QList<FolderNode*> loadExploreTree(const QString &connectionName,

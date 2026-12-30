@@ -797,68 +797,6 @@ bool Database::rollbackTransaction(const QString &connectionName)
     return true;
 }
 
-QString Database::getFormattedTimeDifference(DatabaseType databaseType,
-                                             const QString &d1DateField,
-                                             const QString &d2DateField)
-{
-    switch (databaseType) {
-    case DatabaseType::SQLite:
-    {
-        // SQLite version using PRINTF and julianday
-        // NOT using .arg() because PRINTF has % signs that conflict with QString placeholders
-        // Use direct string replacement instead
-        QString sql = R"(
-                PRINTF('%02d:%02d:%02d %02d:%02d:%02d',
-                    CAST(ABS((julianday(FIELD2) - julianday(FIELD1)) * 24 * 60 * 60 / 31536000) AS INTEGER),
-                    CAST(ABS(((julianday(FIELD2) - julianday(FIELD1)) * 24 * 60 * 60 % 31536000) / 2592000) AS INTEGER),
-                    CAST(ABS(((julianday(FIELD2) - julianday(FIELD1)) * 24 * 60 * 60 % 2592000) / 86400) AS INTEGER),
-                    CAST(ABS(((julianday(FIELD2) - julianday(FIELD1)) * 24 * 60 * 60 % 86400) / 3600) AS INTEGER),
-                    CAST(ABS(((julianday(FIELD2) - julianday(FIELD1)) * 24 * 60 * 60 % 3600) / 60) AS INTEGER),
-                    CAST(ABS((julianday(FIELD2) - julianday(FIELD1)) * 24 * 60 * 60 % 60) AS INTEGER)
-                )
-            )";
-        // Replace placeholders with actual field names (avoiding QString::arg())
-        sql.replace("FIELD1", d1DateField);
-        sql.replace("FIELD2", d2DateField);
-        return sql;
-    }
-
-    case DatabaseType::MySQL:
-    {
-        // MySQL version using TIMESTAMPDIFF and MOD() function
-        QString sql = QString(R"(
-                CONCAT(
-                    LPAD(FLOOR(ABS(TIMESTAMPDIFF(SECOND, %1, %2)) / 31536000), 2, '0'), ':',
-                    LPAD(FLOOR(MOD(ABS(TIMESTAMPDIFF(SECOND, %1, %2)), 31536000) / 2592000), 2, '0'), ':',
-                    LPAD(FLOOR(MOD(ABS(TIMESTAMPDIFF(SECOND, %1, %2)), 2592000) / 86400), 2, '0'), ' ',
-                    LPAD(FLOOR(MOD(ABS(TIMESTAMPDIFF(SECOND, %1, %2)), 86400) / 3600), 2, '0'), ':',
-                    LPAD(FLOOR(MOD(ABS(TIMESTAMPDIFF(SECOND, %1, %2)), 3600) / 60), 2, '0'), ':',
-                    LPAD(CAST(MOD(ABS(TIMESTAMPDIFF(SECOND, %1, %2)), 60) AS CHAR), 2, '0')
-                )
-            )").arg(d1DateField, d2DateField);
-        return sql;
-    }
-
-    case DatabaseType::PostgreSQL:
-    {
-        // PostgreSQL version using EXTRACT(EPOCH FROM ...) instead of TIMESTAMPDIFF
-        QString sql = QString(R"(
-                CONCAT(
-                    LPAD(FLOOR(ABS(EXTRACT(EPOCH FROM (%2 - %1))) / 31536000)::TEXT, 2, '0'), ':',
-                    LPAD(FLOOR(MOD(ABS(EXTRACT(EPOCH FROM (%2 - %1)))::BIGINT, 31536000) / 2592000)::TEXT, 2, '0'), ':',
-                    LPAD(FLOOR(MOD(ABS(EXTRACT(EPOCH FROM (%2 - %1)))::BIGINT, 2592000) / 86400)::TEXT, 2, '0'), ' ',
-                    LPAD(FLOOR(MOD(ABS(EXTRACT(EPOCH FROM (%2 - %1)))::BIGINT, 86400) / 3600)::TEXT, 2, '0'), ':',
-                    LPAD(FLOOR(MOD(ABS(EXTRACT(EPOCH FROM (%2 - %1)))::BIGINT, 3600) / 60)::TEXT, 2, '0'), ':',
-                    LPAD(MOD(ABS(EXTRACT(EPOCH FROM (%2 - %1)))::BIGINT, 60)::TEXT, 2, '0')
-                )
-            )").arg(d1DateField, d2DateField);
-        return sql;
-    }
-    }
-    return "''"; // Empty string fallback
-}
-
-
 bool Database::tableExists(const QString &connectionName, const QString &tableName)
 {
     QSqlQuery query(QSqlDatabase::database(connectionName));

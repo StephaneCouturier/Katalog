@@ -400,58 +400,6 @@ bool Device::storageUserIDExists(int userID, int excludeStorageId,
     return query.value(0).toInt() > 0;
 }
 //----------------------------------------------------------------------
-bool Device::verifyStorageExternalIDExists()
-{
-    QSqlQuery queryExternalID(QSqlDatabase::database(m_connectionName));
-    QString queryExternalIDSQL = QLatin1String(R"(
-                                SELECT COUNT(device_external_id)
-                                FROM device
-                                WHERE device_external_id=:device_external_id
-                                AND device_type ='Storage'
-                            )");
-    queryExternalID.prepare(queryExternalIDSQL);
-    queryExternalID.bindValue(":device_external_id", externalID);
-    queryExternalID.exec();
-    queryExternalID.next();
-    return queryExternalID.value(0).toInt() > 0;
-}
-
-bool Device::verifyDeviceHasSourceMapping()
-{
-    QSqlQuery query(QSqlDatabase::database(m_connectionName));
-    query.prepare("SELECT COUNT(*) FROM device_mapping WHERE mapping_device_source_id = :deviceId");
-    query.bindValue(":deviceId", ID);
-
-    if (!query.exec()) {
-        return false;
-    }
-
-    if (query.next()) {
-        int count = query.value(0).toInt();
-        return count > 0;
-    }
-
-    return false;
-}
-
-bool Device::verifyDeviceHasTargetMapping()
-{
-    QSqlQuery query(QSqlDatabase::database(m_connectionName));
-    query.prepare("SELECT COUNT(*) FROM device_mapping WHERE mapping_device_target_id = :deviceId");
-    query.bindValue(":deviceId", ID);
-
-    if (!query.exec()) {
-        return false;
-    }
-
-    if (query.next()) {
-        int count = query.value(0).toInt();
-        return count > 0;
-    }
-
-    return false;
-}
-
 void Device::getIDFromDeviceName()
 {
     QSqlQuery queryIDFromDeviceName(QSqlDatabase::database(m_connectionName));
@@ -1057,58 +1005,6 @@ bool Device::assignCatalogToDevice(Device *catalogDevice, Device *parentDevice, 
 
     if (!query.exec()) {
         qWarning() << "WARNING: Failed to assign catalog to device:" << query.lastError().text();
-        return false;
-    }
-
-    return true;
-}
-
-bool Device::assignStorageToDevice(Storage *storage, int parentDeviceId, const QString &connectionName)
-{
-    if (parentDeviceId == 0 || storage->ID == 0)
-        return false;
-
-    int newID = generateNextDeviceID(connectionName);
-
-    QSqlQuery query(QSqlDatabase::database(connectionName));
-    QString querySQL = QLatin1String(R"(
-        INSERT INTO device(
-            device_id,
-            device_parent_id,
-            device_name,
-            device_type,
-            device_external_id,
-            device_path,
-            device_total_file_size,
-            device_total_file_count,
-            device_total_space,
-            device_free_space)
-        VALUES(
-            :device_id,
-            :device_parent_id,
-            :device_name,
-            :device_type,
-            :device_external_id,
-            :device_path,
-            :device_total_file_size,
-            :device_total_file_count,
-            :device_total_space,
-            :device_free_space)
-    )");
-    query.prepare(querySQL);
-    query.bindValue(":device_id", newID);
-    query.bindValue(":device_parent_id", parentDeviceId);
-    query.bindValue(":device_name", storage->name);
-    query.bindValue(":device_type", "Storage");
-    query.bindValue(":device_external_id", storage->ID);
-    query.bindValue(":device_path", storage->path);
-    query.bindValue(":device_total_file_size", 0);
-    query.bindValue(":device_total_file_count", 0);
-    query.bindValue(":device_total_space", storage->totalSpace);
-    query.bindValue(":device_free_space", storage->freeSpace);
-
-    if (!query.exec()) {
-        qWarning() << "WARNING: Failed to assign storage to device:" << query.lastError().text();
         return false;
     }
 

@@ -1155,20 +1155,6 @@ QString Search::mapSearchInToInternal(const QString& dbValue)
     return SEARCH_IN_FILES_AND_FOLDERS;
 }
 
-int Search::mapSearchInToComboBoxIndex(const QString& internalValue)
-{
-    if (internalValue == SEARCH_IN_FILE_NAMES) {
-        return 0;
-    }
-    if (internalValue == SEARCH_IN_FILES_AND_FOLDERS) {
-        return 1;
-    }
-    if (internalValue == SEARCH_IN_FOLDER_PATH) {
-        return 2;
-    }
-    return 1;
-}
-
 QString Search::mapTextCriteriaToInternal(const QString& dbValue)
 {
     // Try exact match first (for new internal values)
@@ -1215,26 +1201,6 @@ QString Search::mapTextCriteriaToInternal(const QString& dbValue)
     // Default fallback
     qWarning() << "WARNING: Unknown text criteria value, using default:" << dbValue;
     return TEXT_CRITERIA_ALL_WORDS;
-}
-
-int Search::mapTextCriteriaToComboBoxIndex(const QString& internalValue)
-{
-    if (internalValue == TEXT_CRITERIA_ALL_WORDS) {
-        return 0;
-    }
-    if (internalValue == TEXT_CRITERIA_EXACT_PHRASE) {
-        return 1;
-    }
-    if (internalValue == TEXT_CRITERIA_BEGINS_WITH) {
-        return 2;
-    }
-    if (internalValue == TEXT_CRITERIA_ANY_WORD) {
-        return 3;
-    }
-    if (internalValue == TEXT_CRITERIA_REGEX) {
-        return 4;
-    }
-    return 0; // Default to "All Words"
 }
 
 QString Search::mapSizeUnitToInternal(const QString& dbValue)
@@ -1293,17 +1259,6 @@ QString Search::mapSizeUnitToInternal(const QString& dbValue)
     return SIZE_UNIT_BYTES;
 }
 
-int Search::mapSizeUnitToComboBoxIndex(const QString& internalValue)
-{
-    if (internalValue == SIZE_UNIT_TIB) return 0;
-    if (internalValue == SIZE_UNIT_GIB) return 1;
-    if (internalValue == SIZE_UNIT_MIB) return 2;
-    if (internalValue == SIZE_UNIT_KIB) return 3;
-    if (internalValue == SIZE_UNIT_BYTES) return 4;
-
-    return 0; // Default to Bytes
-}
-//----------------------------------------------------------------------
 void Search::saveResultsToCatalog(int catalogId, const QString &connectionName)
 {
     const Database::DatabaseType dbType = Database::getDatabaseType(connectionName);

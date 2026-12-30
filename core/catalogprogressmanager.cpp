@@ -25,7 +25,6 @@
 // File Name:   catalogprogressmanager.cpp
 // Purpose:     Implementation of catalog progress display and status bar updates
 // Description: Handles UI progress updates for catalog operations
-//              Follows SearchProgressManager pattern exactly
 // Author:      Stephane Couturier
 /////////////////////////////////////////////////////////////////////////////
 */

@@ -116,15 +116,6 @@ public:
 
     bool wasStopRequested() const { return m_stopRequested.loadAcquire(); }
 
-    // --- Source device model (read-only, for the UI tree view) ---
-
-    /**
-     * Build and return a read-only QStandardItemModel populated from the source
-     * device table.  The caller takes ownership (or the model lives as long as
-     * this importer object).
-     */
-    QStandardItemModel *buildSourceDeviceModel();
-
     // --- Accessors ---
 
     QString sourceConnectionName() const { return m_sourceConnectionName; }

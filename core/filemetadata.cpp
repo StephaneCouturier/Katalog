@@ -1166,18 +1166,6 @@ QVariantMap FileMetadata::processAudioMetadata(const KFileMetaData::PropertyMult
     return result;
 }
 //-----------------------------------------------------------------------------------------------------
-QString FileMetadata::getExtendedMetadataJson(const QString &filePath)
-{
-    // Use the FULL metadata level to get all extended metadata
-    QVariantMap metadata = extractMetadata(filePath, Catalog::METADATA_FULL);
-
-    if (metadata.contains("metadata_extended")) {
-        return metadata["metadata_extended"].toString();
-    }
-
-    return QString("{}");  // Return empty JSON object instead of message
-}
-//-----------------------------------------------------------------------------------------------------
 int FileMetadata::mergeMetadataValue(const QVariant &primary, const QVariant &secondary)
 {// Return primary value if valid and non-zero, else secondary, else 0
     if (primary.isValid() && primary.toInt() > 0)

@@ -25,7 +25,6 @@
 // File Name:   catalogprogressmanager.h
 // Purpose:     Manager for catalog progress display and status bar updates
 // Description: Handles UI progress updates for catalog operations
-//              Follows SearchProgressManager pattern exactly
 // Author:      Stephane Couturier
 /////////////////////////////////////////////////////////////////////////////
 */
@@ -43,7 +42,6 @@
 /**
  * @brief The CatalogProgressManager class
  * Manages catalog progress display and status bar updates
- * Follows the exact same pattern as SearchProgressManager for consistency
  */
 class CatalogProgressManager : public QObject
 {
@@ -84,7 +82,7 @@ public slots:
     void updateFromCatalogManager();
 
     /**
-     * @brief Show message with optional timeout (matching SearchProgressManager)
+     * @brief Show message with optional timeout
      */
     void showMessage(const QString &message, int timeout = 0);
 

@@ -37,49 +37,6 @@
 #include <QSqlRecord>
 #include <QDebug>
 
-QList<FolderNode*> FolderTreeLoader::loadDirectoryTree(const QString &connectionName,
-                                                        int catalogId,
-                                                        const QString &catalogPath)
-{
-    QList<FolderNode*> nodes;
-
-    QSqlQuery query(QSqlDatabase::database(connectionName));
-
-    // Check database type for SQL syntax differences
-    Database::DatabaseType dbType = Database::getDatabaseType(connectionName);
-    QString querySQL;
-    if (dbType == Database::DatabaseType::SQLite) {
-        querySQL = QLatin1String(R"(
-            SELECT DISTINCT (REPLACE(file_path, :selectedCatalogPath||'/', ''))
-            FROM filesall
-            WHERE   file_catalog_id =:file_catalog_id
-            ORDER BY file_path ASC
-        )");
-    } else {
-        // MySQL/MariaDB version using CONCAT()
-        querySQL = QLatin1String(R"(
-            SELECT DISTINCT (REPLACE(file_path, CONCAT(:selectedCatalogPath, '/'), ''))
-            FROM filesall
-            WHERE   file_catalog_id =:file_catalog_id
-            ORDER BY file_path ASC
-        )");
-    }
-
-    query.prepare(querySQL);
-    query.bindValue(":file_catalog_id", catalogId);
-    query.bindValue(":selectedCatalogPath", catalogPath);
-    query.exec();
-
-    while (query.next()) {
-        FolderNode *node = new FolderNode();
-        node->name = query.value(0).toString();
-        node->fullPath = node->name;
-        nodes.append(node);
-    }
-
-    return nodes;
-}
-
 QList<FolderNode*> FolderTreeLoader::loadExploreTree(const QString &connectionName,
                                                       int catalogId,
                                                       const QString &catalogSourcePathRoot)

@@ -36,12 +36,6 @@
 
 FileTypeMapping::TextCategory FileTypeMapping::selectedTextCategory = FileTypeMapping::TextCategory::All;
 
-// Add this overload for backward compatibility
-const QStringList& FileTypeMapping::getSpecificMimeTypeListForText() {
-    static QStringList allTextMimeTypes = getSpecificMimeTypeListForText(TextCategory::All);
-    return allTextMimeTypes;
-}
-
 QStringList FileTypeMapping::getSpecificMimeTypeListForText(TextCategory category) {
     // Unified source of truth for MIME types grouped by category
     static const QMap<TextCategory, QStringList> categoryToMimeTypes = {
@@ -105,40 +99,6 @@ QStringList FileTypeMapping::getSpecificMimeTypeListForText(TextCategory categor
     }
 
     return categoryToMimeTypes.value(category);
-}
-
-bool FileTypeMapping::isUserTypeText(const QString &mimeType)
-{
-    // User type "Text" definition:
-    // * all type = "other" where mimetype starts with "text"
-    // * OR mimetype starts with "application" and mimetype in specificListForText
-
-    if (mimeType.startsWith("text")) {
-        return true;
-    }
-
-    if (mimeType.startsWith("application") && getSpecificMimeTypeListForText().contains(mimeType)) {
-        return true;
-    }
-
-    return false;
-}
-
-bool FileTypeMapping::isUserTypeOther(const QString &mimeType)
-{
-    // User type "Other" definition:
-    // * all type = "other" where mimetype does not start with "text"
-    // * AND mimetype starts with "application" and mimetype NOT in specificListForText
-
-    if (mimeType.startsWith("text")) {
-        return false;
-    }
-
-    if (mimeType.startsWith("application") && !getSpecificMimeTypeListForText().contains(mimeType)) {
-        return true;
-    }
-
-    return false;
 }
 
 QString FileTypeMapping::getSqlFilter(UserFileType user_file_type) {
@@ -237,27 +197,4 @@ QString FileTypeMapping::getSQLforMimeTypesAsText()
     QString generatedSQL = QString("(%1)").arg(conditions.join(" OR "));
 
     return generatedSQL;
-}
-
-QString FileTypeMapping::getSQLforOtherNonTextMimeTypes()
-{
-    // User type "Other" definition:
-    // * all type = "other" where mimetype does NOT start with "text"
-    // * AND mimetype starts with "application" and mimetype NOT in specificListForText
-    const QStringList& specificList = getSpecificMimeTypeListForText();
-    QStringList conditions;
-
-    // NOT text/* types
-    conditions << "mime_type NOT LIKE 'text%'";
-
-    // Application types but NOT in our specific text list
-    QStringList notInSpecificList;
-    for (const QString& mimeType : specificList) {
-        notInSpecificList << QString("mime_type != '%1'").arg(mimeType);
-    }
-
-    conditions << QString("mime_type LIKE 'application%'");
-    conditions << QString("(%1)").arg(notInSpecificList.join(" AND "));
-
-    return QString("(%1)").arg(conditions.join(" AND "));
 }

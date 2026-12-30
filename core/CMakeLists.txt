@@ -8,8 +8,6 @@ set(CORE_HEADERS
     searchjob.h
     searchjobstoppable.h
     searchmanager.h
-    searchprogressmanager.h
-    searchresultsthrottler.h
     storage.h
     tag.h
     language.h
@@ -47,8 +45,6 @@ set(CORE_SOURCES
     searchjob.cpp
     searchjobstoppable.cpp
     searchmanager.cpp
-    searchprogressmanager.cpp
-    searchresultsthrottler.cpp
     storage.cpp
     tag.cpp
     language.cpp

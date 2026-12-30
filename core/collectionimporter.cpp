@@ -1697,16 +1697,6 @@ static QStandardItemModel *buildDeviceTreeModel(
     return model;
 }
 
-QStandardItemModel *CollectionImporter::buildSourceDeviceModel()
-{
-    if (!isSourceOpen()) {
-        auto *m = new QStandardItemModel(this);
-        m->setHorizontalHeaderLabels({tr("Name"), tr("Type"), tr("Device ID")});
-        return m;
-    }
-    return buildDeviceTreeModel(m_sourceConnectionName, /*addCollectionRoot=*/true, this);
-}
-
 bool CollectionImporter::updateAllImportsFromSource(const QString &sourcePath)
 {
     // Reset the aggregate report; updateDeviceFromExternalCollection() accumulates

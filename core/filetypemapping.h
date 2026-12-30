@@ -60,13 +60,7 @@ public:
     static TextCategory selectedTextCategory;
 
     // Universal source of truth for application MIME types that are text
-    static const QStringList& getSpecificMimeTypeListForText(); // All categories
     static QStringList getSpecificMimeTypeListForText(TextCategory category);
-
-    // Universal text type detection - implements user type "Text" definition
-    static bool isUserTypeText(const QString &mimeType);
-    // Universal other type detection - implements user type "Other" definition
-    static bool isUserTypeOther(const QString &mimeType);
 
     // Get SQL WHERE clause for user file type selection
     static QString getSqlFilter(UserFileType user_file_type);
@@ -77,9 +71,8 @@ public:
     static QStringList getExtensionsForSearchRegex(const QString &fileType);
 
 private:
-    // Generate SQL for Text and Other user types
+    // Generate SQL for the Text user type
     static QString getSQLforMimeTypesAsText();
-    static QString getSQLforOtherNonTextMimeTypes();
 };
 
 #endif // FILETYPEMAPPING_H

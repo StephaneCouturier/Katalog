@@ -65,7 +65,6 @@ public:
 
     // Extract metadata without storing (for testing/preview)
     static QVariantMap extractMetadata(const QString &filePath, QString includeMetadata);
-    static QString getExtendedMetadataJson(const QString &filePath);
 
     // Update existing file record with metadata
     static bool updateFileMetadata(const QString &connectionName,
