@@ -1956,9 +1956,13 @@ Kirigami.ApplicationWindow {
             }
             return msg
         }
-        // All the reports are rows of the same table, separated by a line
+        // All the reports are rows of the same table, separated by a light line. Qt draws a
+        // rule in the text colour unless it has a background colour.
         function reportsText(list) {
-            return "<table>" + list.map(reportText).join("<tr><td colspan='5'><hr></td></tr>") + "</table>"
+            const lineColor = Kirigami.ColorUtils.linearInterpolation(
+                                  Kirigami.Theme.backgroundColor, Kirigami.Theme.textColor, 0.2)
+            const line = "<tr><td colspan='5'><hr style='background-color:" + lineColor + "'></td></tr>"
+            return "<table>" + list.map(reportText).join(line) + "</table>"
         }
 
         title: "Katalog"
