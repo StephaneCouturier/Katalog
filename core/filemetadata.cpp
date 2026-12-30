@@ -52,8 +52,6 @@ FileMetadata::FileMetadata(QObject *parent) : QObject(parent)
 // Extensions to File Type cache - created once at first use
 QHash<QString, QString> FileMetadata::s_extensionToTypeCache;
 bool FileMetadata::s_typeCacheInitialized = false;
-QSet<QString> FileMetadata::s_supportedExtensionsCache;
-bool FileMetadata::s_cacheInitialized = false;
 
 // ExtractorCollection cache - created once at first use
 KFileMetaData::ExtractorCollection* FileMetadata::s_extractorCollection = nullptr;
@@ -1024,39 +1022,6 @@ bool FileMetadata::isMetadataSupported(const QString &filePath)
     QString extension = fileInfo.suffix().toLower();
     QString fileType = getFileTypeFromExtension(extension);
     return (fileType == "image" || fileType == "audio" || fileType == "video");
-}
-//-----------------------------------------------------------------------------------------------------
-void FileMetadata::initializeExtensionsCache() {
-    if (s_cacheInitialized) return;
-
-    // Query all MIME types from KFileMetaData
-    KFileMetaData::ExtractorCollection extractors;
-    QMimeDatabase mimeDb;
-
-    // Get all MIME types that have extractors
-    const auto allMimeTypes = mimeDb.allMimeTypes();
-    for (const auto& mimeType : allMimeTypes) {
-        auto extractorsList = extractors.fetchExtractors(mimeType.name());
-        if (!extractorsList.isEmpty()) {
-            // Add all suffixes for this MIME type
-            const auto suffixes = mimeType.suffixes();
-            for (const QString& suffix : suffixes) {
-                s_supportedExtensionsCache.insert(suffix.toLower());
-            }
-        }
-    }
-
-    s_cacheInitialized = true;
-}
-//-----------------------------------------------------------------------------------------------------
-bool FileMetadata::isExtensionSupported(const QString &extension)
-{
-    // Use the cache instead of hardcoded logic
-    if (!s_cacheInitialized) {
-        initializeExtensionsCache();
-    }
-
-    return s_supportedExtensionsCache.contains(extension.toLower());
 }
 //-----------------------------------------------------------------------------------------------------
 QVariantMap FileMetadata::processImageMetadata(const KFileMetaData::PropertyMultiMap &properties)

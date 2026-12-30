@@ -81,10 +81,6 @@ public:
 
     static void testExtendedMetadata(const QString &filePath);
 
-    // Cache initialization (existing)
-    static void initializeExtensionsCache();
-    static bool isExtensionSupported(const QString &extension);
-
     // Type detection methods
     static void initializeExtensionTypeCache();
     static QString getFileTypeFromExtension(const QString &extension);
@@ -126,8 +122,6 @@ private:
     static QString convertMetadataToJson(const QVariantMap &extendedMetadata);
 
     // Cache members
-    static QSet<QString> s_supportedExtensionsCache;
-    static bool s_cacheInitialized;
     static QHash<QString, QString> s_extensionToTypeCache;
     static bool s_typeCacheInitialized;
 

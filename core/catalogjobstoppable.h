@@ -240,7 +240,6 @@ private:
 
     // MIME verification methods
     void extractMissingMetadata();
-    bool shouldExtractMetadata(const QString &filePath, Catalog *catalog) const;
     void verifyMimeTypes();
     void saveMismatchReport(const QStringList &mismatches);
     int m_mismatchCount = 0;
