@@ -8,9 +8,10 @@ version: "3.1"
 This page describes the **Results** page, which opens to the right of the [Search](Search) page when a search runs:
 * the [summary](#summary-line) of what was found,
 * the [list of results](#results-list), sorted and navigated with the mouse or the keyboard,
+* the [selection](#select-results) of some of the results,
 * the [filters](#filters) that narrow the list without searching again,
 * the [context menu](#file-context-menu) of a file,
-* the [actions on all results](#batch-process): export, copy, move, open with an application, checksums, metadata, trash and delete.
+* the [actions on the results](#batch-process), all or selected: export, copy, move, open with an application, checksums, metadata, trash and delete.
 
 ![Results page: summary line, list of files found, filters at the bottom](/img/searchresults_01_overview.png)
 
@@ -49,6 +50,21 @@ When the search lists **folders only** (see [Folder criteria](Search#folder-crit
 * **Click a column title** to sort by that column; click again to reverse the order. The sort is kept for the next searches.
 * **Drag** the line between two column titles to change a column width; **double-click** it to fit the column to its content. The widths of *Name*, *Folder* and *Catalog Name* are kept.
 
+### Selecting results {#select-results}
+*Select*, at the top of the page, turns the selection mode on and off. Use it to run an [action](#batch-process) on some of the results only.
+
+| In the mode | Effect |
+|-------------|--------|
+| **Click** a row, or `Enter` | Ticks or unticks it, instead of opening the file. |
+| **Right-click** a row | Opens the [context menu](#file-context-menu) as usual, for example to open the file. |
+| *All* | Ticks all the rows shown by the [filters](#filters), in addition to those already ticked. |
+| *None* | Unticks everything, including the rows hidden by a filter. |
+
+* **Number selected:** shown under the summary line, with *All* and *None*.
+* **Pause and resume:** turn *Select* off to open files with a click, then on again to continue. The ticked results are kept; *None* stays available, *All* is only shown in the mode.
+* **What keeps the selection:** sorting, filtering and running an action.
+* **What clears it:** *None*, or a new search, which also turns the mode off.
+
 ### Keyboard {#keyboard}
 After a search, or after clicking a row, the list can be used with the keyboard. After a search no row is selected yet: `↓` selects the first one.
 
@@ -57,7 +73,7 @@ After a search, or after clicking a row, the list can be used with the keyboard.
 | `↑` `↓` | Previous or next row. |
 | `Page Up` `Page Down` | One page up or down. |
 | `Home` `End` | First or last row. |
-| `Enter` | Opens the file, as a click does. |
+| `Enter` | Opens the file, as a click does. In the [selection mode](#select-results), ticks or unticks the row. |
 | `Menu` or `Shift+F10` | Opens the context menu of the row. |
 | `Ctrl+E` (`Cmd+E` on macOS) | *Explore folder* on the row. |
 | `←` `→` | Scrolls the list horizontally. |
@@ -72,6 +88,8 @@ The bar at the bottom of the page narrows the list **without running the search 
 * *Catalogs with results*: lists the catalogs where results were found. All of them are ticked at first; untick a catalog to hide its results. *All* ticks every catalog; *None* unticks them all, so no result is shown until a catalog is ticked again. The button shows the number of ticked catalogs.
 
 Both filters apply together. When a new search ends, the text is cleared and every catalog is ticked again.
+
+**Selected results hidden by a filter** stay selected. Their number is shown next to the text field, for example *2 selected result(s) are hidden*.
 
 ## Context menu {#file-context-menu}
 
@@ -98,8 +116,15 @@ Right-clicking a row opens a menu that starts with the file name:
 
 When the results are folders, the items about a file name are shown but disabled, and so are *Move to Trash* and *Delete file*: to remove a folder, open it with *Open folder* and delete it in the file manager.
 
-## Actions on all results {#batch-process}
-The list next to *Export* chooses an action, and the button beside it (*Run process on all results*) applies it to **all the results**:
+## Actions on the results {#batch-process}
+The list next to *Export* chooses an action, and the button beside it runs it:
+
+| Ticked results | Button | The action applies to |
+|----------------|--------|-----------------------|
+| **None** | *Run process on all results* | All the results. In the [selection mode](#select-results), the button is disabled until a result is ticked. |
+| **One or more** | *Run process on selected results* | The ticked results only, in or out of the selection mode, **including those hidden by a filter**. |
+
+The actions available are:
 
 | Action | Description |
 |--------|-------------|
@@ -107,14 +132,14 @@ The list next to *Export* chooses an action, and the button beside it (*Run proc
 | *Export to Catalog* | Saves the results as a new catalog, under a virtual device *Search Results* (see [Devices](Devices)). |
 | *Copy files* | Copies the files found to a folder of your choice, see [below](#copy-files). Not available when the results list folders only. |
 | *Move files* | Moves the files found to a folder of your choice, see [below](#move-files). Not available when the results list folders only. |
-| *Open with* | Opens all the files found in one application of your choice, see [below](#open-with). Not available when the results list folders only. |
-| *Verify Checksums* | Calculates the checksums of all results and compares them with the saved ones, after confirmation. A report gives the number of files matched, mismatched, newly calculated and in error. |
-| *Extract Metadata* | Reads the metadata of all results and saves it, after confirmation. A report gives the number of files updated, skipped and in error. |
-| *Move to Trash* | Moves all results to the trash, after confirmation. Not available when the results list folders only. |
-| *Delete* | Deletes all results **permanently**, after confirmation. Available only when *Authorize actions that delete files (no recovery)* is enabled in the [Settings](Settings#behavior), and not when the results list folders only. |
+| *Open with* | Opens the files found in one application of your choice, see [below](#open-with). Not available when the results list folders only. |
+| *Verify Checksums* | Calculates the checksums of the results and compares them with the saved ones, after confirmation. A report gives the number of files matched, mismatched, newly calculated and in error. |
+| *Extract Metadata* | Reads the metadata of the results and saves it, after confirmation. A report gives the number of files updated, skipped and in error. |
+| *Move to Trash* | Moves the results to the trash, after confirmation. Not available when the results list folders only. |
+| *Delete* | Deletes the results **permanently**, after confirmation. Available only when *Authorize actions that delete files (no recovery)* is enabled in the [Settings](Settings#behavior), and not when the results list folders only. |
 
 ### Copy files {#copy-files}
-Copies all the files found into one folder, from every device that is connected:
+Copies the files found, or only the [selected](#select-results) ones, into one folder, from every device that is connected:
 1. **Choose the folder.** The picker opens on the last folder used for *Copy files* (the collection folder the first time).
 2. **Check the options** (below), then *OK*.
 3. **The copy starts** on the [Backup](BackUp#results-copy) page.
@@ -137,7 +162,7 @@ Same as *Copy files*, but the files are **moved**: each file leaves its source o
 The catalogs the files came from still list them until you update those catalogs.
 
 ### Open with {#open-with}
-Opens all the files found at once in one application, for example to convert `.wav` files with SoundConverter or to rename files with KRename.
+Opens the files found, or only the [selected](#select-results) ones, at once in one application, for example to convert `.wav` files with SoundConverter or to rename files with KRename.
 
 | *Application* | How |
 |---------------|-----|

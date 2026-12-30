@@ -9,7 +9,8 @@ This page describes the **Devices** page, where the devices of the collection ar
 * the [device model](#model): catalogs, storage, virtual devices and groups,
 * the [views](#views): all devices, storage or catalogs, as a table, cards or a gallery,
 * the [actions of the page](#page-actions): update all active catalogs, snapshot, new group or storage,
-* the [context menu](#context-menu) of a device: update, explore, edit, checksums, split, assign, delete.
+* the [context menu](#context-menu) of a device: update, explore, edit, checksums, split, assign, archive, delete,
+* [archiving](#archive) a device that is no longer in use.
 
 Editing a device (name, path, catalog options, storage details) is described on the [Edit device](DevicesEdit) page.
 
@@ -57,6 +58,8 @@ The choices are kept for each collection. *Cards* is the default display.
 With *Storage* or *Catalogs*, a bar below the buttons gives the totals of the listed devices:
 * *Catalogs*: number of catalogs, *Total File Size*, *Total Number of Files*,
 * *Storage*: number of devices, *Total Space*, *Used* and *Free* space.
+
+[Archived](#archive) devices are never counted, even when they are shown.
 
 ### Table
 * **Click a column title** to sort by that column; click again to reverse the order. Numbers, sizes and dates sort by their value.
@@ -133,7 +136,8 @@ The menu starts with the device name. Its items depend on the type of device:
 | *Add Storage device* | Virtual, in the Physical Group | Creates a storage device below this one and opens it in [Edit device](DevicesEdit). |
 | *Assign selected catalog* | Virtual, in a Virtual Group | Assigns the catalog selected on the [Selection](Selection) page to this virtual device. Available when a catalog is selected. |
 | *Unassign this catalog*, *Unassign this storage* | Catalog or storage in a Virtual Group, except catalogs made by Katalog (search results, Results Backup, Results Archive) | Removes the device from this virtual device, after confirmation. The device itself is kept. |
-| *Delete this catalog*, *Delete this storage*, *Delete* | All others | Deletes the device from the collection, after confirmation. A device that still has devices below it cannot be deleted. The [Backup](BackUp) links that use the device are deleted with it; the confirmation gives their number. The files on the drive are not touched. |
+| *Archive*, or *Restore* when it is archived | All, except the *Physical Group* and *Search Results* | Takes the device out of the current collection, or puts it back. See [Archiving a device](#archive). |
+| *Delete this catalog*, *Delete this storage*, *Delete* | All others | Deletes the device from the collection, after confirmation. A device that still has devices below it, even archived ones, cannot be deleted. The [Backup](BackUp) links that use the device are deleted with it; the confirmation gives their number. The files on the drive are not touched. |
 
 ### Split a catalog {#split}
 A catalog can be replaced by several smaller catalogs. The original catalog is removed: **this cannot be undone.**
@@ -142,6 +146,42 @@ A catalog can be replaced by several smaller catalogs. The original catalog is r
 * *Split catalog by file type*: creates one catalog per file type found (Audio, Image, Text, Video, Other), on the same source path. The dialog offers:
     * *Verify then Split*: runs *Verify MIME types* first, for an exact result, then splits. Available when the device is available.
     * *Split without verifying*: uses the file types already saved in the catalog.
+
+## Archiving a device {#archive}
+Archive a device that is dead, sold or replaced: Katalog keeps its record, but takes it out of the current collection. The files on the drive are not touched, and nothing is lost: indexed files, tags and statistics are kept.
+
+* **Archive**: *Archive* in the context menu of a catalog, a storage or a virtual device, on this page or on the [Selection](Selection#context-menu) page.
+* **Confirmation**: asked only when [Backup](BackUp) links use the device, with the number of links that will be hidden.
+* **See archived devices**: they are hidden by default. Tick *Show archived* in the [display options](Selection#display-options) of the Selection page to show them, dimmed, on both pages.
+* **Restore**: *Restore* in the same menu makes the device current again, without a new scan.
+* **All its places**: a device assigned to virtual devices is archived or restored everywhere at once.
+
+### What can be archived or restored {#archive-order}
+
+| Device | *Archive* | *Restore* |
+|--------|-----------|-----------|
+| Catalog | Always | When neither its storage nor a virtual device it is assigned to is archived |
+| Storage, Virtual | When it is empty, or when everything below it is already archived | When the device above it is not archived. The devices below it stay archived: restore them one by one. |
+
+*Archive* and *Restore* are disabled when this is not the case, and while another operation runs (update, search, backup…).
+
+### What changes for an archived device {#archive-effects}
+
+| Area | Effect |
+|------|--------|
+| [Search](Search) | Skipped, unless the archived device itself is selected. |
+| [Explore](Explore) | An archived catalog can still be opened, and its files too when the drive is connected. |
+| Update | Skipped by all updates, including *All active*. |
+| Changes | Read-only: no edit, duplicate, verification, split or assignment until it is restored. It can be deleted. |
+| Totals | Its files, size and space are no longer counted in the devices above it. |
+| [Statistics](Statistics) | Its past records are kept, and no new one is added. |
+| [Backup](BackUp) | The links that use it are hidden and do not run. They come back unchanged once it is restored. |
+| Device lists | Not offered for a new catalog, a parent device, a backup link, or a comparison in Search. |
+
+:::note
+* **Not a backup link**: *Catalog Archive* and *Results Archive* are [link types](BackUp#type) that **move files**. Archiving a device moves nothing.
+* **Older versions**: Katalog 3.1 and older ignore the archived state, and treat these devices as current. In *Memory* mode, the state is lost when they save the devices.
+:::
 
 ## Development
 * See the backlog of [Devices development](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=devices).

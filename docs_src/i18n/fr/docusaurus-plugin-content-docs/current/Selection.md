@@ -64,11 +64,26 @@ Au-dessus des cartes :
 | Contrôle | Utilisation |
 |----------|-------------|
 | Champ *Nom...* | Filtre les cartes **par nom de périphérique** : seuls les périphériques dont le nom contient le texte saisi sont listés, sans tenir compte de la casse. Il filtre les périphériques, pas les fichiers. Le bouton en forme de croix l'efface. `Ctrl+F` place le curseur dans ce champ. |
-| *Afficher les infos du périphérique* | Affiche ou masque la seconde ligne des cartes, ainsi que les images des stockages. |
 | *Réduire d'un niveau* | Masque le niveau de périphériques le plus profond actuellement affiché. |
 | *Développer d'un niveau* | Affiche un niveau de périphériques supplémentaire. |
+| *Options* | Ouvre le menu des [options d'affichage](#display-options). |
 
 <div className="screenshot-side-end" />
+
+### Options d'affichage {#display-options}
+Le bouton *Options* ouvre un menu d'options pour la liste. Plusieurs peuvent être cochées à la fois, et elles sont mémorisées.
+
+| Option | Effet |
+|--------|-------|
+| *Afficher les infos du périphérique* | Affiche la seconde ligne des cartes, ainsi que les images des stockages. Activée par défaut. |
+| *Afficher uniquement les actifs* | Liste uniquement les catalogues et les stockages [disponibles](Devices#available). |
+| *Afficher uniquement les inactifs* | Liste uniquement ceux qui ne sont pas disponibles. La cocher décoche *Afficher uniquement les actifs*, et inversement. |
+| *Masquer les catalogues* | Masque les catalogues : seuls les périphériques de stockage et virtuels sont listés. |
+| *Afficher les archivés* | Affiche les périphériques [archivés](Devices#archive), atténués, ici et sur la page [Périphériques](Devices). |
+
+* **Les périphériques au-dessus** d'un périphérique listé restent visibles, quel que soit leur propre état.
+* **Bouton mis en évidence** : des périphériques sont masqués par *Afficher uniquement les actifs*, *Afficher uniquement les inactifs* ou *Masquer les catalogues*.
+* **Liste seulement** : les options ne changent ni le périphérique sélectionné, ni ce que couvre une recherche ou une mise à jour.
 
 ## Menu contextuel {#context-menu}
 
@@ -87,8 +102,11 @@ Le menu contextuel commence par le nom du périphérique, suivi de :
 | *Explorer* | les Catalogues | Sélectionne le catalogue et l'ouvre dans la page [Explorer](Explore). |
 | *Ouvrir le dossier* | tous les périphériques | Ouvre le dossier du périphérique dans le gestionnaire de fichiers. |
 | *Modifier* | tous les périphériques | Ouvre la page de modification du périphérique (voir [Périphériques](Devices)). |
+| *Archiver*, ou *Restaurer* lorsqu'il est archivé | tous les périphériques, sauf le *Groupe physique* et *Résultats de recherche* | Retire le périphérique de la collection actuelle, ou l'y remet : voir [Archiver un périphérique](Devices#archive). |
 
-*Chercher* et *Explorer* sélectionnent d'abord le périphérique, de sorte que la carte mise en évidence correspond toujours à ce qui est recherché ou exploré. *Actualiser*, *Ouvrir le dossier* et *Modifier* agissent sur le périphérique cliqué **sans changer la sélection**.
+*Chercher* et *Explorer* sélectionnent d'abord le périphérique, de sorte que la carte mise en évidence correspond toujours à ce qui est recherché ou exploré. *Actualiser*, *Ouvrir le dossier*, *Modifier*, *Archiver* et *Restaurer* agissent sur le périphérique cliqué **sans changer la sélection**.
+
+*Actualiser* et *Modifier* ne sont pas affichés pour un périphérique archivé.
 
 <div className="screenshot-side-end" />
 

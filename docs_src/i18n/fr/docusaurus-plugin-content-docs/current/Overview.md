@@ -56,9 +56,6 @@ La fenêtre affiche la page **[Sélection](Selection)** à gauche : l'arborescen
 - **[Sauvegarde et archivage](BackUp)** : copier ou déplacer des fichiers entre catalogues, prévisualiser, exécuter plusieurs liens en une fois, et vérifier la couverture.
 - **[Modes de données](Settings#database-memory-mode)** : conserver la collection dans un dossier de fichiers, dans une base de données SQLite, ou dans une base de données hébergée.
 
-### Katalog 2
-Katalog 2 reste disponible.
-
 ---
 ## Support multi-plateformes {#multi-platform-support}
 

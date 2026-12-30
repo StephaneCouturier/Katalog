@@ -35,6 +35,8 @@ For every type:
 * files of the target that are not in the source are never deleted,
 * a moved file leaves its source only once its copy is complete; empty folders stay.
 
+An archive link moves files. To set aside a device that is no longer in use, without moving anything, see [Archiving a device](Devices#archive).
+
 ### Results links {#results-copy}
 * **Created and started** by *Copy files* or *Move files*, with the options chosen there.
 * **Created from the form**: the source is a catalog made by *Export to Catalog* on [Search results](SearchResults#batch-process). Nothing starts until you run the link.
@@ -74,6 +76,8 @@ The [preview](#preview) checks the space available on the target and warns when 
 
 ## List of links {#links}
 The page lists the links as cards.
+
+**Hidden links**: a link is hidden, and does not run, while its source or its target is an [archived device](Devices#archive). It comes back unchanged once the device is restored.
 
 ### Filters
 | Filter | Effect |

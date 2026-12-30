@@ -56,9 +56,6 @@ The window shows the **[Selection](Selection)** page on the left: the tree of al
 - **[Backup & archive](BackUp)**: copy or move files between catalogs, preview, run several links at once, and check the coverage.
 - **[Data modes](Settings#database-memory-mode)**: keep the collection in a folder of files, in a SQLite database, or in a hosted database.
 
-### Katalog 2
-Katalog 2 remains available.
-
 ---
 ## Multi-Platform Support
 

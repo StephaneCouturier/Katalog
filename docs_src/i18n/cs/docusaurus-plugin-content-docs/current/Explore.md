@@ -19,9 +19,11 @@ Katalog se na stránce Prozkoumat otevře volbou *Prozkoumat* v místní nabídc
 * na stránce [Zařízení](Devices),
 * z výsledku vyhledávání volbou *Prozkoumat složku* (viz [Výsledky vyhledávání](SearchResults#file-context-menu)): Prozkoumat se otevře přímo ve složce souboru.
 
+Prozkoumat lze i [archivovaný](Devices#archive) katalog: nejprve ho zobrazte volbou *Zobrazit archivovaná* v [možnostech zobrazení](Selection#display-options) stránky Výběr.
+
 Dokud je stránka Prozkoumat otevřená, kliknutí na kartu na stránce [Výběr](Selection) může změnit zobrazený katalog:
 * **Katalog**: otevře se na stránce Prozkoumat.
-* **Úložiště s jediným katalogem**: otevře se tento katalog; vybrané zůstane úložiště.
+* **Úložiště s jediným katalogem**: otevře se tento katalog; vybrané zůstane úložiště. Archivované katalogy se nepočítají.
 * **Jakékoli jiné zařízení** (úložiště s více katalogy nebo bez katalogu, virtuální zařízení): Prozkoumat dál ukazuje totéž.
 
 V režimu *Paměť* se soubory katalogu nejprve načtou do paměti. U velkého katalogu to může chvíli trvat: průběh se zobrazuje v panelu aktivity v dolní části okna a *Zastavit* načítání zruší (Prozkoumat pak dál zobrazuje předchozí katalog). Otevření jiného katalogu během načítání ho nahradí. Již načtený katalog se otevře okamžitě.
@@ -31,7 +33,7 @@ V režimu *Paměť* se soubory katalogu nejprve načtou do paměti. U velkého k
 
 ## Strom složek {#folder-tree}
 Levý panel ukazuje počet složek katalogu a jeho **celkovou velikost**, pod tím strom jeho složek.<br/>
-Tažením čáry mezi stromem a seznamem souborů strom rozšíříte nebo zúžíte; šířka se zachová pro příště a sdílí se s Katalogem 2.
+Tažením čáry mezi stromem a seznamem souborů strom rozšíříte nebo zúžíte; šířka se zachová pro příště.
 
 Při otevření katalogu strom ukazuje složku katalogu a první dvě úrovně složek pod ní; hlubší úrovně jsou zpočátku sbalené.<br/>
 Složka, která obsahuje podsložky, má šipku: kliknutím na ni tuto větev sbalíte nebo rozbalíte.<br/>

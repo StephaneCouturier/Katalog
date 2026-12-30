@@ -19,7 +19,7 @@ It takes three steps:
 | Field | Description |
 |-------|-------------|
 | *Source path* | The folder to index. It is filled with the path of the device selected on the [Selection](Selection) page, and can be typed or chosen with *Select the path*. |
-| *Storage* | The storage device where the folder is: the drive, disk or computer (see [Devices](Devices#model)). Only storage devices are listed. A new collection already has one, *Local disk*. To add another one, use *Add Storage* on the [Devices](Devices#page-actions) page. |
+| *Storage* | The storage device where the folder is: the drive, disk or computer (see [Devices](Devices#model)). Only storage devices are listed, except the [archived](Devices#archive) ones. A new collection already has one, *Local disk*. To add another one, use *Add Storage* on the [Devices](Devices#page-actions) page. |
 | *Catalog name* | The name of the new catalog. Each catalog needs its own name. *Generate name from path* (the button beside the field) makes one from the source path, with `_` in place of `/` and `:`. |
 
 When a field is missing or wrong, a message at the top of the page says what is needed, for example *Provide a name for this new catalog.* It disappears when the field is corrected. The same happens when the source folder does not exist, or when another catalog already has the name.
@@ -103,7 +103,7 @@ Indexing runs in two phases:
 * during the first phase, the catalog is not created,
 * during the second phase, the catalog is **kept** with its full list of files; the metadata or checksums not read yet are completed by the next update of the catalog.
 
-When the creation ends, the new catalog is selected on the [Selection](Selection) page and the [Devices](Devices) page opens with a report: the catalog name and path, its number of files and total size, and, when its storage was updated, the storage's used, free and total space with what was added. If a metadata or checksum scan was not finished, a message explains it instead.<br/>
+When the creation ends, the new catalog is selected on the [Selection](Selection) page and the [Devices](Devices) page opens with a report: the catalog name and path, its number of files and total size, and, when its storage was updated, the storage's used, free and total space with what was added. When other operations are waiting in the [queue](Interface#queue), the report is shown once they are all done, together with theirs. If a metadata or checksum scan was not finished, a message explains it instead.<br/>
 *Close* (or `Esc`) closes the page.
 
 ## Performance guide {#performance}

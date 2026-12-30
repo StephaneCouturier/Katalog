@@ -24,7 +24,7 @@ Výsledky se otevírají na stránce **Výsledky**, vpravo od stránky Vyhledáv
 
 | Možnost | Popis |
 |---------|-------|
-| *Katalogy* | Vyhledává v katalozích zařízení vybraného na stránce [Výběr](Selection): v katalogu, ve všech katalozích úložného zařízení nebo virtuálního zařízení. Když není vybráno žádné zařízení (*Všechno*), vyhledává ve všech katalozích. |
+| *Katalogy* | Vyhledává v katalozích zařízení vybraného na stránce [Výběr](Selection): v katalogu, ve všech katalozích úložného zařízení nebo virtuálního zařízení. Když není vybráno žádné zařízení (*Všechno*), vyhledává ve všech katalozích. [Archivovaná](Devices#archive) zařízení se přeskočí, pokud není archivované samo vybrané zařízení. |
 | *Připojený disk* | Vyhledává přímo ve složce počítače nebo připojeného disku, bez katalogu. Zadejte cestu nebo použijte *Vyberte cestu*. Užitečné pro vyhledávání ve složce, která nemá katalog, nebo pro zobrazení nedávných změn bez předchozí aktualizace katalogu. |
 
 ## Kritéria vyhledávání

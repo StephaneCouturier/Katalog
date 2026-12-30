@@ -13,6 +13,8 @@ This page describes the **Statistics** page: a chart of how a device has grown o
 Each time a device is updated, and each time a **snapshot** is recorded (*Snapshot* on the [Devices](Devices#page-actions) page), Katalog keeps a record of its figures: number of files, total file size, and for storage devices, free and total space.<br/>
 The chart draws these records. A device that was never updated, and never part of a snapshot, has no data: the chart shows *No data*.
 
+**Archived devices**: an [archived](Devices#archive) device keeps its past records but gets no new one. It is no longer counted in the devices above it, so their curves change from that date.
+
 ## What is shown {#chart}
 The chart title gives the device name, the data shown and its unit.
 

@@ -9,7 +9,8 @@ Cette page décrit la page **Périphériques**, où les périphériques de la co
 * le [modèle des périphériques](#model) : catalogues, stockages, périphériques virtuels et groupes,
 * les [vues](#views) : tous les périphériques, stockages ou catalogues, en tableau, en cartes ou en galerie,
 * les [actions de la page](#page-actions) : mettre à jour tous les catalogues actifs, instantané, nouveau groupe ou stockage,
-* le [menu contextuel](#context-menu) d'un périphérique : actualiser, explorer, éditer, sommes de contrôle, diviser, attribuer, supprimer.
+* le [menu contextuel](#context-menu) d'un périphérique : actualiser, explorer, éditer, sommes de contrôle, diviser, attribuer, archiver, supprimer,
+* l'[archivage](#archive) d'un périphérique qui n'est plus utilisé.
 
 La modification d'un périphérique (nom, emplacement, options du catalogue, détails du stockage) est décrite sur la page [Modifier un périphérique](DevicesEdit).
 
@@ -57,6 +58,8 @@ Les choix sont conservés pour chaque collection. *Cartes* est l'affichage par d
 Avec *Stockage* ou *Catalogues*, une barre sous les boutons donne les totaux des périphériques listés :
 * *Catalogues* : nombre de catalogues, *Taille Totale des Fichiers*, *Nombre Total de Fichiers*,
 * *Stockage* : nombre de périphériques, *Espace Total*, espace *Utilisé* et *Libre*.
+
+Les périphériques [archivés](#archive) ne sont jamais comptés, même lorsqu'ils sont affichés.
 
 ### Tableau
 * **Cliquez sur le titre d'une colonne** pour trier selon cette colonne ; cliquez à nouveau pour inverser l'ordre. Les nombres, tailles et dates sont triés selon leur valeur.
@@ -133,7 +136,8 @@ Le menu commence par le nom du périphérique. Ses éléments dépendent du type
 | *Ajouter un périphérique de stockage* | Virtuel, dans le Groupe physique | Crée un périphérique de stockage sous celui-ci et l'ouvre dans [Modifier un périphérique](DevicesEdit). |
 | *Attribuer le catalogue sélectionné* | Virtuel, dans un Groupe virtuel | Attribue à ce périphérique virtuel le catalogue sélectionné sur la page [Sélection](Selection). Disponible lorsqu'un catalogue est sélectionné. |
 | *Désattribuer ce catalogue*, *Désattribuer ce stockage* | Catalogue ou stockage dans un Groupe virtuel, sauf les catalogues créés par Katalog (résultats de recherche, Sauvegarde de résultats, Archive de résultats) | Retire le périphérique de ce périphérique virtuel, après confirmation. Le périphérique lui-même est conservé. |
-| *Supprimer ce catalogue*, *Supprimer ce stockage*, *Supprimer* | Tous les autres | Supprime le périphérique de la collection, après confirmation. Un périphérique qui a encore des périphériques en dessous de lui ne peut pas être supprimé. Les liens de [Sauvegarde](BackUp) qui utilisent le périphérique sont supprimés avec lui ; la confirmation en donne le nombre. Les fichiers sur le disque ne sont pas touchés. |
+| *Archiver*, ou *Restaurer* lorsqu'il est archivé | Tous, sauf le *Groupe physique* et *Résultats de recherche* | Retire le périphérique de la collection actuelle, ou l'y remet. Voir [Archiver un périphérique](#archive). |
+| *Supprimer ce catalogue*, *Supprimer ce stockage*, *Supprimer* | Tous les autres | Supprime le périphérique de la collection, après confirmation. Un périphérique qui a encore des périphériques en dessous de lui, même archivés, ne peut pas être supprimé. Les liens de [Sauvegarde](BackUp) qui utilisent le périphérique sont supprimés avec lui ; la confirmation en donne le nombre. Les fichiers sur le disque ne sont pas touchés. |
 
 ### Diviser un catalogue {#split}
 Un catalogue peut être remplacé par plusieurs catalogues plus petits. Le catalogue d'origine est supprimé : **cette opération ne peut pas être annulée.**
@@ -142,6 +146,42 @@ Un catalogue peut être remplacé par plusieurs catalogues plus petits. Le catal
 * *Diviser le catalogue par type de fichier* : crée un catalogue par type de fichier trouvé (Audio, Image, Texte, Vidéo, Autre), sur le même emplacement source. La boîte de dialogue propose :
     * *Vérifier puis diviser* : lance d'abord *Vérifier les types MIME*, pour un résultat exact, puis divise. Disponible lorsque le périphérique est disponible.
     * *Diviser sans vérifier* : utilise les types de fichiers déjà enregistrés dans le catalogue.
+
+## Archiver un périphérique {#archive}
+Archivez un périphérique hors d'usage, vendu ou remplacé : Katalog en garde la trace, mais le retire de la collection actuelle. Les fichiers sur le disque ne sont pas touchés, et rien n'est perdu : fichiers indexés, étiquettes et statistiques sont conservés.
+
+* **Archiver** : *Archiver* dans le menu contextuel d'un catalogue, d'un stockage ou d'un périphérique virtuel, sur cette page ou sur la page [Sélection](Selection#context-menu).
+* **Confirmation** : demandée seulement lorsque des liens de [Sauvegarde](BackUp) utilisent le périphérique, avec le nombre de liens qui seront masqués.
+* **Voir les périphériques archivés** : ils sont masqués par défaut. Cochez *Afficher les archivés* dans les [options d'affichage](Selection#display-options) de la page Sélection pour les afficher, atténués, sur les deux pages.
+* **Restaurer** : *Restaurer* dans le même menu remet le périphérique dans la collection actuelle, sans nouvelle analyse.
+* **Tous ses emplacements dans l'arborescence** : un périphérique attribué à des périphériques virtuels est archivé ou restauré partout à la fois.
+
+### Ce qui peut être archivé ou restauré {#archive-order}
+
+| Périphérique | *Archiver* | *Restaurer* |
+|--------------|------------|-------------|
+| Catalogue | Toujours | Lorsque ni son stockage ni un périphérique virtuel auquel il est attribué n'est archivé |
+| Stockage, Virtuel | Lorsqu'il est vide, ou que tout ce qui est en dessous de lui est déjà archivé | Lorsque le périphérique au-dessus de lui n'est pas archivé. Les périphériques en dessous de lui restent archivés : restaurez-les un par un. |
+
+*Archiver* et *Restaurer* sont désactivés lorsque ce n'est pas le cas, et pendant une autre opération (mise à jour, recherche, sauvegarde…).
+
+### Ce qui change pour un périphérique archivé {#archive-effects}
+
+| Domaine | Effet |
+|---------|-------|
+| [Recherche](Search) | Ignoré, sauf si le périphérique archivé est lui-même sélectionné. |
+| [Explorer](Explore) | Un catalogue archivé peut toujours être ouvert, ainsi que ses fichiers lorsque le disque est connecté. |
+| Mise à jour | Ignoré par toutes les mises à jour, y compris *Tous les actifs*. |
+| Modifications | Lecture seule : ni modification, ni duplication, ni vérification, ni division, ni attribution tant qu'il n'est pas restauré. Il peut être supprimé. |
+| Totaux | Ses fichiers, sa taille et son espace ne sont plus comptés dans les périphériques au-dessus de lui. |
+| [Statistiques](Statistics) | Ses relevés passés sont conservés, et aucun nouveau n'est ajouté. |
+| [Sauvegarde](BackUp) | Les liens qui l'utilisent sont masqués et ne s'exécutent pas. Ils reviennent inchangés une fois le périphérique restauré. |
+| Listes de périphériques | Non proposé pour un nouveau catalogue, un périphérique parent, un lien de sauvegarde ou une comparaison dans Recherche. |
+
+:::note
+* **Pas un lien de sauvegarde** : *Archive de catalogue* et *Archive de résultats* sont des [types de lien](BackUp#type) qui **déplacent des fichiers**. Archiver un périphérique ne déplace rien.
+* **Versions plus anciennes** : Katalog 3.1 et les versions antérieures ignorent l'état archivé, et traitent ces périphériques comme actuels. En mode *Mémoire*, l'état est perdu lorsqu'elles enregistrent les périphériques.
+:::
 
 ## Développement
 * Voir le backlog du [développement des Périphériques](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=devices).

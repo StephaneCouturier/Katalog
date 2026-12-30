@@ -19,9 +19,11 @@ Un catalogue s'ouvre dans Explorer avec *Explorer*, dans le menu contextuel d'un
 * sur la page [Périphériques](Devices),
 * depuis un résultat de recherche, avec *Explorer le dossier* (voir [Résultats de recherche](SearchResults#file-context-menu)) : Explorer s'ouvre directement sur le dossier du fichier.
 
+Un catalogue [archivé](Devices#archive) peut aussi être exploré : affichez-le d'abord avec *Afficher les archivés*, dans les [options d'affichage](Selection#display-options) de la page Sélection.
+
 Tant que la page Explorer est ouverte, cliquer sur une carte de la page [Sélection](Selection) peut changer le catalogue affiché :
 * **Catalogue** : il s'ouvre dans Explorer.
-* **Stockage avec un seul catalogue** : ce catalogue s'ouvre ; le stockage reste sélectionné.
+* **Stockage avec un seul catalogue** : ce catalogue s'ouvre ; le stockage reste sélectionné. Les catalogues archivés ne comptent pas.
 * **Tout autre périphérique** (stockage avec plusieurs catalogues ou aucun, périphérique virtuel) : Explorer conserve ce qu'il affiche.
 
 En mode *Mémoire*, les fichiers d'un catalogue sont d'abord chargés en mémoire. Pour un grand catalogue, cela peut prendre un moment : la progression s'affiche dans le panneau d'activité en bas de la fenêtre, et *Stop* annule le chargement (Explorer continue alors d'afficher le catalogue précédent). Ouvrir un autre catalogue pendant un chargement le remplace. Un catalogue déjà chargé s'ouvre immédiatement.
@@ -31,7 +33,7 @@ En mode *Mémoire*, les fichiers d'un catalogue sont d'abord chargés en mémoir
 
 ## Arborescence des dossiers {#folder-tree}
 Le panneau de gauche indique le nombre de dossiers du catalogue et sa **taille totale**, puis l'arborescence de ses dossiers.<br/>
-Faites glisser la ligne entre l'arborescence et la liste des fichiers pour élargir ou réduire l'arborescence ; la largeur est conservée pour la fois suivante, et partagée avec Katalog 2.
+Faites glisser la ligne entre l'arborescence et la liste des fichiers pour élargir ou réduire l'arborescence ; la largeur est conservée pour la fois suivante.
 
 À l'ouverture d'un catalogue, l'arborescence montre le dossier du catalogue et les deux premiers niveaux de dossiers en dessous ; les niveaux plus profonds sont d'abord repliés.<br/>
 Un dossier qui contient des sous-dossiers a une flèche : cliquez dessus pour replier ou déplier cette branche.<br/>

@@ -20,6 +20,8 @@ Stránka se otevře:
 * volbou *Upravit* v místní nabídce zařízení na stránce [Výběr](Selection#context-menu) nebo [Zařízení](Devices#context-menu),
 * po vytvoření zařízení pomocí *Vložit virtuální skupinu*, *Přidat úložiště*, *Přidat virtuální zařízení* nebo *Přidat úložné zařízení* na stránce [Zařízení](Devices).
 
+[Archivované](Devices#archive) zařízení nelze upravit: nejprve ho obnovte.
+
 | Akce | Popis |
 |------|-------|
 | *Uložit* | Uloží změny, po potvrzeních popsaných níže, a zavře stránku. |
@@ -49,7 +51,7 @@ Když se cesta katalogu nebo úložiště změní a uloží, dialog zobrazí sta
 
 | Tlačítko | Účinek |
 |----------|--------|
-| *Nahradit kořen cesty* | Nahradí starou cestu novou ve všech indexovaných souborech a složkách: v katalogu nebo ve všech katalozích pod úložištěm. Z disku se nic nečte, takže je to okamžité a funguje to i s odpojeným diskem. Panel činnosti uvede, kolik katalogů, souborů a složek bylo změněno. |
+| *Nahradit kořen cesty* | Nahradí starou cestu novou ve všech indexovaných souborech a složkách: v katalogu nebo ve všech katalozích pod úložištěm. Archivované katalogy si ponechají starou cestu. Z disku se nic nečte, takže je to okamžité a funguje to i s odpojeným diskem. Panel činnosti uvede, kolik katalogů, souborů a složek bylo změněno. |
 | *Úplné přeindexování* | Znovu načte soubory z nové cesty. Vyžaduje dostupné zařízení. |
 | *Přeskočit* | Uloží novou cestu beze změny rejstříků. |
 

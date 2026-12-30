@@ -24,7 +24,7 @@ The results open in the **Results** page, to the right of the Search page: see [
 
 | Option | Description |
 |--------|-------------|
-| *Catalogs* | Searches in the catalogs of the device selected in the [Selection](Selection): a catalog, all the catalogs of a storage device, or of a virtual device. With no device selected (*All*), searches in all catalogs. |
+| *Catalogs* | Searches in the catalogs of the device selected in the [Selection](Selection): a catalog, all the catalogs of a storage device, or of a virtual device. With no device selected (*All*), searches in all catalogs. [Archived](Devices#archive) devices are skipped, unless the selected device is itself archived. |
 | *Connected drive* | Searches directly in a folder of the computer or of a connected drive, without a catalog. Type the path, or use *Select the path*. Useful to search in a folder that has no catalog, or to see recent changes without updating a catalog first. |
 
 ## Search criteria

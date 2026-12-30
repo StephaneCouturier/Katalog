@@ -43,7 +43,7 @@ La ligne de commande utilise le même fichier de paramètres que la fenêtre : s
 Les actions suivantes sont disponibles comme arguments positionnels :
 
 ### `list_catalogs`
-Liste tous les catalogues avec leur ID, état actif et nom.
+Liste tous les catalogues avec leur ID, état actif et nom. Les catalogues [archivés](Devices#archive) ne sont pas listés.
 
 **Utilisation :**
 ```bash
@@ -58,7 +58,7 @@ Katalog list_catalogs --verbose
 ![Sortie en ligne de commande listant tous les catalogues avec leur ID, état et nom](/img/k2/commandlines_02_list.png)
 
 ### `update_catalog`
-Met à jour un catalogue spécifique par ID de périphérique.
+Met à jour un catalogue spécifique par ID de périphérique. Un catalogue [archivé](Devices#archive) n'est pas mis à jour : un message l'indique et la commande se termine par une erreur.
 
 **Utilisation :**
 ```bash

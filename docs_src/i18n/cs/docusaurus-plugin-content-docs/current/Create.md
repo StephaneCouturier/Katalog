@@ -19,7 +19,7 @@ Probíhá ve třech krocích:
 | Pole | Popis |
 |------|-------|
 | *Zdrojová cesta* | Složka k indexování. Vyplní se cestou zařízení vybraného na stránce [Výběr](Selection) a lze ji zadat nebo zvolit pomocí *Vyberte cestu*. |
-| *Úložiště* | Úložné zařízení, na kterém složka je: disk nebo počítač (viz [Zařízení](Devices#model)). Zobrazují se pouze úložná zařízení. Nová sbírka již jedno má, *Lokální disk*. Další přidáte pomocí *Přidat úložiště* na stránce [Zařízení](Devices#page-actions). |
+| *Úložiště* | Úložné zařízení, na kterém složka je: disk nebo počítač (viz [Zařízení](Devices#model)). Zobrazují se pouze úložná zařízení, kromě [archivovaných](Devices#archive). Nová sbírka již jedno má, *Lokální disk*. Další přidáte pomocí *Přidat úložiště* na stránce [Zařízení](Devices#page-actions). |
 | *Název katalogu* | Název nového katalogu. Každý katalog potřebuje vlastní název. *Vytvořit název z cesty* (tlačítko vedle pole) ho vytvoří ze zdrojové cesty, se `_` místo `/` a `:`. |
 
 Když pole chybí nebo je chybné, zpráva v horní části stránky uvede, co je potřeba, například *Zadejte název pro tento nový katalog.* Zmizí, jakmile je pole opraveno. Totéž nastane, když zdrojová složka neexistuje nebo když stejný název již má jiný katalog.
@@ -103,7 +103,7 @@ Indexace probíhá ve dvou fázích:
 * během první fáze se katalog nevytvoří,
 * během druhé fáze se katalog **zachová** s úplným seznamem souborů; dosud nenačtená metadata nebo kontrolní součty se doplní při příští aktualizaci katalogu.
 
-Po dokončení se nový katalog vybere na stránce [Výběr](Selection) a otevře se stránka [Zařízení](Devices) se zprávou: název a cesta katalogu, počet souborů a celková velikost a, pokud bylo aktualizováno jeho úložiště, využité, volné a celkové místo úložiště s tím, co přibylo. Pokud kontrola metadat nebo kontrolních součtů nebyla dokončena, místo toho to vysvětlí zpráva.<br/>
+Po dokončení se nový katalog vybere na stránce [Výběr](Selection) a otevře se stránka [Zařízení](Devices) se zprávou: název a cesta katalogu, počet souborů a celková velikost a, pokud bylo aktualizováno jeho úložiště, využité, volné a celkové místo úložiště s tím, co přibylo. Když ve [frontě](Interface#queue) čekají další operace, zpráva se zobrazí až po dokončení všech, společně s jejich zprávami. Pokud kontrola metadat nebo kontrolních součtů nebyla dokončena, místo toho to vysvětlí zpráva.<br/>
 *Zavřít* (nebo `Esc`) stránku zavře.
 
 ## Průvodce výkonem {#performance}

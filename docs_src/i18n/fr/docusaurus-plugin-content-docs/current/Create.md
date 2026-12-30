@@ -19,7 +19,7 @@ Cela se fait en trois étapes :
 | Champ | Description |
 |-------|-------------|
 | *Emplacement source* | Le dossier à indexer. Il est rempli avec l'emplacement du périphérique sélectionné sur la page [Sélection](Selection), et peut être saisi ou choisi avec *Sélectionner l'emplacement*. |
-| *Stockage* | Le périphérique de stockage où se trouve le dossier : le disque ou l'ordinateur (voir [Périphériques](Devices#model)). Seuls les périphériques de stockage sont listés. Une nouvelle collection en a déjà un, *Disque local*. Pour en ajouter un autre, utilisez *Ajouter un Stockage* sur la page [Périphériques](Devices#page-actions). |
+| *Stockage* | Le périphérique de stockage où se trouve le dossier : le disque ou l'ordinateur (voir [Périphériques](Devices#model)). Seuls les périphériques de stockage sont listés, sauf ceux qui sont [archivés](Devices#archive). Une nouvelle collection en a déjà un, *Disque local*. Pour en ajouter un autre, utilisez *Ajouter un Stockage* sur la page [Périphériques](Devices#page-actions). |
 | *Nom du catalogue* | Le nom du nouveau catalogue. Chaque catalogue doit avoir son propre nom. *Générer le nom à partir de l'emplacement* (le bouton à côté du champ) en crée un à partir de l'emplacement source, avec `_` à la place de `/` et `:`. |
 
 Lorsqu'un champ manque ou est incorrect, un message en haut de la page indique ce qui est nécessaire, par exemple *Indiquez un nom pour ce nouveau catalogue.* Il disparaît lorsque le champ est corrigé. Il en va de même lorsque le dossier source n'existe pas, ou lorsqu'un autre catalogue porte déjà ce nom.
@@ -103,7 +103,7 @@ L'indexation se déroule en deux phases :
 * pendant la première phase, le catalogue n'est pas créé,
 * pendant la seconde phase, le catalogue est **conservé** avec sa liste complète de fichiers ; les métadonnées ou sommes de contrôle pas encore lues sont complétées à la prochaine mise à jour du catalogue.
 
-À la fin de la création, le nouveau catalogue est sélectionné sur la page [Sélection](Selection) et la page [Périphériques](Devices) s'ouvre avec un rapport : le nom et l'emplacement du catalogue, son nombre de fichiers et sa taille totale, et, lorsque son stockage a été mis à jour, l'espace utilisé, libre et total du stockage avec ce qui a été ajouté. Si une analyse des métadonnées ou des sommes de contrôle n'est pas terminée, un message l'explique à la place.<br/>
+À la fin de la création, le nouveau catalogue est sélectionné sur la page [Sélection](Selection) et la page [Périphériques](Devices) s'ouvre avec un rapport : le nom et l'emplacement du catalogue, son nombre de fichiers et sa taille totale, et, lorsque son stockage a été mis à jour, l'espace utilisé, libre et total du stockage avec ce qui a été ajouté. Lorsque d'autres opérations attendent dans la [file d'attente](Interface#queue), le rapport s'affiche une fois qu'elles sont toutes terminées, avec les leurs. Si une analyse des métadonnées ou des sommes de contrôle n'est pas terminée, un message l'explique à la place.<br/>
 *Fermer* (ou `Échap`) ferme la page.
 
 ## Guide de performance {#performance}

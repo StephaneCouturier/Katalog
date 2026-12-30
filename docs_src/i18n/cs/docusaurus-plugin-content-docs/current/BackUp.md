@@ -35,6 +35,8 @@ Pro všechny typy:
 * soubory cíle, které ve zdroji nejsou, se nikdy nemažou,
 * přesouvaný soubor opustí zdroj až po dokončení své kopie; prázdné složky zůstanou.
 
+Archivní odkaz přesouvá soubory. Jak odložit zařízení, které se už nepoužívá, aniž by se cokoli přesunulo, viz [Archivace zařízení](Devices#archive).
+
 ### Odkazy výsledků {#results-copy}
 * **Vytvoří a spustí je** *Kopírovat soubory* nebo *Přesunout soubory*, s volbami zvolenými tam.
 * **Vytvořené ve formuláři**: zdrojem je katalog vytvořený pomocí *Exportovat do katalogu* ve [Výsledcích vyhledávání](SearchResults#batch-process). Nic se nespustí, dokud odkaz nespustíte.
@@ -74,6 +76,8 @@ Tyto přejmenované soubory zůstávají v cíli a zabírají místo: odstraňuj
 
 ## Seznam odkazů {#links}
 Stránka zobrazuje odkazy jako karty.
+
+**Skryté odkazy**: odkaz je skrytý a nespouští se, dokud je jeho zdroj nebo cíl [archivované zařízení](Devices#archive). Po obnovení zařízení se vrátí beze změny.
 
 ### Filtry
 | Filtr | Účinek |

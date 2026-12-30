@@ -35,6 +35,8 @@ Pour tous les types :
 * les fichiers de la cible absents de la source ne sont jamais supprimés,
 * un fichier déplacé ne quitte sa source qu'une fois sa copie terminée ; les dossiers vides restent.
 
+Un lien d'archive déplace des fichiers. Pour mettre de côté un périphérique qui n'est plus utilisé, sans rien déplacer, voir [Archiver un périphérique](Devices#archive).
+
 ### Liens de résultats {#results-copy}
 * **Créés et lancés** par *Copier les fichiers* ou *Déplacer les fichiers*, avec les options choisies à ce moment-là.
 * **Créés depuis le formulaire** : la source est un catalogue créé par *Exporter vers le catalogue* dans les [Résultats de recherche](SearchResults#batch-process). Rien ne démarre tant que vous ne lancez pas le lien.
@@ -74,6 +76,8 @@ L'[aperçu](#preview) vérifie l'espace disponible sur la cible et avertit lorsq
 
 ## Liste des liens {#links}
 La page liste les liens sous forme de cartes.
+
+**Liens masqués** : un lien est masqué, et ne s'exécute pas, tant que sa source ou sa cible est un [périphérique archivé](Devices#archive). Il revient inchangé une fois le périphérique restauré.
 
 ### Filtres
 | Filtre | Effet |

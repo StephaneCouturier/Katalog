@@ -64,11 +64,26 @@ Above the cards:
 | Control | Use |
 |---------|-----|
 | *Name...* field | Filters the cards **by device name**: only the devices whose name contains the typed text are listed, whatever the case. It filters devices, not files. The cross button clears it. `Ctrl+F` puts the cursor in this field. |
-| *Show device info* | Shows or hides the second line of the cards, and the storage pictures. |
 | *Collapse one level* | Hides the deepest level of devices currently shown. |
 | *Expand one level* | Shows one more level of devices. |
+| *Options* | Opens the menu of [display options](#display-options). |
 
 <div className="screenshot-side-end" />
+
+### Display options {#display-options}
+The *Options* button opens a menu of options for the list. Several can be ticked at once, and they are remembered.
+
+| Option | Effect |
+|--------|--------|
+| *Show device info* | Shows the second line of the cards, and the storage pictures. On by default. |
+| *Show active only* | Lists only the [available](Devices#available) catalogs and storage devices. |
+| *Show inactive only* | Lists only those that are not available. Ticking it unticks *Show active only*, and the reverse. |
+| *Hide Catalogs* | Hides the catalogs: only storage and virtual devices are listed. |
+| *Show archived* | Shows the [archived](Devices#archive) devices, dimmed, here and on the [Devices](Devices) page. |
+
+* **Devices above** a listed device stay visible, whatever their own status.
+* **Highlighted button**: some devices are hidden by *Show active only*, *Show inactive only* or *Hide Catalogs*.
+* **List only**: the options change neither the selected device nor what a search or an update covers.
 
 ## Context menu {#context-menu}
 
@@ -87,8 +102,11 @@ The context menu starts with the name of the device, followed by:
 | *Explore* | Catalogs | Selects the catalog and opens it in the [Explore](Explore) page. |
 | *Open folder* | all devices | Opens the folder of the device in the file manager. |
 | *Edit* | all devices | Opens the device edit page (see [Devices](Devices)). |
+| *Archive*, or *Restore* when it is archived | all devices, except the *Physical Group* and *Search Results* | Takes the device out of the current collection, or puts it back: see [Archiving a device](Devices#archive). |
 
-*Search* and *Explore* select the device first, so the highlighted card always matches what is searched or explored. *Update*, *Open folder* and *Edit* act on the right-clicked device **without changing the selection**.
+*Search* and *Explore* select the device first, so the highlighted card always matches what is searched or explored. *Update*, *Open folder*, *Edit*, *Archive* and *Restore* act on the right-clicked device **without changing the selection**.
+
+*Update* and *Edit* are not shown for an archived device.
 
 <div className="screenshot-side-end" />
 

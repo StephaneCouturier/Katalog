@@ -43,7 +43,7 @@ Příkazová řádka používá stejný soubor nastavení jako okno, takže bez 
 Následující akce jsou dostupné jako poziční argumenty:
 
 ### `list_catalogs`
-Vypíše všechny katalogy s jejich ID, aktivním stavem a názvem.
+Vypíše všechny katalogy s jejich ID, aktivním stavem a názvem. [Archivované](Devices#archive) katalogy se nevypisují.
 
 **Použití:**
 ```bash
@@ -58,7 +58,7 @@ Katalog list_catalogs --verbose
 ![Výstup příkazové řádky se seznamem všech katalogů s ID, stavem a názvem](/img/k2/commandlines_02_list.png)
 
 ### `update_catalog`
-Aktualizuje konkrétní Katalog podle ID zařízení.
+Aktualizuje konkrétní Katalog podle ID zařízení. [Archivovaný](Devices#archive) katalog se neaktualizuje: oznámí to zpráva a příkaz skončí chybou.
 
 **Použití:**
 ```bash

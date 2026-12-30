@@ -24,7 +24,7 @@ Les résultats s'ouvrent dans la page **Résultats**, à droite de la page Cherc
 
 | Option | Description |
 |--------|-------------|
-| *Catalogues* | Cherche dans les catalogues du périphérique sélectionné dans la [Sélection](Selection) : un catalogue, tous les catalogues d'un périphérique de stockage, ou d'un périphérique virtuel. Sans périphérique sélectionné (*Tous*), cherche dans tous les catalogues. |
+| *Catalogues* | Cherche dans les catalogues du périphérique sélectionné dans la [Sélection](Selection) : un catalogue, tous les catalogues d'un périphérique de stockage, ou d'un périphérique virtuel. Sans périphérique sélectionné (*Tous*), cherche dans tous les catalogues. Les périphériques [archivés](Devices#archive) sont ignorés, sauf si le périphérique sélectionné est lui-même archivé. |
 | *Lecteur connecté* | Cherche directement dans un dossier de l'ordinateur ou d'un lecteur connecté, sans catalogue. Saisissez l'emplacement, ou utilisez *Sélectionner l'emplacement*. Pratique pour chercher dans un dossier qui n'a pas de catalogue, ou pour voir des changements récents sans mettre d'abord un catalogue à jour. |
 
 ## Critères de recherche

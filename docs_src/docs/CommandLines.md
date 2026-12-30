@@ -43,7 +43,7 @@ The command line uses the same settings file as the window, so without `--collec
 The following actions are available as positional arguments:
 
 ### `list_catalogs`
-Lists all catalogs with their ID, active state, and name.
+Lists all catalogs with their ID, active state, and name. [Archived](Devices#archive) catalogs are not listed.
 
 **Usage:**
 ```bash
@@ -58,7 +58,7 @@ Katalog list_catalogs --verbose
 ![Command line output listing all catalogs with ID, state, and name](/img/k2/commandlines_02_list.png)
 
 ### `update_catalog`
-Updates a specific catalog by device ID.
+Updates a specific catalog by device ID. An [archived](Devices#archive) catalog is not updated: a message says so and the command ends with an error.
 
 **Usage:**
 ```bash

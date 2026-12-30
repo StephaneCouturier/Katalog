@@ -13,6 +13,8 @@ Tato stránka popisuje stránku **Statistika**: graf vývoje zařízení v čase
 Pokaždé, když se zařízení aktualizuje, a pokaždé, když se zaznamená **snímek** (*Snímek* na stránce [Zařízení](Devices#page-actions)), Katalog uloží záznam jeho údajů: počet souborů, celkovou velikost souborů a u úložných zařízení volné a celkové místo.<br/>
 Graf tyto záznamy vykresluje. Zařízení, které nikdy nebylo aktualizováno a nikdy nebylo součástí snímku, nemá data: graf zobrazí *Žádná data*.
 
+**Archivovaná zařízení**: [archivované](Devices#archive) zařízení si ponechá dřívější záznamy, ale nové už nedostává. Do zařízení nad ním se už nezapočítává, takže se jejich křivky od tohoto data změní.
+
 ## Co se zobrazuje {#chart}
 Nadpis grafu uvádí název zařízení, zobrazený údaj a jeho jednotku.
 

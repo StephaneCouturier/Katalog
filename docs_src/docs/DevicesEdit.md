@@ -20,6 +20,8 @@ The page opens:
 * with *Edit* in the context menu of a device, on the [Selection](Selection#context-menu) or [Devices](Devices#context-menu) page,
 * after creating a device with *Insert Virtual Group*, *Add Storage*, *Add Virtual device* or *Add Storage device* on the [Devices](Devices) page.
 
+An [archived](Devices#archive) device cannot be edited: restore it first.
+
 | Action | Description |
 |--------|-------------|
 | *Save* | Saves the changes, after the confirmations described below, and closes the page. |
@@ -49,7 +51,7 @@ When the path of a catalog or a storage changes and is saved, a dialog shows the
 
 | Button | Effect |
 |--------|-------------|
-| *Replace path root* | Replaces the old path by the new one in all the indexed files and folders: of the catalog, or of all the catalogs below the storage. Nothing is read from the drive, so it is instant and works with the drive disconnected. The activity panel reports how many catalogs, files and folders were changed. |
+| *Replace path root* | Replaces the old path by the new one in all the indexed files and folders: of the catalog, or of all the catalogs below the storage. Archived catalogs keep their old path. Nothing is read from the drive, so it is instant and works with the drive disconnected. The activity panel reports how many catalogs, files and folders were changed. |
 | *Full re-index* | Reads the files again from the new path. Needs the device to be available. |
 | *Skip* | Saves the new path without changing the indexes. |
 

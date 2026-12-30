@@ -56,9 +56,6 @@ Okno zobrazuje vlevo stránku **[Výběr](Selection)**: strom všech zařízení
 - **[Záloha a archivace](BackUp)**: kopírujte nebo přesouvejte soubory mezi katalogy, zobrazte náhled, spusťte více odkazů najednou a kontrolujte pokrytí.
 - **[Datové režimy](Settings#database-memory-mode)**: uchovávejte sbírku ve složce souborů, v databázi SQLite nebo v hostované databázi.
 
-### Katalog 2
-Katalog 2 zůstává k dispozici.
-
 ---
 ## Podpora více platforem {#multi-platform-support}
 

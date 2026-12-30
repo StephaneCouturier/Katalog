@@ -8,9 +8,10 @@ version: "3.1"
 Cette page décrit la page **Résultats**, qui s'ouvre à droite de la page [Chercher](Search) lorsqu'une recherche est lancée :
 * le [résumé](#summary-line) de ce qui a été trouvé,
 * la [liste des résultats](#results-list), triée et parcourue avec la souris ou le clavier,
+* la [sélection](#select-results) d'une partie des résultats,
 * les [filtres](#filters) qui réduisent la liste sans relancer la recherche,
 * le [menu contextuel](#file-context-menu) d'un fichier,
-* les [actions sur tous les résultats](#batch-process) : export, copie, déplacement, ouverture dans une application, sommes de contrôle, métadonnées, corbeille et suppression.
+* les [actions sur les résultats](#batch-process), tous ou sélectionnés : export, copie, déplacement, ouverture dans une application, sommes de contrôle, métadonnées, corbeille et suppression.
 
 ![Page Résultats : ligne de résumé, liste des fichiers trouvés, filtres en bas](/img/searchresults_01_overview.png)
 
@@ -49,6 +50,21 @@ Lorsque la recherche liste **uniquement des dossiers** (voir [Critères de dossi
 * **Cliquez sur le titre d'une colonne** pour trier selon cette colonne ; cliquez à nouveau pour inverser l'ordre. Le tri est conservé pour les recherches suivantes.
 * **Faites glisser** la ligne entre deux titres de colonnes pour changer la largeur d'une colonne ; **double-cliquez** dessus pour ajuster la colonne à son contenu. Les largeurs de *Nom*, *Dossier* et *Nom du catalogue* sont conservées.
 
+### Sélectionner des résultats {#select-results}
+*Sélectionner*, en haut de la page, active et désactive le mode sélection. Utilisez-le pour exécuter une [action](#batch-process) sur une partie des résultats seulement.
+
+| Dans ce mode | Effet |
+|--------------|-------|
+| **Clic** sur une ligne, ou `Entrée` | Coche ou décoche la ligne, au lieu d'ouvrir le fichier. |
+| **Clic droit** sur une ligne | Ouvre le [menu contextuel](#file-context-menu) comme d'habitude, par exemple pour ouvrir le fichier. |
+| *Tous* | Coche toutes les lignes affichées par les [filtres](#filters), en plus de celles déjà cochées. |
+| *Aucun* | Décoche tout, y compris les lignes masquées par un filtre. |
+
+* **Nombre de résultats sélectionnés :** affiché sous la ligne de résumé, avec *Tous* et *Aucun*.
+* **Interrompre et reprendre :** désactivez *Sélectionner* pour ouvrir des fichiers d'un clic, puis réactivez-le pour continuer. Les résultats cochés sont conservés ; *Aucun* reste disponible, *Tous* n'est affiché que dans ce mode.
+* **Ce qui conserve la sélection :** trier, filtrer et exécuter une action.
+* **Ce qui l'efface :** *Aucun*, ou une nouvelle recherche, qui désactive aussi le mode.
+
 ### Clavier {#keyboard}
 Après une recherche, ou après avoir cliqué sur une ligne, la liste peut être utilisée au clavier. Après une recherche, aucune ligne n'est encore sélectionnée : `↓` sélectionne la première.
 
@@ -57,7 +73,7 @@ Après une recherche, ou après avoir cliqué sur une ligne, la liste peut être
 | `↑` `↓` | Ligne précédente ou suivante. |
 | `Page préc.` `Page suiv.` | Une page vers le haut ou vers le bas. |
 | `Début` `Fin` | Première ou dernière ligne. |
-| `Entrée` | Ouvre le fichier, comme un clic. |
+| `Entrée` | Ouvre le fichier, comme un clic. Dans le [mode sélection](#select-results), coche ou décoche la ligne. |
 | `Menu` ou `Maj+F10` | Ouvre le menu contextuel de la ligne. |
 | `Ctrl+E` (`Cmd+E` sur macOS) | *Explorer le dossier* de la ligne. |
 | `←` `→` | Fait défiler la liste horizontalement. |
@@ -72,6 +88,8 @@ La barre en bas de la page réduit la liste **sans relancer la recherche** :
 * *Catalogues avec résultats* : liste les catalogues où des résultats ont été trouvés. Tous sont cochés au départ ; décochez un catalogue pour masquer ses résultats. *Tous* coche tous les catalogues ; *Aucun* les décoche tous, et aucun résultat n'est affiché tant qu'un catalogue n'est pas coché à nouveau. Le bouton indique le nombre de catalogues cochés.
 
 Les deux filtres s'appliquent ensemble. À la fin d'une nouvelle recherche, le texte est effacé et tous les catalogues sont de nouveau cochés.
+
+**Les résultats sélectionnés masqués par un filtre** restent sélectionnés. Leur nombre est affiché à côté du champ de texte, par exemple *2 résultat(s) sélectionné(s) masqué(s)*.
 
 ## Menu contextuel {#file-context-menu}
 
@@ -98,8 +116,15 @@ Un clic droit sur une ligne ouvre un menu qui commence par le nom du fichier :
 
 Lorsque les résultats sont des dossiers, les éléments portant sur un nom de fichier sont affichés mais désactivés, de même que *Déplacer dans la corbeille* et *Supprimer le fichier* : pour retirer un dossier, ouvrez-le avec *Ouvrir le dossier* et supprimez-le dans le gestionnaire de fichiers.
 
-## Actions sur tous les résultats {#batch-process}
-La liste à côté de *Exporter* permet de choisir une action, et le bouton voisin (*Exécuter le processus sur tous les résultats*) l'applique à **tous les résultats** :
+## Actions sur les résultats {#batch-process}
+La liste à côté de *Exporter* permet de choisir une action, et le bouton voisin l'exécute :
+
+| Résultats cochés | Bouton | L'action s'applique à |
+|------------------|--------|-----------------------|
+| **Aucun** | *Exécuter le processus sur tous les résultats* | Tous les résultats. Dans le [mode sélection](#select-results), le bouton est désactivé tant qu'aucun résultat n'est coché. |
+| **Un ou plusieurs** | *Exécuter le processus sur les résultats sélectionnés* | Les résultats cochés uniquement, dans le mode sélection ou en dehors, **y compris ceux masqués par un filtre**. |
+
+Les actions disponibles sont :
 
 | Action | Description |
 |--------|-------------|
@@ -107,14 +132,14 @@ La liste à côté de *Exporter* permet de choisir une action, et le bouton vois
 | *Exporter vers le catalogue* | Enregistre les résultats comme nouveau catalogue, sous un périphérique virtuel *Résultats de recherche* (voir [Périphériques](Devices)). |
 | *Copier les fichiers* | Copie les fichiers trouvés dans un dossier de votre choix, voir [ci-dessous](#copy-files). Non disponible lorsque les résultats ne listent que des dossiers. |
 | *Déplacer les fichiers* | Déplace les fichiers trouvés dans un dossier de votre choix, voir [ci-dessous](#move-files). Non disponible lorsque les résultats ne listent que des dossiers. |
-| *Ouvrir avec* | Ouvre tous les fichiers trouvés dans une application de votre choix, voir [ci-dessous](#open-with). Non disponible lorsque les résultats ne listent que des dossiers. |
-| *Vérifier les sommes de contrôle* | Calcule les sommes de contrôle de tous les résultats et les compare à celles enregistrées, après confirmation. Un rapport donne le nombre de fichiers concordants, non concordants, nouvellement calculés et en erreur. |
-| *Extraire les métadonnées* | Lit les métadonnées de tous les résultats et les enregistre, après confirmation. Un rapport donne le nombre de fichiers mis à jour, ignorés et en erreur. |
-| *Déplacer dans la corbeille* | Déplace tous les résultats dans la corbeille, après confirmation. Non disponible lorsque les résultats ne listent que des dossiers. |
-| *Supprimer* | Supprime tous les résultats **définitivement**, après confirmation. Disponible uniquement lorsque *Autoriser les actions qui suppriment des fichiers (sans récupération)* est activé dans les [Paramètres](Settings#behavior), et non lorsque les résultats ne listent que des dossiers. |
+| *Ouvrir avec* | Ouvre les fichiers trouvés dans une application de votre choix, voir [ci-dessous](#open-with). Non disponible lorsque les résultats ne listent que des dossiers. |
+| *Vérifier les sommes de contrôle* | Calcule les sommes de contrôle des résultats et les compare à celles enregistrées, après confirmation. Un rapport donne le nombre de fichiers concordants, non concordants, nouvellement calculés et en erreur. |
+| *Extraire les métadonnées* | Lit les métadonnées des résultats et les enregistre, après confirmation. Un rapport donne le nombre de fichiers mis à jour, ignorés et en erreur. |
+| *Déplacer dans la corbeille* | Déplace les résultats dans la corbeille, après confirmation. Non disponible lorsque les résultats ne listent que des dossiers. |
+| *Supprimer* | Supprime les résultats **définitivement**, après confirmation. Disponible uniquement lorsque *Autoriser les actions qui suppriment des fichiers (sans récupération)* est activé dans les [Paramètres](Settings#behavior), et non lorsque les résultats ne listent que des dossiers. |
 
 ### Copier les fichiers {#copy-files}
-Copie tous les fichiers trouvés dans un dossier, depuis chaque périphérique connecté :
+Copie les fichiers trouvés, ou seulement ceux [sélectionnés](#select-results), dans un dossier, depuis chaque périphérique connecté :
 1. **Choisissez le dossier.** Le sélecteur s'ouvre sur le dernier dossier utilisé pour *Copier les fichiers* (le dossier de la collection la première fois).
 2. **Vérifiez les options** (ci-dessous), puis *OK*.
 3. **La copie démarre** sur la page [Sauvegarde](BackUp#results-copy).
@@ -137,7 +162,7 @@ Comme *Copier les fichiers*, mais les fichiers sont **déplacés** : chaque fich
 Les catalogues d'où viennent les fichiers les listent encore tant que vous ne les mettez pas à jour.
 
 ### Ouvrir avec {#open-with}
-Ouvre tous les fichiers trouvés en une seule fois dans une application, par exemple pour convertir des fichiers `.wav` avec SoundConverter ou renommer des fichiers avec KRename.
+Ouvre les fichiers trouvés, ou seulement ceux [sélectionnés](#select-results), en une seule fois dans une application, par exemple pour convertir des fichiers `.wav` avec SoundConverter ou renommer des fichiers avec KRename.
 
 | *Application* | Comment |
 |---------------|---------|

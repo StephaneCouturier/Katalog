@@ -9,7 +9,8 @@ Tato stránka popisuje stránku **Zařízení**, kde se zobrazují a spravují z
 * [model zařízení](#model): katalogy, úložiště, virtuální zařízení a skupiny,
 * [zobrazení](#views): všechna zařízení, úložiště nebo katalogy, jako tabulka, karty nebo galerie,
 * [akce stránky](#page-actions): aktualizace všech aktivních katalogů, snímek, nová skupina nebo úložiště,
-* [místní nabídka](#context-menu) zařízení: aktualizace, prozkoumání, úprava, kontrolní součty, rozdělení, přiřazení, smazání.
+* [místní nabídka](#context-menu) zařízení: aktualizace, prozkoumání, úprava, kontrolní součty, rozdělení, přiřazení, archivace, smazání,
+* [archivace](#archive) zařízení, které se už nepoužívá.
 
 Úprava zařízení (název, cesta, možnosti katalogu, údaje o úložišti) je popsána na stránce [Úprava zařízení](DevicesEdit).
 
@@ -57,6 +58,8 @@ Volby se ukládají pro každou sbírku. Výchozí zobrazení je *Karty*.
 Se zobrazením *Úložiště* nebo *Katalogy* ukazuje lišta pod tlačítky součty zobrazených zařízení:
 * *Katalogy*: počet katalogů, *Celková velikost souboru*, *Celkový počet souborů*,
 * *Úložiště*: počet zařízení, *Celkové místo*, místo *Použitý* a *Volný*.
+
+[Archivovaná](#archive) zařízení se nikdy nezapočítávají, ani když jsou zobrazena.
 
 ### Tabulka
 * **Kliknutím na nadpis sloupce** seřadíte podle tohoto sloupce; dalším kliknutím pořadí obrátíte. Čísla, velikosti a data se řadí podle hodnoty.
@@ -133,7 +136,8 @@ Nabídka začíná názvem zařízení. Její položky závisí na typu zaříze
 | *Přidat úložné zařízení* | Virtuální, ve Fyzické skupině | Vytvoří pod tímto zařízením úložné zařízení a otevře ho v [Úpravě zařízení](DevicesEdit). |
 | *Přiřadit vybraný katalog* | Virtuální, ve Virtuální skupině | Přiřadí tomuto virtuálnímu zařízení katalog vybraný na stránce [Výběr](Selection). Dostupné, když je vybrán katalog. |
 | *Zrušit přiřazení tohoto katalogu*, *Zrušit přiřazení tohoto úložiště* | Katalog nebo úložiště ve Virtuální skupině, kromě katalogů vytvořených Katalogem (výsledky vyhledávání, Záloha výsledků, Archiv výsledků) | Po potvrzení odebere zařízení z tohoto virtuálního zařízení. Samotné zařízení se zachová. |
-| *Smazat tento katalog*, *Smazat toto úložiště*, *Smazat* | Všechna ostatní | Po potvrzení smaže zařízení ze sbírky. Zařízení, pod kterým jsou ještě jiná zařízení, smazat nelze. Odkazy [Zálohy](BackUp), které zařízení používají, se smažou s ním; potvrzení uvádí jejich počet. Soubory na disku zůstanou nedotčeny. |
+| *Archivovat*, nebo *Obnovit*, když je archivováno | Všechna kromě *Fyzické skupiny* a *Výsledků vyhledávání* | Vyřadí zařízení z aktuální sbírky, nebo ho do ní vrátí. Viz [Archivace zařízení](#archive). |
+| *Smazat tento katalog*, *Smazat toto úložiště*, *Smazat* | Všechna ostatní | Po potvrzení smaže zařízení ze sbírky. Zařízení, pod kterým jsou ještě jiná zařízení, i archivovaná, smazat nelze. Odkazy [Zálohy](BackUp), které zařízení používají, se smažou s ním; potvrzení uvádí jejich počet. Soubory na disku zůstanou nedotčeny. |
 
 ### Rozdělení katalogu {#split}
 Katalog lze nahradit několika menšími katalogy. Původní katalog se odstraní: **tuto akci nelze vrátit zpět.**
@@ -142,6 +146,42 @@ Katalog lze nahradit několika menšími katalogy. Původní katalog se odstran�
 * *Rozdělit katalog podle typu souboru*: vytvoří jeden katalog pro každý nalezený typ souboru (Zvuk, Obraz, Text, Video, Jiné) na stejné zdrojové cestě. Dialog nabízí:
     * *Ověřit a rozdělit*: nejprve spustí *Ověřit typy MIME* pro přesný výsledek, pak rozdělí. Dostupné, když je zařízení dostupné.
     * *Rozdělit bez ověření*: použije typy souborů již uložené v katalogu.
+
+## Archivace zařízení {#archive}
+Archivujte zařízení, které je nefunkční, prodané nebo nahrazené: Katalog si o něm ponechá záznam, ale vyřadí ho z aktuální sbírky. Soubory na disku zůstanou nedotčeny a nic se neztratí: indexované soubory, značky i statistika se zachovají.
+
+* **Archivace**: *Archivovat* v místní nabídce katalogu, úložiště nebo virtuálního zařízení, na této stránce nebo na stránce [Výběr](Selection#context-menu).
+* **Potvrzení**: zobrazí se pouze tehdy, když zařízení používají odkazy [Zálohy](BackUp), a uvádí počet odkazů, které budou skryty.
+* **Zobrazení archivovaných zařízení**: ve výchozím stavu jsou skrytá. Zaškrtněte *Zobrazit archivovaná* v [možnostech zobrazení](Selection#display-options) stránky Výběr a zobrazí se ztlumeně na obou stránkách.
+* **Obnovení**: *Obnovit* ve stejné nabídce vrátí zařízení do aktuální sbírky bez nového prohledávání.
+* **Všechna jeho místa**: zařízení přiřazené k virtuálním zařízením se archivuje nebo obnoví všude najednou.
+
+### Co lze archivovat nebo obnovit {#archive-order}
+
+| Zařízení | *Archivovat* | *Obnovit* |
+|----------|--------------|-----------|
+| Katalog | Vždy | Když není archivováno jeho úložiště ani žádné virtuální zařízení, ke kterému je přiřazen |
+| Úložiště, Virtuální | Když je prázdné nebo když je vše pod ním již archivováno | Když zařízení nad ním není archivováno. Zařízení pod ním zůstanou archivovaná: obnovte je jedno po druhém. |
+
+*Archivovat* a *Obnovit* nejsou dostupné, když tomu tak není, a během jiné operace (aktualizace, vyhledávání, záloha…).
+
+### Co se u archivovaného zařízení změní {#archive-effects}
+
+| Oblast | Účinek |
+|--------|--------|
+| [Vyhledávání](Search) | Přeskočí se, pokud není vybráno samotné archivované zařízení. |
+| [Prozkoumat](Explore) | Archivovaný katalog lze stále otevřít, a když je disk připojen, i jeho soubory. |
+| Aktualizace | Přeskočí se při všech aktualizacích, včetně *Všechny aktivní*. |
+| Změny | Pouze pro čtení: dokud se neobnoví, nelze ho upravit, duplikovat, ověřit, rozdělit ani přiřadit. Smazat ho lze. |
+| Součty | Jeho soubory, velikost a místo se už nezapočítávají do zařízení nad ním. |
+| [Statistika](Statistics) | Jeho dřívější záznamy se zachovají a žádné nové se nepřidávají. |
+| [Záloha](BackUp) | Odkazy, které ho používají, jsou skryté a nespouštějí se. Po obnovení zařízení se vrátí beze změny. |
+| Seznamy zařízení | Nenabízí se pro nový katalog, nadřazené zařízení, odkaz zálohy ani porovnání ve Vyhledávání. |
+
+:::note
+* **Není to odkaz zálohy**: *Archiv katalogu* a *Archiv výsledků* jsou [typy odkazů](BackUp#type), které **přesouvají soubory**. Archivace zařízení nic nepřesouvá.
+* **Starší verze**: Katalog 3.1 a starší archivovaný stav ignorují a s těmito zařízeními zacházejí jako s aktuálními. V režimu *Paměť* se stav ztratí, když zařízení uloží.
+:::
 
 ## Vývoj
 * Viz backlog [vývoje Zařízení](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=devices).

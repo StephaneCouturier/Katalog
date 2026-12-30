@@ -123,8 +123,13 @@ ColumnLayout {
     // but the path is gone, instead of handing the path to the desktop
     // environment and letting it report a generic "does not exist"
     // (SpecDeviceActiveStatus.md DAS-O7 / DAS-F11 / DAS-F13).
-    // A row's left-click action, shared by the mouse and Enter (CDT-F7, CDT-C8).
+    // A row's left-click action, shared by the mouse and Enter (CDT-F7, CDT-C8): ticks or
+    // unticks the row in selection mode (SRS-F24, SRS-F29), opens the file otherwise.
     function activateResultRow(row) {
+        if (selectionMode) {
+            appManager1.toggleSearchResultTicked(row)
+            return
+        }
         var lm = appManager1.searchSortModel
         let lFileName = String(lm.data(lm.index(row, 0), Qt.DisplayRole) ?? "")
         let lFolder   = String(lm.data(lm.index(row, 3), Qt.DisplayRole) ?? "")
@@ -752,12 +757,8 @@ ColumnLayout {
                         onClicked: function(mouse) {
                             tableView.selectedRow = row
                             tableView.forceActiveFocus()   // keyboard follows the click (CDT-F5)
-                            if (mouse.button === Qt.LeftButton) {
-                                if (pageSearchResults_column.selectionMode)
-                                    appManager1.toggleSearchResultTicked(row)   // SRS-F24
-                                else
-                                    pageSearchResults_column.activateResultRow(row)
-                            }
+                            if (mouse.button === Qt.LeftButton)
+                                pageSearchResults_column.activateResultRow(row)
                             if (mouse.button === Qt.RightButton)
                                 pageSearchResults_column.openResultContextMenu(row, null)
                         }
@@ -1552,6 +1553,7 @@ ColumnLayout {
     Connections {
         target: root
         function onSearchTriggered() {
+            pageSearchResults_column.selectionMode = false   // SRS-F30
             tableView.selectedRow = -1
             tableView.model = emptyModel
             tableView.model = appManager1.searchSortModel

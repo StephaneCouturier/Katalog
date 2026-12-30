@@ -20,6 +20,8 @@ La page s'ouvre :
 * avec *Modifier* dans le menu contextuel d'un périphérique, sur la page [Sélection](Selection#context-menu) ou [Périphériques](Devices#context-menu),
 * après la création d'un périphérique avec *Insérer un groupe virtuel*, *Ajouter un Stockage*, *Ajouter un périphérique virtuel* ou *Ajouter un périphérique de stockage* sur la page [Périphériques](Devices).
 
+Un périphérique [archivé](Devices#archive) ne peut pas être modifié : restaurez-le d'abord.
+
 | Action | Description |
 |--------|-------------|
 | *Enregistrer* | Enregistre les modifications, après les confirmations décrites ci-dessous, et ferme la page. |
@@ -49,7 +51,7 @@ Lorsque l'emplacement d'un catalogue ou d'un stockage est modifié et enregistr�
 
 | Bouton | Effet |
 |--------|-------|
-| *Remplacer la racine de l'emplacement* | Remplace l'ancien emplacement par le nouveau dans tous les fichiers et dossiers indexés : ceux du catalogue, ou de tous les catalogues situés sous le stockage. Rien n'est lu sur le disque : c'est donc instantané et cela fonctionne avec le disque déconnecté. Le panneau d'activité indique combien de catalogues, de fichiers et de dossiers ont été modifiés. |
+| *Remplacer la racine de l'emplacement* | Remplace l'ancien emplacement par le nouveau dans tous les fichiers et dossiers indexés : ceux du catalogue, ou de tous les catalogues situés sous le stockage. Les catalogues archivés conservent leur ancien emplacement. Rien n'est lu sur le disque : c'est donc instantané et cela fonctionne avec le disque déconnecté. Le panneau d'activité indique combien de catalogues, de fichiers et de dossiers ont été modifiés. |
 | *Ré-indexation complète* | Relit les fichiers depuis le nouvel emplacement. Nécessite que le périphérique soit disponible. |
 | *Ignorer* | Enregistre le nouvel emplacement sans modifier les index. |
 

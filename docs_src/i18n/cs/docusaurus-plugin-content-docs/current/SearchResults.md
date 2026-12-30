@@ -8,9 +8,10 @@ version: "3.1"
 Tato stránka popisuje stránku **Výsledky**, která se otevře vpravo od stránky [Vyhledávání](Search) při spuštění vyhledávání:
 * [shrnutí](#summary-line) toho, co bylo nalezeno,
 * [seznam výsledků](#results-list), řazený a procházený myší nebo klávesnicí,
+* [výběr](#select-results) části výsledků,
 * [filtry](#filters), které zúží seznam bez nového vyhledávání,
 * [místní nabídka](#file-context-menu) souboru,
-* [akce se všemi výsledky](#batch-process): export, kopírování, přesun, otevření v aplikaci, kontrolní součty, metadata, koš a smazání.
+* [akce s výsledky](#batch-process), všemi nebo vybranými: export, kopírování, přesun, otevření v aplikaci, kontrolní součty, metadata, koš a smazání.
 
 ![Stránka Výsledky: řádek shrnutí, seznam nalezených souborů, filtry dole](/img/searchresults_01_overview.png)
 
@@ -49,6 +50,21 @@ Když vyhledávání zobrazuje **pouze složky** (viz [Kritéria složky](Search
 * **Kliknutím na nadpis sloupce** seřadíte podle tohoto sloupce; dalším kliknutím pořadí obrátíte. Řazení se zachová pro další vyhledávání.
 * **Přetažením** čáry mezi dvěma nadpisy sloupců změníte šířku sloupce; **dvojitým kliknutím** na ni přizpůsobíte sloupec obsahu. Šířky sloupců *Název*, *Složka* a *Název katalogu* se zachovají.
 
+### Výběr výsledků {#select-results}
+*Vybrat* v horní části stránky zapíná a vypíná režim výběru. Použijte ho, chcete-li spustit [akci](#batch-process) jen u části výsledků.
+
+| V tomto režimu | Účinek |
+|----------------|--------|
+| **Kliknutí** na řádek nebo `Enter` | Zaškrtne nebo odškrtne řádek, místo aby otevřelo soubor. |
+| **Kliknutí pravým tlačítkem** na řádek | Otevře [místní nabídku](#file-context-menu) jako obvykle, například pro otevření souboru. |
+| *Všechno* | Zaškrtne všechny řádky zobrazené podle [filtrů](#filters), navíc k již zaškrtnutým. |
+| *Žádné* | Odškrtne vše, včetně řádků skrytých filtrem. |
+
+* **Počet vybraných výsledků:** zobrazen pod řádkem shrnutí, spolu s *Všechno* a *Žádné*.
+* **Přerušení a pokračování:** vypněte *Vybrat*, chcete-li otevírat soubory kliknutím, a pak ho znovu zapněte a pokračujte. Zaškrtnuté výsledky se zachovají; *Žádné* zůstává dostupné, *Všechno* se zobrazuje pouze v tomto režimu.
+* **Co výběr zachová:** řazení, filtrování a spuštění akce.
+* **Co výběr zruší:** *Žádné* nebo nové vyhledávání, které také vypne režim.
+
 ### Klávesnice {#keyboard}
 Po vyhledávání nebo po kliknutí na řádek lze seznam ovládat klávesnicí. Po vyhledávání ještě není vybrán žádný řádek: `↓` vybere první.
 
@@ -57,7 +73,7 @@ Po vyhledávání nebo po kliknutí na řádek lze seznam ovládat klávesnicí.
 | `↑` `↓` | Předchozí nebo další řádek. |
 | `Page Up` `Page Down` | O stránku nahoru nebo dolů. |
 | `Home` `End` | První nebo poslední řádek. |
-| `Enter` | Otevře soubor, stejně jako kliknutí. |
+| `Enter` | Otevře soubor, stejně jako kliknutí. V [režimu výběru](#select-results) zaškrtne nebo odškrtne řádek. |
 | `Menu` nebo `Shift+F10` | Otevře místní nabídku řádku. |
 | `Ctrl+E` (`Cmd+E` na macOS) | *Prozkoumat složku* řádku. |
 | `←` `→` | Posune seznam vodorovně. |
@@ -72,6 +88,8 @@ Lišta dole na stránce zúží seznam **bez nového spuštění vyhledávání*
 * *Katalogy s výsledky*: zobrazí katalogy, ve kterých byly nalezeny výsledky. Na začátku jsou všechny zaškrtnuté; odškrtnutím katalogu skryjete jeho výsledky. *Všechno* zaškrtne všechny katalogy; *Žádné* je všechny odškrtne a nezobrazí se žádný výsledek, dokud znovu nezaškrtnete některý katalog. Tlačítko ukazuje počet zaškrtnutých katalogů.
 
 Oba filtry platí současně. Když skončí nové vyhledávání, text se vymaže a všechny katalogy se znovu zaškrtnou.
+
+**Vybrané výsledky skryté filtrem** zůstávají vybrané. Jejich počet se zobrazí vedle textového pole, například *Skryté vybrané výsledky: 2*.
 
 ## Místní nabídka {#file-context-menu}
 
@@ -98,8 +116,15 @@ Kliknutí pravým tlačítkem na řádek otevře nabídku, která začíná náz
 
 Když jsou výsledkem složky, položky týkající se názvu souboru se zobrazí, ale jsou neaktivní, stejně jako *Přesunout do koše* a *Smazat soubor*: chcete-li složku odstranit, otevřete ji pomocí *Otevřít složku* a smažte ji ve správci souborů.
 
-## Akce se všemi výsledky {#batch-process}
-Seznam vedle *Exportovat* volí akci a tlačítko vedle něj (*Spusťte proces u všech výsledků*) ji použije na **všechny výsledky**:
+## Akce s výsledky {#batch-process}
+Seznam vedle *Exportovat* volí akci a tlačítko vedle něj ji spustí:
+
+| Zaškrtnuté výsledky | Tlačítko | Akce se použije na |
+|---------------------|----------|--------------------|
+| **Žádné** | *Spusťte proces u všech výsledků* | Všechny výsledky. V [režimu výběru](#select-results) je tlačítko neaktivní, dokud není zaškrtnut některý výsledek. |
+| **Jeden nebo více** | *Spusťte proces u vybraných výsledků* | Pouze zaškrtnuté výsledky, v režimu výběru i mimo něj, **včetně těch skrytých filtrem**. |
+
+Dostupné akce:
 
 | Akce | Popis |
 |------|-------|
@@ -107,14 +132,14 @@ Seznam vedle *Exportovat* volí akci a tlačítko vedle něj (*Spusťte proces u
 | *Exportovat do katalogu* | Uloží výsledky jako nový katalog pod virtuální zařízení *Výsledky vyhledávání* (viz [Zařízení](Devices)). |
 | *Kopírovat soubory* | Zkopíruje nalezené soubory do zvolené složky, viz [níže](#copy-files). Není dostupné, když výsledky obsahují jen složky. |
 | *Přesunout soubory* | Přesune nalezené soubory do zvolené složky, viz [níže](#move-files). Není dostupné, když výsledky obsahují jen složky. |
-| *Otevřít pomocí* | Otevře všechny nalezené soubory ve zvolené aplikaci, viz [níže](#open-with). Není dostupné, když výsledky obsahují jen složky. |
-| *Ověřit kontrolní součty* | Po potvrzení vypočítá kontrolní součty všech výsledků a porovná je s uloženými. Zpráva uvede počet souborů shodných, neshodných, nově vypočítaných a s chybou. |
-| *Extrahovat metadata* | Po potvrzení přečte metadata všech výsledků a uloží je. Zpráva uvede počet souborů aktualizovaných, přeskočených a s chybou. |
-| *Přesunout do koše* | Po potvrzení přesune všechny výsledky do koše. Není dostupné, když výsledky obsahují jen složky. |
-| *Smazat* | Po potvrzení **trvale** smaže všechny výsledky. Dostupné pouze tehdy, když je v [Nastavení](Settings#behavior) zapnuto *Povolit akce, které mažou soubory (bez možnosti obnovení)*, a ne tehdy, když výsledky obsahují jen složky. |
+| *Otevřít pomocí* | Otevře nalezené soubory ve zvolené aplikaci, viz [níže](#open-with). Není dostupné, když výsledky obsahují jen složky. |
+| *Ověřit kontrolní součty* | Po potvrzení vypočítá kontrolní součty výsledků a porovná je s uloženými. Zpráva uvede počet souborů shodných, neshodných, nově vypočítaných a s chybou. |
+| *Extrahovat metadata* | Po potvrzení přečte metadata výsledků a uloží je. Zpráva uvede počet souborů aktualizovaných, přeskočených a s chybou. |
+| *Přesunout do koše* | Po potvrzení přesune výsledky do koše. Není dostupné, když výsledky obsahují jen složky. |
+| *Smazat* | Po potvrzení **trvale** smaže výsledky. Dostupné pouze tehdy, když je v [Nastavení](Settings#behavior) zapnuto *Povolit akce, které mažou soubory (bez možnosti obnovení)*, a ne tehdy, když výsledky obsahují jen složky. |
 
 ### Kopírovat soubory {#copy-files}
-Zkopíruje všechny nalezené soubory do jedné složky, ze všech připojených zařízení:
+Zkopíruje nalezené soubory, nebo jen ty [vybrané](#select-results), do jedné složky, ze všech připojených zařízení:
 1. **Vyberte složku.** Výběr se otevře v naposledy použité složce pro *Kopírovat soubory* (poprvé ve složce sbírky).
 2. **Zkontrolujte volby** (níže) a potvrďte *OK*.
 3. **Kopírování se spustí** na stránce [Záloha](BackUp#results-copy).
@@ -137,7 +162,7 @@ Stejné jako *Kopírovat soubory*, ale soubory se **přesouvají**: každý soub
 Katalogy, ze kterých soubory pocházejí, je stále uvádějí, dokud je neaktualizujete.
 
 ### Otevřít pomocí {#open-with}
-Otevře všechny nalezené soubory najednou v jedné aplikaci, například pro převod souborů `.wav` v aplikaci SoundConverter nebo přejmenování souborů v aplikaci KRename.
+Otevře nalezené soubory, nebo jen ty [vybrané](#select-results), najednou v jedné aplikaci, například pro převod souborů `.wav` v aplikaci SoundConverter nebo přejmenování souborů v aplikaci KRename.
 
 | *Aplikace* | Jak |
 |------------|-----|

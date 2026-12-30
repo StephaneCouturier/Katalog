@@ -64,11 +64,26 @@ Nad kartami:
 | Ovládací prvek | Použití |
 |----------------|---------|
 | Pole *Název...* | Filtruje karty **podle názvu zařízení**: zobrazí se pouze zařízení, jejichž název obsahuje zadaný text, bez ohledu na velikost písmen. Filtruje zařízení, nikoli soubory. Tlačítko s křížkem pole vymaže. `Ctrl+F` umístí kurzor do tohoto pole. |
-| *Zobrazit informace o zařízení* | Zobrazí nebo skryje druhý řádek karet a obrázky úložišť. |
 | *Sbalit o jednu úroveň* | Skryje nejhlubší aktuálně zobrazenou úroveň zařízení. |
 | *Rozbalit o jednu úroveň* | Zobrazí o jednu úroveň zařízení více. |
+| *Možnosti* | Otevře nabídku [možností zobrazení](#display-options). |
 
 <div className="screenshot-side-end" />
+
+### Možnosti zobrazení {#display-options}
+Tlačítko *Možnosti* otevře nabídku možností seznamu. Lze jich zaškrtnout více najednou a zůstanou zapamatovány.
+
+| Možnost | Účinek |
+|---------|--------|
+| *Zobrazit informace o zařízení* | Zobrazí druhý řádek karet a obrázky úložišť. Ve výchozím stavu zapnuto. |
+| *Zobrazit pouze aktivní* | Zobrazí pouze [dostupné](Devices#available) katalogy a úložná zařízení. |
+| *Zobrazit pouze neaktivní* | Zobrazí pouze ty, které dostupné nejsou. Zaškrtnutím se zruší *Zobrazit pouze aktivní* a naopak. |
+| *Skrýt katalogy* | Skryje katalogy: zobrazí se pouze úložná a virtuální zařízení. |
+| *Zobrazit archivovaná* | Zobrazí [archivovaná](Devices#archive) zařízení, ztlumeně, zde i na stránce [Zařízení](Devices). |
+
+* **Zařízení nad** zobrazeným zařízením zůstávají viditelná bez ohledu na vlastní stav.
+* **Zvýrazněné tlačítko**: některá zařízení jsou skryta volbou *Zobrazit pouze aktivní*, *Zobrazit pouze neaktivní* nebo *Skrýt katalogy*.
+* **Pouze seznam**: možnosti nemění vybrané zařízení ani to, co zahrnuje vyhledávání nebo aktualizace.
 
 ## Místní nabídka {#context-menu}
 
@@ -87,8 +102,11 @@ Místní nabídka začíná názvem zařízení, za kterým následuje:
 | *Prozkoumat* | katalogy | Vybere katalog a otevře ho na stránce [Prozkoumat](Explore). |
 | *Otevřít složku* | všechna zařízení | Otevře složku zařízení ve správci souborů. |
 | *Upravit* | všechna zařízení | Otevře stránku úprav zařízení (viz [Zařízení](Devices)). |
+| *Archivovat*, nebo *Obnovit*, když je archivováno | všechna zařízení kromě *Fyzické skupiny* a *Výsledků vyhledávání* | Vyřadí zařízení z aktuální sbírky, nebo ho do ní vrátí: viz [Archivace zařízení](Devices#archive). |
 
-*Vyhledávání* a *Prozkoumat* nejprve zařízení vyberou, takže zvýrazněná karta vždy odpovídá tomu, co se prohledává nebo prozkoumává. *Aktualizovat*, *Otevřít složku* a *Upravit* působí na zařízení, na které bylo kliknuto pravým tlačítkem, **beze změny výběru**.
+*Vyhledávání* a *Prozkoumat* nejprve zařízení vyberou, takže zvýrazněná karta vždy odpovídá tomu, co se prohledává nebo prozkoumává. *Aktualizovat*, *Otevřít složku*, *Upravit*, *Archivovat* a *Obnovit* působí na zařízení, na které bylo kliknuto pravým tlačítkem, **beze změny výběru**.
+
+*Aktualizovat* a *Upravit* se u archivovaného zařízení nezobrazují.
 
 <div className="screenshot-side-end" />
 

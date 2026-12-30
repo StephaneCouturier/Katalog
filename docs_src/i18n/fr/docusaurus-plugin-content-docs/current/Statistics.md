@@ -13,6 +13,8 @@ Cette page décrit la page **Statistiques** : un graphique de l'évolution d'un 
 Chaque fois qu'un périphérique est mis à jour, et chaque fois qu'un **instantané** est enregistré (*Instantané* sur la page [Périphériques](Devices#page-actions)), Katalog conserve un relevé de ses chiffres : nombre de fichiers, taille totale des fichiers, et pour les périphériques de stockage, espace libre et total.<br/>
 Le graphique trace ces relevés. Un périphérique qui n'a jamais été mis à jour, ni jamais fait partie d'un instantané, n'a pas de données : le graphique affiche *Aucune donnée*.
 
+**Périphériques archivés** : un périphérique [archivé](Devices#archive) conserve ses relevés passés mais n'en reçoit plus de nouveau. Il n'est plus compté dans les périphériques au-dessus de lui : leurs courbes changent donc à partir de cette date.
+
 ## Ce qui est affiché {#chart}
 Le titre du graphique indique le nom du périphérique, la donnée affichée et son unité.
 

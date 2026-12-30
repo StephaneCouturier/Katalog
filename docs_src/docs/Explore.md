@@ -19,9 +19,11 @@ A catalog is opened in Explore with *Explore*, in the context menu of a catalog:
 * on the [Devices](Devices) page,
 * from a search result, with *Explore folder* (see [Search results](SearchResults#file-context-menu)): Explore opens directly on the folder of the file.
 
+An [archived](Devices#archive) catalog can be explored too: show it first with *Show archived*, in the [display options](Selection#display-options) of the Selection page.
+
 While the Explore page is open, clicking a card on the [Selection](Selection) page can change the catalog shown:
 * **Catalog**: opens it in Explore.
-* **Storage with a single catalog**: opens that catalog; the storage stays selected.
+* **Storage with a single catalog**: opens that catalog; the storage stays selected. Archived catalogs do not count.
 * **Any other device** (storage with several catalogs or none, virtual device): Explore keeps what it shows.
 
 In *Memory* mode, a catalog's files are first loaded into memory. For a large catalog this can take a while: the progress is shown in the activity panel at the bottom of the window, and *Stop* cancels the load (Explore then keeps showing the previous catalog). Opening another catalog during a load replaces it. A catalog already loaded opens at once.
@@ -31,7 +33,7 @@ In *Memory* mode, a catalog's files are first loaded into memory. For a large ca
 
 ## Folder tree {#folder-tree}
 The left panel shows the number of folders of the catalog and its **total size**, then the tree of its folders.<br/>
-Drag the line between the tree and the file list to make the tree wider or narrower; the width is kept for the next time, and shared with Katalog 2.
+Drag the line between the tree and the file list to make the tree wider or narrower; the width is kept for the next time.
 
 When a catalog is opened, the tree shows the catalog folder and the first two levels of folders below it; deeper levels start folded.<br/>
 A folder that contains subfolders has an arrow: click it to fold or unfold that branch.<br/>
