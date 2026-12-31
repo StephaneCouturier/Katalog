@@ -1,6 +1,7 @@
 #ifndef APPMANAGER_H
 #define APPMANAGER_H
 
+#include <functional>
 #include <QObject>
 #include <QMutex>
 #include <QDebug>
@@ -630,8 +631,13 @@ public slots:
     Q_INVOKABLE QString      openSearchResultsWith(const QString &command);
 
     // Single-file operations from context menu
-    Q_INVOKABLE bool    moveFileToTrash(const QString &fullPath);
-    Q_INVOKABLE bool    deleteSingleFile(const QString &fullPath);
+    // catalogId: catalog of the search result, or open in Explore, which then stops
+    // listing the file or folder (SRS-F17, EXP-F37)
+    Q_INVOKABLE bool    moveFileToTrash(const QString &fullPath, int catalogId = 0);
+    // The line of a file trashed or deleted from the row menu leaves the results (SRS-F31)
+    Q_INVOKABLE void    removeSearchResult(const QString &fullPath, int catalogId);
+    Q_INVOKABLE bool    moveFolderToTrash(const QString &folderPath, int catalogId);
+    Q_INVOKABLE bool    deleteSingleFile(const QString &fullPath, int catalogId = 0);
     Q_INVOKABLE bool         catalogIncludesExtendedMetadata(int catalogId);
     Q_INVOKABLE bool         catalogIncludesMetadata(int catalogId);
     Q_INVOKABLE QString      getFileMetadataJson(int catalogId, const QString &fileName, const QString &folderPath);
@@ -690,6 +696,8 @@ signals:
     void searchStatusTextChanged();
     void searchFiltersChanged();
     void searchTickedChanged();
+    void searchResultsAboutToBeRemoved();   // lines leave the results on screen (SRS-F31)
+    void searchResultsRemoved();
     void searchCatalogsFoundChanged();
     void catalogIsCreatingChanged();
     void catalogStatusTextChanged();
@@ -962,6 +970,18 @@ private:
     BackupPreviewModel *m_backupPreviewModel = nullptr;
     FilesView         *m_searchSortModel   = nullptr;
     QList<int>         batchResultRows() const;   // rows of searchObject (SRS-F13)
+
+    // Files gone from disk, or folders, leave the given catalogs (SRS-F17, EXP-F37)
+    void removeFilesFromCatalogs(const QHash<int, QStringList> &pathsByCatalog, bool folders = false);
+    void removeResultsFromCatalogs(const QList<int> &rows, const QSet<QString> &gonePaths);
+    void removeMovedFilesFromCatalogs(const BackupReport &report);
+    // Move files: results catalog device -> file path -> original catalogs. In memory only.
+    QHash<int, QHash<QString, QList<int>>> m_movedResultsOrigins;
+    // Lines whose file is gone leave the results on screen (SRS-F31). isGone(path, catalog ID)
+    void removeSearchResultLines(const std::function<bool(const QString &, int)> &isGone);
+    void removeSearchResultLines(const QList<int> &rows);
+    int             m_searchRun = 0;            // counts the searches run
+    QHash<int, int> m_movedResultsSearchRun;    // results catalog device -> search it came from
 
     // Size of the drawer's Open > recent list (SpecCollectionOpen.md OPN-F7).
     // Main.qml holds one menu action per slot, so it must match this.

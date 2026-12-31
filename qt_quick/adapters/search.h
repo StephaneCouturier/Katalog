@@ -50,6 +50,9 @@ public:
     QVariant headerData(int section, Qt::Orientation orientation, int role = Qt::DisplayRole) const override;
     QHash<int, QByteArray> roleNames() const override;
 
+    // Takes these rows (ascending) out of the results and updates their totals (SRS-F31)
+    void removeResults(const QList<int> &rows);
+
     //Q_PROPERTY sources
     QVariantMap properties() const {
         QVariantMap map;

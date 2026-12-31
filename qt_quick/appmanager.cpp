@@ -376,6 +376,7 @@ void AppManager::executeSearch()
     searchObject->saveSearchHistoryToTable(m_connectionName);
 
     m_searchIsRunning = true;
+    ++m_searchRun;
     m_searchStatusText = StatusBarMessageBuilder().setOperation(tr("Search")).setStatus(tr("In Progress")).build();
     emit searchStateChanged();
     emit searchStatusTextChanged();
@@ -1533,6 +1534,9 @@ bool AppManager::reconnectToDatabase()
     if (selectedDevice)
         selectedDevice->ID = 1;
 
+    m_movedResultsSearchRun.clear();
+    m_movedResultsOrigins.clear();   // same reason: keyed by device ID (SRS-F17)
+
     refreshAllUI();
     emit databaseModeChanged();
     // Notify of the collection change itself: the drawer header reads the current
@@ -2113,10 +2117,147 @@ int AppManager::createResultsCopyLink(const QString &targetFolder, bool move, bo
     collection->saveMappingTableToFile();
     if (deleteWhenDone && mappingId >= 0)
         m_resultsAutoDeleteIds.insert(mappingId);
+    // Remember where each result comes from, for the end of the move (SRS-F17)
+    if (move) {
+        QHash<QString, QList<int>> &origins = m_movedResultsOrigins[sourceId];
+        origins.clear();
+        m_movedResultsSearchRun[sourceId] = m_searchRun;
+        const QList<int> rows = batchResultRows();
+        for (int i : rows)
+            origins[searchObject->filePaths.value(i) + "/" + searchObject->fileNames.value(i)]
+                .append(searchObject->fileCatalogIDs.value(i));
+    }
 
     refreshDeviceList();
     emit backupMappingsChanged();
     return mappingId;
+}
+//----------------------------------------------------------------------
+void AppManager::removeFilesFromCatalogs(const QHash<int, QStringList> &pathsByCatalog, bool folders)
+{
+    if (pathsByCatalog.isEmpty())
+        return;
+    // Device rows of each catalog; archived catalogs are left unchanged (DAR-C9)
+    QHash<int, QList<int>> deviceIds;
+    for (const Device::DeviceTreeNode &n : Device::loadDeviceTree(m_connectionName))
+        if (n.type == QLatin1String("Catalog") && !n.isArchived
+            && pathsByCatalog.contains(n.externalId))
+            deviceIds[n.externalId].append(n.id);
+    if (deviceIds.isEmpty())
+        return;
+
+    for (auto it = deviceIds.cbegin(); it != deviceIds.cend(); ++it) {
+        bool removed = false;
+        for (int deviceId : it.value()) {
+            Device device;
+            device.ID = deviceId;
+            device.loadDevice(m_connectionName);
+            if (!removed) {   // once per catalog
+                const QStringList paths = pathsByCatalog.value(it.key());
+                bool ok = true;
+                if (folders) {
+                    for (const QString &path : paths)
+                        ok = device.catalog->removeFolder(path, collection->databaseMode, collection->folder) && ok;
+                } else {
+                    ok = device.catalog->removeFiles(paths, collection->databaseMode, collection->folder);
+                }
+                if (!ok)
+                    qWarning() << "AppManager::removeFilesFromCatalogs: catalog" << it.key()
+                               << "was not fully updated";
+                removed = true;
+            }
+            device.updateParentsNumbers();
+        }
+    }
+    collection->saveDeviceTableToFile();
+    if (selectedDevice && selectedDevice->ID > 0)
+        selectedDevice->loadDevice(m_connectionName);   // its totals may have changed
+    reloadDeviceListModel();
+}
+//----------------------------------------------------------------------
+void AppManager::removeResultsFromCatalogs(const QList<int> &rows, const QSet<QString> &gonePaths)
+{
+    // Every row of a file that is gone: a file found in two catalogs leaves both
+    QHash<int, QStringList> pathsByCatalog;
+    for (int i : rows) {
+        const QString path = searchObject->filePaths.value(i) + "/" + searchObject->fileNames.value(i);
+        const int catalogId = searchObject->fileCatalogIDs.value(i);
+        if (catalogId > 0 && gonePaths.contains(path))
+            pathsByCatalog[catalogId].append(path);
+    }
+    removeFilesFromCatalogs(pathsByCatalog);
+
+    QList<int> goneRows;
+    for (int i : rows)
+        if (gonePaths.contains(searchObject->filePaths.value(i) + "/" + searchObject->fileNames.value(i)))
+            goneRows.append(i);
+    removeSearchResultLines(goneRows);
+}
+//----------------------------------------------------------------------
+void AppManager::removeSearchResult(const QString &fullPath, int catalogId)
+{
+    removeSearchResultLines([&](const QString &path, int id) {
+        return id == catalogId && path == fullPath;
+    });
+}
+//----------------------------------------------------------------------
+void AppManager::removeSearchResultLines(const std::function<bool(const QString &, int)> &isGone)
+{
+    if (!searchObject)
+        return;
+    QList<int> rows;
+    for (int i = 0; i < searchObject->fileNames.size(); ++i)
+        if (isGone(searchObject->filePaths.value(i) + "/" + searchObject->fileNames.value(i),
+                   searchObject->fileCatalogIDs.value(i)))
+            rows.append(i);
+    removeSearchResultLines(rows);
+}
+//----------------------------------------------------------------------
+void AppManager::removeSearchResultLines(const QList<int> &rows)
+{
+    // Not while a search fills the results
+    if (rows.isEmpty() || !searchObject || !m_searchSortModel || m_searchIsRunning)
+        return;
+    // Ticks are kept as rows: the ones that stay move up (SRS-F27)
+    QList<int> ticked;
+    for (int row : m_searchSortModel->tickedSourceRows()) {
+        const auto it = std::lower_bound(rows.cbegin(), rows.cend(), row);
+        if (it == rows.cend() || *it != row)
+            ticked.append(row - int(it - rows.cbegin()));
+    }
+    emit searchResultsAboutToBeRemoved();
+    searchObject->removeResults(rows);
+    m_searchSortModel->setTickedSourceRows(ticked);
+    emit searchCatalogsFoundChanged();
+    emit searchResultsRemoved();
+}
+//----------------------------------------------------------------------
+void AppManager::removeMovedFilesFromCatalogs(const BackupReport &report)
+{
+    const QHash<QString, QList<int>> origins = m_movedResultsOrigins.value(m_backupSourceDevice.ID);
+    if (origins.isEmpty())
+        return;
+    QHash<int, QStringList> pathsByCatalog;
+    QSet<QString> gone;
+    const auto add = [&](const DifferenceFileEntry &e) {
+        const QString path = e.folderPath + "/" + e.fileName;
+        // Copied, but the original could not be deleted: still listed
+        if (!origins.contains(path) || QFileInfo::exists(path))
+            return;
+        gone.insert(path);
+        for (int catalogId : origins.value(path))
+            if (catalogId > 0)
+                pathsByCatalog[catalogId].append(path);
+    };
+    for (const DifferenceFileEntry &e : report.moved)    add(e);
+    for (const DifferenceFileEntry &e : report.renamed)  add(e);
+    for (const RenamedCopy &r : report.renamedCopies)    add(r.entry);
+    removeFilesFromCatalogs(pathsByCatalog);
+    // Only if the results on screen are still the ones that were moved (SRS-F31)
+    if (m_movedResultsSearchRun.value(m_backupSourceDevice.ID, -1) == m_searchRun)
+        removeSearchResultLines([&](const QString &path, int id) {
+            return gone.contains(path) && origins.value(path).contains(id);
+        });
 }
 //----------------------------------------------------------------------
 int AppManager::batchMoveSearchResultsToTrash()
@@ -2128,11 +2269,15 @@ int AppManager::batchMoveSearchResultsToTrash()
         return 0;
     int count = 0;
     const QList<int> rows = batchResultRows();
+    QSet<QString> gonePaths;
     for (int i : rows) {
         QString path = searchObject->filePaths.value(i) + "/" + searchObject->fileNames.value(i);
-        if (QFile::moveToTrash(path))
+        if (QFile::moveToTrash(path)) {
             ++count;
+            gonePaths.insert(path);
+        }
     }
+    removeResultsFromCatalogs(rows, gonePaths);
     return count;
 }
 //----------------------------------------------------------------------
@@ -2152,11 +2297,15 @@ int AppManager::batchDeleteSearchResults()
         return 0;
     int count = 0;
     const QList<int> rows = batchResultRows();
+    QSet<QString> gonePaths;
     for (int i : rows) {
         QString path = searchObject->filePaths.value(i) + "/" + searchObject->fileNames.value(i);
-        if (QFile::remove(path))
+        if (QFile::remove(path)) {
             ++count;
+            gonePaths.insert(path);
+        }
     }
+    removeResultsFromCatalogs(rows, gonePaths);
     return count;
 }
 //----------------------------------------------------------------------
@@ -2358,12 +2507,25 @@ QVariantMap AppManager::batchGetMetadata()
     return result;
 }
 //----------------------------------------------------------------------
-bool AppManager::moveFileToTrash(const QString &fullPath)
+bool AppManager::moveFileToTrash(const QString &fullPath, int catalogId)
 {
-    return QFile::moveToTrash(fullPath);
+    if (!QFile::moveToTrash(fullPath))
+        return false;
+    if (catalogId > 0)
+        removeFilesFromCatalogs({ { catalogId, { fullPath } } });
+    return true;
 }
 //----------------------------------------------------------------------
-bool AppManager::deleteSingleFile(const QString &fullPath)
+bool AppManager::moveFolderToTrash(const QString &folderPath, int catalogId)
+{
+    if (!QFile::moveToTrash(folderPath))
+        return false;
+    if (catalogId > 0)
+        removeFilesFromCatalogs({ { catalogId, { folderPath } } }, true);
+    return true;
+}
+//----------------------------------------------------------------------
+bool AppManager::deleteSingleFile(const QString &fullPath, int catalogId)
 {
     // The authoritative gate — see batchDeleteSearchResults(). Both Explore and
     // Search Results reach permanent deletion through here.
@@ -2371,7 +2533,11 @@ bool AppManager::deleteSingleFile(const QString &fullPath)
         qWarning() << "AppManager::deleteSingleFile: refused, file deletion is not enabled";
         return false;
     }
-    return QFile::remove(fullPath);
+    if (!QFile::remove(fullPath))
+        return false;
+    if (catalogId > 0)
+        removeFilesFromCatalogs({ { catalogId, { fullPath } } });
+    return true;
 }
 //----------------------------------------------------------------------
 bool AppManager::catalogIncludesExtendedMetadata(int catalogId)
@@ -6598,6 +6764,9 @@ void AppManager::onBackupFinishedInternal(const BackupReport &report)
     // Backup only changes the target; Archive moves files out of the source, so re-scan
     // both — source first so the visible "To move" count updates, then target.
     const bool resultsCopyRun = isResultsCopyMapping(finishedMappingId);
+    // Move files, even stopped: the files moved leave their original catalogs (SRS-F17)
+    if (resultsCopyRun && m_backupIsArchive)
+        removeMovedFilesFromCatalogs(report);
     // First run with delete when done, nothing left over (no error, unavailable file or
     // conflict): delete the link and its catalogs once the run or sequence ends;
     // otherwise keep it for a resume (BKP-F48)

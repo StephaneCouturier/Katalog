@@ -77,7 +77,9 @@ for collections saved by older versions, still applies. The K2 source is in the 
   **Functional** (`-F`, what the system does) and **Constructional** (`-C`,
   how it is built, and the MUST-NOTs).
 - Each row carries a status: `[Implemented]` / `[Planned]` / `[Backlog]` /
-  `[Removed]`.
+  `[Removed]`. `[Implemented]` means that **the code exists**: it is set in the
+  same job as the code. Testing and acceptance by the maintainer are followed in
+  the GitHub issue, not here. `[Planned]` means approved, not coded yet.
 - Approval, implementation and version are given **for each requirement only**: no
   status, implementation or version label on the page, and none in this index.
 - Specification pages are **English only**.

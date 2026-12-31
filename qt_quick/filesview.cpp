@@ -285,6 +285,14 @@ int FilesView::hiddenTickedCount() const
     }));
 }
 
+void FilesView::setTickedSourceRows(const QList<int> &rows)
+{
+    m_tickedRows = QSet<int>(rows.cbegin(), rows.cend());
+    if (rowCount() > 0)
+        emit dataChanged(index(0, 0), index(rowCount() - 1, columnCount() - 1), {TickedRole});
+    emit tickedChanged();
+}
+
 QList<int> FilesView::tickedSourceRows() const
 {
     QList<int> rows(m_tickedRows.cbegin(), m_tickedRows.cend());

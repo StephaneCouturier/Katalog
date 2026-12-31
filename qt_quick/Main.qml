@@ -2691,6 +2691,9 @@ Kirigami.ApplicationWindow {
                 Controls.SplitView.fillWidth:    true
                 Controls.SplitView.minimumWidth: exploreSplit.filesMinimum
 
+                onEntriesRemoved: function(foldersChanged) {
+                    exploreFolders.refreshAfterRemoval(foldersChanged)
+                }
                 onFolderNavigated: function(folderPath) {
                     exploreFolders.selectedFolderPath = folderPath
                     exploreFiles.currentFolderPath    = folderPath

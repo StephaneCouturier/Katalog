@@ -74,6 +74,26 @@ Item {
     property string _activeEntryType:  ""
 
     signal folderNavigated(string folderPath)
+    signal entriesRemoved(bool foldersChanged)   // trashed or deleted (EXP-F37)
+
+    // The row is gone from disk and from the catalog: refresh the list and figures
+    function afterRemoval(isFolder) {
+        if (isFolder) {   // its sub-folders may be listed too, and folder sizes change
+            const y = exploreTableView.contentY
+            loadEntries()
+            exploreTableView.forceLayout()
+            exploreTableView.contentY = Math.max(0, Math.min(y, exploreTableView.contentHeight - exploreTableView.height))
+        } else {
+            appManager1.exploreRemoveRow(exploreTableView.selectedRow)
+            _refreshFigures()
+        }
+        root.entriesRemoved(isFolder)
+    }
+    function _refreshFigures() {
+        const stats = appManager1.getExploreFolderStats(currentFolderPath)
+        root.folderFileCount = stats.fileCount
+        root.folderTotalSize = stats.totalSize
+    }
 
     function loadEntries() {
         exploreTableView.selectedRow = -1
@@ -86,9 +106,7 @@ Item {
             return
         }
         appManager1.loadExploreEntries(currentFolderPath, showFolders, showSubFolders)
-        var stats = appManager1.getExploreFolderStats(currentFolderPath)
-        root.folderFileCount = stats.fileCount
-        root.folderTotalSize = stats.totalSize
+        _refreshFigures()
     }
 
     // Refuse-and-inform when the explored device is not reachable, or the device is
@@ -753,8 +771,8 @@ Item {
             visible: root._activeEntryType === "file"
             height: visible ? implicitHeight : 0
             onTriggered: {
-                if (appManager1.moveFileToTrash(root._activeFilePath))
-                    appManager1.exploreRemoveRow(exploreTableView.selectedRow)
+                if (appManager1.moveFileToTrash(root._activeFilePath, root.catalogId))
+                    root.afterRemoval(false)
             }
         }
 
@@ -764,8 +782,8 @@ Item {
             visible: root._activeEntryType === "folder"
             height: visible ? implicitHeight : 0
             onTriggered: {
-                if (appManager1.moveFileToTrash(root._activeFilePath))
-                    appManager1.exploreRemoveRow(exploreTableView.selectedRow)
+                if (appManager1.moveFolderToTrash(root._activeFilePath, root.catalogId))
+                    root.afterRemoval(true)
             }
         }
 
@@ -807,8 +825,8 @@ Item {
                 Controls.DialogButtonBox.buttonRole: Controls.DialogButtonBox.RejectRole
             }
             onAccepted: {
-                if (appManager1.deleteSingleFile(root._activeFilePath)) {
-                    appManager1.exploreRemoveRow(exploreTableView.selectedRow)
+                if (appManager1.deleteSingleFile(root._activeFilePath, root.catalogId)) {
+                    root.afterRemoval(false)
                     showPassiveNotification(qsTr("File deleted"))
                 } else {
                     showPassiveNotification(qsTr("Could not delete file"))

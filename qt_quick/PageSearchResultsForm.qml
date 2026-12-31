@@ -1007,9 +1007,10 @@ ColumnLayout {
             icon.name: "user-trash"
             enabled: resultContextMenu.fileName !== "" && !pageSearchResults_column.foldersOnly   // SRS-F20
             onTriggered: {
-                if (appManager1.moveFileToTrash(resultContextMenu.fullPath))
+                if (appManager1.moveFileToTrash(resultContextMenu.fullPath, resultContextMenu.catalogId)) {
                     showPassiveNotification(qsTr("File moved to trash"))
-                else
+                    appManager1.removeSearchResult(resultContextMenu.fullPath, resultContextMenu.catalogId)
+                } else
                     showPassiveNotification(qsTr("Could not move file to trash"))
             }
         }
@@ -1152,9 +1153,10 @@ ColumnLayout {
                 Controls.DialogButtonBox.buttonRole: Controls.DialogButtonBox.RejectRole
             }
             onAccepted: {
-                if (appManager1.deleteSingleFile(resultContextMenu.fullPath))
+                if (appManager1.deleteSingleFile(resultContextMenu.fullPath, resultContextMenu.catalogId)) {
                     showPassiveNotification(qsTr("File deleted"))
-                else
+                    appManager1.removeSearchResult(resultContextMenu.fullPath, resultContextMenu.catalogId)
+                } else
                     showPassiveNotification(qsTr("Could not delete file"))
                 deleteFileDialog.close()
             }
@@ -1544,6 +1546,23 @@ ColumnLayout {
                       : qsTr("%1 file(s) not available will be left out.")
                             .arg(openWithDialog.total - openWithDialog.available)
             }
+        }
+    }
+
+    // ── Lines removed from the results: keep the scroll position (SRS-F31) ──
+    Connections {
+        target: appManager1
+        property real keptX: 0
+        property real keptY: 0
+        function onSearchResultsAboutToBeRemoved() {
+            keptX = tableView.contentX
+            keptY = tableView.contentY
+        }
+        function onSearchResultsRemoved() {
+            tableView.selectedRow = -1
+            tableView.forceLayout()
+            tableView.contentX = keptX
+            tableView.contentY = Math.max(0, Math.min(keptY, tableView.contentHeight - tableView.height))
         }
     }
 

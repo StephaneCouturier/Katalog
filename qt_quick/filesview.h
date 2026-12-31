@@ -70,6 +70,7 @@ public:
     int  tickedCount() const { return m_tickedRows.size(); }
     int  hiddenTickedCount() const; // ticked rows the filters hide
     QList<int> tickedSourceRows() const;   // ascending
+    void setTickedSourceRows(const QList<int> &rows);   // after lines were removed (SRS-F31)
 
     void setSourceModel(QAbstractItemModel *model) override;
     QVariant data(const QModelIndex &index, int role = Qt::DisplayRole) const override;

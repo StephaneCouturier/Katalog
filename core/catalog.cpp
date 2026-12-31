@@ -34,8 +34,10 @@
 #include "filetypemapping.h"
 #include "filemetadata.h"
 #include <algorithm>
+#include <functional>
 #include <QCoreApplication>
 #include <QDir>
+#include <QSaveFile>
 #include <QSqlError>
 #include <QVersionNumber>
 
@@ -1303,6 +1305,158 @@ bool Catalog::saveFoldersToFile(QString databaseMode, QString collectionFolder)
         qWarning() << "WARNING: === UNKNOWN EXCEPTION in saveFoldersToFile() ===";
         return false;
     }
+}
+
+// Shared by removeFiles() and removeFolder(): deletes entries and updates the totals in
+// one transaction, then rewrites the .idx (Memory mode). `remove` runs the deletions and
+// returns the number of files removed, or -1 on error.
+static bool removeEntries(Catalog &catalog, const QString &databaseMode,
+                          const QString &collectionFolder,
+                          const std::function<int(QSqlDatabase &)> &remove)
+{
+    if (databaseMode == "Memory") {
+        QMutex mutex;
+        bool stopRequested = false;
+        catalog.loadCatalogFileListToTable(mutex, stopRequested);   // nothing to do if already loaded
+        // Not loaded (unreadable .idx): rewriting the file would empty the catalog
+        if (catalog.name.isEmpty() || !catalog.dateLoaded.isValid()
+            || catalog.dateLoaded < catalog.dateUpdated) {
+            qWarning() << "Catalog: catalog" << catalog.ID << "is not loaded, left unchanged";
+            return false;
+        }
+    }
+
+    QSqlDatabase db = QSqlDatabase::database(catalog.connectionName());
+    const bool inTransaction = db.transaction();
+    const int removed = remove(db);
+    bool ok = removed >= 0;
+
+    if (removed > 0) {
+        catalog.updateFileCount();
+        catalog.updateTotalFileSize();
+
+        // The totals are held by the device rows of the catalog
+        QSqlQuery totalsQuery(db);
+        totalsQuery.prepare(QLatin1String(R"(
+                                UPDATE device
+                                SET device_total_file_count =:file_count,
+                                    device_total_file_size  =:file_size
+                                WHERE device_type = 'Catalog'
+                                AND   device_external_id =:catalog_id
+                            )"));
+        totalsQuery.bindValue(":file_count", catalog.fileCount);
+        totalsQuery.bindValue(":file_size",  catalog.totalFileSize);
+        totalsQuery.bindValue(":catalog_id", catalog.ID);
+        ok = totalsQuery.exec();
+        if (!ok)
+            qWarning() << "Catalog: totals of catalog" << catalog.ID << totalsQuery.lastError().text();
+    }
+
+    if (inTransaction && !(ok && db.commit())) {
+        db.rollback();
+        ok = false;
+    }
+
+    // Memory mode: rewrite the .idx file (does nothing in the other modes)
+    return ok && (removed == 0 || catalog.saveCatalogToFile(databaseMode, collectionFolder));
+}
+
+bool Catalog::removeFiles(const QStringList &fullPaths, const QString &databaseMode,
+                          const QString &collectionFolder)
+{
+    if (fullPaths.isEmpty())
+        return true;
+
+    return removeEntries(*this, databaseMode, collectionFolder, [&](QSqlDatabase &db) {
+        // By folder and name: file_full_path may lack the name in old search-results catalogs
+        QSqlQuery query(db);
+        query.prepare(QLatin1String(R"(
+                            DELETE FROM file
+                            WHERE file_catalog_id  =:file_catalog_id
+                            AND   file_folder_path =:file_folder_path
+                            AND   file_name        =:file_name
+                        )"));
+        int removed = 0;
+        for (const QString &fullPath : fullPaths) {
+            const int separator = fullPath.lastIndexOf('/');
+            QString folder = fullPath.left(separator);
+            if (folder.isEmpty() || folder.endsWith(':'))   // "/file" or "C:/file"
+                folder += '/';
+            query.bindValue(":file_catalog_id",  ID);
+            query.bindValue(":file_folder_path", folder);
+            query.bindValue(":file_name",        fullPath.mid(separator + 1));
+            if (!query.exec()) {
+                qWarning() << "Catalog::removeFiles: catalog" << ID << query.lastError().text();
+                return -1;
+            }
+            removed += query.numRowsAffected();
+        }
+        return removed;
+    });
+}
+
+bool Catalog::removeFolder(const QString &folderPath, const QString &databaseMode,
+                           const QString &collectionFolder)
+{
+    if (folderPath.isEmpty() || folderPath.endsWith('/'))   // never a whole drive
+        return false;
+
+    // The folder itself or a path below it, not "Photos 2" for "Photos". Not LIKE: "_"
+    // and "%" are allowed in folder names. SQL counts characters, not UTF-16 units.
+    const QString below = folderPath + '/';
+    const int belowLength = below.toUcs4().size();
+    const auto deleteFrom = [&](QSqlDatabase &db, const QString &table, const QString &idColumn,
+                                const QString &pathColumn) {
+        QSqlQuery query(db);
+        query.prepare(QStringLiteral("DELETE FROM %1 WHERE %2 = :catalog_id "
+                                     "AND (%3 = :folder OR SUBSTR(%3, 1, %4) = :below)")
+                          .arg(table, idColumn, pathColumn).arg(belowLength));
+        query.bindValue(":catalog_id", ID);
+        query.bindValue(":folder",     folderPath);
+        query.bindValue(":below",      below);
+        if (!query.exec()) {
+            qWarning() << "Catalog::removeFolder: catalog" << ID << query.lastError().text();
+            return -1;
+        }
+        return query.numRowsAffected();
+    };
+
+    if (!removeEntries(*this, databaseMode, collectionFolder, [&](QSqlDatabase &db) {
+            const int files = deleteFrom(db, "file", "file_catalog_id", "file_folder_path");
+            if (files < 0 || deleteFrom(db, "folder", "folder_catalog_id", "folder_path") < 0)
+                return -1;
+            return files;
+        }))
+        return false;
+
+    if (databaseMode != "Memory")
+        return true;
+
+    // Filter the .folders.idx itself: the folder table may hold only the folders that
+    // contain files, and saving it would lose the empty ones. No such file: nothing to do.
+    const QString foldersFilePath = collectionFolder + "/" + name + ".folders.idx";
+    if (!QFile::exists(foldersFilePath))
+        return true;
+    QFile foldersFile(foldersFilePath);
+    if (!foldersFile.open(QIODevice::ReadOnly | QIODevice::Text))
+        return false;
+    QStringList kept;
+    QTextStream in(&foldersFile);
+    while (!in.atEnd()) {
+        const QString line = in.readLine();   // "<catalog ID>\t<folder path>"
+        const QString path = line.section('\t', 1, 1);
+        if (path != folderPath && !path.startsWith(below))
+            kept << line;
+    }
+    foldersFile.close();
+    QSaveFile saved(foldersFilePath);
+    if (!saved.open(QIODevice::WriteOnly | QIODevice::Text))
+        return false;
+    QTextStream out(&saved);
+    for (const QString &line : kept)
+        out << line << '\n';
+    out.flush();
+    return saved.commit();
 }
 
 int Catalog::countFileLines(const QString &filePath)

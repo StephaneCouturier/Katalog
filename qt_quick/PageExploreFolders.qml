@@ -143,6 +143,18 @@ Item {
         // relative to the catalog's PARENT — so adding a device row on top gave
         // two rows for the same thing and cost a level of indent. The selected
         // device is named above the list anyway.
+        root.allFolders = _loadFolders()
+
+        _collapseToInitialDepth()
+        _rebuild()
+
+        root._loading = false
+        folderListView.currentIndex = 0
+        root.folderClicked(info.path)
+        root.catalogOpenRequested(info)
+    }
+
+    function _loadFolders() {
         var rows = []
         var folders = appManager1.getExploreFolders()
         for (var i = 0; i < folders.length; i++) {
@@ -152,15 +164,25 @@ Item {
                 level:    folders[i].level
             })
         }
-        root.allFolders = rows
+        return rows
+    }
 
-        _collapseToInitialDepth()
+    // A file or folder left the open catalog (EXP-F37). The branches stay as they are.
+    function refreshAfterRemoval(foldersChanged) {
+        root.catalogTotalSize = appManager1.getExploreFolderStats("").totalSize
+        if (!foldersChanged)
+            return
+        const before = root.allFolders.length
+        const y = folderListView.contentY
+        root.allFolders = _loadFolders()
+        root.folderCount -= before - root.allFolders.length
+        const present = new Set(root.allFolders.map(folder => folder.fullPath))
+        for (var path in root.collapsedPaths)   // forget the folders that are gone
+            if (!present.has(path))
+                delete root.collapsedPaths[path]
         _rebuild()
-
-        root._loading = false
-        folderListView.currentIndex = 0
-        root.folderClicked(info.path)
-        root.catalogOpenRequested(info)
+        folderListView.forceLayout()
+        folderListView.contentY = Math.max(0, Math.min(y, folderListView.contentHeight - folderListView.height))
     }
 
     // A row has children when the row after it steps one level deeper. The list

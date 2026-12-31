@@ -134,6 +134,16 @@ public:
                         const QList<QString> &fileDateTimes,
                         const QString        &rootFolder);
 
+    // Removes the entries of files gone from disk, given by full path, from this catalog
+    // only, and updates its totals, not its update date nor its folders (SRS-F17). The
+    // catalog must have been loaded with its device: its name gives the .idx file.
+    // False when nothing could be removed safely.
+    bool removeFiles(const QStringList &fullPaths, const QString &databaseMode,
+                     const QString &collectionFolder);
+    // Same for a folder gone from disk: it, its subfolders and all their files (EXP-F37)
+    bool removeFolder(const QString &folderPath, const QString &databaseMode,
+                      const QString &collectionFolder);
+
     int countFileLines(const QString &filePath);
     void getFileExtensions();
     void populateFileTypes(QMutex &mutex, bool &stopRequested);

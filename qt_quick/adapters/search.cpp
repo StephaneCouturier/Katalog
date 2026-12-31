@@ -83,6 +83,67 @@ void SearchSync::resetSearchResults()
     emit propertiesChanged();
 }
 //----------------------------------------------------------------------
+void SearchSync::removeResults(const QList<int> &rows)
+{
+    if (rows.isEmpty())
+        return;
+    // Every list of Search::clearResults() that holds one value per result: one left out
+    // would show, and act on, another file's data. A list may be shorter than the results.
+    const auto compact = [&rows](auto &list) {
+        auto removed = rows.cbegin();
+        qsizetype kept = 0;
+        for (qsizetype row = 0; row < list.size(); ++row) {
+            if (removed != rows.cend() && *removed == row) {
+                ++removed;
+                continue;
+            }
+            if (kept != row)
+                list[kept] = list.at(row);
+            ++kept;
+        }
+        list.resize(kept);
+    };
+    // One reset, not one removal per row: thousands of scattered rows must stay fast
+    beginResetModel();
+    compact(fileNames);
+    compact(fileSizes);
+    compact(fileDateTimes);
+    compact(filePaths);
+    compact(fileCatalogs);
+    compact(fileCatalogIDs);
+    compact(fileDeviceIDs);
+    compact(fileExtensions);
+    compact(fileTypes);
+    compact(mimeTypes);
+    compact(mimeVerified);
+    compact(typeMismatch);
+    compact(imageWidths);
+    compact(imageHeights);
+    compact(imageOrientations);
+    compact(videoDurations);
+    compact(videoWidths);
+    compact(videoHeights);
+    compact(videoCodecs);
+    compact(videoFramerates);
+    compact(videoBitrates);
+    compact(audioDurations);
+    compact(audioArtists);
+    compact(audioAlbums);
+    compact(audioTitles);
+    compact(audioGenres);
+    compact(audioYears);
+    compact(audioTrackNumbers);
+    compact(audioBitrates);
+    compact(audioSampleRates);
+    compact(metadataExtendeds);
+    compact(metadataExtractionDates);
+    compact(checksumSha256s);
+    compact(checksumExtractionDates);
+    calculateStatistics();
+    endResetModel();
+    emit propertiesChanged();
+}
+//----------------------------------------------------------------------
 void SearchSync::searchFiles(Device *selectedDevice)
 {
     beginResetModel();

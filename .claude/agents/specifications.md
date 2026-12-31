@@ -121,6 +121,9 @@ hand-edit them, because that is how typed tables rot.
 - **IDs are permanent.** Never renumber or reuse. Retire with `[Removed]`, never
   delete a row.
 - **Status** on every row: `[Implemented] / [Planned] / [Backlog] / [Removed]`.
+  `[Implemented]` = the code exists, set in the same job as the code, without waiting
+  for the maintainer's tests or review (followed in the GitHub issue). `[Planned]` =
+  approved, not coded yet.
 - **One requirement per row**, single testable statement, placed in the correct
   table by the classification test:
   - Operational — *why / for whom*; still true if rebuilt completely differently.
