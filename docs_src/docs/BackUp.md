@@ -44,7 +44,8 @@ An archive link moves files. To set aside a device that is no longer in use, wit
 * **Files from several devices:** only the target must be connected. A file that cannot be read is skipped and reported as *Error*.
 * **Resume:** run the link again to finish an interrupted copy or move.
 * **Renamed files** (with *All files in the same target folder*): reported as *Copied & Renamed* or *Moved & Renamed*.
-* **After a move**, the catalogs still list the moved files until they are updated.
+* **After *Move files***, the files moved leave their original catalogs (see [Files gone](SearchResults#files-gone)). The results catalog still lists them.
+* **Original catalogs to update yourself:** when the link was created from the form, or resumed after restarting Katalog or opening another collection.
 
 ### Conflicts {#conflicts}
 A **conflict** is a file present at the same place in the source and the target, but with a different date, size or checksum. The option *On conflict* of the link decides what happens:

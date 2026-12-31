@@ -130,5 +130,13 @@ Right-clicking a row opens a menu adapted to the type of the row.
 | *Copy folder path* | Copies `/home/username/Documents`. |
 | *Move folder to Trash* | Moves the folder and its content to the trash of the system. |
 
+### After a move to trash or a deletion {#items-gone}
+* **The catalog is updated at once:** the file, or the folder with its subfolders and files, is removed from it. Its number of files and size are updated, and those of the devices above it.
+* **If the action fails**, nothing changes.
+* **Another catalog listing the same file** keeps it until you update that catalog.
+* **[Archived](Devices#archive) catalogs** are not changed.
+* **The update date** of the catalog stays the same.
+* **Search results already on screen** still show the file until the next search.
+
 ## Development
 * See the backlog of [Explore development](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=explore).

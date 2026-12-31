@@ -14,6 +14,9 @@ English pages are listed; the French and Czech pages follow the same changes.
 ## Search results
 - [Selecting results](/docs/SearchResults#select-results) **NEW** — the *Select* button: tick some of the results to run an action on them only; *All* and *None*; open files and resume; what keeps or clears the selection.
 - [Actions on the results](/docs/SearchResults#batch-process) (was "Actions on all results") — when an action applies to all the results, and when to the ticked ones only.
+- [Files gone after an action](/docs/SearchResults#files-gone) **NEW** — files moved to the trash, deleted or moved leave their catalog and the results list; what does not change.
+- [Move files](/docs/SearchResults#move-files) — the original catalogs are updated at the end of the move; when they still have to be updated by hand.
+- [Context menu](/docs/SearchResults#file-context-menu) — a file moved to the trash or deleted leaves its catalog and the results.
 - [Filters](/docs/SearchResults#filters) — message giving the number of selected results hidden by a filter.
 - [Keyboard](/docs/SearchResults#keyboard) — `Enter` ticks or unticks the row in the selection mode.
 - [Copy files](/docs/SearchResults#copy-files), [Open with](/docs/SearchResults#open-with) — first sentence: also for the selected results only.
@@ -44,7 +47,11 @@ One or two sentences on each page.
 - [Creating](/docs/Create#creating) — when other operations are queued, one report is shown at the end for all of them.
 
 ## Explore
+- [After a move to trash or a deletion](/docs/Explore#items-gone) **NEW** — the file or folder leaves the open catalog at once; what does not change.
 - [Folder tree](/docs/Explore#folder-tree) — the width of the tree is no longer said to be shared with Katalog 2.
+
+## Backup
+- [Results links](/docs/BackUp#results-copy) — which catalogs are updated after a move, and which have to be updated by hand.
 
 ## Overview
 - [Overview](/docs/Overview) — the "Katalog 2" section is removed: Katalog 2 is no longer maintained.

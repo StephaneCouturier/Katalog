@@ -130,5 +130,13 @@ Un clic droit sur une ligne ouvre un menu adapté au type de la ligne.
 | *Copier l'emplacement du dossier* | Copie `/home/username/Documents`. |
 | *Déplacer le dossier vers la corbeille* | Déplace le dossier et son contenu dans la corbeille du système. |
 
+### Après une mise à la corbeille ou une suppression {#items-gone}
+* **Le catalogue est mis à jour aussitôt :** le fichier, ou le dossier avec ses sous-dossiers et ses fichiers, en est retiré. Son nombre de fichiers et sa taille sont mis à jour, ainsi que ceux des périphériques au-dessus de lui.
+* **Si l'action échoue**, rien ne change.
+* **Un autre catalogue qui liste le même fichier** le conserve tant que vous ne mettez pas à jour ce catalogue.
+* **Les catalogues [archivés](Devices#archive)** ne sont pas modifiés.
+* **La date de mise à jour** du catalogue reste la même.
+* **Les résultats de recherche déjà affichés** montrent encore le fichier jusqu'à la prochaine recherche.
+
 ## Développement
 * Voir le backlog du [développement d'Explorer](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=explore).

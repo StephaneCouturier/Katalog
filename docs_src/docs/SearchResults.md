@@ -62,7 +62,7 @@ When the search lists **folders only** (see [Folder criteria](Search#folder-crit
 
 * **Number selected:** shown under the summary line, with *All* and *None*.
 * **Pause and resume:** turn *Select* off to open files with a click, then on again to continue. The ticked results are kept; *None* stays available, *All* is only shown in the mode.
-* **What keeps the selection:** sorting, filtering and running an action.
+* **What keeps the selection:** sorting, filtering and running an action. Only the [files gone](#files-gone) after the action leave it.
 * **What clears it:** *None*, or a new search, which also turns the mode off.
 
 ### Keyboard {#keyboard}
@@ -116,6 +116,8 @@ Right-clicking a row opens a menu that starts with the file name:
 
 When the results are folders, the items about a file name are shown but disabled, and so are *Move to Trash* and *Delete file*: to remove a folder, open it with *Open folder* and delete it in the file manager.
 
+A file moved to the trash or deleted also leaves its catalog and the results, see [Files gone](#files-gone).
+
 ## Actions on the results {#batch-process}
 The list next to *Export* chooses an action, and the button beside it runs it:
 
@@ -138,6 +140,17 @@ The actions available are:
 | *Move to Trash* | Moves the results to the trash, after confirmation. Not available when the results list folders only. |
 | *Delete* | Deletes the results **permanently**, after confirmation. Available only when *Authorize actions that delete files (no recovery)* is enabled in the [Settings](Settings#behavior), and not when the results list folders only. |
 
+### Files gone after an action {#files-gone}
+After *Move to Trash*, *Delete*, *Delete file* or *Move files*, the files that are really gone from their folder are removed from:
+* **Their catalog:** its number of files and size are updated, and those of the devices above it. There is no need to update the catalog.
+* **The results list:** the other ticked results stay ticked.
+
+What does not change:
+* **Files that failed** stay in the catalog and in the results.
+* **Another catalog listing the same file** keeps it until you update that catalog, unless that result was part of the action too.
+* **[Archived](Devices#archive) catalogs** keep listing the file.
+* **The update date** of the catalog stays the same.
+
 ### Copy files {#copy-files}
 Copies the files found, or only the [selected](#select-results) ones, into one folder, from every device that is connected:
 1. **Choose the folder.** The picker opens on the last folder used for *Copy files* (the collection folder the first time).
@@ -158,8 +171,9 @@ Copies the files found, or only the [selected](#select-results) ones, into one f
 * **Behind the scenes**, Katalog creates a *Results Backup* link and two catalogs under the *Search Results* device (see [Results links](BackUp#results-copy)).
 
 ### Move files {#move-files}
-Same as *Copy files*, but the files are **moved**: each file leaves its source once copied. Katalog creates a *Results Archive* link.<br/>
-The catalogs the files came from still list them until you update those catalogs.
+Same as *Copy files*, but the files are **moved**: each file leaves its source once copied. Katalog creates a *Results Archive* link.
+* **At the end of the move**, even if it was stopped, the files moved leave their original catalogs and the results, see [Files gone](#files-gone).
+* **If you resume a stopped move** after restarting Katalog or opening another collection, the original catalogs are left unchanged: update them.
 
 ### Open with {#open-with}
 Opens the files found, or only the [selected](#select-results) ones, at once in one application, for example to convert `.wav` files with SoundConverter or to rename files with KRename.

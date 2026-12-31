@@ -130,5 +130,13 @@ Kliknutí pravým tlačítkem na řádek otevře nabídku přizpůsobenou typu �
 | *Kopírovat cestu ke složce* | Zkopíruje `/home/username/Documents`. |
 | *Přesunout složku do koše* | Přesune složku a její obsah do systémového koše. |
 
+### Po přesunutí do koše nebo smazání {#items-gone}
+* **Katalog se ihned aktualizuje:** soubor nebo složka s podsložkami a soubory se z něj odstraní. Aktualizuje se jeho počet souborů a velikost, i u zařízení nad ním.
+* **Pokud akce selže**, nic se nezmění.
+* **Jiný katalog, který uvádí stejný soubor**, si ho ponechá, dokud tento katalog neaktualizujete.
+* **[Archivované](Devices#archive) katalogy** se nemění.
+* **Datum aktualizace** katalogu zůstane stejné.
+* **Již zobrazené výsledky vyhledávání** soubor stále uvádějí až do dalšího vyhledávání.
+
 ## Vývoj
 * Viz backlog [vývoje stránky Prozkoumat](https://github.com/users/StephaneCouturier/projects/7/views/1?filterQuery=explore).

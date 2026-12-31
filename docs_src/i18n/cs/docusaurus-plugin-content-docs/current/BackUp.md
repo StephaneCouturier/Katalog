@@ -44,7 +44,8 @@ Archivní odkaz přesouvá soubory. Jak odložit zařízení, které se už nepo
 * **Soubory z několika zařízení:** připojený musí být jen cíl. Soubor, který nelze přečíst, se přeskočí a uvede jako *Chyba*.
 * **Pokračování:** spusťte odkaz znovu a dokončete přerušené kopírování nebo přesun.
 * **Přejmenované soubory** (s volbou *Všechny soubory ve stejné cílové složce*): uvedeny jako *Zkopírováno & Přejmenováno* nebo *Přesunuto & Přejmenováno*.
-* **Po přesunu** katalogy stále uvádějí přesunuté soubory, dokud se neaktualizují.
+* **Po akci *Přesunout soubory*** přesunuté soubory zmizí ze svých původních katalogů (viz [Zmizelé soubory](SearchResults#files-gone)). Katalog výsledků je stále uvádí.
+* **Původní katalogy, které je třeba aktualizovat ručně:** když byl odkaz vytvořen ve formuláři nebo když se v něm pokračovalo po restartu Katalogu či po otevření jiné sbírky.
 
 ### Konflikty {#conflicts}
 **Konflikt** je soubor, který je na stejném místě ve zdroji i v cíli, ale s jiným datem, velikostí nebo kontrolním součtem. Co se stane, určuje volba odkazu *Při konfliktu*:

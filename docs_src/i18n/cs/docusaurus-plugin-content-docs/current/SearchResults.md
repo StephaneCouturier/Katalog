@@ -62,7 +62,7 @@ Když vyhledávání zobrazuje **pouze složky** (viz [Kritéria složky](Search
 
 * **Počet vybraných výsledků:** zobrazen pod řádkem shrnutí, spolu s *Všechno* a *Žádné*.
 * **Přerušení a pokračování:** vypněte *Vybrat*, chcete-li otevírat soubory kliknutím, a pak ho znovu zapněte a pokračujte. Zaškrtnuté výsledky se zachovají; *Žádné* zůstává dostupné, *Všechno* se zobrazuje pouze v tomto režimu.
-* **Co výběr zachová:** řazení, filtrování a spuštění akce.
+* **Co výběr zachová:** řazení, filtrování a spuštění akce. Vypadnou z něj jen [soubory, které po akci zmizely](#files-gone).
 * **Co výběr zruší:** *Žádné* nebo nové vyhledávání, které také vypne režim.
 
 ### Klávesnice {#keyboard}
@@ -116,6 +116,8 @@ Kliknutí pravým tlačítkem na řádek otevře nabídku, která začíná náz
 
 Když jsou výsledkem složky, položky týkající se názvu souboru se zobrazí, ale jsou neaktivní, stejně jako *Přesunout do koše* a *Smazat soubor*: chcete-li složku odstranit, otevřete ji pomocí *Otevřít složku* a smažte ji ve správci souborů.
 
+Soubor přesunutý do koše nebo smazaný zmizí také ze svého katalogu a z výsledků, viz [Zmizelé soubory](#files-gone).
+
 ## Akce s výsledky {#batch-process}
 Seznam vedle *Exportovat* volí akci a tlačítko vedle něj ji spustí:
 
@@ -138,6 +140,17 @@ Dostupné akce:
 | *Přesunout do koše* | Po potvrzení přesune výsledky do koše. Není dostupné, když výsledky obsahují jen složky. |
 | *Smazat* | Po potvrzení **trvale** smaže výsledky. Dostupné pouze tehdy, když je v [Nastavení](Settings#behavior) zapnuto *Povolit akce, které mažou soubory (bez možnosti obnovení)*, a ne tehdy, když výsledky obsahují jen složky. |
 
+### Zmizelé soubory po akci {#files-gone}
+Po akci *Přesunout do koše*, *Smazat*, *Smazat soubor* nebo *Přesunout soubory* se soubory, které ve své složce už opravdu nejsou, odstraní:
+* **Ze svého katalogu:** aktualizuje se jeho počet souborů a velikost, i u zařízení nad ním. Katalog není třeba aktualizovat.
+* **Ze seznamu výsledků:** ostatní zaškrtnuté výsledky zůstanou zaškrtnuté.
+
+Co se nezmění:
+* **Soubory, u kterých akce selhala**, zůstanou v katalogu i ve výsledcích.
+* **Jiný katalog, který uvádí stejný soubor**, si ho ponechá, dokud tento katalog neaktualizujete, pokud nebyl součástí akce i tento výsledek.
+* **[Archivované](Devices#archive) katalogy** soubor stále uvádějí.
+* **Datum aktualizace** katalogu zůstane stejné.
+
 ### Kopírovat soubory {#copy-files}
 Zkopíruje nalezené soubory, nebo jen ty [vybrané](#select-results), do jedné složky, ze všech připojených zařízení:
 1. **Vyberte složku.** Výběr se otevře v naposledy použité složce pro *Kopírovat soubory* (poprvé ve složce sbírky).
@@ -158,8 +171,9 @@ Zkopíruje nalezené soubory, nebo jen ty [vybrané](#select-results), do jedné
 * **V pozadí** Katalog vytvoří odkaz *Záloha výsledků* a dva katalogy pod zařízením *Výsledky vyhledávání* (viz [Odkazy výsledků](BackUp#results-copy)).
 
 ### Přesunout soubory {#move-files}
-Stejné jako *Kopírovat soubory*, ale soubory se **přesouvají**: každý soubor opustí zdroj, jakmile je zkopírován. Katalog vytvoří odkaz *Archiv výsledků*.<br/>
-Katalogy, ze kterých soubory pocházejí, je stále uvádějí, dokud je neaktualizujete.
+Stejné jako *Kopírovat soubory*, ale soubory se **přesouvají**: každý soubor opustí zdroj, jakmile je zkopírován. Katalog vytvoří odkaz *Archiv výsledků*.
+* **Na konci přesunu**, i když byl zastaven, přesunuté soubory zmizí ze svých původních katalogů a z výsledků, viz [Zmizelé soubory](#files-gone).
+* **Pokud v zastaveném přesunu pokračujete** po restartu Katalogu nebo po otevření jiné sbírky, původní katalogy zůstanou beze změny: aktualizujte je.
 
 ### Otevřít pomocí {#open-with}
 Otevře nalezené soubory, nebo jen ty [vybrané](#select-results), najednou v jedné aplikaci, například pro převod souborů `.wav` v aplikaci SoundConverter nebo přejmenování souborů v aplikaci KRename.

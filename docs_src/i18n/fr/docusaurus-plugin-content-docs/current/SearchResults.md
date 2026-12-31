@@ -62,7 +62,7 @@ Lorsque la recherche liste **uniquement des dossiers** (voir [Critères de dossi
 
 * **Nombre de résultats sélectionnés :** affiché sous la ligne de résumé, avec *Tous* et *Aucun*.
 * **Interrompre et reprendre :** désactivez *Sélectionner* pour ouvrir des fichiers d'un clic, puis réactivez-le pour continuer. Les résultats cochés sont conservés ; *Aucun* reste disponible, *Tous* n'est affiché que dans ce mode.
-* **Ce qui conserve la sélection :** trier, filtrer et exécuter une action.
+* **Ce qui conserve la sélection :** trier, filtrer et exécuter une action. Seuls les [fichiers disparus](#files-gone) après l'action en sortent.
 * **Ce qui l'efface :** *Aucun*, ou une nouvelle recherche, qui désactive aussi le mode.
 
 ### Clavier {#keyboard}
@@ -116,6 +116,8 @@ Un clic droit sur une ligne ouvre un menu qui commence par le nom du fichier :
 
 Lorsque les résultats sont des dossiers, les éléments portant sur un nom de fichier sont affichés mais désactivés, de même que *Déplacer dans la corbeille* et *Supprimer le fichier* : pour retirer un dossier, ouvrez-le avec *Ouvrir le dossier* et supprimez-le dans le gestionnaire de fichiers.
 
+Un fichier mis dans la corbeille ou supprimé quitte aussi son catalogue et les résultats, voir [Fichiers disparus](#files-gone).
+
 ## Actions sur les résultats {#batch-process}
 La liste à côté de *Exporter* permet de choisir une action, et le bouton voisin l'exécute :
 
@@ -138,6 +140,17 @@ Les actions disponibles sont :
 | *Déplacer dans la corbeille* | Déplace les résultats dans la corbeille, après confirmation. Non disponible lorsque les résultats ne listent que des dossiers. |
 | *Supprimer* | Supprime les résultats **définitivement**, après confirmation. Disponible uniquement lorsque *Autoriser les actions qui suppriment des fichiers (sans récupération)* est activé dans les [Paramètres](Settings#behavior), et non lorsque les résultats ne listent que des dossiers. |
 
+### Fichiers disparus après une action {#files-gone}
+Après *Déplacer dans la corbeille*, *Supprimer*, *Supprimer le fichier* ou *Déplacer les fichiers*, les fichiers qui ne sont réellement plus dans leur dossier sont retirés de :
+* **Leur catalogue :** son nombre de fichiers et sa taille sont mis à jour, ainsi que ceux des périphériques au-dessus de lui. Il n'est pas nécessaire de mettre à jour le catalogue.
+* **La liste des résultats :** les autres résultats cochés restent cochés.
+
+Ce qui ne change pas :
+* **Les fichiers en échec** restent dans le catalogue et dans les résultats.
+* **Un autre catalogue qui liste le même fichier** le conserve tant que vous ne mettez pas à jour ce catalogue, sauf si ce résultat faisait aussi partie de l'action.
+* **Les catalogues [archivés](Devices#archive)** listent toujours le fichier.
+* **La date de mise à jour** du catalogue reste la même.
+
 ### Copier les fichiers {#copy-files}
 Copie les fichiers trouvés, ou seulement ceux [sélectionnés](#select-results), dans un dossier, depuis chaque périphérique connecté :
 1. **Choisissez le dossier.** Le sélecteur s'ouvre sur le dernier dossier utilisé pour *Copier les fichiers* (le dossier de la collection la première fois).
@@ -158,8 +171,9 @@ Copie les fichiers trouvés, ou seulement ceux [sélectionnés](#select-results)
 * **En coulisses**, Katalog crée un lien *Sauvegarde de résultats* et deux catalogues sous le périphérique *Résultats de recherche* (voir [Liens de résultats](BackUp#results-copy)).
 
 ### Déplacer les fichiers {#move-files}
-Comme *Copier les fichiers*, mais les fichiers sont **déplacés** : chaque fichier quitte sa source une fois copié. Katalog crée un lien *Archive de résultats*.<br/>
-Les catalogues d'où viennent les fichiers les listent encore tant que vous ne les mettez pas à jour.
+Comme *Copier les fichiers*, mais les fichiers sont **déplacés** : chaque fichier quitte sa source une fois copié. Katalog crée un lien *Archive de résultats*.
+* **À la fin du déplacement**, même s'il a été arrêté, les fichiers déplacés quittent leurs catalogues d'origine et les résultats, voir [Fichiers disparus](#files-gone).
+* **Si vous reprenez un déplacement arrêté** après avoir redémarré Katalog ou ouvert une autre collection, les catalogues d'origine restent inchangés : mettez-les à jour.
 
 ### Ouvrir avec {#open-with}
 Ouvre les fichiers trouvés, ou seulement ceux [sélectionnés](#select-results), en une seule fois dans une application, par exemple pour convertir des fichiers `.wav` avec SoundConverter ou renommer des fichiers avec KRename.

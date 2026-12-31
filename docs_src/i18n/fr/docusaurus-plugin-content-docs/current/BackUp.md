@@ -44,7 +44,8 @@ Un lien d'archive déplace des fichiers. Pour mettre de côté un périphérique
 * **Fichiers de plusieurs périphériques :** seule la cible doit être connectée. Un fichier illisible est ignoré et signalé comme *Erreur*.
 * **Reprise :** relancez le lien pour terminer une copie ou un déplacement interrompu.
 * **Fichiers renommés** (avec *Tous les fichiers dans le même dossier cible*) : signalés comme *Copié & Renommé* ou *Déplacé & Renommé*.
-* **Après un déplacement**, les catalogues listent encore les fichiers déplacés tant qu'ils ne sont pas mis à jour.
+* **Après *Déplacer les fichiers***, les fichiers déplacés quittent leurs catalogues d'origine (voir [Fichiers disparus](SearchResults#files-gone)). Le catalogue de résultats les liste toujours.
+* **Catalogues d'origine à mettre à jour vous-même :** lorsque le lien a été créé depuis le formulaire, ou repris après avoir redémarré Katalog ou ouvert une autre collection.
 
 ### Conflits {#conflicts}
 Un **conflit** est un fichier présent au même endroit dans la source et dans la cible, mais avec une date, une taille ou une somme de contrôle différente. L'option *En cas de conflit* du lien décide de ce qui se passe :
